@@ -46,10 +46,37 @@ class Chapter13FirstAidFrequencyRecheckTests(unittest.TestCase):
         cls.runtime = validate_runtime()
         cls.runtime_items = {item["id"]: item for item in cls.runtime["items"]}
         cls.runtime_sources = {source["id"]: source for source in cls.runtime["sources"]}
+        cls.historical_runtime = json.loads(
+            subprocess.check_output(
+                ["git", "show", f"{HISTORICAL_HEAD}:localization/tw-edition/runtime.json"],
+                cwd=ROOT,
+                text=True,
+            )
+        )
+        cls.historical_items = {item["id"]: item for item in cls.historical_runtime["items"]}
+        cls.historical_sources = {
+            source["id"]: source for source in cls.historical_runtime["sources"]
+        }
         cls.manifest = read_json("localization/manifest.json")
         cls.manifest_items = {item["id"]: item for item in cls.manifest["entries"]}
+        cls.historical_manifest = json.loads(
+            subprocess.check_output(
+                ["git", "show", f"{HISTORICAL_HEAD}:localization/manifest.json"],
+                cwd=ROOT,
+                text=True,
+            )
+        )
+        cls.historical_manifest_items = {
+            item["id"]: item for item in cls.historical_manifest["entries"]
+        }
         cls.reviews = {
-            item_id: read_json(f"localization/reviews/{item_id}.json")
+            item_id: json.loads(
+                subprocess.check_output(
+                    ["git", "show", f"{HISTORICAL_HEAD}:localization/reviews/{item_id}.json"],
+                    cwd=ROOT,
+                    text=True,
+                )
+            )
             for item_id in ITEM_IDS
         }
         cls.register = read_json("localization/retroactive-review-register-20261019.json")
@@ -78,48 +105,18 @@ class Chapter13FirstAidFrequencyRecheckTests(unittest.TestCase):
         baseline_items = {item["id"]: item for item in self.baseline_runtime["items"]}
         for item_id in ITEM_IDS:
             with self.subTest(item_id=item_id):
-                item = self.runtime_items[item_id]
+                # Verify this batch against its immutable commit snapshot. Later
+                # reviews may legitimately replace the live body, source URLs,
+                # and review metadata while the 2026-11-04 evidence remains valid.
+                item = self.historical_items[item_id]
                 record = self.batch_items[item_id]
                 review = self.reviews[item_id]
-                manifest_item = self.manifest_items[item_id]
-                if item_id == "TW-13-021":
-                    # A later append-only follow-up supersedes this item in the
-                    # current runtime. Keep the 2026-11-04 edge verifiable from
-                    # its immutable committed snapshot instead of comparing it
-                    # with the newer live body and review.
-                    historical_runtime = json.loads(
-                        subprocess.check_output(
-                            ["git", "show", f"{HISTORICAL_HEAD}:localization/tw-edition/runtime.json"],
-                            cwd=ROOT,
-                            text=True,
-                        )
-                    )
-                    item = next(
-                        row for row in historical_runtime["items"] if row["id"] == item_id
-                    )
-                    review = json.loads(
-                        subprocess.check_output(
-                            ["git", "show", f"{HISTORICAL_HEAD}:localization/reviews/{item_id}.json"],
-                            cwd=ROOT,
-                            text=True,
-                        )
-                    )
-                    historical_manifest = json.loads(
-                        subprocess.check_output(
-                            ["git", "show", f"{HISTORICAL_HEAD}:localization/manifest.json"],
-                            cwd=ROOT,
-                            text=True,
-                        )
-                    )
-                    manifest_item = next(
-                        row for row in historical_manifest["entries"] if row["id"] == item_id
-                    )
-                body_path = ROOT / item["target_path"]
-                body = body_path.read_text(encoding="utf-8")
-                body_sha = hashlib.sha256(body_path.read_bytes()).hexdigest()
-                if item_id == "TW-13-021":
-                    body = item["body"]
-                    body_sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
+                manifest_item = self.historical_manifest_items[item_id]
+                body_bytes = subprocess.check_output(
+                    ["git", "show", f"{HISTORICAL_HEAD}:{item['target_path']}"], cwd=ROOT
+                )
+                body = body_bytes.decode("utf-8")
+                body_sha = hashlib.sha256(body_bytes).hexdigest()
                 previous_body = subprocess.check_output(
                     ["git", "show", f"{BASE}:{item['target_path']}"], cwd=ROOT
                 )
@@ -157,7 +154,7 @@ class Chapter13FirstAidFrequencyRecheckTests(unittest.TestCase):
 
                 body_urls = set(re.findall(r"\]\((https?://[^)]+)\)", body))
                 runtime_urls = {
-                    self.runtime_sources[source_id]["url"]
+                    self.historical_sources[source_id]["url"]
                     for source_id in item["source_ids"]
                 }
                 review_urls = {check["url"] for check in review["source_checks"]}
@@ -168,7 +165,9 @@ class Chapter13FirstAidFrequencyRecheckTests(unittest.TestCase):
                     body,
                     r"(?:批次摘要|PR\s*#\d+|CI\s*(?:成功|通過)|(?:本次|本輪).{0,16}(?:AI|審查|再審|核對))",
                 )
-                if item_id != "TW-13-021":
+                live_review = read_json(f"localization/reviews/{item_id}.json")
+                if (live_review["target_sha256"] == record["after_sha256"]
+                        and live_review["reviewed_at"] == record["reviewed_at"]):
                     validate_recheck_history(ROOT, record, item)
 
                 baseline_ids = set(baseline_items[item_id]["source_ids"])
@@ -178,7 +177,7 @@ class Chapter13FirstAidFrequencyRecheckTests(unittest.TestCase):
                     if source_id not in self.baseline_sources:
                         continue
                     baseline_source = self.baseline_sources[source_id]
-                    self.assertEqual(self.runtime_sources[source_id], baseline_source)
+                    self.assertEqual(self.historical_sources[source_id], baseline_source)
                     expected_hash = hashlib.sha256(
                         json.dumps(
                             baseline_source, ensure_ascii=False, sort_keys=True
@@ -191,7 +190,7 @@ class Chapter13FirstAidFrequencyRecheckTests(unittest.TestCase):
         self.assertEqual(set(self.batch["new_source_ids"]), set(evidence_by_id))
         self.assertTrue(VERSIONED_SOURCES.issubset(set(self.batch["new_source_ids"])))
         for source_id, row in evidence_by_id.items():
-            source = self.runtime_sources[source_id]
+            source = self.historical_sources[source_id]
             self.assertEqual(
                 row,
                 [source["id"], source["title"], source["url"], source["supports"]],
@@ -199,7 +198,7 @@ class Chapter13FirstAidFrequencyRecheckTests(unittest.TestCase):
             self.assertEqual(source["accessed_at"], "2026-11-04")
 
         for source_id, source in self.baseline_sources.items():
-            self.assertEqual(self.runtime_sources[source_id], source)
+            self.assertEqual(self.historical_sources[source_id], source)
 
         self.assertEqual(
             self.runtime_sources["ch13_heat_firstaid_20261104"]["url"],
