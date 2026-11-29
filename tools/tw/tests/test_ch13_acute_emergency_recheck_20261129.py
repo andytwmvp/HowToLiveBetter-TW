@@ -67,7 +67,9 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
         base_rows = self.baseline_register["substantive_rechecks"]
         rows = self.register["substantive_rechecks"]
         self.assertEqual(rows[:len(base_rows)], base_rows)
-        self.assertEqual(len(rows), len(base_rows) + len(IDS))
+        # Later stages append new rechecks to this register. Verify this batch
+        # is present without freezing the lifetime register length.
+        self.assertGreaterEqual(len(rows) - len(base_rows), len(IDS))
 
         for item_id in IDS:
             with self.subTest(item_id=item_id):
