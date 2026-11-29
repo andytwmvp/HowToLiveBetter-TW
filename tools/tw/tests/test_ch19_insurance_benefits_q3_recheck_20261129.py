@@ -55,12 +55,10 @@ def at_revision(revision, path):
 
 def batch_snapshot_revision(row):
     """Locate the immutable batch tree if a later review changes the live item."""
-    if (
+    live_matches = (
         digest((ROOT / BODY_PATH).read_bytes()) == row["after_sha256"]
         and digest((ROOT / REVIEW_PATH).read_bytes()) == row["review_sha256"]
-    ):
-        return None
-
+    )
     needle = f'"source_bundle_path": "{BUNDLE}"'
     revisions = subprocess.check_output(
         ["git", "log", "--all", "--format=%H", "--reverse", "-S", needle, "--", REGISTER],
@@ -80,6 +78,8 @@ def batch_snapshot_revision(row):
             and digest(at_revision(revision, REVIEW_PATH)) == row["review_sha256"]
         ):
             return revision
+    if live_matches:
+        return None
     raise AssertionError(f"找不到批次 {BUNDLE} 的歷史正文與 review 快照")
 
 
