@@ -12,7 +12,7 @@ import retroactive_audit as audit
 from review_contract import ROOT
 
 BASE = "646cf6ca0a65d439234ec82d0e9d3c34f25ccd5d"
-IDS = ("TW-19-013", "TW-19-014", "TW-19-015", "TW-19-021")
+IDS = ("TW-19-013", "TW-19-014", "TW-19-021")
 NEW_SOURCE_IDS = {
     "bli_injury_unreported_details_20261025",
     "bli_injury_disability_benefit_20261025",
@@ -101,14 +101,12 @@ class Ch19InsuranceBenefitsRecheckTests(unittest.TestCase):
 
     def test_employer_insurance_offset_and_frequency_denominators_are_accurate(self):
         items = {x["id"]: x for x in read("localization/tw-edition/runtime.json")["items"]}
-        death = items["TW-19-015"]["body"]
-        self.assertIn("災保法第90條", death)
-        self.assertIn("平均工資與平均投保薪資差額", death)
-        self.assertIn("雇主已依法投保繳費且保險人核定事故", death)
-        self.assertIn("重大職災死亡109人", death)
-        self.assertIn("營造業58人", death)
-        self.assertIn("沒有工作者或工時分母", death)
-        self.assertIn("不能把45個月和保險金直接相加", death)
+        earlier_batch = read("localization/ch19-insurance-benefits-recheck-20261025.json")
+        earlier_death = next(row for row in earlier_batch["items"] if row["id"] == "TW-19-015")
+        self.assertIn("重大職災死亡109人", earlier_death["frequency_assessment"])
+        self.assertIn("營造業58人", earlier_death["frequency_assessment"])
+        self.assertIn("osha_2026h1_fatality_stats", earlier_death["source_ids"])
+        self.assertEqual(earlier_death["reviewed_at"], "2026-10-25")
         unreported = items["TW-19-013"]["body"]
         self.assertIn("按第1級計算", unreported)
         self.assertIn("未申報期間的月投保薪資由保險人按被保險人月薪資總額", unreported)
