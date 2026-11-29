@@ -32,7 +32,7 @@ class HivPreventionTests(unittest.TestCase):
    'TW-13-006':'不能用來推算紅眼或眼痛者個人的病因機率',
   }
   for key in RECHECK:self.assertIn(frequency_limits[key],b[key])
-  self.assertIn('不能排除後腦部位的中風',b['TW-13-004']);self.assertIn('不能因單一案例推論每位患者都有頸動脈狹窄',b['TW-13-005']);self.assertIn('不等於目前急性發作率',b['TW-13-006'])
+  self.assertIn('不能排除後循環中風',b['TW-13-004']);self.assertIn('不能因單一案例推論每位患者都有頸動脈狹窄',b['TW-13-005']);self.assertIn('不等於目前急性發作率',b['TW-13-006'])
  def test_report_uses_registry_and_live_reading_counts(self):
   from ci_language_policy import audit_drafts
   rt=validate_runtime();batch=read('localization/ch01-hiv-prevention-20261019.json');counts=batch['counts']

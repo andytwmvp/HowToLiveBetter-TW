@@ -2,28 +2,51 @@
   "id": "TW-13-009",
   "reviewer": "ChatGPT（AI輔助來源查核；未取得獨立醫療、急救或法律專業簽核）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-04",
-  "review_due_at": "2027-02-04",
+  "reviewed_at": "2026-11-29",
+  "review_due_at": "2027-02-28",
   "target_path": "locales/zh-TW/book/ch13/TW-13-009.md",
-  "target_sha256": "923434ce47f16da7c7a8751f3ba352767f96baefee1941f90910359b962dbcb6",
+  "target_sha256": "608d68f04a5b89c991d639549307a93dc3e736109c84fd03b0e9e4a7d39899b8",
   "source_checks": [
     {
       "source_id": "ch13_thunderclap_ntuh_2023_epaper",
       "url": "https://epaper.ntuh.gov.tw/health/202308/news_3.html",
-      "claim": "一分鐘內達到高峰的雷擊性頭痛屬需要立即就醫檢查的警訊。",
-      "supporting_passage": "臺大醫院電子報刊載神經科醫師衛教，指出短短一分鐘內如雷擊般達高峰的頭痛或伴其他次發性警訊，需要立即就醫檢查；此文不提供全國發生率或嚴重病因比例。",
-      "accessed_at": "2026-11-04",
+      "claim": "臺大醫院神經科醫師指出一分鐘內達峰的雷擊性頭痛需立即就醫檢查。",
+      "supporting_passage": "直接HTTPS讀取臺大醫院電子報（HTTP 200）；正文列一分鐘內如雷擊達峰者需立即就醫。",
+      "accessed_at": "2026-11-29",
       "retrieval_method": "2026-11-04以直接HTTPS讀取臺大醫院電子報HTML（HTTP 200）並核對頭痛段落；內容支持立即就醫，不支持特定病因比例。"
+    },
+    {
+      "source_id": "ch13_headache_society_sudden_2022",
+      "url": "https://taiwanheadache.org.tw/outpatient-notice/%E6%88%91%E6%9C%89%E5%9A%B4%E9%87%8D%E7%9A%84%E9%A0%AD%E7%97%9B%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%AD%E9%A2%A8%E4%BA%86%EF%BC%9F/",
+      "claim": "頭痛學會2022衛教指出首次突發劇烈頭痛應儘速至急診排除蜘蛛膜下腔出血等病變。",
+      "supporting_passage": "頁面註明摘錄自2022民眾衛教手冊，列出FAST與突發劇烈頭痛應至急診。",
+      "accessed_at": "2026-11-29",
+      "retrieval_method": "2026-11-29直接讀取台灣頭痛學會民眾衛教頁，核對FAST項目與突發嚴重頭痛的急診建議。"
+    },
+    {
+      "source_id": "ch13_nfa_ems_guide_2018",
+      "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+      "claim": "消防署指南列出突發劇烈且從未發生的頭暈或頭痛、無支撐無法站立及胸背腹劇痛等立即119警訊。",
+      "supporting_passage": "107年1月版官方指南第5頁成人緊急症狀列出相應警訊並建議立即撥119。",
+      "accessed_at": "2026-11-29",
+      "retrieval_method": "2026-11-29直接讀取消防署官方指南PDF第5頁成人緊急症狀，核對頭部、胸背及腹部警訊與119建議。"
+    },
+    {
+      "source_id": "ch13_miaoli_fire_intracranial_202607",
+      "url": "https://www.mlfd.gov.tw/News_Content.aspx?n=8709&s=974947",
+      "claim": "苗栗消防局對突發劇烈頭痛或伴神經症狀建議立即119、勿自行開車。",
+      "supporting_passage": "2026-07-20公告列出警訊與119求援。",
+      "accessed_at": "2026-11-29",
+      "retrieval_method": "2026-11-29直接讀取苗栗縣政府消防局公告正文與日期，核對警訊及119求援建議。"
     }
   ],
-  "localization_changes": "原臺大RMC頁目前只顯示網站維護資訊，改以可直接讀取的臺大醫院電子報支持一分鐘內達峰需立即就醫；移除不可讀來源、無母數的所有頭痛比例及讀者正文中的內部審查限制，明確記錄沒有可用的台灣症狀族群分母。",
-  "review_method": "依台灣實際情境逐項重讀正文與來源；交叉核對官方法規、主管機關、公立醫療或原始研究。統計只按來源實際提供的母數與事件定義記錄；未取得獨立專業審查時保留待審。",
+  "localization_changes": "確認臺大電子報仍可讀且支持一分鐘內達峰需立即就醫；增加頭痛學會首次劇烈頭痛急診建議、消防署119指南及苗栗消防局近期指引，保留無全國症狀分母的限制。",
+  "review_method": "逐條重讀原作固定ID、現行正文、過往review、來源與歷史；直接核對台灣主管機關、醫療院所、專業學會及原始研究。檢查主張支持範圍、台灣急救情境、事件定義、分母、時效與來源限制；未取得獨立專業審閱時維持待審。",
   "limits": [
-    "雷擊性頭痛描述突發後迅速達到高峰的型態，不是確診病名；影像及其他檢查由急診醫師依症狀與檢查結果決定。",
-    "未找到可代表台灣全國且以雷擊性頭痛就醫者為分母的統計；症狀衛教不提供發生率，不能換算個人風險。",
-    "本次為AI輔助來源及情境再核對，尚未取得獨立神經科或急診醫療專業審閱。"
+    "雷擊性頭痛是症狀型態，不是確診病名；檢查由急診醫師依個案決定。",
+    "未找到台灣全國以雷擊性頭痛就醫者為分母的嚴重病因比例。"
   ],
-  "source_reviewed_sha256": "923434ce47f16da7c7a8751f3ba352767f96baefee1941f90910359b962dbcb6",
+  "source_reviewed_sha256": "608d68f04a5b89c991d639549307a93dc3e736109c84fd03b0e9e4a7d39899b8",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v2",
     "before_sha256": "49131df09fbd7bcdcf2e9865104d4192ea7de1925a2eca21cecacab6788d4db1",

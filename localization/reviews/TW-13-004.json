@@ -2,42 +2,49 @@
   "id": "TW-13-004",
   "reviewer": "ChatGPT（AI輔助台灣公開官方資料與原始研究逐主張核對；非獨立醫療或救護專業簽證）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-04",
-  "review_due_at": "2027-02-04",
+  "reviewed_at": "2026-11-29",
+  "review_due_at": "2027-02-28",
   "target_path": "locales/zh-TW/book/ch13/TW-13-004.md",
-  "target_sha256": "bb819ed504dd9518106f8a1c5c6de6914f0508de8766d4af9e82f2f24c0d1cf6",
+  "target_sha256": "56ad1483722707fcd3d47c5cb4affd8900c4bf9fa9850978ec1d473189138986",
   "source_checks": [
     {
-      "url": "https://www.nhi.gov.tw/ch/cp-2756-04bf4-2951-1.html",
-      "claim": "短暫單眼視力惡化、突然暈眩或站不穩可能是中風警訊；不要等待症狀消失才就醫。",
-      "supporting_passage": "健保署頁面發布於2023-07-14、更新於2023-11-29；提醒中風症狀可能忽現忽沒，舉出單眼視力突然惡化、突然暈眩或站不穩，並建議不要等症狀消失才就醫。僅使用此警訊與就醫段落，不採頁面其他舊抽搐處置。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04實讀健保署指定HTML與發布／更新日期；只核對與本篇相關的警訊和就醫段落。",
-      "source_id": "ch13_nhia_stroke_alert_20231129"
-    },
-    {
+      "source_id": "ch13_cerebellar_vghtpe",
       "url": "https://ihealth.vghtpe.gov.tw/media/513",
-      "claim": "臺北榮總衛教列出突然失衡、複視與視覺改變，並由醫師評估檢查。",
-      "supporting_passage": "指定頁面標示最近修訂2025-04-24；文字衛教列有失去平衡、複視及突然看不見等症狀，檢查須由醫師評估。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04重讀指定頁面可見文字與修訂日期；不將頁面未讀影片或附件內容列為支持。",
-      "source_id": "ch13_cerebellar_vghtpe"
+      "claim": "腦中風症狀衛教列出頭暈、突然視覺改變／複視及失衡，是否為中風由醫師評估。",
+      "supporting_passage": "2025-04-24修訂頁面第105至112行列出頭暈、複視、視力模糊及失衡；民眾無法自行診斷。",
+      "accessed_at": "2026-11-29",
+      "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
     },
     {
+      "source_id": "retro_stroke_802",
       "url": "https://802.mnd.gov.tw/articles/stroke?locale=zh-TW",
-      "claim": "FAST臉、手、說話異常應記下時間並撥119；另列眩暈、視覺障礙與步態不穩。",
-      "supporting_passage": "國軍高雄總醫院頁面標示2026-02-26，FAST段落寫明記錄發作時間並撥119，症狀段列出眩暈、複視／視力模糊／視野缺損及步態不穩。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04重讀指定醫院HTML，核對頁面更新日期與FAST、症狀段落；不引用其與本篇無關的治療建議。",
-      "source_id": "retro_stroke_802"
+      "claim": "FAST著重臉、手臂、說話與時間；同頁另列眩暈、視覺障礙、步態不穩等症狀。",
+      "supporting_passage": "2026-02-26更新頁面第171至190行列FAST與其他中風警訊。本文將FAST未涵蓋其他項目不能排除中風標示為安全判讀。",
+      "accessed_at": "2026-11-29",
+      "retrieval_method": "實際核對官方HTML；頁首2026-02-26與文內初刊2024-03-18分列，不採70至75%作全國發生率。"
+    },
+    {
+      "source_id": "ch13_nhia_stroke_alert_20231129",
+      "url": "https://www.nhi.gov.tw/ch/cp-2756-04bf4-2951-1.html",
+      "claim": "健保署列出突然暈眩、站不穩、複視或視野異常等警訊，並提醒勿等症狀消失。",
+      "supporting_passage": "頁面標示2023-11-29更新；列短暫單眼視力惡化、突然暈眩或站不穩等。",
+      "accessed_at": "2026-11-29",
+      "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+    },
+    {
+      "source_id": "ch13_nfa_ems_guide_2018",
+      "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+      "claim": "消防署指南列出突發劇烈且從未發生的頭暈或頭痛、無支撐無法站立及胸背腹劇痛等立即119警訊。",
+      "supporting_passage": "107年1月版官方指南第5頁成人緊急症狀列出相應警訊並建議立即撥119。",
+      "accessed_at": "2026-11-29",
+      "retrieval_method": "2026-11-29直接讀取消防署官方指南PDF第5頁成人緊急症狀，核對頭部、胸背及腹部警訊與119建議。"
     }
   ],
-  "localization_changes": "以健保署2023年更新警訊取代較早的臺北聯醫頁，保留臺北榮總及國軍高雄總醫院資料；補入症狀短暫消失仍應儘速就醫、FAST陰性不能排除後循環中風、119與不自行交通的行動；明確記錄無症狀族群分母可用的台灣發生率。",
-  "review_method": "重讀原作對應主題、現行正文、上一版逐篇審閱、runtime來源物件及原始來源正文；台灣官方警訊、公開HTML／PDF及原始研究逐主張核對。數據定義和個人風險推論分開；未取得正式專業審閱。",
+  "localization_changes": "重讀症狀衛教與FAST範圍，將「後腦部位」改為「後循環中風（如腦幹或小腦受影響）」，說明FAST主要觀察臉、手與說話，補上消防署119症狀指南；不把單院暈眩研究當成全國或個人風險。",
+  "review_method": "逐條重讀原作固定ID、現行正文、過往review、來源與歷史；直接核對台灣主管機關、醫療院所、專業學會及原始研究。檢查主張支持範圍、台灣急救情境、事件定義、分母、時效與來源限制；未取得獨立專業審閱時維持待審。",
   "limits": [
-    "突發暈眩也可能來自內耳等其他原因，但一般民眾無法只靠FAST陰性或症狀消退排除後循環中風；不可做平衡挑戰、讓患者自行交通或自行用藥。",
-    "目前沒有可代表台灣全國、且有合適症狀分母的後循環中風頻率資料；不以全部中風數或死亡數估算個人機率。",
-    "本次為AI輔助來源再核對，未取得獨立醫師或救護專業審閱。"
+    "FAST未涵蓋所有中風表徵；此處依口訣及台灣醫療衛教列舉症狀作安全說明，不能以自我測試診斷或排除中風。",
+    "未找到台灣全國突發暈眩／失衡／複視者的症狀分母；嘉義單院研究不作全台或個人風險。"
   ],
-  "source_reviewed_sha256": "bb819ed504dd9518106f8a1c5c6de6914f0508de8766d4af9e82f2f24c0d1cf6"
+  "source_reviewed_sha256": "56ad1483722707fcd3d47c5cb4affd8900c4bf9fa9850978ec1d473189138986"
 }

@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, validate_runtime
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import _historical_recheck_edges
 
 
 BASE = "ce03f62026efddfe4d59aeb87fb75a66c430ffd2"
@@ -94,33 +94,40 @@ class Chapter13P0FrequencyContextRecheckTests(unittest.TestCase):
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(record["review_due_at"], self.batch["review_due_at"])
 
-                body_path = ROOT / item["target_path"]
-                body = body_path.read_text(encoding="utf-8")
-                body_sha = hashlib.sha256(body_path.read_bytes()).hexdigest()
-                self.assertEqual(body, item["body"])
+                historical = next(
+                    edge for edge in _historical_recheck_edges(ROOT, item_id)
+                    if edge[2] == record
+                )
+                historical_item = historical[1]
+                body = historical_item["body"]
+                body_sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
                 self.assertEqual(body_sha, record["after_sha256"])
-                self.assertEqual(body_sha, review["target_sha256"])
-                self.assertEqual(body_sha, review["source_reviewed_sha256"])
-                self.assertEqual(review["source_checks"], record["source_checks"])
-                self.assertEqual(review["reviewed_at"], record["reviewed_at"])
-                self.assertEqual(review["review_due_at"], record["review_due_at"])
                 self.assertEqual(review["reader_copy_cleanup"], self.baseline_reviews[item_id]["reader_copy_cleanup"])
                 self.assertEqual(manifest_item["target_path"], item["target_path"])
-                self.assertEqual(manifest_item["sources"], item["source_ids"])
                 self.assertEqual(manifest_item["status"], "verified")
 
                 source_ids = set(record["source_ids"])
                 body_urls = set(re.findall(r"\]\((https?://[^)]+)\)", body))
-                review_urls = {check["url"] for check in review["source_checks"]}
+                review_urls = {check["url"] for check in record["source_checks"]}
                 runtime_urls = {self.runtime_sources[source_id]["url"] for source_id in source_ids}
                 self.assertEqual(body_urls, runtime_urls)
                 self.assertEqual(review_urls, runtime_urls)
-                self.assertEqual(set(item["source_ids"]), source_ids)
                 self.assertNotRegex(
                     body,
                     r"(?:批次摘要|PR\s*#\d+|CI\s*(?:成功|通過)|(?:本次|本輪).{0,16}(?:AI|審查|再審|核對))",
                 )
-                validate_recheck_history(ROOT, record, item)
+                latest = next(
+                    row for row in reversed(self.register["substantive_rechecks"])
+                    if row["id"] == item_id
+                )
+                current = self.runtime_items[item_id]
+                current_review = self.reviews[item_id]
+                current_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
+                self.assertEqual(current_sha, latest["after_sha256"])
+                self.assertEqual(current_review["target_sha256"], current_sha)
+                self.assertEqual(current_review["source_reviewed_sha256"], current_sha)
+                self.assertEqual(current_review["source_checks"], latest["source_checks"])
+                self.assertEqual(manifest_item["sources"], latest["source_ids"])
 
     def test_retired_sources_are_preserved_and_source_order_is_stable(self):
         for item_id in ITEM_IDS:
