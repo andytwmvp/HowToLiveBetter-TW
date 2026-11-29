@@ -55089,6 +55089,229 @@
       "review_sha256": "fdb218c9cd806951cd2f789339cf076d9387e426737b6273eec053958627f379",
       "review_method": "重讀原作固定ID、現行正文、2026-10-25審閱紀錄、來源及歷史記錄；直接核對法務部全國法規資料庫的災保法第37、49至53、90、103條及勞基法第59、61條、勞保局死亡給付說明、職安署Q3統計公告與五頁統計附表、勞動部制度施行說明。逐項確認公告／施行日期、統計期間、母數、案件定義、死亡給付與過渡條件；沒有把死亡件數轉成個人機率。正文和runtime同步後重算SHA-256。AI摘要、CI及工程驗證不等於勞動法律、保險給付或職安統計專業簽證。",
       "localization_changes": "以職安署2026年前3季統計取代已過期的上半年數字，明列統計期間、行政案件定義、未納入待鑑定案件及無工作者／工時分母限制；依災保法第53條更精確說明多人請領與未具名同順位遺屬分與責任，釐清2009年年金制度前保險年資可能涉及的給付選擇，並按第103條限縮施行前事故過渡規則至勞保被保險人與申請時效條件。"
+    },
+    {
+      "id": "TW-13-018",
+      "before_sha256": "91d26ef55b48cd001638d7bc2f636528cee3e88d3dd8678fbb47152333a199c6",
+      "after_sha256": "40a543694eaf7ab6e142a9e2aef2689a637c57250c825ae3018c176a78c2f68a",
+      "prior_revision": "20a6bbd332859e72949b3cb2982679671d64b0fc",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c3d0e2ec29067cf3ac2447b8223914122ec0ae241fd025b0754187b75dbd2517",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "prior_source_reviewed_sha256": "91d26ef55b48cd001638d7bc2f636528cee3e88d3dd8678fbb47152333a199c6",
+      "reviewed_at": "2026-11-29",
+      "review_due_at": "2027-02-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "重核台灣住家電器、浴室、臨時電源、施工場所、地下室積水與颱風後掉落電線的救援情境；先保護救援者並保持距離，安全斷電須由可在乾燥安全處操作的人員進行，傷患由119處理，掉落或外露電線由台電1911派員。",
+      "frequency_assessment": "職安署2026年前3季重大職災死亡行政統計的事故類型「感電」有12名死亡者（營造業6、製造業3），同期間2025年11人、2024年16人；統計沒有工作者或工時分母，且少數待解剖鑑定、不能確認工作關聯的案件未納入。這不是所有工作場所電氣事故或居民觸電發生率，無法估算一般居民或個人風險。",
+      "changes": "補入職安署2026年前3季感電重大職災死亡件數及正確統計範圍、同期比較與分母限制；更新台電官方PDF可讀取網址，校正消防署PDF來源名稱為第22章實際章名，並保留一般民眾不得使用專業救援工具或方式接近帶電設備的安全界線。",
+      "source_ids": [
+        "ch13_electric_taipower_service_typhoon",
+        "ch13_electric_nfa_training_safety",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr",
+        "osha_2026q3_electrocution_fatalities"
+      ],
+      "previous_source_ids": [
+        "ch13_electric_taipower_typhoon",
+        "ch13_electric_nfa_safety",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr"
+      ],
+      "new_source_ids": [
+        "ch13_electric_taipower_service_typhoon",
+        "ch13_electric_nfa_training_safety",
+        "osha_2026q3_electrocution_fatalities"
+      ],
+      "updated_source_ids": [],
+      "source_records_reused": [
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr"
+      ],
+      "retired_sources": [
+        {
+          "id": "ch13_electric_taipower_typhoon",
+          "article_id": "TW-13-018",
+          "replacement_ids": [
+            "ch13_electric_taipower_service_typhoon"
+          ],
+          "prior_source_sha256": "b0284c030b382244793622e75a7d1aab39a87fff8c6a676ea6b0100a08993394",
+          "current_source_object_unchanged": true,
+          "reason": "原branch子網域連結直接開啟回應502；改用台電service子網域可直接讀取的同一份官方PDF，保留原來源物件與歷史查核。"
+        },
+        {
+          "id": "ch13_electric_nfa_safety",
+          "article_id": "TW-13-018",
+          "replacement_ids": [
+            "ch13_electric_nfa_training_safety"
+          ],
+          "prior_source_sha256": "ee762ac7e00e439ab89a3197a66acfd84b6a2f7878852bc9614d27d88e716689",
+          "current_source_object_unchanged": true,
+          "reason": "校正PDF實際章名與受訓救災人員對象，另建來源ID明確標示本篇採用的保守風險原則；保留原來源物件與歷史查核。"
+        }
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_electric_taipower_service_typhoon",
+          "url": "https://service.taipower.com.tw/branch/files/file_pool/1/0P315608842096404797/%E9%A2%B1%E9%A2%A8%E7%81%BD%E5%BE%8C%E5%BE%A9%E9%9B%BB%E5%AE%89%E5%85%A8%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%28%E8%99%95%E9%95%B7%E6%A0%B8%E5%AE%9A%29.pdf",
+          "claim": "掉落或下垂電線即使看似無電也應視為帶電、立即遠離並通知台電1911；積水中不要行走或操作電器。",
+          "supporting_passage": "掉落或下垂電線視為帶電，遠離並撥1911；不要在積水中走動或操作電器。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接開啟台電服務網上的同一份災後復電安全PDF，核對掉落／下垂電線視為帶電、遠離並撥1911，以及積水區域的警告；原branch子網域連結回應502，改用可讀取的service.taipower.com.tw官方副本。"
+        },
+        {
+          "source_id": "ch13_electric_nfa_training_safety",
+          "url": "https://www.nfa.gov.tw/upload/pro/attachment/d1067cb0bc2248848d9c9165549ba94d.pdf",
+          "claim": "不明線路應視為高壓，潮濕或有地面導體時須提高警戒；未確認斷電前不可接近傷者。",
+          "supporting_passage": "消防署救災人員訓練教材第22章指出，不明線路應視為高壓、潮濕環境與地面導體會增加觸電危險，未確認電源切斷前不可接近傷者；教材另含僅供受訓救災人員的專業操作，不轉為民眾指示。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取消防署公開PDF，核對文件為救災人員訓練教材，第二十二章標題為「觸電救援安全指導原則」；本篇只採保持距離及先確認電源隔離的保守原則。"
+        },
+        {
+          "source_id": "ch13_firstaid_mnd",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "確認現場安全後，無反應者應確認正常呼吸；無呼吸時CPR與AED，有正常呼吸時採復原姿勢並維持呼吸道通暢。",
+          "supporting_passage": "全民安全指引「失去意識處理原則」列出撥119、確認正常呼吸、無呼吸時CPR及AED，仍有呼吸時採復原姿勢。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接讀取國防部全民安全指引官方網頁失去意識段落。"
+        },
+        {
+          "source_id": "ch13_firstaid_ntfd_cpr",
+          "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625",
+          "claim": "只有瀕死式或喘息式呼吸不是正常呼吸，應呼救、撥119並開始CPR、取得AED。",
+          "supporting_passage": "南投縣政府消防局急救教學列出瀕死式呼吸可能出現在心跳停止，並要求尋求協助、指定他人撥119及拿取AED。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接讀取南投縣政府消防局急救教學HTML；頁面標示2023-05-17發布、2023-06-20最後更新。"
+        },
+        {
+          "source_id": "osha_2026q3_electrocution_fatalities",
+          "url": "https://www.osha.gov.tw/media/offg4ues/115%E5%B9%B4%E8%BF%84%E7%AC%AC3%E5%AD%A3%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E6%AD%BB%E4%BA%A1%E7%B5%B1%E8%A8%88%E8%AA%AA%E6%98%8E.pdf?mediaDL=true",
+          "claim": "2026年前3季重大職災死亡統計附表2列出感電死亡人數12人，營造業6人、製造業3人，2025年同期11人、2024年同期16人；這是行政重大職災死亡案件數且沒有工作者或工時分母。",
+          "supporting_passage": "職安署PDF附表2第5頁列感電列：115年迄第3季全產業12、營造業6、製造業3；114年同期11、4、3；113年同期16、7、4。表下注明統計為勞動檢查機構接報、到場檢查並完成報告的死亡職災案件，少數待檢察署解剖鑑定、尚不能判定與工作相關者不列入；表內沒有工作者或工時分母。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接讀取職安署官方PDF；公告日期2026-11-03、附表製表日期2026-10-27，核對附表2與統計註記。"
+        }
+      ],
+      "prior_source_checks": [
+        {
+          "source_id": "ch13_electric_taipower_typhoon",
+          "url": "https://branch.taipower.com.tw/files/file_pool/1/0P315608842096404797/%E9%A2%B1%E9%A2%A8%E7%81%BD%E5%BE%8C%E5%BE%A9%E9%9B%BB%E5%AE%89%E5%85%A8%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%28%E8%99%95%E9%95%B7%E6%A0%B8%E5%AE%9A%29.pdf",
+          "claim": "掉落或下垂電線一律視為帶電、保持距離並撥1911；不得在積水中走動或操作電器。",
+          "supporting_passage": "台電颱風復電安全資料搜尋摘要及已讀PDF明確提醒掉落／下垂導線保持距離、1911通報及避免積水電器。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "核對台電公開PDF搜尋摘錄和既有逐頁紀錄；本輪直接抓取回應502，因此不宣稱本輪重新讀取PDF全文。"
+        },
+        {
+          "source_id": "ch13_electric_nfa_safety",
+          "url": "https://www.nfa.gov.tw/upload/pro/attachment/d1067cb0bc2248848d9c9165549ba94d.pdf",
+          "claim": "未知帶電設備及潮濕環境可能造成救援者二次觸電；專業人員應先確認隔離，民眾保持距離。",
+          "supporting_passage": "消防署救援安全資料說明未知電源、潮濕與金屬環境的帶電危害；只引用保守保持距離原則，不移植專業操作。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "核對消防署官方公開PDF搜尋摘要及既有來源紀錄；不宣稱完整重新下載附件。"
+        },
+        {
+          "source_id": "ch13_firstaid_mnd",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "無反應者撥119並檢查正常呼吸；無呼吸CPR/AED，仍有呼吸採復原姿勢。",
+          "supporting_passage": "國防部全民安全指引的失去意識處理段落列出拍肩呼叫、請旁人打119、確認正常呼吸、無呼吸CPR/AED及有呼吸時復原姿勢。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04直接讀取官方HTML第154至180行相關段落。"
+        },
+        {
+          "source_id": "ch13_firstaid_ntfd_cpr",
+          "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625",
+          "claim": "只有瀕死式或喘息式呼吸不是正常呼吸，應立即求援並CPR/AED。",
+          "supporting_passage": "南投縣消防局急救教學說明喘息式呼吸可能出現在心跳停止，應呼救、指定119與AED並開始CPR。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04直接讀取地方消防機關HTML第34至50行。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "kind": "administrative_fatality_case_count",
+          "value": 12,
+          "unit": "人",
+          "period": "2026-01-01至2026-09-30",
+          "scope": "台灣全國",
+          "population": "勞動檢查機構接獲通報、到場檢查並完成報告的重大職災死亡案件",
+          "numerator": 12,
+          "denominator": null,
+          "event_definition": "職安署重大職災死亡統計附表2中的事故類型「感電」",
+          "data_type": "主管機關行政死亡案件數，不是抽樣估計或發生率",
+          "industry_breakdown": {
+            "營造業": 6,
+            "製造業": 3
+          },
+          "same_period_comparators": [
+            {
+              "period": "2025-01-01至2025-09-30",
+              "value": 11,
+              "unit": "人"
+            },
+            {
+              "period": "2024-01-01至2024-09-30",
+              "value": 16,
+              "unit": "人"
+            }
+          ],
+          "source_ids": [
+            "osha_2026q3_electrocution_fatalities"
+          ],
+          "accessed_at": "2026-11-29",
+          "limitations": "統計只計入接獲通報、到場檢查並完成報告的重大職災死亡案件；少數待檢察署解剖鑑定、尚不能判定是否與工作相關的案件未列入。沒有工作者或工時分母，不代表全部電氣事故、非致死電傷、住家觸電或一般居民個人風險。 這些案件數不能換算為發生率或個人風險。"
+        },
+        {
+          "kind": "frequency_not_estimated",
+          "value": null,
+          "unit": null,
+          "period": null,
+          "scope": "台灣一般居民及所有電氣事故",
+          "population": "一般居民觸電、電傷及不同電壓致死風險",
+          "numerator": null,
+          "denominator": null,
+          "event_definition": "未取得涵蓋職業與非職業事件、具全國一致定義及曝險分母的統計",
+          "data_type": "現有職安署資料是重大職災死亡案件數，與一般居民觸電發生率不同",
+          "source_ids": [
+            "osha_2026q3_electrocution_fatalities"
+          ],
+          "accessed_at": "2026-11-29",
+          "limitations": "目前沒有全國一致事件定義及一般居民曝險分母，無法估算一般居民或個人觸電、電傷與不同電壓致死風險；不得將重大職災死亡件數換算為發生率或個人風險。"
+        }
+      ],
+      "limits": [
+        "職安署數字只計入通報後經勞動檢查機構到場檢查並完成報告的重大職災死亡案件，沒有工作者人數或工時分母，不能換算一般居民或工作者的個人風險，也不代表住家觸電或所有電氣事故。高壓、掉落或電壓不明的電線須由專業人員確認隔離；一般民眾不可用木棍、手套等物品嘗試救援。",
+        "尚待具名且具資格的獨立急救、醫療、電氣或職安專業人員審閱；AI來源核對不等同專業審查。"
+      ],
+      "previous_body": "<!-- TW-ID: TW-13-018 -->\n\n# 發現觸電先保護自己，遠離帶電區並通知119或台電\n\n## 適用情境與第一步\n\n住家電器、浴室、臨時電源、施工場所、地下室積水及颱風後都可能發生觸電或電線掉落。看到有人倒在帶電設備附近，先警告旁人遠離並撥119；不可直接拉人、碰設備，也不要走入積水或以木棍、橡皮手套等臨時物品嘗試分開傷者與電源。\n\n## 臺灣實作與下一步\n\n只有在確定能從乾燥且安全的位置操作總開關、而且不必接近傷者或帶電設備時，才切斷電源。若有高壓、掉落、下垂或外露電線，或電壓、設備狀態不明，將電線一律視為仍帶電，保持距離、提醒他人並撥台電1911；不要靠近電線周圍積水。受傷者先由119救護人員處理，須確認電源已安全隔離後才能接近。\n\n隔離後查看反應及正常呼吸。若沒有正常呼吸或只剩喘息，依119派遣指示開始CPR並請旁人拿AED；仍有呼吸但叫不醒時，依派遣指示維持呼吸道通暢。觸電後出現胸悶、心悸、呼吸不順、昏厥、意識改變或灼傷，應立即接受醫療評估；不要因為皮膚痕跡不明顯就自行判定沒有受傷。\n\n## 成本與可期待的效益\n\n家中可讓配電箱保持可安全接近、確認漏電斷路器及家人通報方式；電線或電器泡水後，停用並交由合格電氣專業人員檢查。活動場地與施工場所應由合格人員安排電源隔離和設備檢修，旁人不應代替專業人員處理。先保持距離可避免救援者成為第二名傷患。\n\n## 台灣事件頻率與限制\n\n目前未找到可代表台灣居民觸電事件、電傷或電壓別死亡風險的全國一致事件定義及曝險分母。台電停電件數、單一高壓事故或全體職災死亡數都不能替代一般居民觸電發生率，也不能換算個人機率。\n\n## 參考資料\n\n- [台電：颱風災後復電安全注意事項](https://branch.taipower.com.tw/files/file_pool/1/0P315608842096404797/%E9%A2%B1%E9%A2%A8%E7%81%BD%E5%BE%8C%E5%BE%A9%E9%9B%BB%E5%AE%89%E5%85%A8%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%28%E8%99%95%E9%95%B7%E6%A0%B8%E5%AE%9A%29.pdf)：掉落或下垂電線應視為帶電、遠離並撥1911；不得在積水中走動或操作電器。\n- [消防署：高危害電氣事故救援安全注意事項](https://www.nfa.gov.tw/upload/pro/attachment/d1067cb0bc2248848d9c9165549ba94d.pdf)：只採用未知帶電風險、先確保安全距離與避免潮濕導電的保守原則；文件面向受訓救援人員，不作民眾靠近或操作帶電設備的教學。\n- [國防部全民安全指引：失去意識的處理](https://prepare.mnd.gov.tw/casualty-care-procedures)：確認電源安全後才判斷正常呼吸；無呼吸時CPR與AED，仍有呼吸時維持復原姿勢。\n- [南投縣政府消防局：瀕死式喘息與CPR、AED](https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625)：只有喘息式呼吸不是正常呼吸，須呼救、撥119並開始CPR、使用AED。\n",
+      "body": "<!-- TW-ID: TW-13-018 -->\n\n# 發現觸電先保護自己，遠離帶電區並通知119或台電\n\n## 適用情境與第一步\n\n住家電器、浴室、臨時電源、施工場所、地下室積水及颱風後都可能發生觸電或電線掉落。看到有人倒在帶電設備附近，先警告旁人遠離並撥119；不可直接拉人、碰設備，也不要走入積水或以木棍、橡皮手套等臨時物品嘗試分開傷者與電源。\n\n## 臺灣實作與下一步\n\n只有在確定能從乾燥且安全的位置操作總開關、而且不必接近傷者或帶電設備時，才切斷電源。若有高壓、掉落、下垂或外露電線，或電壓、設備狀態不明，將電線一律視為仍帶電，保持距離、提醒他人並撥台電1911；不要靠近電線周圍積水。受傷者先由119救護人員處理，須確認電源已安全隔離後才能接近。\n\n隔離後查看反應及正常呼吸。若沒有正常呼吸或只剩喘息，依119派遣指示開始CPR並請旁人拿AED；仍有呼吸但叫不醒時，依派遣指示維持呼吸道通暢。觸電後出現胸悶、心悸、呼吸不順、昏厥、意識改變或灼傷，應立即接受醫療評估；不要因為皮膚痕跡不明顯就自行判定沒有受傷。\n\n## 成本與可期待的效益\n\n家中可讓配電箱保持可安全接近、確認漏電斷路器及家人通報方式；電線或電器泡水後，停用並交由合格電氣專業人員檢查。活動場地與施工場所應由合格人員安排電源隔離和設備檢修，旁人不應代替專業人員處理。先保持距離可避免救援者成為第二名傷患。\n\n## 台灣事件頻率與限制\n\n目前沒有可代表台灣一般居民觸電、電傷或不同電壓致死風險的全國一致統計與曝險分母，無法估算個人發生機率。職安署發布的前3季重大職災死亡統計列出，2026年1月1日至9月30日，全國事故類型為「感電」的重大職災死亡者共12人，其中營造業6人、製造業3人；2025年及2024年同期分別為11人和16人。統計只計入勞動檢查機構接獲通報、到場檢查並完成報告的重大職災死亡案件；少數尚待檢察署解剖鑑定、無法判定是否與工作相關的案件未列入。資料沒有工作者人數或工時分母，也不代表非致死電氣事故、住家觸電事件或全體居民風險，不能換算個人發生率。\n\n## 參考資料\n\n- [台電：颱風災後復電安全注意事項](https://service.taipower.com.tw/branch/files/file_pool/1/0P315608842096404797/%E9%A2%B1%E9%A2%A8%E7%81%BD%E5%BE%8C%E5%BE%A9%E9%9B%BB%E5%AE%89%E5%85%A8%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%28%E8%99%95%E9%95%B7%E6%A0%B8%E5%AE%9A%29.pdf)：掉落或下垂電線應視為帶電、遠離並撥1911；不得在積水中走動或操作電器。\n- [消防署訓練教材：〈觸電救援安全指導原則〉（第22章）](https://www.nfa.gov.tw/upload/pro/attachment/d1067cb0bc2248848d9c9165549ba94d.pdf)：只採用未知帶電風險、先確保安全距離與避免潮濕導電的保守原則；文件面向受訓救災人員，不作民眾靠近或操作帶電設備的教學。\n- [國防部全民安全指引：失去意識的處理](https://prepare.mnd.gov.tw/casualty-care-procedures)：確認電源安全後才判斷正常呼吸；無呼吸時CPR與AED，仍有呼吸時維持復原姿勢。\n- [南投縣政府消防局：瀕死式喘息與CPR、AED](https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625)：只有喘息式呼吸不是正常呼吸，須呼救、撥119並開始CPR、使用AED。\n- [職安署：2026年前3季重大職災死亡統計說明及附表](https://www.osha.gov.tw/media/offg4ues/115%E5%B9%B4%E8%BF%84%E7%AC%AC3%E5%AD%A3%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E6%AD%BB%E4%BA%A1%E7%B5%B1%E8%A8%88%E8%AA%AA%E6%98%8E.pdf?mediaDL=true)：附表2列出「感電」死亡人數及行業別；統計範圍和未納入案件依附表註記說明。\n",
+      "review_path": "localization/reviews/TW-13-018.json",
+      "source_bundle_path": "localization/tw-edition/sources/ch13-electric-fatality-recheck-20261129.json",
+      "source_bundle_sha256": "b4c9ab5e470d5aa6179aa5f93604bb781198125ac8b2dd246799f68855b454db",
+      "review_sha256": "8e8c965800cab0e6a39ded2d887451c7583cf2a3c090e0e2bbae5a687916bea6",
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "reason": "本輪為AI輔助讀取台灣主管機關統計及官方安全指引，未取得具名且具資格的獨立專業審閱。",
+        "status": "pending",
+        "scope": [
+          "急診／急救專業人員",
+          "電氣工程或職業安全衛生專業人員",
+          "職安統計專業人員"
+        ]
+      },
+      "unresolved_questions": [
+        "目前沒有可代表一般居民或住家環境的全國觸電、電傷或不同電壓致死發生率，亦沒有一般居民曝險分母。",
+        "職安署重大職災死亡統計沒有工作者人數或工時分母；少數待解剖鑑定且不能確認工作關聯的案件未列入。",
+        "仍待具名急救、醫療、電氣或職安專業人員獨立審閱。"
+      ],
+      "review_method": "重讀原作固定ID、最新台灣正文、2026-11-04 review及其來源；直接核對台電災後復電PDF、消防署觸電救援訓練教材、國防部全民安全指引、南投縣消防局CPR/AED頁面及職安署2026年前3季官方統計PDF。逐項核對來源支持主張與適用對象，並檢查統計範圍、事件定義、同期值及缺少的曝險分母。",
+      "localization_changes": "讀者正文以台灣常見的颱風後掉落電線、潮濕積水、住家與施工場所情境說明安全處置；統計只補充職業重大死亡案件，沒有把工作者行政案件數換算為居民發生率。",
+      "added_to_item_source_ids": [
+        "ch13_electric_taipower_service_typhoon",
+        "ch13_electric_nfa_training_safety",
+        "osha_2026q3_electrocution_fatalities"
+      ]
     }
   ],
   "reader_copy_cleanups": [
