@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "stage": "第19章職災死亡給付與Q3重大職災統計實質再審",
+  "reviewed_at": "2026-11-29",
+  "review_due_at": "2027-02-28",
+  "baseline_main_sha": "1fd2731f7a044c2c453c5413bb298722c28d218f",
+  "scope": "依Q3官方統計取代已過期的上半年死亡數，並重核TW-19-015內死亡給付、同順位多人請領、勞基法補償及災保法施行前事故的現行法規主張；只再審一篇，未增加核心完成數。",
+  "counts_before": {
+    "core_reviewed_entries": 351,
+    "runtime_items": 362,
+    "runtime_sources": 1524,
+    "source_registry": 1607,
+    "json_files_checked": 741,
+    "substantive_rechecks": 445,
+    "publication_ready": false,
+    "core_completed": 351,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 741,
+    "publication_completed_entries": 351,
+    "publication_total_entries": 765
+  },
+  "counts_after": {
+    "core_reviewed_entries": 351,
+    "runtime_items": 362,
+    "runtime_sources": 1526,
+    "source_registry": 1609,
+    "json_files_checked": 743,
+    "substantive_rechecks": 446,
+    "publication_ready": false,
+    "core_completed": 351,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 743,
+    "publication_completed_entries": 351,
+    "publication_total_entries": 765
+  },
+  "new_source_ids": [
+    "osha_2026q3_fatality_stats_methodology",
+    "mol_disaster_insurance_effective_20220501"
+  ],
+  "retired_from_items": [
+    "osha_2026h1_fatality_stats"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/ch19-insurance-benefits-q3-recheck-20261129.json",
+  "source_bundle_sha256": "d68aaede91ea2c938d622b0f28ab84741419fe6b3e1c79802ec9e6649253699e",
+  "items": [
+    {
+      "id": "TW-19-015",
+      "title": "職災死亡分開申請殯葬與遺屬給付，別把所有補償直接相加",
+      "status": "ai_source_rechecked_professional_pending",
+      "prior_revision": "1fd2731f7a044c2c453c5413bb298722c28d218f",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "4cc183b0dc84809269b413e37b75587252ca5c57a62ad02def458f5fef1fbc30",
+      "before_sha256": "304236fefbacbe6390ec9122c15552dccc974be476aefb9e53f324da01289ab8",
+      "after_sha256": "8bd14d4c48a84a9317e7044f01ecbb7e6520f8d2970030f7497c8381a14f70f7",
+      "reviewed_at": "2026-11-29",
+      "review_due_at": "2027-02-28",
+      "prior_reviewed_at": "2026-10-25",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "072f7ac7b83c3b9e923dc630a4d9922ddcecc4f6a8acfe6631ab36ed159d062b",
+      "previous_body": "# 職災死亡分開申請殯葬與遺屬給付，別把所有補償直接相加\n\n<!-- TW-ID: TW-19-015 -->\n\n## 適用與目標\n\n家人因職災死亡，先請可信任親友協助聯絡醫療、勞保局及地方勞政窗口，保留事故、薪資、投保、死亡證明、親屬關係與殯葬支出資料；不要在資訊未明時簽「全部結清」或交出一次金分配權。職災保險喪葬津貼、遺屬年金或一次金、雇主依法補償和民事損害賠償的請領人、要件及計算基礎不同。\n\n## 實際做法\n\n實際支出殯葬費者可依災保法申請喪葬津貼；遺屬年金、一次金或津貼則按法定資格與先後順位審查。符合請領者不只一人時，應共同具領；未共同提出或另有申請人時，勞保局會通知協議代表，無法協議可按總額平均發給，未具名的其他同順位遺屬仍可能涉及分與責任。把所有遺屬、未成年人代理與2009年前後投保年資一次告知勞保局，取得正式書面試算後再選一次金或年金。\n\n## 臺灣入口與效益\n\n災保法喪葬津貼通常按被保險人平均月投保薪資發給5個月；無遺屬時為10個月。符合條件的遺屬年金按平均月投保薪資50%計算，同一順序多人有法定加發；40個月一次給付只在法律所列條件成立時適用，不是每位家屬都可同時領。勞基法第59條另有雇主補償標準：在適用勞基法且成立職災死亡補償的案件，雇主依規定有5個月平均工資的喪葬費及40個月平均工資的死亡補償；這不等於保險各項都無條件再加45個月。職災致死或失能、雇主已依法投保繳費且保險人核定事故時，災保法第90條要求第59條失能／死亡補償依平均工資與平均投保薪資差額按法定標準計算，不能把45個月和保險金直接相加。\n\n## 成本與風險\n\n職災保險現金給付請求權一般自得請領日起5年；勞基法第59條補償受領權自得受領日起2年，兩者起算及適用條件不同，民事賠償另行確認。若雇主已先付款，保險核定後的抵充或返還依災保法第90條處理；未投保、欠費、未核定或不適用勞基法的案件不可照上述差額公式自行計算。職安署公布2026年上半年重大職災死亡109人，其中營造業58人；這是截至6月30日的重大職災行政死亡人數，不是全部職業死亡，新聞稿沒有工作者或工時分母，不能當個人風險率。官方頁未承諾給付審理天數或費用，先以申請收件與補件通知為準。\n\n## 參考資料\n\n[災保法：死亡給付、遺屬順序、請求期間與第90條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031)\n\n[勞保局：職災死亡給付資格與順序](https://www.bli.gov.tw/0106921.html)\n\n[勞基法第59條：死亡及失能補償](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=59&pcode=N0030001)\n\n[災保法第90條：失能死亡補償差額與抵充](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=90&pcode=N0050031)\n\n[勞基法第61條：補償請求期間](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=61&pcode=N0030001)\n\n[職安署：2026年上半年重大職災死亡統計](https://www.osha.gov.tw/48110/48417/48419/210997/post)\n",
+      "previous_source_ids": [
+        "injurycoverage",
+        "ch19_lsa",
+        "bli_injury_death_benefit_20261025",
+        "osha_2026h1_fatality_stats",
+        "ch19_lsa_death_disability_compensation_20261025",
+        "ch19_lsa_compensation_limitation_20261025",
+        "ch19_disaster_insurance_art90_20261025"
+      ],
+      "previous_review_claims": [
+        "逐項核對災保法第6、12、13、28、37、36至43、49至53及90條在本篇主張範圍內的納保、給付、請求期間與雇主責任。",
+        "本篇逐項核對勞基法第14、59至61條的適用範圍；不混同不同請求權。",
+        "喪葬津貼申請人與遺屬給付申請人依不同資格及順序辦理；投保年資會影響可選形式。",
+        "職安署截至2026-06-30重大職災死亡109人、營造業58人，沒有勞工或工時分母。",
+        "勞基法第59條第3、4款列失能與死亡補償標準及順位；死亡標準含平均工資5個月喪葬費及40個月死亡補償，仍須合併適用災保法第90條條件。",
+        "第59條補償受領權自得受領日起2年不行使而消滅；不同給付及民事請求期間另行判斷。",
+        "災保法第90條第三項限定死亡／失能、雇主投保繳費且保險人核定事故，雇主依第59條補償按平均工資與平均投保薪資差額計算；先付後核依同條抵充／返還。"
+      ],
+      "prior_source_checks": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+          "claim": "逐項核對災保法第6、12、13、28、37、36至43、49至53及90條在本篇主張範圍內的納保、給付、請求期間與雇主責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：現行條文列明第6條強制納保類別、第12至13條申報與效力、第28條未申報期間薪資級距及無證明按第一級計算、第37條5年現金給付期間、第36條追繳與第90條特定死亡失能差額。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "claim": "本篇逐項核對勞基法第14、59至61條的適用範圍；不混同不同請求權。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞基法第59條列雇主職災失能、死亡補償；第61條受領補償權自得受領日起2年；第14條限於具體終止事由及期間。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0106921.html",
+          "claim": "喪葬津貼申請人與遺屬給付申請人依不同資格及順序辦理；投保年資會影響可選形式。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞保局分別說明實際支出喪葬費者與法定遺屬的申請資格，並按遺屬順位說明；保險年資不同時可選的給付形式也有差異。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取主管機關指定HTML正文，核對服務／給付主張及來源頁標示的限制。"
+        },
+        {
+          "url": "https://www.osha.gov.tw/48110/48417/48419/210997/post",
+          "claim": "職安署截至2026-06-30重大職災死亡109人、營造業58人，沒有勞工或工時分母。",
+          "supporting_passage": "編者摘要（非逐字引文）：職安署2026-08-04公告統計至2026-06-30全產業重大職災死亡109人、營造業58人；是行政死亡人數，無工作者或工時分母。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取職安署統計新聞稿正文，核對公告日、統計期間、範圍、數值及分母限制。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=59&pcode=N0030001",
+          "claim": "勞基法第59條第3、4款列失能與死亡補償標準及順位；死亡標準含平均工資5個月喪葬費及40個月死亡補償，仍須合併適用災保法第90條條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：第59條依治療後失能程度訂補償；死亡時列平均工資5個月喪葬費、40個月死亡補償與受領順位。災保法第90條條件須另行套用，不可將保險給付與雇主補償一律相加。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫指定現行條文HTML，核對本筆主張及適用條件。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=61&pcode=N0030001",
+          "claim": "第59條補償受領權自得受領日起2年不行使而消滅；不同給付及民事請求期間另行判斷。",
+          "supporting_passage": "編者摘要（非逐字引文）：第61條把第59條補償權的起算點連結到「得受領之日」，兩年未行使才消滅；其他保險或民事權利並未一併涵蓋。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫指定現行條文HTML，核對本筆主張及適用條件。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=90&pcode=N0050031",
+          "claim": "災保法第90條第三項限定死亡／失能、雇主投保繳費且保險人核定事故，雇主依第59條補償按平均工資與平均投保薪資差額計算；先付後核依同條抵充／返還。",
+          "supporting_passage": "編者摘要（非逐字引文）：第90條第3項列出死亡或失能、雇主依法投保繳費、保險人核定三項前提，並命雇主依第59條第3、4款用工資與投保薪資差額計算；前兩項另處理先付補償的抵充及返還。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫指定現行條文HTML，核對本筆主張及適用條件。"
+        }
+      ],
+      "source_ids": [
+        "injurycoverage",
+        "ch19_lsa",
+        "bli_injury_death_benefit_20261025",
+        "osha_2026q3_fatality_stats",
+        "osha_2026q3_fatality_stats_methodology",
+        "mol_disaster_insurance_effective_20220501",
+        "ch19_lsa_death_disability_compensation_20261025",
+        "ch19_lsa_compensation_limitation_20261025",
+        "ch19_disaster_insurance_art90_20261025"
+      ],
+      "new_source_ids": [
+        "osha_2026q3_fatality_stats_methodology",
+        "mol_disaster_insurance_effective_20220501"
+      ],
+      "source_records_reused": [
+        "injurycoverage",
+        "ch19_lsa",
+        "bli_injury_death_benefit_20261025",
+        "osha_2026q3_fatality_stats",
+        "ch19_lsa_death_disability_compensation_20261025",
+        "ch19_lsa_compensation_limitation_20261025",
+        "ch19_disaster_insurance_art90_20261025"
+      ],
+      "source_checks": [
+        {
+          "source_id": "injurycoverage",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+          "claim": "核對災保法第37、49至53、90及103條對給付請求期間、死亡給付資格與順位、多人請領、未具名遺屬分與、雇主抵充及施行前事故的規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：現行法分別列出現金給付五年請求期間、死亡給付與同順位遺屬條件、未具名遺屬分與責任，以及雇主投保繳費／保險事故核定和施行前事故的特別規則。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接閱讀法務部全國法規資料庫現行災保法，逐條核對第37、49至53、90及103條；資料庫整編截止日為2026-11-20。"
+        },
+        {
+          "source_id": "ch19_lsa",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "claim": "以勞基法現行全文核對第59及61條的職災死亡補償、受領順位與請求期間，避免與災保給付混為一談。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞基法第59條分列雇主職災死亡補償標準與遺屬順位；第61條限定第59條補償受領權的二年期間，其他請求權須分開判斷。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接閱讀法務部全國法規資料庫勞基法現行全文及相關條文；資料庫整編截止日為2026-11-20。"
+        },
+        {
+          "source_id": "bli_injury_death_benefit_20261025",
+          "url": "https://www.bli.gov.tw/0106921.html",
+          "claim": "核對實際支出殯葬費者、符合條件遺屬的申請資格與順位，以及2009年勞保年金制度前有保險年資者可能選擇的給付形式。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞保局分開說明喪葬津貼和遺屬給付的申請人及資格，列出遺屬順位、年金與一次給付條件，並提示較早保險年資所涉的選擇。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接閱讀勞保局死亡給付常見問答，核對申請人資格、給付順序及保險年資條件。"
+        },
+        {
+          "source_id": "osha_2026q3_fatality_stats",
+          "url": "https://www.osha.gov.tw/48110/48417/48419/215089/?cprint=pt",
+          "claim": "職安署2026-11-03公告2026年前3季死亡統計：全產業193人、營造業102人。",
+          "supporting_passage": "編者摘要（非逐字引文）：官方新聞稿在11月3日公布截至9月30日全產業與營造業的重大職災死亡人數，分別列193人及102人；公告於11月9日更新。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接閱讀職安署統計公告正文，核對公告日、頁面更新日、統計期間、全國範圍及兩項死亡人數。"
+        },
+        {
+          "source_id": "osha_2026q3_fatality_stats_methodology",
+          "url": "https://www.osha.gov.tw/media/offg4ues/115%E5%B9%B4%E8%BF%84%E7%AC%AC3%E5%AD%A3%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E6%AD%BB%E4%BA%A1%E7%B5%B1%E8%A8%88%E8%AA%AA%E6%98%8E.pdf?mediaDL=true",
+          "claim": "核對重大職災死亡統計的事件定義、未納入案件及欠缺工作者或工時分母的限制。",
+          "supporting_passage": "編者摘要（非逐字引文）：方法說明把統計界定為勞檢機關接報、到場檢查並完成報告的死亡案件；少數待檢察署解剖鑑定的疑似工作相關案件不列入，附表按期間及行業列數。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接開啟並閱讀職安署五頁統計說明PDF及附表，核對頁首日期、定義、註解和數值表；未以事故數推算個人風險。"
+        },
+        {
+          "source_id": "mol_disaster_insurance_effective_20220501",
+          "url": "https://www.mol.gov.tw/1607/28162/28472/28486/50681/",
+          "claim": "確認災保法施行日及勞動部提供的舊制停止適用說明入口，作為轉接災保法第103條的制度背景。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞動部頁面標示更新日期2024-02-16，正文記載災保法自2022-05-01施行，並提供舊勞保職災保險停止適用資訊入口。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接讀取勞動部官方制度說明頁面及其更新日期；法規過渡條件另以全國法規資料庫第103條為準。"
+        },
+        {
+          "source_id": "ch19_lsa_death_disability_compensation_20261025",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=59&pcode=N0030001",
+          "claim": "核對勞基法第59條第4款的死亡喪葬費、死亡補償月數與受領順位，並限於適用勞基法且符合職災條件的案件。",
+          "supporting_passage": "編者摘要（非逐字引文）：現行第59條規定死亡時雇主給付五個月平均工資喪葬費及四十個月平均工資死亡補償，並列出遺屬受領順位；仍須與災保法第90條條件一併判斷。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接閱讀全國法規資料庫第59條現行條文，核對款次、標準與受領順序。"
+        },
+        {
+          "source_id": "ch19_lsa_compensation_limitation_20261025",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=61&pcode=N0030001",
+          "claim": "核對勞基法第61條僅就第59條受領補償權規定自得受領日起二年不行使而消滅。",
+          "supporting_passage": "編者摘要（非逐字引文）：條文以「得受領之日」作為第59條補償期間的起算基礎；民事損害賠償或災保現金給付不由這一款一併涵蓋。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接閱讀全國法規資料庫第61條現行條文及專條頁，確認權利種類和起算文字。"
+        },
+        {
+          "source_id": "ch19_disaster_insurance_art90_20261025",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=90&pcode=N0050031",
+          "claim": "核對災保法第90條死亡或失能案件中雇主投保、繳費、保險人核定及按工資差額計算的限制。",
+          "supporting_passage": "編者摘要（非逐字引文）：第90條第3項將工資差額計算限於被保險人因職災死亡或失能、雇主已依本法投保繳費且保險人核定事故的情況；前兩項另定先付後核的返還或抵充。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接閱讀全國法規資料庫第90條現行條文，逐項核對適用前提與計算範圍。"
+        }
+      ],
+      "retired_sources": [
+        {
+          "id": "osha_2026h1_fatality_stats",
+          "replacement_ids": [
+            "osha_2026q3_fatality_stats"
+          ],
+          "disposition": "replaced",
+          "reason": "2026年前3季官方統計已取代上半年資料作為本篇最新統計；從本篇現行來源移除上半年統計，保留原source物件及2026-10-25歷史review供追溯。",
+          "prior_source_sha256": "210d3bbfafceab6e0a411e28c3e33141f2f003c226f1902603a062c29ec59bc4"
+        }
+      ],
+      "source_reviewed_sha256": "8bd14d4c48a84a9317e7044f01ecbb7e6520f8d2970030f7497c8381a14f70f7",
+      "legal_temporal_checks": [
+        {
+          "source_ids": [
+            "injurycoverage",
+            "mol_disaster_insurance_effective_20220501"
+          ],
+          "legal_instrument": "勞工職業災害保險及保護法",
+          "promulgated_at": "2021-04-30",
+          "effective_at": "2022-05-01",
+          "checked_at": "2026-11-29",
+          "law_database_cutoff": "2026-11-20",
+          "articles_checked": [
+            "37",
+            "49-53",
+            "90",
+            "103"
+          ],
+          "finding": "第37條是保險給付請求期間；第49至53條處理死亡給付、資格、順位與分與；第90條限定雇主抵充及工資差額適用；第103條處理施行前事故的新舊制選擇。勞動部頁面確認施行日。",
+          "limits": "是否符合資格、時效起算、年金／一次金選擇及個案應適用新舊法，須依事故時投保狀態、已提出申請和保險人核定判斷。"
+        },
+        {
+          "source_ids": [
+            "ch19_lsa",
+            "ch19_lsa_death_disability_compensation_20261025",
+            "ch19_lsa_compensation_limitation_20261025"
+          ],
+          "legal_instrument": "勞動基準法",
+          "last_amended_at": "2024-07-31",
+          "checked_at": "2026-11-29",
+          "law_database_cutoff": "2026-11-20",
+          "articles_checked": [
+            "59",
+            "61"
+          ],
+          "finding": "第59條死亡補償和喪葬費僅依其職災要件及勞基法適用範圍辦理；第61條二年期間限於第59條受領補償權。",
+          "limits": "勞基法適用身分、職災因果、平均工資及個別權利起算均需依個案確認，不能直接用本文金額估算。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "臺灣2026年前3季重大職災死亡行政統計",
+          "value": "全產業193人；其中營造業102人",
+          "unit": "死亡人數（人）；營造業為全產業中的行業子集",
+          "period": "2026-01-01至2026-09-30；職安署於2026-11-03公布，頁面於2026-11-09更新",
+          "scope": "臺灣全國全產業；另列營造業子集",
+          "population": "職安署重大職災行政統計納入的死亡職災案件；勞動檢查機構接獲通報、赴現場檢查並完成報告",
+          "numerator": 193,
+          "denominator": null,
+          "denominator_definition": "未提供工作者人數或工時分母；不是發生率或個人風險分母。",
+          "event_definition": "重大職災通報後由勞動檢查機構赴現場檢查並撰寫報告的死亡職災案件；少數尚待檢察署解剖鑑定是否與工作相關的案件未列入。營造業102人是全產業193人中的行業子集，不與全產業數相加。",
+          "data_type": "主管機關行政案件死亡人數，不是抽樣調查、盛行率、發生率或全年最終數。",
+          "source_id": "osha_2026q3_fatality_stats",
+          "method_source_id": "osha_2026q3_fatality_stats_methodology",
+          "accessed_at": "2026-11-29",
+          "checked_at": "2026-11-29",
+          "limitations": "沒有工作者人數或工時分母，不能換算個人發生機率；不是所有職業死亡。期間只到2026-09-30，不能當作全年最終數。案件定義排除少數需檢察署鑑定的未定案件，與其他事故或死亡統計不一定可直接比較。"
+        }
+      ],
+      "taiwan_context": "職災死亡後，臺灣家屬可能同時面對勞保局的災保喪葬津貼／遺屬給付、雇主依勞基法的補償，以及不同的遺屬順位和申請期限；先保留事故、投保、親屬與殯葬資料並向勞保局核實，不把不同來源的金額直接相加。職安署統計呈現臺灣全國重大職災死亡案件，但沒有工作者或工時暴露分母。",
+      "frequency_assessment": "職安署統計2026-01-01至2026-09-30全產業重大職災行政死亡193人，其中營造業102人；這是通報後由勞檢機構現場檢查並完成報告的死亡案件，少數尚待檢察署鑑定的案件未列入。資料沒有工作者人數或工時分母，不是發生率、致死率、全部職業死亡或個人風險；本次未自行推估。",
+      "changes": "更新上半年統計至2026年前3季並補足統計定義；更正第53條多人請領程序與遺屬分與的適用描述；明確列出災保法2022-05-01施行前事故的第103條新舊制條件和核付後不得變更；把2009-01-01前勞保年資與遺屬津貼選擇寫清楚。",
+      "limits": [
+        "職安署死亡數是2026年前3季重大職災行政案件數，沒有工作者人數或工時分母；不是個人發生率、全部職業死亡或全年最終數。",
+        "勞保及災保給付資格、遺屬順位、保險年資和新舊制過渡條件均依個案認定；本次未代為申請、試算或取得機關核定。",
+        "勞基法是否適用、平均工資、災保法第90條差額和請求權起算須個案判定，本文不取代法律諮詢。",
+        "未取得具名勞動法、勞工保險給付或職災統計專業人員的獨立審閱；本次為AI輔助來源逐主張核對。"
+      ],
+      "unresolved_questions": [
+        "本次統計沒有工作者人數或工時分母，不能估算任何個人或行業工作者的發生率；尚未核對有相同重大職災事件定義和期間的暴露母數資料。",
+        "施行前事故的新舊制選擇、遺屬順位、保險年資與可選給付必須依個案資料由勞保局核定；本次不作個案法律結論或給付試算。",
+        "仍待具名勞動法、勞工保險死亡給付及職災統計專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "reason": "本輪為AI輔助讀取官方法規、主管機關行政統計與給付說明，沒有取得具名且具資格的獨立專業審閱。",
+        "status": "pending",
+        "scope": [
+          "勞動法專業人員",
+          "勞工保險／職災死亡給付專業人員",
+          "職業安全統計專業人員"
+        ]
+      },
+      "review_path": "localization/reviews/TW-19-015.json",
+      "source_bundle_path": "localization/tw-edition/sources/ch19-insurance-benefits-q3-recheck-20261129.json",
+      "source_bundle_sha256": "d68aaede91ea2c938d622b0f28ab84741419fe6b3e1c79802ec9e6649253699e",
+      "review_sha256": "fdb218c9cd806951cd2f789339cf076d9387e426737b6273eec053958627f379",
+      "review_method": "重讀原作固定ID、現行正文、2026-10-25審閱紀錄、來源及歷史記錄；直接核對法務部全國法規資料庫的災保法第37、49至53、90、103條及勞基法第59、61條、勞保局死亡給付說明、職安署Q3統計公告與五頁統計附表、勞動部制度施行說明。逐項確認公告／施行日期、統計期間、母數、案件定義、死亡給付與過渡條件；沒有把死亡件數轉成個人機率。正文和runtime同步後重算SHA-256。AI摘要、CI及工程驗證不等於勞動法律、保險給付或職安統計專業簽證。",
+      "localization_changes": "以職安署2026年前3季統計取代已過期的上半年數字，明列統計期間、行政案件定義、未納入待鑑定案件及無工作者／工時分母限制；依災保法第53條更精確說明多人請領與未具名同順位遺屬分與責任，釐清2009年年金制度前保險年資可能涉及的給付選擇，並按第103條限縮施行前事故過渡規則至勞保被保險人與申請時效條件。"
+    }
+  ],
+  "professional_review_pending": [
+    {
+      "id": "TW-19-015",
+      "scope": [
+        "勞動法專業人員",
+        "勞工保險／職災死亡給付專業人員",
+        "職業安全統計專業人員"
+      ],
+      "status": "pending"
+    }
+  ],
+  "publication_ready": false,
+  "unresolved_questions": [
+    "本次統計沒有工作者人數或工時分母，不能估算任何個人或行業工作者的發生率；尚未核對有相同重大職災事件定義和期間的暴露母數資料。",
+    "施行前事故的新舊制選擇、遺屬順位、保險年資與可選給付必須依個案資料由勞保局核定；本次不作個案法律結論或給付試算。",
+    "仍待具名勞動法、勞工保險死亡給付及職災統計專業人員獨立審閱。"
+  ],
+  "risk_order": [
+    "TW-19-015"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "reason": "本輪為AI輔助讀取官方法規、主管機關行政統計與給付說明，沒有取得具名且具資格的獨立專業審閱。",
+    "status": "pending",
+    "scope": [
+      "勞動法專業人員",
+      "勞工保險／職災死亡給付專業人員",
+      "職業安全統計專業人員"
+    ]
+  }
+}

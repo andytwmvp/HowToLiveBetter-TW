@@ -1252,9 +1252,19 @@ def documented_revision(old: dict, new: dict, record: dict) -> bool:
         if (not isinstance(limits, str) or not limits.strip()
                 or not isinstance(recorded_limits, list)
                 or not recorded_limits
-                or not all(isinstance(value, str) and value.strip() for value in recorded_limits)
-                or (limits not in recorded_limits and limits != " ".join(recorded_limits))):
+                or not all(isinstance(value, str) and value.strip() for value in recorded_limits)):
             return False
+        exact_match = limits in recorded_limits or limits == " ".join(recorded_limits)
+        if not exact_match:
+            # The evidence record keeps professional-review and editorial limits,
+            # while the reader runtime may remove internal workflow copy through
+            # the same canonical normalizer used by publication validation.
+            reader_item, _ = normalize_reader_item_v5({
+                "id": old["id"],
+                "limits": " ".join(recorded_limits),
+            })
+            if limits != reader_item.get("limits"):
+                return False
     prior_ids, new_ids = old.get("source_ids", []), new.get("source_ids", [])
     if (not isinstance(prior_ids, list) or not isinstance(new_ids, list)
             or not all(isinstance(v, str) and v for v in new_ids)
