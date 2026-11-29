@@ -53,12 +53,13 @@ def batch_snapshot_revision(row):
     """Find this batch's immutable tree after later reviews change the live item."""
     body_path = f"locales/zh-TW/book/ch13/{row['id']}.md"
     review_path = f"localization/reviews/{row['id']}.json"
-    if (
+    current_matches = (
         digest((ROOT / body_path).read_bytes()) == row["after_sha256"]
         and digest((ROOT / review_path).read_bytes()) == row["review_sha256"]
-    ):
-        return None
+    )
 
+    # Even if the live article still matches this batch, prefer its committed
+    # historical tree so later source additions do not change this snapshot test.
     needle = f'"source_bundle_path": "{BUNDLE}"'
     revisions = subprocess.check_output(
         ["git", "log", "--all", "--format=%H", "--reverse", "-S", needle, "--", REGISTER],
@@ -78,6 +79,8 @@ def batch_snapshot_revision(row):
             and digest(at_revision(revision, review_path)) == row["review_sha256"]
         ):
             return revision
+    if current_matches:
+        return None
     raise AssertionError(f"找不到批次 {BUNDLE} 對應的歷史正文與 review 快照")
 
 
