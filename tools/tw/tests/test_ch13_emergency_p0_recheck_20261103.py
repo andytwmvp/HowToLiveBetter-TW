@@ -83,7 +83,7 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
                 # Validate the November 3 edge against its immutable snapshot
                 # instead of requiring current bodies and reviews to remain
                 # frozen at that earlier version.
-                historical_item = item_id in {"TW-13-045", "TW-13-015"}
+                historical_item = item_id in {"TW-13-045", "TW-13-015", "TW-13-020"}
                 item = self.batch_runtime_items[item_id] if historical_item else self.runtime_items[item_id]
                 review = self.reviews[item_id]
                 manifest_item = self.batch_manifest_items[item_id] if historical_item else self.manifest_items[item_id]
