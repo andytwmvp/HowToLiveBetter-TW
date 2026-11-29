@@ -30,8 +30,8 @@ def check_hiv_prevention_browser(page, context, url, review):
         page.locator('#q').fill('3至12週')
         assert page.locator('#TW-01-031').count() == 1
         page.locator('#reset').click()
-        page.locator('#q').fill('後腦部位')
+        page.locator('#q').fill('後循環中風')
         assert page.locator('#TW-13-004').count() == 1
         page.screenshot(path=str(review / f'hiv-prevention-{width}.png'), animations='disabled')
     page.set_viewport_size({'width': 1440, 'height': 1000})
-    return ['四篇性健康／持續心理支持與四篇急救再審在桌機、手機、自查及離線的ID、正文標題及來源連結一致；空窗期與後腦中風警訊搜尋、自查按鈕與無水平溢出通過；未以瀏覽器檢查宣稱醫療或消防專業認證。']
+    return ['四篇性健康／持續心理支持與四篇急救再審在桌機、手機、自查及離線的ID、正文標題及來源連結一致；空窗期與後循環中風警訊搜尋、自查按鈕與無水平溢出通過；未以瀏覽器檢查宣稱醫療或消防專業認證。']

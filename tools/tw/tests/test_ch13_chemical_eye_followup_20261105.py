@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, validate_runtime
-from retroactive_audit import documented_revision, validate_recheck_history
+from retroactive_audit import documented_revision, _historical_recheck_edges
 import retroactive_audit as audit
 
 
@@ -76,8 +76,14 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
             row for row in baseline_register["substantive_rechecks"]
             if row["id"] == "TW-13-021"
         ]
-        self.assertEqual(rows[:-2], baseline_rows)
-        self.assertEqual(rows[-2:], [self.prior_correction, self.correction])
+        self.assertEqual(rows[:len(baseline_rows)], baseline_rows)
+        self.assertEqual(
+            rows[len(baseline_rows):len(baseline_rows) + 2],
+            [self.prior_correction, self.correction],
+        )
+        self.assertEqual(len(rows), len(baseline_rows) + 3)
+        latest = rows[-1]
+        self.assertEqual(latest["reviewed_at"], "2026-11-30")
 
         same_day = [row for row in rows if row["reviewed_at"] == "2026-11-05"]
         self.assertEqual(len(same_day), 3)
@@ -94,7 +100,6 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
 
         old_body = git_bytes(FIRST_RECHECK_BASE, ITEM_PATH)
         first_body = git_bytes(FIRST_RECHECK_HEAD, ITEM_PATH)
-        current_body = (ROOT / ITEM_PATH).read_bytes()
         self.assertEqual(first["before_sha256"], digest(old_body))
         self.assertEqual(first["after_sha256"], digest(first_body))
         self.assertEqual(first["previous_body"].encode("utf-8"), old_body)
@@ -116,22 +121,21 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
 
         correction_before = git_bytes(SKIN_FOLLOWUP_BASE, ITEM_PATH)
         prior_review = git_bytes(SKIN_FOLLOWUP_BASE, REVIEW_PATH)
-        current = self.items["TW-13-021"]
+        history_edges = _historical_recheck_edges(ROOT, "TW-13-021")
+        matching_edge = next(edge for edge in history_edges if edge[2] == self.correction)
+        current = matching_edge[1]
+        current_body = current["body"].encode("utf-8")
         self.assertEqual(self.correction["before_sha256"], digest(correction_before))
         self.assertEqual(self.correction["after_sha256"], digest(current_body))
         self.assertEqual(self.correction["prior_review_sha256"], digest(prior_review))
         self.assertEqual(self.correction["previous_body"].encode("utf-8"), correction_before)
         self.assertEqual(self.correction["body"].encode("utf-8"), current_body)
         self.assertEqual(current["body"], current_body.decode("utf-8"))
-        self.assertEqual(self.review["target_sha256"], self.correction["after_sha256"])
-        self.assertEqual(self.review["source_reviewed_sha256"], self.correction["after_sha256"])
-        self.assertEqual(self.review["source_checks"], self.correction["source_checks"])
-        self.assertEqual(self.manifest_item["sources"], self.correction["source_ids"])
         self.assertEqual(current["source_ids"], self.correction["source_ids"])
         self.assertEqual(self.correction["status"], "ai_source_rechecked_professional_pending")
         self.assertTrue(self.correction["question_change_reason"])
-        self.assertEqual(current["limits"], self.review["limits"][0])
-        validate_recheck_history(ROOT, self.correction, current)
+        self.assertEqual(current["limits"], " ".join(self.correction["limits"]))
+        self.assertEqual(matching_edge[2], self.correction)
 
         prior_runtime = json.loads(git_bytes(SKIN_FOLLOWUP_BASE, RUNTIME_PATH))
         prior_item = next(row for row in prior_runtime["items"] if row["id"] == "TW-13-021")
@@ -153,13 +157,14 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
         unresolved = powder.split("環境部化學知識地圖", 1)[0]
         self.assertIn("先離開粉塵或外洩區", powder)
         self.assertIn("不要揉眼、壓眼", powder)
-        self.assertIn("沒有說明後一項如何套用到眼睛", powder)
+        self.assertIn("沒有說明如何適用於眼睛", powder)
         self.assertIn("眼睛接觸", powder)
-        self.assertIn("依其「眼睛接觸」專屬指示處理", powder)
-        self.assertIn("粉狀或金屬化學物質不可用水清洗", powder)
-        self.assertIn("立即聯絡24小時毒藥物防治諮詢中心", unresolved)
+        self.assertIn("眼睛專屬的不同處置", powder)
+        self.assertIn("若產品已有明確的眼睛專屬處置，依其指示", body)
+        self.assertIn("消防署救護教科書對部分粉末／金屬化學品列出禁水警語", powder)
+        self.assertIn("旁人同步聯絡24小時毒藥物防治諮詢中心", unresolved)
         self.assertIn("安排就近急診", unresolved)
-        self.assertIn("不要等回電", unresolved)
+        self.assertIn("不要等電話或找標示", unresolved)
         self.assertNotIn("立刻以大量流動清水或生理食鹽水", unresolved)
         self.assertIn("氧化鈣（生石灰，白色粉末", powder)
         self.assertIn("30分鐘", powder)
@@ -169,7 +174,7 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
         self.assertIn("同步聯絡毒藥物防治諮詢中心", body)
         self.assertIn("安排急診評估", body)
         self.assertIn("02-2871-7121", body)
-        self.assertIn("02-2875-7525分機85500", body)
+        self.assertIn("02-2875-7525轉85500", body)
         self.assertIn("撥119", body)
         self.assertIn("眼球穿刺傷勿沖洗、揉搓或拔除異物", body)
         self.assertNotIn("粉末一律不能碰水", body)

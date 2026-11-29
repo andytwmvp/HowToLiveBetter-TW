@@ -56218,6 +56218,469 @@
       "added_to_item_source_ids": [
         "hpa_cancer_registry_latest_20261129"
       ]
+    },
+    {
+      "id": "TW-13-004",
+      "before_sha256": "bb819ed504dd9518106f8a1c5c6de6914f0508de8766d4af9e82f2f24c0d1cf6",
+      "after_sha256": "56ad1483722707fcd3d47c5cb4affd8900c4bf9fa9850978ec1d473189138986",
+      "prior_revision": "720d4217ec6805d83046f33abbe335802a5791c1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d397eecd01146df1aa0cf076112a76248fe9bd33c032e56e0b32860c9fdbbe43",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "reviewed_at": "2026-11-29",
+      "review_due_at": "2027-02-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣住家、通勤、工作或戶外活動中突發暈眩、失衡、複視或視覺改變；FAST只涵蓋部分表徵，應先停下活動、求援並交代最後正常時間。",
+      "frequency_assessment": "未找到台灣全國、以突發暈眩／失衡／複視者為分母的後循環中風比例。2024年嘉義單院回溯研究納入2012至2021年急性暈眩急診成人24,266人，其中589人（2.4%）該次急診住院診斷中風；單一教學醫院、急診選定患者，不代表全台或所有民眾個人風險，正文不引用作機率。",
+      "changes": "重讀症狀衛教與FAST範圍，將「後腦部位」改為「後循環中風（如腦幹或小腦受影響）」，說明FAST主要觀察臉、手與說話，補上消防署119症狀指南；不把單院暈眩研究當成全國或個人風險。",
+      "source_ids": [
+        "ch13_cerebellar_vghtpe",
+        "retro_stroke_802",
+        "ch13_nhia_stroke_alert_20231129",
+        "ch13_nfa_ems_guide_2018"
+      ],
+      "previous_source_ids": [
+        "ch13_cerebellar_vghtpe",
+        "retro_stroke_802",
+        "ch13_nhia_stroke_alert_20231129"
+      ],
+      "retired_sources": [],
+      "source_checks": [
+        {
+          "source_id": "ch13_cerebellar_vghtpe",
+          "url": "https://ihealth.vghtpe.gov.tw/media/513",
+          "claim": "腦中風症狀衛教列出頭暈、突然視覺改變／複視及失衡，是否為中風由醫師評估。",
+          "supporting_passage": "2025-04-24修訂頁面第105至112行列出頭暈、複視、視力模糊及失衡；民眾無法自行診斷。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "retro_stroke_802",
+          "url": "https://802.mnd.gov.tw/articles/stroke?locale=zh-TW",
+          "claim": "FAST著重臉、手臂、說話與時間；同頁另列眩暈、視覺障礙、步態不穩等症狀。",
+          "supporting_passage": "2026-02-26更新頁面第171至190行列FAST與其他中風警訊。本文將FAST未涵蓋其他項目不能排除中風標示為安全判讀。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "實際核對官方HTML；頁首2026-02-26與文內初刊2024-03-18分列，不採70至75%作全國發生率。"
+        },
+        {
+          "source_id": "ch13_nhia_stroke_alert_20231129",
+          "url": "https://www.nhi.gov.tw/ch/cp-2756-04bf4-2951-1.html",
+          "claim": "健保署列出突然暈眩、站不穩、複視或視野異常等警訊，並提醒勿等症狀消失。",
+          "supporting_passage": "頁面標示2023-11-29更新；列短暫單眼視力惡化、突然暈眩或站不穩等。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_nfa_ems_guide_2018",
+          "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+          "claim": "消防署指南列出突發劇烈且從未發生的頭暈或頭痛、無支撐無法站立及胸背腹劇痛等立即119警訊。",
+          "supporting_passage": "107年1月版官方指南第5頁成人緊急症狀列出相應警訊並建議立即撥119。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取消防署官方指南PDF第5頁成人緊急症狀，核對頭部、胸背及腹部警訊與119建議。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "單院急性暈眩急診病人中該次就醫診斷中風比例（非全國或個人風險）",
+          "value": "589／24,266（2.4%）",
+          "unit": "單院急診就醫患者比例",
+          "period": "2012至2021年；研究2024-05-30出版",
+          "scope": "嘉義基督教醫院單一教學醫院",
+          "population": "年滿20歲、急性暈眩／眩暈／頭昏／步態失衡急診者",
+          "numerator": 589,
+          "denominator": 24266,
+          "event_definition": "該次急診就醫期間住院診斷中風",
+          "data_type": "單院研究資料庫回溯研究",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/38770312/",
+          "accessed_at": "2026-11-29",
+          "limitations": "單院、急診選定患者；非全國人口或所有症狀者風險，不作個人機率。"
+        }
+      ],
+      "limits": [
+        "FAST未涵蓋所有中風表徵；此處依口訣及台灣醫療衛教列舉症狀作安全說明，不能以自我測試診斷或排除中風。",
+        "未找到台灣全國突發暈眩／失衡／複視者的症狀分母；嘉義單院研究不作全台或個人風險。"
+      ],
+      "previous_body": "<!-- TW-ID: TW-13-004 -->\n\n# 突然暈眩、走不穩或看東西重影，立即求助119\n\n## 哪些情況要當心\n\n原本能正常活動的人，突然嚴重暈眩、站不穩或走路偏向一邊、看東西變成兩個影像，或突然看不清楚，都可能是腦中風警訊。若同時出現嘴歪、單側手腳無力或麻木、說話含糊或聽不懂話，更要立刻求援。臉沒有歪、雙手抬得起來，也不能排除後腦部位的中風。\n\n## 現在先做什麼\n\n讓患者在安全處坐下或躺下，立刻撥119。告訴派遣員確切地址、樓層和入口、最後一次確認患者狀況正常的時間、現在的症狀，以及是否服用抗凝血藥物。有人同行時，請他到路口或大樓入口引導救護人員。\n\n不要讓患者自己走路測平衡、騎車、開車或獨自搭車就醫；也不要自行餵水、食物、阿斯匹靈或降血壓藥。若患者失去反應或呼吸不正常，依119派遣員指示急救；無反應且沒有正常呼吸時，依指示進行心肺復甦術並取用AED。\n\n## 台灣發生頻率資料的限制\n\n目前沒有找到可用來估算「突然暈眩或走不穩的人當中，有多少是後循環中風」的台灣全國統計，也不能用所有腦中風或腦血管疾病死亡數換算個人機率。這些症狀可能另有原因，但民眾無法自行排除中風；先求援，再由醫療團隊評估。\n\n## 費用與後續\n\n記下最後正常時間、症狀和常用藥物不需購買設備。急診檢查、治療、住院及復健安排依醫療判斷、健保資格及實際治療而異，不能用單一費用或治療時間窗保證結果。\n\n## 常見誤解\n\n內耳問題也會造成暈眩，但沒有嘴歪、頭痛或手腳無力不能排除中風。不要讓患者閉眼走路或做指鼻測試，也不要等症狀自行消失再決定是否就醫；即使短暫恢復，仍要儘速接受醫療評估。\n\n## 資料來源\n\n- [衛生福利部中央健康保險署：中風](https://www.nhi.gov.tw/ch/cp-2756-04bf4-2951-1.html)：列出短暫單眼視力變差、突然暈眩或站不穩等警訊，並提醒不要等症狀消失才就醫。\n- [臺北榮總健康e點通：腦中風之照護](https://ihealth.vghtpe.gov.tw/media/513)：列出失去平衡、複視及突然視覺改變等症狀，檢查由醫師評估。\n- [國軍高雄總醫院：腦中風](https://802.mnd.gov.tw/articles/stroke?locale=zh-TW)：說明FAST辨識、記錄發作時間及撥119。\n",
+      "review_path": "localization/reviews/TW-13-004.json"
+    },
+    {
+      "id": "TW-13-009",
+      "before_sha256": "923434ce47f16da7c7a8751f3ba352767f96baefee1941f90910359b962dbcb6",
+      "after_sha256": "608d68f04a5b89c991d639549307a93dc3e736109c84fd03b0e9e4a7d39899b8",
+      "prior_revision": "720d4217ec6805d83046f33abbe335802a5791c1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "02ca21509f1e97cf7a655ba43eeb510eeac117ec5c02b4014c0691d6b8e0169a",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "reviewed_at": "2026-11-29",
+      "review_due_at": "2027-02-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣日常駕駛、工作、運動中突然發生前所未有的劇烈頭痛；先停下危險活動、記下開始時間、撥119，不以FAST項目作等待條件。",
+      "frequency_assessment": "未找到台灣全國以雷擊性頭痛就醫者為分母的嚴重病因比例；醫院與學會衛教不是全國發生率資料，一般頭痛比例不適用。",
+      "changes": "確認臺大電子報仍可讀且支持一分鐘內達峰需立即就醫；增加頭痛學會首次劇烈頭痛急診建議、消防署119指南及苗栗消防局近期指引，保留無全國症狀分母的限制。",
+      "source_ids": [
+        "ch13_thunderclap_ntuh_2023_epaper",
+        "ch13_headache_society_sudden_2022",
+        "ch13_nfa_ems_guide_2018",
+        "ch13_miaoli_fire_intracranial_202607"
+      ],
+      "previous_source_ids": [
+        "ch13_thunderclap_ntuh_2023_epaper"
+      ],
+      "retired_sources": [],
+      "source_checks": [
+        {
+          "source_id": "ch13_thunderclap_ntuh_2023_epaper",
+          "url": "https://epaper.ntuh.gov.tw/health/202308/news_3.html",
+          "claim": "臺大醫院神經科醫師指出一分鐘內達峰的雷擊性頭痛需立即就醫檢查。",
+          "supporting_passage": "直接HTTPS讀取臺大醫院電子報（HTTP 200）；正文列一分鐘內如雷擊達峰者需立即就醫。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-04以直接HTTPS讀取臺大醫院電子報HTML（HTTP 200）並核對頭痛段落；內容支持立即就醫，不支持特定病因比例。"
+        },
+        {
+          "source_id": "ch13_headache_society_sudden_2022",
+          "url": "https://taiwanheadache.org.tw/outpatient-notice/%E6%88%91%E6%9C%89%E5%9A%B4%E9%87%8D%E7%9A%84%E9%A0%AD%E7%97%9B%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%AD%E9%A2%A8%E4%BA%86%EF%BC%9F/",
+          "claim": "頭痛學會2022衛教指出首次突發劇烈頭痛應儘速至急診排除蜘蛛膜下腔出血等病變。",
+          "supporting_passage": "頁面註明摘錄自2022民眾衛教手冊，列出FAST與突發劇烈頭痛應至急診。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取台灣頭痛學會民眾衛教頁，核對FAST項目與突發嚴重頭痛的急診建議。"
+        },
+        {
+          "source_id": "ch13_nfa_ems_guide_2018",
+          "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+          "claim": "消防署指南列出突發劇烈且從未發生的頭暈或頭痛、無支撐無法站立及胸背腹劇痛等立即119警訊。",
+          "supporting_passage": "107年1月版官方指南第5頁成人緊急症狀列出相應警訊並建議立即撥119。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取消防署官方指南PDF第5頁成人緊急症狀，核對頭部、胸背及腹部警訊與119建議。"
+        },
+        {
+          "source_id": "ch13_miaoli_fire_intracranial_202607",
+          "url": "https://www.mlfd.gov.tw/News_Content.aspx?n=8709&s=974947",
+          "claim": "苗栗消防局對突發劇烈頭痛或伴神經症狀建議立即119、勿自行開車。",
+          "supporting_passage": "2026-07-20公告列出警訊與119求援。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取苗栗縣政府消防局公告正文與日期，核對警訊及119求援建議。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "台灣全國相應症狀族群頻率",
+          "value": null,
+          "unit": null,
+          "period": "查核至2026-11-29",
+          "scope": "台灣全國；無相同事件定義的病例分子與分母",
+          "population": "雷擊性頭痛就醫者中嚴重病因比例",
+          "numerator": null,
+          "denominator": null,
+          "event_definition": "相應症狀或暴露事件及其特定結果",
+          "data_type": "未找到可代表全台且有適當分母的資料",
+          "accessed_at": "2026-11-29",
+          "limitations": "不以一般症狀、單院病例或案件數估算個人風險。"
+        }
+      ],
+      "limits": [
+        "雷擊性頭痛是症狀型態，不是確診病名；檢查由急診醫師依個案決定。",
+        "未找到台灣全國以雷擊性頭痛就醫者為分母的嚴重病因比例。"
+      ],
+      "previous_body": "<!-- TW-ID: TW-13-009 -->\n\n# 突然爆炸性、瞬間劇烈頭痛，先撥119排除腦血管急症\n\n## 適用情境與第一步\n\n突然出現像爆炸般的劇烈頭痛，並在60秒內達到高峰，尤其是以前沒有過的頭痛型態，可能是「雷擊性頭痛」。臺大醫院神經科醫師衛教指出，這類突發頭痛可能屬於需要立即檢查的次發性頭痛；實際原因由急診醫師評估。即使沒有嘴歪、手腳無力，或疼痛開始減輕，**也不要當成一般偏頭痛留在家觀察**。\n\n## 先做什麼\n\n突然發作爆炸性劇痛時，停止工作、運動或駕駛並撥打119，說明所在地址、最後一次正常的時間、頭痛開始時間，以及是否嘔吐、昏厥、抽搐、頸部僵硬、視力或說話異常。由陪同者協助患者留在安全位置並引導救護人員，不要讓患者自行騎車或開車。依派遣員指示留意意識及正常呼吸；到院後告知醫護人員近期頭部外傷、已知動脈瘤和正在使用的藥物。\n\n若疼痛迅速減輕或目前神經症狀不明顯，仍不能用一般頭痛多屬良性的概述自行排除危險；不要先試止痛藥效果再決定求救。\n\n目前沒有可代表臺灣、並以雷擊性頭痛就醫者為分母的統計，無法估算其中嚴重病因的比例；一般頭痛的概述比例不能用來推算個人風險。即使缺乏這項統計，出現這種突發警訊仍應立即求援。\n\n## 費用與就醫後續\n\n119求援、交代症狀時間與攜帶既有用藥清單不需要先添購設備。迅速接受急診專業評估，可以避免把嚴重腦血管疾病錯當普通頭痛而錯過處置時機；但不是每次雷擊性頭痛都是出血，也不能保證即時就醫一定沒有後遺症。是否要接受電腦斷層、進一步血管影像或其他檢查及相關健保負擔，須依病況、院所資源及專業判斷，不能以網路文章取代檢查安排。\n\n## 限制與常見誤解\n\n突然最劇烈頭痛不一定是蜘蛛膜下腔出血，其他血管性與非血管性疾病也可能出現相似表現。不是頭痛超過一小時才算緊急，也不能要求每個人必做指定的電腦斷層檢查；影像、必要的進一步檢查與用藥由急診醫師依個案判斷。不要自行服用阿斯匹靈或抗凝血藥企圖急救、按摩頸部、拖延至隔日門診。\n\n## 參考資料\n\n- [臺大醫院：頭痛暗藏的健康危機](https://epaper.ntuh.gov.tw/health/202308/news_3.html)：臺大醫院神經科醫師指出，一分鐘內達高峰的雷擊性頭痛應立即就醫檢查；頁面談到的常見頭痛類型不是雷擊性頭痛的發生率。\n",
+      "review_path": "localization/reviews/TW-13-009.json"
+    },
+    {
+      "id": "TW-13-021",
+      "before_sha256": "54a1519988d90d48bed534d9be32a607dfe48b4d212062c0382c5f4616a83210",
+      "after_sha256": "90530a6f4192dad05e819d08541216e20b70cef36bb5d0085fac5f43767ef8ee",
+      "prior_revision": "720d4217ec6805d83046f33abbe335802a5791c1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f8ab31f89b58878f37ed60738c6b14e594ac3555d737a470803d1e4b49ab9a87",
+      "prior_reviewed_at": "2026-11-05",
+      "prior_review_due_at": "2027-02-05",
+      "reviewed_at": "2026-11-30",
+      "review_due_at": "2027-02-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "重核居家清潔、實驗室、工地及工作場所的液體與乾粉暴露；眼睛依眼睛專屬指引立即沖洗，皮膚的粉末禁水例外不直接套用到眼睛；並區分皮膚化學灼傷及眼球穿刺傷。",
+      "frequency_assessment": "未找到全國一致的化學品入眼／皮膚暴露事件分子及暴露人口分母；化學灼傷數、單院病例或工安通報不能換算個人暴露或失明機率。",
+      "changes": "補明成分不明乾粉入眼時，除非已有可立即確認的眼睛專屬不同處置，應依健保署與醫療院所的眼睛指引立即沖洗；區分AHA／紅十字會對皮膚乾粉先刷除的建議，不直接套用到眼睛；保留消防署禁水警語適用範圍未明及特殊物質需專業分流的限制。 2026-11-30補正消防署來源支持範圍，原來源物件未修改並追加退役紀錄。",
+      "source_ids": [
+        "ch13_chemical_nfa_eye_scope_20261130",
+        "ch13_nhi_burn_firstaid",
+        "ch13_poisoncenter_eye_20261105",
+        "ch13_vgh_eye_penetrating_20261105",
+        "ch13_vgh_chemical_burn_20261105",
+        "ch13_moenv_calcium_oxide_eyes_20261105",
+        "ch13_poisoncenter_skin_20261105",
+        "ch13_vgh_chemical_skin_burn_20261105",
+        "ch13_aha_first_aid_chemical_eye_2024"
+      ],
+      "previous_source_ids": [
+        "ch13_chemical_nfa_20261104",
+        "ch13_nhi_burn_firstaid",
+        "ch13_poisoncenter_eye_20261105",
+        "ch13_vgh_eye_penetrating_20261105",
+        "ch13_vgh_chemical_burn_20261105",
+        "ch13_moenv_calcium_oxide_eyes_20261105",
+        "ch13_poisoncenter_skin_20261105",
+        "ch13_vgh_chemical_skin_burn_20261105"
+      ],
+      "retired_sources": [
+        {
+          "id": "ch13_chemical_nfa_20261104",
+          "disposition": "replaced",
+          "replacement_ids": [
+            "ch13_chemical_nfa_eye_scope_20261130"
+          ],
+          "reason": "舊來源 supports 將消防署教材的禁水例外限於列出的特定反應性物質，超出原頁明示；新來源改為精確記錄同段沖洗指示與禁水警語未分別界定皮膚／眼睛範圍，舊來源物件保留供歷史追溯。",
+          "prior_source_sha256": "fb47b35c7f5fefb2e1e2d0bb0f919cbd41e152259262f97bcdf2597ca3178c46",
+          "preserved_in_runtime": true
+        }
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_chemical_nfa_eye_scope_20261130",
+          "url": "https://ebook.nfa.gov.tw/1140527/files/basic-html/page243.html",
+          "claim": "消防署114年救護教科書同段先列皮膚／眼睛沖洗，再列粉末／金屬禁水警語；未分別界定警語適用部位。",
+          "supporting_passage": "第243頁第56至62行同段先指示皮膚／眼睛化學暴露沖洗至少15分鐘，隨後列出粉末／金屬化學品禁水警語；該段未說明警語如何分別適用於皮膚或眼睛。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接重讀消防署114年救護教科書HTML第243頁第56至62行；核對沖洗指示與後續禁水警語未分部位說明。"
+        },
+        {
+          "source_id": "ch13_nhi_burn_firstaid",
+          "url": "https://www.nhi.gov.tw/ch/cp-2787-f1672-2951-1.html",
+          "claim": "健保署指引說明化學品入眼由內向外沖洗、避免揉眼並迅速就醫。",
+          "supporting_passage": "頁面2023-07-14發布、2023-11-29更新；眼睛化學傷段列由內向外沖洗和迅速就醫。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30重新開啟健保署官方頁面，核對化學品入眼由內眼角往外眼角沖洗、避免揉眼及迅速就醫。"
+        },
+        {
+          "source_id": "ch13_poisoncenter_eye_20261105",
+          "url": "https://www.pcc-vghtpe.tw/active-detail1260.htm",
+          "claim": "臺北榮總毒物中心一般眼睛暴露建議內向外沖洗15分鐘並聯絡中心，提供24小時電話。",
+          "supporting_passage": "目前頁面2024-04-15更新，列清水或生理食鹽水沖洗15分鐘及電話02-2871-7121／02-2875-7525#85500；未列粉末分流。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-05直接讀取毒藥物防治諮詢中心民眾專區第0、22至40行，核對眼睛沖洗步驟及24小時電話。"
+        },
+        {
+          "source_id": "ch13_vgh_eye_penetrating_20261105",
+          "url": "https://wwwfs.vghks.gov.tw/Download.ashx?icon=.pdf&n=TzAwNCAwNTDnnLznnZvmgKXnl4fnmoTnhaforbfpoIjnn6UucGRm&u=LzAwMS9WZ2hrc1VwbG9hZEZpbGVzLzI5NS9yZWxmaWxlLzEyODE3LzUzNDcvY2ZkN2YyNjY3NTU0LnBkZg%3D%3D",
+          "claim": "高雄榮總臺南分院分開列出化學潑眼及眼球穿刺傷；後者勿沖洗、揉壓或拔異物。",
+          "supporting_passage": "官方PDF眼科急症照護段分別列化學潑眼和穿刺傷處置。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-05直接開啟高雄榮總臺南分院官方PDF；第15至17行為化學物暴露，第19至23行為眼球穿刺傷；頁尾製作編號0004，無日期。"
+        },
+        {
+          "source_id": "ch13_vgh_chemical_burn_20261105",
+          "url": "https://ihealth.vghtpe.gov.tw/media/727",
+          "claim": "臺北榮總將特殊殘留物去除例外置於皮膚段，另列眼睛沖洗步驟。",
+          "supporting_passage": "官方頁面第63至68行分別列出皮膚化學燒傷與眼睛沖洗；生石灰等例外列在皮膚處置段，眼睛另依眼睛步驟沖洗並立即就醫。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30重新開啟臺北榮總護理部官方HTML，核對頁面第63至68行及頁面列印日期2026-11-30。"
+        },
+        {
+          "source_id": "ch13_moenv_calcium_oxide_eyes_20261105",
+          "url": "https://topic.moenv.gov.tw/chemiknowledgemap/sp-chemical-7-20-5.html",
+          "claim": "環境部對已知氧化鈣、氫氧化鈣提供眼睛專屬沖洗；不能推論到所有未知粉末。",
+          "supporting_passage": "CaO眼睛接觸立即以緩和流動溫水沖洗30分鐘、避免汙染另一眼並就醫；Ca(OH)2亦列至少15分鐘沖洗。頁面未列原始更新日期。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-05直接讀取環境部化學知識地圖氧化鈣條目第719至755行與氫氧化鈣條目第770至806行；頁面未列原始發布或更新日期。"
+        },
+        {
+          "source_id": "ch13_poisoncenter_skin_20261105",
+          "url": "https://www.pcc-vghtpe.tw/active-detail1260.htm",
+          "claim": "毒物中心一般皮膚暴露指引建議脫衣物飾品、清水沖洗15分鐘並聯絡中心。",
+          "supporting_passage": "中心皮膚暴露一般步驟；未套用至所有特殊粉末。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-05直接讀取毒藥物防治諮詢中心民眾專區第0、33至40行，核對皮膚去汙、沖洗15分鐘及聯絡步驟。"
+        },
+        {
+          "source_id": "ch13_vgh_chemical_skin_burn_20261105",
+          "url": "https://ihealth.vghtpe.gov.tw/media/727",
+          "claim": "臺北榮總護理部列皮膚化學灼傷沖水至少30分鐘、覆蓋、就醫及特定物質先去除殘留物。",
+          "supporting_passage": "官方頁面第64至66行分開列皮膚和眼睛；生石灰等例外只在皮膚段。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30重新開啟臺北榮總護理部官方HTML，核對頁面第63至68行及頁面列印日期2026-11-30。"
+        },
+        {
+          "source_id": "ch13_aha_first_aid_chemical_eye_2024",
+          "url": "https://cpr.heart.org/en/resuscitation%20science/2024%20first%20aid%20guidelines",
+          "claim": "AHA／美國紅十字會2024指引建議化學品入眼立即沖洗；沒有地方指引另作規定時，以大量自來水沖洗15分鐘。乾粉先刷除再沖水的建議列在皮膚章節，不能直接套用於眼睛。",
+          "supporting_passage": "2024指引第8.3節第834至847行建議眼睛化學暴露立即沖洗，無地方指引另有建議時大量自來水15分鐘並避免交叉汙染；乾粉先刷除的建議列於第8.2節皮膚化學暴露（第822、830行）。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接重讀AHA／美國紅十字會2024急救指引第8.2與8.3節，區分皮膚乾粉處置和眼睛沖洗建議。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "台灣全國相應症狀族群頻率",
+          "value": null,
+          "unit": null,
+          "period": "查核至2026-11-29",
+          "scope": "台灣全國；無相同事件定義的病例分子與分母",
+          "population": "化學品入眼／皮膚暴露人口",
+          "numerator": null,
+          "denominator": null,
+          "event_definition": "相應症狀或暴露事件及其特定結果",
+          "data_type": "未找到可代表全台且有適當分母的資料",
+          "accessed_at": "2026-11-29",
+          "limitations": "不以一般症狀、單院病例或案件數估算個人風險。"
+        }
+      ],
+      "limits": [
+        "目前沒有全國化學品入眼／皮膚暴露事件數與暴露人口分母，無法估計個人風險。消防署教材的粉末／金屬禁水警語未說明如何適用於眼睛；健保署及醫療院所的眼睛專屬指引支持立即沖洗。已知物質如有眼睛專屬處置，依標示並同步求援。",
+        "尚待具名且具資格的獨立毒物、眼科或急救專業人員審閱；AI來源核對不等同專業審查。"
+      ],
+      "previous_body": "<!-- TW-ID: TW-13-021 -->\n\n# 化學品入眼或沾皮膚：分清沖洗、粉末分流與求援\n\n## 適用情境與第一步\n\n在台灣居家清潔、實驗室、工地或工作場所，化學液體濺入眼睛時，先離開仍有噴濺或外洩的區域，到安全處立即處理。若產品標示或安全資料表沒有明確列出不同的眼睛接觸處置，立刻以大量流動清水或生理食鹽水持續沖洗至少15分鐘，不要為了查成分或等電話接通而延誤；旁人同步聯絡毒藥物防治諮詢中心並安排急診評估，記下產品名稱、標示及暴露時間。沖洗時不要揉眼、壓眼或用手、紙巾、棉棒挖擦。\n\n## 臺灣實作與下一步\n\n沖洗時讓受傷眼朝下，水由內眼角往外眼角流，避免沖到另一眼；隱形眼鏡若能輕易取下再取，不要硬摳。不要用酸鹼中和或自行滴藥；沖洗後仍要立即就醫，不因疼痛減輕就停止處理。\n\n成分不明的乾粉或粉狀／金屬化學品入眼時，先離開粉塵或外洩區，不要揉眼、壓眼、用手或工具挖取，也不要自行加水測試或中和。台灣官方資料對粉末入眼的沖洗分流沒有一致且清楚的說明：消防署114年救護教科書先列皮膚／眼睛暴露沖洗，接著提醒粉狀或金屬化學物質不可用水清洗，卻沒有說明後一項如何套用到眼睛。對於成分不明的粉末，目前無法由這些資料確認是否適合直接沖洗；請旁人立即聯絡24小時毒藥物防治諮詢中心02-2871-7121或02-2875-7525分機85500，並安排就近急診，不要等回電或折返現場找標示才就醫。若視力變差、劇烈疼痛、呼吸困難、意識改變或傷者無法安全就醫，立即撥119；毒物中心未能即時接通時，直接前往急診。若安全處已有產品標示或安全資料表，提供給毒物中心、救護及醫療人員；已知物質依其「眼睛接觸」專屬指示處理。\n\n環境部化學知識地圖對氧化鈣（生石灰，白色粉末且會與水反應）明列眼睛接觸時立即沖洗30分鐘並就醫，對氫氧化鈣也列出眼睛沖洗指示。這些特定物質的指示不能直接套用到所有成分不明粉末或金屬化學品；未知粉末的處置界線仍待毒物及眼科專業確認。\n\n皮膚接觸要依皮膚的專屬處置，不可直接套用眼睛指引或反過來套用。成分不明乾粉或粉狀／金屬化學物質沾到皮膚時，先離開暴露區，不要揉擦、揚起或自行加水測試；旁人協助脫去受汙染衣物及飾品，並立即聯絡毒物中心確認，不要等回覆才就醫。消防署114年救護教科書提醒粉狀或金屬化學物質不可用水，但未界定所有粉末的處置範圍；已知物質依該物質的皮膚專屬指引處理。臺北榮總護理部以生石灰、濃硫酸及苯酚為例，建議先去除殘留物再沖洗；這些特定皮膚處置不能套用到其他乾粉或眼睛。若呼吸困難、意識改變或抽搐，立即撥119。\n\n一般液體化學品沾到皮膚時，先離開暴露區，迅速脫去受汙染衣物及飾品，立即以大量流動清水沖洗至少15分鐘；旁人同步聯絡毒物中心。皮膚化學灼傷依臺北榮總護理部指引，以大量清水沖洗至少30分鐘、覆蓋患部並立即就醫；生石灰、濃硫酸或苯酚等特定物質，須先脫去衣物並去除殘留物再沖洗。不要使用酸鹼中和液。\n\n若尖銳物刺入眼球、異物嵌在眼上或懷疑眼球穿破，這不是一般化學濺眼：不要揉、沖、壓或拔除異物，以不接觸眼球的方式遮護，立即撥119或前往急診。\n\n## 成本與可期待的效益\n\n大量清水可立即開始一般液體化學品入眼的沖洗，不必先購買眼藥水或等待專用洗眼液；粉末入眼時應立即求助並依已知物質的眼睛專屬指示處理。工作場所仍應備有可立即使用的洗眼設備、化學品標示和安全資料表。毒物中心提供24小時諮詢；沖洗不能取代急診評估，檢查及治療費用依傷勢與健保給付而異。\n\n## 台灣事件頻率與限制\n\n目前沒有可代表全台化學濺眼事件數及暴露人口分母的統一統計，不能以化學灼傷總數、單一醫院病例或工安通報件數推估失明率或個人發生機率。不同物質的處置可能不同；消防署教材的粉末／金屬禁水警語與一般眼睛沖洗指引如何併用尚未釐清，未知粉末的沖洗分流需由毒物及眼科專業確認。\n\n## 參考資料\n\n- [臺北榮總毒藥物防治諮詢中心：中毒處置](https://www.pcc-vghtpe.tw/active-detail1260.htm)：眼睛暴露以流動清水或生理食鹽水由內往外沖洗15分鐘；皮膚暴露移除衣物、飾品後以大量清水沖洗15分鐘，並聯絡中心；提供24小時諮詢電話。\n- [環境部化學知識地圖：氧化鈣與氫氧化鈣](https://topic.moenv.gov.tw/chemiknowledgemap/sp-chemical-7-20-5.html)：氧化鈣條目說明其為會與水反應的白色粉末，眼睛接觸立即以緩和流動溫水沖洗30分鐘並就醫；氫氧化鈣條目也列出眼睛沖洗步驟。這些是特定物質指引，不能推論所有不明粉末的處置。\n- [消防署114年救護教科書：毒物暴露](https://ebook.nfa.gov.tw/1140527/files/basic-html/page243.html)：先指示皮膚／眼睛暴露沖洗至少15分鐘，接著提醒粉狀或金屬化學物質不可用水清洗並列出禁水性物質；頁面沒有說明後一項如何分別套用於眼睛與皮膚。\n- [臺北榮總護理部：化學性燒傷之緊急照護](https://ihealth.vghtpe.gov.tw/media/727)：皮膚化學燒傷大量清水沖洗至少30分鐘、覆蓋患部並立即就醫；生石灰、濃硫酸及苯酚等特定皮膚處置須先去除殘留物。眼睛受化學物質波及時則另依眼睛步驟沖洗並立即就醫。\n- [健保署：燒傷、燙傷和化學灼傷](https://www.nhi.gov.tw/ch/cp-2787-f1672-2951-1.html)：化學物入眼由內眼角往外眼角沖洗，並應迅速就醫。\n- [高雄榮總臺南分院：眼睛急症照護須知](https://wwwfs.vghks.gov.tw/Download.ashx?icon=.pdf&n=TzAwNCAwNTDnnLznnZvmgKXnl4fnmoTnhaforbfpoIjnn6UucGRm&u=LzAwMS9WZ2hrc1VwbG9hZEZpbGVzLzI5NS9yZWxmaWxlLzEyODE3LzUzNDcvY2ZkN2YyNjY3NTU0LnBkZg%3D%3D)：化學物潑眼先沖洗並立即就醫；眼球穿刺傷勿沖洗、揉搓或拔除異物，也不要壓迫眼球。\n",
+      "review_path": "localization/reviews/TW-13-021.json"
+    },
+    {
+      "id": "TW-13-008",
+      "before_sha256": "d2212e4dcb09ba7bca7d027450bb91bfe6335fc77b193195b29ae98f444cc681",
+      "after_sha256": "a360e252304cf12e3b2e3ab5e05d5410cd245ae5f2d36106384af3556cfb38b9",
+      "prior_revision": "720d4217ec6805d83046f33abbe335802a5791c1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "afbfa86cf6ffea6a3fd6edd65148d6f0449f787ee4af8a103295916340faf15d",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "reviewed_at": "2026-11-29",
+      "review_due_at": "2027-02-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣住家、職場、通勤或戶外突發胸背腹劇痛都可能需要立即救護；不以撕裂感、部位移動或年齡性別作等待條件。",
+      "frequency_assessment": "台灣健保研究期間2005至2018年，報告成年人口年平均已診斷率男12.69、女5.34／每10萬；分母為當年健保對象中前兩年無剝離診斷者。未就醫在家死亡可能未納入，非胸痛者條件風險。",
+      "changes": "重核台灣全國健保研究期間、成年對象、分母定義與性別分列已診斷率；新增消防署胸背腹劇痛119指南，區分人口率和胸痛者個人機率。",
+      "source_ids": [
+        "ch13_aorta_vghtpe",
+        "ch13_aortic_dissection_femh_202512",
+        "ch13_aortic_dissection_taiwan_nhi_2023",
+        "ch13_nfa_ems_guide_2018"
+      ],
+      "previous_source_ids": [
+        "ch13_aorta_vghtpe",
+        "ch13_aortic_dissection_femh_202512",
+        "ch13_aortic_dissection_taiwan_nhi_2023"
+      ],
+      "retired_sources": [],
+      "source_checks": [
+        {
+          "source_id": "ch13_aorta_vghtpe",
+          "url": "https://ihealth.vghtpe.gov.tw/media/684",
+          "claim": "主動脈剝離A型與B型治療可能不同，醫療團隊依個案判斷。",
+          "supporting_passage": "臺北榮總2025-06-13修訂衛教說明A型與B型處置差異；不支持民眾自行選擇。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_aortic_dissection_femh_202512",
+          "url": "https://www.femh.org.tw/magazine/mpdf/202512.pdf",
+          "claim": "亞東2025年12月衛教列突發劇烈胸痛或背痛警訊，建議撥119、勿自行開車或拖延。",
+          "supporting_passage": "2025年12月刊第14頁列突發劇烈胸背痛及立即119。未採用無可核實方法與分母的死亡率數值。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_aortic_dissection_taiwan_nhi_2023",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10111447/",
+          "claim": "原始台灣健保研究以2005至2018年成人資料報告性別分列年平均已診斷率與研究限制。",
+          "supporting_passage": "全國健保理賠資料連結死亡登記；成人新診斷男性16,368、女性7,052；率值12.69及5.34／每10萬人年。未就醫在家死亡可能漏計。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_nfa_ems_guide_2018",
+          "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+          "claim": "消防署指南列出突發劇烈且從未發生的頭暈或頭痛、無支撐無法站立及胸背腹劇痛等立即119警訊。",
+          "supporting_passage": "107年1月版官方指南第5頁成人緊急症狀列出相應警訊並建議立即撥119。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取消防署官方指南PDF第5頁成人緊急症狀，核對頭部、胸背及腹部警訊與119建議。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "台灣成人主動脈剝離已診斷率",
+          "value": "男性12.69、女性5.34",
+          "unit": "例／每10萬人年",
+          "period": "2005至2018年",
+          "scope": "台灣全國健保資料連結死亡登記",
+          "population": "18歲以上成人；新診斷男性16,368人、女性7,052人",
+          "numerator": "研究期新診斷16,368名男性、7,052名女性；按年估算",
+          "denominator": "年度健保對象中前兩年無主動脈剝離診斷者，本文未列全部年度人數分母",
+          "event_definition": "住院剝離診斷，另納入部分急診診斷、CT申報且三日內死亡者",
+          "data_type": "全國健保理賠資料連結死亡登記的人口研究",
+          "source_id": "ch13_aortic_dissection_taiwan_nhi_2023",
+          "accessed_at": "2026-11-29",
+          "limitations": "已診斷率，不是胸痛患者機率；未接觸醫療在家死亡可能漏計。"
+        }
+      ],
+      "limits": [
+        "2005至2018年健保研究是成年人口已診斷率，不是胸痛患者個人機率；未接觸醫療便在家死亡者可能漏計。",
+        "胸背腹痛成因多元，需119及醫療團隊檢查，民眾無法在家確診。"
+      ],
+      "previous_body": "<!-- TW-ID: TW-13-008 -->\n\n# 突發胸、背或腹部劇痛，先撥119並排除主動脈剝離\n\n## 哪些情況要當心\n\n突然發生前所未有的劇烈胸痛、背痛或腹痛，可能是主動脈剝離，也可能是其他需要立刻處理的急症。疼痛不一定會沿著身體移動，也不一定每個人都形容為撕裂感；若合併喘、冒冷汗、昏厥、意識改變或手腳無力，更要立即求援。\n\n## 現在先做什麼\n\n立刻停止活動，在安全處休息並撥119。告訴派遣員地址、樓層或入口、疼痛何時開始、痛的位置和伴隨症狀，以及已知的主動脈疾病、高血壓和正在使用的藥物。有人同行時，請他引導救護人員並準備藥袋。\n\n不要為了確認病因反覆量兩側血壓、等疼痛轉移、按摩胸背、跑動或自行加藥；也不要自己開車、騎車或步行就醫。若患者無反應且沒有正常呼吸，依119派遣員指示進行心肺復甦術並取用AED。到院後由醫療團隊依檢查結果決定診斷和處置。\n\n## 台灣的已診斷發生率與限制\n\n一項以台灣健保資料連結死亡登記的全國性研究，分析2005至2018年成年人的新診斷主動脈剝離，報告每年平均新診斷率為男性每10萬人12.69例、女性每10萬人5.34例。研究分母是前兩年沒有主動脈剝離診斷的健保對象，不是胸痛患者，也不能用來估算眼前症狀是剝離的個人機率。研究者指出，未接觸醫療便在家死亡的病例沒有納入，實際發生情況可能被低估。\n\n## 費用與後續\n\n此時先求救，不需先量血壓、買設備或比較自費檢查。急診、影像、住院及手術安排由醫療團隊依剝離位置、病況和健保資格評估；不同型別處置可能不同，不能保證治療結果。\n\n## 常見誤解\n\n沒有典型撕裂感或疼痛沒有延伸，不能排除主動脈剝離；胸痛也可能是心肌梗塞、肺栓塞等其他急症。不要自行服用阿斯匹靈、抗凝血藥或加倍降血壓藥，也不要用網路症狀表決定送哪一科。無論統計數字多低，突發劇痛或昏厥都應先依119求援。\n\n## 資料來源\n\n- [亞東紀念醫院：守護您的大血管，認識主動脈剝離（2025年12月）](https://www.femh.org.tw/magazine/mpdf/202512.pdf)：第14頁介紹突發劇烈胸背痛、其他警訊及立即撥119。\n- [台灣健保資料研究：Sex Differences in Temporal Trends and Risk Factors of Aortic Dissection in Taiwan](https://pmc.ncbi.nlm.nih.gov/articles/PMC10111447/)：使用2005至2018年健保理賠資料分析成年人口的新診斷率。\n- [臺北榮總健康e點通：主動脈相關疾病手術病人之照護](https://ihealth.vghtpe.gov.tw/media/684)：說明主動脈剝離型別與後續醫療處置須由專業團隊判斷。\n",
+      "review_path": "localization/reviews/TW-13-008.json"
+    },
+    {
+      "id": "TW-13-011",
+      "before_sha256": "66e5e2509f8c312c162079d13411f9b5cdd7f88307cc5f184d89f0d0174512e0",
+      "after_sha256": "7da8ce21942b9f35d579b89f85383b50b82d06398fe7c0e824a1db6be7bbcf12",
+      "prior_revision": "720d4217ec6805d83046f33abbe335802a5791c1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ec3b588ca7e32d73ead0fa836523e86692234c3ef6b327a550b847f4879bf06a",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "reviewed_at": "2026-11-29",
+      "review_due_at": "2027-02-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣民眾出現單側新發腿腫痛，尤其近期手術、住院、臥床或長途移動後；分流胸痛、呼吸困難或昏厥，避免將腿腫直接等同血栓。",
+      "frequency_assessment": "台灣全國研究仍是2001至2002年成人VTE（DVT與PE合併）粗發生率15.9／10萬人年、辨識5,347人；摘要未列總人年。沒有近期以單側腿腫就醫者為分母的全國統計。",
+      "changes": "重核臺北榮總DVT衛教及台灣2001至2002年VTE原始研究；將無來源支持的「最好當天」改為「儘快安排醫療評估」，保留肺栓塞症狀立即119的分流。",
+      "source_ids": [
+        "dvt_care_vghtpe",
+        "ch13_vte_taiwan_nhi_2010"
+      ],
+      "previous_source_ids": [
+        "dvt_care_vghtpe",
+        "ch13_vte_taiwan_nhi_2010"
+      ],
+      "retired_sources": [],
+      "source_checks": [
+        {
+          "source_id": "dvt_care_vghtpe",
+          "url": "https://ihealth.vghtpe.gov.tw/media/1151",
+          "claim": "臺北榮總列患肢水腫、壓痛或疼痛，嚴重時可能引發急性肺栓塞。",
+          "supporting_passage": "目前頁面列印2026-11-17，症狀與肺栓塞內容第55至64行；本篇不採腳趾背屈自我測試或治療建議。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_vte_taiwan_nhi_2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20345707/",
+          "claim": "台灣健保研究摘要記錄2001至2002年成人VTE患者5,347人及粗發生率15.9／100,000人年。",
+          "supporting_passage": "PubMed摘要載成人VTE合併DVT與PE；未列總人年，年代久，不是目前單側腿腫痛患者的個人機率。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-04閱讀PubMed原始摘要的研究方法與結果；數值限於研究所定義的成人VTE，不延伸為單側腿腫者個人風險。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "成人VTE合併DVT與PE粗發生率",
+          "value": "5,347人；15.9",
+          "unit": "個案；例／每10萬人年",
+          "period": "2001至2002年，研究2010年出版",
+          "scope": "台灣全民健保人口資料",
+          "population": "研究定義的成人VTE患者",
+          "numerator": 5347,
+          "denominator": "人年；PubMed摘要未列可核算總人年",
+          "event_definition": "成人靜脈血栓栓塞，合併DVT與PE",
+          "data_type": "全民健保申報資料世代研究摘要",
+          "source_id": "ch13_vte_taiwan_nhi_2010",
+          "accessed_at": "2026-11-29",
+          "limitations": "年代久且摘要未列總人年；不是目前單側腿腫痛者機率。"
+        }
+      ],
+      "limits": [
+        "2001至2002年VTE研究年代久、合併DVT與PE，摘要未提供總人年；不是目前單側腿腫痛的罹病機率。",
+        "單側腿腫痛可能多因；本篇不設定無來源支持的固定就醫時限。"
+      ],
+      "previous_body": "<!-- TW-ID: TW-13-011 -->\n\n# 單側腿突然腫痛要就醫，胸痛喘或昏厥立即119\n\n## 適用情境與第一步\n\n單側小腿或整條腿突然腫脹、壓痛或疼痛，可能是深部靜脈血栓（DVT），也可能有其他原因。臺北榮總衛教指出，深部靜脈血栓可能造成患肢腫痛，並可能引發危及生命的肺栓塞（PE）。近期手術、住院或臥床、長途移動、癌症、荷爾蒙用藥或產後等情況，應告知醫療人員；沒有這些情況也不能自行排除血栓。**若突然胸痛、呼吸困難或昏厥，立即撥打119。**\n\n## 先做什麼\n\n若合併胸痛、呼吸困難或昏厥，先停止活動，在安全位置撥打119，說明地址、症狀開始時間、單側腿腫痛及近期病史；不要自行開車就醫。若只有新發單側腿腫痛，也應儘快就醫，最好當天接受評估，不要拖數日或只做民俗調理。醫師會依症狀判斷是否安排下肢靜脈超音波或其他檢查。就醫時告知近期手術、住院、癌症、懷孕或產後狀況及用藥；正在使用抗凝血藥者不要自行停藥、加量或補服。若等待就醫期間出現喘、胸痛或昏厥，立即改打119。\n\n在家無法靠按壓或扳動腳踝確認或排除血栓；腿腫也可能由感染、受傷或其他疾病引起。臥床、抗凝血藥和壓力襪是否適用，須由醫療人員依病因評估，不要自行開始或更改治療。\n\n一項使用臺灣全民健保資料的研究分析2001至2002年成人靜脈血栓栓塞（VTE，包含深部靜脈血栓與肺栓塞），辨識出5,347名患者，粗發生率為每10萬人年15.9例。這是二十多年前的全體VTE合併資料，不是單側腿腫者的罹病機率；目前沒有找到近期、以單側腿腫就醫者為分母且可代表全臺的統計。\n\n## 費用與就醫後續\n\n症狀時間、單腿腫脹照片與手術用藥紀錄可協助交接，但不能以外觀照片取代檢查。及時就醫可辨識血栓、感染、創傷或其他病因並降低漏掉肺栓塞的風險，卻非保證每例都是DVT，也不能預先指定所有人同種藥物與療程。超音波、門診、急診、抗凝血治療、健保與自費負擔依個案不同；發生喘痛時不要先上網比價。\n\n## 限制與常見誤解\n\n**不要自行服用抗凝血藥或阿斯匹靈，也不要自行停用原本的處方藥。**單側腿腫痛不能單靠外觀確診；是否需要抗凝血治療、臥床或穿壓力襪，都須由醫療人員依檢查與病因決定。\n\n## 參考資料\n\n- [臺北榮總：深部靜脈血栓病人之照護](https://ihealth.vghtpe.gov.tw/media/1151)：深部靜脈血栓可能造成單側腿腫、疼痛及危及生命的肺栓塞。\n- [臺灣原始研究：臺灣族群靜脈血栓栓塞發生率與復發率](https://pubmed.ncbi.nlm.nih.gov/20345707/)：使用2001至2002年健保申報資料；15.9例／每10萬人年是較早期成人VTE合併發生率，不是單側腿腫者的個人機率。\n",
+      "review_path": "localization/reviews/TW-13-011.json"
     }
   ],
   "reader_copy_cleanups": [

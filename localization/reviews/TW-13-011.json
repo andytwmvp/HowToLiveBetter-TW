@@ -2,36 +2,35 @@
   "id": "TW-13-011",
   "reviewer": "ChatGPT（AI輔助來源查核；未取得獨立醫療、急救或法律專業簽核）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-04",
-  "review_due_at": "2027-02-04",
+  "reviewed_at": "2026-11-29",
+  "review_due_at": "2027-02-28",
   "target_path": "locales/zh-TW/book/ch13/TW-13-011.md",
-  "target_sha256": "66e5e2509f8c312c162079d13411f9b5cdd7f88307cc5f184d89f0d0174512e0",
+  "target_sha256": "7da8ce21942b9f35d579b89f85383b50b82d06398fe7c0e824a1db6be7bbcf12",
   "source_checks": [
     {
       "source_id": "dvt_care_vghtpe",
       "url": "https://ihealth.vghtpe.gov.tw/media/1151",
-      "claim": "深部靜脈血栓可能造成單側肢體腫脹、壓痛或疼痛，並可能引發危及生命的肺栓塞。",
-      "supporting_passage": "臺北榮總指定頁面列出患側肢體水腫、壓痛、疼痛及嚴重時可能引發急性肺栓塞；本篇不採頁面腳趾背屈自我測試、臥床天數或用藥療程作一般人指引。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04重讀臺北榮總健康e點通指定HTML與頁面列印日期；僅使用症狀與肺栓塞風險段落。"
+      "claim": "臺北榮總列患肢水腫、壓痛或疼痛，嚴重時可能引發急性肺栓塞。",
+      "supporting_passage": "目前頁面列印2026-11-17，症狀與肺栓塞內容第55至64行；本篇不採腳趾背屈自我測試或治療建議。",
+      "accessed_at": "2026-11-29",
+      "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
     },
     {
       "source_id": "ch13_vte_taiwan_nhi_2010",
       "url": "https://pubmed.ncbi.nlm.nih.gov/20345707/",
-      "claim": "台灣全民健保資料研究報告2001至2002年成人靜脈血栓栓塞粗發生率每10萬人年15.9例。",
-      "supporting_passage": "PubMed原始摘要記載台灣全民健保申報資料辨識2001及2002年診斷的5,347名成人VTE患者，粗發生率15.9/100,000 person-years；VTE包含DVT與PE，摘要未列該率的總人年分母。",
-      "accessed_at": "2026-11-04",
+      "claim": "台灣健保研究摘要記錄2001至2002年成人VTE患者5,347人及粗發生率15.9／100,000人年。",
+      "supporting_passage": "PubMed摘要載成人VTE合併DVT與PE；未列總人年，年代久，不是目前單側腿腫痛患者的個人機率。",
+      "accessed_at": "2026-11-29",
       "retrieval_method": "2026-11-04閱讀PubMed原始摘要的研究方法與結果；數值限於研究所定義的成人VTE，不延伸為單側腿腫者個人風險。"
     }
   ],
-  "localization_changes": "退役目前回傳403的衛福部臺北醫院舊頁，保留可讀臺北榮總症狀衛教並新增台灣全民健保成人VTE原始研究；分開說明2001至2002年VTE合併率與單側腿腫者風險，移除Homan測試及內部編輯文字。",
-  "review_method": "依台灣實際情境逐項重讀正文與來源；交叉核對官方法規、主管機關、公立醫療或原始研究。統計只按來源實際提供的母數與事件定義記錄；未取得獨立專業審查時保留待審。",
+  "localization_changes": "重核臺北榮總DVT衛教及台灣2001至2002年VTE原始研究；將無來源支持的「最好當天」改為「儘快安排醫療評估」，保留肺栓塞症狀立即119的分流。",
+  "review_method": "逐條重讀原作固定ID、現行正文、過往review、來源與歷史；直接核對台灣主管機關、醫療院所、專業學會及原始研究。檢查主張支持範圍、台灣急救情境、事件定義、分母、時效與來源限制；未取得獨立專業審閱時維持待審。",
   "limits": [
-    "單側腿腫痛也可能有其他病因；不能靠外觀或扳動腳踝自行確認或排除血栓。是否需要抗凝血治療、臥床或穿壓力襪，應由醫療人員依檢查與病因判斷。",
-    "2001至2002年VTE合併發生率不是目前單側腿腫者的罹病機率；PubMed摘要未列該率的總人年分母，也沒有單側腿腫症狀就醫分母。",
-    "本次為AI輔助來源及情境再核對，尚未取得獨立血管、急診或醫療專業審閱。"
+    "2001至2002年VTE研究年代久、合併DVT與PE，摘要未提供總人年；不是目前單側腿腫痛的罹病機率。",
+    "單側腿腫痛可能多因；本篇不設定無來源支持的固定就醫時限。"
   ],
-  "source_reviewed_sha256": "66e5e2509f8c312c162079d13411f9b5cdd7f88307cc5f184d89f0d0174512e0",
+  "source_reviewed_sha256": "7da8ce21942b9f35d579b89f85383b50b82d06398fe7c0e824a1db6be7bbcf12",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v2",
     "before_sha256": "d803b2d7678141cfdded16b5043ee699ffd7c1ed66a185f7ace50bf4fc2489fb",
