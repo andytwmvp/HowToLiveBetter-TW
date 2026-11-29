@@ -174,8 +174,9 @@ class CancerScreeningRecheckTests(unittest.TestCase):
         self.assertEqual(after["runtime_sources"], before["runtime_sources"] + len(NEW_SOURCE_IDS))
         self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + len(IDS))
         self.assertEqual(after["core_reviewed_entries"], before["core_reviewed_entries"])
-        self.assertEqual(self.coverage["json_files_checked"], after["json_files_checked"])
-        self.assertEqual(self.coverage["registry_sources"], after["source_registry"])
+        # Later evidence batches add JSON files; this stage snapshot must not freeze the live total.
+        self.assertGreaterEqual(self.coverage["json_files_checked"], after["json_files_checked"])
+        self.assertGreaterEqual(self.coverage["registry_sources"], after["source_registry"])
         self.assertEqual(self.coverage["core_reviewed_entries"], 351)
         self.assertEqual(self.coverage["publication_total_entries"], 765)
         self.assertFalse(self.coverage["publication_ready"])
