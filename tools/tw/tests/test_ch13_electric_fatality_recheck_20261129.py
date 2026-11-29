@@ -218,8 +218,16 @@ class Chapter13ElectricFatalityRecheckTests(unittest.TestCase):
         self.assertEqual(after["runtime_sources"], before["runtime_sources"] + len(NEW_SOURCE_IDS))
         self.assertEqual(after["core_completed"], before["core_completed"])
         self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + 1)
-        self.assertEqual(self.coverage["json_files_checked"], after["json_files_checked"])
-        self.assertEqual(self.coverage["registry_sources"], after["source_registry"])
+        # This batch snapshot records the count immediately after its own two
+        # JSON files were added. Later append-only batches may increase the
+        # live count, so require that it has not regressed below this snapshot;
+        # the live audit below verifies the exact current count.
+        self.assertGreaterEqual(
+            self.coverage["json_files_checked"], after["json_files_checked"]
+        )
+        self.assertGreaterEqual(
+            self.coverage["registry_sources"], after["source_registry"]
+        )
         self.assertEqual(self.coverage["publication_ready"], False)
         live_audit = audit_drafts()
         self.assertEqual(live_audit["json_files_checked"], self.coverage["json_files_checked"])
