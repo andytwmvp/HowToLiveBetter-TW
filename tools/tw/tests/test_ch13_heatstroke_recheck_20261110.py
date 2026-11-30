@@ -11,11 +11,11 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
 from ci_language_policy import audit_drafts
-from retroactive_audit import validate_recheck_history
 from review_contract import publication_report, validate_runtime
 
 
 BASE = "a5482a74c68ef521a3f306bd758398053436b8b9"
+HISTORICAL_HEAD = "886a47907fa0a70b9e9889357ccd2c92411ba519"
 ITEM_ID = "TW-13-022"
 BODY_PATH = "locales/zh-TW/book/ch13/TW-13-022.md"
 REVIEW_PATH = "localization/reviews/TW-13-022.json"
@@ -58,6 +58,9 @@ class HeatstrokeRecheckTests(unittest.TestCase):
         cls.batch = read(BATCH_PATH)
         cls.item = cls.items[ITEM_ID]
         cls.entry = cls.manifest[ITEM_ID]
+        historical_runtime = read_at(HISTORICAL_HEAD, "localization/tw-edition/runtime.json")
+        cls.historical_item = next(x for x in historical_runtime["items"] if x["id"] == ITEM_ID)
+        cls.historical_review = read_at(HISTORICAL_HEAD, REVIEW_PATH)
         cls.history = [
             row for row in cls.register["substantive_rechecks"]
             if row["id"] == ITEM_ID and row["reviewed_at"] == "2026-11-10"
@@ -75,6 +78,8 @@ class HeatstrokeRecheckTests(unittest.TestCase):
         previous_review = git_bytes(BASE, REVIEW_PATH)
         previous_review_json = json.loads(previous_review)
         batch_item = self.batch["items"][0]
+        historical_body = self.historical_item["body"]
+        historical_body_sha = sha256(historical_body.encode("utf-8"))
 
         self.assertEqual(self.batch["baseline_main_sha"], BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-10")
@@ -91,29 +96,42 @@ class HeatstrokeRecheckTests(unittest.TestCase):
         self.assertEqual(record["before_sha256"], sha256(previous_item["body"].encode("utf-8")))
         self.assertEqual(record["prior_review_sha256"], sha256(previous_review))
         self.assertEqual(record["prior_reviewed_at"], previous_review_json["reviewed_at"])
-        self.assertEqual(record["after_sha256"], body_sha)
+        self.assertEqual(record["after_sha256"], historical_body_sha)
         self.assertEqual(batch_item["before_sha256"], record["before_sha256"])
-        self.assertEqual(batch_item["after_sha256"], body_sha)
+        self.assertEqual(batch_item["after_sha256"], historical_body_sha)
         self.assertEqual(batch_item["prior_review_sha256"], record["prior_review_sha256"])
-        self.assertEqual(batch_item["review_sha256"], sha256((ROOT / REVIEW_PATH).read_bytes()))
+        self.assertEqual(
+            batch_item["review_sha256"],
+            sha256(git_bytes(HISTORICAL_HEAD, REVIEW_PATH)),
+        )
+        self.assertEqual(self.historical_item["source_ids"], list(EXPECTED_SOURCE_IDS))
+        # The 2026-11-10 historical runtime had moved to the 11/10 source IDs,
+        # while its review JSON still listed the 11/04 IDs. Preserve that
+        # historical mismatch; the live contract now rejects stale review IDs.
+        self.assertEqual(self.historical_review["source_ids"], [
+            "ch13_heat_firstaid_20261104",
+            "ch13_heat_niosh_20261104",
+            "ch13_heat_dataset_20261104",
+        ])
         self.assertEqual(self.item["body"], body)
         self.assertEqual(self.entry["target_path"], BODY_PATH)
-        self.assertEqual(self.entry["sources"], list(EXPECTED_SOURCE_IDS))
+        self.assertEqual(record["source_ids"], list(EXPECTED_SOURCE_IDS))
         self.assertEqual(self.entry["verified_at"], self.review["reviewed_at"])
         self.assertEqual(self.item["source_ids"], self.entry["sources"])
         self.assertEqual(self.review["target_sha256"], body_sha)
         self.assertEqual(self.review["source_reviewed_sha256"], body_sha)
-        self.assertEqual(self.review["source_checks"], record["source_checks"])
-        self.assertEqual(self.review["limits"], record["limits"])
-        self.assertEqual(self.review["review_due_at"], "2027-02-10")
+        self.assertEqual(self.review["source_ids"], self.item["source_ids"])
+        self.assertEqual(record["review_due_at"], "2027-02-10")
+        self.assertEqual(self.review["review_due_at"], self.item["review_due_at"])
         self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
         self.assertEqual(self.tracked["new_standard_substantive_review"], record["status"])
         self.assertEqual(self.tracked["frequency_applicability"],
                          "relevant_but_no_individual_exposure_denominator; legal_status_reviewed_separately")
-        validate_recheck_history(ROOT, record, self.item)
+        # This test freezes the 2026-11-10 historical revision. The live review
+        # file and runtime may advance in later append-only re-reviews.
 
     def test_reader_copy_leads_with_safe_taiwan_first_aid(self):
-        body = self.item["body"]
+        body = self.historical_item["body"]
         self.assertLess(body.index("打119"), body.index("2,919人次"))
         for phrase in (
             "冷水浸泡降溫最快", "扶穩頭部", "口鼻持續離水", "沒有抽搐或呼吸不穩",
@@ -126,7 +144,7 @@ class HeatstrokeRecheckTests(unittest.TestCase):
         runtime_urls = {self.sources[source_id]["url"] for source_id in EXPECTED_SOURCE_IDS}
         self.assertEqual(body_urls, runtime_urls)
         self.assertEqual(
-            {check["url"] for check in self.review["source_checks"]}, runtime_urls
+            {check["url"] for check in self.historical_review["source_checks"]}, runtime_urls
         )
 
     def test_statistics_keep_scope_period_denominator_and_csv_fingerprint(self):
@@ -165,7 +183,7 @@ class HeatstrokeRecheckTests(unittest.TestCase):
             "2025": 3496,
             "2026_through_2026-10-26": 2919,
         })
-        self.assertIn("不能據此推算個人發生率", self.item["body"])
+        self.assertIn("不能據此推算個人發生率", self.historical_item["body"])
 
     def test_live_coverage_and_review_tracking_match_the_batch(self):
         coverage = read("localization/tw-edition/coverage.json")

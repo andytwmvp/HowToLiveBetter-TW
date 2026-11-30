@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
+from recheck_history_assertions import assert_tracked_formal_items_follow_append_only_rechecks
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "f17c744aa6d3474e1f086eab4a2642614522954c"
@@ -84,6 +85,13 @@ class Chapter20InfantProductsPublicationTests(unittest.TestCase):
                 self.assertEqual(
                     self.register[key][:len(baseline_value)], baseline_value,
                     "首次發布不可改寫或刪除既有實質再審歷史",
+                )
+            elif key == "tracked_formal_items":
+                assert_tracked_formal_items_follow_append_only_rechecks(
+                    self,
+                    baseline_value,
+                    self.register[key],
+                    self.register["substantive_rechecks"][len(self.base_register["substantive_rechecks"]):],
                 )
             else:
                 self.assertEqual(self.register[key], baseline_value, f"首次發布不應改動歷史登錄欄位：{key}")

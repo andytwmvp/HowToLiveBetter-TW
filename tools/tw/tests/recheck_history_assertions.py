@@ -19,6 +19,47 @@ def assert_append_only_rechecks(testcase, baseline_rows, current_rows, *, expect
     return appended
 
 
+def assert_tracked_formal_items_follow_append_only_rechecks(
+    testcase, baseline_rows, current_rows, appended_rechecks
+):
+    """Allow a tracked review summary to change only when history was appended.
+
+    Older first-publication tests compare repository state across a pinned
+    baseline. This keeps those tests valid as unrelated, legitimate historical
+    rechecks are appended later, while rejecting unsupported summary edits.
+    """
+    baseline_ids = [row["id"] for row in baseline_rows]
+    current_ids = [row["id"] for row in current_rows]
+    testcase.assertEqual(len(baseline_ids), len(set(baseline_ids)))
+    testcase.assertEqual(len(current_ids), len(set(current_ids)))
+    testcase.assertEqual(current_ids, baseline_ids)
+
+    baseline_by_id = {row["id"]: row for row in baseline_rows}
+    current_by_id = {row["id"]: row for row in current_rows}
+    appended_by_id = {}
+    for record in appended_rechecks:
+        appended_by_id.setdefault(record["id"], []).append(record)
+
+    changed_ids = {
+        item_id for item_id in baseline_ids
+        if baseline_by_id[item_id] != current_by_id[item_id]
+    }
+    for item_id in changed_ids:
+        records = appended_by_id.get(item_id, [])
+        testcase.assertTrue(records, f"{item_id} 追蹤摘要變更沒有追加再審紀錄")
+        latest = records[-1]
+        current = current_by_id[item_id]
+        if latest.get("reviewed_at") is not None:
+            testcase.assertEqual(current.get("prior_reviewer_date"), latest["reviewed_at"], item_id)
+        if latest.get("source_ids") is not None:
+            testcase.assertEqual(current.get("prior_source_ids"), latest["source_ids"], item_id)
+        if latest.get("status") is not None:
+            testcase.assertEqual(
+                current.get("new_standard_substantive_review"), latest["status"], item_id
+            )
+    return changed_ids
+
+
 def assert_chapter_entries_preserved_or_rechecked(
     testcase,
     *,

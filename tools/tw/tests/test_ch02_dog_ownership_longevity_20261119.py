@@ -11,7 +11,10 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
 from ci_language_policy import audit_drafts
-from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
+from recheck_history_assertions import (
+    assert_chapter_entries_preserved_or_rechecked,
+    assert_tracked_formal_items_follow_append_only_rechecks,
+)
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
@@ -261,8 +264,10 @@ class DogOwnershipLongevityPublicationTests(unittest.TestCase):
     def test_first_publication_does_not_create_a_false_historical_recheck(self):
         baseline_register = json.loads(git_bytes(BASE, REGISTER_PATH))
         current_register = self.register
-        self.assertEqual(current_register["substantive_rechecks"][:len(baseline_register["substantive_rechecks"])],
-                         baseline_register["substantive_rechecks"])
+        baseline_rechecks = baseline_register["substantive_rechecks"]
+        current_rechecks = current_register["substantive_rechecks"]
+        self.assertEqual(current_rechecks[:len(baseline_rechecks)], baseline_rechecks)
+        appended_rechecks = current_rechecks[len(baseline_rechecks):]
         baseline_without = dict(baseline_register)
         current_without = dict(current_register)
         baseline_without.pop("substantive_rechecks")
@@ -272,10 +277,18 @@ class DogOwnershipLongevityPublicationTests(unittest.TestCase):
         self.assertEqual(current_cleanups[:len(baseline_cleanups)], baseline_cleanups)
         baseline_without.pop("reader_copy_cleanups", None)
         current_without.pop("reader_copy_cleanups", None)
+        assert_tracked_formal_items_follow_append_only_rechecks(
+            self,
+            baseline_register["tracked_formal_items"],
+            current_register["tracked_formal_items"],
+            appended_rechecks,
+        )
+        baseline_without.pop("tracked_formal_items")
+        current_without.pop("tracked_formal_items")
         self.assertEqual(current_without, baseline_without)
         self.assertFalse(any(
             row["id"] == ITEM_ID and row["reviewed_at"] == DATE
-            for row in current_register["substantive_rechecks"]
+            for row in current_rechecks
         ))
 
     def test_batch_counts_advance_only_the_verified_core_and_registered_sources(self):
