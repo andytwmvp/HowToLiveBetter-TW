@@ -8,7 +8,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
+from recheck_history_assertions import (
+    assert_chapter_entries_preserved_or_rechecked,
+    assert_tracked_formal_items_follow_append_only_rechecks,
+)
 
 BASE = "886a47907fa0a70b9e9889357ccd2c92411ba519"
 CHAPTER_PATH = "localization/tw-edition/chapters/02.json"
@@ -73,6 +76,59 @@ class ChapterRowHistoryAssertionTests(unittest.TestCase):
                 current_items={},
                 baseline_rechecks=[],
                 current_rechecks=[],
+            )
+
+    def test_tracked_formal_update_requires_matching_appended_recheck(self):
+        baseline = [
+            {
+                "id": "TW-13-022",
+                "prior_reviewer_date": "2026-11-10",
+                "prior_source_ids": ["old-source"],
+                "new_standard_substantive_review": "pending",
+            },
+            {"id": "TW-24-001", "prior_reviewer_date": "2026-11-01"},
+        ]
+        current = [
+            {
+                "id": "TW-13-022",
+                "prior_reviewer_date": "2026-12-01",
+                "prior_source_ids": ["new-source"],
+                "new_standard_substantive_review": "ai_source_rechecked_professional_pending",
+            },
+            {"id": "TW-24-001", "prior_reviewer_date": "2026-11-01"},
+        ]
+        appended = [{
+            "id": "TW-13-022",
+            "reviewed_at": "2026-12-01",
+            "source_ids": ["new-source"],
+            "status": "ai_source_rechecked_professional_pending",
+        }]
+        self.assertEqual(
+            assert_tracked_formal_items_follow_append_only_rechecks(
+                self, baseline, current, appended
+            ),
+            {"TW-13-022"},
+        )
+
+    def test_tracked_formal_update_without_matching_recheck_is_rejected(self):
+        baseline = [{"id": "TW-13-022", "prior_reviewer_date": "2026-11-10"}]
+        current = [{"id": "TW-13-022", "prior_reviewer_date": "2026-12-01"}]
+        with self.assertRaises(AssertionError):
+            assert_tracked_formal_items_follow_append_only_rechecks(
+                self, baseline, current, []
+            )
+
+    def test_tracked_source_ids_must_match_latest_recheck(self):
+        baseline = [{"id": "TW-13-022", "prior_source_ids": ["old-source"]}]
+        current = [{"id": "TW-13-022", "prior_source_ids": ["wrong-source"]}]
+        appended = [{
+            "id": "TW-13-022",
+            "source_ids": ["new-source"],
+            "status": "ai_source_rechecked_professional_pending",
+        }]
+        with self.assertRaises(AssertionError):
+            assert_tracked_formal_items_follow_append_only_rechecks(
+                self, baseline, current, appended
             )
 
 
