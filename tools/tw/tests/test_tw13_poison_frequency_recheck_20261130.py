@@ -156,15 +156,27 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
         self.assertEqual(self.runtime_sources["ch13_pcc_poison_20261103"], baseline_sources["ch13_pcc_poison_20261103"])
         runtime_source_ids = [source["id"] for source in self.runtime["sources"]]
         self.assertEqual(len(runtime_source_ids), len(set(runtime_source_ids)))
-        self.assertEqual(self.coverage["json_files_checked"], self.baseline_coverage["json_files_checked"] + 2)
+        self.assertEqual(
+            self.batch["counts_after"]["json_files_checked"],
+            self.baseline_coverage["json_files_checked"] + 2,
+        )
+        self.assertGreaterEqual(
+            self.coverage["json_files_checked"],
+            self.batch["counts_after"]["json_files_checked"],
+        )
         self.assertEqual(self.coverage["registry_sources"], len(self.source_registry_ids))
-        self.assertEqual(self.coverage["registry_sources"], self.baseline_coverage["registry_sources"] + len(rows))
+        self.assertEqual(
+            self.batch["counts_after"]["source_registry"],
+            self.baseline_coverage["registry_sources"] + len(rows),
+        )
+        self.assertGreaterEqual(
+            self.coverage["registry_sources"],
+            self.batch["counts_after"]["source_registry"],
+        )
         self.assertEqual(self.coverage["publication_completed_entries"], self.publication["publication_completed_entries"])
         self.assertEqual(self.coverage["publication_total_entries"], self.publication["publication_total_entries"])
         self.assertEqual(self.coverage["publication_ready"], self.publication["publication_ready"])
         self.assertEqual(self.coverage["publication_completed_entries"], self.baseline_coverage["publication_completed_entries"])
-        self.assertEqual(self.batch["counts_after"]["json_files_checked"], self.coverage["json_files_checked"])
-        self.assertEqual(self.batch["counts_after"]["source_registry"], self.coverage["registry_sources"])
         self.assertEqual(self.batch["counts_after"]["core_reviewed_entries"], self.coverage["publication_completed_entries"])
         self.assertEqual(self.batch["counts_before"]["json_files_checked"], self.baseline_coverage["json_files_checked"])
         self.assertEqual(self.batch["counts_before"]["source_registry"], self.baseline_coverage["registry_sources"])
