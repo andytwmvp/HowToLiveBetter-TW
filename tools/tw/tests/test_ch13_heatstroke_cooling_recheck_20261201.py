@@ -164,7 +164,7 @@ class Chapter13HeatstrokeCoolingRecheckTests(unittest.TestCase):
         self.assertEqual(after["source_registry"], before["source_registry"] + len(NEW_SOURCE_IDS))
         self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + 1)
         self.assertEqual(after["json_files_checked"], before["json_files_checked"] + 2)
-        self.assertEqual(coverage["publication_completed_entries"], self.baseline_coverage["publication_completed_entries"])
+        self.assertGreaterEqual(coverage["publication_completed_entries"], self.baseline_coverage["publication_completed_entries"])
         self.assertFalse(coverage["publication_ready"])
         report = publication_report(manifest=self.manifest)
         self.assertTrue(report["publication_completed_entries"] >= self.baseline_coverage["publication_completed_entries"])

@@ -1,0 +1,85 @@
+{
+  "id": "TW-34-008",
+  "reviewer": "ChatGPT（AI協助查核臺灣主管機關、法規及原始研究；未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-02",
+  "review_due_at": "2027-03-02",
+  "target_path": "locales/zh-TW/book/ch34/TW-34-008.md",
+  "target_sha256": "2a61b8fcbe6f9736aa7cc20181557ccf9283ab180d363db189725425253482df",
+  "source_reviewed_sha256": "2a61b8fcbe6f9736aa7cc20181557ccf9283ab180d363db189725425253482df",
+  "before_sha256": null,
+  "after_sha256": "2a61b8fcbe6f9736aa7cc20181557ccf9283ab180d363db189725425253482df",
+  "source_bundle_path": "localization/tw-edition/sources/ch34-medication-safety-20261202.json",
+  "source_bundle_sha256": "38d5f8c2a28e3ac63536c5c1e26f3bd56e17918812bfda7f1bb693a50e3c4624",
+  "source_checks": [
+    {
+      "source_id": "tw34_hpa_child_diarrhea_20250828",
+      "title": "國民健康署孕產婦關懷網站：嬰幼兒腹瀉照護與就醫警訊（2025-08-28）",
+      "url": "https://mammy.hpa.gov.tw/Articles/1016/3639",
+      "claim": "支持嬰幼兒腹瀉補水、哺乳、避免高糖飲料及脫水與就醫警訊。",
+      "supporting_passage": "國健署頁列口服電解質液、增加母乳哺餵、避免果汁汽水等高糖飲料，並列血便、頻繁嘔吐、尿量減少、口乾、凹陷、發燒及腹瀉超過24小時等警訊。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "直接閱讀國健署孕產婦關懷網站文章，逐項核對照護方式與警訊。"
+    },
+    {
+      "source_id": "tw34_tfda_loperamide_children_20261106",
+      "title": "食藥署：腹瀉時補充水分及兒童止瀉藥使用提醒（藥物食品安全週報第1103期，2026-11-06）",
+      "url": "https://www.fda.gov.tw/tc/PublishOtherEpaperContent.aspx?id=1645&r=944798971&tid=5808",
+      "claim": "支持兒童使用洛哌丁胺前由醫師評估，並辨識需要醫療評估的腹瀉症狀。",
+      "supporting_passage": "食藥署第1103期週報指出腹瀉原因需評估、兒童使用洛哌丁胺須先經醫師評估；血便、發燒、嚴重腹痛或持續嘔吐應就醫。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "直接閱讀食藥署週報頁面，核對日期、兒童用藥提醒及警訊。"
+    }
+  ],
+  "localization_changes": "保留腹瀉補水、兒童用藥安全及脫水求助主題；以臺灣國健署照護資訊及食藥署2026-11-06提醒取代原作境外指南與絕對五歲禁用說法，明確指出兒童使用洛哌丁胺須先經醫師評估。",
+  "review_method": "首次正式發布。逐條比對原作固定ID、原始標題與正文、manifest原作版本及目前未完成狀態；查核臺灣主管機關現行公告、法規、服務流程和原始研究，記錄各來源支持的具體主張、資料日期、適用對象及限制。核對文章每項行動是否能在臺灣實際執行，並區分官方規範、用藥安全提醒與研究結果。無合適臺灣暴露分母時不推估個人機率；本次新稿不計入歷史正文實質再審數。",
+  "limits": [
+    "臺灣公開資料未提供可用於本篇主題的五歲以下腹瀉全國發生率與一致事件定義。",
+    "口服電解質液產品、適用年齡、沖泡與保存方式依各產品現行標示；個別脫水程度需由醫療人員評估。",
+    "尚未取得兒科、兒童急診及臨床藥學專業人員獨立審閱。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d5bfefc9880f808289503a7b12e3afe12aaeefa1d22a2c72b5affee5c714613c",
+  "source_ids": [
+    "tw34_hpa_child_diarrhea_20250828",
+    "tw34_tfda_loperamide_children_20261106"
+  ],
+  "frequency_assessment": "未找到可計算臺灣五歲以下兒童腹瀉發生率且具有清楚人口或就醫暴露分母的全國資料；不把病例通報、急診人次或單院資料換算為個人機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "臺灣公開資料未提供可用於本篇主題的五歲以下腹瀉全國發生率與一致事件定義。",
+    "口服電解質液產品、適用年齡、沖泡與保存方式依各產品現行標示；個別脫水程度需由醫療人員評估。",
+    "尚未取得兒科、兒童急診及臨床藥學專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒科",
+      "兒童急診",
+      "臨床藥學"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對與獨立撰寫，尚未取得具名且具資格的相關專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "原作主題為腹瀉補液及幼童止瀉藥安全。保留補水與兒童避免自行用藥的核心；依臺灣官方資料改為先由醫師評估洛哌丁胺，不把年齡規則概括為法律上的一律禁用。",
+  "topic_fidelity_review": {
+    "decision": "retain_child_diarrhea_rehydration_and_medication_safety_correct_absolute_age_ban",
+    "original_question": "拉肚子先喝口服補液鹽補水，5歲以下的孩子不給止瀉藥",
+    "reader_content_decision": "提供臺灣嬰幼兒補水、警訊及兒童洛哌丁胺先經醫師評估的做法；沒有證據支持把原作年齡句當成臺灣一律禁令。",
+    "excluded_original_content": "不移植境外發生率、病例比率或概括年齡禁令；未將各種止瀉藥等同。",
+    "reason": "臺灣食藥署提出的是兒童洛哌丁胺先由醫師評估，需保留具體藥品與專業評估界線。"
+  },
+  "cost_time_benefit_assessment": "口服電解質液及就醫成本依產品、院所與健保身分而異；及早觀察尿量和精神可協助判斷是否需要就醫，但不能取代評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-02",
+    "assessment": "本篇引用食藥署用藥安全提醒，不將醫療建議描述為刑事或年齡一律禁用法規；藥品仿單與適用對象仍依現行核准資訊。",
+    "relevant_instrument": "食藥署兒童洛哌丁胺用藥安全提醒",
+    "published_at": "2026-11-06",
+    "effective_at": null,
+    "effective_date_note": "屬官方用藥安全資訊，非本篇所述之新制定法律或法規生效日。"
+  }
+}

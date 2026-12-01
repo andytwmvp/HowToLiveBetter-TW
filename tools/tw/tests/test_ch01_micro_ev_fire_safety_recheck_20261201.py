@@ -94,7 +94,17 @@ class Chapter01MicroEvFireSafetyRecheckTests(unittest.TestCase):
         self.assertEqual(after["unresolved_reference_occurrences"], before["unresolved_reference_occurrences"])
         self.assertEqual(after["publication_ready"], before["publication_ready"])
         self.assertFalse(publication_report()["publication_ready"])
-        self.assertEqual(publication_report()["publication_completed_entries"], after["core_completed"])
+        current_completed = publication_report()["publication_completed_entries"]
+        current_core = sum(
+            1 for entry in load("localization/manifest.json")["entries"]
+            if entry["status"] == "verified"
+            and entry["id"].startswith("TW-")
+            and not entry["id"].startswith("TW-NAV-")
+        )
+        # The batch snapshot is historical; later valid publications advance
+        # the live total without changing this batch's before/after evidence.
+        self.assertGreaterEqual(current_completed, after["core_completed"])
+        self.assertEqual(current_completed, current_core)
 
 
 if __name__ == "__main__":
