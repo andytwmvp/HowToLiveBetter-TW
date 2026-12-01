@@ -15,7 +15,9 @@ from recheck_history_assertions import assert_historical_recheck_edge
 BASE = "8591a38edaabd67fde37186a6f259ea2b8998fda"
 BATCH = "localization/ch13-highrisk-recheck-20261105.json"
 SOURCE_INDEX = "localization/tw-edition/sources/ch13-highrisk-recheck-20261105.json"
-BATCH_REVISION = "e17239992ba5fa68309825d2ec17e64a9b560101"
+# Use the squash snapshot reachable from main; the original topic-branch head
+# may be removed after merge while this historical state must remain testable.
+BATCH_REVISION = "e26a83540f6a6247d7d557e3a86d5d67c104fa9b"
 IDS = ("TW-13-030", "TW-13-033", "TW-13-038", "TW-13-040", "TW-13-042", "TW-13-047")
 
 
