@@ -9,12 +9,15 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, validate_runtime
-from retroactive_audit import validate_recheck_history
+from recheck_history_assertions import assert_historical_recheck_edge
 
 
 BASE = "8591a38edaabd67fde37186a6f259ea2b8998fda"
 BATCH = "localization/ch13-highrisk-recheck-20261105.json"
 SOURCE_INDEX = "localization/tw-edition/sources/ch13-highrisk-recheck-20261105.json"
+# Use the squash snapshot reachable from main; the original topic-branch head
+# may be removed after merge while this historical state must remain testable.
+BATCH_REVISION = "e26a83540f6a6247d7d557e3a86d5d67c104fa9b"
 IDS = ("TW-13-030", "TW-13-033", "TW-13-038", "TW-13-040", "TW-13-042", "TW-13-047")
 
 
@@ -26,10 +29,18 @@ class Chapter13HighRiskRecheckTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.runtime = validate_runtime()
-        cls.items = {item["id"]: item for item in cls.runtime["items"]}
-        cls.sources = {source["id"]: source for source in cls.runtime["sources"]}
-        cls.manifest = {item["id"]: item for item in read_json("localization/manifest.json")["entries"]}
-        cls.reviews = {key: read_json(f"localization/reviews/{key}.json") for key in IDS}
+        cls.batch_runtime = json.loads(subprocess.check_output(
+            ["git", "show", f"{BATCH_REVISION}:localization/tw-edition/runtime.json"], cwd=ROOT, text=True
+        ))
+        cls.items = {item["id"]: item for item in cls.batch_runtime["items"]}
+        cls.sources = {source["id"]: source for source in cls.batch_runtime["sources"]}
+        cls.manifest = json.loads(subprocess.check_output(
+            ["git", "show", f"{BATCH_REVISION}:localization/manifest.json"], cwd=ROOT, text=True
+        ))
+        cls.manifest = {item["id"]: item for item in cls.manifest["entries"]}
+        cls.reviews = {key: json.loads(subprocess.check_output(
+            ["git", "show", f"{BATCH_REVISION}:localization/reviews/{key}.json"], cwd=ROOT, text=True
+        )) for key in IDS}
         cls.register = read_json("localization/retroactive-review-register-20261019.json")
         cls.batch = read_json(BATCH)
         cls.batch_items = {item["id"]: item for item in cls.batch["items"]}
@@ -50,8 +61,9 @@ class Chapter13HighRiskRecheckTests(unittest.TestCase):
                 item = self.items[key]
                 record = self.batch_items[key]
                 review = self.reviews[key]
-                body_path = ROOT / item["target_path"]
-                body_bytes = body_path.read_bytes()
+                body_bytes = subprocess.check_output(
+                    ["git", "show", f"{BATCH_REVISION}:{item['target_path']}"], cwd=ROOT
+                )
                 body_sha = hashlib.sha256(body_bytes).hexdigest()
                 history = [row for row in self.register["substantive_rechecks"]
                            if row["id"] == key and row["reviewed_at"] == "2026-11-05"]
@@ -59,7 +71,7 @@ class Chapter13HighRiskRecheckTests(unittest.TestCase):
                 self.assertEqual(history[0], record)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(record["prior_revision"], BASE)
-                self.assertEqual(body_path.read_text(encoding="utf-8"), item["body"])
+                self.assertEqual(body_bytes.decode("utf-8"), item["body"])
                 self.assertEqual(body_sha, record["after_sha256"])
                 self.assertEqual(body_sha, review["target_sha256"])
                 self.assertEqual(body_sha, review["source_reviewed_sha256"])
@@ -83,7 +95,7 @@ class Chapter13HighRiskRecheckTests(unittest.TestCase):
                     self.assertTrue(statistic["event_definition"])
                     self.assertTrue(statistic["data_type"])
                     self.assertTrue(statistic["limitations"])
-                validate_recheck_history(ROOT, record, item)
+                assert_historical_recheck_edge(self, ROOT, record, merged_revision=BATCH_REVISION)
 
     def test_retired_sources_keep_baseline_objects_and_prior_hashes(self):
         base_sources = {source["id"]: source for source in self.base_runtime["sources"]}
