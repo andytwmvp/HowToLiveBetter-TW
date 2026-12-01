@@ -299,6 +299,7 @@ class Chapter2NutritionGuidanceTests(unittest.TestCase):
         sources_added_by_later_rechecks = {
             source_id
             for row in self.later_rechecks
+            if row["id"].startswith("TW-02-")
             for source_id in set(row["source_ids"]) - set(row["previous_source_ids"])
             if source_id not in base_sources
         }

@@ -2,46 +2,77 @@
   "id": "TW-NAV-007",
   "jurisdiction": "TW",
   "reviewer": "ChatGPT（臺灣官方來源之AI輔助核對，非獨立醫療／公共衛生專業簽證）",
-  "reviewed_at": "2026-10-26",
-  "review_due_at": "2026-12-15",
+  "reviewed_at": "2026-12-01",
+  "review_due_at": "2027-02-28",
   "target_path": "localization/tw-edition/runtime.json",
-  "target_sha256": "d8c42c8fc99cac0de7d679d52cbca72b4350d30a1b7161846ff0ff43916c67f6",
+  "target_sha256": "97314aeabeb8301988f5cb99d8ae7954769d1966402a6568eda4983a9b0bf5c3",
   "source_checks": [
     {
-      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?id=549&kv=default&lottery=NnNicDZvK2lCZFF6cW5SSXYzY3dsUT09&name=NDMyMjM5SXB5V3lhYlJWdlBUY1hMUT09&nodeid=614&pid=1125",
-      "claim": "核對2026年現行抹片與HPV公費年齡、頻率及一般建議。",
-      "supporting_passage": "編者摘要（非逐字引文）：國健署頁列25至29歲每3年一次、30歲以上每年補助一次、建議25歲以上至少每3年一次，並列35、45、65歲HPV檢測。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "國健署官方搜尋索引正文，頁面顯示更新2026-03-09；web.open回傳502，未讀取HPV處置流程PDF。"
+      "source_id": "hpa_cervical_screening_service_20260911",
+      "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=198",
+      "claim": "核對現行子宮頸抹片與HPV公費服務表。",
+      "supporting_passage": "國健署服務表列25至29歲女性每3年一次抹片、30歲以上每年一次；35、45、65歲當年度一次HPV檢測。此為2026現行服務表，與2027年起的年齡核對問答分開說明。",
+      "accessed_at": "2026-12-01",
+      "retrieval_method": "2026-12-01直接讀取國健署子宮頸篩檢服務頁，核對頁面表格所列抹片頻率及HPV年齡；未把2026表格當成2027新規。"
     },
     {
+      "source_id": "hpa_cervical_followup_2026",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=17947",
-      "claim": "核對篩檢異常及症狀的就醫分流。",
-      "supporting_passage": "編者摘要（非逐字引文）：國健署提醒抹片陽性不等於癌症，應依醫師指示接受進一步檢查和追蹤；即使結果正常，有異狀仍應儘速就醫。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "國健署官方搜尋索引正文；未使用未檢視的附件或病人個別診斷資料。"
+      "claim": "核對異常結果與症狀的就醫提醒。",
+      "supporting_passage": "國健署說明抹片陽性不等於罹癌，應依醫師指示接受進一步檢查及回診追蹤；即使檢查正常，出現異狀仍應儘速就醫。",
+      "accessed_at": "2026-12-01",
+      "retrieval_method": "2026-12-01讀取國健署官方衛教頁正文；不將一般衛教代替個案診斷或追蹤安排。"
     },
     {
+      "source_id": "hpa_preventive_service_rules_20261201",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=838&pid=20378",
-      "claim": "核對已公告但尚未施行的預防保健規範變更與日期。",
-      "supporting_passage": "編者摘要（非逐字引文）：國健署公告修正預防保健服務注意事項，公告日2026-10-08、生效日2027-01-01；摘要涉及子宮頸抹片難以判讀，以及女性HPV檢測無法判讀給付、年齡檢核和子宮全切除給付，未列新資格細節。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "國健署官方公告搜尋索引正文，核對公告及生效日期；web.open回傳502，尚未逐項讀取修正附表PDF，因此不轉述未核讀的條件。"
+      "claim": "核對公告日期、頁面更新日期及新規施行日。",
+      "supporting_passage": "國健署公告發布日期為2026-10-08，頁面更新日期為2026-11-25，修正規範自2027-01-01生效；公告摘要用於確認日期，不用來推導問答集未載明的個別資格。",
+      "accessed_at": "2026-12-01",
+      "retrieval_method": "2026-12-01核對國健署公告頁發布及更新欄位和公告正文；網站索引頁面可檢索正文完整呈現生效日。年齡區間及跨院作業另按同署2026-11-25問答集PDF核對。"
     },
     {
+      "source_id": "ch01_cancer_registry_2023_tables",
       "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
-      "claim": "核對最近公布的全國癌登病例數、率的單位與標準人口。",
-      "supporting_passage": "編者摘要（非逐字引文）：國健署癌症登記資料列2023年女性乳癌17,779例、年齡標準化發生率91.2／10萬女性；兩性大腸癌19,074例、43.1／10萬人口；女性子宮頸癌1,429例、7.4／10萬女性。發生率不含原位癌，率以2000年世界標準人口標準化。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "2026-10-26直接開啟衛福部官方兩頁PDF：核對第1頁表頭、癌登來源及標準化註記；子宮頸女性年齡別圖由同一PDF官方搜尋索引文字核對，未重算資料庫。"
+      "claim": "核對全國最新可用癌登年度、侵襲癌個案數與標準化率定義。",
+      "supporting_passage": "2023年女性子宮頸侵襲癌新發1,429例、年齡標準化發生率7.4／10萬女性；癌症登記發生資料不含原位癌，標準化使用2000年世界標準人口。",
+      "accessed_at": "2026-12-01",
+      "retrieval_method": "2026-12-01重新讀取已登錄的衛福部／國健署官方癌登表，確認期間、病例數、率的單位、原位癌排除及標準人口；未重算原始資料。"
+    },
+    {
+      "source_id": "hpa_cancer_registry_latest_20261129",
+      "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=119",
+      "claim": "確認癌症登記資料截至本次查核的最新可用年度。",
+      "supporting_passage": "國健署癌症登記報告索引列112年（2023）報告為最新，發布日2025-12-30；癌症發生資料須配合就醫與治療流程收集、品質確認及分析，公布時程超過兩年。",
+      "accessed_at": "2026-12-01",
+      "retrieval_method": "2026-12-01查閱國健署官方癌症登記報告索引；未將2024年子宮頸癌篩檢登記資料誤當成2024年癌症發生資料。"
+    },
+    {
+      "source_id": "hpa_preventive_service_faq_20261201",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=838&pid=20525",
+      "claim": "核對2027年HPV給付年齡計算，以及抹片／HPV難以判讀後跨院重做的攜帶資料要求。",
+      "supporting_passage": "官方問答集第1題列自2027年起依就醫年減出生年核對，區間為35至36、45至46、65至66，該年度一次；第9題允許抹片結果「難判重做」選擇其他院所，須由原院提供載明結果的檢查紀錄結果表單或相關資料，並明確說明HPV檢測比照辦理。",
+      "accessed_at": "2026-12-01",
+      "retrieval_method": "2026-12-01直接核對國健署公告頁發布／更新日期及附件PDF第1題、第9題；HPV適用跨院流程依第9題末句，不自行延伸為個案臨床建議。"
     }
   ],
-  "localization_changes": "重查國健署中央公費資格與地方入口差異，更新臺灣癌登頻率、期間、個案數、標準人口及限制，補正個別行動與症狀／異常分流；臺北市預約平臺退出現行依據但來源物件保留。 記錄2026-10-08公告、2027-01-01施行之未來HPV給付與年齡核對變更；附件未逐表核讀，不將公告摘要推作現行個人資格。",
-  "review_method": "對照中央國健署癌別資格頁、篩檢追蹤說明、全國癌症登記資料與已公告未生效規範；逐條記錄樣本母數、政策日期及未讀附件限制。",
+  "localization_changes": "將2026現行表列年齡與2027-01-01施行的就醫年減出生年區間分開呈現；補入抹片「難判重做」及HPV無法判讀的跨院作業資料要求。保留個人風險、HPV盛行率及臨床需要的限制。",
+  "review_method": "逐條對照現行runtime、2026-10-26審閱、歷史來源與台灣官方頁面；直接核對國健署2026年服務表、10月8日規範公告、11月25日問答集PDF第1題及第9題，以及最新癌登索引和2023年官方表。2026資格與2027已公告未施行規則分開；不把癌登病例數換算個人機率。",
   "limits": [
-    "HPV檢測不同於HPV疫苗；抹片或HPV篩檢異常不等於癌症，須按醫療人員安排後續評估。子宮頸癌發生率不能換算個人HPV感染或篩檢陽性機率。國健署2026-10-08公告之服務規範於2027-01-01生效，涉及HPV無法判讀之給付、年齡檢核及子宮全切除給付；公告摘要沒有列出新資格細節，施行前再核對院所與官方最新說明。",
-    "本次為AI輔助官方來源核對，非醫師或公共衛生專業獨立審閱；癌症登記的整體年齡標準化率不能代替個人化風險。",
-    "國健署2026-10-08公告之規範尚未生效；公告摘要不足以確認新細則，須於2026-12-15前重核附件及院所執行方式，未宣稱已套用。"
+    "公費年齡條件是給付資格，不代表個人臨床上適合或需要檢查。HPV檢測不同於HPV疫苗；抹片或HPV篩檢異常不等於癌症，須按醫療人員安排後續評估。子宮頸癌發生率不能換算個人HPV感染或篩檢陽性機率。",
+    "本次為AI輔助官方來源核對，非醫師或公共衛生專業獨立審閱；癌症登記的整體年齡標準化率不能代替個人化風險。"
   ],
-  "target_kind": "runtime_body"
+  "target_kind": "runtime_body",
+  "source_reviewed_sha256": "97314aeabeb8301988f5cb99d8ae7954769d1966402a6568eda4983a9b0bf5c3",
+  "source_ids": [
+    "hpa_cervical_screening_service_20260911",
+    "hpa_cervical_followup_2026",
+    "hpa_preventive_service_rules_20261201",
+    "ch01_cancer_registry_2023_tables",
+    "hpa_cancer_registry_latest_20261129",
+    "hpa_preventive_service_faq_20261201"
+  ],
+  "prior_review_sha256": "0a1a5e940719f02cf8e94a6eeb8bb0c399a3fcb8c16be42404a82012f01cfe7a",
+  "source_bundle_path": "localization/tw-edition/sources/ch01-cervical-screening-navigation-recheck-20261201.json",
+  "source_bundle_sha256": "fdc009b0b3baee072d4edb27d952216e5640bc92e0838c1266f392ccd7905f6f"
 }
