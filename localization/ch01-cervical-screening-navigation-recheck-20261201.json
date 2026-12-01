@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "stage": "子宮頸癌篩檢導航：2027年公費年齡與難判重做跨院流程實質再審",
+  "reviewed_at": "2026-12-01",
+  "review_due_at": "2027-02-28",
+  "baseline_main_sha": "c37ecb897b6f4eda094bfd9d634ce3605bc4e77b",
+  "scope": [
+    "TW-NAV-005",
+    "TW-NAV-006",
+    "TW-NAV-007"
+  ],
+  "risk_order": [
+    "TW-NAV-007",
+    "TW-NAV-006",
+    "TW-NAV-005"
+  ],
+  "counts_before": {
+    "core_reviewed_entries": 351,
+    "runtime_items": 362,
+    "runtime_sources": 1549,
+    "source_registry": 1632,
+    "json_files_checked": 755,
+    "coverage_json_files": 755,
+    "substantive_rechecks": 459,
+    "publication_ready": false,
+    "core_completed": 351,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "publication_completed_entries": 351,
+    "publication_total_entries": 765
+  },
+  "counts_after": {
+    "core_reviewed_entries": 351,
+    "runtime_items": 362,
+    "runtime_sources": 1551,
+    "source_registry": 1634,
+    "json_files_checked": 757,
+    "coverage_json_files": 757,
+    "substantive_rechecks": 462,
+    "publication_ready": false,
+    "core_completed": 351,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "publication_completed_entries": 351,
+    "publication_total_entries": 765
+  },
+  "new_source_ids": [
+    "hpa_preventive_service_faq_20261201",
+    "hpa_preventive_service_rules_20261201"
+  ],
+  "updated_source_ids": [],
+  "source_records_reused": [
+    "hpa_cervical_screening_service_20260911",
+    "hpa_cervical_followup_2026",
+    "ch01_cancer_registry_2023_tables",
+    "hpa_cancer_registry_latest_20261129",
+    "hpa_cancer_screening_policy_2026"
+  ],
+  "retired_from_items": {
+    "TW-NAV-007": [
+      {
+        "id": "hpa_cervical_screening_2026",
+        "reason": "本次改用國健署目前可直接查閱的2026子宮頸服務表，並分別引用2027公告、問答集及最新癌登索引支持現行資格與未來作業；舊來源物件保留供歷史追溯，不判定該官方網址失效。",
+        "replacement_ids": [
+          "hpa_cervical_screening_service_20260911"
+        ],
+        "prior_source_sha256": "7841073a99cfb79f5330592aac92e8565206ebb982394d38c8e408f2a02e5953"
+      },
+      {
+        "id": "hpa_preventive_service_rules_20261008",
+        "replacement_ids": [
+          "hpa_preventive_service_rules_20261201"
+        ],
+        "reason": "本次重新核對國健署官方公告頁，確認公告於2026-10-08發布、頁面於2026-11-25更新並自2027-01-01施行；保留原來源快照不變，另記錄本次查核版本。",
+        "prior_source_sha256": "798cade067002e2342ae0f15ca89cdc4e1ca1a888088597a771c86c8fdca6770"
+      }
+    ],
+    "TW-NAV-006": [
+      {
+        "id": "hpa_cervical_screening_2026",
+        "reason": "本次改用國健署目前可直接查閱的2026子宮頸服務表，並分別引用2027公告、問答集及最新癌登索引支持現行資格與未來作業；舊來源物件保留供歷史追溯，不判定該官方網址失效。",
+        "replacement_ids": [
+          "hpa_cervical_screening_service_20260911"
+        ],
+        "prior_source_sha256": "7841073a99cfb79f5330592aac92e8565206ebb982394d38c8e408f2a02e5953"
+      },
+      {
+        "id": "hpa_preventive_service_rules_20261008",
+        "replacement_ids": [
+          "hpa_preventive_service_rules_20261201"
+        ],
+        "reason": "本次重新核對國健署官方公告頁，確認公告於2026-10-08發布、頁面於2026-11-25更新並自2027-01-01施行；保留原來源快照不變，另記錄本次查核版本。",
+        "prior_source_sha256": "798cade067002e2342ae0f15ca89cdc4e1ca1a888088597a771c86c8fdca6770"
+      }
+    ],
+    "TW-NAV-005": [
+      {
+        "id": "hpa_cervical_screening_2026",
+        "reason": "本次改用國健署目前可直接查閱的2026子宮頸服務表，並分別引用2027公告、問答集及最新癌登索引支持現行資格與未來作業；舊來源物件保留供歷史追溯，不判定該官方網址失效。",
+        "replacement_ids": [
+          "hpa_cervical_screening_service_20260911"
+        ],
+        "prior_source_sha256": "7841073a99cfb79f5330592aac92e8565206ebb982394d38c8e408f2a02e5953"
+      }
+    ]
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch01-cervical-screening-navigation-recheck-20261201.json",
+  "source_bundle_sha256": "fdc009b0b3baee072d4edb27d952216e5640bc92e0838c1266f392ccd7905f6f",
+  "items": [
+    {
+      "id": "TW-NAV-007",
+      "title": "HPV檢測：35、45及65歲女性",
+      "previous_body": "35、45、65歲女性，在就醫年度減出生年度等於目標年齡時，各可使用一次公費人類乳突病毒（HPV）檢測；實際資格與結果追蹤向篩檢院所確認。臺灣2023年子宮頸癌新發1,429例，女性年齡標準化發生率7.4／10萬女性；這不是HPV感染盛行率。",
+      "body": "2026年現行服務表列35、45、65歲女性當年度各可補助一次HPV檢測。自2027年1月1日起，公費年齡改依「就醫年減出生年」核對：差值為35至36、45至46或65至66，當年度各可補助一次。抹片結果為「難判重做」或HPV檢測結果無法判讀時，可依院所說明在原院或跨院重做；跨院前先向原院索取載明結果的檢查紀錄結果表單或相關資料，供新院所核對。臺灣2023年癌症登記列子宮頸侵襲癌新發1,429例，女性年齡標準化發生率7.4／10萬女性；此數據不是HPV感染盛行率或個人篩檢陽性機率。",
+      "before_sha256": "d8c42c8fc99cac0de7d679d52cbca72b4350d30a1b7161846ff0ff43916c67f6",
+      "after_sha256": "97314aeabeb8301988f5cb99d8ae7954769d1966402a6568eda4983a9b0bf5c3",
+      "prior_review_sha256": "0a1a5e940719f02cf8e94a6eeb8bb0c399a3fcb8c16be42404a82012f01cfe7a",
+      "source_ids": [
+        "hpa_cervical_screening_service_20260911",
+        "hpa_cervical_followup_2026",
+        "hpa_preventive_service_rules_20261201",
+        "ch01_cancer_registry_2023_tables",
+        "hpa_cancer_registry_latest_20261129",
+        "hpa_preventive_service_faq_20261201"
+      ],
+      "frequency_assessment": "國健署截至2026-12-01列示的最新癌症登記為2023年（民國112年）：子宮頸侵襲癌1,429例，女性年齡標準化發生率7.4／10萬女性，依2000年世界標準人口計算且不含原位癌。癌登有超過兩年的資料收集與分析時滯；此全體女性統計不是25至29歲或個人的發生機率，也不是HPV感染盛行率或篩檢陽性率。公費補助年齡／間隔是行政資格，不能推算個人是否臨床上需要檢查。",
+      "statistics_assessed": [
+        {
+          "kind": "age_standardized_incidence",
+          "period": "2023（民國112年）",
+          "scope": "臺灣全國",
+          "population": "女性",
+          "event_definition": "癌症登記之子宮頸侵襲癌新發個案（不含原位癌）",
+          "numerator": 1429,
+          "denominator": null,
+          "value": 7.4,
+          "unit": "每10萬女性；年齡標準化發生率",
+          "standardization": "2000年世界標準人口",
+          "data_type": "全國癌症登記資料；行政登記病例數及標準化率，非抽樣調查或個人風險估計",
+          "accessed_at": "2026-12-01",
+          "limitations": "全體女性標準化率沒有提供本導航目標年齡或個別條件的分母；不代表個人發生機率、HPV感染盛行率或篩檢陽性率。癌症登記索引說明資料收集及品質分析需逾兩年。"
+        }
+      ],
+      "taiwan_context": "臺灣國健署提供子宮頸抹片與HPV公費篩檢，服務資格須依就醫年度確認。2027年規則與2026現行服務表不同；跨院重做時民眾需取得原院結果資料供新院核對。",
+      "changes": "將2026現行表列年齡與2027-01-01施行的就醫年減出生年區間分開呈現；補入抹片「難判重做」及HPV無法判讀的跨院作業資料要求。保留個人風險、HPV盛行率及臨床需要的限制。",
+      "source_checks": [
+        {
+          "source_id": "hpa_cervical_screening_service_20260911",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=198",
+          "claim": "核對現行子宮頸抹片與HPV公費服務表。",
+          "supporting_passage": "國健署服務表列25至29歲女性每3年一次抹片、30歲以上每年一次；35、45、65歲當年度一次HPV檢測。此為2026現行服務表，與2027年起的年齡核對問答分開說明。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接讀取國健署子宮頸篩檢服務頁，核對頁面表格所列抹片頻率及HPV年齡；未把2026表格當成2027新規。"
+        },
+        {
+          "source_id": "hpa_cervical_followup_2026",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=17947",
+          "claim": "核對異常結果與症狀的就醫提醒。",
+          "supporting_passage": "國健署說明抹片陽性不等於罹癌，應依醫師指示接受進一步檢查及回診追蹤；即使檢查正常，出現異狀仍應儘速就醫。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01讀取國健署官方衛教頁正文；不將一般衛教代替個案診斷或追蹤安排。"
+        },
+        {
+          "source_id": "hpa_preventive_service_rules_20261201",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=838&pid=20378",
+          "claim": "核對公告日期、頁面更新日期及新規施行日。",
+          "supporting_passage": "國健署公告發布日期為2026-10-08，頁面更新日期為2026-11-25，修正規範自2027-01-01生效；公告摘要用於確認日期，不用來推導問答集未載明的個別資格。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01核對國健署公告頁發布及更新欄位和公告正文；網站索引頁面可檢索正文完整呈現生效日。年齡區間及跨院作業另按同署2026-11-25問答集PDF核對。"
+        },
+        {
+          "source_id": "ch01_cancer_registry_2023_tables",
+          "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
+          "claim": "核對全國最新可用癌登年度、侵襲癌個案數與標準化率定義。",
+          "supporting_passage": "2023年女性子宮頸侵襲癌新發1,429例、年齡標準化發生率7.4／10萬女性；癌症登記發生資料不含原位癌，標準化使用2000年世界標準人口。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01重新讀取已登錄的衛福部／國健署官方癌登表，確認期間、病例數、率的單位、原位癌排除及標準人口；未重算原始資料。"
+        },
+        {
+          "source_id": "hpa_cancer_registry_latest_20261129",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=119",
+          "claim": "確認癌症登記資料截至本次查核的最新可用年度。",
+          "supporting_passage": "國健署癌症登記報告索引列112年（2023）報告為最新，發布日2025-12-30；癌症發生資料須配合就醫與治療流程收集、品質確認及分析，公布時程超過兩年。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01查閱國健署官方癌症登記報告索引；未將2024年子宮頸癌篩檢登記資料誤當成2024年癌症發生資料。"
+        },
+        {
+          "source_id": "hpa_preventive_service_faq_20261201",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=838&pid=20525",
+          "claim": "核對2027年HPV給付年齡計算，以及抹片／HPV難以判讀後跨院重做的攜帶資料要求。",
+          "supporting_passage": "官方問答集第1題列自2027年起依就醫年減出生年核對，區間為35至36、45至46、65至66，該年度一次；第9題允許抹片結果「難判重做」選擇其他院所，須由原院提供載明結果的檢查紀錄結果表單或相關資料，並明確說明HPV檢測比照辦理。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接核對國健署公告頁發布／更新日期及附件PDF第1題、第9題；HPV適用跨院流程依第9題末句，不自行延伸為個案臨床建議。"
+        }
+      ],
+      "retired_sources": [
+        {
+          "id": "hpa_cervical_screening_2026",
+          "reason": "本次改用國健署目前可直接查閱的2026子宮頸服務表，並分別引用2027公告、問答集及最新癌登索引支持現行資格與未來作業；舊來源物件保留供歷史追溯，不判定該官方網址失效。",
+          "replacement_ids": [
+            "hpa_cervical_screening_service_20260911"
+          ],
+          "prior_source_sha256": "7841073a99cfb79f5330592aac92e8565206ebb982394d38c8e408f2a02e5953"
+        },
+        {
+          "id": "hpa_preventive_service_rules_20261008",
+          "replacement_ids": [
+            "hpa_preventive_service_rules_20261201"
+          ],
+          "reason": "本次重新核對國健署官方公告頁，確認公告於2026-10-08發布、頁面於2026-11-25更新並自2027-01-01施行；保留原來源快照不變，另記錄本次查核版本。",
+          "prior_source_sha256": "798cade067002e2342ae0f15ca89cdc4e1ca1a888088597a771c86c8fdca6770"
+        }
+      ],
+      "limits": [
+        "公費年齡條件是給付資格，不代表個人臨床上適合或需要檢查。HPV檢測不同於HPV疫苗；抹片或HPV篩檢異常不等於癌症，須按醫療人員安排後續評估。子宮頸癌發生率不能換算個人HPV感染或篩檢陽性機率。",
+        "本次為AI輔助官方來源核對，非醫師或公共衛生專業獨立審閱；癌症登記的整體年齡標準化率不能代替個人化風險。"
+      ],
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-02-28",
+      "professional_review": "pending"
+    },
+    {
+      "id": "TW-NAV-006",
+      "title": "子宮頸抹片：30歲以上女性",
+      "previous_body": "30歲以上女性公費每年可補助一次子宮頸抹片；但國健署建議25歲以上女性至少每3年接受一次，年度補助頻率不等於每年都需要檢查。臺灣2023年癌症登記列子宮頸癌新發1,429例，女性年齡標準化發生率7.4／10萬女性。",
+      "body": "30歲以上女性每年可補助一次公費子宮頸抹片；但國健署建議25歲以上女性至少每3年接受一次抹片，年度補助資格不等於每年都需要檢查。自2027年1月1日起，若結果為「難判重做」，可在原院或改到其他醫療院所重做；跨院時先向原院索取載明結果的檢查紀錄結果表單或相關資料，交由新院所核對。臺灣2023年癌症登記列子宮頸侵襲癌新發1,429例，女性年齡標準化發生率7.4／10萬女性。",
+      "before_sha256": "efaed5fac3a4dd2f0ba42a76c2aa5b4ff31592d50a34498d8cf34c72281655dc",
+      "after_sha256": "b1dcb43e7fa29515421e4c3d9cfc778aca1a263d26de6f3bafffe80e564c6b9b",
+      "prior_review_sha256": "4b3de451d90b9c8aa7acd05a0a11e1e50d059f04e8fe56c274158546d16bc8fa",
+      "source_ids": [
+        "hpa_cancer_screening_policy_2026",
+        "hpa_cervical_screening_service_20260911",
+        "hpa_cervical_followup_2026",
+        "hpa_preventive_service_rules_20261201",
+        "ch01_cancer_registry_2023_tables",
+        "hpa_cancer_registry_latest_20261129",
+        "hpa_preventive_service_faq_20261201"
+      ],
+      "frequency_assessment": "國健署截至2026-12-01列示的最新癌症登記為2023年（民國112年）：子宮頸侵襲癌1,429例，女性年齡標準化發生率7.4／10萬女性，依2000年世界標準人口計算且不含原位癌。癌登有超過兩年的資料收集與分析時滯；此全體女性統計不是25至29歲或個人的發生機率，也不是HPV感染盛行率或篩檢陽性率。公費補助年齡／間隔是行政資格，不能推算個人是否臨床上需要檢查。",
+      "statistics_assessed": [
+        {
+          "kind": "age_standardized_incidence",
+          "period": "2023（民國112年）",
+          "scope": "臺灣全國",
+          "population": "女性",
+          "event_definition": "癌症登記之子宮頸侵襲癌新發個案（不含原位癌）",
+          "numerator": 1429,
+          "denominator": null,
+          "value": 7.4,
+          "unit": "每10萬女性；年齡標準化發生率",
+          "standardization": "2000年世界標準人口",
+          "data_type": "全國癌症登記資料；行政登記病例數及標準化率，非抽樣調查或個人風險估計",
+          "accessed_at": "2026-12-01",
+          "limitations": "全體女性標準化率沒有提供本導航目標年齡或個別條件的分母；不代表個人發生機率、HPV感染盛行率或篩檢陽性率。癌症登記索引說明資料收集及品質分析需逾兩年。"
+        }
+      ],
+      "taiwan_context": "臺灣國健署提供子宮頸抹片與HPV公費篩檢，服務資格須依就醫年度確認。2027年規則與2026現行服務表不同；跨院重做時民眾需取得原院結果資料供新院核對。",
+      "changes": "保留每年補助與一般至少每3年的建議區別，移除已能由問答集核實的待查字句，補入2027-01-01起的跨院重做方式和需帶資料；更新癌登的事件定義和來源日期。",
+      "source_checks": [
+        {
+          "source_id": "hpa_cancer_screening_policy_2026",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211",
+          "claim": "核對中央現行抹片補助間隔及一般建議。",
+          "supporting_passage": "國健署政策頁現行文字列25至29歲每3年補助一次、30歲以上每年補助一次，並建議25歲以上至少每3年接受一次抹片。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接讀取國健署官方頁面，確認政策頁仍列同一補助年齡與間隔；未把年度補助上限解讀成每年都需檢查。"
+        },
+        {
+          "source_id": "hpa_cervical_screening_service_20260911",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=198",
+          "claim": "核對現行子宮頸抹片與HPV公費服務表。",
+          "supporting_passage": "國健署服務表列25至29歲女性每3年一次抹片、30歲以上每年一次；35、45、65歲當年度一次HPV檢測。此為2026現行服務表，與2027年起的年齡核對問答分開說明。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接讀取國健署子宮頸篩檢服務頁，核對頁面表格所列抹片頻率及HPV年齡；未把2026表格當成2027新規。"
+        },
+        {
+          "source_id": "hpa_cervical_followup_2026",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=17947",
+          "claim": "核對異常結果與症狀的就醫提醒。",
+          "supporting_passage": "國健署說明抹片陽性不等於罹癌，應依醫師指示接受進一步檢查及回診追蹤；即使檢查正常，出現異狀仍應儘速就醫。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01讀取國健署官方衛教頁正文；不將一般衛教代替個案診斷或追蹤安排。"
+        },
+        {
+          "source_id": "hpa_preventive_service_rules_20261201",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=838&pid=20378",
+          "claim": "核對公告日期、頁面更新日期及新規施行日。",
+          "supporting_passage": "國健署公告發布日期為2026-10-08，頁面更新日期為2026-11-25，修正規範自2027-01-01生效；公告摘要用於確認日期，不用來推導問答集未載明的個別資格。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01核對國健署公告頁發布及更新欄位和公告正文；網站索引頁面可檢索正文完整呈現生效日。年齡區間及跨院作業另按同署2026-11-25問答集PDF核對。"
+        },
+        {
+          "source_id": "ch01_cancer_registry_2023_tables",
+          "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
+          "claim": "核對全國最新可用癌登年度、侵襲癌個案數與標準化率定義。",
+          "supporting_passage": "2023年女性子宮頸侵襲癌新發1,429例、年齡標準化發生率7.4／10萬女性；癌症登記發生資料不含原位癌，標準化使用2000年世界標準人口。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01重新讀取已登錄的衛福部／國健署官方癌登表，確認期間、病例數、率的單位、原位癌排除及標準人口；未重算原始資料。"
+        },
+        {
+          "source_id": "hpa_cancer_registry_latest_20261129",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=119",
+          "claim": "確認癌症登記資料截至本次查核的最新可用年度。",
+          "supporting_passage": "國健署癌症登記報告索引列112年（2023）報告為最新，發布日2025-12-30；癌症發生資料須配合就醫與治療流程收集、品質確認及分析，公布時程超過兩年。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01查閱國健署官方癌症登記報告索引；未將2024年子宮頸癌篩檢登記資料誤當成2024年癌症發生資料。"
+        },
+        {
+          "source_id": "hpa_preventive_service_faq_20261201",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=838&pid=20525",
+          "claim": "核對2027年HPV給付年齡計算，以及抹片／HPV難以判讀後跨院重做的攜帶資料要求。",
+          "supporting_passage": "官方問答集第1題列自2027年起依就醫年減出生年核對，區間為35至36、45至46、65至66，該年度一次；第9題允許抹片結果「難判重做」選擇其他院所，須由原院提供載明結果的檢查紀錄結果表單或相關資料，並明確說明HPV檢測比照辦理。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接核對國健署公告頁發布／更新日期及附件PDF第1題、第9題；HPV適用跨院流程依第9題末句，不自行延伸為個案臨床建議。"
+        }
+      ],
+      "retired_sources": [
+        {
+          "id": "hpa_cervical_screening_2026",
+          "reason": "本次改用國健署目前可直接查閱的2026子宮頸服務表，並分別引用2027公告、問答集及最新癌登索引支持現行資格與未來作業；舊來源物件保留供歷史追溯，不判定該官方網址失效。",
+          "replacement_ids": [
+            "hpa_cervical_screening_service_20260911"
+          ],
+          "prior_source_sha256": "7841073a99cfb79f5330592aac92e8565206ebb982394d38c8e408f2a02e5953"
+        },
+        {
+          "id": "hpa_preventive_service_rules_20261008",
+          "replacement_ids": [
+            "hpa_preventive_service_rules_20261201"
+          ],
+          "reason": "本次重新核對國健署官方公告頁，確認公告於2026-10-08發布、頁面於2026-11-25更新並自2027-01-01施行；保留原來源快照不變，另記錄本次查核版本。",
+          "prior_source_sha256": "798cade067002e2342ae0f15ca89cdc4e1ca1a888088597a771c86c8fdca6770"
+        }
+      ],
+      "limits": [
+        "公費補助頻率不代表每年都需要檢查。全體女性年齡標準化發生率不是個人風險；抹片陽性不等於癌症，應依醫師安排確認及追蹤。有症狀或過往異常者不應只依公費週期安排。",
+        "本次為AI輔助官方來源核對，非醫師或公共衛生專業獨立審閱；癌症登記的整體年齡標準化率不能代替個人化風險。"
+      ],
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-02-28",
+      "professional_review": "pending"
+    },
+    {
+      "id": "TW-NAV-005",
+      "title": "子宮頸抹片：25至29歲女性",
+      "previous_body": "25至29歲女性每3年可使用一次公費子宮頸抹片；預約前確認最近一次檢查日期，並向健保特約院所或所在地衛生局、衛生所查詢服務。臺灣2023年癌症登記列子宮頸癌新發1,429例，女性年齡標準化發生率7.4／10萬女性。",
+      "body": "25至29歲女性每3年可使用一次公費子宮頸抹片；預約前先確認前次檢查日期，並向健保特約院所或所在地衛生局、衛生所查詢服務。自2027年1月1日起，若結果為「難判重做」，可在原院或改到其他醫療院所重做；跨院時先向原院索取載明結果的檢查紀錄結果表單或相關資料，交由新院所核對。臺灣2023年癌症登記列子宮頸侵襲癌新發1,429例，女性年齡標準化發生率7.4／10萬女性。",
+      "before_sha256": "11272df0d28f168e5ec67198af828f8607ca04f48259b05a4618e0153888a93f",
+      "after_sha256": "309390e80b2ef7322003f87dd0aa254502c1b0d36d9d9ff7d38c3c629d644126",
+      "prior_review_sha256": "f4b2921f25528d90d56fdd0c3a6197adab0d296995f0f0ca9246e2c307a54c31",
+      "source_ids": [
+        "hpa_cancer_screening_policy_2026",
+        "hpa_cervical_screening_service_20260911",
+        "hpa_cervical_followup_2026",
+        "hpa_preventive_service_rules_20261201",
+        "ch01_cancer_registry_2023_tables",
+        "hpa_cancer_registry_latest_20261129",
+        "hpa_preventive_service_faq_20261201"
+      ],
+      "frequency_assessment": "國健署截至2026-12-01列示的最新癌症登記為2023年（民國112年）：子宮頸侵襲癌1,429例，女性年齡標準化發生率7.4／10萬女性，依2000年世界標準人口計算且不含原位癌。癌登有超過兩年的資料收集與分析時滯；此全體女性統計不是25至29歲或個人的發生機率，也不是HPV感染盛行率或篩檢陽性率。公費補助年齡／間隔是行政資格，不能推算個人是否臨床上需要檢查。",
+      "statistics_assessed": [
+        {
+          "kind": "age_standardized_incidence",
+          "period": "2023（民國112年）",
+          "scope": "臺灣全國",
+          "population": "女性",
+          "event_definition": "癌症登記之子宮頸侵襲癌新發個案（不含原位癌）",
+          "numerator": 1429,
+          "denominator": null,
+          "value": 7.4,
+          "unit": "每10萬女性；年齡標準化發生率",
+          "standardization": "2000年世界標準人口",
+          "data_type": "全國癌症登記資料；行政登記病例數及標準化率，非抽樣調查或個人風險估計",
+          "accessed_at": "2026-12-01",
+          "limitations": "全體女性標準化率沒有提供本導航目標年齡或個別條件的分母；不代表個人發生機率、HPV感染盛行率或篩檢陽性率。癌症登記索引說明資料收集及品質分析需逾兩年。"
+        }
+      ],
+      "taiwan_context": "臺灣國健署提供子宮頸抹片與HPV公費篩檢，服務資格須依就醫年度確認。2027年規則與2026現行服務表不同；跨院重做時民眾需取得原院結果資料供新院核對。",
+      "changes": "以國健署現行服務表保留25至29歲補助間隔，補入自2027-01-01起「難判重做」可跨院重做及原院結果表單／相關資料的實際步驟；將統計明確寫為侵襲癌登記與女性標準化率。退休較舊的頁面來源ID，改用現行服務表、公告及問答集。",
+      "source_checks": [
+        {
+          "source_id": "hpa_cancer_screening_policy_2026",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=211",
+          "claim": "核對中央現行抹片補助間隔及一般建議。",
+          "supporting_passage": "國健署政策頁現行文字列25至29歲每3年補助一次、30歲以上每年補助一次，並建議25歲以上至少每3年接受一次抹片。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接讀取國健署官方頁面，確認政策頁仍列同一補助年齡與間隔；未把年度補助上限解讀成每年都需檢查。"
+        },
+        {
+          "source_id": "hpa_cervical_screening_service_20260911",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=198",
+          "claim": "核對現行子宮頸抹片與HPV公費服務表。",
+          "supporting_passage": "國健署服務表列25至29歲女性每3年一次抹片、30歲以上每年一次；35、45、65歲當年度一次HPV檢測。此為2026現行服務表，與2027年起的年齡核對問答分開說明。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接讀取國健署子宮頸篩檢服務頁，核對頁面表格所列抹片頻率及HPV年齡；未把2026表格當成2027新規。"
+        },
+        {
+          "source_id": "hpa_cervical_followup_2026",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=17947",
+          "claim": "核對異常結果與症狀的就醫提醒。",
+          "supporting_passage": "國健署說明抹片陽性不等於罹癌，應依醫師指示接受進一步檢查及回診追蹤；即使檢查正常，出現異狀仍應儘速就醫。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01讀取國健署官方衛教頁正文；不將一般衛教代替個案診斷或追蹤安排。"
+        },
+        {
+          "source_id": "hpa_preventive_service_rules_20261201",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=838&pid=20378",
+          "claim": "核對公告日期、頁面更新日期及新規施行日。",
+          "supporting_passage": "國健署公告發布日期為2026-10-08，頁面更新日期為2026-11-25，修正規範自2027-01-01生效；公告摘要用於確認日期，不用來推導問答集未載明的個別資格。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01核對國健署公告頁發布及更新欄位和公告正文；網站索引頁面可檢索正文完整呈現生效日。年齡區間及跨院作業另按同署2026-11-25問答集PDF核對。"
+        },
+        {
+          "source_id": "ch01_cancer_registry_2023_tables",
+          "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
+          "claim": "核對全國最新可用癌登年度、侵襲癌個案數與標準化率定義。",
+          "supporting_passage": "2023年女性子宮頸侵襲癌新發1,429例、年齡標準化發生率7.4／10萬女性；癌症登記發生資料不含原位癌，標準化使用2000年世界標準人口。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01重新讀取已登錄的衛福部／國健署官方癌登表，確認期間、病例數、率的單位、原位癌排除及標準人口；未重算原始資料。"
+        },
+        {
+          "source_id": "hpa_cancer_registry_latest_20261129",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=119",
+          "claim": "確認癌症登記資料截至本次查核的最新可用年度。",
+          "supporting_passage": "國健署癌症登記報告索引列112年（2023）報告為最新，發布日2025-12-30；癌症發生資料須配合就醫與治療流程收集、品質確認及分析，公布時程超過兩年。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01查閱國健署官方癌症登記報告索引；未將2024年子宮頸癌篩檢登記資料誤當成2024年癌症發生資料。"
+        },
+        {
+          "source_id": "hpa_preventive_service_faq_20261201",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=838&pid=20525",
+          "claim": "核對2027年HPV給付年齡計算，以及抹片／HPV難以判讀後跨院重做的攜帶資料要求。",
+          "supporting_passage": "官方問答集第1題列自2027年起依就醫年減出生年核對，區間為35至36、45至46、65至66，該年度一次；第9題允許抹片結果「難判重做」選擇其他院所，須由原院提供載明結果的檢查紀錄結果表單或相關資料，並明確說明HPV檢測比照辦理。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接核對國健署公告頁發布／更新日期及附件PDF第1題、第9題；HPV適用跨院流程依第9題末句，不自行延伸為個案臨床建議。"
+        }
+      ],
+      "retired_sources": [
+        {
+          "id": "hpa_cervical_screening_2026",
+          "reason": "本次改用國健署目前可直接查閱的2026子宮頸服務表，並分別引用2027公告、問答集及最新癌登索引支持現行資格與未來作業；舊來源物件保留供歷史追溯，不判定該官方網址失效。",
+          "replacement_ids": [
+            "hpa_cervical_screening_service_20260911"
+          ],
+          "prior_source_sha256": "7841073a99cfb79f5330592aac92e8565206ebb982394d38c8e408f2a02e5953"
+        }
+      ],
+      "limits": [
+        "此為全體女性年齡標準化發生率，不是25至29歲個人發生機率。公費間隔不涵蓋異常結果、症狀或個人手術史的追蹤；有症狀或曾異常請依醫囑，不要等下一個補助週期。",
+        "本次為AI輔助官方來源核對，非醫師或公共衛生專業獨立審閱；癌症登記的整體年齡標準化率不能代替個人化風險。"
+      ],
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-02-28",
+      "professional_review": "pending"
+    }
+  ],
+  "statistics": {
+    "period": "2023（民國112年）新發侵襲癌登記",
+    "scope": "臺灣全國",
+    "population": "女性",
+    "event_definition": "子宮頸侵襲癌新發病例；癌症登記不含原位癌",
+    "numerator": 1429,
+    "denominator": null,
+    "value": 7.4,
+    "unit": "每10萬女性；女性年齡標準化發生率",
+    "standardization": "2000年世界標準人口",
+    "data_type": "官方全國癌症登記，非抽樣調查、HPV感染盛行率或個人風險推估",
+    "source_ids": [
+      "ch01_cancer_registry_2023_tables",
+      "hpa_cancer_registry_latest_20261129"
+    ],
+    "accessed_at": "2026-12-01",
+    "limitations": "最新癌症登記仍為2023年，HPA說明資料收集及分析需逾兩年；沒有本導航年齡組或個人條件的分母，不用整體標準化率推算個人發生機率。113年（2024）篩檢登記是服務／篩檢資料，不能替代癌症發生率。"
+  },
+  "professional_review_pending": true,
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "scope": "需婦產科或公共衛生專業人員獨立複核臨床適用界線；本輪僅完成人工輔助官方來源核對。"
+  },
+  "publication_ready": false,
+  "unresolved_questions": [
+    "2027-01-01施行後規範或院所實際作業若有異動，需在下次複查時確認。",
+    "未取得正式婦產科或公共衛生專業審閱；不得把工程檢查或AI輔助來源核對當成專業審查。"
+  ]
+}

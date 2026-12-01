@@ -120,9 +120,15 @@ class CancerScreeningRecheckTests(unittest.TestCase):
             self.assertEqual(review["source_bundle_sha256"], self.batch["source_bundle_sha256"])
             self.assertEqual(row_id_sources(item_id, self.rows[item_id]), item["source_ids"])
         faq = self.sources["hpa_preventive_service_faq_20261125"]
-        self.assertEqual(faq["published_at"], DATE)
+        # Keep the 11/29 source snapshot immutable; the corrected dates belong
+        # to the source version rechecked and registered on 12/01.
+        self.assertEqual(faq["published_at"], "2026-11-29")
+        self.assertEqual(faq["last_updated_at"], "2026-11-29")
         self.assertEqual(faq["effective_at"], "2027-01-01")
         self.assertIn("35至36、45至46、65至66", faq["supports"])
+        current_faq = self.sources["hpa_preventive_service_faq_20261201"]
+        self.assertEqual(current_faq["published_at"], "2026-11-25")
+        self.assertEqual(current_faq["last_updated_at"], "2026-11-25")
 
     def test_2027_cervical_rules_are_separated_from_2026_service_and_clinical_advice(self):
         item = self.items["TW-01-018"]
