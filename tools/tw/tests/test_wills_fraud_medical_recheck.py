@@ -175,7 +175,14 @@ class WillsFraudMedicalRecheckTests(unittest.TestCase):
         key = 'TW-17-002'
         runtime = validate_runtime()
         item = copy.deepcopy(next(row for row in runtime['items'] if row['id'] == key))
-        record = next(row for row in load('localization/retroactive-review-register-20261019.json')['substantive_rechecks'] if row['id'] == key)
+        current_sha = hashlib.sha256(item['body'].encode()).hexdigest()
+        records = [row for row in load('localization/retroactive-review-register-20261019.json')['substantive_rechecks']
+                   if row['id'] == key and row['after_sha256'] == current_sha]
+        self.assertEqual(len(records), 1)
+        record = copy.deepcopy(records[0])
+        # The hypothetical next edit below keeps the current citations, so its
+        # test edge must not reuse retired-source metadata from this real review.
+        record['retired_sources'] = []
         changed = copy.deepcopy(item)
         changed['body'] += '\n\n僅供契約測試的正文差異。'
         changed['review_due_at'] = '2027-03-01'
