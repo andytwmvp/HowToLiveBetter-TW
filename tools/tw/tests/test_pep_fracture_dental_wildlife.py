@@ -19,8 +19,10 @@ IDS = {f'TW-13-{n:03}' for n in (31, 38, 41, 48)}
 class PepFractureDentalWildlifeTests(unittest.TestCase):
     def test_actionable_safety_boundaries(self):
         b = {i['id']: i['body'] for i in validate_runtime()['items']}
-        for text in ('不要等對方', '870', '依診斷日', '不是當年新感染發生數', '2025年12月1日', '急診'):
+        for text in ('不要等對方', '每次暴露分母', '不能計算某一次接觸的感染機率', '2025年10月31日修訂', '12月1日實施', '急診'):
             self.assertIn(text, b['TW-13-038'])
+        self.assertNotIn('870', b['TW-13-038'])
+        self.assertNotIn('941', b['TW-13-038'])
         for text in ('先打119', '骨頭', '不要為了找冰', '沒有變形'):
             self.assertIn(text, b['TW-13-041'])
         for text in ('讓牙根乾掉', '乾淨容器', '6,312', '19.9%', '30分鐘'):
