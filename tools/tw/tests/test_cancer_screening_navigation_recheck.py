@@ -117,9 +117,15 @@ class CancerScreeningNavigationRecheckTests(unittest.TestCase):
         baseline_register = json.loads(subprocess.check_output(
             ["git", "show", f"{CURRENT_BASE}:localization/retroactive-review-register-20261019.json"],
             cwd=ROOT, text=True))
-        new_rows = register["substantive_rechecks"][len(baseline_register["substantive_rechecks"]):]
+        # Select this batch by its unique evidence bundle. Later append-only reviews may
+        # already follow it in the register, so the batch must not be defined as the tail.
+        new_rows = [row for row in register["substantive_rechecks"]
+                    if row.get("source_bundle_path") == bundle_path]
+        baseline_batch_rows = [row for row in baseline_register["substantive_rechecks"]
+                               if row.get("source_bundle_path") == bundle_path]
 
         self.assertEqual(evidence["baseline_main_sha"], CURRENT_BASE)
+        self.assertEqual(baseline_batch_rows, [])
         self.assertEqual({row["id"] for row in evidence["items"]},
                          {"TW-NAV-005", "TW-NAV-006", "TW-NAV-007"})
         self.assertEqual({row["id"] for row in new_rows},
