@@ -90,6 +90,18 @@ def validate_runtime(root: Path = ROOT, today: date | None = None) -> dict:
     return validate_runtime_data(load_json(root / 'localization/tw-edition/runtime.json'), today)
 
 
+def validate_review_source_ids(review: dict, item: dict) -> None:
+    """Keep an optional review source-ID list aligned with the published runtime.
+
+    Older review files do not all carry ``source_ids``. Preserve that schema
+    compatibility, while rejecting stale or reordered lists when the field is
+    present.
+    """
+    review_source_ids = review.get('source_ids')
+    if review_source_ids is not None and review_source_ids != item.get('source_ids'):
+        raise ValueError('審閱來源ID與正式閱讀資料引用不一致')
+
+
 def publication_report(root: Path = ROOT, manifest: dict | None = None) -> dict:
     complete, blockers, entries = 0, [], []
     today = taipei_today()
@@ -122,6 +134,7 @@ def publication_report(root: Path = ROOT, manifest: dict | None = None) -> dict:
                 if item.get('target_path') != entry['target_path'] or item['body'] != target.read_text(encoding='utf-8') or item['reviewed_at'] != entry['verified_at']:
                     raise ValueError('閱讀內容、路徑或日期與審閱正文不一致')
                 review = load_json(safe_path(root, f'localization/reviews/{key}.json', 'localization/reviews/'))
+                validate_review_source_ids(review, item)
                 reviewed_urls = {source['url'] for source in review['source_checks']}
                 if not {sources[ref]['url'] for ref in item['source_ids']}.issubset(reviewed_urls):
                     raise ValueError('閱讀輸出引用尚未納入條目審閱的來源')

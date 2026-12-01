@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
+from recheck_history_assertions import assert_tracked_formal_items_follow_append_only_rechecks
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "40f82aac2e0b0b88f11fa3b1edae119df2a3f8ec"
@@ -102,11 +103,17 @@ class Chapter20InfantPreventionPublicationTests(unittest.TestCase):
         baseline_cleanups = self.base_register.get("reader_copy_cleanups", [])
         current_cleanups = self.register.get("reader_copy_cleanups", [])
         self.assertEqual(current_cleanups[:len(baseline_cleanups)], baseline_cleanups)
+        assert_tracked_formal_items_follow_append_only_rechecks(
+            self,
+            self.base_register.get("tracked_formal_items", []),
+            self.register.get("tracked_formal_items", []),
+            self.register["substantive_rechecks"][len(baseline_rows):],
+        )
         self.assertEqual(
             {key: value for key, value in self.register.items()
-             if key not in {"substantive_rechecks", "reader_copy_cleanups"}},
+             if key not in {"substantive_rechecks", "reader_copy_cleanups", "tracked_formal_items"}},
             {key: value for key, value in self.base_register.items()
-             if key not in {"substantive_rechecks", "reader_copy_cleanups"}},
+             if key not in {"substantive_rechecks", "reader_copy_cleanups", "tracked_formal_items"}},
         )
         base_item_ids = [row["id"] for row in self.base_runtime["items"]]
         current_item_ids = [row["id"] for row in self.runtime["items"]]
