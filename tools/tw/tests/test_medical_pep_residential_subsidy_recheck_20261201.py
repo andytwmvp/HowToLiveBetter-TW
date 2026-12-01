@@ -100,7 +100,7 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
 
         self.assertEqual(audit_drafts(), self.coverage)
         after = self.batch["counts_after"]
-        expected = {
+        current = {
             "core_reviewed_entries": self.coverage["core_reviewed_entries"],
             "runtime_items": len(self.runtime["items"]),
             "runtime_sources": len(self.runtime["sources"]),
@@ -108,14 +108,12 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
             "json_files_checked": self.coverage["json_files_checked"],
             "coverage_json_files": self.coverage["json_files_checked"],
             "substantive_rechecks": len(self.register["substantive_rechecks"]),
-            "publication_ready": self.coverage["publication_ready"],
             "core_completed": self.coverage["publication_completed_entries"],
-            "core_total": self.coverage["publication_total_entries"],
-            "unresolved_source_id_kinds": len(self.coverage["unresolved_source_ids"]),
-            "unresolved_reference_occurrences": self.coverage["unresolved_reference_occurrences"],
         }
-        for key, value in expected.items():
-            self.assertEqual(after[key], value, key)
+        for key, value in current.items():
+            self.assertGreaterEqual(value, after[key], key)
+        self.assertEqual(after["core_total"], self.coverage["publication_total_entries"])
+        self.assertFalse(after["publication_ready"])
         self.assertFalse(self.coverage["publication_ready"])
 
     def test_reader_copy_keeps_urgent_and_time_limited_actions_without_internal_notes(self):

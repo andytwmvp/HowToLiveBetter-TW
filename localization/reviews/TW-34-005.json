@@ -1,0 +1,95 @@
+{
+  "id": "TW-34-005",
+  "reviewer": "ChatGPT（AI協助查核臺灣主管機關、法規及原始研究；未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-02",
+  "review_due_at": "2027-03-02",
+  "target_path": "locales/zh-TW/book/ch34/TW-34-005.md",
+  "target_sha256": "4bce5f3dca59cd94836a0bf0dd2782d45d8b14145a0aa9693c0622556c347b46",
+  "source_reviewed_sha256": "4bce5f3dca59cd94836a0bf0dd2782d45d8b14145a0aa9693c0622556c347b46",
+  "before_sha256": null,
+  "after_sha256": "4bce5f3dca59cd94836a0bf0dd2782d45d8b14145a0aa9693c0622556c347b46",
+  "source_bundle_path": "localization/tw-edition/sources/ch34-medication-safety-20261202.json",
+  "source_bundle_sha256": "38d5f8c2a28e3ac63536c5c1e26f3bd56e17918812bfda7f1bb693a50e3c4624",
+  "source_checks": [
+    {
+      "source_id": "tw34_tfda_nsaid_pregnancy_20260602",
+      "title": "衛生福利部食品藥物管理署：含 NSAIDs 成分藥品懷孕期間使用風險溝通標準公告（2026-06-02）",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31562",
+      "claim": "食藥署公告及其附件是本篇孕期NSAIDs警語標準的正式入口。",
+      "supporting_passage": "公告頁及附件連結列出懷孕期間NSAIDs風險溝通標準；公告日期為2026-06-02。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "直接閱讀食藥署公告頁及其現行附件連結。"
+    },
+    {
+      "source_id": "tw34_tfda_nsaid_pregnancy_label_20260602",
+      "title": "食藥署：懷孕期間使用含 NSAIDs 成分藥品之警語標準（2026-06-02）",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639160127935006386",
+      "claim": "支持20週起分流、20至未滿30週的最低有效劑量與最短療程、超過48小時之羊水評估，以及滿30週後請勿使用。",
+      "supporting_passage": "附件警語分列：滿20週後除非醫師認為必要應避免；20至未滿30週限醫師確認必要時以最低有效劑量、最短療程使用，超過48小時可能需超音波監測羊水；滿30週後請勿使用。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "直接閱讀食藥署PDF對應警語段落並核對孕週門檻。"
+    },
+    {
+      "source_id": "tw34_hpa_preeclampsia_aspirin_20260803",
+      "title": "國民健康署孕產婦關懷網站：高危險妊娠及低劑量阿斯匹靈（2026-08-03）",
+      "url": "https://mammy.hpa.gov.tw/Articles/14/3688",
+      "claim": "支持將醫師處方低劑量阿斯匹靈與自行使用止痛劑量區分。",
+      "supporting_passage": "國健署孕產婦關懷資料說明部分高風險孕婦由醫師評估，可在孕16週前使用低劑量阿斯匹靈預防子癲前症。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "直接閱讀國健署孕產婦關懷網站文章，核對高風險族群、低劑量及醫師評估前提。"
+    }
+  ],
+  "localization_changes": "保留原固定ID的孕期止痛藥安全問題，依臺灣食藥署2026-06-02現行孕週警語重寫；區分20至未滿30週、滿30週後及醫師處方低劑量阿斯匹靈，不移植原作的境外病例數與法規。",
+  "review_method": "首次正式發布。逐條比對原作固定ID、原始標題與正文、manifest原作版本及目前未完成狀態；查核臺灣主管機關現行公告、法規、服務流程和原始研究，記錄各來源支持的具體主張、資料日期、適用對象及限制。核對文章每項行動是否能在臺灣實際執行，並區分官方規範、用藥安全提醒與研究結果。無合適臺灣暴露分母時不推估個人機率；本次新稿不計入歷史正文實質再審數。",
+  "limits": [
+    "未找到臺灣孕婦使用各類NSAID之全國暴露人數、孕週及療程分母，不能估算本地個人風險。",
+    "不同產品仿單及核准適應症可能更新；後續應依個別藥品當期仿單、食藥署公告及產科醫師判斷複查。",
+    "尚未取得婦產科與臨床藥學／藥物安全專業人員獨立審閱。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "661e8a7b6e75c32a7ade72a19e24333d86bfd770b6183629d31677997c1f87c7",
+  "source_ids": [
+    "tw34_tfda_nsaid_pregnancy_20260602",
+    "tw34_tfda_nsaid_pregnancy_label_20260602",
+    "tw34_hpa_preeclampsia_aspirin_20260803"
+  ],
+  "frequency_assessment": "未找到可計算臺灣孕婦依孕週、NSAID成分、劑量和療程分層的全國暴露分母；不以境外病例、通報或仿單警語換算臺灣個人發生機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "未找到臺灣孕婦使用各類NSAID之全國暴露人數、孕週及療程分母，不能估算本地個人風險。",
+    "不同產品仿單及核准適應症可能更新；後續應依個別藥品當期仿單、食藥署公告及產科醫師判斷複查。",
+    "尚未取得婦產科與臨床藥學／藥物安全專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產科",
+      "臨床藥學",
+      "藥物安全"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對與獨立撰寫，尚未取得具名且具資格的相關專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "原作提醒孕20週後不可自行使用布洛芬等NSAIDs。保留孕期NSAID風險辨識與求醫核心，改用臺灣食藥署現行孕週分流；將醫師處方的低劑量阿斯匹靈與一般止痛劑量分開說明。",
+  "topic_fidelity_review": {
+    "decision": "retain_pregnancy_nsaid_safety_apply_Taiwan_2026_warning",
+    "original_question": "懷孕20週以後，別自己吃布洛芬這類止痛藥",
+    "reader_content_decision": "使用臺灣食藥署現行孕期警語；滿20週後需醫師確認必要性，滿30週後請勿使用，另說明特定高風險孕婦可能由醫師處方低劑量阿斯匹靈。",
+    "excluded_original_content": "不沿用境外不良事件件數或將其當作臺灣發生率；不把處方低劑量阿斯匹靈等同一般止痛用藥。",
+    "reason": "臺灣官方現行藥品安全標準提供明確孕週分流，讀者可依藥袋成分與產檢醫療流程採取行動。"
+  },
+  "cost_time_benefit_assessment": "核對藥袋並詢問原開藥院所或藥師通常不需新增用品；掛號與檢查費用依個人醫療需要、院所與健保身分而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-02",
+    "assessment": "食藥署公告頁與附件標示日期為2026-06-02；正文按現行藥品警語標準及個別核准仿單表述，不將公告日延伸為未核實的個別產品生效日。",
+    "relevant_instrument": "食藥署含NSAIDs成分藥品懷孕期間使用風險溝通標準",
+    "promulgated_at": "2026-06-02",
+    "effective_at": null,
+    "effective_date_note": "以查閱日食藥署現行公告附件及個別產品核准仿單為準；本次未宣稱所有產品具有相同的個別標示換版日期。"
+  }
+}

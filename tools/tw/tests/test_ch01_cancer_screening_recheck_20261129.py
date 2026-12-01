@@ -183,7 +183,14 @@ class CancerScreeningRecheckTests(unittest.TestCase):
         # Later evidence batches add JSON files; this stage snapshot must not freeze the live total.
         self.assertGreaterEqual(self.coverage["json_files_checked"], after["json_files_checked"])
         self.assertGreaterEqual(self.coverage["registry_sources"], after["source_registry"])
-        self.assertEqual(self.coverage["core_reviewed_entries"], 351)
+        manifest = read_json(MANIFEST_PATH)["entries"]
+        current_core = sum(
+            1 for entry in manifest
+            if entry["status"] == "verified"
+            and entry["id"].startswith("TW-")
+            and not entry["id"].startswith("TW-NAV-")
+        )
+        self.assertEqual(self.coverage["core_reviewed_entries"], current_core)
         self.assertEqual(self.coverage["publication_total_entries"], 765)
         self.assertFalse(self.coverage["publication_ready"])
         self.assertEqual(audit_drafts(), self.coverage)
