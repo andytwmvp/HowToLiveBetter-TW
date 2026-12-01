@@ -9,7 +9,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
-from recheck_history_assertions import assert_append_only_rechecks
+from recheck_history_assertions import (
+    assert_append_only_rechecks,
+    assert_tracked_formal_items_follow_append_only_rechecks,
+)
 from review_contract import ROOT, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
@@ -270,7 +273,7 @@ class ChapterTwoSleepFoodPublicationTests(unittest.TestCase):
         base_runtime = read_json_from_git(BASE, "localization/tw-edition/runtime.json")
         base_register = read_json_from_git(BASE, REGISTER_PATH)
         current_register = read_json(REGISTER_PATH)
-        assert_append_only_rechecks(
+        appended_rechecks = assert_append_only_rechecks(
             self,
             base_register["substantive_rechecks"],
             current_register["substantive_rechecks"],
@@ -284,6 +287,14 @@ class ChapterTwoSleepFoodPublicationTests(unittest.TestCase):
         self.assertEqual(current_cleanups[:len(baseline_cleanups)], baseline_cleanups)
         baseline_without_rechecks.pop("reader_copy_cleanups", None)
         current_without_rechecks.pop("reader_copy_cleanups", None)
+        assert_tracked_formal_items_follow_append_only_rechecks(
+            self,
+            base_register["tracked_formal_items"],
+            current_register["tracked_formal_items"],
+            appended_rechecks,
+        )
+        baseline_without_rechecks.pop("tracked_formal_items")
+        current_without_rechecks.pop("tracked_formal_items")
         self.assertEqual(current_without_rechecks, baseline_without_rechecks)
         self.assertEqual(self.coverage, audit_drafts())
         self.assertFalse(self.coverage["publication_ready"])

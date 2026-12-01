@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "stage": "第13章高風險熱中暑急救實質再審",
+  "reviewed_at": "2026-12-01",
+  "review_due_at": "2027-03-01",
+  "baseline_main_sha": "cf805fb87fce878420cca53c0428c33ffa011dfa",
+  "scope": "依台灣現行急救資訊及一般急救指引，重新審查TW-13-022的意識異常、冷水浸泡、呼吸道安全、替代降溫與監測資料。source_checked不代表取得獨立專業簽證。",
+  "counts_before": {
+    "core_reviewed_entries": 351,
+    "runtime_items": 362,
+    "runtime_sources": 1544,
+    "source_registry": 1627,
+    "json_files_checked": 753,
+    "substantive_rechecks": 458,
+    "publication_ready": false,
+    "core_completed": 351,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 753
+  },
+  "counts_after": {
+    "core_reviewed_entries": 351,
+    "runtime_items": 362,
+    "runtime_sources": 1549,
+    "source_registry": 1632,
+    "json_files_checked": 755,
+    "substantive_rechecks": 459,
+    "publication_ready": false,
+    "core_completed": 351,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 755
+  },
+  "new_source_ids": [
+    "ch13_heat_hpa_firstaid_20261201",
+    "ch13_heat_niosh_20261201",
+    "ch13_heat_aha_firstaid_20261201",
+    "ch13_heat_wms_guideline_20261201",
+    "ch13_heat_monitor_metadata_20261201"
+  ],
+  "retired_from_items": [
+    "ch13_heat_hpa_firstaid_20261110",
+    "ch13_heat_niosh_20261110"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/ch13-heatstroke-cooling-recheck-20261201.json",
+  "source_bundle_sha256": "5516a28dae352ccf1773fe5d9020590686388eab58c8d9533aa740c5f9cb69d5",
+  "items": [
+    {
+      "id": "TW-13-022",
+      "title": "高溫下出現意識異常，先打119並盡快降溫",
+      "status": "ai_source_rechecked_professional_pending",
+      "prior_revision": "886a47907fa0a70b9e9889357ccd2c92411ba519",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a0fd33a0e605f69bc09f666f2041a0ac30d6b87c2914f9c6a8b8f1204f5fe93a",
+      "before_sha256": "c0bf50cefc8832455ce775bb4916893c12536e0267c7e5e96110efc031e6e1bf",
+      "after_sha256": "d29964c8ff2fa6c9d25d076b6a70e9623314334addc27025ae53339ecf647d68",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-03-01",
+      "prior_reviewed_at": "2026-11-10",
+      "prior_review_due_at": "2027-02-10",
+      "prior_source_reviewed_sha256": "c0bf50cefc8832455ce775bb4916893c12536e0267c7e5e96110efc031e6e1bf",
+      "previous_body": "<!-- TW-ID: TW-13-022 -->\n\n# 高溫下出現意識異常，先打119並盡快降溫\n\n## 先做什麼\n\n在戶外工作、運動、排隊，或待在悶熱的室內後，如果有人突然混亂、昏倒、抽搐、走不穩或反應變差，先請旁人打119，並馬上協助降溫。不要等量到特定體溫，也不要因為患者還在流汗就排除熱中暑；中暑也可能大量流汗。\n\n## 處理步驟\n\n把患者移到陰涼通風或有冷氣的地方，旁人立即打119，另一人鬆開多餘衣物並協助快速降溫。國健署指出，嚴重中暑以冷水浸泡降溫最快；只有在有人能全程扶穩頭部、確保口鼻持續離水，且患者沒有抽搐或呼吸不穩時，才考慮浸泡。若不能確保這些條件，尤其患者昏迷、抽搐或呼吸不穩，就不要浸泡，改用冷水淋濕皮膚並搧風；必要時用包布冰袋放在頸部、腋下或鼠蹊部。由一人持續看顧患者呼吸，救護人員到場前持續降溫，不要為降溫延誤通報，也不要讓患者獨處。\n\n意識不清、吞嚥困難或一直嘔吐的人，不要餵水或灌水。若患者失去意識但仍正常呼吸，依119派遣員指示側躺並維持呼吸道暢通；若沒有正常呼吸，立即告知119，開擴音並依派遣員指示開始CPR，請旁人拿AED。\n\n## 熱傷害統計與平時準備\n\n政府資料開放平台的熱傷害監測資料，彙整疾管署即時疫情監視及預警系統中部分院所的急診就醫紀錄，包含中暑、熱暈厥、熱痙攣、熱衰竭及其他熱傷害或過熱診斷。平台標示截至2026年10月26日的資料中，2026年1月1日至10月26日共2,919人次，2025年全年3,496人次、2024年全年3,942人次。這些是受監測院所的人次，不是全國所有醫院的總量、不同患者人數或單一中暑診斷；2026年只涵蓋部分年度，不能直接和完整年度比較趨勢。資料也沒有高溫暴露時間或全人口分母，不能據此推算個人發生率。身體出現上述警訊時，先打119和降溫，不必等候或查詢統計。\n\n先移到陰涼處、濕潤皮膚和搧風不需要特殊設備。戶外工作、運動或辦活動前，安排陰涼休息處、飲水、通報分工和可用的降溫方式；工作場所依現場風險做好高溫作業防護。必要時叫救護車，不要因擔心費用而延誤急救。\n\n## 常見錯誤\n\n不要用退燒藥取代降溫，也不要用酒精擦拭。意識改變不是單靠補水就能處理的狀況；即使患者後來清醒，也不要讓他獨自離開或立即回去工作，應交由救護人員評估。若症狀可能是中風、心臟病或其他急症，119同樣能協助判斷與送醫。\n\n## 參考資料\n\n- [國民健康署：熱傷害急救處理](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=10751&sid=18379)：嚴重中暑需快速降溫；冷水浸泡較快，無法浸泡時可用冷水淋濕皮膚並搧風，意識不清或抽搐時先求援並維持呼吸道安全。\n- [政府資料開放平台：熱傷害人次監測數據](https://data.gov.tw/dataset/157637)：說明資料只涵蓋部分院所，並包含多類熱傷害診斷；不是全國完整病例數或唯一病人數。\n- [美國職業安全衛生研究所：熱相關疾病與急救](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)：熱中暑可能大量流汗；立即求援並快速降溫。求援電話依台灣情況使用119。\n",
+      "body": "<!-- TW-ID: TW-13-022 -->\n\n# 高溫下出現意識異常，先打119並盡快降溫\n\n## 先做什麼\n\n在戶外工作、運動、排隊、騎車或待在悶熱室內後，如果有人突然混亂、昏倒、抽搐、走不穩或反應變差，可能是重症熱傷害。請旁人立即打119，並在安全範圍內開始降溫；不要等量到特定體溫，中暑也可能大量流汗；不要因為患者還在流汗就排除熱中暑。\n\n## 處理步驟\n\n把患者移到陰涼通風或有冷氣的地方，鬆開多餘衣物。一人打119並依派遣員指示，另一人協助降溫；說明患者剛才的高溫曝露、意識狀態和呼吸情形。若患者沒有正常呼吸或只剩喘息，優先依119派遣指示CPR、請旁人取AED；不要讓降溫步驟妨礙急救。\n\n嚴重熱中暑需要快速降溫。國健署指出，冷水浸泡頸部以下、頭部保持水面上，是最快的降溫方式。若有足夠人手能全程扶穩並看顧患者，確保口鼻一直離水、持續觀察呼吸，而且不妨礙119指示、CPR或AED，可考慮浸泡；意識混亂是立即求援和降溫的警訊，不代表要等送醫後才處理。若患者叫不醒、正在抽搐、反覆嘔吐、呼吸不穩，或現場無法持續確保口鼻離水與呼吸道安全，就不要泡水，改用冷水淋濕大面積皮膚並搧風。不要讓患者獨處；救護人員到場前，在不妨礙急救的情況下持續降溫。\n\n意識不清、吞嚥困難或一直嘔吐的人，不要餵水或灌水，也不要給運動飲料或食物。若患者失去意識但仍正常呼吸，依119派遣員指示維持呼吸道暢通並採側躺；若沒有正常呼吸，立即告知119並依指示CPR、使用AED。即使患者中途清醒，也不要讓他自行步行或離開現場，應交由救護人員評估。\n\n## 熱傷害統計與平時準備\n\n截至2026年12月1日，政府資料開放平台列出的最新熱傷害監測資源仍截至2026年10月26日。依該官方CSV加總，受監測院所2024年有3,942人次、2025年有3,496人次、2026年1月1日至10月26日有2,919人次。資料來自疾管署即時疫情監視及預警系統，未涵蓋所有醫療院所，且合併中暑、熱暈厥、熱痙攣、熱衰竭及其他熱影響或過熱診斷；它不是全國完整數字、熱中暑單一診斷或不重複患者數。資料沒有全人口或高溫曝露分母，不能拿來推算個人發生率；2026年也只涵蓋部分年度，不能直接和完整年度比較。\n\n戶外工作、運動或辦活動前，可先安排陰涼休息處、飲水、通報分工與可用的降溫方式；工作場所依高溫作業風險做好防護。移到陰涼處、淋濕皮膚和搧風通常不需特殊設備。必要時叫救護車，不要因擔心費用而延誤急救。\n\n## 常見錯誤\n\n不要用退燒藥取代降溫，也不要用酒精擦拭。不要只靠是否出汗、皮膚是否乾燥或單次量到的體溫判斷嚴重程度。不要為了尋找特定降溫設備而延誤119或冷水淋濕、搧風等可立即採用的方式。若症狀也可能來自中風、心臟病或其他急症，仍應先求援，由醫療人員評估。\n\n## 參考資料\n\n- [衛生福利部國民健康署：熱傷害急救處理](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=10751&sid=18379)：列出移至陰涼處、鬆開衣物、冷水浸泡或淋水搧風、意識不清或劇烈痙攣時求援並維持呼吸道，以及119求援方式。\n- [美國心臟協會與美國紅十字會：2024急救指引](https://cpr.heart.org/en/resuscitation%20science/2024%20first%20aid%20guidelines)：將意識改變列為熱中暑急症，建議呼叫緊急服務並立即主動降溫；以冷水浸泡或其他可行方式處理。研究對死亡、器官損傷及不良結果的比較證據仍有限。\n- [荒野醫學會：2024熱傷害預防與治療臨床指引](https://journals.sagepub.com/doi/10.1177/10806032241227924)：提供浸泡與淋水搧風等降溫方式的臨床建議；野外急救原則不能取代台灣119與現場呼吸道安全判斷。\n- [美國國家職業安全衛生研究所：熱相關疾病與急救](https://www.cdc.gov/niosh/heat-stress/about/illnesses.html)：說明熱中暑可能大量流汗，並建議立即求援、陪伴患者及快速降溫；求援電話依台灣情況使用119。\n- [政府資料開放平台：熱傷害人次監測數據](https://data.gov.tw/dataset/157637)：列出監測範圍、多類診斷、最新資源日期與資料限制；數值是就醫人次，不是全國完整病例或個人發生率。\n- [國防部全民安全指引：失去意識的處理](https://prepare.mnd.gov.tw/casualty-care-procedures)：無反應時呼叫119、確認正常呼吸，並依情況CPR、AED或側躺維持呼吸道。\n- [南投縣政府消防局：瀕死式喘息與CPR、AED](https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625)：瀕死式喘息不屬正常呼吸，須呼救、撥119並依指示CPR及使用AED。\n",
+      "previous_source_ids": [
+        "ch13_heat_hpa_firstaid_20261110",
+        "ch13_heat_niosh_20261110",
+        "ch13_heat_monitor_csv_20261110"
+      ],
+      "previous_review_claims": [
+        "國健署熱傷害急救處理頁（更新日期2026-01-21）指出嚴重中暑須快速降溫；冷水浸泡最快且頭部需保持水面上，無法浸泡時可冷水潑濕並搧風；失去意識或劇烈痙攣時先求援、維持呼吸道並送醫。",
+        "NIOSH 2026-03-03更新頁列出熱中暑可有意識混亂、昏迷、抽搐、極高體溫，也可能大量流汗；須立即求援、陪伴並快速降溫。",
+        "資料集說明數據來自疾管署即時疫情監視及預警系統、未涵蓋所有醫療院所，且ICD-9-CM分類包含多種熱及光之影響與過熱診斷。"
+      ],
+      "prior_source_checks": [
+        {
+          "source_id": "ch13_heat_hpa_firstaid_20261110",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=10751&sid=18379",
+          "claim": "國健署熱傷害急救處理頁（更新日期2026-01-21）指出嚴重中暑須快速降溫；冷水浸泡最快且頭部需保持水面上，無法浸泡時可冷水潑濕並搧風；失去意識或劇烈痙攣時先求援、維持呼吸道並送醫。",
+          "supporting_passage": "國健署官方頁相關急救段落：嚴重中暑快速降溫，冷水浸泡頭部保持水面上；無法浸泡時冷水潑濕並搧風；失去意識或劇烈痙攣時求援、暢通呼吸道並送醫；不使用酒精或退燒藥。",
+          "accessed_at": "2026-11-10",
+          "retrieval_method": "2026-11-10重新開啟國健署官方HTML並核對更新日期及急救段落。讀者版將浸泡限於有人全程扶穩頭部、確保口鼻離水且沒有抽搐或呼吸不穩；無法確保呼吸道安全時改採淋水與搧風，避免一般民眾造成嗆水。"
+        },
+        {
+          "source_id": "ch13_heat_niosh_20261110",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "claim": "NIOSH 2026-03-03更新頁列出熱中暑可有意識混亂、昏迷、抽搐、極高體溫，也可能大量流汗；須立即求援、陪伴並快速降溫。",
+          "supporting_passage": "官方頁熱中暑症狀及急救段落：可能意識混亂、昏迷、抽搐或大量流汗；立即呼叫緊急醫療服務、留在患者身旁、移到陰涼處、鬆開衣物並快速以冷水、濕布或風扇降溫。美國911不套用，台灣使用119。",
+          "accessed_at": "2026-11-10",
+          "retrieval_method": "2026-11-10直接重新讀取NIOSH官方HTML及2026-03-03更新日期；僅採一般急救原則，不採用美國求援電話或統計。"
+        },
+        {
+          "source_id": "ch13_heat_monitor_csv_20261110",
+          "url": "https://data.gov.tw/dataset/157637",
+          "claim": "資料集說明數據來自疾管署即時疫情監視及預警系統、未涵蓋所有醫療院所，且ICD-9-CM分類包含多種熱及光之影響與過熱診斷。",
+          "supporting_passage": "資料集說明、備註及資源標題（截至2026-10-26）；Big5官方CSV共29,309列含表頭，SHA-256 de59b386382753110b1b0be3ded3debba2102661385b614a0e6921af11ae76b8。SUM_of_count按年加總：2024年3,942、2025年3,496、2026年1月1日至10月26日2,919人次。未提供高溫暴露或全人口分母，亦無唯一患者識別。",
+          "accessed_at": "2026-11-10",
+          "retrieval_method": "2026-11-10直接閱讀data.gov.tw資料集說明、截至2026-10-26資源標題並下載官方CSV；重現記錄編碼、檔案SHA、列數及按年加總，保留平台明示的部分院所和多類診斷限制，不將人次換算成發生率。"
+        }
+      ],
+      "source_ids": [
+        "ch13_heat_hpa_firstaid_20261201",
+        "ch13_heat_niosh_20261201",
+        "ch13_heat_aha_firstaid_20261201",
+        "ch13_heat_wms_guideline_20261201",
+        "ch13_heat_monitor_metadata_20261201",
+        "ch13_heat_monitor_csv_20261110",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr"
+      ],
+      "new_source_ids": [
+        "ch13_heat_hpa_firstaid_20261201",
+        "ch13_heat_niosh_20261201",
+        "ch13_heat_aha_firstaid_20261201",
+        "ch13_heat_wms_guideline_20261201",
+        "ch13_heat_monitor_metadata_20261201"
+      ],
+      "source_records_reused": [
+        "ch13_heat_monitor_csv_20261110",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_heat_hpa_firstaid_20261201",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=10751&sid=18379",
+          "claim": "國健署現行熱傷害急救頁指出移至陰涼處、鬆衣、冷水浸泡頭部保持水面上；若不能浸泡可冷水潑濕並搧風；意識不清或劇烈痙攣先求援、維持呼吸道並送醫，清醒前不飲水。",
+          "supporting_passage": "官方頁面發布2021-06-10、更新2026-01-21；第441至446行列出中重度熱傷害降溫方法、失去意識或劇烈痙攣處理、持續降溫及119。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接讀取國健署官方HTML第418至449行，核對發布、更新日期和急救步驟。"
+        },
+        {
+          "source_id": "ch13_heat_niosh_20261201",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "claim": "熱中暑可以仍在流汗，並可能伴隨意識混亂、昏迷或抽搐；應立即求援、陪同並快速降溫。",
+          "supporting_passage": "NIOSH熱中暑症狀與急救章節；僅作一般急救資訊，撥號依台灣使用119。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接重讀NIOSH官方HTML的熱中暑症狀與急救段落；限定為一般急救參考，服務流程改依台灣119。"
+        },
+        {
+          "source_id": "ch13_heat_aha_firstaid_20261201",
+          "url": "https://cpr.heart.org/en/resuscitation%20science/2024%20first%20aid%20guidelines",
+          "claim": "意識改變的熱中暑須啟動緊急服務；頸部以下冷水浸泡是可考慮的立即主動降溫方式，無法浸泡時使用其他主動降溫。",
+          "supporting_passage": "2024指引7.9節建議2至6。第745至747行說明多數證據來自健康志願者，死亡、器官傷害及不良結果資料有限；第751至764行列出急救建議及限制。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接讀取官方指引7.9節、建議表及證據限制段落；美國急救電話和醫療制度不套用台灣。"
+        },
+        {
+          "source_id": "ch13_heat_wms_guideline_20261201",
+          "url": "https://journals.sagepub.com/doi/10.1177/10806032241227924",
+          "claim": "臨床指引建議快速冷水浸泡；無法浸泡可將大面積皮膚淋濕並搧風；浸泡期間不可讓患者無人照看，需保護頭部和氣道。",
+          "supporting_passage": "2024指引有關冷水浸泡、蒸發與對流降溫、頭部保護和避免吸入／溺水的段落；期刊站本輪存取逾時，記錄限制。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30與2026-12-01核對期刊指引之患者安全、浸泡和蒸發降溫段落；本輪期刊網站開啟逾時，使用已讀取段落及當日官方搜尋摘要交叉確認，不引用無法重新取得的附加材料。"
+        },
+        {
+          "source_id": "ch13_heat_monitor_metadata_20261201",
+          "url": "https://data.gov.tw/dataset/157637",
+          "claim": "截至2026-12-01，資料集頁最新資源標示截至2026-10-26；平台說明其為部分院所趨勢監測且包含多種診斷。",
+          "supporting_passage": "data.gov.tw資料集頁面第36至38、66至79、97至99及115至118行；metadata更新2026-10-29 16:41，更新頻率不定期。",
+          "accessed_at": "2026-12-01",
+          "retrieval_method": "2026-12-01直接讀取政府資料開放平台資料集說明、資源標籤、更新頻率與備註；頁面顯示最新資源仍截至2026-10-26。未於本輪重新下載CSV，數值沿用2026-11-10實際下載且保留SHA-256的Big5快照。"
+        },
+        {
+          "source_id": "ch13_heat_monitor_csv_20261110",
+          "url": "https://data.gov.tw/dataset/157637",
+          "claim": "官方CSV監測人次按年加總為2024年3,942、2025年3,496、2026年1月1日至10月26日2,919；不是全國完整總數、唯一患者或熱中暑單一診斷。",
+          "supporting_passage": "2026-11-10下載的Big5官方CSV共29,309列含表頭，SHA-256 de59b386382753110b1b0be3ded3debba2102661385b614a0e6921af11ae76b8；SUM_of_count按年份加總如上。",
+          "accessed_at": "2026-11-10",
+          "retrieval_method": "沿用2026-11-10已實際下載的官方CSV快照及列數、SHA-256與按年加總；本輪未重新下載，並重新核對平台頁仍列同一資源。"
+        },
+        {
+          "source_id": "ch13_firstaid_mnd",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "無反應時打119並確認正常呼吸；無正常呼吸時CPR/AED，有正常呼吸時依指示側躺及維持呼吸道。",
+          "supporting_passage": "國防部全民安全指引失去意識處理段落。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "重用來源登錄所留2026-11-04讀取的台灣官方急救段落。"
+        },
+        {
+          "source_id": "ch13_firstaid_ntfd_cpr",
+          "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625",
+          "claim": "瀕死式或喘息式呼吸不是正常呼吸，應打119、CPR並取得AED。",
+          "supporting_passage": "南投縣政府消防局急救教學HTML之喘息、CPR及AED說明。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "重用來源登錄所留2026-11-04直接讀取的地方消防機關急救教學。"
+        }
+      ],
+      "retired_sources": [
+        {
+          "id": "ch13_heat_hpa_firstaid_20261110",
+          "replacement_ids": [
+            "ch13_heat_hpa_firstaid_20261201"
+          ],
+          "reason": "重讀現行國健署官方急救頁並調整浸泡安全分流；舊快照保留於歷史。",
+          "prior_source_sha256": "b7813a6a6508e4f609b229e3e8916bb905549e5f78fc138db110489a021c8131"
+        },
+        {
+          "id": "ch13_heat_niosh_20261110",
+          "replacement_ids": [
+            "ch13_heat_niosh_20261201"
+          ],
+          "reason": "重新核對現行NIOSH熱傷害資訊；只保留一般急救主張，非台灣制度或統計。",
+          "prior_source_sha256": "ee11e5ea69e4b8d01df34a4bb78176093fc07343ac03e602d14118d346af4f02"
+        }
+      ],
+      "source_reviewed_sha256": "d29964c8ff2fa6c9d25d076b6a70e9623314334addc27025ae53339ecf647d68",
+      "legal_temporal_checks": [],
+      "statistics_assessed": [
+        {
+          "topic": "台灣熱傷害監測急診就醫人次；非熱中暑單一診斷發生率",
+          "value": "3942",
+          "unit": "部分監測院所急診就醫人次",
+          "period": "2024全年",
+          "geographic_scope": "疾管署即時疫情監視及預警系統納入的部分院所；平台明示未涵蓋所有醫療院所",
+          "population": "按官方CSV的ICD-9-CM熱及光之影響／過熱類別登錄之監測急診就醫人次；無唯一患者識別",
+          "numerator": 3942,
+          "denominator": null,
+          "denominator_definition": "未提供全人口、高溫曝露人時或唯一就醫者分母，不能計算發生率或個人機率。",
+          "event_definition": "官方資料合併多類中暑、熱暈厥、熱痙攣、熱衰竭、其他熱與光之影響及過熱診斷，不是熱中暑單一診斷。",
+          "data_type": "台灣官方行政監測CSV；依SUM_of_count按年份加總",
+          "source_ids": [
+            "ch13_heat_monitor_csv_20261110",
+            "ch13_heat_monitor_metadata_20261201"
+          ],
+          "sources_examined_for_frequency": [
+            "ch13_heat_monitor_csv_20261110",
+            "ch13_heat_monitor_metadata_20261201"
+          ],
+          "accessed_at": "2026-12-01",
+          "snapshot_downloaded_at": "2026-11-10",
+          "snapshot_sha256": "de59b386382753110b1b0be3ded3debba2102661385b614a0e6921af11ae76b8",
+          "snapshot_rows_including_header": 29309,
+          "limitations": "平台監測涵蓋部分院所與多類熱傷害／過熱診斷，不是全國完整人次、熱中暑單一診斷或不重複患者。無人口或曝露分母，不估個人發生率。本輪重核平台metadata，未重新下載CSV；沿用2026-11-10已保存並驗證SHA-256的快照。"
+        },
+        {
+          "topic": "台灣熱傷害監測急診就醫人次；非熱中暑單一診斷發生率",
+          "value": "3496",
+          "unit": "部分監測院所急診就醫人次",
+          "period": "2025全年",
+          "geographic_scope": "疾管署即時疫情監視及預警系統納入的部分院所；平台明示未涵蓋所有醫療院所",
+          "population": "按官方CSV的ICD-9-CM熱及光之影響／過熱類別登錄之監測急診就醫人次；無唯一患者識別",
+          "numerator": 3496,
+          "denominator": null,
+          "denominator_definition": "未提供全人口、高溫曝露人時或唯一就醫者分母，不能計算發生率或個人機率。",
+          "event_definition": "官方資料合併多類中暑、熱暈厥、熱痙攣、熱衰竭、其他熱與光之影響及過熱診斷，不是熱中暑單一診斷。",
+          "data_type": "台灣官方行政監測CSV；依SUM_of_count按年份加總",
+          "source_ids": [
+            "ch13_heat_monitor_csv_20261110",
+            "ch13_heat_monitor_metadata_20261201"
+          ],
+          "sources_examined_for_frequency": [
+            "ch13_heat_monitor_csv_20261110",
+            "ch13_heat_monitor_metadata_20261201"
+          ],
+          "accessed_at": "2026-12-01",
+          "snapshot_downloaded_at": "2026-11-10",
+          "snapshot_sha256": "de59b386382753110b1b0be3ded3debba2102661385b614a0e6921af11ae76b8",
+          "snapshot_rows_including_header": 29309,
+          "limitations": "平台監測涵蓋部分院所與多類熱傷害／過熱診斷，不是全國完整人次、熱中暑單一診斷或不重複患者。無人口或曝露分母，不估個人發生率。本輪重核平台metadata，未重新下載CSV；沿用2026-11-10已保存並驗證SHA-256的快照。"
+        },
+        {
+          "topic": "台灣熱傷害監測急診就醫人次；非熱中暑單一診斷發生率",
+          "value": "2919",
+          "unit": "部分監測院所急診就醫人次",
+          "period": "2026-01-01至2026-10-26",
+          "geographic_scope": "疾管署即時疫情監視及預警系統納入的部分院所；平台明示未涵蓋所有醫療院所",
+          "population": "按官方CSV的ICD-9-CM熱及光之影響／過熱類別登錄之監測急診就醫人次；無唯一患者識別",
+          "numerator": 2919,
+          "denominator": null,
+          "denominator_definition": "未提供全人口、高溫曝露人時或唯一就醫者分母，不能計算發生率或個人機率。",
+          "event_definition": "官方資料合併多類中暑、熱暈厥、熱痙攣、熱衰竭、其他熱與光之影響及過熱診斷，不是熱中暑單一診斷。",
+          "data_type": "台灣官方行政監測CSV；依SUM_of_count按年份加總",
+          "source_ids": [
+            "ch13_heat_monitor_csv_20261110",
+            "ch13_heat_monitor_metadata_20261201"
+          ],
+          "sources_examined_for_frequency": [
+            "ch13_heat_monitor_csv_20261110",
+            "ch13_heat_monitor_metadata_20261201"
+          ],
+          "accessed_at": "2026-12-01",
+          "snapshot_downloaded_at": "2026-11-10",
+          "snapshot_sha256": "de59b386382753110b1b0be3ded3debba2102661385b614a0e6921af11ae76b8",
+          "snapshot_rows_including_header": 29309,
+          "limitations": "平台監測涵蓋部分院所與多類熱傷害／過熱診斷，不是全國完整人次、熱中暑單一診斷或不重複患者。無人口或曝露分母，不估個人發生率。本輪重核平台metadata，未重新下載CSV；沿用2026-11-10已保存並驗證SHA-256的快照。 2026資料僅至10月26日，不能與2024、2025全年直接比較。"
+        }
+      ],
+      "taiwan_context": "台灣高溫高濕季節的戶外工作、騎車、運動、排隊及通風不良室內；先打119並立即降溫，依現場人力和患者呼吸道安全選擇浸泡或淋水搧風。",
+      "taiwan_context_assessment": "台灣濕熱季節的戶外工作、運動、騎車、排隊及悶熱室內都可能發生熱暴露；正文以台灣119及國健署急救步驟優先，將海外指引限於一般降溫方法，並依現場人力、抽搐、嘔吐和呼吸道安全分流。",
+      "frequency_assessment": "沒有可用來估算台灣個人熱中暑發生率的可信分母。data.gov.tw最新資源截至2026-10-26，提供部分院所、合併多診斷的急診人次，不是全國病例或唯一患者；不以人次推算個人機率。",
+      "changes": "修正舊文將意識混亂、昏迷、抽搐或呼吸不穩概括為同一類而一律排除浸泡的分流：把意識混亂列為立即求援與降溫警訊；浸泡須全程確保頭部口鼻離水並觀察呼吸；叫不醒、抽搐、反覆嘔吐、呼吸不穩或不能安全看顧時改用冷水淋濕大面積皮膚並搧風。重申119、呼吸道與CPR/AED優先；移除局部冰袋作為一般讀者核心處置的描述，避免與專業指引適用情境差異混淆。統計仍標示部分院所、多類診斷與無分母限制。修復review來源ID與runtime不一致。",
+      "limits": [
+        "冷水浸泡的效益主要以降溫速度等結果評估；AHA／紅十字會指出可用來比較死亡、器官損傷及不良事件的研究有限，部分證據來自健康志願者。",
+        "意識混亂是熱中暑急症警訊，需立即求援與降溫；浸泡要全程確保頭部和口鼻離水並觀察呼吸。叫不醒、抽搐、反覆嘔吐、呼吸不穩或無法安全看顧者不應浸泡，改用淋水搧風並依119派遣指示。",
+        "官方熱傷害監測涵蓋部分院所及多類診斷，非全國總數或唯一患者；未提供人口或高溫曝露分母，不能推估個人機率。",
+        "本次為AI輔助來源核對，尚未取得獨立急救、醫療、職安或流行病學專業審閱。"
+      ],
+      "unresolved_questions": [
+        "未取得獨立急救／醫療專業對一般民眾在不同意識狀態下是否適合浸泡的審閱。",
+        "本輪未重新下載平台CSV；如平台更新資源，應重新核對列數、SHA、期間及加總。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "requested_domains": [
+          "急救／緊急醫療",
+          "職業安全衛生",
+          "流行病學"
+        ]
+      },
+      "review_path": "localization/reviews/TW-13-022.json",
+      "source_bundle_path": "localization/tw-edition/sources/ch13-heatstroke-cooling-recheck-20261201.json",
+      "source_bundle_sha256": "5516a28dae352ccf1773fe5d9020590686388eab58c8d9533aa740c5f9cb69d5",
+      "review_sha256": "69c3cf487b7f62548fe555bffc651da40de41d30b5d64b0f0598ba34921db9a9",
+      "review_method": "2026-12-01重讀固定ID原作主題、現行正文、前次review與回溯歷史；直接核對國健署2026-01-21急救頁、NIOSH熱傷害頁、AHA／美國紅十字會2024指引、政府資料開放平台metadata和舊CSV驗證快照，並以2026-11-30已讀取的WMS 2024指引、國防部全民安全指引及南投縣消防局急救資料交叉檢視。逐項核對意識異常、呼吸道安全、冷水浸泡與替代降溫、119、補水禁忌、監測範圍、事件定義、分母和年度期間。未取得獨立醫療、急救、職安或流行病學專業審閱。",
+      "localization_changes": "修正浸泡分流：區分意識混亂與叫不醒；意識混亂是立即求援與降溫警訊，若能安全扶穩頭部、保持口鼻離水並持續觀察呼吸，可考慮頸部以下浸泡；叫不醒、抽搐、反覆嘔吐、呼吸不穩或現場無法安全看顧時改用冷水淋濕大面積皮膚並搧風。明確以119及CPR/AED、呼吸道安全優先，並避免為找設備延誤降溫。新增AHA／紅十字會及荒野醫學會指引，說明冷水浸泡的證據與安全限制；保留台灣國健署和119優先。重新核對官方監測平台；最新資源仍截至2026-10-26，數字沿用2026-11-10已驗證CSV快照並明示本輪沒有重新下載。修復review來源ID，使其與正式runtime一致。"
+    }
+  ],
+  "professional_review_pending": [
+    "TW-13-022"
+  ],
+  "publication_ready": false,
+  "unresolved_questions": [
+    "未取得獨立急救／醫療專業對一般民眾在不同意識狀態下是否適合浸泡的審閱。",
+    "本輪未重新下載平台CSV；如平台更新資源，應重新核對列數、SHA、期間及加總。"
+  ],
+  "risk_order": [
+    "TW-13-022"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "domains": [
+      "急救／緊急醫療",
+      "職業安全衛生",
+      "流行病學"
+    ]
+  },
+  "finalized_at": "2026-12-01"
+}
