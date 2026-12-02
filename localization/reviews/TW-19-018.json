@@ -1,12 +1,73 @@
 {
   "id": "TW-19-018",
-  "reviewer": "ChatGPT（AI輔助逐項官方來源核對；非獨立律師、稅務、勞保或統計專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對；尚未取得獨立會計師或稅務專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-26",
-  "review_due_at": "2026-12-15",
+  "reviewed_at": "2026-12-02",
+  "review_due_at": "2027-11-30",
   "target_path": "locales/zh-TW/book/ch19/TW-19-018.md",
-  "target_sha256": "0520e64b7b836bebc78c4a8b1ffd63e5c4940c6fbf8126885656e0df191696ef",
+  "target_sha256": "9562b7b387f6aa5fe184d86249312c1154271e9b4780d9e6d3e29c571d447060",
   "source_checks": [
+    {
+      "source_id": "ch19_tax_116_gazette_20261201",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032222/ch04/type3/gov30/num6/Eg.pdf#page=2",
+      "claim": "TW-19-018：116年度一次領取及分期領取退職所得定額免稅額。",
+      "supporting_passage": "行政院公報第032卷第222期刊載財政部115年12月1日台財稅字第11504672280號公告；第31至43行列明116年度一次領取每年資額206,000元、414,000元兩段門檻，以及分期領取全年總額減除894,000元。編者摘要，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接開啟行政院公報官方PDF第2頁，讀取公告日期、文號、法源、116年度適用範圍及退職所得計算段落。"
+    },
+    {
+      "source_id": "ch19_tax_116_mof_notice_20261201",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=96d53b8c8d8b4d16954e5d2ffb460107",
+      "claim": "TW-19-018：116年度額度適用申報年度與未調整原因。",
+      "supporting_passage": "財政部2026-12-01新聞稿說明116年度金額適用於117年5月申報；相關消費者物價指數較前次調整年度115年度上漲1.87%，未達3%調整標準，因此不調整。編者摘要，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接開啟財政部官方新聞稿，核對發布日、117年5月申報年度、1.87%比較基準及3%調整門檻。"
+    },
+    {
+      "source_id": "tax2026",
+      "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/O9EmLJZ",
+      "claim": "TW-19-018：115年度額度作為上一年度比較，並核對一次、分期及兼領計算方式。",
+      "supporting_passage": "財政部稅務入口網頁面標示更新日期115-04-10，列出113至114年度及115年度各自額度；115年度一次領取採206,000元／414,000元乘服務年資門檻，分期領取減除894,000元，兼領按比例分配。此頁未列116年度額度，不作為116年度數額的直接依據。編者摘要，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接開啟財政部稅務入口網問答，核對頁面更新日期及其仍只列至115年度的額度；116年度數額另以同日行政院公報公告核對。"
+    },
+    {
+      "source_id": "ch19_income_tax_act_article14_20261202",
+      "url": "https://law-out.mof.gov.tw/LawContent.aspx?id=FL005935",
+      "claim": "TW-19-018：退職所得的法定範圍、薪資與退職所得分類、自提已課稅儲金排除、服務年資尾數算法及所得稅法最新沿革。",
+      "supporting_passage": "財政部主管法規共用系統現行法規頁標示修正日期民國115年9月11日、文號華總一經字第11500086671號；第14條第1項第3類為薪資所得、第9類為退職所得，第9類列明退休金、資遣費等及已計入薪資課稅之自提儲金與孳息排除；第9類一次領取段落規定服務年資尾數未滿6個月以半年計、滿6個月以一年計。法規沿革記載115年9月11日修正第17、126條並自115年1月1日施行，未改第14條。編者摘要，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02查閱財政部主管法規共用系統現行《所得稅法》第14條第1項第3類與第9類及法規沿革，核對最新修正日期、條號、發文字號與施行日期。"
+    }
+  ],
+  "limits": [
+    "本文列出116年度（2027年實際領取）退職所得計算方式；款項性質、服務年資、自提已課稅儲金及個人綜合所得稅仍須依個案向國稅局確認。",
+    "116年度官方公告適用於117年5月申報；財政部稅務入口網本次仍列至115年度，故現行數額以116年度公告為準。",
+    "年度稅額公式不適用個人發生率；本次未取得領取退職所得及級距的全臺同口徑人數、資格母數與追蹤期間，不以資遣或退休件數推估個人機率。",
+    "本次由AI輔助逐項核對官方公告，尚未取得會計師或稅務專業人士獨立審閱；不判定個別給付分類、年資或申報結果。"
+  ],
+  "localization_changes": "重讀TW-19-018原作主題、現行正文、2026-10-26審閱及官方來源。依所得稅法第14條第1項第3類與第9類釐清薪資、退職所得及已在薪資課稅的自提儲金界線，補充一次領取服務年資尾數法定算法；依財政部與行政院公報2026-12-01公告，更新116年度（2027年領取）一次及分期門檻、117年5月申報時點與CPI未達3%不調整理由。明確指出稅務入口FAQ仍列115年度，不以舊頁作116年度數額依據。保留無全臺個人領取機率母數及個案給付分類限制。",
+  "legal_scope": "核對116年度退職所得年度計算公告、申報年度、CPI調整說明、所得稅法第14條第1項第3類與第9類現行分類及法規沿革；不替個案判斷給付是否屬退職所得、服務年資或應繳稅額。",
+  "review_method": "逐項重讀固定ID、原作主題、現行正文、前次review、引用主張與來源；2026-12-02查閱行政院公報台財稅字第11504672280號、財政部公告新聞稿、財政部稅務入口網FAQ及財政部主管法規系統《所得稅法》第14條與沿革。重算三年服務年資、一次領取100萬元算例；核對116年度2027年領取、117年5月申報、一次領取服務年資尾數規則，以及所得額與應繳稅額差異。沒有可配對的全臺個人領取分母，不估個人發生機率。AI來源核對未升級為稅務專業審閱。",
+  "source_reviewed_sha256": "9562b7b387f6aa5fe184d86249312c1154271e9b4780d9e6d3e29c571d447060",
+  "reader_copy_cleanup": {
+    "transform": "reader_copy_cleanup_v2",
+    "before_sha256": "8f9b0e5ca4bcb8d7da829a684d59b07ec27ff6c0e25e712aaff7cd4de5c6a30d",
+    "after_sha256": "0520e64b7b836bebc78c4a8b1ffd63e5c4940c6fbf8126885656e0df191696ef",
+    "before_reader_sha256": "f86c52474e526cb2f1757bec210506ed761582764a832446015fb819bf91eba6",
+    "after_reader_sha256": "13e6ea2cd138a400f6c200cf3054d8136a5290d5fccce7489a7c4c2b77724109"
+  },
+  "source_ids": [
+    "tax2026",
+    "ch19_tax_116_gazette_20261201",
+    "ch19_tax_116_mof_notice_20261201",
+    "ch19_income_tax_act_article14_20261202"
+  ],
+  "previous_reviewed_at": "2026-10-26",
+  "previous_review_due_at": "2026-12-15",
+  "previous_target_sha256": "0520e64b7b836bebc78c4a8b1ffd63e5c4940c6fbf8126885656e0df191696ef",
+  "prior_source_reviewed_sha256": "8f9b0e5ca4bcb8d7da829a684d59b07ec27ff6c0e25e712aaff7cd4de5c6a30d",
+  "prior_source_checks": [
     {
       "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/O9EmLJZ",
       "claim": "115年度退職所得依一次領取年資門檻、分期減除額及兼領比例計算。",
@@ -15,19 +76,8 @@
       "retrieval_method": "2026-10-26直接開啟財政部稅務入口網退職所得問答，核對頁面更新日、113至114年與115年區分、分段額度及所得稅法條號。"
     }
   ],
-  "limits": [
-    "本文限於財政部115年度退職所得計算；給付性質、退職服務年資、自提已課稅部分及其他所得須依個案向國稅局確認。",
-    "所得稅法官方頁本次直接讀取逾時；本次以財政部年度官方說明核對115年度門檻，未取得稅務專業獨立簽核；116年度額度尚待再查。"
-  ],
-  "localization_changes": "將退職所得年度算法修正為財政部115年度明列的206,000、414,000與894,000元門檻，標明2026領取年度與2027需重查，移除未能直接讀取的法條來源引用。",
-  "legal_scope": "僅核對財政部115年度退職所得計算說明與本文算例；給付分類、實際年資、自提已課稅金額和綜合所得稅仍由主管機關按個案認定。",
-  "review_method": "直接開啟財政部年度說明並重算三年、一次給付100萬元的所得額；所得稅法資料庫頁面本次逾時，未把未讀法條當成已直接核對。",
-  "source_reviewed_sha256": "8f9b0e5ca4bcb8d7da829a684d59b07ec27ff6c0e25e712aaff7cd4de5c6a30d",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "8f9b0e5ca4bcb8d7da829a684d59b07ec27ff6c0e25e712aaff7cd4de5c6a30d",
-    "after_sha256": "0520e64b7b836bebc78c4a8b1ffd63e5c4940c6fbf8126885656e0df191696ef",
-    "before_reader_sha256": "f86c52474e526cb2f1757bec210506ed761582764a832446015fb819bf91eba6",
-    "after_reader_sha256": "13e6ea2cd138a400f6c200cf3054d8136a5290d5fccce7489a7c4c2b77724109"
-  }
+  "previous_review_claims": [
+    "TW-19-018：115年度一次領取門檻為206,000元及414,000元乘服務年資，分期減除894,000元。",
+    "TW-19-018：2027年領取所得屬116年度，前次審閱指出需等年度公告再核對；本次公告已發布。"
+  ]
 }
