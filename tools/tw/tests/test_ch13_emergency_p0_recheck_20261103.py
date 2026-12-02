@@ -9,7 +9,6 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, publication_report, validate_runtime
-from retroactive_audit import validate_recheck_history
 
 
 BASE = "58bdcaa0906c01e1a663c3dc41bf4e75fa911bc3"
@@ -79,19 +78,15 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
 
         for item_id in ITEM_IDS:
             with self.subTest(item_id=item_id):
-                # TW-13-045 and TW-13-015 received later substantive rechecks.
-                # Validate the November 3 edge against its immutable snapshot
-                # instead of requiring current bodies and reviews to remain
-                # frozen at that earlier version.
-                historical_item = item_id in {"TW-13-045", "TW-13-015", "TW-13-020"}
-                item = self.batch_runtime_items[item_id] if historical_item else self.runtime_items[item_id]
-                review = self.reviews[item_id]
-                manifest_item = self.batch_manifest_items[item_id] if historical_item else self.manifest_items[item_id]
-                if historical_item:
-                    review = json.loads(subprocess.check_output(
-                        ["git", "show", f"{self.followup['prior_revision']}:localization/reviews/{item_id}.json"],
-                        cwd=ROOT,
-                    ))
+                # This test protects the November 3 batch edge. Read its
+                # immutable runtime, review and manifest snapshots so newer
+                # reviews do not make the old batch appear stale or mutable.
+                item = self.batch_runtime_items[item_id]
+                review = json.loads(subprocess.check_output(
+                    ["git", "show", f"{self.followup['prior_revision']}:localization/reviews/{item_id}.json"],
+                    cwd=ROOT,
+                ))
+                manifest_item = self.batch_manifest_items[item_id]
                 batch_record = self.batch_items[item_id]
                 history = [
                     row for row in self.register["substantive_rechecks"]
@@ -101,15 +96,12 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
                 self.assertEqual(history[0], batch_record)
                 self.assertEqual(batch_record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(batch_record["review_due_at"], self.batch["review_due_at"])
-                record = self.clarification_item if item_id == "TW-13-016" else batch_record
+                record = batch_record
                 self.assertEqual(review["reviewed_at"], record["reviewed_at"])
                 self.assertEqual(review["review_due_at"], record["review_due_at"])
 
-                body_path = ROOT / item["target_path"]
-                body = item["body"] if historical_item else body_path.read_text(encoding="utf-8")
+                body = item["body"]
                 body_sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
-                if not historical_item:
-                    body_sha = hashlib.sha256(body_path.read_bytes()).hexdigest()
                 self.assertEqual(body, item["body"])
                 self.assertEqual(
                     hashlib.sha256(self.batch_runtime_items[item_id]["body"].encode("utf-8")).hexdigest(),
@@ -122,7 +114,7 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
 
                 current_source_ids = set(record["source_ids"])
                 review_urls = {source["url"] for source in review["source_checks"]}
-                source_catalog = self.batch_runtime_sources if historical_item else self.runtime_sources
+                source_catalog = self.batch_runtime_sources
                 runtime_urls = {source_catalog[source_id]["url"] for source_id in current_source_ids}
                 body_urls = set(re.findall(r"\]\((https?://[^)]+)\)", body))
                 self.assertEqual(review_urls, runtime_urls)
@@ -133,9 +125,6 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
                     body,
                     r"(?:批次摘要|PR\s*#\d+|CI\s*(?:成功|通過)|(?:本次|本輪).{0,16}(?:AI|審查|再審|核對))",
                 )
-
-                if not historical_item:
-                    validate_recheck_history(ROOT, record, item)
 
     def test_postictal_followup_preserves_the_november_3_review_edge(self):
         item = self.runtime_items["TW-13-016"]
@@ -166,7 +155,38 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
         )
         self.assertEqual(clarification["before_sha256"], followup["after_sha256"])
         self.assertEqual(clarification["prior_reviewed_at"], "2026-11-04")
-        self.assertEqual(clarification["after_sha256"], hashlib.sha256(item["body"].encode("utf-8")).hexdigest())
+        clarification_revision = subprocess.check_output(
+            [
+                "git", "log", "--reverse", "--ancestry-path", "--format=%H",
+                f"{self.clarification['prior_revision']}..HEAD", "--",
+                "locales/zh-TW/book/ch13/TW-13-016.md",
+            ],
+            cwd=ROOT,
+            text=True,
+        ).splitlines()[0]
+        clarification_runtime = json.loads(subprocess.check_output(
+            ["git", "show", f"{clarification_revision}:localization/tw-edition/runtime.json"],
+            cwd=ROOT,
+        ))
+        clarified_item = next(
+            row for row in clarification_runtime["items"] if row["id"] == "TW-13-016"
+        )
+        self.assertEqual(
+            clarification["after_sha256"],
+            hashlib.sha256(clarified_item["body"].encode("utf-8")).hexdigest(),
+        )
+        self.assertEqual(
+            clarification["prior_review_sha256"],
+            hashlib.sha256(subprocess.check_output(
+                [
+                    "git", "show",
+                    f"{clarification['prior_revision']}:localization/reviews/TW-13-016.json",
+                ],
+                cwd=ROOT,
+            )).hexdigest(),
+        )
+        self.assertEqual(clarification["source_ids"], clarified_item["source_ids"])
+        self.assertIn(clarification, self.register["substantive_rechecks"])
         self.assertEqual(
             self.clarification["counts_before"]["json_files_before"],
             self.followup["counts_after"]["json_files"],
@@ -197,7 +217,8 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
         self.assertIn("不要在抽搐期間硬翻身或搬動患者", item["body"])
         self.assertIn("抽搐停止後，則依前述呼吸及受傷狀況判斷是否協助側躺", item["body"])
         self.assertNotIn("不要硬翻身或搬動患者", item["body"])
-        validate_recheck_history(ROOT, clarification, item)
+        # The November 4 record is no longer the live review, so verify its
+        # retained register row and immutable before/after hashes above.
 
     def test_retired_sources_are_preserved_and_unmeasured_frequency_stays_explicit(self):
         baseline = json.loads(
@@ -255,7 +276,7 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
             "抽搐超過五分鐘",
             "連續抽搐兩次以上",
             "發作時受傷",
-            "呼吸不正常時，立即撥119",
+            "沒有正常呼吸時，立即撥119",
             "原因不明的第一次發作",
         ):
             self.assertIn(phrase, body)

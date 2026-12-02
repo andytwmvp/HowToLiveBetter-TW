@@ -1,58 +1,105 @@
 {
   "id": "TW-13-017",
-  "reviewer": "ChatGPT（AI輔助來源與台灣情境再核對，非獨立醫療、急救、消防、職安或眼科專業簽證）",
+  "reviewer": "ChatGPT（AI輔助逐主張來源、統計及台灣情境再核對；非獨立醫療、急救或流行病學專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-04",
-  "review_due_at": "2027-02-04",
+  "reviewed_at": "2026-12-03",
+  "review_due_at": "2027-03-03",
   "target_path": "locales/zh-TW/book/ch13/TW-13-017.md",
-  "target_sha256": "7cb171abbc68da246c5bcb3aa68901c1b4df97671aa676beb01812823a0dd741",
+  "target_sha256": "6801a76843234d3d70fb54847a959a13cf64143fc2797aaa0718f2d58377ea77",
   "source_checks": [
     {
-      "source_id": "ch13_hypo_hpa_20261104",
+      "source_id": "ch13_hypo_hpa_20261203",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14279",
-      "claim": "低血糖低於70 mg/dL的警訊及15公克／15分鐘處理原則；只將口服補糖用於清醒可吞嚥者。",
-      "supporting_passage": "國健署官方頁搜尋索引支持低於70 mg/dL與15公克／15分鐘資訊；本篇將其範圍限於清醒可安全吞嚥者，且不採口腔塗糖做法。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "本輪重新核對官方搜尋索引與前次讀取紀錄；直接開啟頁面逾時，未宣稱已讀取全文。"
+      "claim": "國健署頁面列血糖低於70 mg/dL的低血糖警訊、15公克含醣食物及15分鐘後症狀仍未改善應立即送醫。",
+      "supporting_passage": "官方搜尋索引呈現頁面發布日期2021-08-05、更新日期2026-10-06及全文相關段落：「低於70 mg/dL」、「食用15公克含醣食物」與「若15分鐘後症狀仍未改善者應立即送醫」。直接開啟頁面在本次查核環境不可用。",
+      "accessed_at": "2026-12-03",
+      "retrieval_method": "2026-12-03查閱國健署官方搜尋索引中的原頁段落及更新資訊；直接開啟原頁失敗，未宣稱讀取原頁全文。"
     },
     {
-      "source_id": "ch13_hypo_ada_swallow_20261104",
-      "url": "https://consumerguide.diabetes.org/products/fast-acting-glucose-products",
-      "claim": "快速補糖只適用能安全吞嚥者；意識喪失或吞嚥不安全應尋求急救。",
-      "supporting_passage": "美國糖尿病學會快速糖說明將口服補糖與安全吞嚥能力連結；本篇只採吞嚥安全原則，不引進美國求助電話、產品或風險統計。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "本輪沿用當日已讀之FAQ段落；以台灣119與國防部急救流程在地化。"
+      "source_id": "ch13_hypo_tda_guideline_20261203",
+      "url": "https://www.endo-dm.org.tw/DB/book/88/11103%E6%8C%87%E5%BC%95_v6-2_all%28%E5%85%A7%E6%96%87%29.pdf?v=1769661948",
+      "claim": "公開版2022糖尿病指引第十三章區分意識清楚時口服醣類與意識不清時由醫療人員給予靜脈葡萄糖或肌肉升糖素，並建議15分鐘後複測。",
+      "supporting_passage": "2022定稿PDF第十三章臨床建議列「意識清楚」口服15–20公克醣類；「意識不清楚」靜脈50%葡萄糖20–50毫升或肌肉注射升糖素0.5–1.0毫克；15分鐘後複測。本文未把醫療人員注射處置改寫成一般旁觀者自行用藥。",
+      "accessed_at": "2026-12-03",
+      "retrieval_method": "2026-12-03從學會正式公開的2022定稿PDF直接讀取第十三章；文件未標示可確認的日級出版日期。2026版頁面標為會員審閱初稿且明示勿外流，未下載或使用該初稿。"
+    },
+    {
+      "source_id": "ch13_hypo_taiwan_ed_rate_20261203",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034721/",
+      "claim": "臺灣健保生態研究使用第二型糖尿病資料及急診ICD-9-CM低血糖診斷事件；表3列2013年65歲以上男性12.90、女性14.81件／1,000患者年。",
+      "supporting_passage": "方法段以每月急診低血糖事件數除以每月第二型糖尿病患者數；事件定義為急診ICD-9-CM 251.0、251.1、251.2。納入資料缺漏後共1,255,069人；表3列65歲以上分層年率。原文未列此兩分層的原始事件數與患者數。",
+      "accessed_at": "2026-12-03",
+      "retrieval_method": "2026-12-03直接閱讀PMC全文的研究方法、樣本和結果，並核對PDF表3的性別及年齡分層。"
     },
     {
       "source_id": "ch13_firstaid_mnd",
       "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
-      "claim": "無反應者撥119並檢查正常呼吸；無呼吸CPR/AED，仍有呼吸採復原姿勢。",
-      "supporting_passage": "國防部全民安全指引的失去意識處理段落列出拍肩呼叫、請旁人打119、確認正常呼吸、無呼吸CPR/AED及有呼吸時復原姿勢。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04直接讀取官方HTML第154至180行相關段落。"
+      "claim": "國防部全民安全指引說明失去意識時呼叫119、確認正常呼吸，沒有正常呼吸時CPR/AED，有正常呼吸時採復原姿勢。",
+      "supporting_passage": "「失去意識」處置段列出拍肩呼叫、請旁人撥119、檢查正常呼吸；沒有正常呼吸CPR/AED，仍有正常呼吸採復原姿勢。",
+      "accessed_at": "2026-12-03",
+      "retrieval_method": "2026-12-03直接閱讀國防部全民安全指引公開頁面。"
     },
     {
       "source_id": "ch13_firstaid_ntfd_cpr",
       "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625",
-      "claim": "只有瀕死式或喘息式呼吸不是正常呼吸，應立即求援並CPR/AED。",
-      "supporting_passage": "南投縣消防局急救教學說明喘息式呼吸可能出現在心跳停止，應呼救、指定119與AED並開始CPR。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04直接讀取地方消防機關HTML第34至50行。"
+      "claim": "南投縣消防局急救教學說明僅喘息或瀕死式呼吸不是正常呼吸，應撥119並開始CPR、取AED。",
+      "supporting_passage": "消防局公開頁面說明無反應或僅有瀕死式呼吸時，指定旁人撥119及取AED並開始CPR。",
+      "accessed_at": "2026-12-03",
+      "retrieval_method": "2026-12-03直接閱讀南投縣政府消防局公開急救教學頁面。"
     }
   ],
-  "localization_changes": "移除臺北榮總衛教中對無意識者在口腔塗抹蜂蜜或糖漿的讀者引用，因其可能造成嗆入；保留官方低血糖警訊與清醒補糖資訊，明確限制吞嚥安全條件，加入119、CPR/AED及喘息式呼吸的台灣官方求援資訊，並保留全國頻率資料不足。",
-  "review_method": "逐項重讀正文、上次review、原作主題與來源；核對官方低血糖資訊、口服補糖吞嚥安全、119求援及喘息式呼吸CPR/AED分流。國健署頁直接讀取逾時，已在限制中說明。",
+  "localization_changes": "以國健署現行可查原文重核70 mg/dL警訊、15公克及15分鐘後症狀未改善應立即送醫；以公開2022糖尿病指引核對清醒可吞嚥與意識不清的處置分流，不採不可公開使用的2026會員審閱初稿。加入臺灣健保研究2013年65歲以上第二型糖尿病患者的性別分層急診事件率，並交代事件定義、研究期間、未公開的原始分子／分母及外推限制。",
+  "review_method": "逐段重讀原作主題、現行正文與先前審閱，直接核對本次可讀的台灣消防、醫院／學會、政府及原始研究資料；逐條比對主張與支持段落，區分急救門檻、發作期／發作後處置及行政診斷事件率。無法直接讀取的官方頁面明確記錄檢索方式，不推稱讀取全文。",
   "limits": [
-    "目前未取得可代表全台、具明確分母及一致事件定義的低血糖急症發生率，不能估算個人機率。",
-    "國健署官方低血糖頁本輪直接抓取逾時；可確認的官方搜尋索引摘要支持低於70 mg/dL與15公克／15分鐘原則。本篇只採用清醒可吞嚥者的處置，不採無意識者口腔塗糖的做法。",
-    "本次為AI輔助來源與情境再核對，未取得獨立醫師、糖尿病照護或急救專業審閱。"
+    "口服15公克快速醣類與15分鐘複測僅限清醒且能安全吞嚥者；症狀未改善立即就醫，意識明顯改變或不能吞嚥立即撥119。2013年研究只計第二型糖尿病患者的急診診斷事件，不能估計2026年全體低血糖或個人機率。",
+    "本次為AI輔助來源、研究方法與臺灣情境再核對，未取得獨立新陳代謝／內分泌、糖尿病照護、急救或流行病學專業審閱。"
   ],
-  "source_reviewed_sha256": "7cb171abbc68da246c5bcb3aa68901c1b4df97671aa676beb01812823a0dd741",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "9de9a79d0c989643ee64da752ce1570f5f260520db36c588968268e8bb98bf19",
-    "after_sha256": "077275e91c8d72355ebfe2763e065ea91a33337dacfdd2ddbfc13169ae4145a8",
-    "before_reader_sha256": "67d8b1fa9faf410dbe10e0e0f0d4a10c4f171bec0aadbacc1531747d8117d706",
-    "after_reader_sha256": "02218aaf2455cd56a7cc13110ece02f64c3d77fadc878640f098c7e3ade54995"
-  }
+  "source_reviewed_sha256": "6801a76843234d3d70fb54847a959a13cf64143fc2797aaa0718f2d58377ea77",
+  "frequency_assessment": "臺灣健保生態研究提供一項歷史性、限定新診斷第二型糖尿病研究族群的急診低血糖診斷事件率：2013年65歲以上男性每千名研究族群患者年12.90件、女性14.81件。這是可能重複計入同一人的急診申報事件，不是全體低血糖、現行全台率或個人機率；目前沒有可代表2026年全體居民並具一致事件定義與分母的低血糖頻率資料。",
+  "statistics_assessed": [
+    {
+      "kind": "administrative_ed_event_rate",
+      "topic": "2013年65歲以上第二型糖尿病患者低血糖急診診斷事件率",
+      "value": {
+        "men": 12.9,
+        "women": 14.81
+      },
+      "unit": "急診低血糖診斷事件／每1,000名相應年齡與性別第二型糖尿病研究對象／年",
+      "period": "2013年；研究觀察期2006至2013年",
+      "scope": "臺灣健保資料研究族群，不是全體居民抽樣調查",
+      "population": "2006至2013年新診斷第二型糖尿病患者；研究總樣本因資料缺漏後為1,255,069人；本數值為其中65歲以上性別分層",
+      "numerator": null,
+      "denominator": null,
+      "numerator_definition": "原始研究依每月急診低血糖診斷事件數計算；未公布65歲以上男性與女性分層的原始事件數。",
+      "denominator_definition": "原始方法以每月第二型糖尿病患者數為分母並報告每1,000患者年事件率；未公布本兩個性別／年齡分層的原始患者數。",
+      "event_definition": "每次於急診申報的ICD-9-CM 251.0、251.1或251.2低血糖診斷；可能重複計入同一人。",
+      "data_type": "以臺灣健保申報資料進行的生態研究，不是抽樣調查或個人長期追蹤的累積發生率。",
+      "source_ids": [
+        "ch13_hypo_taiwan_ed_rate_20261203"
+      ],
+      "accessed_at": "2026-12-03",
+      "limitations": "沒有公布65歲以上性別分層的原始事件數與分母；每次急診事件可能重複計入同一人，僅計急診申報且沒有實測血糖值；研究族群為2006至2013年新診斷第二型糖尿病患者，不能代表所有低血糖、2026年現況或個人機率。"
+    },
+    {
+      "kind": "frequency_not_estimated",
+      "topic": "2026年台灣全體居民低血糖事件頻率及個人機率",
+      "value": null,
+      "unit": null,
+      "period": "截至2026-12-03",
+      "scope": "臺灣全國",
+      "population": "一般居民及不同糖尿病治療族群",
+      "numerator": null,
+      "denominator": null,
+      "event_definition": "未找到涵蓋全體居民、事件定義一致且具可比暴露分母的全國低血糖事件資料。",
+      "data_type": "目前可引用統計為歷史健保研究中的第二型糖尿病急診診斷事件率，不能外推到所有族群或未就醫事件。",
+      "source_ids": [
+        "ch13_hypo_taiwan_ed_rate_20261203",
+        "ch13_hypo_hpa_20261203"
+      ],
+      "accessed_at": "2026-12-03",
+      "limitations": "不以糖尿病盛行率、急診事件件數、單一機構資料或海外研究比例推算全體居民的個人發生機率。"
+    }
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/ch13-seizure-hypoglycemia-recheck-20261203.json",
+  "source_bundle_sha256": "6406cb9dda8accb223e1837e54a09f977379016b144b3c077237df8f660ad5b6"
 }

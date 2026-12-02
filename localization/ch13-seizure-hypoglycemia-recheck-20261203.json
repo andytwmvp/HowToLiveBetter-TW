@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "stage": "第13章癲癇抽搐與低血糖急症指引及統計實質再審",
+  "reviewed_at": "2026-12-03",
+  "review_due_at": "2027-03-03",
+  "baseline_main_sha": "6d9366c9d8bce48b5f819b220b8333589cbd0ddc",
+  "scope": "實質再審TW-13-016與TW-13-017；重核抽搐求援與呼吸處置、低血糖口服及意識改變分流，並補入具明確族群與事件定義的臺灣歷史健保急診診斷事件率；未增加核心完成數。",
+  "counts_before": {
+    "core_reviewed_entries": 354,
+    "runtime_items": 365,
+    "runtime_sources": 1570,
+    "source_registry": 1653,
+    "json_files_checked": 772,
+    "substantive_rechecks": 468,
+    "publication_ready": false,
+    "core_completed": 354,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 772,
+    "publication_completed_entries": 354,
+    "publication_total_entries": 765
+  },
+  "counts_after": {
+    "core_reviewed_entries": 354,
+    "runtime_items": 365,
+    "runtime_sources": 1575,
+    "source_registry": 1658,
+    "json_files_checked": 774,
+    "substantive_rechecks": 470,
+    "publication_ready": false,
+    "core_completed": 354,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 774,
+    "publication_completed_entries": 354,
+    "publication_total_entries": 765
+  },
+  "new_source_ids": [
+    "ch13_seizure_tpe_20261203",
+    "ch13_seizure_ntuh_postictal_20261203",
+    "ch13_hypo_hpa_20261203",
+    "ch13_hypo_tda_guideline_20261203",
+    "ch13_hypo_taiwan_ed_rate_20261203"
+  ],
+  "updated_source_ids": [],
+  "source_records_reused": [
+    "ch13_firstaid_mnd",
+    "ch13_firstaid_ntfd_cpr",
+    "ch13_seizure_epilepsy_postictal_20261104",
+    "ch13_seizure_epilepsy_society_20261103",
+    "ch13_seizure_vghtc_postictal_20261104"
+  ],
+  "retired_from_items": [
+    "ch13_seizure_tpe_20261103",
+    "ch13_seizure_ntuh_postictal_20261104",
+    "ch13_hypo_hpa_20261104",
+    "ch13_hypo_ada_swallow_20261104"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/ch13-seizure-hypoglycemia-recheck-20261203.json",
+  "source_bundle_sha256": "6406cb9dda8accb223e1837e54a09f977379016b144b3c077237df8f660ad5b6",
+  "items": [
+    {
+      "id": "TW-13-016",
+      "title": "全身抽搐先清危險物、不壓制或塞嘴；警訊立即119",
+      "before_sha256": "6a86a808c9fb15fc716516a5673ccf7ad93cb96632bee8449d69dee176d4b4c5",
+      "after_sha256": "3b38052967edbc136a166e769eab20612b155da917b30f010bfcc88cdcd4089d",
+      "prior_revision": "6d9366c9d8bce48b5f819b220b8333589cbd0ddc",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b0b08345968242e27765bd0a7308d521350ff1bded2b4c57cdacfd0fc57d8e5c",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "prior_source_reviewed_sha256": "6a86a808c9fb15fc716516a5673ccf7ad93cb96632bee8449d69dee176d4b4c5",
+      "reviewed_at": "2026-12-03",
+      "review_due_at": "2027-03-03",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "適用於台灣家中、學校、通勤途中及公共場所看到有人抽搐的旁觀者；優先確保現場安全、按臺北消防明列條件撥119及判斷正常呼吸，並避免把不同來源對發作期側躺的模糊說法混為一談。",
+      "frequency_assessment": "台灣目前沒有可比較的全國首次抽搐事件數、病因分佈及暴露人口分母。癲癇盛行率不是首次抽搐事件率，不能估算個人機率。",
+      "changes": "依臺北消防局處置段最新內容再次確認超過5分鐘、連續2次以上、發作中受傷及無正常呼吸的求援／CPR門檻；更正臺大醫院頁面更新日期為2026-12-01。維持抽搐期不搬動、發作停止後依呼吸與傷勢分流、未清醒前不口服，以及第一次不明原因發作需就醫評估。台灣無全國首次抽搐事件分母，不推估個人機率。",
+      "source_ids": [
+        "ch13_seizure_tpe_20261203",
+        "ch13_seizure_epilepsy_society_20261103",
+        "ch13_seizure_epilepsy_postictal_20261104",
+        "ch13_seizure_ntuh_postictal_20261203",
+        "ch13_seizure_vghtc_postictal_20261104"
+      ],
+      "previous_source_ids": [
+        "ch13_seizure_tpe_20261103",
+        "ch13_seizure_epilepsy_society_20261103",
+        "ch13_seizure_epilepsy_postictal_20261104",
+        "ch13_seizure_ntuh_postictal_20261104",
+        "ch13_seizure_vghtc_postictal_20261104"
+      ],
+      "new_source_ids": [
+        "ch13_seizure_tpe_20261203",
+        "ch13_seizure_ntuh_postictal_20261203"
+      ],
+      "retired_sources": [
+        {
+          "id": "ch13_seizure_tpe_20261103",
+          "replacement_ids": [
+            "ch13_seizure_tpe_20261203"
+          ],
+          "reason": "本次重新直接核對較新的官方頁面或改由台灣公開定稿指引支持；原來源物件及歷史版本保留。",
+          "prior_source_sha256": "f7cc448a8f13bbf02f4623f3d27cf396b7393dde561c01394381780bd981304a"
+        },
+        {
+          "id": "ch13_seizure_ntuh_postictal_20261104",
+          "replacement_ids": [
+            "ch13_seizure_ntuh_postictal_20261203"
+          ],
+          "reason": "本次重新直接核對較新的官方頁面或改由台灣公開定稿指引支持；原來源物件及歷史版本保留。",
+          "prior_source_sha256": "1843621d15020e2a139176708d4ec248ea73041c547a8fa5eca8ab513f5a1186"
+        }
+      ],
+      "source_records_reused": [
+        "ch13_seizure_epilepsy_society_20261103",
+        "ch13_seizure_epilepsy_postictal_20261104",
+        "ch13_seizure_vghtc_postictal_20261104"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_seizure_tpe_20261203",
+          "url": "https://www.119.gov.taipei/News_Content.aspx?n=6EEFD6ACA51B8E33&s=E92E871BC6BADD4B&sms=87415A8B9CE81B16",
+          "claim": "臺北市消防局處置段列出周邊淨空、不強行拘束或移動、不塞物；抽搐超過5分鐘、連續2次以上或發作中受傷應撥119；沒有正常呼吸時應立即求援並CPR。",
+          "supporting_passage": "處置段第1至4點列明淨空、不拘束或移動、不塞物；超過5分鐘、連續2次以上或受傷時撥119；沒有正常呼吸時儘快119並立即CPR。該段標資料更新115-11-12、檢視115-11-27；頁面頁尾另標115-12-03更新。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03直接閱讀臺北市消防局問答全文，分別核對頁尾頁面更新日與處置段自身日期。"
+        },
+        {
+          "source_id": "ch13_seizure_epilepsy_society_20261103",
+          "url": "https://www.epilepsy.org.tw/qa/101-question",
+          "claim": "台灣癲癇醫學會民眾衛教說明首次發作須就醫評估、記錄發作時間及症狀，發作後可能疲倦或意識模糊。",
+          "supporting_passage": "全文「癲癇發作時，我該怎麼辦？」段落列出記錄發作時間與症狀、首次發作就醫評估、發作後疲倦或意識模糊。該頁面亦有未清楚區分抽搐中及停止後的側躺敘述，本篇不採該項作為抽搐期移動建議。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03直接閱讀台灣癲癇醫學會公開問答全文相關段落；該頁未標示可識別的發布或更新日期。"
+        },
+        {
+          "source_id": "ch13_seizure_epilepsy_postictal_20261104",
+          "url": "https://www.epilepsy.org.tw/knowledge/46",
+          "claim": "台灣癲癇醫學會2019年處置資料區分發作期間勿強壓或移動，以及發作結束後可側臥、未清醒前勿餵流質。",
+          "supporting_passage": "2019-12-25公開頁第13至16行提醒勿強壓、移動或搖晃；第27至28行在「發作結束後」說明側臥；第32行提醒未完全清醒前不可餵流質。頁面第11行的食物／假牙處理不採用。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03直接閱讀台灣癲癇醫學會公開全文，逐項核對發作期間與發作結束後的段落。"
+        },
+        {
+          "source_id": "ch13_seizure_ntuh_postictal_20261203",
+          "url": "https://www.ntuh.gov.tw/neur/Fpage.action?fid=811",
+          "claim": "臺大醫院神經部頁面2026-12-01更新；癲癇發作照護段說明發作後側睡與陪伴，未完全清醒前不給藥物、食物或水。",
+          "supporting_passage": "頁尾更新日期2026/12/01；「發作時和發作後要如何處理」段落說明發作停止後側睡、陪伴及觀察，未完全清醒勿給藥物、食物或水。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03直接閱讀臺大醫院神經部公開全文及更新日期。"
+        },
+        {
+          "source_id": "ch13_seizure_vghtc_postictal_20261104",
+          "url": "https://ihealth.vghtc.gov.tw/media/813",
+          "claim": "臺中榮總護理衛教明確分開發作中避免約束與發作停止後側臥，未清醒前不餵食飲料。",
+          "supporting_passage": "頁面列最近修訂2026-07-21；第115至121行說明發作中勿約束，以及發作停止後採側臥、意識未清醒前勿給飲料食物。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03直接閱讀臺中榮總護理衛教全文並核對頁面最近修訂日期。"
+        }
+      ],
+      "statistics_assessed": [],
+      "limits": [
+        "抽搐不等於確診癲癇；超過五分鐘、連續抽搐兩次以上、受傷或沒有正常呼吸時立即撥119；第一次不明原因發作應就醫。台灣沒有全國首次抽搐事件的可比分母，不估個人機率。",
+        "本次為AI輔助逐主張來源與臺灣情境再核對，未取得獨立神經科、急診、緊急救護或流行病學專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "神經科",
+          "急診醫學",
+          "緊急救護／急救"
+        ],
+        "reason": "抽搐急救、呼吸異常時CPR及特殊傷勢移動限制仍需具名神經科、急診或緊急救護專業人士獨立審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-13-016 -->\n\n# 全身抽搐先清危險物、不壓制或塞嘴；警訊立即119\n\n## 適用情境與第一步\n\n在家中、學校、通勤途中或公共場所看到有人倒地抽搐，旁人通常無法當場判定原因。先留意現場安全、記下發作開始時間，並陪在患者身邊；不要只因抽搐就假定患者確診癲癇。\n\n## 臺灣實作與下一步\n\n移開患者周圍尖銳、堅硬或其他危險物品；抽搐時不要強行壓制四肢、搬動患者或把手指、湯匙、毛巾等物品塞進嘴裡。記下發作時間並留意有無受傷。抽搐超過五分鐘、連續抽搐兩次以上、發作時受傷，或呼吸不正常時，立即撥119。抽搐停止後，若患者沒有正常呼吸，依119派遣員指示開始CPR；若有正常呼吸但仍未清醒，且沒有疑似重大頭頸或背部受傷，可協助側躺、讓臉朝一側並持續觀察呼吸。患者完全清醒且能安全吞嚥前，不要給食物、飲水或口服藥物；已知癲癇患者依個人發作計畫處理。若受傷或不確定如何移動，先打119並遵從派遣員指示。原因不明的第一次發作，即使抽搐已停止，也應儘速就醫評估。\n\n## 成本與可期待的效益\n\n旁觀者可先用現場空間排除危險，不需要購買特殊器材。已知癲癇患者與家屬可向主治醫師確認個人發作計畫、用藥及求援條件；學校、照護者與活動工作人員可預先安排誰打119、誰留在患者身旁。\n\n## 限制與常見誤解\n\n不是所有人都等五分鐘：連續抽搐、受傷或呼吸不正常時，立即求援。抽搐時常會暫時失去意識；這本身不等於新增一項求援門檻，應按抽搐時間、是否連續發作、受傷和呼吸狀況判斷。不要在抽搐期間硬翻身或搬動患者；抽搐停止後，則依前述呼吸及受傷狀況判斷是否協助側躺。也不要塞物或撬嘴、壓制肢體，或用拍打、捏人中強行喚醒。台灣消防與癲癇醫學會衛教資料沒有提供全國首次抽搐事件的可比人數與暴露分母；癲癇盛行率不能當作抽搐事件發生率或個人機率。\n\n## 參考資料\n\n- [臺北市政府消防局：癲癇抽搐發作時之處置](https://www.119.gov.taipei/News_Content.aspx?n=6EEFD6ACA51B8E33&s=E92E871BC6BADD4B&sms=87415A8B9CE81B16)：資料於2026年9月29日更新；建議清除周圍物品、不強行約束或移動、不塞物，並列出超過五分鐘、連續發作、受傷或呼吸異常時的119處置。\n- [台灣癲癇醫學會：癲癇101問](https://www.epilepsy.org.tw/qa/101-question)：說明發作後疲倦或意識模糊、記錄發作時間，以及第一次發作應就醫評估。\n- [台灣癲癇醫學會：癲癇發作時的處置（2019年）](https://www.epilepsy.org.tw/knowledge/46)：說明抽搐停止後仰躺者可協助側躺，以及尚未完全清醒前不要餵食流質。\n- [臺大醫院神經部：癲癇病患之居家生活照顧](https://www.ntuh.gov.tw/neur/Fpage.action?fid=811)：說明發作後持續陪伴與觀察，未完全清醒前不要給藥物、食物或水；頁面更新日期為2026年8月3日。\n- [臺中榮民總醫院：癲癇病人如何照護](https://ihealth.vghtc.gov.tw/media/813)：2026年7月21日修訂；說明發作停止後協助側臥，未清醒前不要給飲料或食物。\n\n緊急時依119派遣員及現場醫療人員指示處理。\n",
+      "review_path": "localization/reviews/TW-13-016.json",
+      "review_sha256": "d537ec3bbaa04ae647a42c0adfe2946dfde84951befda99420eea3ac8e8bf7c3",
+      "source_bundle_path": "localization/tw-edition/sources/ch13-seizure-hypoglycemia-recheck-20261203.json",
+      "source_bundle_sha256": "6406cb9dda8accb223e1837e54a09f977379016b144b3c077237df8f660ad5b6",
+      "source_reviewed_sha256": "3b38052967edbc136a166e769eab20612b155da917b30f010bfcc88cdcd4089d",
+      "body": "<!-- TW-ID: TW-13-016 -->\n\n# 全身抽搐先清危險物、不壓制或塞嘴；警訊立即119\n\n## 適用情境與第一步\n\n在家中、學校、通勤途中或公共場所看到有人倒地抽搐，旁人通常無法當場判定原因。先留意現場安全、記下發作開始時間，並陪在患者身邊；不要只因抽搐就假定患者確診癲癇。\n\n## 臺灣實作與下一步\n\n移開患者周圍尖銳、堅硬或其他危險物品；抽搐時不要強行壓制四肢、搬動患者或把手指、湯匙、毛巾等物品塞進嘴裡。記下發作時間並留意有無受傷。抽搐超過五分鐘、連續抽搐兩次以上或發作時受傷，立即撥119。患者沒有正常呼吸時，立即撥119並開始CPR，請旁人取AED，依派遣員指示操作。抽搐停止後，若患者有正常呼吸但仍未清醒，且沒有疑似重大頭頸或背部受傷，可協助側躺、讓臉朝一側並持續觀察呼吸。患者完全清醒且能安全吞嚥前，不要給食物、飲水或口服藥物；已知癲癇患者依個人發作計畫處理。若受傷或不確定如何移動，先打119並遵從派遣員指示。原因不明的第一次發作，即使抽搐已停止，也應儘速就醫評估。\n\n## 成本與可期待的效益\n\n旁觀者可先用現場空間排除危險，不需要購買特殊器材。已知癲癇患者與家屬可向主治醫師確認個人發作計畫、用藥及求援條件；學校、照護者與活動工作人員可預先安排誰打119、誰留在患者身旁。\n\n## 限制與常見誤解\n\n不是所有人都等五分鐘：連續抽搐、受傷或沒有正常呼吸時，立即求援。抽搐時常會暫時失去意識；這本身不等於新增一項求援門檻，應按抽搐時間、是否連續發作、受傷和呼吸狀況判斷。不要在抽搐期間硬翻身或搬動患者；抽搐停止後，則依前述呼吸及受傷狀況判斷是否協助側躺。也不要塞物或撬嘴、壓制肢體，或用拍打、捏人中強行喚醒。台灣消防與癲癇醫學會衛教資料沒有提供全國首次抽搐事件的可比人數與暴露分母；癲癇盛行率不能當作抽搐事件發生率或個人機率。\n\n## 參考資料\n\n- [臺北市政府消防局：癲癇抽搐發作時之處置](https://www.119.gov.taipei/News_Content.aspx?n=6EEFD6ACA51B8E33&s=E92E871BC6BADD4B&sms=87415A8B9CE81B16)：處置段列明超過五分鐘、連續抽搐兩次以上或受傷時撥119；沒有正常呼吸時立即求援並CPR。該段標示2026年11月12日更新、11月27日檢視；頁面於2026年12月3日再次檢視。\n- [台灣癲癇醫學會：癲癇101問](https://www.epilepsy.org.tw/qa/101-question)：說明發作後疲倦或意識模糊、記錄發作時間，以及第一次發作應就醫評估。\n- [台灣癲癇醫學會：癲癇發作時的處置（2019年）](https://www.epilepsy.org.tw/knowledge/46)：說明抽搐停止後仰躺者可協助側躺，以及尚未完全清醒前不要餵食流質。\n- [臺大醫院神經部：癲癇病患之居家生活照顧](https://www.ntuh.gov.tw/neur/Fpage.action?fid=811)：說明發作後持續陪伴與觀察，未完全清醒前不要給藥物、食物或水；頁面更新日期為2026年12月1日。\n- [臺中榮民總醫院：癲癇病人如何照護](https://ihealth.vghtc.gov.tw/media/813)：2026年7月21日修訂；說明發作停止後協助側臥，未清醒前不要給飲料或食物。\n\n緊急時依119派遣員及現場醫療人員指示處理。\n"
+    },
+    {
+      "id": "TW-13-017",
+      "title": "低血糖先看意識，清醒且能吞嚥才補糖；叫不醒立即打119",
+      "before_sha256": "7cb171abbc68da246c5bcb3aa68901c1b4df97671aa676beb01812823a0dd741",
+      "after_sha256": "6801a76843234d3d70fb54847a959a13cf64143fc2797aaa0718f2d58377ea77",
+      "prior_revision": "6d9366c9d8bce48b5f819b220b8333589cbd0ddc",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "8a34b27c365d63f514da417ffac5abbbce7bdd307d7b11544d546393d7e789e0",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "prior_source_reviewed_sha256": "7cb171abbc68da246c5bcb3aa68901c1b4df97671aa676beb01812823a0dd741",
+      "reviewed_at": "2026-12-03",
+      "review_due_at": "2027-03-03",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "適用於台灣糖尿病患者、家人與照護者在家中、通勤或運動時疑似低血糖的初步分流；先看意識及吞嚥安全，再依國健署、糖尿病學會公開指引及台灣119流程採取行動。",
+      "frequency_assessment": "臺灣健保生態研究提供一項歷史性、限定新診斷第二型糖尿病研究族群的急診低血糖診斷事件率：2013年65歲以上男性每千名研究族群患者年12.90件、女性14.81件。這是可能重複計入同一人的急診申報事件，不是全體低血糖、現行全台率或個人機率；目前沒有可代表2026年全體居民並具一致事件定義與分母的低血糖頻率資料。",
+      "changes": "以國健署現行可查原文重核70 mg/dL警訊、15公克及15分鐘後症狀未改善應立即送醫；以公開2022糖尿病指引核對清醒可吞嚥與意識不清的處置分流，不採不可公開使用的2026會員審閱初稿。加入臺灣健保研究2013年65歲以上第二型糖尿病患者的性別分層急診事件率，並交代事件定義、研究期間、未公開的原始分子／分母及外推限制。",
+      "source_ids": [
+        "ch13_hypo_hpa_20261203",
+        "ch13_hypo_tda_guideline_20261203",
+        "ch13_hypo_taiwan_ed_rate_20261203",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr"
+      ],
+      "previous_source_ids": [
+        "ch13_hypo_hpa_20261104",
+        "ch13_hypo_ada_swallow_20261104",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr"
+      ],
+      "new_source_ids": [
+        "ch13_hypo_hpa_20261203",
+        "ch13_hypo_tda_guideline_20261203",
+        "ch13_hypo_taiwan_ed_rate_20261203"
+      ],
+      "retired_sources": [
+        {
+          "id": "ch13_hypo_hpa_20261104",
+          "replacement_ids": [
+            "ch13_hypo_hpa_20261203"
+          ],
+          "reason": "本次重新直接核對較新的官方頁面或改由台灣公開定稿指引支持；原來源物件及歷史版本保留。",
+          "prior_source_sha256": "5ca4c082f8e1366c29218c8ea5b06f42991d172cccd226810ee8678d293c0b13"
+        },
+        {
+          "id": "ch13_hypo_ada_swallow_20261104",
+          "replacement_ids": [
+            "ch13_hypo_tda_guideline_20261203"
+          ],
+          "reason": "本次重新直接核對較新的官方頁面或改由台灣公開定稿指引支持；原來源物件及歷史版本保留。",
+          "prior_source_sha256": "19a50b4b656d7bfb78974f86b578f3c2e7673337d9c483d46a17bf7c7f5656f9"
+        }
+      ],
+      "source_records_reused": [
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_hypo_hpa_20261203",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14279",
+          "claim": "國健署頁面列血糖低於70 mg/dL的低血糖警訊、15公克含醣食物及15分鐘後症狀仍未改善應立即送醫。",
+          "supporting_passage": "官方搜尋索引呈現頁面發布日期2021-08-05、更新日期2026-10-06及全文相關段落：「低於70 mg/dL」、「食用15公克含醣食物」與「若15分鐘後症狀仍未改善者應立即送醫」。直接開啟頁面在本次查核環境不可用。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03查閱國健署官方搜尋索引中的原頁段落及更新資訊；直接開啟原頁失敗，未宣稱讀取原頁全文。"
+        },
+        {
+          "source_id": "ch13_hypo_tda_guideline_20261203",
+          "url": "https://www.endo-dm.org.tw/DB/book/88/11103%E6%8C%87%E5%BC%95_v6-2_all%28%E5%85%A7%E6%96%87%29.pdf?v=1769661948",
+          "claim": "公開版2022糖尿病指引第十三章區分意識清楚時口服醣類與意識不清時由醫療人員給予靜脈葡萄糖或肌肉升糖素，並建議15分鐘後複測。",
+          "supporting_passage": "2022定稿PDF第十三章臨床建議列「意識清楚」口服15–20公克醣類；「意識不清楚」靜脈50%葡萄糖20–50毫升或肌肉注射升糖素0.5–1.0毫克；15分鐘後複測。本文未把醫療人員注射處置改寫成一般旁觀者自行用藥。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03從學會正式公開的2022定稿PDF直接讀取第十三章；文件未標示可確認的日級出版日期。2026版頁面標為會員審閱初稿且明示勿外流，未下載或使用該初稿。"
+        },
+        {
+          "source_id": "ch13_hypo_taiwan_ed_rate_20261203",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034721/",
+          "claim": "臺灣健保生態研究使用第二型糖尿病資料及急診ICD-9-CM低血糖診斷事件；表3列2013年65歲以上男性12.90、女性14.81件／1,000患者年。",
+          "supporting_passage": "方法段以每月急診低血糖事件數除以每月第二型糖尿病患者數；事件定義為急診ICD-9-CM 251.0、251.1、251.2。納入資料缺漏後共1,255,069人；表3列65歲以上分層年率。原文未列此兩分層的原始事件數與患者數。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03直接閱讀PMC全文的研究方法、樣本和結果，並核對PDF表3的性別及年齡分層。"
+        },
+        {
+          "source_id": "ch13_firstaid_mnd",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "國防部全民安全指引說明失去意識時呼叫119、確認正常呼吸，沒有正常呼吸時CPR/AED，有正常呼吸時採復原姿勢。",
+          "supporting_passage": "「失去意識」處置段列出拍肩呼叫、請旁人撥119、檢查正常呼吸；沒有正常呼吸CPR/AED，仍有正常呼吸採復原姿勢。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03直接閱讀國防部全民安全指引公開頁面。"
+        },
+        {
+          "source_id": "ch13_firstaid_ntfd_cpr",
+          "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625",
+          "claim": "南投縣消防局急救教學說明僅喘息或瀕死式呼吸不是正常呼吸，應撥119並開始CPR、取AED。",
+          "supporting_passage": "消防局公開頁面說明無反應或僅有瀕死式呼吸時，指定旁人撥119及取AED並開始CPR。",
+          "accessed_at": "2026-12-03",
+          "retrieval_method": "2026-12-03直接閱讀南投縣政府消防局公開急救教學頁面。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "kind": "administrative_ed_event_rate",
+          "topic": "2013年65歲以上第二型糖尿病患者低血糖急診診斷事件率",
+          "value": {
+            "men": 12.9,
+            "women": 14.81
+          },
+          "unit": "急診低血糖診斷事件／每1,000名相應年齡與性別第二型糖尿病研究對象／年",
+          "period": "2013年；研究觀察期2006至2013年",
+          "scope": "臺灣健保資料研究族群，不是全體居民抽樣調查",
+          "population": "2006至2013年新診斷第二型糖尿病患者；研究總樣本因資料缺漏後為1,255,069人；本數值為其中65歲以上性別分層",
+          "numerator": null,
+          "denominator": null,
+          "numerator_definition": "原始研究依每月急診低血糖診斷事件數計算；未公布65歲以上男性與女性分層的原始事件數。",
+          "denominator_definition": "原始方法以每月第二型糖尿病患者數為分母並報告每1,000患者年事件率；未公布本兩個性別／年齡分層的原始患者數。",
+          "event_definition": "每次於急診申報的ICD-9-CM 251.0、251.1或251.2低血糖診斷；可能重複計入同一人。",
+          "data_type": "以臺灣健保申報資料進行的生態研究，不是抽樣調查或個人長期追蹤的累積發生率。",
+          "source_ids": [
+            "ch13_hypo_taiwan_ed_rate_20261203"
+          ],
+          "accessed_at": "2026-12-03",
+          "limitations": "沒有公布65歲以上性別分層的原始事件數與分母；每次急診事件可能重複計入同一人，僅計急診申報且沒有實測血糖值；研究族群為2006至2013年新診斷第二型糖尿病患者，不能代表所有低血糖、2026年現況或個人機率。"
+        },
+        {
+          "kind": "frequency_not_estimated",
+          "topic": "2026年台灣全體居民低血糖事件頻率及個人機率",
+          "value": null,
+          "unit": null,
+          "period": "截至2026-12-03",
+          "scope": "臺灣全國",
+          "population": "一般居民及不同糖尿病治療族群",
+          "numerator": null,
+          "denominator": null,
+          "event_definition": "未找到涵蓋全體居民、事件定義一致且具可比暴露分母的全國低血糖事件資料。",
+          "data_type": "目前可引用統計為歷史健保研究中的第二型糖尿病急診診斷事件率，不能外推到所有族群或未就醫事件。",
+          "source_ids": [
+            "ch13_hypo_taiwan_ed_rate_20261203",
+            "ch13_hypo_hpa_20261203"
+          ],
+          "accessed_at": "2026-12-03",
+          "limitations": "不以糖尿病盛行率、急診事件件數、單一機構資料或海外研究比例推算全體居民的個人發生機率。"
+        }
+      ],
+      "limits": [
+        "口服15公克快速醣類與15分鐘複測僅限清醒且能安全吞嚥者；症狀未改善立即就醫，意識明顯改變或不能吞嚥立即撥119。2013年研究只計第二型糖尿病患者的急診診斷事件，不能估計2026年全體低血糖或個人機率。",
+        "本次為AI輔助來源、研究方法與臺灣情境再核對，未取得獨立新陳代謝／內分泌、糖尿病照護、急救或流行病學專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "新陳代謝／內分泌",
+          "糖尿病照護",
+          "急救／緊急醫療",
+          "流行病學"
+        ],
+        "reason": "低血糖意識與吞嚥分流、升糖素準備及行政資料事件率的限制仍需具名糖尿病、急救及流行病學專業人士獨立審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-13-017 -->\n\n# 低血糖先看意識，清醒且能吞嚥才補糖；叫不醒立即打119\n\n## 適用情境與第一步\n\n使用胰島素或部分降血糖藥的糖尿病患者，若延誤用餐、運動量增加或用藥後未進食，可能冒冷汗、發抖、心悸、頭暈、口齒不清或精神混亂。國民健康署以血糖低於70 mg/dL作為低血糖警訊；但中風、心律問題及其他急症也可能有相似表現。先確認反應和吞嚥能力，不能只憑症狀自行確診。\n\n## 臺灣實作與下一步\n\n**意識清楚且能安全吞嚥：**可先量血糖；低於70 mg/dL或症狀明顯、無法立即測量時，依照個人照護計畫補充約15公克可快速吸收的醣類，例如按產品標示計量的葡萄糖錠或含糖飲料。約15分鐘後再次檢查症狀與血糖；仍偏低時依照護計畫處理，症狀沒有改善或反覆發作就儘快就醫。\n\n**叫不醒、抽搐、吞嚥不安全或意識混亂：**立即撥119，不要餵食、灌水，也不要把蜂蜜、糖漿或凝膠抹進口腔或用手按摩口腔。有人陪同觀察呼吸；若沒有正常呼吸或只剩喘息，依119派遣指示開始CPR並請人拿AED。若仍有正常呼吸，依119指示維持呼吸道通暢；受傷或疑似頭頸傷時不要任意搬動。已備有醫師處方的升糖素且照護者受過訓練時，依個人急救計畫使用，不能因此延誤119。\n\n## 成本與可期待的效益\n\n葡萄糖錠、血糖機及升糖素是否適合，應與照護團隊討論並依處方準備。將急用糖放在容易取得處，外出時帶著藥物與低血糖處理卡，可減少找物品的時間；這些措施不能取代急救或保證不再發作。就醫費用依病況、檢查與健保資格而異。\n\n## 限制與常見誤解\n\n兒童補糖量、升糖素劑量及使用方式依醫療人員為個人訂定的計畫，不一律套用成人15公克。口齒不清、單側無力或突然失去平衡也可能是腦中風，不能為了反覆測糖而延誤119。代糖不會立即升高血糖；症狀嚴重、持續或與平常不同時應由醫療人員評估。\n\n目前沒有以一致事件定義、年齡及用藥分層並具全國觀察人時的台灣低血糖事件率；糖尿病盛行率、單一醫院就醫人次或國外研究比例不能換算成個人發生機率。\n\n## 參考資料\n\n- [國民健康署：低血糖警訊與15公克醣類](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14279)：低於70 mg/dL的警訊及清醒情境的15公克／15分鐘處理原則；不採用口腔塗糖的處置。\n- [美國糖尿病學會：快速補糖與吞嚥安全](https://consumerguide.diabetes.org/products/fast-acting-glucose-products)：口服快速糖須能安全吞嚥；不將其美國醫療流程或統計套用台灣。\n- [國防部全民安全指引：失去意識的處理](https://prepare.mnd.gov.tw/casualty-care-procedures)：無反應者呼叫119、確認正常呼吸，無呼吸時CPR與AED，仍有呼吸時採復原姿勢。\n- [南投縣政府消防局：瀕死式喘息與CPR、AED](https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625)：只有喘息式呼吸不是正常呼吸，須呼救、撥119並開始CPR、使用AED。\n",
+      "review_path": "localization/reviews/TW-13-017.json",
+      "review_sha256": "8fb69acf6601b66e2162a63c85c1121782c83a1856a2768f5167d9060607fafa",
+      "source_bundle_path": "localization/tw-edition/sources/ch13-seizure-hypoglycemia-recheck-20261203.json",
+      "source_bundle_sha256": "6406cb9dda8accb223e1837e54a09f977379016b144b3c077237df8f660ad5b6",
+      "source_reviewed_sha256": "6801a76843234d3d70fb54847a959a13cf64143fc2797aaa0718f2d58377ea77",
+      "body": "<!-- TW-ID: TW-13-017 -->\n\n# 低血糖先看意識，清醒且能吞嚥才補糖；叫不醒立即打119\n\n## 適用情境與第一步\n\n使用胰島素或部分降血糖藥的糖尿病患者，若延誤用餐、運動量增加或用藥後未進食，可能冒冷汗、發抖、心悸、頭暈、口齒不清或精神混亂。國民健康署以血糖低於70 mg/dL作為低血糖警訊；但中風、心律問題及其他急症也可能有相似表現。先確認反應和吞嚥能力，不能只憑症狀自行確診。\n\n## 臺灣實作與下一步\n\n**意識清楚且能安全吞嚥：**先量血糖；低於70 mg/dL，或無法立即測量但依個人照護計畫疑似低血糖時，可補充約15公克可快速吸收的醣類，例如按產品標示計量的葡萄糖錠或含糖飲料。約15分鐘後再次檢查症狀與血糖；症狀仍未改善時應立即就醫，不要反覆自行補糖而延誤求助。若症狀已改善但血糖仍低，依個人照護計畫再次處理並聯絡醫療團隊；意識變差或吞嚥不安全時立即改打119，不再口服補糖。\n\n**叫不醒、抽搐、意識明顯改變或吞嚥不安全：**立即撥119，不要餵食、灌水，也不要把蜂蜜、糖漿或凝膠抹進口腔或用手按摩口腔。有人陪同觀察呼吸；若沒有正常呼吸或只剩喘息，立即開始CPR並請旁人取AED，依119派遣指示操作。若仍有正常呼吸，依119指示維持呼吸道通暢；受傷或疑似頭頸傷時不要任意搬動。已備有醫師處方的升糖素且照護者受過訓練時，依個人急救計畫使用，不能因此延誤119。\n\n## 成本與可期待的效益\n\n葡萄糖錠、血糖機及升糖素是否適合，應與照護團隊討論並依處方準備。將急用糖放在容易取得處，外出時帶著藥物與低血糖處理卡，可減少找物品的時間；這些措施不能取代急救或保證不再發作。就醫費用依病況、檢查與健保資格而異。\n\n## 限制與常見誤解\n\n兒童補糖量、升糖素劑量及使用方式依醫療人員為個人訂定的計畫，不一律套用成人15公克。口齒不清、單側無力或突然失去平衡也可能是腦中風，不能為了反覆測糖而延誤119。代糖不會立即升高血糖；症狀嚴重、持續或與平常不同時應由醫療人員評估。\n\n台灣健保資料研究納入2006至2013年新診斷第二型糖尿病患者，資料缺漏後共分析1,255,069人，以急診ICD-9-CM 251.0、251.1及251.2低血糖診斷事件計算。研究表列2013年65歲以上第二型糖尿病患者的急診事件率：男性每千名相應研究對象每年12.90件、女性14.81件；沒有公布這兩個分層的原始事件數與患者數。這是舊健保申報資料中的急診診斷事件率，可能重複計入同一人，不包括未就醫的低血糖；研究沒有實測血糖值，不能代表2026年最新全台發生率、所有低血糖事件或個人機率。\n\n## 參考資料\n\n- [國民健康署：曾發生低血糖的糖尿病患者，平時不建議運動？](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14279)：頁面於2026年10月6日更新；列出低於70 mg/dL的警訊、15公克含醣食物及15分鐘後未改善應立即就醫。\n- [中華民國糖尿病學會：2022第2型糖尿病臨床照護指引（第十三章低血糖）](https://www.endo-dm.org.tw/DB/book/88/11103%E6%8C%87%E5%BC%95_v6-2_all%28%E5%85%A7%E6%96%87%29.pdf?v=1769661948)：說明疑似低血糖但無法測量時的處理、清醒可吞嚥者補充口服醣類，以及意識不清時由受訓照護者依個人醫療計畫處理；本篇不採用任何對意識不清者口服補糖的做法。\n- [台灣健保資料研究：低溫與第二型糖尿病患者低血糖急診事件](https://pmc.ncbi.nlm.nih.gov/articles/PMC7034721/)：使用2006至2013年健保資料，按急診ICD-9-CM診斷記錄低血糖事件，並提供年齡及性別分層事件率；不是全體低血糖或個人風險估計。\n- [國防部全民安全指引：失去意識的處理](https://prepare.mnd.gov.tw/casualty-care-procedures)：無反應者呼叫119、確認正常呼吸，無呼吸時CPR與AED，仍有呼吸時採復原姿勢。\n- [南投縣政府消防局：瀕死式喘息與CPR、AED](https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625)：只有喘息式呼吸不是正常呼吸，須呼救、撥119並開始CPR、使用AED。\n"
+    }
+  ],
+  "professional_review_pending": [
+    "TW-13-016",
+    "TW-13-017"
+  ],
+  "publication_ready": false,
+  "unresolved_questions": [
+    "台灣沒有全國首次抽搐事件的可比分母；不推估個人機率。",
+    "低血糖研究為2006–2013年新診斷第二型糖尿病患者的急診診斷事件率，分層原始分子與分母未公布，不代表2026年現況或所有低血糖。",
+    "臺灣癲癇／急診／緊急救護及糖尿病／流行病學專業人士的獨立審閱尚待取得。",
+    "國健署原頁本次直接開啟失敗，該項主張只依官方搜尋索引原文段落與日期記錄；2026糖尿病指引仍僅見會員審閱初稿，未使用。"
+  ],
+  "risk_order": [
+    "TW-13-016",
+    "TW-13-017"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "specialties": [
+      "神經科",
+      "急診醫學",
+      "緊急救護／急救",
+      "新陳代謝／內分泌",
+      "糖尿病照護",
+      "流行病學"
+    ]
+  },
+  "added_to_item_source_ids": [
+    "ch13_seizure_tpe_20261203",
+    "ch13_seizure_ntuh_postictal_20261203",
+    "ch13_hypo_hpa_20261203",
+    "ch13_hypo_tda_guideline_20261203",
+    "ch13_hypo_taiwan_ed_rate_20261203"
+  ]
+}
