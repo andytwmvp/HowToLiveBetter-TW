@@ -2,65 +2,135 @@
   "id": "TW-13-046",
   "reviewer": "ChatGPT（AI輔助來源與台灣情境再核對，非獨立醫療、急救、消防、職安或眼科專業簽證）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-04",
-  "review_due_at": "2027-02-04",
+  "reviewed_at": "2026-12-02",
+  "review_due_at": "2027-03-02",
   "target_path": "locales/zh-TW/book/ch13/TW-13-046.md",
-  "target_sha256": "f872f27172539cebbc7911b4dcbb9cb890cf803bf0b2a387d6044237a64ed600",
+  "target_sha256": "d4fe6047e355ef61888f42f8a3f7f3d25944c8d6a152f60406861f013310917f",
   "source_checks": [
     {
       "source_id": "alcohol_cch_202512_20261104",
       "url": "https://dpt.cch.org.tw/layout/layout_3/qa.aspx?ID=7327&p=4",
-      "claim": "大量飲酒後叫不醒、呼吸變慢或不規則、皮膚冰冷或發青時立即撥119。",
-      "supporting_passage": "彰基毒藥物中心FAQ明列危急警訊及立即119、側臥保持呼吸道暢通。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04直接讀取彰基HTML第24至29行。"
+      "claim": "大量飲酒後意識不清、呼吸變慢或不規則、無法喚醒、皮膚冰冷或臉唇發青，應立即撥119。",
+      "supporting_passage": "彰基毒藥物中心FAQ寫明上述危急警訊，並建議立即119與側臥保持呼吸道暢通。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接讀取官方醫院HTML第24至28行。"
     },
     {
       "source_id": "alcohol_tpech_202606_20261104",
       "url": "https://tpech.gov.taipei/mp109201/cp.aspx?n=0A54B0293641823A",
-      "claim": "松德院區介紹酒精危害與成癮；頁面列有酒精中毒PDF附件，但本次未讀附件全文。",
-      "supporting_passage": "可讀HTML介紹飲酒安全性、酒精危害和成癮；該頁PDF附件本次只確認為下載項目，未引用附件操作或急救主張。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04直接讀取松德院區HTML第213至258行，未下載其酒精中毒PDF。"
+      "claim": "松德院區頁面提供酒精危害與酒癮衛教，並連結「酒精中毒，可能會死亡嗎？」PDF；頁面不是全國急性中毒發生率資料。",
+      "supporting_passage": "2026-12-02頁面更新日期為115-12-02；內文說明酒精危害及成癮，並在附件列出酒精中毒PDF。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接讀取HTML第202至249行，並另行開啟PDF全文。"
+    },
+    {
+      "source_id": "ch13_tpech_alcohol_overdose_pdf_20261202",
+      "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MDku6YWS57K%2B5q%2BS77yM5pyD5bCO6Ie05q275Lqh5ZeOLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTE4L3JlbGZpbGUvMC84MTQ0My8zMTQ1N2U1Yy1jNWY2LTQ2MzgtOTk3OC04MDBlY2JhZGU0ODAucGRm",
+      "claim": "酒精中毒可能出現意識改變、嘔吐、呼吸遲緩或不規則、低體溫與無意識；「坐著／保持清醒」等簡化建議不作為昏迷患者的安全處置。",
+      "supporting_passage": "PDF第1至3頁列出相關警訊、持續吸收及嘔吐嗆入危害，也提供坐著／保持清醒、可喝水時飲水、醉倒時側躺等建議；正文按意識和正常呼吸分流，優先119與派遣指示，不照搬可能被誤用於昏迷者的簡化建議。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02由松德院區官方頁面開啟並直接讀取PDF三頁；未採用其未明確區分意識狀態的坐著／保持清醒建議作為昏迷者處置。"
     },
     {
       "source_id": "ch13_firstaid_mnd",
       "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
-      "claim": "無反應者撥119並檢查正常呼吸；無呼吸CPR/AED，仍有呼吸採復原姿勢。",
-      "supporting_passage": "國防部全民安全指引的失去意識處理段落列出拍肩呼叫、請旁人打119、確認正常呼吸、無呼吸CPR/AED及有呼吸時復原姿勢。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04直接讀取官方HTML第154至180行相關段落。"
+      "claim": "無反應者呼叫119並確認正常呼吸；無呼吸時CPR/AED，仍有正常呼吸時採復原姿勢。",
+      "supporting_passage": "全民安全指引「失去意識」段落列出拍肩呼叫、請旁人撥119、確認正常呼吸、無呼吸時CPR/AED及有呼吸時復原姿勢。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接讀取官方HTML第154至177行。"
     },
     {
       "source_id": "ch13_firstaid_ntfd_cpr",
       "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625",
-      "claim": "只有瀕死式或喘息式呼吸不是正常呼吸，應立即求援並CPR/AED。",
-      "supporting_passage": "南投縣消防局急救教學說明喘息式呼吸可能出現在心跳停止，應呼救、指定119與AED並開始CPR。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04直接讀取地方消防機關HTML第34至50行。"
+      "claim": "只有瀕死式或喘息式呼吸不是正常呼吸，應呼救、撥119並開始CPR及使用AED。",
+      "supporting_passage": "南投縣消防局說明無反應或僅有瀕死式呼吸時需尋求協助，指定人撥119並取AED。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接讀取地方消防機關HTML第38至50行。"
     },
     {
       "source_id": "ch13_alcohol_niaaa_20261104",
       "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose",
-      "claim": "停止飲酒後酒精仍可能持續吸收，混用鎮靜或鴉片類藥物會增加呼吸抑制風險。",
-      "supporting_passage": "NIAAA頁說明停飲後仍可能因體內吸收而惡化，列出鎮靜藥物與鴉片類藥物併用風險；正文不採其美國酒量門檻或求助電話。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04直接讀取NIAAA HTML危險與症狀段落。"
+      "claim": "停飲或失去意識後血中酒精仍可能上升；混用鴉片類、鎮靜安眠藥會提高過量風險；咖啡或冷水澡不會逆轉酒精過量。",
+      "supporting_passage": "NIAAA頁面說明停飲／昏迷時酒精仍持續吸收、與鎮靜或鴉片類藥物併用危險及醒酒偏方無效；正文不採美國飲酒門檻、電話或統計。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接讀取官方HTML第8至15、23至45行。"
+    },
+    {
+      "source_id": "mohw_114_death_x45_20261202",
+      "url": "https://dep.mohw.gov.tw/Dos/fp-5069-87715-113.html",
+      "claim": "衛福部統計處年報附表5列出2025年ICD-10 X45「酒精（所致）的意外中毒及暴露」死亡45人。",
+      "supporting_passage": "年報Excel工作表「附表5」第3497列代碼X45；H5欄為總計，H3497列值45，單位為死亡人數（人）。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02核對官方年報頁及Excel附件；官方頁建檔日期為2026-08-31，頁面另列該xlsx下載連結。"
     }
   ],
-  "localization_changes": "加入國防部全民安全指引及南投消防局的失去意識、喘息式呼吸、CPR/AED和復原姿勢分流；保留彰基急性酒精中毒警訊與美國NIAAA的持續吸收原則但不移植美國飲酒門檻、電話或統計；明確記錄全國分母不足。",
-  "review_method": "逐項重讀正文、上次review與原作主題；直接讀取彰基急性酒精中毒FAQ、松德院區HTML、國防部／南投消防局急救流程及NIAAA一般危害資料；未把美國酒量或電話套用台灣，並明確標示松德PDF附件未讀。",
+  "localization_changes": "重讀台灣急救與酒精衛教來源，首次核對松德院區酒精中毒PDF；新增衛福部114年（2025年）年報X45死亡45人的限定統計背景。沒有改動119、正常呼吸、CPR/AED及復原姿勢等急救分流；明確分開死因死亡人數與急性酒精中毒病例發生率。",
+  "review_method": "逐條重讀原作主題、現行正文、2026-11-04 review、來源及其支持主張；2026-12-02直接重讀彰基酒精中毒FAQ、臺北市立聯合醫院松德院區頁面與其三頁PDF、國防部全民安全指引、南投縣消防局急救教學、NIAAA酒精過量資料和衛福部統計處114年死因年報Excel。逐一核對場景、119與呼吸判斷、各來源適用範圍、X45類別／總計欄／45人及分母限制；不把死亡數當急性中毒病例率或個人機率。",
   "limits": [
-    "沒有全國急性酒精中毒病例分子與飲酒總人次或曝險人時分母，不得以酒駕、酒癮門診或國外統計推估。",
-    "松德院區頁面提供酒精一般危害資訊，其所列酒精中毒PDF附件本次未下載或核對全文，未引用該附件具體急救步驟。",
-    "本次為AI輔助來源與情境再核對，未取得獨立急診、成癮醫學或急救專業審閱。"
+    "沒有可查核的全國急性酒精中毒病例總數與飲酒人次或曝險人時分母；X45死亡人數不能替代非致死病例數、全部酒精相關死亡、發生率或個人風險。",
+    "松德院區衛教PDF包含坐著、保持清醒及可喝水時補水等概括建議，未明確分流昏迷與正常呼吸；正文不將這些建議用作昏迷患者指示，仍以119、呼吸判斷及派遣指示為優先。",
+    "本次為AI輔助來源與台灣情境再核對，未取得獨立急診、成癮醫學或急救專業審閱。"
   ],
-  "source_reviewed_sha256": "f872f27172539cebbc7911b4dcbb9cb890cf803bf0b2a387d6044237a64ed600",
+  "source_reviewed_sha256": "d4fe6047e355ef61888f42f8a3f7f3d25944c8d6a152f60406861f013310917f",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v2",
     "before_sha256": "35178cbfc7c1aac8f2bd0f92925104c3a1b1a38f9dc3e0f1286ac0dcb8ec53fb",
     "after_sha256": "0cc8296e73307aa83b72c057eaa7cc59f57cfeaf4ee6c3d6a4dc2482691d4106",
     "before_reader_sha256": "728767e35cc2fba7fa6f6c3ab42e0f09874c99ff6b80ac4e97d39eebfd8715a7",
     "after_reader_sha256": "e1217ebcf541486add286d87fb7e6142f1ff1e233e9224e60470ebb5229d69c0"
-  }
+  },
+  "frequency_assessment": "衛福部114年（2025年）死因統計年報附表5列出ICD-10 X45酒精所致意外中毒及暴露死亡45人；這是特定死因死亡登記數，不是急性酒精中毒就醫病例總數，也不代表全部酒精相關死亡。沒有飲酒人次或曝險人時分母，不能換算發生率或個人風險；目前仍找不到全國急性酒精中毒病例總數及相對應飲酒暴露分母。",
+  "statistics_assessed": [
+    {
+      "kind": "administrative_death_count",
+      "topic": "ICD-10 X45酒精所致意外中毒及暴露死亡人數",
+      "value": 45,
+      "unit": "人",
+      "period": "2025年（民國114年）",
+      "scope": "台灣全國",
+      "population": "死因統計年報附表5登錄為ICD-10 X45的死亡者",
+      "numerator": 45,
+      "denominator": null,
+      "event_definition": "ICD-10 X45「酒精（所致）的意外中毒及暴露」；取附表5總計欄死亡人數",
+      "data_type": "衛福部統計處官方死因統計年報中的行政登記死亡人數；不是抽樣調查或就醫病例數",
+      "source_ids": [
+        "mohw_114_death_x45_20261202"
+      ],
+      "accessed_at": "2026-12-02",
+      "limitations": "這是特定意外中毒及暴露死因類別的死亡人數，不是急性酒精中毒就醫病例總數或所有酒精相關死亡；沒有飲酒次數或曝險人時分母，不能換算發生率、致死率或個人風險。"
+    },
+    {
+      "kind": "frequency_not_estimated",
+      "topic": "台灣全國急性酒精中毒事件發生頻率",
+      "value": null,
+      "unit": null,
+      "period": null,
+      "scope": "台灣全國",
+      "population": "一般居民的急性酒精中毒就醫事件及飲酒暴露",
+      "numerator": null,
+      "denominator": null,
+      "event_definition": "目前無法查得全國一致定義的急性酒精中毒病例總數，也沒有飲酒總人次或曝險人時分母",
+      "data_type": "現有資料包含特定死因的行政死亡數及醫院衛教，不能提供全國非致死病例發生率",
+      "source_ids": [
+        "mohw_114_death_x45_20261202",
+        "alcohol_cch_202512_20261104",
+        "alcohol_tpech_202606_20261104"
+      ],
+      "accessed_at": "2026-12-02",
+      "limitations": "X45死亡數不能代表急性酒精中毒病例數；酒駕取締、酒癮就醫、聚會飲酒人數與海外統計均不能替代台灣病例總數或飲酒暴露分母，不能換算發生率或個人風險。"
+    }
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "specialties": [
+      "急診醫學",
+      "成癮醫學",
+      "緊急救護／急救"
+    ],
+    "reason": "急性酒精中毒的警訊、呼吸分流與復原姿勢仍需具名專業人士獨立審閱。"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch13-alcohol-fatality-recheck-20261202.json",
+  "source_bundle_sha256": "1818fa7c84dae1aab388d9483114b21849ebc8a861366c5097d2c198ec68e1a8"
 }
