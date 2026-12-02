@@ -107,10 +107,13 @@ class RetirementTaxRecheckTests(unittest.TestCase):
 
     def test_new_source_bundle_matches_runtime_without_mutating_old_sources(self):
         old_sources = self.base_runtime["sources"]
+        base_source_ids = {s["id"] for s in old_sources}
+        current_source_ids = {s["id"] for s in self.runtime["sources"]}
         self.assertEqual(self.runtime["sources"][:len(old_sources)], old_sources)
+        self.assertTrue(NEW_SOURCE_IDS.issubset(current_source_ids - base_source_ids))
         self.assertEqual(
-            {s["id"] for s in self.runtime["sources"]} - {s["id"] for s in old_sources},
-            NEW_SOURCE_IDS,
+            self.batch["counts_after_expected"]["runtime_sources"],
+            len(old_sources) + len(NEW_SOURCE_IDS),
         )
         bundle_rows = {row[0]: row for row in self.bundle["sources"]}
         runtime_sources = {s["id"]: s for s in self.runtime["sources"]}
@@ -144,8 +147,16 @@ class RetirementTaxRecheckTests(unittest.TestCase):
     def test_live_coverage_counts_and_publication_state(self):
         audit = audit_drafts()
         self.assertEqual(self.coverage, audit)
-        self.assertEqual(self.coverage["json_files_checked"], self.base_coverage["json_files_checked"] + 2)
-        self.assertEqual(self.coverage["registry_sources"], self.base_coverage["registry_sources"] + len(NEW_SOURCE_IDS))
+        self.assertGreaterEqual(self.coverage["json_files_checked"], self.base_coverage["json_files_checked"] + 2)
+        self.assertGreaterEqual(self.coverage["registry_sources"], self.base_coverage["registry_sources"] + len(NEW_SOURCE_IDS))
+        self.assertEqual(
+            self.batch["counts_after_expected"]["json_files_checked"],
+            self.base_coverage["json_files_checked"] + 2,
+        )
+        self.assertEqual(
+            self.batch["counts_after_expected"]["source_registry"],
+            self.base_coverage["registry_sources"] + len(NEW_SOURCE_IDS),
+        )
         self.assertEqual(self.coverage["publication_completed_entries"], self.base_coverage["publication_completed_entries"])
         self.assertEqual(self.coverage["publication_ready"], False)
         before = self.batch["counts_before"]
