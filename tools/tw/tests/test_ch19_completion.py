@@ -86,7 +86,7 @@ class Chapter19CompletionTests(unittest.TestCase):
 
     def test_tax_example_is_income_not_tax_and_uses_correct_year(self):
         row=next(e for e in validate_runtime()['items'] if e['id']=='TW-19-018')
-        for phrase in ('115年度','206,000','414,000','894,000','2027年','191,000元不是稅額'):
+        for phrase in ('115年度','206,000','414,000','894,000','2027年','191,000元不是稅額，而是退職所得的計算額'):
             self.assertIn(phrase,row['body'])
         years=3;received=1_000_000;low=206_000*years;high=414_000*years
         income=max(min(received,high)-low,0)/2+max(received-high,0)
