@@ -107,7 +107,9 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
                 self.assertIsNone(git_bytes(BASE, spec["path"]))
                 self.assertIsNone(git_bytes(BASE, f"localization/reviews/{key}.json"))
         self.assertEqual(self.register["unpublished_core_inventory"], baseline_register["unpublished_core_inventory"])
-        self.assertEqual(self.register["substantive_rechecks"], baseline_register["substantive_rechecks"])
+        baseline_rechecks = baseline_register["substantive_rechecks"]
+        self.assertEqual(self.register["substantive_rechecks"][:len(baseline_rechecks)], baseline_rechecks)
+        self.assertGreaterEqual(len(self.register["substantive_rechecks"]), len(baseline_rechecks))
         self.assertEqual(self.stage["counts_before"]["review_rechecks"], len(baseline_register["substantive_rechecks"]))
         self.assertEqual(self.stage["counts_after"]["review_rechecks"], len(baseline_register["substantive_rechecks"]))
 

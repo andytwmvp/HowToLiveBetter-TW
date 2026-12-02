@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "batch": "ch17-inheritance-draft-recheck-20261202",
+  "baseline_main_sha": "d4882bb2615492506962984a848d24cbac41c702",
+  "reviewed_at": "2026-12-02",
+  "item_id": "TW-17-002",
+  "status": "ai_source_rechecked_professional_pending",
+  "prior_revision": "d4882bb2615492506962984a848d24cbac41c702",
+  "before_sha256": "23b2530b2ddbc52f76e6981920a4056defe1b140d0d00f9bc3a4fc48630733d6",
+  "after_sha256": "48620c46e199b67da6ca5e4b4a7b9b6536c384eb0432d58893d89206716e7b46",
+  "review_path": "localization/reviews/TW-17-002.json",
+  "review_sha256": "0b67797eb50432fa8979e6668ba5af4233a4bbfe24e0e9cda7320b9c15cb4620",
+  "source_bundle_path": "localization/tw-edition/sources/ch17-inheritance-draft-recheck-20261202.json",
+  "source_bundle_sha256": "411fd6ec96e2004474c11287ec547e5f76d1e1ca9c449d66378c9cb59bacc955",
+  "previous_source_ids": [
+    "ch17_civil",
+    "ch17_will_code_20260817",
+    "ch17_will_transition_20260817",
+    "ch17_will_effective_taichung_20260930",
+    "ch17_will_fees_20260528"
+  ],
+  "source_ids": [
+    "ch17_will_code_20260817",
+    "ch17_will_transition_20260817",
+    "ch17_will_fees_20260528",
+    "ch17_inheritance_draft_ey_20261119",
+    "ch17_inheritance_draft_schedule_20261119"
+  ],
+  "new_source_ids": [
+    "ch17_inheritance_draft_ey_20261119",
+    "ch17_inheritance_draft_schedule_20261119"
+  ],
+  "retired_sources": [
+    {
+      "id": "ch17_civil",
+      "reason": "原來源涵蓋意定監護及多項不在本篇範圍的民法內容，且遺囑主張已有更精確法條來源；本次從正式引用移除過廣重複來源，來源物件保留在歷史及全域登錄。",
+      "prior_source_sha256": "8177366780a843990fc3908719baa7739c780c770134a82ba0e795d61e57394e",
+      "replacement_ids": [
+        "ch17_will_code_20260817",
+        "ch17_will_transition_20260817"
+      ],
+      "disposition": "replaced"
+    },
+    {
+      "id": "ch17_will_effective_taichung_20260930",
+      "reason": "地方解說連結本次直接開啟逾時；相關公布／施行日與繼承順位由中央民法及施行法來源交叉支持，故移除失效可讀性有限的冗餘引用，原來源物件不刪除。",
+      "prior_source_sha256": "04e6ed3fde5e5b6e6c82e7a0252dfb8af62ee3f22881025be835a0300906c181",
+      "replacement_ids": [
+        "ch17_will_code_20260817",
+        "ch17_will_transition_20260817"
+      ],
+      "disposition": "replaced"
+    }
+  ],
+  "frequency_assessment": "事件頻率不適用於遺囑種類、法律生效與程序期限；本次未取得具有效立遺囑人分母、相同事件定義和追蹤期間的臺灣遺囑瑕疵／爭訟發生率。法院案件量不能換算個人爭議機率，不自行推估。",
+  "legal_temporal_checks": [
+    {
+      "topic": "民法第1223條兄弟姊妹特留分修正",
+      "promulgated_at": "2026-08-17",
+      "effective_at": "2027-02-17",
+      "status_as_of_review": "已公布，尚未施行；繼承編施行法第10條適用於施行前立、施行後發生效力的遺囑。",
+      "sources": [
+        "ch17_will_code_20260817",
+        "ch17_will_transition_20260817"
+      ]
+    },
+    {
+      "topic": "民法繼承編及施行法配套草案",
+      "approved_by_executive_yuan_at": "2026-11-19",
+      "proposed_effective_dates": {
+        "1144": "2027-02-17",
+        "1149": "2027-02-17",
+        "1165": "2028-02-17",
+        "1173-1": "2028-02-17",
+        "1173-2": "2028-02-17"
+      },
+      "status_as_of_review": "院會通過草案，未當作現行法；行政院新聞稿當時表示將函請司法院會銜送立法院審議，立法院公開檢索未找到可確認目前送案狀態的明確對應紀錄。",
+      "sources": [
+        "ch17_inheritance_draft_ey_20261119",
+        "ch17_inheritance_draft_schedule_20261119"
+      ]
+    },
+    {
+      "topic": "法規資料庫更新範圍",
+      "cutoff_at": "2026-11-20",
+      "source": "ch17_will_transition_20260817",
+      "note": "引用資料庫頁面標示整編截止日期，不推論該日之後立法動態。"
+    }
+  ],
+  "professional_review": {
+    "status": "pending",
+    "requested_from": [
+      "律師",
+      "公證人"
+    ],
+    "reason": "本次為AI輔助官方來源核對，未取得獨立專業審閱；法律個案及過渡適用須專業判斷。"
+  },
+  "unresolved_questions": [
+    "立法院公開議事檢索本次未找到可明確確認該配套草案最新送案狀態的對應紀錄；正式行動前需再查立法院議程、法案文字和公報。",
+    "草案最終條文、條次、五年期限的起算、例外及過渡規定可能變動；預定施行日不是已公告施行日。",
+    "未取得具有效立遺囑人母體的全臺遺囑瑕疵或訴訟發生率。",
+    "尚待律師或公證人獨立審閱；未處理個案財產權屬、能力、見證人迴避或特留分計算。"
+  ],
+  "progress_before_after": {
+    "before": {
+      "core_verified": 354,
+      "core_total": 765,
+      "runtime_items": 365,
+      "runtime_sources": 1563,
+      "source_registry": 1646,
+      "json_files_checked": 766,
+      "unresolved_source_ids": 100,
+      "unresolved_reference_occurrences": 239,
+      "substantive_rechecks": 465,
+      "publication_ready": false
+    },
+    "after_expected": {
+      "core_verified": 354,
+      "core_total": 765,
+      "runtime_items": 365,
+      "runtime_sources": 1565,
+      "source_registry": 1648,
+      "json_files_checked": 768,
+      "unresolved_source_ids": 100,
+      "unresolved_reference_occurrences": 239,
+      "substantive_rechecks": 466,
+      "publication_ready": false
+    },
+    "delta": {
+      "new_core_entries": 0,
+      "runtime_items": 0,
+      "runtime_sources": 2,
+      "source_registry": 2,
+      "json_files_checked": 2,
+      "substantive_recheck_events": 1
+    }
+  },
+  "counts_before": {
+    "substantive_rechecks": 465,
+    "runtime_sources": 1563,
+    "source_registry": 1646,
+    "core_reviewed_entries": 354
+  },
+  "counts_after_expected": {
+    "substantive_rechecks": 466,
+    "runtime_sources": 1565,
+    "source_registry": 1648,
+    "core_reviewed_entries": 354,
+    "json_files_checked": 768
+  },
+  "sources_added": [
+    "ch17_inheritance_draft_ey_20261119",
+    "ch17_inheritance_draft_schedule_20261119"
+  ],
+  "item_sources_removed_but_global_objects_retained": [
+    "ch17_civil",
+    "ch17_will_effective_taichung_20260930"
+  ],
+  "publication_ready": false,
+  "source_checks": [
+    {
+      "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL001351&TypeSort=2&lawNumber=1186",
+      "claim": "TW-17-002：遺囑能力、五種法定方式、自書及公證程序、撤回、特留分，以及第1223條2026年修法的公布與預定施行提示。",
+      "supporting_passage": "法務部主管法規查詢系統所載民法修正日期為2026-08-17，並提示第1223條修正公布六個月後施行；本次以官方條文與既有法條逐項核對能力、遺囑形式、撤回和特留分。摘要為編者獨立整理，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接開啟法務部主管法規查詢系統，確認現行頁面日期及第1223條施行提示；條文細節按指定條號核對。"
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=B0000006",
+      "claim": "TW-17-002：繼承編施行法第10條的跨施行日遺囑適用規則，以及第12條第1223條六個月後施行。",
+      "supporting_passage": "全國法規資料庫現行施行法頁面列出第10條：施行前所立、施行後才發生效力的遺囑亦適用特留分規定；第12條規定民法第1223條修正自公布六個月後施行。該資料庫本次頁面標示法規整編截止2026-11-20。摘要為編者獨立整理，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接開啟全國法規資料庫，逐條核對第10、12條及頁面整編截止日。"
+    },
+    {
+      "url": "https://www.judicial.gov.tw/tw/cp-1358-2756-bde3e-1.html",
+      "claim": "TW-17-002：公證遺囑程序、準備資料、見證人及按標的價額分級計收公證費。",
+      "supporting_passage": "司法院問答說明公證遺囑由遺囑人在公證人前表達意旨並有二名見證人在場，公證人筆記、宣讀、講解後由相關人員簽名；費用例示20萬元以下1,000元、20萬至50萬元2,000元，頁面更新日為2026-05-28。個案價額計算及到宅費用仍向公證處確認。摘要為編者獨立整理，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接開啟司法院問答，核對程序、費率及頁面更新日；未推論各地辦理天數。"
+    },
+    {
+      "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/c1497754-0889-4ad8-a462-56196ad926dc",
+      "claim": "TW-17-002：行政院於2026-11-19通過繼承編及施行法配套修正草案，以及草案條文方向和送審程序。",
+      "supporting_passage": "行政院新聞稿標示日期2026-11-19，說明院會通過法務部擬具的民法繼承編及其施行法部分條文修正草案，並稱將函請司法院會銜送立法院審議；內容列應繼分、遺產酌給、禁止分割遺產期間、特別貢獻及主張期限等提案。摘要為編者獨立整理，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接閱讀行政院官方新聞稿；另查立法院議事資料但未找到可確認本提案目前送案狀態的明確對應紀錄，因此只引用新聞稿說明的當時程序，不推論目前議程。"
+    },
+    {
+      "url": "https://www.moj.gov.tw/media/36732/%E7%B0%A1%E5%A0%B1-%E6%B0%91%E6%B3%95%E7%B9%BC%E6%89%BF%E7%B7%A8%E5%8F%8A%E6%96%BD%E8%A1%8C%E6%B3%95%E8%8D%89%E6%A1%88.pdf?mediaDL=true",
+      "claim": "TW-17-002：繼承編配套草案簡報列出的分批預定施行日期與五年主張期限提案。",
+      "supporting_passage": "法務部官方草案簡報第3頁列第1144、1149條提案自2027-02-17施行，第1165、1173-1、1173-2條提案自2028-02-17施行；簡報並將歸扣與特別貢獻期限列為五年。屬草案時程與提案，不是已公告生效日期；摘要為編者獨立整理，非逐字引文。",
+      "accessed_at": "2026-12-02",
+      "retrieval_method": "2026-12-02直接讀取法務部官方簡報PDF第3頁及相關圖文；將提案預定日與現行法生效日分開記錄。"
+    }
+  ],
+  "json_files_added": 2
+}
