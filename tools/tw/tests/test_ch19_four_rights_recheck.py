@@ -12,6 +12,7 @@ import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
 BASE = "779b870ba8b915fc561fcbb4cd21b207d99999fb"
+CURRENT_BASE = "1ad661719b1ed64ef7c8c50e656bb4da190d28e3"
 IDS = ("TW-19-019", "TW-19-023", "TW-19-008", "TW-19-018")
 NEW_SOURCE_IDS = {
     "mol_labor_disputes_table_3_5_2025",
@@ -31,6 +32,11 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
     def test_review_history_sources_and_reader_outputs_are_synchronized(self):
         old_runtime = prior_json("localization/tw-edition/runtime.json")
         old_manifest = prior_json("localization/manifest.json")
+        current_base_runtime = json.loads(
+            subprocess.check_output(
+                ["git", "show", f"{CURRENT_BASE}:localization/tw-edition/runtime.json"], cwd=ROOT
+            )
+        )
         old_sources = {row["id"]: row for row in old_runtime["sources"]}
         runtime = validate_runtime()
         sources = {row["id"]: row for row in runtime["sources"]}
@@ -53,20 +59,25 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
         manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
         old_manifest_rows = {row["id"]: row for row in old_manifest["entries"]}
         register = read("localization/retroactive-review-register-20261019.json")
-        rechecks = {row["id"]: row for row in register["substantive_rechecks"]}
-        self.assertTrue(set(IDS).issubset(rechecks))
+        historical_rechecks = {
+            item_id: next(
+                row for row in register["substantive_rechecks"]
+                if row["id"] == item_id
+                and row.get("prior_revision") == BASE
+                and row.get("reviewed_at") == "2026-10-26"
+            )
+            for item_id in IDS
+        }
+        self.assertEqual(set(historical_rechecks), set(IDS))
 
         for item_id in IDS:
             with self.subTest(item_id=item_id):
                 item = items[item_id]
-                record = rechecks[item_id]
-                review = read(f"localization/reviews/{item_id}.json")
+                record = historical_rechecks[item_id]
                 old_review = subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT
                 )
                 old_item = next(row for row in old_runtime["items"] if row["id"] == item_id)
-                body = (ROOT / item["target_path"]).read_bytes()
-                digest = hashlib.sha256(body).hexdigest()
 
                 self.assertEqual(record["prior_revision"], BASE)
                 self.assertEqual(
@@ -76,6 +87,49 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
                     record["before_sha256"],
                     hashlib.sha256(old_item["body"].encode("utf-8")).hexdigest(),
                 )
+                self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
+                if item_id == "TW-19-018":
+                    # A later substantive review supersedes the current body/review, while preserving
+                    # the 2026-10-26 evidence and linking its reviewed SHA into the new chain.
+                    current_record = next(
+                        row for row in register["substantive_rechecks"]
+                        if row["id"] == item_id and row.get("reviewed_at") == "2026-12-02"
+                    )
+                    current_review = read(f"localization/reviews/{item_id}.json")
+                    prior_item = next(
+                        row for row in current_base_runtime["items"] if row["id"] == item_id
+                    )
+                    body = (ROOT / item["target_path"]).read_bytes()
+                    digest = hashlib.sha256(body).hexdigest()
+                    self.assertEqual(record["review_due_at"], "2026-12-15")
+                    self.assertEqual(
+                        hashlib.sha256(current_record["previous_body"].encode("utf-8")).hexdigest(),
+                        current_record["before_sha256"],
+                    )
+                    self.assertEqual(
+                        current_review["reader_copy_cleanup"]["before_sha256"],
+                        record["after_sha256"],
+                    )
+                    self.assertEqual(
+                        current_review["reader_copy_cleanup"]["after_sha256"],
+                        current_record["before_sha256"],
+                    )
+                    self.assertEqual(
+                        current_record["before_sha256"],
+                        hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest(),
+                    )
+                    self.assertEqual(current_record["prior_reviewed_at"], record["reviewed_at"])
+                    self.assertEqual(current_record["prior_review_due_at"], record["review_due_at"])
+                    self.assertEqual(current_record["prior_source_reviewed_sha256"], record["after_sha256"])
+                    self.assertEqual(current_record["after_sha256"], digest)
+                    self.assertEqual(item["body"], body.decode("utf-8"))
+                    self.assertEqual(item["reviewed_at"], "2026-12-02")
+                    self.assertEqual(item["review_due_at"], "2027-11-30")
+                    continue
+
+                review = read(f"localization/reviews/{item_id}.json")
+                body = (ROOT / item["target_path"]).read_bytes()
+                digest = hashlib.sha256(body).hexdigest()
                 assert_body_version_matches_review_or_cleanup(self, item_id, record["after_sha256"], digest)
                 self.assertNotEqual(old_item["body"], body.decode("utf-8"))
                 self.assertEqual(item["body"], body.decode("utf-8"))
@@ -107,7 +161,7 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
         retired = {
             row["id"]: row
             for item_id in IDS
-            for row in rechecks[item_id]["retired_sources"]
+            for row in historical_rechecks[item_id]["retired_sources"]
         }
         self.assertEqual(set(retired), {"retiretax", "nhiact", "nhiunemployed", "labordispute"})
         for source_id, row in retired.items():
@@ -140,7 +194,7 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
         for phrase in ("115年度", "206,000", "414,000", "894,000", "2027年", "191,000元不是稅額，而是退職所得的計算額"):
             self.assertIn(phrase, body_018)
         self.assertNotIn("15萬／30萬", body_018)
-        self.assertEqual(items["TW-19-018"]["review_due_at"], "2026-12-15")
+        self.assertEqual(items["TW-19-018"]["review_due_at"], "2027-11-30")
 
         body_019 = items["TW-19-019"]["body"]
         self.assertIn("通知的翌日起算", body_019)
