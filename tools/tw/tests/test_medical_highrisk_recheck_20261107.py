@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from retroactive_audit import validate_recheck_history
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, validate_runtime
 
 BASE = "e4935103417fec6f09305b15a3a42e3ed4a92e3d"
@@ -66,10 +67,10 @@ class MedicalHighRiskRecheckTests(unittest.TestCase):
                 self.assertEqual(record["before_sha256"], hashlib.sha256(
                     self.base_runtime["items"][[x["id"] for x in self.base_runtime["items"]].index(key)]["body"].encode()
                 ).hexdigest())
-                self.assertEqual(record["after_sha256"], body_sha)
+                assert_body_version_matches_review_or_cleanup(self, key, record["after_sha256"], body_sha)
                 self.assertEqual(body_path.read_text(encoding="utf-8"), item["body"])
                 self.assertEqual(body_sha, review["target_sha256"])
-                self.assertEqual(body_sha, review["source_reviewed_sha256"])
+                self.assertEqual(record["after_sha256"], review["source_reviewed_sha256"])
                 self.assertEqual(review["source_checks"], record["source_checks"])
                 prior_review = json.loads(subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{key}.json"], cwd=ROOT, text=True

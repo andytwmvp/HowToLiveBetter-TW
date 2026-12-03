@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 
 BASE = "dec5c63e60ece2f3beef693cdfed5d22fb8e66b9"
 DATE = "2026-11-29"
@@ -82,11 +82,18 @@ class CancerScreeningRecheckTests(unittest.TestCase):
             self.assertEqual(history_row["before_sha256"], digest(git_bytes(BASE, item["target_path"])))
             self.assertEqual(history_row["previous_body"], old_items[item_id]["body"])
             self.assertEqual(history_row["prior_review_sha256"], digest(baseline_review_bytes))
-            self.assertEqual(history_row["after_sha256"], digest(body_bytes))
-            self.assertEqual(history_row["body"], body_bytes.decode("utf-8"))
-            self.assertEqual(item["body"], history_row["body"])
+            self.assertEqual(history_row["after_sha256"], digest(history_row["body"].encode("utf-8")))
+            body_sha = digest(body_bytes)
+            cleanup = next((copy_row for copy_row in reversed(self.register["reader_copy_cleanups"])
+                            if copy_row.get("id") == item_id
+                            and copy_row.get("before_sha256") == history_row["after_sha256"]
+                            and copy_row.get("after_sha256") == body_sha), None)
+            if cleanup is None:
+                self.assertEqual(item["body"], history_row["body"])
+            else:
+                validate_reader_copy_cleanup_history(ROOT, cleanup, item)
             self.assertEqual(review["target_sha256"], digest(body_bytes))
-            self.assertEqual(review["source_reviewed_sha256"], digest(body_bytes))
+            self.assertEqual(review["source_reviewed_sha256"], history_row["after_sha256"])
             self.assertEqual(review["source_checks"], history_row["source_checks"])
             self.assertEqual(review["prior_review_sha256"], digest(baseline_review_bytes))
             self.assertEqual((review["reviewed_at"], review["review_due_at"]), (DATE, DUE))

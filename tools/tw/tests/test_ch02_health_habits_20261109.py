@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
 from review_contract import ROOT, validate_runtime
 from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 
 BASE = "5571669a51ac5d3999b0249c584a905cb631ee07"
 DATE = "2026-11-09"
@@ -95,6 +96,7 @@ class ChapterTwoHealthHabitsTests(unittest.TestCase):
                 latest_recheck = later_rechecks[-1] if later_rechecks else None
                 expected_review_date = latest_recheck["reviewed_at"] if latest_recheck else DATE
                 expected_due_date = latest_recheck["review_due_at"] if latest_recheck else DUE
+                reviewed_sha = latest_recheck["after_sha256"] if latest_recheck else batch["after_sha256"]
                 self.assertEqual(manifest["status"], "verified")
                 self.assertEqual(manifest["treatment"], "taiwan_independent_rewrite")
                 self.assertEqual(manifest["verified_at"], expected_review_date)
@@ -104,7 +106,8 @@ class ChapterTwoHealthHabitsTests(unittest.TestCase):
                 self.assertEqual(item["review_status"], "source_checked")
                 self.assertEqual((item["reviewed_at"], item["review_due_at"]), (expected_review_date, expected_due_date))
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], digest)
+                self.assertEqual(review["source_reviewed_sha256"], reviewed_sha)
+                assert_body_version_matches_review_or_cleanup(self, item_id, reviewed_sha, digest)
                 self.assertIsNone(batch["before_sha256"])
                 if later_rechecks:
                     self.assertEqual(batch["after_sha256"], later_rechecks[0]["before_sha256"])
@@ -112,12 +115,12 @@ class ChapterTwoHealthHabitsTests(unittest.TestCase):
                     for previous, following in zip(later_rechecks, later_rechecks[1:]):
                         self.assertEqual(following["before_sha256"], previous["after_sha256"])
                         self.assertEqual(following["previous_source_ids"], previous["source_ids"])
-                    self.assertEqual(later_rechecks[-1]["after_sha256"], digest)
+                    self.assertEqual(later_rechecks[-1]["after_sha256"], reviewed_sha)
                     self.assertEqual(item["source_ids"][:len(batch["source_ids"])], batch["source_ids"])
                     self.assertEqual(review["source_checks"], latest_recheck["source_checks"])
                     self.assertEqual(review["statistics_assessed"], latest_recheck["statistics_assessed"])
                 else:
-                    self.assertEqual(batch["after_sha256"], digest)
+                    self.assertEqual(batch["after_sha256"], reviewed_sha)
                     self.assertEqual(batch["source_ids"], item["source_ids"])
                 self.assertEqual(review["source_ids"], item["source_ids"])
                 self.assertEqual(review["reviewed_at"], expected_review_date)

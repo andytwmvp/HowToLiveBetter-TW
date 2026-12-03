@@ -8,6 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, validate_runtime
 from ci_language_policy import audit_drafts
+from retroactive_audit import validate_reader_copy_cleanup_history
 
 
 BASE = "b690d1ef566d4e1594278ba119b45b2a69e7f06b"
@@ -46,7 +47,14 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
         history = self.register["substantive_rechecks"]
         prior_history = baseline_register["substantive_rechecks"]
         self.assertEqual(history[:len(prior_history)], prior_history)
-        self.assertEqual(self.register["reader_copy_cleanups"], baseline_register["reader_copy_cleanups"])
+        prior_copy_edits = baseline_register["reader_copy_cleanups"]
+        copy_edits = self.register["reader_copy_cleanups"]
+        self.assertEqual(copy_edits[:len(prior_copy_edits)], prior_copy_edits)
+        for copy_edit in copy_edits[len(prior_copy_edits):]:
+            with self.subTest(copy_edit=copy_edit["id"]):
+                validate_reader_copy_cleanup_history(
+                    ROOT, copy_edit, self.items[copy_edit["id"]]
+                )
 
         current_rows = {
             row["id"]: row for row in history
