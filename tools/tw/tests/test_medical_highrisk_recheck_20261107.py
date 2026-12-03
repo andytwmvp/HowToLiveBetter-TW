@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, validate_runtime
 
@@ -22,6 +22,32 @@ IDS = ("TW-16-008", "TW-24-013", "TW-16-011", "TW-16-007")
 
 def read_json(path):
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
+
+
+def assert_current_v6_cleanup(testcase, register, review, item, body_sha):
+    metadata = review.get("reader_copy_cleanup", {})
+    testcase.assertEqual(metadata.get("transform"), "reader_copy_cleanup_v6")
+    matches = [row for row in register["reader_copy_cleanups"]
+               if row.get("id") == item["id"]
+               and row.get("transform") == metadata.get("transform")
+               and row.get("after_sha256") == body_sha
+               and row.get("after_reader_sha256") == metadata.get("after_reader_sha256")]
+    testcase.assertEqual(len(matches), 1, item["id"])
+    cleanup = matches[0]
+    for field in ("transform", "before_sha256", "after_sha256",
+                  "before_reader_sha256", "after_reader_sha256"):
+        testcase.assertEqual(metadata.get(field), cleanup.get(field), (item["id"], field))
+    testcase.assertEqual(review["target_sha256"], body_sha)
+    testcase.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
+
+    prior_register = json.loads(subprocess.check_output(
+        ["git", "show", f"{cleanup['prior_revision']}:localization/retroactive-review-register-20261019.json"],
+        cwd=ROOT, text=True,
+    ))
+    prior_cleanups = prior_register["reader_copy_cleanups"]
+    testcase.assertEqual(register["reader_copy_cleanups"][:len(prior_cleanups)], prior_cleanups)
+    testcase.assertNotIn(cleanup, prior_cleanups)
+    validate_reader_copy_cleanup_history(ROOT, cleanup, item)
 
 
 class MedicalHighRiskRecheckTests(unittest.TestCase):
@@ -70,7 +96,7 @@ class MedicalHighRiskRecheckTests(unittest.TestCase):
                 assert_body_version_matches_review_or_cleanup(self, key, record["after_sha256"], body_sha)
                 self.assertEqual(body_path.read_text(encoding="utf-8"), item["body"])
                 self.assertEqual(body_sha, review["target_sha256"])
-                self.assertEqual(record["after_sha256"], review["source_reviewed_sha256"])
+                assert_current_v6_cleanup(self, self.register, review, item, body_sha)
                 self.assertEqual(review["source_checks"], record["source_checks"])
                 prior_review = json.loads(subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{key}.json"], cwd=ROOT, text=True

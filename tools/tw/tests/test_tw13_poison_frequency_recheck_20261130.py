@@ -8,7 +8,8 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from retroactive_audit import validate_reader_copy_cleanup_history
+from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, publication_report, validate_runtime
 
 
@@ -30,6 +31,31 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def assert_current_v6_cleanup(testcase, register, review, item, body_sha):
+    metadata = review.get("reader_copy_cleanup", {})
+    testcase.assertEqual(metadata.get("transform"), "reader_copy_cleanup_v6")
+    matches = [row for row in register["reader_copy_cleanups"]
+               if row.get("id") == item["id"]
+               and row.get("transform") == metadata.get("transform")
+               and row.get("after_sha256") == body_sha
+               and row.get("after_reader_sha256") == metadata.get("after_reader_sha256")]
+    testcase.assertEqual(len(matches), 1, item["id"])
+    cleanup = matches[0]
+    for field in ("transform", "before_sha256", "after_sha256",
+                  "before_reader_sha256", "after_reader_sha256"):
+        testcase.assertEqual(metadata.get(field), cleanup.get(field), (item["id"], field))
+    testcase.assertEqual(review["target_sha256"], body_sha)
+    testcase.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
+
+    prior_register = json.loads(subprocess.check_output(
+        ["git", "show", f"{cleanup['prior_revision']}:{REGISTER_PATH}"], cwd=ROOT, text=True
+    ))
+    prior_cleanups = prior_register["reader_copy_cleanups"]
+    testcase.assertEqual(register["reader_copy_cleanups"][:len(prior_cleanups)], prior_cleanups)
+    testcase.assertNotIn(cleanup, prior_cleanups)
+    validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+
+
 class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -44,12 +70,22 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
         cls.register = read_json(REGISTER_PATH)
         cls.source_bundle = read_json(SOURCE_BUNDLE_PATH)
         cls.history = cls.register["substantive_rechecks"]
+        cls.recheck = next(
+            row for row in cls.history
+            if row.get("id") == "TW-13-020" and row.get("reviewed_at") == "2026-11-30"
+        )
         current_digest = digest(cls.runtime_items["TW-13-020"]["body"].encode("utf-8"))
         cls.copy_cleanup = next(
             row for row in reversed(cls.register["reader_copy_cleanups"])
             if row.get("id") == "TW-13-020"
-            and row.get("transform") == "reader_copy_cleanup_v5"
+            and row.get("transform") == "reader_copy_cleanup_v6"
             and row.get("after_sha256") == current_digest
+        )
+        cls.recheck_copy_cleanup = next(
+            row for row in cls.register["reader_copy_cleanups"]
+            if row.get("id") == "TW-13-020"
+            and row.get("transform") == "reader_copy_cleanup_v5"
+            and row.get("before_sha256") == cls.recheck["after_sha256"]
         )
         cls.baseline_runtime = json.loads(subprocess.check_output(
             ["git", "show", f"{BASE}:localization/tw-edition/runtime.json"], cwd=ROOT, text=True
@@ -78,12 +114,14 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
 
         self.assertEqual(body, item["body"])
         self.assertEqual(body_sha, self.review["target_sha256"])
-        # Keep the substantive review and its batch bound to the reviewed
-        # version; the later exact-copy correction has its own hash edge.
-        self.assertEqual(self.batch_item["after_sha256"], self.copy_cleanup["before_sha256"])
-        self.assertEqual(self.batch_item["source_reviewed_sha256"], self.copy_cleanup["before_sha256"])
-        self.assertEqual(self.review["source_reviewed_sha256"], self.copy_cleanup["before_sha256"])
+        self.assertEqual(self.batch_item["after_sha256"], self.recheck["after_sha256"])
+        self.assertEqual(self.batch_item["source_reviewed_sha256"], self.recheck["after_sha256"])
+        self.assertEqual(self.recheck_copy_cleanup["before_sha256"], self.recheck["after_sha256"])
+        self.assertEqual(self.recheck_copy_cleanup["after_sha256"], self.copy_cleanup["before_sha256"])
         self.assertEqual(self.copy_cleanup["after_sha256"], body_sha)
+        assert_body_version_matches_review_or_cleanup(self, "TW-13-020", self.recheck["after_sha256"], body_sha)
+        assert_current_v6_cleanup(self, self.register, self.review, item, body_sha)
+        validate_recheck_history(ROOT, self.recheck, item)
         validate_reader_copy_cleanup_history(ROOT, self.copy_cleanup, item)
         self.assertEqual(item["source_ids"], self.manifest_item["sources"])
         self.assertEqual(item["source_ids"], self.batch_item["source_ids"])
@@ -96,9 +134,7 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
         runtime_urls = {self.runtime_sources[source_id]["url"] for source_id in item["source_ids"]}
         self.assertEqual(body_urls, review_urls)
         self.assertEqual(body_urls, runtime_urls)
-        self.assertEqual(
-            self.batch_item["review_sha256"], self.copy_cleanup["prior_review_sha256"]
-        )
+        self.assertEqual(self.batch_item["review_sha256"], self.recheck_copy_cleanup["prior_review_sha256"])
         self.assertEqual(self.review["source_bundle_path"], SOURCE_BUNDLE_PATH)
         self.assertEqual(self.review["source_bundle_sha256"], digest((ROOT / SOURCE_BUNDLE_PATH).read_bytes()))
         self.assertEqual(self.batch_item["source_bundle_sha256"], self.review["source_bundle_sha256"])
