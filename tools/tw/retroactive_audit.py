@@ -1110,6 +1110,23 @@ def reader_copy_cleanup_rows(root: Path = ROOT) -> list[dict]:
     return rows
 
 
+def _reader_copy_cleanup_version_token(record: dict) -> tuple:
+    """Identify a reader-copy edit, including metadata-only v2+ changes.
+
+    Some v6 corrections change only a title, limit, or self-check question, so
+    the body SHA can legitimately remain the same across sequential cleanups.
+    Include the reader-field hashes when that transform records them; exact
+    duplicate records still collide.
+    """
+    token = (record.get("id"), record.get("before_sha256"), record.get("after_sha256"))
+    if record.get("transform") in {
+        "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4",
+        "reader_copy_cleanup_v5", "reader_copy_cleanup_v6",
+    }:
+        return token + (record.get("before_reader_sha256"), record.get("after_reader_sha256"))
+    return token
+
+
 def _reader_copy_cleanup_for(
     root: Path, key: str, after_sha256: str | None = None,
     after_reader_sha256: str | None = None,
@@ -1121,6 +1138,12 @@ def _reader_copy_cleanup_for(
                                 if row.get("after_reader_sha256") == after_reader_sha256]
         if exact_reader_matches:
             rows = exact_reader_matches
+        else:
+            # Legacy v1 records do not carry a reader-fields hash. They remain
+            # addressable by their body hash because those edits left all
+            # reader metadata untouched. A v2+ row with a different after hash
+            # must never be mistaken for its own before snapshot.
+            rows = [row for row in rows if not row.get("after_reader_sha256")]
     if len(rows) > 1:
         review = load(root, f"localization/reviews/{key}.json")
         active_cleanup = review.get("reader_copy_cleanup", {})
@@ -1200,7 +1223,8 @@ def validate_reader_copy_cleanup_history(root: Path, record: dict, new: dict) ->
 
 
 def _pre_cleanup_reviewed_item(
-    root: Path, item: dict, cleanup: dict, target_sha256: str | None = None
+    root: Path, item: dict, cleanup: dict, target_sha256: str | None = None,
+    target_reader_sha256: str | None = None,
 ) -> dict:
     """Follow committed reader-copy cleanups back to the substantive review text."""
     current_review = load(root, f"localization/reviews/{item['id']}.json")
@@ -1231,29 +1255,44 @@ def _pre_cleanup_reviewed_item(
         if len(matching) != 1:
             raise ValueError("無法核對歷史讀者正文整理版本：" + item["id"])
         current = matching[0]
-    if target_sha256 and hashlib.sha256(current.get("body", "").encode("utf-8")).hexdigest() == target_sha256:
+    if (target_sha256
+            and hashlib.sha256(current.get("body", "").encode("utf-8")).hexdigest() == target_sha256
+            and (target_reader_sha256 is None
+                 or _reader_fields_sha256(current) == target_reader_sha256)):
         return current
     current_digest = hashlib.sha256(current.get("body", "").encode("utf-8")).hexdigest()
     if (cleanup.get("before_sha256") == cleanup.get("after_sha256")
-            and (not target_sha256 or current_digest == target_sha256)):
+            and (not target_sha256 or current_digest == target_sha256)
+            and (target_reader_sha256 is None
+                 or _reader_fields_sha256(current) == target_reader_sha256)):
         # A metadata-only cleanup adds no body-history edge. If its body is
         # already the requested revision, stop; otherwise inspect earlier
         # content-changing cleanups to recover the exact substantive review.
         return current
     edges = [
         edge for edge in _historical_reader_copy_edges(root, item["id"])
-        if edge[2].get("before_sha256") != edge[2].get("after_sha256")
+        if (edge[2].get("before_sha256") != edge[2].get("after_sha256")
+            or (target_reader_sha256 is not None
+                and edge[2].get("before_reader_sha256")
+                != edge[2].get("after_reader_sha256")))
     ]
     seen = set()
     while True:
         digest = hashlib.sha256(current.get("body", "").encode("utf-8")).hexdigest()
-        if target_sha256 and digest == target_sha256:
+        reader_digest = _reader_fields_sha256(current)
+        if (target_sha256 and digest == target_sha256
+                and (target_reader_sha256 is None or reader_digest == target_reader_sha256)):
             return current
-        if digest in seen:
+        version = (digest, reader_digest) if target_reader_sha256 is not None else digest
+        if version in seen:
             raise ValueError("讀者正文整理歷史形成循環：" + item["id"])
-        seen.add(digest)
-        matches = [old for old, new, _record in edges
-                   if hashlib.sha256(new.get("body", "").encode("utf-8")).hexdigest() == digest]
+        seen.add(version)
+        matches = [
+            old for old, new, _record in edges
+            if hashlib.sha256(new.get("body", "").encode("utf-8")).hexdigest() == digest
+            and (target_reader_sha256 is None
+                 or _reader_fields_sha256(new) == reader_digest)
+        ]
         if not matches:
             return current
         if len(matches) != 1:
@@ -1923,7 +1962,7 @@ def _historical_reader_copy_edges(root: Path, key: str) -> list[tuple[dict, dict
                               if item == record), None)
             if committed is None:
                 continue
-            pair = (committed.get("before_sha256", ""), committed.get("after_sha256", ""))
+            pair = _reader_copy_cleanup_version_token(committed)
             if pair in seen:
                 continue
             if revision not in runtime_cache:
@@ -2018,16 +2057,33 @@ def assert_preserved_or_rechecked(case, old: dict, new: dict) -> None:
     cleanup = _reader_copy_cleanup_for(
         ROOT, old.get("id", ""), current_digest, _reader_fields_sha256(new)
     )
+    if cleanup:
+        # Peel the newest copy-only edit before following an older substantive
+        # review chain. This also handles title/question-only v6 rows whose
+        # body SHA is unchanged but reader-field SHA advances.
+        prior_copy = _pre_cleanup_reviewed_item(
+            ROOT,
+            new,
+            cleanup,
+            cleanup.get("before_sha256"),
+            cleanup.get("before_reader_sha256"),
+        )
+        if prior_copy != new:
+            assert_preserved_or_rechecked(case, old, prior_copy)
+            return
     if cleanup and cleanup.get("before_sha256") != cleanup.get("after_sha256"):
         # The historical snapshot may already be an intermediate reader-copy
         # revision (for example, after an earlier cleanup but before a later
         # one). Prove that exact object is an ancestor of today's copy-only
         # chain before looking for a substantive recheck edge.
         old_digest = hashlib.sha256(old.get("body", "").encode("utf-8")).hexdigest()
-        if _pre_cleanup_reviewed_item(ROOT, new, cleanup, old_digest) == old:
+        if _pre_cleanup_reviewed_item(
+            ROOT, new, cleanup, old_digest, _reader_fields_sha256(old)
+        ) == old:
             return
     before_copy_cleanups = (_pre_cleanup_reviewed_item(
-        ROOT, new, cleanup, cleanup.get("before_sha256")
+        ROOT, new, cleanup, cleanup.get("before_sha256"),
+        cleanup.get("before_reader_sha256")
     ) if cleanup else new)
     if old == before_copy_cleanups:
         return
@@ -2039,7 +2095,8 @@ def assert_preserved_or_rechecked(case, old: dict, new: dict) -> None:
     # select an intermediate snapshot over the final same-day recheck.
     for record in _newest_recheck_records(records):
         reviewed_new = (_pre_cleanup_reviewed_item(
-            ROOT, new, cleanup, record.get("after_sha256")
+            ROOT, new, cleanup, record.get("after_sha256"),
+            record.get("after_reader_sha256")
         ) if cleanup else new)
         if old == reviewed_new:
             return
@@ -2370,7 +2427,7 @@ def audit(root: Path = ROOT) -> dict:
         item = published_map.get(key)
         if item is None:
             raise ValueError("讀者正文整理 ID 不存在於正式閱讀內容：" + str(key))
-        token = (key, record.get("before_sha256"), record.get("after_sha256"))
+        token = _reader_copy_cleanup_version_token(record)
         if token in seen_cleanups:
             raise ValueError("讀者正文整理版本重複登錄：" + str(key))
         seen_cleanups.add(token)
