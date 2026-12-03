@@ -9,7 +9,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, validate_runtime
+import retroactive_audit as audit
 from retroactive_audit import validate_recheck_history
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 
 
 BASE = "48269f3f6b18c0474f5ce78beaa6acd8266011c8"
@@ -60,9 +62,18 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(record["prior_revision"], BASE)
                 self.assertEqual(body_path.read_text(encoding="utf-8"), item["body"])
-                self.assertEqual(body_sha, record["after_sha256"])
+                assert_body_version_matches_review_or_cleanup(self, key, record["after_sha256"], body_sha)
                 self.assertEqual(body_sha, review["target_sha256"])
-                self.assertEqual(body_sha, review["source_reviewed_sha256"])
+                cleanup = audit._reader_copy_cleanup_for(
+                    ROOT, key, body_sha, audit._reader_fields_sha256(item)
+                )
+                if cleanup:
+                    audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                    self.assertEqual(cleanup["before_sha256"], record["after_sha256"])
+                    self.assertEqual(cleanup["after_sha256"], body_sha)
+                    self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
+                else:
+                    self.assertEqual(body_sha, review["source_reviewed_sha256"])
                 self.assertEqual(review["source_checks"], record["source_checks"])
                 self.assertEqual(self.manifest[key]["sources"], item["source_ids"])
                 self.assertEqual(self.manifest[key]["status"], "verified")

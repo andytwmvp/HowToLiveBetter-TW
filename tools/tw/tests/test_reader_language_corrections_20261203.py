@@ -12,6 +12,9 @@ import retroactive_audit as audit
 
 ROOT = Path(__file__).resolve().parents[3]
 BASE_REVISION = "f3bbe103ada211c2e0f6381ef86439c6423ff37c"
+# The following phase's base pins the completed 2026-12-03 reader surfaces.
+# Later commits may change those files, so historical checks must use this ref.
+FOLLOWUP_REVISION = "6ffc1c56c06e0b91c8e37619e16f759fb75f3292"
 EXPECTED_EDITS = {
     "TW-05-006": [
         ("body", "案件件數", "案件數", 1),
@@ -284,7 +287,13 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
         old_rows = prior["reader_copy_cleanups"]
         new_rows = self.register["reader_copy_cleanups"]
         self.assertEqual(new_rows[:len(old_rows)], old_rows)
-        self.assertEqual(len(new_rows), len(old_rows) + len(EXPECTED_EDITS))
+        self.assertEqual(len(self.records), len(EXPECTED_EDITS))
+        # This phase's records must immediately follow its base snapshot; later
+        # phases may append further rows without invalidating this history.
+        self.assertEqual(
+            new_rows[len(old_rows):len(old_rows) + len(self.records)],
+            self.records,
+        )
 
     def test_legal_term_corrections_are_substantive_rechecks(self):
         records = [
@@ -405,7 +414,9 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
             before = subprocess.check_output(
                 ["git", "show", f"{BASE_REVISION}:{path}"], cwd=ROOT
             )
-            after = (ROOT / path).read_bytes()
+            after = subprocess.check_output(
+                ["git", "show", f"{FOLLOWUP_REVISION}:{path}"], cwd=ROOT
+            )
             self.assertEqual(hashlib.sha256(before).hexdigest(), row["before_sha256"])
             self.assertEqual(hashlib.sha256(after).hexdigest(), row["after_sha256"])
             before_text = before.decode("utf-8")
