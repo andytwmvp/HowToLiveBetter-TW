@@ -80,7 +80,7 @@ class AfterDeathChapterTests(unittest.TestCase):
         self.assertEqual(previous,at(INTEGRATED,'localization/tw-edition/chapters/25.json'))
     def test_emergency_documents_and_judicial_authority_not_conflated(self):
         texts=bodies()
-        requirements={1:['119','現場安全','可疑非病死'],2:['正本','不歸還','境外'],4:['第217條','不等於','不是每件相驗都一定解剖'],5:['30日','自然人憑證','完成通知']}
+        requirements={1:['119','現場安全','可疑為非病死'],2:['正本','不歸還','境外'],4:['第217條','不等於','不是每件相驗都一定解剖'],5:['30日','自然人憑證','完成通知']}
         for n,phrases in requirements.items():
             for phrase in phrases:self.assertIn(phrase,texts[f'TW-25-{n:03}'])
     def test_public_facility_relief_and_complaint_deadline_are_limited(self):
@@ -93,7 +93,7 @@ class AfterDeathChapterTests(unittest.TestCase):
         for phrase in ('申領密鑰','iCloud鑰匙圈','不清除資料','現生存自然人','Google'):self.assertIn(phrase,texts['TW-25-010'])
     def test_distinct_deadlines_inventory_and_common_ownership(self):
         texts=bodies()
-        for phrase in ('知悉自己得繼承起3個月','住所地法院','清冊不是拋棄繼承','第1162條之2'):self.assertIn(phrase,texts['TW-25-011'])
+        for phrase in ('自知悉自己得繼承之時起3個月內','住所地法院','清冊不是拋棄繼承','第1162條之2','清冊得展延不能推論拋棄期限也可任意延長'):self.assertIn(phrase,texts['TW-25-011'])
         self.assertIn('第1176條第7項',texts['TW-25-011']);self.assertIn('不是另列的第1176條之2',texts['TW-25-011'])
         for phrase in ('死亡次日起算6個月','死亡日起3個月','2026年9月13日','18期','所得稅','公同共有','不代表登記自動展延','第41條之1','不論有無應納稅額'):self.assertIn(phrase,texts['TW-25-012'])
     def test_ohca_advice_precedes_limited_administrative_statistics(self):

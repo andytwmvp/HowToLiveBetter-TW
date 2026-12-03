@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from review_contract import validate_runtime
 
 
@@ -93,13 +93,30 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                 self.assertEqual(row["before_sha256"], digest(baseline_items[item_id]["body"].encode()))
                 self.assertEqual(row["previous_body"], baseline_items[item_id]["body"])
                 self.assertEqual(row["prior_review_sha256"], digest(at_revision(BASE, f"localization/reviews/{item_id}.json")))
-                self.assertEqual(row["after_sha256"], body_sha)
-                self.assertEqual(row["review_sha256"], digest((ROOT / f"localization/reviews/{item_id}.json").read_bytes()))
+                cleanups = [
+                    record for record in self.register["reader_copy_cleanups"]
+                    if record.get("id") == item_id
+                    and record.get("transform") == "reader_copy_cleanup_v6"
+                    and record.get("prior_revision") == "f3bbe103ada211c2e0f6381ef86439c6423ff37c"
+                ]
+                self.assertLessEqual(len(cleanups), 1)
+                if cleanups:
+                    cleanup = cleanups[0]
+                    self.assertEqual(cleanup["before_sha256"], row["after_sha256"])
+                    self.assertEqual(cleanup["prior_review_sha256"], row["review_sha256"])
+                    self.assertEqual(cleanup["after_sha256"], body_sha)
+                    validate_reader_copy_cleanup_history(ROOT, cleanup, current)
+                else:
+                    self.assertEqual(row["after_sha256"], body_sha)
+                    self.assertEqual(
+                        row["review_sha256"],
+                        digest((ROOT / f"localization/reviews/{item_id}.json").read_bytes()),
+                    )
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(current["body"], body)
                 self.assertEqual((current["reviewed_at"], current["review_due_at"]), (DATE, DUE))
                 self.assertEqual(review["target_sha256"], body_sha)
-                self.assertEqual(review["source_reviewed_sha256"], body_sha)
+                self.assertEqual(review["source_reviewed_sha256"], row["after_sha256"])
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(review["limits"], row["limits"])
                 self.assertEqual(review["prior_review_sha256"], row["prior_review_sha256"])

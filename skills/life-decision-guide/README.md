@@ -13,4 +13,4 @@ python3 tools/tw/edition.py --id TW-14-003
 
 執行後會列出目前可讀取的臺灣版條目，或顯示指定條目的正文和來源。使用時也要查看適用條件、來源日期及限制。
 
-[臺灣版閱讀說明](../../locales/zh-TW/README.md) · [原作署名與授權](../../ATTRIBUTION.md)
+[臺灣版文章目錄](../../locales/zh-TW/README.md) · [原作署名與授權](../../ATTRIBUTION.md)

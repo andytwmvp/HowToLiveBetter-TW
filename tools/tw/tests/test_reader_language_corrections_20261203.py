@@ -1,6 +1,8 @@
 import hashlib
 import json
+import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -9,62 +11,226 @@ import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "63ea3a91975a8ab9a486c5d72d04ba8763235aa5"
+BASE_REVISION = "f3bbe103ada211c2e0f6381ef86439c6423ff37c"
 EXPECTED_EDITS = {
-    "TW-01-014": [("效益是辨識感染、預防可避免暴露及及早追蹤", "效益是及早辨識感染、降低可避免的感染風險並安排追蹤", 1)],
-    "TW-13-014": [("涼水、乾淨布料及及早移離熱源通常不需另購用品。", "先離開熱源，再用涼水和乾淨布料處理，通常不需另購用品。", 1)],
-    "TW-20-014": [("不要自行套用成人或國外補充劑劑量給嬰兒。", "不要把成人或國外的補充劑量直接套用在嬰兒身上。", 1)],
-    "TW-01-019": [
-        ("向院所領管", "向院所領取採便管", 1),
-        ("領管、採樣、送回及陽性進一步大腸鏡", "領取採便管、採樣與送回，以及陽性後續的大腸鏡評估", 1),
+    "TW-05-006": [
+        ("body", "案件件數", "案件數", 1),
+        ("limits", "案件件數", "案件數", 1),
+        ("limits", "。；", "；", 2),
     ],
-    "TW-01-023": [("需預留領管、採便、回管、取結果、服藥及複驗時間。", "需預留領取採檢管、採便、將檢體送回、查詢結果、服藥及複驗所需時間。", 1)],
-    "TW-02-011": [("穿著合適鞋子", "穿著合適的鞋子", 1)],
-    "TW-07-007": [("不得將人戶數當成申請或核准機率", "不得將表列戶數或人數解讀為申請或核准機率", 1)],
-    "TW-07-002": [("勞務提供地地方政府", "勞務提供地的地方政府", 1)],
-    "TW-19-006": [("勞務提供地地方政府", "勞務提供地的地方政府", 2)],
-    "TW-19-007": [("勞務提供地地方政府", "勞務提供地的地方政府", 1)],
-    "TW-19-023": [("勞務提供地地方政府", "勞務提供地的地方政府", 1)],
-    "TW-26-008": [("勞務提供地地方政府", "勞務提供地的地方政府", 1)],
-    "TW-16-001": [("忘記吃藥時核對該藥藥袋、仿單或詢問藥師", "忘記吃藥時，先查看藥袋或藥品仿單；不確定時詢問藥師", 1)],
-    "TW-16-011": [("請醫師寫下下次回診、抽血與影像日期", "請醫師註明下次回診、抽血與影像檢查日期", 1)],
-    "TW-02-028": [("各吃一週超加工與非超加工菜單，中間間隔兩週", "分別吃一週超加工與非超加工菜單，兩次飲食介入之間相隔兩週", 1)],
-    "TW-02-042": [
-        ("不要只為通風而機械式開窗", "不要只為了通風就不分情況地開窗", 1),
-        ("一項2025年台灣研究以典型台式廚房建立經驗驗證的電腦流體模擬。", "一項2025年台灣研究以典型台式廚房為對象，使用經驗證的計算流體力學（CFD）模型進行模擬。", 1),
+    "TW-01-020": [
+        ("title", "流感疫苗依當季資格安排，長者與慢性病者先確認", "流感疫苗依當季資格安排，長者與慢性病患者先確認", 1),
+        ("body", "# 流感疫苗依當季資格安排，長者與慢性病者先確認", "# 流感疫苗依當季資格安排，長者與慢性病患者先確認", 1),
     ],
-    "TW-13-027": [
-        ("若位置危險，應移到附近可確認的安全處，不能機械式原地不動。", "原地有落石、溪水暴漲或車流等立即危險時，應先移到附近可確認的安全處再待援。", 1),
-        ("# 臺灣山區迷路或車困：先移到安全處、撥119並回報座標", "# 臺灣山區迷路或車輛受困：先移到安全處、撥119並回報座標", 1),
+    "TW-01-029": [
+        ("title", "改善生活型態與三高管理支持性功能健康，持續困擾仍要就醫", "管理三高並改善生活型態，性功能困擾持續應就醫", 1),
+        ("body", "# 改善生活型態與三高管理支持性功能健康，持續困擾仍要就醫", "# 管理三高並改善生活型態，性功能困擾持續應就醫", 1),
     ],
-    "TW-13-020": [("# 疑似中毒不要催吐：重症立即119，其他先問毒藥物中心", "# 疑似中毒不要催吐：重症打119，其他先聯絡毒藥物防治諮詢中心", 1)],
-    "TW-13-029": [("不用嘴吸毒", "不用嘴吸出毒液", 1)],
-    "TW-13-033": [
-        ("夜宿高度改變", "過夜地點海拔快速升高", 1),
-        ("住宿高度", "住宿地點的海拔", 1),
+    "TW-02-032": [
+        ("title", "成人BMI以台灣標準作參考，不能單獨診斷健康", "成人BMI可參考台灣標準，但不能單獨判斷健康狀況", 1),
+        ("body", "# 成人BMI以台灣標準作參考，不能單獨診斷健康", "# 成人BMI可參考台灣標準，但不能單獨判斷健康狀況", 1),
     ],
-    "TW-25-004": [("醫療法第71條規定病人的病歷複製權與費用", "醫療法第71條規定病歷複製本的提供及相關費用", 1)],
-    "TW-25-008": [("不把所有工作人員都必須具同一張證照當成法律。", "不應把「所有工作人員都必須具備同一張證照」當成法律規定。", 1)],
-    "TW-25-009": [("勞保家屬死亡給付是被保險人的父母、配偶或子女死亡", "勞保家屬死亡給付，是指被保險人的父母、配偶或子女死亡時，依規定請領的給付", 1)],
-    "TW-25-012": [
-        ("境外與數位資產等待核項目", "境外與數位資產待查核項目", 1),
-        ("不論有無應納稅額均應據實申報；", "不論有無應納稅額均應據實申報。", 1),
-    ],
-    "TW-26-006": [("保存貼文網址、含網址、帳號及發布時間的頁面截圖與威脅對話", "保存貼文網址，以及能顯示網址、帳號及發布時間的頁面截圖與威脅對話", 1)],
-    "TW-26-011": [
+    "TW-02-044": [("limits", "。；", "；", 4)],
+    "TW-02-033": [("limits", "。；", "；", 3)],
+    "TW-05-010": [("limits", "。；", "；", 2)],
+    "TW-05-022": [("limits", "。；", "；", 2)],
+    "TW-05-042": [("limits", "。；", "；", 2)],
+    "TW-13-012": [
         (
-            "用新臺幣把月費、流量、備份、網域、寄信、告警及工時算完整；設定費用上限與用量警示。測試資料可移出、帳號能交接及供應商倒閉或停權時如何恢復。\n\n主機月費之外另算流量、域名、備份、警報、轉出費與維運工時；NICS是重要的資安實務參考，但不是所有民間企業一律適用同等級政府強制標準。",
-            "以新臺幣估算月費、流量、備份、網域名稱、郵件寄送、告警、資料轉出費用及維運工時成本，並設定費用上限與用量警示；測試資料能否匯出、帳號能否交接，以及供應商倒閉或停權時能否復原。國家資通安全研究院（NICS）的指引是重要的資安實務參考，但不代表所有民間企業都必須遵循同等級的政府強制標準。",
+            "title",
+            "大量出血先撥119直接加壓，四肢危險出血才評估止血帶",
+            "大量出血先打119並持續加壓；四肢危及生命且加壓無效時，評估使用止血帶",
             1,
         ),
-        ("不等於所有民間小站都有相同法定標準", "不代表所有民間小型網站都須遵循同等級的法定標準", 1),
+        (
+            "body",
+            "# 大量出血先打119並持續加壓：手腳嚴重出血才使用止血帶",
+            "# 大量出血先打119並持續加壓；四肢危及生命且加壓無效時，評估使用止血帶",
+            1,
+        ),
+    ],
+    "TW-13-027": [
+        (
+            "title",
+            "臺灣山區迷路或車困：先移到安全處、撥119並回報座標",
+            "臺灣山區迷路或車輛受困：先移到安全處、撥119並回報座標",
+            1,
+        ),
+    ],
+    "TW-16-008": [
+        (
+            "title",
+            "腎結石預防重點是尿量，喝水及限鹽須按心腎功能調整",
+            "腎結石患者若發燒、尿不出來或持續嘔吐，應立即到急診；預防復發飲水量依心腎狀況調整",
+            1,
+        ),
+        (
+            "body",
+            "# 腎結石可能復發；發燒腰痛或尿不出來要立即就醫",
+            "# 腎結石患者若發燒、尿不出來或持續嘔吐，應立即到急診；預防復發飲水量依心腎狀況調整",
+            1,
+        ),
+    ],
+    "TW-19-001": [
+        (
+            "title",
+            "加班費按工作日類型與實際工時核對，不套用外國倍率",
+            "加班費依工作日別與實際工時核對，先留證再求助",
+            1,
+        ),
+    ],
+    "TW-24-013": [
+        (
+            "title",
+            "遇到缺藥或藥效疑慮，先找醫師、藥師評估替代方案",
+            "嚴重藥物過敏打119或到急診；缺藥先聯絡原院所和藥局，不自行換藥",
+            1,
+        ),
+        (
+            "body",
+            "# 遇到缺藥先聯絡原院所和藥局，不自行換藥",
+            "# 嚴重藥物過敏打119或到急診；缺藥先聯絡原院所和藥局，不自行換藥",
+            1,
+        ),
+    ],
+    "TW-07-004": [
+        ("title", "今晚無處可住時，先處理安全並聯絡所在地社政", "今晚無處可住時，先確保安全並聯絡所在地縣市政府社會局（處）", 1),
+        ("body", "# 今晚無處可住時，先處理安全並聯絡所在地社政", "# 今晚無處可住時，先確保安全並聯絡所在地縣市政府社會局（處）", 1),
+        ("body", "所在地社會局處", "所在地縣市政府社會局（處）", 1),
+    ],
+    "TW-07-007": [
+        ("title", "低收與中低收按家庭收入財產核算，失業不一定直接算零收入", "低收入戶與中低收入戶依家庭應計算人口、收入及財產認定，失業不一定算零收入", 1),
+        ("body", "# 低收與中低收依家庭、收入和財產認定，失業不一定算零收入", "# 低收入戶與中低收入戶依家庭應計算人口、收入及財產認定，失業不一定算零收入", 1),
+        ("body", "第5條規範家庭應計人口", "第5條規範家庭應計算人口", 1),
+    ],
+    "TW-13-044": [("body", "；此處核對文字，沒有宣稱已觀看完整影片。", "。", 1)],
+    "TW-14-001": [("body", "案件件數", "案件數", 1)],
+    "TW-14-003": [("body", "事件件數", "事件數", 1)],
+    "TW-14-006": [("body", "案件件數", "案件數", 1)],
+    "TW-19-005": [
+        ("title", "預告工資補不足的曆日數，不是一律再給一個月", "預告期間不足時，按不足日數計給預告工資", 1),
+        ("body", "# 預告工資補不足的曆日數，不是一律再給一個月", "# 預告期間不足時，按不足日數計給預告工資", 1),
+        ("question", "我已瞭解「預告工資補不足的曆日數，不是一律再給一個月」的適用條件、做法、來源與限制。", "我是否已核對法定預告期間、實際預告天數與不足部分的工資？", 1),
+    ],
+    "TW-19-008": [
+        (
+            "body",
+            "向工作地地方勞工行政主管機關詢問調解、申訴或後續取證方式",
+            "向工作所在地的縣市政府勞工主管機關詢問調解、申訴或後續取證方式",
+            1,
+        )
+    ],
+    "TW-25-001": [
+        (
+            "body",
+            "沒有反應、似乎不正常喘氣或自己不能確認狀況",
+            "沒有反應、呼吸不正常或無法確認是否有正常呼吸",
+            1,
+        ),
+        ("body", "可疑非病死", "可疑為非病死", 2),
+    ],
+    "TW-25-003": [("body", "冰存起迄", "冰存起訖時間", 1)],
+    "TW-25-007": [
+        (
+            "title",
+            "不明加價先對契約留證，申訴處理期限不是退款保證",
+            "遇到不明加價，先核對契約並保留證據；申訴處理期限不等於退款保證",
+            1,
+        ),
+        (
+            "body",
+            "# 不明加價先對契約留證，申訴處理期限不是退款保證",
+            "# 遇到不明加價，先核對契約並保留證據；申訴處理期限不等於退款保證",
+            1,
+        ),
+    ],
+    "TW-26-002": [
+        (
+            "title",
+            "網站收費前，核對商業、稅籍及特定業務要求",
+            "網站收費前，確認公司或商業登記、稅籍及特定業務規範",
+            1,
+        ),
+        (
+            "body",
+            "# 網站收費前，核對商業、稅籍及特定業務要求",
+            "# 網站收費前，確認公司或商業登記、稅籍及特定業務規範",
+            1,
+        ),
+        ("question", "已核對「網站收費前，核對商業、稅籍及特定業務要求」的法域、適用對象、官方來源與時間條件嗎？", "我是否依實際交易流程，分別確認公司或商業登記、稅籍及特定業務規範？", 1),
+    ],
+    "TW-34-001": [
+        (
+            "title",
+            "感冒藥、止痛藥併用前，先確認乙醯胺酚沒有重複",
+            "感冒藥、止痛藥併用前，先確認是否重複服用含乙醯胺酚的藥品",
+            1,
+        ),
+        (
+            "body",
+            "# 感冒藥、止痛藥併用前，先確認乙醯胺酚沒有重複",
+            "# 感冒藥、止痛藥併用前，先確認是否重複服用含乙醯胺酚的藥品",
+            1,
+        ),
+    ],
+    "TW-34-002": [
+        (
+            "title",
+            "孩子發燒用藥依藥袋與標示給，液體使用專用量具",
+            "孩子發燒時，依藥袋與產品標示給藥；液體藥使用專用量具",
+            1,
+        ),
+        (
+            "body",
+            "# 孩子發燒用藥依藥袋與標示給，液體使用專用量具",
+            "# 孩子發燒時，依藥袋與產品標示給藥；液體藥使用專用量具",
+            1,
+        ),
+    ],
+    "TW-34-012": [
+        (
+            "title",
+            "服用可能嗜睡的抗過敏藥時，先確認能否安全駕駛或操作設備",
+            "服用可能使人嗜睡的抗過敏藥時，先確認能否安全駕駛或操作設備",
+            1,
+        ),
+        (
+            "body",
+            "# 服用可能嗜睡的抗過敏藥時，先確認能否安全駕駛或操作設備",
+            "# 服用可能使人嗜睡的抗過敏藥時，先確認能否安全駕駛或操作設備",
+            1,
+        ),
+        ("question", "我服用可能嗜睡的抗過敏或感冒藥時，是否先確認當下狀況，再決定能否駕駛或操作設備？", "服用可能使人嗜睡的抗過敏藥或感冒藥時，我是否先確認自己當下的狀況，再決定能否安全駕駛或操作設備？", 1),
     ],
 }
-ITEM_IDS = set(EXPECTED_EDITS)
 
 
-def load_json(path):
-    return json.loads((ROOT / path).read_text(encoding="utf-8"))
+README_EXPECTATIONS = {
+    "locales/zh-TW/book/ch01/README.md": (
+        "流感疫苗依2026當季資格預約，長者與慢性病患者優先確認",
+        "管理三高並改善生活型態，性功能困擾持續應就醫",
+    ),
+    "locales/zh-TW/book/ch02/README.md": "成人BMI可參考台灣標準，但不能單獨判斷健康狀況",
+    "locales/zh-TW/book/ch07/README.md": (
+        "今晚無處可住時，先說明所在位置與風險，再由所在地縣市政府社會局（處）評估安置",
+        "低收入戶與中低收入戶依家庭應計算人口、收入及財產認定，失業不一定算零收入",
+    ),
+    "locales/zh-TW/book/ch13/README.md": "大量出血先打119並持續加壓；四肢危及生命且加壓無效時，評估使用止血帶",
+    "locales/zh-TW/book/ch16/README.md": "腎結石患者若發燒、尿不出來或持續嘔吐，應立即到急診；預防復發飲水量依心腎狀況調整",
+    "locales/zh-TW/book/ch24/README.md": "嚴重藥物過敏打119或到急診；缺藥先聯絡原院所和藥局，不自行換藥",
+    "locales/zh-TW/book/ch19/README.md": "預告期間不足時，按不足日數計給預告工資",
+    "locales/zh-TW/book/ch25/README.md": "遇到不明加價，先核對契約並保留證據；申訴處理期限不等於退款保證",
+    "locales/zh-TW/book/ch26/README.md": "網站收費前，確認公司或商業登記、稅籍及特定業務規範",
+    "locales/zh-TW/book/ch34/README.md": (
+        "感冒藥、止痛藥併用前，先確認是否重複服用含乙醯胺酚的藥品",
+        "孩子發燒時，依藥袋與產品標示給藥；液體藥使用專用量具",
+        "服用可能使人嗜睡的抗過敏藥時，先確認能否安全駕駛或操作設備",
+    ),
+}
+
+
+def load_json(relative):
+    return json.loads((ROOT / relative).read_text(encoding="utf-8"))
 
 
 class ReaderLanguageCorrectionTests(unittest.TestCase):
@@ -72,31 +238,32 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
     def setUpClass(cls):
         cls.runtime = load_json("localization/tw-edition/runtime.json")
         cls.items = {item["id"]: item for item in cls.runtime["items"]}
+        cls.manifest = load_json("localization/manifest.json")
         cls.register = load_json("localization/retroactive-review-register-20261019.json")
         cls.records = [
             record for record in cls.register["reader_copy_cleanups"]
-            if record.get("transform") == "reader_copy_cleanup_v5"
-            and record.get("id") in ITEM_IDS
+            if record.get("transform") == "reader_copy_cleanup_v6"
+            and record.get("prior_revision") == BASE_REVISION
         ]
 
-    def test_exact_reader_copy_edits_preserve_review_and_runtime_contracts(self):
-        self.assertEqual({record["id"] for record in self.records}, ITEM_IDS)
-        self.assertEqual(len(self.records), len(ITEM_IDS))
+    def test_exact_field_edits_preserve_history_and_runtime_contracts(self):
+        self.assertEqual({record["id"] for record in self.records}, set(EXPECTED_EDITS))
+        self.assertEqual(len(self.records), len(EXPECTED_EDITS))
         for record in self.records:
             item_id = record["id"]
+            self.assertEqual(record["prior_revision"], BASE_REVISION)
             self.assertEqual(
                 record["edits"],
                 [
-                    {"from": old, "to": new, "occurrences": count}
-                    for old, new, count in EXPECTED_EDITS[item_id]
+                    {"field": field, "from": old, "to": new, "occurrences": count}
+                    for field, old, new, count in EXPECTED_EDITS[item_id]
                 ],
             )
             current = self.items[item_id]
             prior_runtime = audit._git_json(
-                ROOT, record["prior_revision"], "localization/tw-edition/runtime.json"
+                ROOT, BASE_REVISION, "localization/tw-edition/runtime.json"
             )
             prior = next(item for item in prior_runtime["items"] if item["id"] == item_id)
-            self.assertEqual(record["prior_revision"], BASE_REVISION)
             self.assertTrue(audit.documented_reader_item_cleanup(prior, current, record))
             audit.validate_reader_copy_cleanup_history(ROOT, record, current)
             self.assertEqual(
@@ -107,72 +274,159 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
                 hashlib.sha256(current["body"].encode("utf-8")).hexdigest(),
                 load_json(f"localization/reviews/{item_id}.json")["target_sha256"],
             )
+            if any(field == "title" for field, *_ in EXPECTED_EDITS[item_id]):
+                self.assertIn(f"# {current['title']}", current["body"])
 
-    def test_correction_log_appends_without_rewriting_prior_history(self):
+    def test_correction_log_is_append_only(self):
         prior = audit._git_json(
             ROOT, BASE_REVISION, "localization/retroactive-review-register-20261019.json"
         )
         old_rows = prior["reader_copy_cleanups"]
         new_rows = self.register["reader_copy_cleanups"]
         self.assertEqual(new_rows[:len(old_rows)], old_rows)
-        self.assertEqual(len(new_rows), len(old_rows) + len(ITEM_IDS))
+        self.assertEqual(len(new_rows), len(old_rows) + len(EXPECTED_EDITS))
 
-    def test_corrections_remove_confirmed_typos(self):
-        forbidden = (
-            "及及早",
-            "補充劑劑量",
-            "勞務提供地地方政府",
-            "忘記吃藥時核對該藥藥袋",
-            "請醫師寫下下次回診",
-            "中間間隔兩週",
-            "經驗驗證的電腦流體模擬",
-            "只為通風而機械式開窗",
-            "不能機械式原地不動",
-            "病人的病歷複製權與費用",
-            "具同一張證照當成法律",
-            "境外與數位資產等待核項目",
-            "保存貼文網址、含網址",
-            "用新臺幣把月費",
-            "主機月費之外另算流量、域名",
-            "人戶數",
-            "領管",
-            "回管",
-            "穿著合適鞋子",
-            "不用嘴吸毒",
-            "夜宿高度",
-            "住宿高度",
-            "山區迷路或車困",
-            "其他先問毒藥物中心",
-            "不等於所有民間小站",
-        )
-        for item_id in ITEM_IDS:
-            body = self.items[item_id]["body"]
-            for typo in forbidden:
-                self.assertNotIn(typo, body)
+    def test_legal_term_corrections_are_substantive_rechecks(self):
+        records = [
+            record for record in self.register["substantive_rechecks"]
+            if record.get("prior_revision") == BASE_REVISION
+            and record.get("id") in {"TW-14-008", "TW-25-011"}
+        ]
+        self.assertEqual({record["id"] for record in records}, {"TW-14-008", "TW-25-011"})
+        cleanup_ids = {
+            record["id"] for record in self.register["reader_copy_cleanups"]
+            if record.get("transform") == "reader_copy_cleanup_v6"
+            and record.get("prior_revision") == BASE_REVISION
+        }
+        self.assertNotIn("TW-14-008", cleanup_ids)
+        self.assertNotIn("TW-25-011", cleanup_ids)
+        for record in records:
+            item = self.items[record["id"]]
+            entry = next(
+                row for row in self.manifest["entries"]
+                if row["id"] == record["id"]
+            )
+            self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
+            self.assertEqual(entry["verified_at"], record["reviewed_at"])
+            self.assertEqual(item["reviewed_at"], record["reviewed_at"])
+            self.assertEqual(record["after_sha256"], hashlib.sha256(item["body"].encode()).hexdigest())
+            self.assertEqual(record["source_reviewed_sha256"], record["after_sha256"])
+            self.assertEqual(record["source_ids"], item["source_ids"])
+            self.assertTrue(record["source_checks"])
+            self.assertTrue(record["legal_temporal_checks"])
+            self.assertTrue(record["statistics_assessed"])
+            self.assertFalse(record["professional_review"]["obtained"])
+            self.assertEqual(record["professional_review"]["status"], "pending")
+            audit.validate_recheck_history(ROOT, record, item)
 
-    def test_chapter_navigation_labels_match_corrected_titles(self):
-        navigation = (ROOT / "locales/zh-TW/book/ch13/README.md").read_text(encoding="utf-8")
-        self.assertIn(
-            "[疑似中毒不要催吐：重症打119，其他先聯絡毒藥物防治諮詢中心](TW-13-020.md)",
-            navigation,
-        )
-        self.assertIn(
-            "[臺灣山區迷路或車輛受困：先移到安全處、撥119並回報座標](TW-13-027.md)",
-            navigation,
-        )
+        waiver = next(record for record in records if record["id"] == "TW-25-011")
+        notice = next(check for check in waiver["source_checks"] if "flno=1174" in check["url"])
+        self.assertIn("未將通知期限寫成", notice["supporting_passage"])
+        self.assertIn("通知因拋棄而應繼承", waiver["changes"])
+        pdpa = next(record for record in records if record["id"] == "TW-14-008")
+        self.assertIn("准駁決定期限", pdpa["changes"])
+        self.assertIn("無法直接開啟", pdpa["unresolved_questions"][0])
 
-    def test_record_rejects_unlisted_or_wrong_count_changes(self):
-        record = next(record for record in self.records if record["id"] == "TW-20-014")
-        prior_runtime = audit._git_json(
-            ROOT, BASE_REVISION, "localization/tw-edition/runtime.json"
+    def test_exact_field_transform_rejects_unapproved_fields_and_wrong_counts(self):
+        old = {"id": "TW-TEST", "title": "安全標題", "body": "原句", "review_status": "source_checked"}
+        with self.assertRaises(ValueError):
+            audit.apply_reader_copy_field_edits(
+                old,
+                {"edits": [{"field": "review_status", "from": "source_checked", "to": "verified", "occurrences": 1}]},
+            )
+        with self.assertRaises(ValueError):
+            audit.apply_reader_copy_field_edits(
+                old,
+                {"edits": [{"field": "body", "from": "原句", "to": "新句", "occurrences": 2}]},
+            )
+
+    def test_cleanup_lookup_disambiguates_reader_metadata_with_same_body_hash(self):
+        with tempfile.TemporaryDirectory(prefix="reader-cleanup-lookup-test-") as folder:
+            root = Path(folder)
+            (root / "localization/reviews").mkdir(parents=True)
+            first = {
+                "id": "TW-TEST", "after_sha256": "a" * 64,
+                "after_reader_sha256": "b" * 64, "before_sha256": "c" * 64,
+                "before_reader_sha256": "d" * 64,
+                "transform": "reader_copy_cleanup_v6",
+            }
+            active = {
+                **first,
+                "after_reader_sha256": "e" * 64,
+                "before_reader_sha256": "f" * 64,
+            }
+            (root / "localization/retroactive-review-register-20261019.json").write_text(
+                json.dumps({"reader_copy_cleanups": [first, active]}), encoding="utf-8"
+            )
+            (root / "localization/reviews/TW-TEST.json").write_text(
+                json.dumps({"reader_copy_cleanup": {
+                    key: active[key] for key in (
+                        "transform", "before_sha256", "after_sha256",
+                        "before_reader_sha256", "after_reader_sha256",
+                    )
+                }}), encoding="utf-8"
+            )
+            cleanup = audit._reader_copy_cleanup_for(
+                root, "TW-TEST", "a" * 64, "e" * 64
+            )
+            self.assertEqual(cleanup, active)
+
+    def test_reader_chapter_readmes_show_corrected_titles(self):
+        for relative, expected in README_EXPECTATIONS.items():
+            content = (ROOT / relative).read_text(encoding="utf-8")
+            values = (expected,) if isinstance(expected, str) else expected
+            for value in values:
+                self.assertIn(value, content, f"{relative}: {value}")
+
+    def test_reader_surface_corrections_are_exact_and_versioned(self):
+        evidence = load_json("localization/reader-surface-language-corrections-20261203.json")
+        self.assertEqual(evidence["schema_version"], 1)
+        self.assertEqual(evidence["prior_revision"], BASE_REVISION)
+        self.assertEqual(evidence["reviewed_at"], "2026-12-03")
+        surfaces = {row["path"]: row for row in evidence["reader_surfaces"]}
+        self.assertEqual(
+            set(surfaces),
+            {
+                "skills/life-decision-guide/README.md",
+                "assets/tw-runtime.js",
+                "locales/zh-TW/book/ch01/README.md",
+                "locales/zh-TW/book/ch02/README.md",
+                "locales/zh-TW/book/ch07/README.md",
+                "locales/zh-TW/book/ch13/README.md",
+                "locales/zh-TW/book/ch16/README.md",
+                "locales/zh-TW/book/ch24/README.md",
+                "locales/zh-TW/book/ch19/README.md",
+                "locales/zh-TW/book/ch25/README.md",
+                "locales/zh-TW/book/ch26/README.md",
+                "locales/zh-TW/book/ch34/README.md",
+            },
         )
-        prior = next(item for item in prior_runtime["items"] if item["id"] == record["id"])
-        broken = dict(record)
-        broken["edits"] = [dict(record["edits"][0], occurrences=999)]
-        self.assertFalse(audit.documented_reader_item_cleanup(prior, self.items[record["id"]], broken))
-        changed = dict(self.items[record["id"]])
-        changed["body"] += "未登錄的文字。"
-        self.assertFalse(audit.documented_reader_item_cleanup(prior, changed, record))
+        for path, row in surfaces.items():
+            before = subprocess.check_output(
+                ["git", "show", f"{BASE_REVISION}:{path}"], cwd=ROOT
+            )
+            after = (ROOT / path).read_bytes()
+            self.assertEqual(hashlib.sha256(before).hexdigest(), row["before_sha256"])
+            self.assertEqual(hashlib.sha256(after).hexdigest(), row["after_sha256"])
+            before_text = before.decode("utf-8")
+            after_text = after.decode("utf-8")
+            expected_after = before_text
+            for edit in row["edits"]:
+                self.assertEqual(edit["occurrences"], before_text.count(edit["from"]))
+                expected_after = expected_after.replace(
+                    edit["from"], edit["to"], edit["occurrences"]
+                )
+                self.assertEqual(after_text.count(edit["to"]), edit["occurrences"])
+            self.assertEqual(after_text, expected_after)
+
+    def test_reader_exit_labels_and_status_copy_are_clear(self):
+        skill_readme = (ROOT / "skills/life-decision-guide/README.md").read_text(encoding="utf-8")
+        self.assertIn("[臺灣版文章目錄](../../locales/zh-TW/README.md)", skill_readme)
+        self.assertNotIn("[臺灣版閱讀說明](../../locales/zh-TW/README.md)", skill_readme)
+        runtime_script = (ROOT / "assets/tw-runtime.js").read_text(encoding="utf-8")
+        self.assertIn("已直接顯示你開啟的站內文章", runtime_script)
+        self.assertIn("這不代表該文章符合目前篩選條件或個人資格。", runtime_script)
+        self.assertNotIn("已為開啟站內連結而顯示", runtime_script)
 
 
 if __name__ == "__main__":

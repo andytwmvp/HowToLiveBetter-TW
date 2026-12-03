@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, publication_report, validate_runtime
+from ci_language_policy import audit_drafts
 
 
 BASE = "6d9366c9d8bce48b5f819b220b8333589cbd0ddc"
@@ -184,7 +185,10 @@ class TaiwanSeizureHypoglycemiaRecheckTests(unittest.TestCase):
         self.assertEqual(self.batch["counts_after"]["source_registry"], self.baseline_coverage["registry_sources"] + len(NEW_SOURCE_IDS))
         self.assertEqual(self.batch["counts_after"]["runtime_sources"], self.batch["counts_before"]["runtime_sources"] + len(NEW_SOURCE_IDS))
         self.assertEqual(self.batch["counts_after"]["substantive_rechecks"], len(self.baseline_register["substantive_rechecks"]) + len(ITEM_IDS))
-        self.assertEqual(self.coverage["json_files_checked"], self.batch["counts_after"]["json_files_checked"])
+        # The batch count is an immutable snapshot. Current coverage can grow
+        # when later evidence files are added, so compare it with the live
+        # audit instead of rewriting the historical batch record.
+        self.assertEqual(self.coverage, audit_drafts())
         self.assertEqual(self.coverage["registry_sources"], len(self.source_registry))
         self.assertEqual(self.coverage["publication_completed_entries"], self.publication["publication_completed_entries"])
         self.assertEqual(self.coverage["publication_completed_entries"], self.baseline_coverage["publication_completed_entries"])

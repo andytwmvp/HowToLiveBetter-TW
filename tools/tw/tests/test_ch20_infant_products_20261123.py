@@ -94,7 +94,7 @@ class Chapter20InfantProductsPublicationTests(unittest.TestCase):
                 )
                 self.assertTrue(appended_cleanups)
                 self.assertTrue(all(
-                    row.get("transform") == "reader_copy_cleanup_v5"
+                    row.get("transform") in {"reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}
                     for row in appended_cleanups
                 ))
             elif key == "tracked_formal_items":

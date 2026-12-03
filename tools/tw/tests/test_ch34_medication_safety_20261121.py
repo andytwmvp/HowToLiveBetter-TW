@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
+import retroactive_audit as audit
 
 BASE = "0d27d112740dd9c237387a04f202ff7b4e8fa5d2"
 DATE = "2026-11-21"
@@ -21,12 +22,12 @@ SOURCE_BUNDLE = "localization/tw-edition/sources/ch34-medication-safety-20261121
 STAGE = "localization/ch34-medication-safety-20261121.json"
 ARTICLES = {
     "TW-34-001": {
-        "title": "感冒藥、止痛藥併用前，先確認乙醯胺酚沒有重複",
+        "title": "感冒藥、止痛藥併用前，先確認是否重複服用含乙醯胺酚的藥品",
         "path": "locales/zh-TW/book/ch34/TW-34-001.md",
         "source_ids": ["tw34_tfda_acetaminophen_2024", "tw34_mohw_acetaminophen_label", "ch01_vghtpe_poison_hotline_20261108", "ch13_pcc_poison_20261103"],
     },
     "TW-34-002": {
-        "title": "孩子發燒用藥依藥袋與標示給，液體使用專用量具",
+        "title": "孩子發燒時，依藥袋與產品標示給藥；液體藥使用專用量具",
         "path": "locales/zh-TW/book/ch34/TW-34-002.md",
         "source_ids": ["tw34_hpa_child_health_handbook_2025", "tw34_pids_fever_2019", "tw34_tfda_child_med_2026"],
     },
@@ -161,11 +162,23 @@ class Chapter34MedicationSafetyPublicationTests(unittest.TestCase):
                 self.assertEqual(item["source_ids"], spec["source_ids"])
                 self.assertEqual(item["review_status"], "source_checked")
                 self.assertEqual((item["reviewed_at"], item["review_due_at"]), (DATE, DUE))
-                self.assertEqual((review["target_sha256"], review["source_reviewed_sha256"]), (digest, digest))
-                self.assertEqual(batch["after_sha256"], digest)
-                self.assertEqual(batch["target_sha256"], digest)
+                self.assertEqual(review["target_sha256"], digest)
+                self.assertEqual(review["source_reviewed_sha256"], batch["after_sha256"])
+                self.assertEqual(review["after_sha256"], batch["after_sha256"])
+                cleanup = audit._reader_copy_cleanup_for(
+                    ROOT, key, digest, audit._reader_fields_sha256(item)
+                )
+                if cleanup:
+                    previous = audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                    self.assertEqual(cleanup["before_sha256"], batch["after_sha256"])
+                    self.assertEqual(cleanup["after_sha256"], digest)
+                    self.assertEqual(review["reader_copy_cleanup"]["after_sha256"], digest)
+                    self.assertEqual(previous["title"], batch["title"])
+                else:
+                    self.assertEqual(batch["after_sha256"], digest)
+                    self.assertEqual(batch["target_sha256"], digest)
                 self.assertIsNone(review["before_sha256"])
-                self.assertEqual((review["after_sha256"], review["review_due_at"]), (digest, DUE))
+                self.assertEqual((review["after_sha256"], review["review_due_at"]), (batch["after_sha256"], DUE))
                 self.assertEqual(review["source_bundle_path"], SOURCE_BUNDLE)
                 self.assertEqual(review["source_bundle_sha256"], sha((ROOT / SOURCE_BUNDLE).read_bytes()))
                 self.assertEqual(review["source_ids"], spec["source_ids"])

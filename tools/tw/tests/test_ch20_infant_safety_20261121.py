@@ -97,7 +97,8 @@ class Chapter20InfantSafetyPublicationTests(unittest.TestCase):
         later_cleanups = current_cleanups[len(baseline_cleanups):]
         authorized_copy_cleanups = {
             row["id"] for row in later_cleanups
-            if row.get("transform") == "reader_copy_cleanup_v5" and row["id"] in baseline_items
+            if row.get("transform") in {"reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}
+            and row["id"] in baseline_items
         }
         self.assertEqual(changed_ids, authorized_rechecks | authorized_copy_cleanups)
         for key in changed_ids:

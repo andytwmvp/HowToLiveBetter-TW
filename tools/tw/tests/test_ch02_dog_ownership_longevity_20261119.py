@@ -144,7 +144,24 @@ class DogOwnershipLongevityPublicationTests(unittest.TestCase):
         self.assertEqual(self.batch_item["after_sha256"], sha(self.article_bytes))
         self.assertEqual(self.item["source_ids"], self.review["source_ids"])
         self.assertEqual(self.batch_item["source_ids"], self.item["source_ids"])
-        self.assertEqual(self.batch_item["review_sha256"], sha((ROOT / REVIEW_PATH).read_bytes()))
+        copy_cleanups = [
+            row for row in self.register["reader_copy_cleanups"]
+            if row.get("id") == ITEM_ID
+            and row.get("transform") == "reader_copy_cleanup_v6"
+            and row.get("after_sha256") == sha(self.article_bytes)
+        ]
+        self.assertEqual(len(copy_cleanups), 1)
+        copy_cleanup = copy_cleanups[0]
+        prior_review = git_bytes(copy_cleanup["prior_revision"], REVIEW_PATH)
+        self.assertIsNotNone(prior_review)
+        self.assertEqual(copy_cleanup["prior_review_sha256"], sha(prior_review))
+        self.assertEqual(self.batch_item["review_sha256"], copy_cleanup["prior_review_sha256"])
+        review_copy_cleanup = self.review["reader_copy_cleanup"]
+        self.assertEqual(review_copy_cleanup["transform"], copy_cleanup["transform"])
+        self.assertEqual(review_copy_cleanup["before_sha256"], copy_cleanup["before_sha256"])
+        self.assertEqual(review_copy_cleanup["after_sha256"], copy_cleanup["after_sha256"])
+        self.assertEqual(review_copy_cleanup["before_reader_sha256"], copy_cleanup["before_reader_sha256"])
+        self.assertEqual(review_copy_cleanup["after_reader_sha256"], copy_cleanup["after_reader_sha256"])
         self.assertEqual(
             self.batch_item["source_bundle_sha256"], sha((ROOT / SOURCE_PATH).read_bytes())
         )
