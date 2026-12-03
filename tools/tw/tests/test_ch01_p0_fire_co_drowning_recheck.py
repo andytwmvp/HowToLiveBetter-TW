@@ -7,6 +7,8 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import retroactive_audit as audit
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_entry, validate_runtime
 
@@ -53,14 +55,38 @@ class Chapter01P0FireCoDrowningRecheckTests(unittest.TestCase):
                 self.assertEqual(review["reviewed_at"], row["reviewed_at"])
                 self.assertEqual(review["review_due_at"], row["review_due_at"])
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(
-                    review.get("source_reviewed_sha256", review["target_sha256"]),
-                    row["after_sha256"],
+                digest = hashlib.sha256(raw).hexdigest()
+                assert_body_version_matches_review_or_cleanup(self, key, row["after_sha256"], digest)
+                cleanup = audit._reader_copy_cleanup_for(
+                    ROOT, key, digest, audit._reader_fields_sha256(item)
                 )
+                if cleanup:
+                    audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                    self.assertEqual(cleanup["after_sha256"], digest)
+                    self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
+                else:
+                    self.assertEqual(
+                        review.get("source_reviewed_sha256", review["target_sha256"]),
+                        row["after_sha256"],
+                    )
                 if row.get("review_sha256"):
-                    self.assertEqual(row["review_sha256"], hashlib.sha256(
-                        (ROOT / ("localization/reviews/" + key + ".json")).read_bytes()
-                    ).hexdigest())
+                    if cleanup:
+                        historical_review = subprocess.check_output(
+                            [
+                                "git",
+                                "show",
+                                f"{cleanup['prior_revision']}:localization/reviews/{key}.json",
+                            ],
+                            cwd=ROOT,
+                        )
+                        self.assertEqual(
+                            row["review_sha256"],
+                            hashlib.sha256(historical_review).hexdigest(),
+                        )
+                    else:
+                        self.assertEqual(row["review_sha256"], hashlib.sha256(
+                            (ROOT / ("localization/reviews/" + key + ".json")).read_bytes()
+                        ).hexdigest())
                 self.assertEqual(row["source_ids"], item["source_ids"])
                 self.assertEqual(row["source_checks"], review["source_checks"])
                 self.assertEqual({check["url"] for check in review["source_checks"]},

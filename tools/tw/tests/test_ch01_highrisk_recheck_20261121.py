@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import retroactive_audit as audit
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, publication_report, validate_runtime
 
 BASE = "44b11fd28836d4fe109e207088c393629a4fa96c"
@@ -124,17 +125,33 @@ class Ch01HighriskRecheck20261121Tests(unittest.TestCase):
                 self.assertEqual(row["before_sha256"], digest(baseline_items[item_id]["body"].encode()))
                 self.assertEqual(row["previous_body"], baseline_items[item_id]["body"])
                 self.assertEqual(row["prior_review_sha256"], digest(baseline_reviews[item_id]))
-                self.assertEqual(row["after_sha256"], body_sha)
+                assert_body_version_matches_review_or_cleanup(
+                    self, item_id, row["after_sha256"], body_sha
+                )
                 self.assertEqual(item["body"].encode(), body_bytes)
                 self.assertEqual((item["reviewed_at"], item["review_due_at"]), (DATE, DUE))
                 self.assertEqual(manifest["verified_at"], DATE)
                 self.assertEqual(manifest["sources"], item["source_ids"])
                 self.assertEqual(review["source_ids"], item["source_ids"])
                 self.assertEqual(review["target_sha256"], body_sha)
-                self.assertEqual(review["source_reviewed_sha256"], body_sha)
+                cleanup = audit._reader_copy_cleanup_for(
+                    ROOT, item_id, body_sha, audit._reader_fields_sha256(item)
+                )
+                if cleanup:
+                    audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                    self.assertEqual(cleanup["after_sha256"], body_sha)
+                    self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
+                else:
+                    self.assertEqual(review["source_reviewed_sha256"], body_sha)
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(review["limits"], row["limits"])
-                self.assertEqual(row["review_sha256"], digest((ROOT / row["review_path"]).read_bytes()))
+                if cleanup and row.get("review_sha256"):
+                    historical_review = subprocess.check_output(
+                        ["git", "show", f"{cleanup['prior_revision']}:{row['review_path']}"], cwd=ROOT
+                    )
+                    self.assertEqual(row["review_sha256"], digest(historical_review))
+                elif row.get("review_sha256"):
+                    self.assertEqual(row["review_sha256"], digest((ROOT / row["review_path"]).read_bytes()))
                 self.assertEqual(row["source_bundle_sha256"], digest((ROOT / BUNDLE).read_bytes()))
                 self.assertEqual(row["source_bundle_path"], BUNDLE)
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
