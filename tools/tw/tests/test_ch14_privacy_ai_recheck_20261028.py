@@ -42,7 +42,15 @@ class Chapter14PrivacyAIRecheckTests(unittest.TestCase):
         cls.items = {i["id"]: i for i in cls.runtime["items"]}
         cls.sources = {s["id"]: s for s in cls.runtime["sources"]}
         cls.records = {
-            r["id"]: r for r in cls.register["substantive_rechecks"] if r["id"] in IDS
+            r["id"]: r for r in cls.register["substantive_rechecks"]
+            if r["id"] in IDS and r.get("prior_revision") == BASE
+        }
+        cls.latest_records = {
+            item_id: next(
+                r for r in reversed(cls.register["substantive_rechecks"])
+                if r["id"] == item_id
+            )
+            for item_id in IDS
         }
         cls.coverage = read("localization/tw-edition/coverage.json")
 
@@ -86,23 +94,27 @@ class Chapter14PrivacyAIRecheckTests(unittest.TestCase):
             with self.subTest(id=key):
                 item = self.items[key]
                 record = self.records[key]
+                latest = self.latest_records[key]
                 entry = self.manifest[key]
                 review = read(f"localization/reviews/{key}.json")
                 raw = (ROOT / entry["target_path"]).read_bytes()
                 digest = hashlib.sha256(raw).hexdigest()
                 self.assertEqual(raw.decode("utf-8"), item["body"])
                 self.assertEqual(entry["sources"], item["source_ids"])
-                self.assertEqual(entry["verified_at"], "2026-10-28")
                 self.assertEqual(review["target_sha256"], digest)
-                assert_body_version_matches_review_or_cleanup(self, key, record["after_sha256"], digest)
+                self.assertEqual(record["after_sha256"], next(
+                    row["after_sha256"] for row in self.batch["items"] if row["id"] == key
+                ))
+                self.assertEqual(entry["verified_at"], latest["reviewed_at"])
+                assert_body_version_matches_review_or_cleanup(self, key, latest["after_sha256"], digest)
                 self.assertNotEqual(record["before_sha256"], record["after_sha256"])
-                self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(review["reviewed_at"], "2026-10-28")
-                self.assertEqual(review["review_due_at"], "2027-01-31")
-                self.assertEqual(record["reviewed_at"], review["reviewed_at"])
-                self.assertEqual(record["review_due_at"], review["review_due_at"])
-                self.assertEqual(record["source_checks"], review["source_checks"])
-                self.assertEqual(record["limits"], review["limits"])
+                self.assertEqual(latest["status"], "ai_source_rechecked_professional_pending")
+                self.assertEqual(review["reviewed_at"], latest["reviewed_at"])
+                self.assertEqual(review["review_due_at"], latest["review_due_at"])
+                self.assertEqual(latest["reviewed_at"], review["reviewed_at"])
+                self.assertEqual(latest["review_due_at"], review["review_due_at"])
+                self.assertEqual(latest["source_checks"], review["source_checks"])
+                self.assertEqual(latest["limits"], review["limits"])
                 assert_reader_limits_match_review_or_cleanup(self, item["id"], review["limits"][0])
                 self.assertEqual(
                     {c["url"] for c in review["source_checks"]},
@@ -111,7 +123,7 @@ class Chapter14PrivacyAIRecheckTests(unittest.TestCase):
                 for check in review["source_checks"]:
                     self.assertTrue(check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"])
-                validate_recheck_history(ROOT, record, item)
+                validate_recheck_history(ROOT, latest, item)
 
     def test_old_sources_and_prior_review_hashes_are_preserved(self):
         prior_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))

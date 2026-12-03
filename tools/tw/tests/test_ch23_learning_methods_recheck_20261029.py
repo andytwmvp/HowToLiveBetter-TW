@@ -202,6 +202,10 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
         }
         current_cleanup = read("localization/reader-language-cleanup-20261031.json")
         current_surfaces = {row["path"]: row for row in current_cleanup["reader_surfaces"]}
+        new_surface_cleanup = read(
+            "localization/reader-surface-language-corrections-20261203.json"
+        )
+        new_surfaces = {row["path"]: row for row in new_surface_cleanup["reader_surfaces"]}
         self.assertEqual(set(documents), READER_DOCUMENTS)
         self.assertEqual(set(cleanups), {"README.md", "REPOSITORY_GUIDE.md", "locales/zh-TW/README.md"})
         self.assertTrue(set(cleanups).issubset(current_surfaces))
@@ -228,6 +232,21 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
                         historical_reader_copy_sha256(path, current),
                         current_surfaces[path]["after_sha256"],
                     )
+                elif path in new_surfaces:
+                    surface = new_surfaces[path]
+                    self.assertEqual(row["after_sha256"], surface["before_sha256"])
+                    surface_prior = subprocess.check_output(
+                        [
+                            "git",
+                            "show",
+                            f"{new_surface_cleanup['prior_revision']}:{path}",
+                        ],
+                        cwd=ROOT,
+                    )
+                    self.assertEqual(
+                        hashlib.sha256(surface_prior).hexdigest(), surface["before_sha256"]
+                    )
+                    self.assertEqual(current_sha256, surface["after_sha256"])
                 else:
                     self.assertEqual(current_sha256, row["after_sha256"])
 

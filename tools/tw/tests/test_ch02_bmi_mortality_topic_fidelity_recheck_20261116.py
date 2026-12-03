@@ -11,7 +11,11 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
-from retroactive_audit import documented_revision
+from retroactive_audit import (
+    _pre_cleanup_reviewed_item,
+    documented_revision,
+    validate_reader_copy_cleanup_history,
+)
 from source_bundle_test_support import source_bundle_ids_added_since
 
 
@@ -59,6 +63,15 @@ class BmiMortalityTopicFidelityTests(unittest.TestCase):
             row for row in reversed(cls.register["substantive_rechecks"])
             if row["id"] == ITEM_ID and row["reviewed_at"] == DATE
         )
+        cls.cleanup = next(
+            row for row in cls.register["reader_copy_cleanups"]
+            if row.get("id") == ITEM_ID
+            and row.get("transform") == "reader_copy_cleanup_v6"
+            and row.get("prior_revision") == "f3bbe103ada211c2e0f6381ef86439c6423ff37c"
+        )
+        cls.reviewed_item = _pre_cleanup_reviewed_item(
+            ROOT, cls.items[ITEM_ID], cls.cleanup, cls.row["after_sha256"]
+        )
 
     def test_review_hashes_and_history_are_append_only(self):
         self.assertEqual(self.batch["baseline_main_sha"], BASE)
@@ -75,10 +88,12 @@ class BmiMortalityTopicFidelityTests(unittest.TestCase):
         self.assertEqual(self.row["previous_body"], old_body.decode("utf-8"))
         self.assertEqual(self.row["prior_review_sha256"], digest(old_review))
         self.assertEqual(self.row["previous_review_snapshot"], json.loads(old_review))
-        self.assertEqual(self.row["after_sha256"], self.sha)
+        self.assertEqual(self.cleanup["before_sha256"], self.row["after_sha256"])
+        self.assertEqual(self.cleanup["prior_review_sha256"], self.row["review_sha256"])
+        self.assertEqual(self.cleanup["after_sha256"], self.sha)
         self.assertEqual(self.review["target_sha256"], self.sha)
-        self.assertEqual(self.review["source_reviewed_sha256"], self.sha)
-        self.assertEqual(self.row["review_sha256"], digest((ROOT / REVIEW).read_bytes()))
+        self.assertEqual(self.review["source_reviewed_sha256"], self.row["after_sha256"])
+        validate_reader_copy_cleanup_history(ROOT, self.cleanup, self.items[ITEM_ID])
         self.assertEqual(self.row["source_bundle_sha256"], digest((ROOT / SOURCE_BUNDLE).read_bytes()))
         self.assertEqual(self.review["source_bundle_sha256"], self.row["source_bundle_sha256"])
         self.assertEqual(self.row["status"], "ai_source_rechecked_professional_pending")
@@ -102,7 +117,7 @@ class BmiMortalityTopicFidelityTests(unittest.TestCase):
         old_item = next(row for row in old_runtime["items"] if row["id"] == ITEM_ID)
         current_item = self.items[ITEM_ID]
         self.assertEqual(current_item["limits"], " ".join(self.row["limits"]))
-        self.assertTrue(documented_revision(old_item, current_item, self.row))
+        self.assertTrue(documented_revision(old_item, self.reviewed_item, self.row))
 
         import copy
 
@@ -110,11 +125,14 @@ class BmiMortalityTopicFidelityTests(unittest.TestCase):
         missing_limit["limits"] = missing_limit["limits"][:-1]
         self.assertFalse(documented_revision(old_item, current_item, missing_limit))
 
-        extra_runtime_limit = dict(current_item, limits=current_item["limits"] + " Extra unsupported claim.")
+        extra_runtime_limit = dict(
+            self.reviewed_item,
+            limits=self.reviewed_item["limits"] + " Extra unsupported claim.",
+        )
         self.assertFalse(documented_revision(old_item, extra_runtime_limit, self.row))
 
         shuffled_sources = dict(
-            current_item,
+            self.reviewed_item,
             source_ids=[current_item["source_ids"][0], current_item["source_ids"][-1],
                         *current_item["source_ids"][1:-1]],
         )

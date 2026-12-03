@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "c5c4a8f48cae4040a69edc3b7d9caa6ceac5d112"
@@ -178,7 +179,14 @@ class FinancialConsumerSafetyPublicationTests(unittest.TestCase):
                 self.assertEqual((item["reviewed_at"], item["review_due_at"]), (DATE, DUE))
                 self.assertEqual((review["reviewed_at"], review["review_due_at"]), (DATE, DUE))
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], digest)
+                batch_item = next(row for row in self.batch["items"] if row["id"] == item_id)
+                self.assertEqual(review["source_reviewed_sha256"], batch_item["after_sha256"])
+                assert_body_version_matches_review_or_cleanup(
+                    self,
+                    item_id,
+                    review["source_reviewed_sha256"],
+                    digest,
+                )
                 self.assertEqual(review["source_bundle_path"], SOURCE_BUNDLE)
                 self.assertEqual(review["source_bundle_sha256"], sha((ROOT / SOURCE_BUNDLE).read_bytes()))
                 self.assertEqual(review["source_ids"], spec["source_ids"])

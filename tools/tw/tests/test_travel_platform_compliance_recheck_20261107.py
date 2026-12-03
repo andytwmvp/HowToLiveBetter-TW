@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
 
@@ -53,10 +53,21 @@ class TravelPlatformRecheckTests(unittest.TestCase):
                 body_sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
                 self.assertEqual(item["body"], body)
                 self.assertEqual(review["target_sha256"], body_sha)
-                self.assertEqual(review["source_reviewed_sha256"], body_sha)
-                self.assertEqual(record["after_sha256"], body_sha)
+                self.assertEqual(review["source_reviewed_sha256"], record["after_sha256"])
                 batch_item = next(row for row in self.batch["items"] if row["id"] == key)
-                self.assertEqual(batch_item["after_sha256"], body_sha)
+                self.assertEqual(batch_item["after_sha256"], record["after_sha256"])
+                if key == "TW-26-002":
+                    cleanup = next(
+                        row for row in self.register["reader_copy_cleanups"]
+                        if row.get("id") == key
+                        and row.get("transform") == "reader_copy_cleanup_v6"
+                        and row.get("prior_revision") == "f3bbe103ada211c2e0f6381ef86439c6423ff37c"
+                    )
+                    self.assertEqual(cleanup["before_sha256"], record["after_sha256"])
+                    self.assertEqual(cleanup["after_sha256"], body_sha)
+                    validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                else:
+                    self.assertEqual(record["after_sha256"], body_sha)
                 self.assertNotEqual(record["before_sha256"], body_sha)
                 self.assertEqual(review["reviewed_at"], "2026-11-07")
                 self.assertEqual(review["review_due_at"], "2027-02-07")

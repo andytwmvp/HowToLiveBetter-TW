@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
+import retroactive_audit as audit
 
 BASE = "ea0ef37ea4f1ddc5492e2230d2527cba2ffdf7a9"
 DATE = "2026-12-02"
@@ -38,7 +39,7 @@ ARTICLES = {
         ],
     },
     "TW-34-012": {
-        "title": "服用可能嗜睡的抗過敏藥時，先確認能否安全駕駛或操作設備",
+        "title": "服用可能使人嗜睡的抗過敏藥時，先確認能否安全駕駛或操作設備",
         "path": "locales/zh-TW/book/ch34/TW-34-012.md",
         "source_ids": [
             "tw34_tfda_antihistamine_faq_20261021",
@@ -134,11 +135,22 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
                 self.assertEqual(item["target_path"], spec["path"])
                 self.assertEqual(item["source_ids"], spec["source_ids"])
                 self.assertEqual((item["review_status"], item["reviewed_at"], item["review_due_at"]), ("source_checked", DATE, DUE))
-                self.assertEqual((review["target_sha256"], review["source_reviewed_sha256"], review["after_sha256"]),
-                                 (digest(raw), digest(raw), digest(raw)))
+                self.assertEqual(review["target_sha256"], digest(raw))
+                self.assertEqual(review["source_reviewed_sha256"], batch["after_sha256"])
+                self.assertEqual(review["after_sha256"], batch["after_sha256"])
                 self.assertIsNone(review["before_sha256"])
                 self.assertIsNone(batch["before_sha256"])
-                self.assertEqual((batch["after_sha256"], batch["target_sha256"]), (digest(raw), digest(raw)))
+                cleanup = audit._reader_copy_cleanup_for(
+                    ROOT, key, digest(raw), audit._reader_fields_sha256(item)
+                )
+                if cleanup:
+                    previous = audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                    self.assertEqual(cleanup["before_sha256"], batch["after_sha256"])
+                    self.assertEqual(cleanup["after_sha256"], digest(raw))
+                    self.assertEqual(review["reader_copy_cleanup"]["after_sha256"], digest(raw))
+                    self.assertEqual(digest(previous["body"].encode("utf-8")), batch["after_sha256"])
+                else:
+                    self.assertEqual((batch["after_sha256"], batch["target_sha256"]), (digest(raw), digest(raw)))
                 self.assertEqual(review["source_bundle_path"], BUNDLE)
                 self.assertEqual(review["source_bundle_sha256"], bundle_hash)
                 self.assertEqual(review["source_ids"], spec["source_ids"])
