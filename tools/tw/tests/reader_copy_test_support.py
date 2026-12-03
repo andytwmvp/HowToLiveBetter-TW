@@ -57,9 +57,12 @@ def assert_body_version_matches_review_or_cleanup(
     testcase.assertEqual(actual_sha256, observed_sha256, f"{item_id} runtime body hash")
     if actual_sha256 == substantive_sha256:
         return
+    current_reader_sha256 = audit._reader_fields_sha256(item)
     rows = [
         row for row in _current_reader_state()[1]
-        if row.get("id") == item_id and row.get("after_sha256") == actual_sha256
+        if row.get("id") == item_id
+        and row.get("after_sha256") == actual_sha256
+        and row.get("after_reader_sha256", current_reader_sha256) == current_reader_sha256
     ]
     if len(rows) != 1:
         raise AssertionError(f"{item_id} 的讀者正文整理版本不唯一")

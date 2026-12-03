@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, validate_runtime
 from ci_language_policy import audit_drafts
-from retroactive_audit import validate_reader_copy_cleanup_history
+from retroactive_audit import _reader_fields_sha256, validate_reader_copy_cleanup_history
 
 
 BASE = "b690d1ef566d4e1594278ba119b45b2a69e7f06b"
@@ -50,10 +50,45 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
         prior_copy_edits = baseline_register["reader_copy_cleanups"]
         copy_edits = self.register["reader_copy_cleanups"]
         self.assertEqual(copy_edits[:len(prior_copy_edits)], prior_copy_edits)
-        for copy_edit in copy_edits[len(prior_copy_edits):]:
+        appended_copy_edits = copy_edits[len(prior_copy_edits):]
+        current_body_sha = {
+            item_id: hashlib.sha256(item["body"].encode("utf-8")).hexdigest()
+            for item_id, item in self.items.items()
+        }
+        current_reader_sha = {
+            item_id: _reader_fields_sha256(item)
+            for item_id, item in self.items.items()
+        }
+        for index, copy_edit in enumerate(appended_copy_edits, start=len(prior_copy_edits)):
             with self.subTest(copy_edit=copy_edit["id"]):
-                validate_reader_copy_cleanup_history(
-                    ROOT, copy_edit, self.items[copy_edit["id"]]
+                item_id = copy_edit["id"]
+                if (
+                    copy_edit["after_sha256"] == current_body_sha[item_id]
+                    and copy_edit.get("after_reader_sha256") == current_reader_sha[item_id]
+                ):
+                    # Validate the active cleanup against the current review file.
+                    validate_reader_copy_cleanup_history(ROOT, copy_edit, self.items[item_id])
+                    continue
+
+                # A later copy edit or substantive recheck may supersede the
+                # active review metadata while preserving this append-only body
+                # edge. Verify that the next recorded edge starts at its exact
+                # output hash instead of comparing this historical review with
+                # today's review file.
+                later_copy_edges = [
+                    row for row in copy_edits[index + 1:]
+                    if row["id"] == item_id
+                    and row.get("before_sha256") == copy_edit["after_sha256"]
+                    and row.get("before_reader_sha256") == copy_edit.get("after_reader_sha256")
+                ]
+                later_review_edges = [
+                    row for row in history
+                    if row["id"] == item_id
+                    and row.get("before_sha256") == copy_edit["after_sha256"]
+                ]
+                self.assertTrue(
+                    later_copy_edges or later_review_edges,
+                    f"{item_id} 的歷史文字校正沒有接到後續正文版本",
                 )
 
         current_rows = {

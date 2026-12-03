@@ -141,7 +141,7 @@ class Chapter14AccountSecurityRecheckTests(unittest.TestCase):
 
     def test_taiwan_scenarios_frequency_legal_scope_and_no_overclaim(self):
         bodies = {item_id: self.items[item_id]["body"] for item_id in IDS}
-        self.assertIn("LINE單一服務的案件件數", bodies["TW-14-001"])
+        self.assertIn("LINE單一服務的案件數", bodies["TW-14-001"])
         self.assertIn("不能換算成個人受害率", bodies["TW-14-001"])
         self.assertIn("驗證碼", bodies["TW-14-001"])
         self.assertIn("至少15個字元", bodies["TW-14-002"])

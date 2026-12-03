@@ -1020,11 +1020,16 @@ def documented_reader_cleanup(old: dict, new: dict, record: dict) -> bool:
 def documented_reader_item_cleanup(old: dict, new: dict, record: dict) -> bool:
     if (not isinstance(old, dict) or not isinstance(new, dict) or not isinstance(record, dict)
             or old.get("id") != new.get("id") or record.get("id") != old.get("id")
-            or record.get("transform") not in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5"}):
+            or record.get("transform") not in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}):
         return False
     if record["transform"] == "reader_copy_cleanup_v5":
         try:
             normalized = apply_reader_copy_edits(old, record)
+        except ValueError:
+            return False
+    elif record["transform"] == "reader_copy_cleanup_v6":
+        try:
+            normalized = apply_reader_copy_field_edits(old, record)
         except ValueError:
             return False
     else:
@@ -1069,6 +1074,34 @@ def apply_reader_copy_edits(old: dict, record: dict) -> dict:
     return updated
 
 
+def apply_reader_copy_field_edits(old: dict, record: dict) -> dict:
+    """Apply exact, counted copy corrections to declared reader-facing fields."""
+    fields = {"title", "body", "limits", "question"}
+    if not isinstance(old, dict) or not isinstance(record, dict):
+        raise ValueError("讀者欄位編校前版本格式錯誤")
+    edits = record.get("edits")
+    if not isinstance(edits, list) or not edits:
+        raise ValueError("讀者欄位編校缺少逐項更正紀錄")
+    updated = dict(old)
+    seen = set()
+    for edit in edits:
+        if (not isinstance(edit, dict) or set(edit) != {"field", "from", "to", "occurrences"}
+                or edit.get("field") not in fields
+                or not isinstance(edit.get("from"), str) or not edit["from"]
+                or not isinstance(edit.get("to"), str)
+                or edit["from"] == edit["to"]
+                or type(edit.get("occurrences")) is not int or edit["occurrences"] < 1
+                or (edit["field"], edit["from"]) in seen):
+            raise ValueError("讀者欄位編校項目格式錯誤")
+        field = edit["field"]
+        value = updated.get(field)
+        if not isinstance(value, str) or value.count(edit["from"]) != edit["occurrences"]:
+            raise ValueError("讀者欄位編校的原詞或出現次數不符：" + field + ":" + edit["from"])
+        seen.add((field, edit["from"]))
+        updated[field] = value.replace(edit["from"], edit["to"])
+    return updated
+
+
 def reader_copy_cleanup_rows(root: Path = ROOT) -> list[dict]:
     register = load(root, "localization/retroactive-review-register-20261019.json")
     rows = register.get("reader_copy_cleanups", [])
@@ -1077,12 +1110,37 @@ def reader_copy_cleanup_rows(root: Path = ROOT) -> list[dict]:
     return rows
 
 
-def _reader_copy_cleanup_for(root: Path, key: str, after_sha256: str | None = None) -> dict | None:
-    matches = [row for row in reader_copy_cleanup_rows(root)
-               if row.get("id") == key and (after_sha256 is None or row.get("after_sha256") == after_sha256)]
-    if len(matches) > 1:
+def _reader_copy_cleanup_for(
+    root: Path, key: str, after_sha256: str | None = None,
+    after_reader_sha256: str | None = None,
+) -> dict | None:
+    rows = [row for row in reader_copy_cleanup_rows(root)
+            if row.get("id") == key and (after_sha256 is None or row.get("after_sha256") == after_sha256)]
+    if after_reader_sha256 is not None:
+        exact_reader_matches = [row for row in rows
+                                if row.get("after_reader_sha256") == after_reader_sha256]
+        if exact_reader_matches:
+            rows = exact_reader_matches
+    if len(rows) > 1:
+        review = load(root, f"localization/reviews/{key}.json")
+        active_cleanup = review.get("reader_copy_cleanup", {})
+        active_matches = [row for row in rows if active_cleanup == {
+            "transform": row.get("transform"),
+            "before_sha256": row.get("before_sha256"),
+            "after_sha256": row.get("after_sha256"),
+            **({
+                "before_reader_sha256": row.get("before_reader_sha256"),
+                "after_reader_sha256": row.get("after_reader_sha256"),
+            } if row.get("transform") in {
+                "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4",
+                "reader_copy_cleanup_v5", "reader_copy_cleanup_v6",
+            } else {}),
+        }]
+        if len(active_matches) == 1:
+            return active_matches[0]
+    if len(rows) > 1:
         raise ValueError("讀者正文整理版本重複登錄：" + key)
-    return matches[0] if matches else None
+    return rows[0] if rows else None
 
 
 def validate_reader_copy_cleanup_history(root: Path, record: dict, new: dict) -> dict:
@@ -1090,7 +1148,7 @@ def validate_reader_copy_cleanup_history(root: Path, record: dict, new: dict) ->
     key = new.get("id")
     revision = record.get("prior_revision", "")
     if (not re.fullmatch(r"[0-9a-f]{40}", revision)
-            or record.get("transform") not in {"reader_copy_cleanup_v1", "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5"}
+            or record.get("transform") not in {"reader_copy_cleanup_v1", "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}
             or record.get("id") != key):
         raise ValueError("讀者正文整理紀錄的版本或轉換種類不符：" + str(key))
     transform = record["transform"]
@@ -1123,7 +1181,7 @@ def validate_reader_copy_cleanup_history(root: Path, record: dict, new: dict) ->
         "before_sha256": before,
         "after_sha256": after,
     }
-    if transform in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5"}:
+    if transform in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}:
         expected_review["reader_copy_cleanup"].update({
             "before_reader_sha256": record.get("before_reader_sha256"),
             "after_reader_sha256": record.get("after_reader_sha256"),
@@ -1153,7 +1211,7 @@ def _pre_cleanup_reviewed_item(
         "after_sha256": cleanup.get("after_sha256"),
     }
     if cleanup.get("transform") in {
-        "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5"
+        "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"
     }:
         expected_active_cleanup.update({
             "before_reader_sha256": cleanup.get("before_reader_sha256"),
@@ -1175,12 +1233,17 @@ def _pre_cleanup_reviewed_item(
         current = matching[0]
     if target_sha256 and hashlib.sha256(current.get("body", "").encode("utf-8")).hexdigest() == target_sha256:
         return current
-    if cleanup.get("before_sha256") == cleanup.get("after_sha256"):
-        # This cleanup changed only reader metadata. It cannot connect the
-        # current substantive body to any older body hash, and walking the
-        # copy history would revisit the same body digest indefinitely.
+    current_digest = hashlib.sha256(current.get("body", "").encode("utf-8")).hexdigest()
+    if (cleanup.get("before_sha256") == cleanup.get("after_sha256")
+            and (not target_sha256 or current_digest == target_sha256)):
+        # A metadata-only cleanup adds no body-history edge. If its body is
+        # already the requested revision, stop; otherwise inspect earlier
+        # content-changing cleanups to recover the exact substantive review.
         return current
-    edges = _historical_reader_copy_edges(root, item["id"])
+    edges = [
+        edge for edge in _historical_reader_copy_edges(root, item["id"])
+        if edge[2].get("before_sha256") != edge[2].get("after_sha256")
+    ]
     seen = set()
     while True:
         digest = hashlib.sha256(current.get("body", "").encode("utf-8")).hexdigest()
@@ -1202,7 +1265,7 @@ def _substantive_recheck_item(root: Path, record: dict, item: dict) -> dict:
     """Recover the reviewed runtime row when a later copy-only cleanup changed metadata."""
     key = item.get("id", "")
     digest = hashlib.sha256(item.get("body", "").encode("utf-8")).hexdigest()
-    cleanup = _reader_copy_cleanup_for(root, key, digest)
+    cleanup = _reader_copy_cleanup_for(root, key, digest, _reader_fields_sha256(item))
     if cleanup is None:
         return item
     return _pre_cleanup_reviewed_item(root, item, cleanup, record.get("after_sha256"))
@@ -1778,7 +1841,7 @@ def _historical_reader_copy_edge_is_valid(
     if record.get("transform") == "reader_copy_cleanup_v1":
         if not documented_reader_cleanup(old, new, record):
             return False
-    elif record.get("transform") in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5"}:
+    elif record.get("transform") in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}:
         if not documented_reader_item_cleanup(old, new, record):
             return False
     else:
@@ -1813,7 +1876,7 @@ def _historical_reader_copy_edge_is_valid(
             "before_sha256": before_sha,
             "after_sha256": after_sha,
         }
-        if record["transform"] in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5"}:
+        if record["transform"] in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}:
             expected_review["reader_copy_cleanup"].update({
                 "before_reader_sha256": record.get("before_reader_sha256"),
                 "after_reader_sha256": record.get("after_reader_sha256"),
@@ -1884,7 +1947,7 @@ def _historical_reader_copy_edges(root: Path, key: str) -> list[tuple[dict, dict
 
 
 def _documented_history_edge(old: dict, new: dict, record: dict) -> bool:
-    if record.get("transform") in {"reader_copy_cleanup_v1", "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5"}:
+    if record.get("transform") in {"reader_copy_cleanup_v1", "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}:
         return (documented_reader_cleanup(old, new, record)
                 if record.get("transform") == "reader_copy_cleanup_v1"
                 else documented_reader_item_cleanup(old, new, record))
@@ -1952,7 +2015,9 @@ def assert_preserved_or_rechecked(case, old: dict, new: dict) -> None:
     if old == new:
         return
     current_digest = hashlib.sha256(new.get("body", "").encode("utf-8")).hexdigest()
-    cleanup = _reader_copy_cleanup_for(ROOT, old.get("id", ""), current_digest)
+    cleanup = _reader_copy_cleanup_for(
+        ROOT, old.get("id", ""), current_digest, _reader_fields_sha256(new)
+    )
     if cleanup and cleanup.get("before_sha256") != cleanup.get("after_sha256"):
         # The historical snapshot may already be an intermediate reader-copy
         # revision (for example, after an earlier cleanup but before a later
@@ -2311,7 +2376,7 @@ def audit(root: Path = ROOT) -> dict:
         seen_cleanups.add(token)
         current_digest = hashlib.sha256(item.get("body", "").encode("utf-8")).hexdigest()
         current_reader_digest = _reader_fields_sha256(item)
-        active_digest = (record.get("after_reader_sha256") if record.get("transform") in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5"}
+        active_digest = (record.get("after_reader_sha256") if record.get("transform") in {"reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}
                          else record.get("after_sha256"))
         if current_reader_digest == active_digest or current_digest == active_digest:
             validate_reader_copy_cleanup_history(root, record, item)
