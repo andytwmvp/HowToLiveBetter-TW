@@ -273,7 +273,8 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
             "臺灣版尚在逐條改寫與查證", "僅在此 fork 維護",
             "還沒有完成查證", "尚未完成查證",
         )
-        non_taiwan_terms = ("閉卷提取", "保留目標", "用戶", "視頻", "軟件", "登錄")
+        # 「服務能量登錄」是臺灣第三方支付監理的正式用語；只將「用戶登錄」視為不合本地語境的詞組。
+        non_taiwan_terms = ("閉卷提取", "保留目標", "用戶", "視頻", "軟件", "用戶登錄")
         for path in sorted(reader_paths):
             content = path.read_text(encoding="utf-8")
             with self.subTest(reader_document=path.relative_to(ROOT).as_posix()):
@@ -283,6 +284,12 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
         index = (ROOT / "locales/zh-TW/book/ch23/README.md").read_text(encoding="utf-8")
         self.assertNotIn("閉卷提取", index)
         self.assertNotIn("保留目標", index)
+
+        chapter26 = (ROOT / "locales/zh-TW/book/ch26/README.md").read_text(encoding="utf-8")
+        self.assertIn(
+            "平台替多位賣家收款結算，先確認許可與登錄適用範圍",
+            chapter26,
+        )
         for item_id in ITEM_IDS:
             article = (ROOT / f"locales/zh-TW/book/ch23/{item_id}.md").read_text(encoding="utf-8")
             title = article.splitlines()[0].removeprefix("# ")

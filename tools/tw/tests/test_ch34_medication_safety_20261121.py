@@ -32,7 +32,7 @@ ARTICLES = {
         "source_ids": ["tw34_hpa_child_health_handbook_2025", "tw34_pids_fever_2019", "tw34_tfda_child_med_2026"],
     },
     "TW-34-003": {
-        "title": "使用布洛芬等非類固醇止痛藥前，先核對胃腎風險與其他用藥",
+        "title": "使用布洛芬等非類固醇抗發炎藥前，先確認胃腸、腎臟風險與其他用藥",
         "path": "locales/zh-TW/book/ch34/TW-34-003.md",
         "source_ids": ["tw34_tfda_nsaid_2024", "tw34_tfda_diclofenac_label"],
     },
