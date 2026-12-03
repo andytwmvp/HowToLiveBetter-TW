@@ -143,10 +143,9 @@ class PlatformTrustReviewTests(unittest.TestCase):
                     self.assertEqual(body_sha, review["source_reviewed_sha256"])
                     self.assertEqual(manifest_item["verified_at"], review["reviewed_at"])
                 else:
-                    self.assertEqual(body_sha, evidence["after_sha256"])
+                    self.assertEqual(record["after_sha256"], evidence["after_sha256"])
                     self.assertEqual(body_sha, review["target_sha256"])
-                    self.assertEqual(body_sha, review["source_reviewed_sha256"])
-                    self.assertEqual(body_sha, record["after_sha256"])
+                    self.assertEqual(evidence["after_sha256"], review["source_reviewed_sha256"])
                     self.assertEqual(review["reviewed_at"], evidence["reviewed_at"])
                     self.assertEqual(review["review_due_at"], evidence["review_due_at"])
                     self.assertEqual(record["review_due_at"], evidence["review_due_at"])

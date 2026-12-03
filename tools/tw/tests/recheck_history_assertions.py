@@ -5,6 +5,7 @@ import subprocess
 from pathlib import Path
 
 from retroactive_audit import assert_preserved_or_rechecked, documented_revision
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 
 ROOT = Path(__file__).resolve().parents[3]
 
@@ -103,15 +104,23 @@ def assert_chapter_entries_preserved_or_rechecked(
             changed_ids.add(item_id)
             continue
         records = by_id.get(item_id, [])
-        testcase.assertTrue(records, f"{item_id} 章節資料列變更沒有追加再審紀錄")
         assert_preserved_or_rechecked(testcase, old_item, new_item)
+
+        # A reader-copy-only correction is recorded separately from a
+        # substantive recheck. The audit helper above proves that exact cleanup
+        # edge when no later substantive review exists.
+        if not records:
+            changed_ids.add(item_id)
+            continue
 
         old_sha = hashlib.sha256(old_item["body"].encode("utf-8")).hexdigest()
         new_sha = hashlib.sha256(new_item["body"].encode("utf-8")).hexdigest()
         testcase.assertEqual(records[0]["before_sha256"], old_sha, item_id)
         for previous, following in zip(records, records[1:]):
             testcase.assertEqual(following["before_sha256"], previous["after_sha256"], item_id)
-        testcase.assertEqual(records[-1]["after_sha256"], new_sha, item_id)
+        assert_body_version_matches_review_or_cleanup(
+            testcase, item_id, records[-1]["after_sha256"], new_sha
+        )
         changed_ids.add(item_id)
 
     return changed_ids

@@ -86,6 +86,17 @@ class Chapter20InfantProductsPublicationTests(unittest.TestCase):
                     self.register[key][:len(baseline_value)], baseline_value,
                     "首次發布不可改寫或刪除既有實質再審歷史",
                 )
+            elif key == "reader_copy_cleanups":
+                appended_cleanups = self.register[key][len(baseline_value):]
+                self.assertEqual(
+                    self.register[key][:len(baseline_value)], baseline_value,
+                    "首次發布不可改寫或刪除既有讀者文字校正歷史",
+                )
+                self.assertTrue(appended_cleanups)
+                self.assertTrue(all(
+                    row.get("transform") == "reader_copy_cleanup_v5"
+                    for row in appended_cleanups
+                ))
             elif key == "tracked_formal_items":
                 assert_tracked_formal_items_follow_append_only_rechecks(
                     self,
