@@ -9,7 +9,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import (
+    _historical_reader_copy_edges,
+    documented_reader_item_cleanup,
+    validate_recheck_history,
+)
 from review_contract import ROOT, validate_runtime
 
 
@@ -180,9 +184,29 @@ class StreamLicenseTopicFidelityTests(unittest.TestCase):
 
         self.assertEqual(self.record["legal_status_assessment"], legal)
         self.assertEqual(self.batch["items"][0]["legal_status_assessment"], legal)
-        review_bytes = (ROOT / f"localization/reviews/{ITEM_ID}.json").read_bytes()
-        self.assertEqual(self.record["review_sha256"], sha(review_bytes))
-        self.assertEqual(self.batch["items"][0]["review_sha256"], sha(review_bytes))
+        # These hashes refer to the review snapshot before the later reader
+        # copy cleanup. Resolve that exact immutable Git snapshot and verify
+        # the cleanup edge rather than comparing it with today's review file.
+        self.assertEqual(
+            self.record["review_sha256"], self.batch["items"][0]["review_sha256"]
+        )
+        matching_edges = [
+            edge for edge in _historical_reader_copy_edges(ROOT, ITEM_ID)
+            if edge[2].get("before_sha256") == self.record["after_sha256"]
+            and edge[2].get("prior_review_sha256") == self.record["review_sha256"]
+        ]
+        self.assertEqual(len(matching_edges), 1)
+        old_item, new_item, cleanup = matching_edges[0]
+        self.assertTrue(documented_reader_item_cleanup(old_item, new_item, cleanup))
+        self.assertEqual(
+            sha(old_item["body"].encode("utf-8")), self.record["after_sha256"]
+        )
+        self.assertEqual(new_item, self.items[ITEM_ID])
+        historical_review = git_bytes(
+            cleanup["prior_revision"], f"localization/reviews/{ITEM_ID}.json"
+        )
+        self.assertEqual(sha(historical_review), self.record["review_sha256"])
+        self.assertEqual(sha(historical_review), self.batch["items"][0]["review_sha256"])
 
     def test_coverage_remains_dynamic_and_does_not_mark_publication_ready(self):
         coverage = read("localization/tw-edition/coverage.json")

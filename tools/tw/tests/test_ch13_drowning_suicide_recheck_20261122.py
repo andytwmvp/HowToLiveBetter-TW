@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
+import retroactive_audit as audit
 from retroactive_audit import validate_recheck_history
 from review_contract import validate_runtime
 
@@ -201,20 +202,68 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
         self.assertEqual(drowning["professional_review"]["status"], "pending")
 
     def test_japanese_bathing_research_is_preserved_and_ice_topic_is_taiwan_adapted(self):
+        baseline_runtime = read_at(BASE, "localization/tw-edition/runtime.json")
+        baseline_items = {row["id"]: row for row in baseline_runtime["items"]}
+        baseline_register = read_at(BASE, REGISTER_PATH)
+        baseline_cleanups = baseline_register.get("reader_copy_cleanups", [])
+        cleanups = self.register.get("reader_copy_cleanups", [])
+        self.assertEqual(cleanups[:len(baseline_cleanups)], baseline_cleanups)
+
         for item_id in FIDELITY_ITEMS:
             with self.subTest(item_id=item_id):
                 path = self.manifest[item_id]["target_path"]
                 current_body = (ROOT / path).read_bytes()
                 baseline_body = subprocess.check_output(["git", "show", f"{BASE}:{path}"], cwd=ROOT)
-                self.assertEqual(current_body, baseline_body)
-                self.assertEqual(
-                    self.items[item_id],
-                    next(row for row in read_at(BASE, "localization/tw-edition/runtime.json")["items"] if row["id"] == item_id),
+                baseline_item = baseline_items[item_id]
+                current_item = self.items[item_id]
+                baseline_review_raw = read_at(
+                    BASE, f"localization/reviews/{item_id}.json", json_value=False
                 )
-                self.assertEqual(
-                    (ROOT / f"localization/reviews/{item_id}.json").read_bytes(),
-                    read_at(BASE, f"localization/reviews/{item_id}.json", json_value=False),
-                )
+                current_review_raw = (ROOT / f"localization/reviews/{item_id}.json").read_bytes()
+
+                if item_id == "TW-02-036":
+                    self.assertNotEqual(current_body, baseline_body)
+                    cleanup = audit._reader_copy_cleanup_for(
+                        ROOT,
+                        item_id,
+                        sha256(current_body),
+                        audit._reader_fields_sha256(current_item),
+                    )
+                    self.assertIsNotNone(cleanup)
+                    self.assertEqual(cleanup["transform"], "reader_copy_cleanup_v6")
+                    self.assertEqual(cleanup["before_sha256"], sha256(baseline_body))
+                    self.assertEqual(cleanup["prior_review_sha256"], sha256(baseline_review_raw))
+                    self.assertEqual(cleanup["after_sha256"], sha256(current_body))
+
+                    # The exact cleanup edge must start from the pre-existing
+                    # substantive runtime/review and end at the current row.
+                    previous = audit.validate_reader_copy_cleanup_history(
+                        ROOT, cleanup, current_item
+                    )
+                    self.assertEqual(previous, baseline_item)
+                    self.assertEqual(previous["body"].encode("utf-8"), baseline_body)
+                    history_edges = audit._historical_reader_copy_edges(ROOT, item_id)
+                    exact_edges = [edge for edge in history_edges if edge[2] == cleanup]
+                    self.assertEqual(len(exact_edges), 1)
+                    self.assertEqual(exact_edges[0][0], baseline_item)
+                    self.assertEqual(exact_edges[0][1], current_item)
+
+                    baseline_review = json.loads(baseline_review_raw)
+                    expected_review = dict(baseline_review)
+                    expected_review["target_sha256"] = cleanup["after_sha256"]
+                    expected_review["source_reviewed_sha256"] = cleanup["before_sha256"]
+                    expected_review["reader_copy_cleanup"] = {
+                        "transform": cleanup["transform"],
+                        "before_sha256": cleanup["before_sha256"],
+                        "after_sha256": cleanup["after_sha256"],
+                        "before_reader_sha256": cleanup["before_reader_sha256"],
+                        "after_reader_sha256": cleanup["after_reader_sha256"],
+                    }
+                    self.assertEqual(json.loads(current_review_raw), expected_review)
+                else:
+                    self.assertEqual(current_body, baseline_body)
+                    self.assertEqual(current_item, baseline_item)
+                    self.assertEqual(current_review_raw, baseline_review_raw)
 
         bath_path = self.manifest["TW-02-036"]["target_path"]
         bath = (ROOT / bath_path).read_text(encoding="utf-8")

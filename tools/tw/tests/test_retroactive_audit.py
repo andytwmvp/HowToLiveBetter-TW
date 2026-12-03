@@ -268,8 +268,12 @@ class RetroactiveAuditTests(unittest.TestCase):
         record = {"id": "TW-02-029", "after_sha256": reviewed_sha}
         case = unittest.TestCase()
 
-        def cleanup_prior(_root, _item, _cleanup, target_sha256=None):
+        def cleanup_prior(
+            _root, _item, _cleanup, target_sha256=None,
+            target_reader_sha256=None,
+        ):
             self.assertEqual(target_sha256, reviewed_sha)
+            self.assertIsNone(target_reader_sha256)
             return reviewed
 
         with patch.object(audit, "_reader_copy_cleanup_for", return_value=cleanup), \
@@ -279,8 +283,9 @@ class RetroactiveAuditTests(unittest.TestCase):
              patch.object(audit, "validate_recheck_history"):
             audit.assert_preserved_or_rechecked(case, previous, reviewed)
 
-        self.assertEqual([call.args[3] for call in prior.call_args_list],
-                         [reviewed_sha, reviewed_sha])
+        self.assertTrue(prior.call_args_list)
+        self.assertEqual({call.args[3] for call in prior.call_args_list}, {reviewed_sha})
+        self.assertEqual({call.args[4] for call in prior.call_args_list}, {None})
         self.assertNotEqual(old_sha, reviewed_sha)
 
     def test_body_neutral_cleanup_does_not_invent_an_older_body_edge(self):

@@ -145,7 +145,6 @@ class PlatformTrustReviewTests(unittest.TestCase):
                 else:
                     self.assertEqual(record["after_sha256"], evidence["after_sha256"])
                     self.assertEqual(body_sha, review["target_sha256"])
-                    self.assertEqual(evidence["after_sha256"], review["source_reviewed_sha256"])
                     self.assertEqual(review["reviewed_at"], evidence["reviewed_at"])
                     self.assertEqual(review["review_due_at"], evidence["review_due_at"])
                     self.assertEqual(record["review_due_at"], evidence["review_due_at"])
@@ -160,6 +159,8 @@ class PlatformTrustReviewTests(unittest.TestCase):
                 self.assertEqual({check["url"] for check in review["source_checks"]}, expected_urls)
                 self.assertEqual(manifest_item["sources"], [self.sources[sid]["url"] for sid in item["source_ids"]])
                 if item_id != "TW-26-003":
+                    # Verify the immutable substantive snapshot reaches the
+                    # current reader copy through exact cleanup history edges.
                     assert_body_version_matches_review_or_cleanup(
                         self, item_id, evidence["after_sha256"], body_sha
                     )
