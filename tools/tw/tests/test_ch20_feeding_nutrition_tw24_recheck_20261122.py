@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "968afd839664c869bd7c5834717ab8a0c6a5dbdd"
@@ -131,20 +132,14 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
         baseline_register = json.loads(git_bytes(BASE, REGISTER))
         prior_rows = baseline_register["substantive_rechecks"]
         self.assertEqual(self.rows[:len(prior_rows)], prior_rows)
-        later_rows = self.rows[len(prior_rows):]
         for key in baseline_item_ids:
             baseline = next(row for row in baseline_runtime["items"] if row["id"] == key)
             current = self.items[key]
             if current != baseline:
-                current_sha = digest(current["body"].encode())
-                matching_rechecks = [
-                    row for row in later_rows
-                    if row["id"] == key and row["after_sha256"] == current_sha
-                ]
-                self.assertEqual(
-                    len(matching_rechecks), 1,
-                    f"既有正式條目有差異，但基線後沒有唯一對應的實質再審：{key}",
-                )
+                # Later reader-copy cleanups may follow a substantive review.
+                # Validate the whole historical edge instead of requiring the
+                # current body hash to be the review's earlier after hash.
+                audit.assert_preserved_or_rechecked(self, baseline, current)
 
     def test_markdown_runtime_review_source_urls_and_hashes_match(self):
         for key, spec in SPECS.items():
@@ -155,7 +150,11 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
             self.assertEqual((item["body"], item["target_path"], item["title"]), (body, spec["path"], re.search(r"^# (.+)$", body, re.MULTILINE).group(1)))
             self.assertEqual(item["review_status"], "source_checked")
             self.assertEqual((item["reviewed_at"], item["review_due_at"]), (DATE, DUE))
-            self.assertEqual((review["target_sha256"], review["source_reviewed_sha256"], review["after_sha256"]), (body_sha, body_sha, body_sha))
+            self.assertEqual(review["target_sha256"], body_sha)
+            self.assertEqual(review["source_reviewed_sha256"], review["after_sha256"])
+            assert_body_version_matches_review_or_cleanup(
+                self, key, review["source_reviewed_sha256"], body_sha
+            )
             self.assertIsNone(review["before_sha256"])
             self.assertEqual(review["source_bundle_path"], BUNDLE)
             self.assertEqual(review["source_bundle_sha256"], digest((ROOT / BUNDLE).read_bytes()))
@@ -226,16 +225,26 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
         old_review = git_bytes(BASE, f"localization/reviews/{RECHECK_ID}.json")
         self.assertEqual(row["before_sha256"], digest(old_item["body"].encode()))
         self.assertEqual(row["prior_review_sha256"], digest(old_review))
-        self.assertEqual(row["after_sha256"], digest(item["body"].encode()))
-        cleanup = audit._reader_copy_cleanup_for(ROOT, RECHECK_ID, row["after_sha256"])
+        body_sha = digest(item["body"].encode())
+        self.assertEqual(review["target_sha256"], body_sha)
+        self.assertEqual(review["source_reviewed_sha256"], row["after_sha256"])
+        self.assertEqual(review["after_sha256"], row["after_sha256"])
+        cleanup = audit._reader_copy_cleanup_for(ROOT, RECHECK_ID, body_sha)
         if cleanup:
             appended_cleanups = current_cleanups[len(baseline_cleanups):]
+            batch_cleanups = [
+                entry for entry in appended_cleanups
+                if (entry.get("transform") == cleanup["transform"]
+                    and entry.get("prior_revision") == cleanup["prior_revision"])
+            ]
             self.assertEqual(
-                {entry["id"] for entry in appended_cleanups},
+                {entry["id"] for entry in batch_cleanups},
                 {"TW-20-012", RECHECK_ID},
             )
-            self.assertEqual(len(appended_cleanups), 2)
-            self.assertIn(cleanup, appended_cleanups)
+            self.assertEqual(len(batch_cleanups), 2)
+            self.assertIn(cleanup, batch_cleanups)
+            self.assertEqual(cleanup["before_sha256"], row["after_sha256"])
+            self.assertEqual(cleanup["after_sha256"], body_sha)
             cleanup_prior_review = git_bytes(
                 cleanup["prior_revision"], f"localization/reviews/{RECHECK_ID}.json"
             )
@@ -265,7 +274,9 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
             prior_review_after_recheck["reader_copy_cleanup"],
             json.loads(old_review)["reader_copy_cleanup"],
         )
-        self.assertEqual(review["source_reviewed_sha256"], digest(item["body"].encode()))
+        assert_body_version_matches_review_or_cleanup(
+            self, RECHECK_ID, review["source_reviewed_sha256"], body_sha
+        )
         self.assertEqual(review["review_due_at"], DUE)
         current_runtime = validate_runtime()
         self.assertEqual(

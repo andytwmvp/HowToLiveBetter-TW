@@ -77,6 +77,9 @@ class Chapter20InfantSafetyPublicationTests(unittest.TestCase):
         baseline_rechecks = baseline_register["substantive_rechecks"]
         current_rechecks = self.register["substantive_rechecks"]
         self.assertEqual(current_rechecks[:len(baseline_rechecks)], baseline_rechecks)
+        baseline_cleanups = baseline_register["reader_copy_cleanups"]
+        current_cleanups = self.register["reader_copy_cleanups"]
+        self.assertEqual(current_cleanups[:len(baseline_cleanups)], baseline_cleanups)
         self.assertEqual(self.stage["counts_before"]["review_rechecks"], len(baseline_rechecks))
         self.assertEqual(
             self.stage["counts_after"]["review_rechecks"],
@@ -91,13 +94,25 @@ class Chapter20InfantSafetyPublicationTests(unittest.TestCase):
             if current_items[key] != old
         }
         authorized_rechecks = {row["id"] for row in later_rechecks if row["id"] in baseline_items}
-        self.assertEqual(changed_ids, authorized_rechecks)
+        later_cleanups = current_cleanups[len(baseline_cleanups):]
+        authorized_copy_cleanups = {
+            row["id"] for row in later_cleanups
+            if row.get("transform") == "reader_copy_cleanup_v5" and row["id"] in baseline_items
+        }
+        self.assertEqual(changed_ids, authorized_rechecks | authorized_copy_cleanups)
         for key in changed_ids:
-            current_sha = hashlib.sha256(current_items[key]["body"].encode("utf-8")).hexdigest()
-            matching = [row for row in later_rechecks
-                        if row["id"] == key and row["after_sha256"] == current_sha]
-            self.assertEqual(len(matching), 1, key)
-            audit.validate_recheck_history(ROOT, matching[0], current_items[key])
+            previous_sha = hashlib.sha256(baseline_items[key]["body"].encode("utf-8")).hexdigest()
+            records = [row for row in later_rechecks if row["id"] == key]
+            if records:
+                self.assertEqual(records[0]["before_sha256"], previous_sha, key)
+                for previous, following in zip(records, records[1:]):
+                    self.assertEqual(following["before_sha256"], previous["after_sha256"], key)
+            else:
+                self.assertTrue(
+                    any(row["id"] == key for row in later_cleanups),
+                    f"{key} 缺少新增實質再審或文字校正紀錄",
+                )
+            audit.assert_preserved_or_rechecked(self, baseline_items[key], current_items[key])
         self.assertTrue(set(ARTICLES).issubset(current_items))
         self.assertGreaterEqual(len(self.runtime["items"]), len(baseline_runtime["items"]) + len(ARTICLES))
         baseline_source_ids = [row["id"] for row in baseline_runtime["sources"]]

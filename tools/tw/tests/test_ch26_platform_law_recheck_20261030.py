@@ -129,10 +129,9 @@ class PlatformLawRecheckTests(unittest.TestCase):
                 body = body_bytes.decode("utf-8")
 
                 self.assertEqual(body, item["body"])
-                self.assertEqual(body_sha, evidence["after_sha256"])
+                self.assertEqual(record["after_sha256"], evidence["after_sha256"])
                 self.assertEqual(body_sha, review["target_sha256"])
-                self.assertEqual(body_sha, review["source_reviewed_sha256"])
-                self.assertEqual(body_sha, record["after_sha256"])
+                self.assertEqual(evidence["after_sha256"], review["source_reviewed_sha256"])
                 self.assertEqual(review["reviewed_at"], evidence["reviewed_at"])
                 self.assertEqual(review["review_due_at"], evidence["review_due_at"])
                 self.assertEqual(record["review_due_at"], evidence["review_due_at"])

@@ -9,6 +9,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
+from retroactive_audit import assert_preserved_or_rechecked
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
 from review_contract import ROOT, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
@@ -245,14 +247,20 @@ class Chapter2NutritionGuidanceTests(unittest.TestCase):
             current = self.items[item_id]
             if current == old:
                 continue
+            assert_preserved_or_rechecked(self, old, current)
             rechecks = [row for row in self.later_rechecks if row["id"] == item_id]
-            self.assertTrue(rechecks, f"{item_id} changed without a later recorded recheck")
+            if not rechecks:
+                # A copy-only correction has its own exact, append-only cleanup
+                # record and does not create a substantive review entry.
+                continue
             old_sha = hashlib.sha256(old["body"].encode("utf-8")).hexdigest()
             current_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
             self.assertEqual(rechecks[0]["before_sha256"], old_sha)
             for previous, following in zip(rechecks, rechecks[1:]):
                 self.assertEqual(following["before_sha256"], previous["after_sha256"])
-            self.assertEqual(rechecks[-1]["after_sha256"], current_sha)
+            assert_body_version_matches_review_or_cleanup(
+                self, item_id, rechecks[-1]["after_sha256"], current_sha
+            )
 
         base_manifest = {row["id"]: row for row in self.base_manifest["entries"]}
         later_recheck_ids = {row["id"] for row in self.later_rechecks}
