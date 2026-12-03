@@ -8,6 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from review_contract import ROOT, validate_runtime
 
@@ -92,10 +93,18 @@ class Chapter01TransportHomeSafetyRecheckTests(unittest.TestCase):
                 self.assertEqual(review["target_sha256"], digest)
                 self.assertEqual(review["reviewed_at"], latest["reviewed_at"])
                 self.assertEqual(review["review_due_at"], latest["review_due_at"])
-                self.assertEqual(
-                    review.get("source_reviewed_sha256", review["target_sha256"]),
-                    latest["after_sha256"],
+                cleanup = audit._reader_copy_cleanup_for(
+                    ROOT, key, digest, audit._reader_fields_sha256(self.items[key])
                 )
+                if cleanup:
+                    audit.validate_reader_copy_cleanup_history(ROOT, cleanup, self.items[key])
+                    self.assertEqual(cleanup["after_sha256"], digest)
+                    self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
+                else:
+                    self.assertEqual(
+                        review.get("source_reviewed_sha256", review["target_sha256"]),
+                        latest["after_sha256"],
+                    )
                 self.assertEqual(entry["sources"], self.items[key]["source_ids"])
                 self.assertEqual(raw.decode("utf-8"), self.items[key]["body"])
                 self.assertEqual(review["limits"], latest["limits"])
