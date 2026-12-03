@@ -157,9 +157,9 @@ class Ch19InsuranceBenefitsQ3RecheckTests(unittest.TestCase):
             self.register_snapshot["substantive_rechecks"][:len(baseline_register["substantive_rechecks"])],
             baseline_register["substantive_rechecks"],
         )
-        self.assertEqual(
-            self.register_snapshot["reader_copy_cleanups"], baseline_register["reader_copy_cleanups"]
-        )
+        baseline_copy_edits = baseline_register["reader_copy_cleanups"]
+        current_copy_edits = self.register_snapshot["reader_copy_cleanups"]
+        self.assertEqual(current_copy_edits[:len(baseline_copy_edits)], baseline_copy_edits)
         self.assertEqual(
             [item for item in self.register["substantive_rechecks"] if item == row], [row]
         )

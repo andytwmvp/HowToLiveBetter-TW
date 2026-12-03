@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
 from review_contract import ROOT, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
@@ -125,8 +126,10 @@ class Chapter2LifestyleRiskGuidanceTests(unittest.TestCase):
                 self.assertEqual(item["review_due_at"], expected_review_record["review_due_at"] if latest_recheck else DUE)
                 self.assertEqual(review["target_path"], entry["target_path"])
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], digest)
-                self.assertEqual(expected_review_record["after_sha256"], digest)
+                self.assertEqual(review["source_reviewed_sha256"], expected_review_record["after_sha256"])
+                assert_body_version_matches_review_or_cleanup(
+                    self, item_id, expected_review_record["after_sha256"], digest
+                )
                 self.assertIsNone(batch_item["before_sha256"])
                 self.assertEqual(review["prior_chapter_draft_sha256"], PRIOR_DRAFT_HASHES[item_id])
                 self.assertEqual(batch_item["prior_chapter_draft_sha256"], PRIOR_DRAFT_HASHES[item_id])

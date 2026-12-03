@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from review_contract import validate_runtime
 
 
@@ -54,6 +54,13 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
             row for row in reversed(cls.register["substantive_rechecks"])
             if row["id"] == ITEM_ID and row["reviewed_at"] == "2026-11-14"
         )
+        current_digest = sha(cls.item["body"].encode("utf-8"))
+        cls.copy_cleanup = next(
+            row for row in reversed(cls.register["reader_copy_cleanups"])
+            if row.get("id") == ITEM_ID
+            and row.get("transform") == "reader_copy_cleanup_v5"
+            and row.get("after_sha256") == current_digest
+        )
 
     def test_recheck_is_append_only_hash_bound_and_source_complete(self):
         prior_body = git_bytes(BASE, BODY_PATH)
@@ -66,10 +73,16 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
         self.assertEqual(self.record["before_sha256"], sha(prior_body))
         self.assertEqual(self.record["previous_body"], prior_body.decode("utf-8"))
         self.assertEqual(self.record["prior_review_sha256"], sha(prior_review))
-        self.assertEqual(self.record["after_sha256"], body_sha)
+        # The 11/14 substantive review remains bound to the body it checked.
+        # The later, exact reader-copy correction is a separate append-only edge.
+        self.assertEqual(self.record["after_sha256"], self.copy_cleanup["before_sha256"])
+        self.assertEqual(self.review["source_reviewed_sha256"], self.copy_cleanup["before_sha256"])
+        self.assertEqual(self.copy_cleanup["after_sha256"], body_sha)
         self.assertEqual(self.review["target_sha256"], body_sha)
-        self.assertEqual(self.review["source_reviewed_sha256"], body_sha)
-        self.assertEqual(self.batch["items"][0]["review_sha256"], sha((ROOT / REVIEW_PATH).read_bytes()))
+        self.assertEqual(
+            self.batch["items"][0]["review_sha256"],
+            self.copy_cleanup["prior_review_sha256"],
+        )
         self.assertEqual(self.entry["verified_at"], self.review["reviewed_at"])
         self.assertEqual(self.entry["sources"], self.item["source_ids"])
         self.assertEqual(self.review["source_ids"], self.item["source_ids"])
@@ -77,6 +90,7 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
         self.assertEqual(self.record["statistics_assessed"], self.review["statistics_assessed"])
         self.assertFalse(self.review["professional_review"]["obtained"])
         self.assertEqual(self.review["review_due_at"], "2027-02-14")
+        validate_reader_copy_cleanup_history(ROOT, self.copy_cleanup, self.item)
         validate_recheck_history(ROOT, self.record, self.item)
 
         body = current_body.decode("utf-8")

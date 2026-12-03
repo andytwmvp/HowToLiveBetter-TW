@@ -512,6 +512,11 @@ class RetroactiveAuditTests(unittest.TestCase):
                 audit.ROOT, row["prior_revision"], "localization/tw-edition/runtime.json"
             )
             previous = next(item for item in previous_runtime["items"] if item["id"] == key)
+            if row["transform"] == "reader_copy_cleanup_v5":
+                normalized = audit.apply_reader_copy_edits(previous, row)
+                self.assertEqual(normalized, items[key], key)
+                audit.validate_reader_copy_cleanup_history(audit.ROOT, row, items[key])
+                continue
             normalize = {
                 "reader_copy_cleanup_v2": audit.normalize_reader_item,
                 "reader_copy_cleanup_v3": audit.normalize_reader_item_v3,

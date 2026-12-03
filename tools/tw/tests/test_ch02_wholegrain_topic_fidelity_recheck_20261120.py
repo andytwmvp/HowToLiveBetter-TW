@@ -12,6 +12,8 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 sys.path.insert(0, str(ROOT / "tools/tw/tests"))
 
 from ci_language_policy import audit_drafts
+from retroactive_audit import assert_preserved_or_rechecked
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
 from review_contract import validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
@@ -181,7 +183,19 @@ class WholegrainTopicFidelityTests(unittest.TestCase):
             if current == old:
                 continue
             later = [row for row in self.register["substantive_rechecks"] if row["id"] == item_id and row["reviewed_at"] > "2026-11-19"]
-            self.assertTrue(later, f"{item_id} changed without an append-only review")
+            assert_preserved_or_rechecked(self, old, current)
+            if not later:
+                # A copy-only correction is separately hash-bound in the
+                # append-only reader-copy cleanup history.
+                continue
+            old_sha = sha(old["body"].encode("utf-8"))
+            current_sha = sha(current["body"].encode("utf-8"))
+            self.assertEqual(later[0]["before_sha256"], old_sha, item_id)
+            for previous, following in zip(later, later[1:]):
+                self.assertEqual(following["before_sha256"], previous["after_sha256"], item_id)
+            assert_body_version_matches_review_or_cleanup(
+                self, item_id, later[-1]["after_sha256"], current_sha
+            )
 
         base_manifest_items = {row["id"]: row for row in base_manifest["entries"]}
         changed_manifest_ids = set()
