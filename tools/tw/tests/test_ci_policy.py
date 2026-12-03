@@ -21,6 +21,12 @@ class PolicyTests(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertEqual(policy.canonical(value), policy.canonical(text.normalized(value, [])))
 
+    def test_current_statutory_term_zhunbo_is_preserved_exactly(self):
+        # 個人資料保護法第13條使用「准駁之決定」；只保留這個精確法定詞。
+        value = '公務機關應於期限內為准駁之決定'
+        self.assertEqual(policy.canonical(value), policy.canonical(text.normalized(value, [])))
+        self.assertNotEqual(policy.canonical('准則'), policy.canonical(text.normalized('准則', [])))
+
     def test_official_cancer_anatomic_terms_keep_pharynx_character(self):
         # 癌症登記的「口咽、下咽」是解剖部位；OpenCC 會誤轉成「口嚥、下嚥」。
         value = '口咽及下咽癌症統計'

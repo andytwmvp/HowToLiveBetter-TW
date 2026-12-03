@@ -290,7 +290,7 @@
       container.append(article);
     }
     const forcedMessage = forcedEntry && !matches.some(e => e.id === forcedEntry.id)
-      ? ` 已為開啟站內連結而顯示「${forcedEntry.title}」；這不代表符合目前篩選條件或個人資格。`
+      ? ` 已直接顯示你開啟的站內文章「${forcedEntry.title}」；這不代表該文章符合目前篩選條件或個人資格。`
       : '';
     byId('status').textContent = `找到 ${matches.length} 篇符合條件的文章。未填的條件不代表符合個人資格。${forcedMessage}`;
     if (!rows.length) container.append(node('p', '目前沒有符合條件的文章；可能是搜尋字詞不合，也可能尚無該主題的臺灣指引。請調整搜尋或從章節目錄瀏覽。'));

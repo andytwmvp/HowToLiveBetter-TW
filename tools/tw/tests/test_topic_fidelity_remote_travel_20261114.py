@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
-from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
+from retroactive_audit import _reader_fields_sha256, validate_reader_copy_cleanup_history, validate_recheck_history
 from review_contract import validate_runtime
 
 
@@ -55,11 +55,21 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
             if row["id"] == ITEM_ID and row["reviewed_at"] == "2026-11-14"
         )
         current_digest = sha(cls.item["body"].encode("utf-8"))
-        cls.copy_cleanup = next(
+        copy_rows = [
             row for row in reversed(cls.register["reader_copy_cleanups"])
             if row.get("id") == ITEM_ID
-            and row.get("transform") == "reader_copy_cleanup_v5"
-            and row.get("after_sha256") == current_digest
+            and row.get("transform") in {"reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}
+        ]
+        current_reader_digest = _reader_fields_sha256(cls.item)
+        cls.copy_cleanup = next(
+            row for row in copy_rows
+            if row.get("after_sha256") == current_digest
+            and row.get("after_reader_sha256") == current_reader_digest
+        )
+        cls.prior_copy_cleanup = next(
+            row for row in copy_rows
+            if row.get("after_sha256") == cls.copy_cleanup.get("before_sha256")
+            and row.get("after_reader_sha256") == cls.copy_cleanup.get("before_reader_sha256")
         )
 
     def test_recheck_is_append_only_hash_bound_and_source_complete(self):
@@ -75,12 +85,21 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
         self.assertEqual(self.record["prior_review_sha256"], sha(prior_review))
         # The 11/14 substantive review remains bound to the body it checked.
         # The later, exact reader-copy correction is a separate append-only edge.
-        self.assertEqual(self.record["after_sha256"], self.copy_cleanup["before_sha256"])
+        self.assertEqual(self.record["after_sha256"], self.prior_copy_cleanup["before_sha256"])
+        self.assertEqual(self.prior_copy_cleanup["after_sha256"], self.copy_cleanup["before_sha256"])
+        self.assertEqual(self.prior_copy_cleanup["after_reader_sha256"], self.copy_cleanup["before_reader_sha256"])
         self.assertEqual(self.review["source_reviewed_sha256"], self.copy_cleanup["before_sha256"])
         self.assertEqual(self.copy_cleanup["after_sha256"], body_sha)
         self.assertEqual(self.review["target_sha256"], body_sha)
         self.assertEqual(
             self.batch["items"][0]["review_sha256"],
+            self.prior_copy_cleanup["prior_review_sha256"],
+        )
+        previous_cleanup_review = git_bytes(
+            self.copy_cleanup["prior_revision"], REVIEW_PATH
+        )
+        self.assertEqual(
+            sha(previous_cleanup_review),
             self.copy_cleanup["prior_review_sha256"],
         )
         self.assertEqual(self.entry["verified_at"], self.review["reviewed_at"])

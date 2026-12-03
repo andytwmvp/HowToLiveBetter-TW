@@ -283,7 +283,7 @@ class RetroactiveAuditTests(unittest.TestCase):
                          [reviewed_sha, reviewed_sha])
         self.assertNotEqual(old_sha, reviewed_sha)
 
-    def test_body_neutral_cleanup_cannot_bridge_to_an_older_body_hash(self):
+    def test_body_neutral_cleanup_does_not_invent_an_older_body_edge(self):
         current = {
             "id": "TW-02-029",
             "title": "在地指引",
@@ -316,13 +316,63 @@ class RetroactiveAuditTests(unittest.TestCase):
             audit, "validate_reader_copy_cleanup_history", return_value=previous
         ), patch.object(
             audit, "_historical_reader_copy_edges",
-            side_effect=AssertionError("同一正文雜湊的整理邊不可連到更舊正文"),
+            return_value=[],
         ):
             result = audit._pre_cleanup_reviewed_item(
                 audit.ROOT, current, cleanup, older_body_sha
             )
 
         self.assertEqual(result, previous)
+
+    def test_body_neutral_cleanup_can_follow_an_earlier_content_cleanup(self):
+        current = {
+            "id": "TW-19-001",
+            "title": "讀者可見標題",
+            "body": "完成文字整理後的正文",
+            "limits": "讀者可見限制。",
+            "question": "自我檢視問題？",
+        }
+        previous = dict(current, title="整理前標題")
+        reviewed = dict(current, title="實質審閱時的標題", body="實質審閱時的正文")
+        current_body_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
+        reviewed_body_sha = hashlib.sha256(reviewed["body"].encode("utf-8")).hexdigest()
+        cleanup = {
+            "id": current["id"],
+            "transform": "reader_copy_cleanup_v6",
+            "before_sha256": current_body_sha,
+            "after_sha256": current_body_sha,
+            "before_reader_sha256": audit._reader_fields_sha256(previous),
+            "after_reader_sha256": audit._reader_fields_sha256(current),
+        }
+        review_marker = {
+            key: cleanup[key]
+            for key in (
+                "transform", "before_sha256", "after_sha256",
+                "before_reader_sha256", "after_reader_sha256",
+            )
+        }
+        content_edge = {
+            "before_sha256": reviewed_body_sha,
+            "after_sha256": current_body_sha,
+        }
+        body_neutral_edge = cleanup
+        edges = [
+            (reviewed, previous, content_edge),
+            (previous, current, body_neutral_edge),
+        ]
+
+        with patch.object(
+            audit, "load", return_value={"reader_copy_cleanup": review_marker}
+        ), patch.object(
+            audit, "validate_reader_copy_cleanup_history", return_value=previous
+        ), patch.object(
+            audit, "_historical_reader_copy_edges", return_value=edges
+        ):
+            result = audit._pre_cleanup_reviewed_item(
+                audit.ROOT, current, cleanup, reviewed_body_sha
+            )
+
+        self.assertEqual(result, reviewed)
 
     def test_reader_copy_cleanup_record_allows_only_the_declared_transform(self):
         validate = getattr(audit, "documented_reader_cleanup", None)
@@ -397,19 +447,18 @@ class RetroactiveAuditTests(unittest.TestCase):
             r"AI輔助(?:來源)?(?:核對|再審)|資料庫整編(?:截止|至)|"
             r"預定複查日|下次複查|非獨立(?:法律|醫療|專業)審閱"
         )
-        cleanup_rows = audit.reader_copy_cleanup_rows(audit.ROOT)
         for item in runtime["items"]:
             digest = hashlib.sha256(item["body"].encode("utf-8")).hexdigest()
-            active_cleanups = [row for row in cleanup_rows
-                               if row.get("id") == item["id"] and row.get("after_sha256") == digest]
-            if active_cleanups:
-                self.assertEqual(len(active_cleanups), 1, item["id"])
+            active_cleanup = audit._reader_copy_cleanup_for(
+                audit.ROOT, item["id"], digest, audit._reader_fields_sha256(item)
+            )
+            if active_cleanup:
                 previous = audit.validate_reader_copy_cleanup_history(
-                    audit.ROOT, active_cleanups[0], item
+                    audit.ROOT, active_cleanup, item
                 )
                 cleaned = item
                 self.assertTrue(
-                    audit.documented_reader_item_cleanup(previous, item, active_cleanups[0]),
+                    audit.documented_reader_item_cleanup(previous, item, active_cleanup),
                     f"{item['id']} 尚未依記錄整理成實際閱讀文字",
                 )
             else:
@@ -512,8 +561,11 @@ class RetroactiveAuditTests(unittest.TestCase):
                 audit.ROOT, row["prior_revision"], "localization/tw-edition/runtime.json"
             )
             previous = next(item for item in previous_runtime["items"] if item["id"] == key)
-            if row["transform"] == "reader_copy_cleanup_v5":
-                normalized = audit.apply_reader_copy_edits(previous, row)
+            if row["transform"] in {"reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}:
+                normalize_copy = (audit.apply_reader_copy_edits
+                                  if row["transform"] == "reader_copy_cleanup_v5"
+                                  else audit.apply_reader_copy_field_edits)
+                normalized = normalize_copy(previous, row)
                 self.assertEqual(normalized, items[key], key)
                 audit.validate_reader_copy_cleanup_history(audit.ROOT, row, items[key])
                 continue

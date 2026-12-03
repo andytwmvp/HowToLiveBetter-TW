@@ -9,7 +9,13 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
 from content_validation import load_json
-from retroactive_audit import ROOT, validate_recheck_history
+from retroactive_audit import (
+    ROOT,
+    _reader_copy_cleanup_for,
+    _reader_fields_sha256,
+    validate_reader_copy_cleanup_history,
+    validate_recheck_history,
+)
 from review_contract import validate_runtime
 from reader_copy_test_support import assert_professional_review_pending
 
@@ -69,13 +75,20 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
         self.assertEqual(item["source_ids"], SOURCE_IDS)
         self.assertEqual(item["target_path"], manifest["target_path"])
         self.assertEqual(item["body"], body)
-        self.assertEqual(item["title"], self.item_evidence["title"])
         self.assertEqual(self.review["target_sha256"], digest)
-        self.assertEqual(self.review["source_reviewed_sha256"], digest)
+        self.assertEqual(self.review["source_reviewed_sha256"], self.item_evidence["after_sha256"])
+        cleanup = _reader_copy_cleanup_for(
+            ROOT, ITEM_ID, digest, _reader_fields_sha256(item)
+        )
+        self.assertIsNotNone(cleanup)
+        previous = validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+        self.assertEqual(cleanup["before_sha256"], self.item_evidence["after_sha256"])
+        self.assertEqual(previous["title"], self.item_evidence["title"])
+        self.assertEqual(cleanup["after_sha256"], digest)
+        self.assertEqual(self.review["reader_copy_cleanup"]["after_sha256"], digest)
         self.assertEqual(item["reviewed_at"], "2026-11-03")
         self.assertEqual(item["review_due_at"], "2027-02-03")
         self.assertEqual(self.review["review_due_at"], item["review_due_at"])
-        self.assertEqual(self.item_evidence["after_sha256"], digest)
         self.assertEqual(self.review["source_checks"], self.item_evidence["source_checks"])
         self.assertEqual(
             {check["url"] for check in self.review["source_checks"]},
