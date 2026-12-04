@@ -28,7 +28,7 @@ class RiskResponseTests(unittest.TestCase):
   statistical_limits={
    'TW-13-008':'新診斷率',
    'TW-13-009':'以雷擊性頭痛就醫者為分母的統計',
-   'TW-13-010':'找不到較新的台灣全國資料可用來估算目前長者撞頭後短期延遲性出血的機率',
+   'TW-13-010':'目前找不到較新的臺灣全國資料可估算長者撞頭後短期延遲性出血的機率',
    'TW-13-011':'不是單側腿腫者的罹病機率',
   }
   for key,phrase in statistical_limits.items():self.assertIn(phrase,b[key])

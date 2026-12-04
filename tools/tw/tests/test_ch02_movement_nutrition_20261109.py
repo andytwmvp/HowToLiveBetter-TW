@@ -11,7 +11,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
-from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
+from recheck_history_assertions import (
+    assert_chapter_entries_preserved_or_rechecked,
+    assert_recheck_records_match_prior_runtime,
+)
 from review_contract import ROOT, publication_report, validate_runtime
 
 
@@ -184,9 +187,8 @@ class Chapter2MovementNutritionTests(unittest.TestCase):
                 # A copy-only correction has its own exact, append-only cleanup
                 # record and does not create a substantive review entry.
                 continue
-            old_sha = hashlib.sha256(old["body"].encode("utf-8")).hexdigest()
             current_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
-            self.assertEqual(rechecks[0]["before_sha256"], old_sha)
+            assert_recheck_records_match_prior_runtime(self, rechecks)
             for previous, following in zip(rechecks, rechecks[1:]):
                 self.assertEqual(following["before_sha256"], previous["after_sha256"])
             assert_body_version_matches_review_or_cleanup(
