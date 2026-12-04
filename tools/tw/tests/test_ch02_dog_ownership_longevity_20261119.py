@@ -140,8 +140,11 @@ class DogOwnershipLongevityPublicationTests(unittest.TestCase):
         self.assertEqual((self.item["reviewed_at"], self.item["review_due_at"]), (DATE, DUE))
         self.assertEqual((self.review["reviewed_at"], self.review["review_due_at"]), (DATE, DUE))
         self.assertEqual(self.review["target_sha256"], sha(self.article_bytes))
-        self.assertEqual(self.review["source_reviewed_sha256"], sha(self.article_bytes))
-        self.assertEqual(self.batch_item["after_sha256"], sha(self.article_bytes))
+        self.assertEqual(
+            self.review["source_reviewed_sha256"],
+            self.review["reader_copy_cleanup"]["before_sha256"],
+        )
+        self.assertEqual(self.batch_item["after_sha256"], self.review["source_reviewed_sha256"])
         self.assertEqual(self.item["source_ids"], self.review["source_ids"])
         self.assertEqual(self.batch_item["source_ids"], self.item["source_ids"])
         copy_cleanups = [
@@ -152,10 +155,10 @@ class DogOwnershipLongevityPublicationTests(unittest.TestCase):
         ]
         self.assertEqual(len(copy_cleanups), 1)
         copy_cleanup = copy_cleanups[0]
+        self.assertEqual(copy_cleanup["before_sha256"], self.batch_item["after_sha256"])
         prior_review = git_bytes(copy_cleanup["prior_revision"], REVIEW_PATH)
         self.assertIsNotNone(prior_review)
         self.assertEqual(copy_cleanup["prior_review_sha256"], sha(prior_review))
-        self.assertEqual(self.batch_item["review_sha256"], copy_cleanup["prior_review_sha256"])
         review_copy_cleanup = self.review["reader_copy_cleanup"]
         self.assertEqual(review_copy_cleanup["transform"], copy_cleanup["transform"])
         self.assertEqual(review_copy_cleanup["before_sha256"], copy_cleanup["before_sha256"])
@@ -171,7 +174,7 @@ class DogOwnershipLongevityPublicationTests(unittest.TestCase):
         self.assertFalse(any(row.startswith(f"{ITEM_ID}:") for row in self.coverage["publication_blockers"]))
         chapter_readme = (ROOT / "locales/zh-TW/book/ch02/README.md").read_text(encoding="utf-8")
         self.assertEqual(chapter_readme.count("TW-02-044.md"), 1)
-        self.assertIn("符合強度的遛狗算進活動量", chapter_readme)
+        self.assertIn("達到中等強度的遛狗時間計入活動量", chapter_readme)
 
     def test_source_bundle_runtime_article_links_and_review_checks_are_exact(self):
         self.assertEqual(self.bundle["checked_at"], DATE)

@@ -105,6 +105,59 @@ class RetroactiveAuditTests(unittest.TestCase):
                 audit._HISTORY_REGISTER_INDEX_CACHE.pop((str(root.resolve()), head), None)
                 audit._HISTORY_REVISIONS_CACHE.pop((str(root.resolve()), head), None)
 
+    def test_substantive_recheck_uses_its_committed_snapshot_after_metadata_cleanup(self):
+        with tempfile.TemporaryDirectory(prefix="tw-recheck-snapshot-test-") as folder:
+            root = Path(folder)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            subprocess.run(["git", "config", "user.name", "Test"], cwd=root, check=True)
+            subprocess.run(["git", "config", "user.email", "test@example.invalid"], cwd=root, check=True)
+            subprocess.run(["git", "branch", "-M", "main"], cwd=root, check=True)
+            register_path = root / "localization/retroactive-review-register-20261019.json"
+            runtime_path = root / "localization/tw-edition/runtime.json"
+            register_path.parent.mkdir(parents=True)
+            runtime_path.parent.mkdir(parents=True)
+            item_before = {"id": "TW-26-005", "title": "舊標題", "body": "舊正文", "question": "原問題"}
+            register = {"substantive_rechecks": [], "reader_copy_cleanups": []}
+            register_path.write_text(json.dumps(register), encoding="utf-8")
+            runtime_path.write_text(json.dumps({"items": [item_before]}), encoding="utf-8")
+            subprocess.run(["git", "add", "."], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-qm", "initial reader snapshot"], cwd=root, check=True)
+            prior_revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+
+            reviewed_item = {"id": "TW-26-005", "title": "舊標題", "body": "核對後正文", "question": "原問題"}
+            record = {
+                "id": reviewed_item["id"],
+                "reviewed_at": "2026-11-07",
+                "prior_revision": prior_revision,
+                "before_sha256": hashlib.sha256(item_before["body"].encode()).hexdigest(),
+                "after_sha256": hashlib.sha256(reviewed_item["body"].encode()).hexdigest(),
+            }
+            register["substantive_rechecks"].append(record)
+            runtime_path.write_text(json.dumps({"items": [reviewed_item]}), encoding="utf-8")
+            register_path.write_text(json.dumps(register), encoding="utf-8")
+            subprocess.run(["git", "add", "."], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-qm", "append substantive recheck"], cwd=root, check=True)
+            reviewed_revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+
+            cleaned_item = {**reviewed_item, "title": "臺灣常用標題"}
+            register["reader_copy_cleanups"].append({
+                "id": reviewed_item["id"],
+                "transform": "reader_copy_cleanup_v6",
+                "before_sha256": record["after_sha256"],
+                "after_sha256": record["after_sha256"],
+            })
+            runtime_path.write_text(json.dumps({"items": [cleaned_item]}), encoding="utf-8")
+            register_path.write_text(json.dumps(register), encoding="utf-8")
+            subprocess.run(["git", "add", "."], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-qm", "append metadata-only reader cleanup"], cwd=root, check=True)
+
+            current = json.loads(runtime_path.read_text(encoding="utf-8"))["items"][0]
+            recovered = audit._substantive_recheck_item(root, record, current)
+            self.assertEqual(recovered, reviewed_item)
+            head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+            signature = audit._register_record_signature("substantive_rechecks", record)
+            self.assertEqual(audit._history_register_revision_index(root, head)[signature], reviewed_revision)
+
     def test_explicit_recheck_supersession_requires_exact_prior_record(self):
         previous = {
             "id": "TW-17-005",
@@ -285,7 +338,11 @@ class RetroactiveAuditTests(unittest.TestCase):
 
         self.assertTrue(prior.call_args_list)
         self.assertEqual({call.args[3] for call in prior.call_args_list}, {reviewed_sha})
-        self.assertEqual({call.args[4] for call in prior.call_args_list}, {None})
+        self.assertEqual({
+            call.args[4] if len(call.args) > 4
+            else call.kwargs.get("target_reader_sha256")
+            for call in prior.call_args_list
+        }, {None})
         self.assertNotEqual(old_sha, reviewed_sha)
 
     def test_body_neutral_cleanup_does_not_invent_an_older_body_edge(self):
@@ -728,7 +785,7 @@ class RetroactiveAuditTests(unittest.TestCase):
             hashlib.sha256(reviewed["body"].encode("utf-8")).hexdigest(),
             record["after_sha256"],
         )
-        self.assertNotEqual(reviewed["limits"], current["limits"])
+        self.assertEqual(audit._substantive_recheck_item(root, record, current), reviewed)
         self.assertTrue(audit.documented_revision(old, reviewed, record))
 
     def test_all_existing_and_future_core_and_navigation_are_included(self):

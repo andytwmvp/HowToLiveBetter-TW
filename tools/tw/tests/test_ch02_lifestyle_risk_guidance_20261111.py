@@ -126,7 +126,11 @@ class Chapter2LifestyleRiskGuidanceTests(unittest.TestCase):
                 self.assertEqual(item["review_due_at"], expected_review_record["review_due_at"] if latest_recheck else DUE)
                 self.assertEqual(review["target_path"], entry["target_path"])
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], expected_review_record["after_sha256"])
+                cleanup = review.get("reader_copy_cleanup")
+                if cleanup and cleanup.get("after_sha256") == digest:
+                    self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
+                else:
+                    self.assertEqual(review["source_reviewed_sha256"], expected_review_record["after_sha256"])
                 assert_body_version_matches_review_or_cleanup(
                     self, item_id, expected_review_record["after_sha256"], digest
                 )

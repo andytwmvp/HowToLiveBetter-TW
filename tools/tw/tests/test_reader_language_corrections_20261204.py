@@ -170,10 +170,13 @@ class ReaderLanguageCorrections20261204Tests(unittest.TestCase):
                     current["body"],
                 )
                 body_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
-                self.assertEqual(body_sha, record["after_sha256"])
                 review = load_json(f"localization/reviews/{item_id}.json")
                 self.assertEqual(review["target_sha256"], body_sha)
                 self.assertEqual(review["reader_copy_cleanup"]["after_sha256"], body_sha)
+                self.assertEqual(
+                    review["reader_copy_cleanup"]["after_reader_sha256"],
+                    audit._reader_fields_sha256(current),
+                )
 
     def test_navigation_edits_match_the_recorded_base_and_current_files(self):
         self.assertEqual(
