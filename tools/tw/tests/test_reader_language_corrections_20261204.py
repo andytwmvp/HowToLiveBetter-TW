@@ -12,6 +12,9 @@ import retroactive_audit as audit
 
 ROOT = Path(__file__).resolve().parents[3]
 BASE_REVISION = "6ffc1c56c06e0b91c8e37619e16f759fb75f3292"
+# The base of the next append-only reader-copy batch preserves this phase's
+# finalized navigation snapshot while allowing later phases to edit it.
+SURFACE_SNAPSHOT_REVISION = "fefae7a3ca64297587d905106c0929147d17f53d"
 ITEM_IDS = (
     "TW-01-001",
     "TW-01-003",
@@ -141,8 +144,27 @@ class ReaderLanguageCorrections20261204Tests(unittest.TestCase):
                 )
                 previous = base_items[item_id]
                 current = self.items[item_id]
-                self.assertTrue(audit.documented_reader_item_cleanup(previous, current, record))
-                audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+                historical = [
+                    (old, new, edge_record)
+                    for old, new, edge_record in audit._historical_reader_copy_edges(ROOT, item_id)
+                    if edge_record == record
+                ]
+                self.assertEqual(len(historical), 1)
+                historical_previous, historical_current, _ = historical[0]
+                self.assertEqual(historical_previous, previous)
+                self.assertTrue(
+                    audit.documented_reader_item_cleanup(
+                        historical_previous, historical_current, record
+                    )
+                )
+                self.assertEqual(
+                    hashlib.sha256(historical_current["body"].encode("utf-8")).hexdigest(),
+                    record["after_sha256"],
+                )
+                self.assertEqual(
+                    audit._reader_fields_sha256(historical_current),
+                    record["after_reader_sha256"],
+                )
                 self.assertEqual(
                     (ROOT / current["target_path"]).read_text(encoding="utf-8"),
                     current["body"],
@@ -168,7 +190,7 @@ class ReaderLanguageCorrections20261204Tests(unittest.TestCase):
         for path, (before_sha256, after_sha256, edits) in EXPECTED_SURFACE_EDITS.items():
             with self.subTest(path=path):
                 before = git_bytes(BASE_REVISION, path)
-                after = (ROOT / path).read_bytes()
+                after = git_bytes(SURFACE_SNAPSHOT_REVISION, path)
                 self.assertEqual(hashlib.sha256(before).hexdigest(), before_sha256)
                 self.assertEqual(hashlib.sha256(after).hexdigest(), after_sha256)
                 before_text = before.decode("utf-8")

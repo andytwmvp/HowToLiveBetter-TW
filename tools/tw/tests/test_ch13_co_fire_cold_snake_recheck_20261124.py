@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
+import retroactive_audit as audit
 from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import validate_runtime
@@ -125,18 +126,74 @@ class COFireColdSnakeRecheckTests(unittest.TestCase):
                             if record["id"] == item_id and record["before_sha256"] == row["after_sha256"]]
                 if cleanups:
                     self.assertEqual(len(cleanups), 1)
-                    self.assertEqual(cleanups[0]["after_sha256"], body_sha)
-                    self.assertEqual(cleanups[0]["prior_review_sha256"], row["review_sha256"])
-                    validate_reader_copy_cleanup_history(ROOT, cleanups[0], current)
+                    cleanup = cleanups[0]
+                    self.assertEqual(cleanup["prior_review_sha256"], row["review_sha256"])
+
+                    # The substantive review remains the exact source of the
+                    # first copy-only edge. Later cleanup rows may append new
+                    # reader fields and advance the active review metadata, so
+                    # validate this edge from its committed runtime snapshot.
+                    historical_edges = audit._historical_reader_copy_edges(ROOT, item_id)
+                    exact_edges = [edge for edge in historical_edges if edge[2] == cleanup]
+                    self.assertEqual(len(exact_edges), 1)
+                    old_item, new_item, _record = exact_edges[0]
+                    self.assertEqual(digest(old_item["body"].encode("utf-8")), row["after_sha256"])
+                    self.assertEqual(
+                        audit._reader_fields_sha256(old_item),
+                        cleanup["before_reader_sha256"],
+                    )
+                    self.assertEqual(digest(new_item["body"].encode("utf-8")), cleanup["after_sha256"])
+                    self.assertEqual(
+                        audit._reader_fields_sha256(new_item),
+                        cleanup["after_reader_sha256"],
+                    )
+
+                    # Follow every later append-only cleanup by the complete
+                    # body/reader-field SHA pair until it reaches today's
+                    # runtime row. This catches detached, skipped, or altered
+                    # history edges while allowing metadata-only v6 edits.
+                    version = (
+                        digest(new_item["body"].encode("utf-8")),
+                        audit._reader_fields_sha256(new_item),
+                    )
+                    target_version = (body_sha, audit._reader_fields_sha256(current))
+                    visited = {version}
+                    while version != target_version:
+                        successors = [
+                            (old, new, record)
+                            for old, new, record in historical_edges
+                            if (
+                                digest(old["body"].encode("utf-8")),
+                                audit._reader_fields_sha256(old),
+                            ) == version
+                        ]
+                        self.assertEqual(len(successors), 1, f"{item_id} cleanup SHA chain")
+                        _old, next_item, next_record = successors[0]
+                        self.assertEqual(next_record["before_sha256"], version[0])
+                        self.assertEqual(next_record["before_reader_sha256"], version[1])
+                        version = (
+                            digest(next_item["body"].encode("utf-8")),
+                            audit._reader_fields_sha256(next_item),
+                        )
+                        self.assertNotIn(version, visited, f"{item_id} cleanup SHA chain cycle")
+                        visited.add(version)
+
+                    active_cleanup = audit._reader_copy_cleanup_for(
+                        ROOT, item_id, body_sha, audit._reader_fields_sha256(current)
+                    )
+                    self.assertIsNotNone(active_cleanup)
+                    validate_reader_copy_cleanup_history(ROOT, active_cleanup, current)
+                    reviewed_body_sha = active_cleanup["before_sha256"]
                 else:
                     self.assertEqual(row["review_sha256"], current_review_sha)
+                    reviewed_body_sha = row["after_sha256"]
                 self.assertEqual(row["source_bundle_sha256"], digest((ROOT / BUNDLE_PATH).read_bytes()))
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(row["professional_review"]["status"], "pending")
                 self.assertEqual(current["body"], body)
                 self.assertEqual((current["reviewed_at"], current["review_due_at"]), (DATE, DUE))
                 self.assertEqual(review["target_sha256"], body_sha)
-                self.assertEqual(review["source_reviewed_sha256"], row["after_sha256"])
+                self.assertEqual(review["source_reviewed_sha256"], reviewed_body_sha)
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(review["limits"], row["limits"])
                 self.assertEqual(review["prior_review_sha256"], row["prior_review_sha256"])

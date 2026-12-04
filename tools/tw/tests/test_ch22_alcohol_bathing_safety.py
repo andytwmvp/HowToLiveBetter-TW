@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
 from ci_language_policy import audit_drafts
+from retroactive_audit import _historical_reader_copy_edges, documented_reader_item_cleanup
 from review_contract import validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
@@ -74,12 +75,37 @@ class AlcoholBathingSafetyTests(unittest.TestCase):
         self.assertEqual(self.item["source_ids"], self.manifest[ITEM_ID]["sources"])
         self.assertEqual((self.item["reviewed_at"], self.item["review_due_at"]), (DATE, DUE))
         self.assertEqual(self.review["target_sha256"], self.digest)
-        self.assertEqual(self.review["source_reviewed_sha256"], self.digest)
-        self.assertEqual(self.batch["item"]["after_sha256"], self.digest)
         self.assertIsNone(self.batch["item"]["before_sha256"])
         self.assertIsNone(self.batch["item"]["prior_taiwan_body_sha256"])
         self.assertEqual(self.batch["phase"], "topic_fidelity_and_initial_taiwan_publication")
         self.assertEqual(self.batch["baseline_main_sha"], BASE)
+
+        # The batch records the substantive publication snapshot. Later
+        # reader-copy cleanup may advance the target hash while preserving the
+        # source-reviewed hash and the exact prior review snapshot.
+        edges = [
+            edge for edge in _historical_reader_copy_edges(ROOT, ITEM_ID)
+            if edge[2].get("after_sha256") == self.digest
+        ]
+        self.assertEqual(len(edges), 1)
+        old_item, new_item, cleanup = edges[0]
+        self.assertTrue(documented_reader_item_cleanup(old_item, new_item, cleanup))
+        self.assertEqual(new_item, self.item)
+        self.assertEqual(
+            sha256(old_item["body"].encode("utf-8")),
+            self.batch["item"]["after_sha256"],
+        )
+        self.assertEqual(
+            self.review["source_reviewed_sha256"],
+            self.batch["item"]["after_sha256"],
+        )
+        self.assertEqual(
+            cleanup["prior_review_sha256"], self.batch["item"]["review_sha256"]
+        )
+        historical_review = subprocess.check_output(
+            ["git", "show", f"{cleanup['prior_revision']}:{REVIEW}"], cwd=ROOT
+        )
+        self.assertEqual(sha256(historical_review), self.batch["item"]["review_sha256"])
 
     def test_topic_is_retained_with_taiwan_terms_and_reader_actions(self):
         body = self.body
@@ -165,7 +191,6 @@ class AlcoholBathingSafetyTests(unittest.TestCase):
             self.batch["item"]["source_bundle_sha256"],
             sha256((ROOT / SOURCE_BUNDLE).read_bytes()),
         )
-        self.assertEqual(self.batch["item"]["review_sha256"], sha256((ROOT / REVIEW).read_bytes()))
 
     def test_navigation_and_initial_publication_do_not_create_a_false_recheck(self):
         locale_index = (ROOT / "locales/zh-TW/README.md").read_text(encoding="utf-8")
