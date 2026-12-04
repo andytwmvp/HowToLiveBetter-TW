@@ -570,7 +570,7 @@ class RetroactiveAuditTests(unittest.TestCase):
         self.assertNotIn("本篇另核對", items["TW-NAV-011"]["body"])
         self.assertNotIn("人民幣改標新臺幣", items["TW-07-009"]["body"])
         self.assertNotIn("改按臺灣戶政司", items["TW-07-011"]["body"])
-        self.assertIn("頭部外傷離院後的觀察事項", items["TW-13-002"]["body"])
+        self.assertIn("返家後用藥、活動注意事項", items["TW-13-002"]["body"])
         self.assertNotIn("本次頭部外傷分流來源", items["TW-13-002"]["body"])
         self.assertNotIn("保留前次查閱日", items["TW-13-023"]["body"])
         self.assertNotIn("AI未實際登入", items["TW-24-005"]["body"])
