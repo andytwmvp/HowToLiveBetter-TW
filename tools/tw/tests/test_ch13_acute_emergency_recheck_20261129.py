@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history
 
@@ -87,15 +88,21 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
                 self.assertEqual(record["reviewed_at"], reviewed_at)
                 self.assertEqual(row["prior_revision"], BASE)
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(record["after_sha256"], digest)
-                self.assertEqual(row["after_sha256"], digest)
+                self.assertEqual(row["after_sha256"], record["after_sha256"])
                 self.assertEqual(record["before_sha256"], row["before_sha256"])
                 self.assertEqual(item["body"], body)
                 self.assertEqual(item["reviewed_at"], reviewed_at)
                 self.assertEqual(item["review_due_at"], DUE)
                 self.assertEqual(item["review_status"], "source_checked")
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], digest)
+                self.assertEqual(review["source_reviewed_sha256"], record["after_sha256"])
+                assert_body_version_matches_review_or_cleanup(
+                    self, item_id, record["after_sha256"], digest
+                )
+                cleanup = review.get("reader_copy_cleanup")
+                if digest != record["after_sha256"]:
+                    self.assertIsInstance(cleanup, dict)
+                    self.assertEqual(cleanup["after_sha256"], digest)
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(review["review_due_at"], DUE)
                 self.assertEqual(self.manifest[item_id]["sources"], item["source_ids"])
