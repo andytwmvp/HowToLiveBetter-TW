@@ -158,7 +158,7 @@ class Chapter13P0EmergencyRecheckTests(unittest.TestCase):
         aorta_checks = self.batch_items["TW-13-008"]["source_checks"]
         femh_check = next(check for check in aorta_checks if check["source_id"] == "ch13_aortic_dissection_femh_202512")
         self.assertIn("未採該文每小時死亡率", femh_check["supporting_passage"])
-        self.assertIn("無法區分急性與慢性", self.runtime_items["TW-13-010"]["body"])
+        self.assertIn("不能區分急性與慢性硬腦膜下血腫", self.runtime_items["TW-13-010"]["body"])
 
     def test_batch_counts_and_source_ids_match_current_exports(self):
         self.assertEqual(self.batch["new_source_ids"], [

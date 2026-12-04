@@ -20,6 +20,26 @@ def assert_append_only_rechecks(testcase, baseline_rows, current_rows, *, expect
     return appended
 
 
+def assert_recheck_records_match_prior_runtime(testcase, records, *, root=ROOT):
+    """Bind each recheck's before hash to the exact runtime it names.
+
+    A pinned baseline can differ from the immediately reviewed body when an
+    append-only reader-copy cleanup happened in between. The record's
+    ``prior_revision`` is authoritative for that edge.
+    """
+    for record in records:
+        prior_runtime = _json_at(
+            root, record["prior_revision"], "localization/tw-edition/runtime.json"
+        )
+        prior_item = next(
+            (item for item in prior_runtime["items"] if item["id"] == record["id"]),
+            None,
+        )
+        testcase.assertIsNotNone(prior_item, record["id"])
+        prior_sha = hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest()
+        testcase.assertEqual(record["before_sha256"], prior_sha, record["id"])
+
+
 def assert_tracked_formal_items_follow_append_only_rechecks(
     testcase, baseline_rows, current_rows, appended_rechecks
 ):
