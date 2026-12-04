@@ -267,8 +267,27 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
                 ROOT, BASE_REVISION, "localization/tw-edition/runtime.json"
             )
             prior = next(item for item in prior_runtime["items"] if item["id"] == item_id)
-            self.assertTrue(audit.documented_reader_item_cleanup(prior, current, record))
-            audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+            historical = [
+                (old, new, edge_record)
+                for old, new, edge_record in audit._historical_reader_copy_edges(ROOT, item_id)
+                if edge_record == record
+            ]
+            self.assertEqual(len(historical), 1)
+            historical_prior, historical_current, _ = historical[0]
+            self.assertEqual(historical_prior, prior)
+            self.assertTrue(
+                audit.documented_reader_item_cleanup(
+                    historical_prior, historical_current, record
+                )
+            )
+            self.assertEqual(
+                hashlib.sha256(historical_current["body"].encode("utf-8")).hexdigest(),
+                record["after_sha256"],
+            )
+            self.assertEqual(
+                audit._reader_fields_sha256(historical_current),
+                record["after_reader_sha256"],
+            )
             self.assertEqual(
                 (ROOT / current["target_path"]).read_text(encoding="utf-8"),
                 current["body"],

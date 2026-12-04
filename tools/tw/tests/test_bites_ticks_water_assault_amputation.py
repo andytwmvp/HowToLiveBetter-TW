@@ -21,7 +21,8 @@ class BitesTicksWaterAssaultAmputationTests(unittest.TestCase):
             self.assertIn(text, b['TW-13-013'])
         for text in ('儘快移除', '不要扭轉', '不要等商業蜱蟲檢測結果', '商業蜱蟲檢測'):
             self.assertIn(text, b['TW-13-034'])
-        for text in ('不能生飲', '化學汙染煮沸仍有風險', '重金屬', '全臺水源汙染率', '感染機率'):
+        for text in ('不要直接取溪水、山泉水煮食或飲用', '煮沸、消毒錠和一般濾水器都不能保證安全',
+                     '不能去除重金屬', '全臺水源汙染率', '個人感染機率'):
             self.assertIn(text, b['TW-13-035'])
         for text in ('3,643人', '3,078人', '同意', '法定通報', '2023年2月17日', '暫停'):
             self.assertIn(text, b['TW-13-042'])
