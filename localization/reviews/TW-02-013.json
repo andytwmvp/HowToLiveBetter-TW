@@ -5,7 +5,7 @@
   "reviewed_at": "2026-11-19",
   "review_due_at": "2027-02-19",
   "target_path": "locales/zh-TW/book/ch02/TW-02-013.md",
-  "target_sha256": "7f8aa09d842227a6f604c44fde9bbd65d4e40a58246fefd8e64b7bb1d0c65e5e",
+  "target_sha256": "e38fa6781d06579fc914fb0d5ba48b48796952f6408fce02f771cb01d4e177a4",
   "source_reviewed_sha256": "7f8aa09d842227a6f604c44fde9bbd65d4e40a58246fefd8e64b7bb1d0c65e5e",
   "source_bundle_path": "localization/tw-edition/sources/ch02-sleep-duration-topic-fidelity-recheck-20261118.json",
   "source_bundle_sha256": "1d060f4a8ccd92eac609ce1f4697889da2aaa065c8a34e2f6ad9df5b944bd979",
@@ -367,5 +367,12 @@
     "correction_summary": "更正睡眠規律與死亡統計，將混用不同模型的20%–48%範圍改為全調整模型的HR及分析母數；同步來源改為可直接查閱的PMC全文。",
     "professional_review_status": "仍待睡眠醫學與流行病學專業人員獨立複核。",
     "reason": "原範圍混合不同調整模型；改用全文 Table 2 明確列出的全調整模型估計，並保留 HR 作群體相對比較，不把它換算成個人死亡機率降幅。"
+  },
+  "reader_copy_cleanup": {
+    "transform": "reader_copy_cleanup_v6",
+    "before_sha256": "7f8aa09d842227a6f604c44fde9bbd65d4e40a58246fefd8e64b7bb1d0c65e5e",
+    "after_sha256": "e38fa6781d06579fc914fb0d5ba48b48796952f6408fce02f771cb01d4e177a4",
+    "before_reader_sha256": "7d55c937944a90979d6500ccd8b636a708b189d5bab51c41e623d67e999e758d",
+    "after_reader_sha256": "d268ee197db6600fea9bb2ec15a2c87d271f92e8d22e90e4d2a5da370fa65bd8"
   }
 }

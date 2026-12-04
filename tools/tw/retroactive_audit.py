@@ -1303,6 +1303,23 @@ def _pre_cleanup_reviewed_item(
 def _substantive_recheck_item(root: Path, record: dict, item: dict) -> dict:
     """Recover the reviewed runtime row when a later copy-only cleanup changed metadata."""
     key = item.get("id", "")
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    reviewed_revision = _history_register_revision_index(root, head).get(
+        _register_record_signature("substantive_rechecks", record)
+    )
+    if reviewed_revision is not None:
+        reviewed_runtime = _git_json(root, reviewed_revision, "localization/tw-edition/runtime.json")
+        reviewed_item = next(
+            (row for row in reviewed_runtime.get("items", []) if row.get("id") == key),
+            None,
+        )
+        if (reviewed_item is not None
+                and hashlib.sha256(reviewed_item.get("body", "").encode("utf-8")).hexdigest()
+                == record.get("after_sha256")):
+            # Body SHA alone cannot distinguish metadata-only edits made after a
+            # substantive recheck. Prefer the exact runtime snapshot from the
+            # first committed register entry for this immutable review record.
+            return reviewed_item
     digest = hashlib.sha256(item.get("body", "").encode("utf-8")).hexdigest()
     cleanup = _reader_copy_cleanup_for(root, key, digest, _reader_fields_sha256(item))
     if cleanup is None:
@@ -2054,6 +2071,11 @@ def assert_preserved_or_rechecked(case, old: dict, new: dict) -> None:
     if old == new:
         return
     current_digest = hashlib.sha256(new.get("body", "").encode("utf-8")).hexdigest()
+    register = load(ROOT, "localization/retroactive-review-register-20261019.json")
+    records = [r for r in register.get("substantive_rechecks", []) if r.get("id") == old.get("id")]
+    has_matching_substantive_body = any(
+        record.get("after_sha256") == current_digest for record in records
+    )
     cleanup = _reader_copy_cleanup_for(
         ROOT, old.get("id", ""), current_digest, _reader_fields_sha256(new)
     )
@@ -2068,7 +2090,7 @@ def assert_preserved_or_rechecked(case, old: dict, new: dict) -> None:
             cleanup.get("before_sha256"),
             cleanup.get("before_reader_sha256"),
         )
-        if prior_copy != new:
+        if prior_copy != new and not has_matching_substantive_body:
             assert_preserved_or_rechecked(case, old, prior_copy)
             return
     if cleanup and cleanup.get("before_sha256") != cleanup.get("after_sha256"):
@@ -2087,17 +2109,12 @@ def assert_preserved_or_rechecked(case, old: dict, new: dict) -> None:
     ) if cleanup else new)
     if old == before_copy_cleanups:
         return
-    register = load(ROOT, "localization/retroactive-review-register-20261019.json")
-    records = [r for r in register.get("substantive_rechecks", []) if r.get("id") == old.get("id")]
     case.assertTrue(records, "正文變更必須有再審紀錄")
     # The register is append-only, so its row order resolves multiple reviews
     # on the same day. Hash order is unrelated to review chronology and can
     # select an intermediate snapshot over the final same-day recheck.
     for record in _newest_recheck_records(records):
-        reviewed_new = (_pre_cleanup_reviewed_item(
-            ROOT, new, cleanup, record.get("after_sha256"),
-            record.get("after_reader_sha256")
-        ) if cleanup else new)
+        reviewed_new = _substantive_recheck_item(ROOT, record, new)
         if old == reviewed_new:
             return
         if (documented_revision(old, reviewed_new, record)
@@ -2256,9 +2273,25 @@ def validate_draft_recheck_records(root: Path, register: dict, manifest: dict, r
                 published_digest = hashlib.sha256(raw).hexdigest()
             except (OSError, ValueError, KeyError, TypeError) as error:
                 raise ValueError("已發布草稿缺少可核對的正式正文或審閱：" + key) from error
+            source_reviewed = formal.get(
+                "source_reviewed_sha256", formal.get("target_sha256")
+            )
+            source_review_is_current = source_reviewed == published_digest
+            if not source_review_is_current:
+                cleanup = _reader_copy_cleanup_for(
+                    root,
+                    key,
+                    published_digest,
+                    _reader_fields_sha256(runtime_items[key]),
+                )
+                if (cleanup is not None
+                        and cleanup.get("before_sha256") == source_reviewed
+                        and cleanup.get("after_sha256") == published_digest):
+                    validate_reader_copy_cleanup_history(root, cleanup, runtime_items[key])
+                    source_review_is_current = True
             if (formal.get("id") != key or formal.get("target_path") != target
                     or formal.get("target_sha256") != published_digest
-                    or formal.get("source_reviewed_sha256", formal.get("target_sha256")) != published_digest
+                    or not source_review_is_current
                     or not re.fullmatch(r"20\d{2}-\d{2}-\d{2}", published_at)
                     or published_at <= record["reviewed_at"]
                     or runtime_items[key].get("target_path") != target

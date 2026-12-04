@@ -196,8 +196,21 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
                 )
                 before = base_items[item_id]
                 current = self.items[item_id]
-                self.assertTrue(audit.documented_reader_item_cleanup(before, current, record))
-                audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+                historical = [
+                    (old, new, edge)
+                    for old, new, edge in audit._historical_reader_copy_edges(ROOT, item_id)
+                    if edge == record
+                ]
+                self.assertEqual(len(historical), 1)
+                historical_before, historical_after, _ = historical[0]
+                self.assertEqual(historical_before, before)
+                self.assertTrue(
+                    audit.documented_reader_item_cleanup(historical_before, historical_after, record)
+                )
+                self.assertEqual(
+                    hashlib.sha256(historical_after["body"].encode("utf-8")).hexdigest(),
+                    record["after_sha256"],
+                )
                 self.assertEqual(before["source_ids"], current["source_ids"])
                 self.assertEqual(
                     (ROOT / current["target_path"]).read_text(encoding="utf-8"),
