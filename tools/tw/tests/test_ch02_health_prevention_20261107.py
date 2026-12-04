@@ -106,12 +106,24 @@ class ChapterTwoHealthPreventionTests(unittest.TestCase):
                 self.assertEqual(item["reviewed_at"], expected_reviewed_at)
                 self.assertEqual(item["review_due_at"], expected_review_due_at)
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], digest)
+                if "reader_copy_cleanup" in review:
+                    self.assertEqual(
+                        review["reader_copy_cleanup"]["after_sha256"], digest
+                    )
+                    self.assertEqual(
+                        review["reader_copy_cleanup"]["before_sha256"],
+                        review["source_reviewed_sha256"],
+                    )
+                else:
+                    self.assertEqual(review["source_reviewed_sha256"], digest)
                 self.assertIsNone(batch["before_sha256"])
                 if item_id == "TW-02-008":
                     refresh = review["source_revision_history"][-1]
                     self.assertEqual(batch["after_sha256"], refresh["prior_source"]["target_sha256"])
-                    self.assertEqual(refresh["current_source"]["target_sha256"], digest)
+                    self.assertEqual(
+                        refresh["current_source"]["target_sha256"],
+                        review["source_reviewed_sha256"],
+                    )
                     self.assertEqual(review["source_checks"], [
                         refresh["current_check"] if row["source_id"] == REFRESHED_SOURCE_ID else row
                         for row in batch["source_checks"]
@@ -184,7 +196,10 @@ class ChapterTwoHealthPreventionTests(unittest.TestCase):
         self.assertIn("115年8月19日更新", refresh["current_source"]["supports"])
         self.assertEqual(refresh["prior_source"]["target_sha256"],
                          self.batch_items[item_id]["after_sha256"])
-        self.assertEqual(refresh["current_source"]["target_sha256"], review["target_sha256"])
+        self.assertEqual(
+            refresh["current_source"]["target_sha256"],
+            review["source_reviewed_sha256"],
+        )
         self.assertEqual(refresh["prior_source"]["reviewed_at"], DATE)
         self.assertEqual(refresh["current_source"]["reviewed_at"], SOURCE_REFRESH_DATE)
         self.assertIn("115-08-19", refresh["reason"])

@@ -121,7 +121,12 @@ class SleepDurationTopicFidelityTests(unittest.TestCase):
         for previous, following in zip(item_rechecks, item_rechecks[1:]):
             self.assertEqual(following["before_sha256"], previous["after_sha256"])
         current_sha = sha((ROOT / TARGET).read_bytes())
-        self.assertEqual(item_rechecks[-1]["after_sha256"], current_sha)
+        cleanup = self.review.get("reader_copy_cleanup")
+        if cleanup and cleanup.get("after_sha256") == current_sha:
+            self.assertEqual(cleanup["before_sha256"], item_rechecks[-1]["after_sha256"])
+            self.assertEqual(self.review["source_reviewed_sha256"], cleanup["before_sha256"])
+        else:
+            self.assertEqual(item_rechecks[-1]["after_sha256"], current_sha)
         self.assertEqual(self.items[ITEM_ID]["body"], (ROOT / TARGET).read_text(encoding="utf-8"))
         self.assertEqual(self.review["target_sha256"], current_sha)
         self.assertEqual(row["before_sha256"], sha(base_body))
@@ -133,7 +138,13 @@ class SleepDurationTopicFidelityTests(unittest.TestCase):
         self.assertEqual(row["review_due_at"], "2027-02-19")
         self.assertEqual(row["source_bundle_path"], BUNDLE_PATH)
         self.assertEqual(row["source_bundle_sha256"], sha((ROOT / BUNDLE_PATH).read_bytes()))
-        self.assertEqual(row["review_sha256"], sha((ROOT / REVIEW_PATH).read_bytes()))
+        self.assertEqual(row["review_sha256"], sha(self.batch_review_bytes))
+        copy_cleanup = next(
+            cleanup for cleanup in reversed(self.register["reader_copy_cleanups"])
+            if cleanup.get("id") == ITEM_ID
+            and cleanup.get("after_sha256") == current_sha
+        )
+        self.assertEqual(copy_cleanup["prior_review_sha256"], row["review_sha256"])
 
     def recheck_row(self):
         return next(
@@ -257,7 +268,17 @@ class SleepDurationTopicFidelityTests(unittest.TestCase):
         current_chapter = read("localization/tw-edition/chapters/02.json")
         current_row = next(row for row in current_chapter["entries"] if row[0] == 13)
         current_item = self.items[ITEM_ID]
-        self.assertEqual(current_row[1], current_item["title"])
+        if current_row[1] != current_item["title"]:
+            title_cleanup = next(
+                edit
+                for cleanup in reversed(self.register["reader_copy_cleanups"])
+                if cleanup.get("id") == ITEM_ID
+                and cleanup.get("after_sha256") == sha(current_item["body"].encode("utf-8"))
+                for edit in cleanup.get("edits", [])
+                if edit.get("field") == "title"
+            )
+            self.assertEqual(title_cleanup["from"], current_row[1])
+            self.assertEqual(title_cleanup["to"], current_item["title"])
 
 
 if __name__ == "__main__":
