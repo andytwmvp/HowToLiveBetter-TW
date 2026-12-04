@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history
 
@@ -91,11 +92,18 @@ class Chapter13LightningRescueRecheckTests(unittest.TestCase):
                 self.assertEqual(history[0], record)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(record["prior_revision"], BASE)
-                self.assertEqual(record["after_sha256"], body_sha)
+                self.assertEqual(review["source_reviewed_sha256"], record["after_sha256"])
                 self.assertEqual(item["body"], body)
                 self.assertEqual(review["target_sha256"], body_sha)
-                self.assertEqual(review["source_reviewed_sha256"], body_sha)
-                self.assertIsNone(review["reader_copy_cleanup"])
+                assert_body_version_matches_review_or_cleanup(
+                    self, item_id, record["after_sha256"], body_sha
+                )
+                cleanup = review["reader_copy_cleanup"]
+                if body_sha == record["after_sha256"]:
+                    self.assertIsNone(cleanup)
+                else:
+                    self.assertIsInstance(cleanup, dict)
+                    self.assertEqual(cleanup["after_sha256"], body_sha)
                 self.assertEqual(review["source_checks"], record["source_checks"])
                 self.assertEqual(review["reviewed_at"], "2026-11-06")
                 self.assertEqual(review["review_due_at"], "2027-02-06")
