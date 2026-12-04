@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
+from recheck_history_assertions import assert_recheck_records_match_prior_runtime
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
@@ -102,12 +103,9 @@ class Chapter20InfantSafetyPublicationTests(unittest.TestCase):
         }
         self.assertEqual(changed_ids, authorized_rechecks | authorized_copy_cleanups)
         for key in changed_ids:
-            previous_sha = hashlib.sha256(baseline_items[key]["body"].encode("utf-8")).hexdigest()
             records = [row for row in later_rechecks if row["id"] == key]
             if records:
-                self.assertEqual(records[0]["before_sha256"], previous_sha, key)
-                for previous, following in zip(records, records[1:]):
-                    self.assertEqual(following["before_sha256"], previous["after_sha256"], key)
+                assert_recheck_records_match_prior_runtime(self, records, root=ROOT)
             else:
                 self.assertTrue(
                     any(row["id"] == key for row in later_cleanups),

@@ -14,7 +14,10 @@ sys.path.insert(0, str(ROOT / "tools/tw/tests"))
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
-from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
+from recheck_history_assertions import (
+    assert_chapter_entries_preserved_or_rechecked,
+    assert_recheck_records_match_prior_runtime,
+)
 from review_contract import validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
@@ -188,9 +191,8 @@ class WholegrainTopicFidelityTests(unittest.TestCase):
                 # A copy-only correction is separately hash-bound in the
                 # append-only reader-copy cleanup history.
                 continue
-            old_sha = sha(old["body"].encode("utf-8"))
             current_sha = sha(current["body"].encode("utf-8"))
-            self.assertEqual(later[0]["before_sha256"], old_sha, item_id)
+            assert_recheck_records_match_prior_runtime(self, later)
             for previous, following in zip(later, later[1:]):
                 self.assertEqual(following["before_sha256"], previous["after_sha256"], item_id)
             assert_body_version_matches_review_or_cleanup(
