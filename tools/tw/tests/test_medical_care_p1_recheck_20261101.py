@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, publication_report, validate_runtime
 
 BASE = "349bbc8957a9ceff7d75dcec2327c6544af764ec"
@@ -59,13 +60,19 @@ class MedicalCareP1RecheckTests(unittest.TestCase):
                 prior_review = git_bytes(BASE, f"localization/reviews/{item_id}.json")
                 body_bytes = (ROOT / item["target_path"]).read_bytes()
                 digest = hashlib.sha256(body_bytes).hexdigest()
+                reviewed_item = audit._substantive_recheck_item(ROOT, row, item)
+                reviewed_digest = hashlib.sha256(reviewed_item["body"].encode()).hexdigest()
                 self.assertEqual(row["prior_revision"], BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(prior_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_items[item_id]["body"].encode()).hexdigest())
-                self.assertEqual(row["after_sha256"], digest)
-                self.assertNotEqual(row["before_sha256"], row["after_sha256"])
+                self.assertEqual(row["after_sha256"], reviewed_digest)
+                self.assertNotEqual(row["before_sha256"], reviewed_digest)
                 self.assertEqual(item["body"], body_bytes.decode("utf-8"))
                 self.assertEqual(review["target_sha256"], digest)
+                self.assertEqual(review["source_reviewed_sha256"], reviewed_digest)
+                assert_body_version_matches_review_or_cleanup(
+                    self, item_id, reviewed_digest, digest
+                )
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(row["limits"], review["limits"])
                 self.assertEqual(manifest[item_id]["sources"], item["source_ids"])

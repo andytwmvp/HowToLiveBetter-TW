@@ -110,7 +110,9 @@ class Chapter2MovementNutritionTests(unittest.TestCase):
                 self.assertEqual(entry["sources"], item["source_ids"])
                 self.assertEqual(review["source_ids"], item["source_ids"])
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], digest)
+                assert_body_version_matches_review_or_cleanup(
+                    self, item_id, review["source_reviewed_sha256"], digest
+                )
                 if later_rechecks:
                     self.assertEqual(record["after_sha256"], later_rechecks[0]["before_sha256"])
                     self.assertEqual(record["source_ids"], later_rechecks[0]["previous_source_ids"])
@@ -124,7 +126,7 @@ class Chapter2MovementNutritionTests(unittest.TestCase):
                 else:
                     self.assertEqual(item["reviewed_at"], "2026-11-09")
                     self.assertEqual(record["source_ids"], item["source_ids"])
-                    self.assertEqual(record["after_sha256"], digest)
+                    self.assertEqual(record["after_sha256"], review["source_reviewed_sha256"])
                     self.assertEqual(record["source_checks"], review["source_checks"])
                     self.assertEqual(record["statistics_assessed"], review["statistics_assessed"])
                 for source_id in record["source_ids"]:
