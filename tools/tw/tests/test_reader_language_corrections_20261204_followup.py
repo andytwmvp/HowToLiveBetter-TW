@@ -12,6 +12,7 @@ import retroactive_audit as audit
 
 ROOT = Path(__file__).resolve().parents[3]
 BASE_REVISION = "fefae7a3ca64297587d905106c0929147d17f53d"
+FOLLOWUP_OUTPUT_REVISION = "f08d9bc0c3310628d56774555ae74a65cde2331a"
 
 EXPECTED_EDITS = {
     "TW-01-001": [
@@ -171,6 +172,10 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
         cls.runtime = load_json("localization/tw-edition/runtime.json")
         cls.items = {item["id"]: item for item in cls.runtime["items"]}
         cls.register = load_json("localization/retroactive-review-register-20261019.json")
+        followup_runtime = json.loads(git_bytes(
+            FOLLOWUP_OUTPUT_REVISION, "localization/tw-edition/runtime.json"
+        ))
+        cls.followup_items = {item["id"]: item for item in followup_runtime["items"]}
         cls.records = [
             row for row in cls.register["reader_copy_cleanups"]
             if row.get("prior_revision") == BASE_REVISION
@@ -195,7 +200,7 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
                     ],
                 )
                 before = base_items[item_id]
-                current = self.items[item_id]
+                current = self.followup_items[item_id]
                 historical = [
                     (old, new, edge)
                     for old, new, edge in audit._historical_reader_copy_edges(ROOT, item_id)
@@ -213,11 +218,13 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
                 )
                 self.assertEqual(before["source_ids"], current["source_ids"])
                 self.assertEqual(
-                    (ROOT / current["target_path"]).read_text(encoding="utf-8"),
+                    git_bytes(FOLLOWUP_OUTPUT_REVISION, current["target_path"]).decode("utf-8"),
                     current["body"],
                 )
                 body_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
-                review = load_json(f"localization/reviews/{item_id}.json")
+                review = json.loads(git_bytes(
+                    FOLLOWUP_OUTPUT_REVISION, f"localization/reviews/{item_id}.json"
+                ))
                 self.assertEqual(body_sha, record["after_sha256"])
                 self.assertEqual(body_sha, review["target_sha256"])
                 self.assertEqual(body_sha, review["reader_copy_cleanup"]["after_sha256"])
@@ -294,7 +301,7 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
         for relative, edits in SURFACE_EDITS.items():
             with self.subTest(path=relative):
                 before = git_bytes(BASE_REVISION, relative).decode("utf-8")
-                after = (ROOT / relative).read_text(encoding="utf-8")
+                after = git_bytes(FOLLOWUP_OUTPUT_REVISION, relative).decode("utf-8")
                 for old, new, count in edits:
                     self.assertEqual(before.count(old), count)
                     before = before.replace(old, new)
