@@ -41,6 +41,10 @@ class GoutFrequencyRecheckTests(unittest.TestCase):
             row for row in reversed(cls.register["substantive_rechecks"])
             if row["id"] == ITEM_ID
         )
+        cls.copy_cleanup = next(
+            row for row in reversed(cls.register["reader_copy_cleanups"])
+            if row["id"] == ITEM_ID
+        )
         cls.batch = load_json(BATCH_PATH)
         cls.bundle = load_json(BUNDLE_PATH)
         cls.article = (ROOT / cls.item["target_path"]).read_text()
@@ -51,12 +55,21 @@ class GoutFrequencyRecheckTests(unittest.TestCase):
         digest = sha256(self.article)
         self.assertEqual(self.article, self.item["body"])
         self.assertEqual(digest, self.review["target_sha256"])
-        self.assertEqual(self.review["source_reviewed_sha256"], digest)
+        self.assertEqual(self.review["source_reviewed_sha256"], self.record["after_sha256"])
+        self.assertEqual(self.copy_cleanup["before_sha256"], self.record["after_sha256"])
+        self.assertEqual(self.copy_cleanup["after_sha256"], digest)
+        self.assertEqual(
+            self.review["reader_copy_cleanup"]["before_sha256"],
+            self.copy_cleanup["before_sha256"],
+        )
+        self.assertEqual(
+            self.review["reader_copy_cleanup"]["after_sha256"],
+            self.copy_cleanup["after_sha256"],
+        )
         self.assertEqual(self.item["source_ids"], self.review["source_ids"])
         self.assertEqual(self.item["source_ids"], entry["sources"])
         self.assertEqual(self.review["source_checks"], self.record["source_checks"])
         self.assertEqual(self.review["limits"], self.record["limits"])
-        self.assertEqual(self.record["after_sha256"], digest)
         self.assertEqual(self.record["source_bundle_path"], BUNDLE_PATH)
         self.assertEqual(self.review["source_bundle_path"], BUNDLE_PATH)
         self.assertEqual(self.record["source_bundle_sha256"], self.review["source_bundle_sha256"])

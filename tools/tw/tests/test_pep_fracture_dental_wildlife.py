@@ -110,10 +110,10 @@ class PepFractureDentalWildlifeTests(unittest.TestCase):
             if relative == 'localization/manifest.json':
                 return cleanup_manifest
             return original_load(root, relative)
-        def read_cleanup_snapshot(root, relative):
+        def read_cleanup_snapshot(root, relative, *, revision=None):
             if relative == cleaned['target_path']:
                 return cleanup_markdown
-            return original_checked_markdown(root, relative)
+            return original_checked_markdown(root, relative, revision=revision)
         with patch.object(retroactive_audit, 'load', side_effect=load_cleanup_snapshot), \
              patch.object(retroactive_audit, 'checked_markdown', side_effect=read_cleanup_snapshot):
             validate_reader_copy_cleanup_history(ROOT, cleanup, cleaned)

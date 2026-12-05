@@ -16,6 +16,7 @@ from review_contract import publication_report, validate_runtime
 
 
 BASELINE = "e8d819e287a9e1bb91086b5d31257fd58e6677b2"
+MERGED_BASELINE = "ca2edffc1137a8d55ceaca92eb94ff945924606f"
 BATCH_PATH = "localization/ch13-head-fall-burn-recheck-20261204.json"
 SOURCE_BUNDLE_PATH = "localization/tw-edition/sources/ch13-head-fall-burn-recheck-20261204.json"
 ITEM_IDS = ("TW-13-010", "TW-13-002", "TW-13-014")
@@ -54,6 +55,9 @@ class Ch13HeadFallBurnRecheckTests(unittest.TestCase):
         )
         cls.baseline_runtime = read_at(BASELINE, "localization/tw-edition/runtime.json")
         cls.baseline_coverage = read_at(BASELINE, "localization/tw-edition/coverage.json")
+        cls.merged_baseline_coverage = read_at(
+            MERGED_BASELINE, "localization/tw-edition/coverage.json"
+        )
         cls.batch_items = {row["id"]: row for row in cls.batch["items"]}
         cls.reviews = {key: read(f"localization/reviews/{key}.json") for key in ITEM_IDS}
         cls.rechecks = {
@@ -84,10 +88,10 @@ class Ch13HeadFallBurnRecheckTests(unittest.TestCase):
         self.assertEqual(after["json_files_checked"], before["json_files_checked"] + 2)
         self.assertEqual(after["coverage_json_files"], after["json_files_checked"])
         self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + len(ITEM_IDS))
+        self.assertEqual(after["core_completed"], self.merged_baseline_coverage["publication_completed_entries"])
+        self.assertEqual(after["source_registry"], self.merged_baseline_coverage["registry_sources"])
+        self.assertEqual(after["json_files_checked"], self.merged_baseline_coverage["json_files_checked"])
         self.assertEqual(self.coverage, audit_drafts())
-        self.assertEqual(self.coverage["publication_completed_entries"], after["core_completed"])
-        self.assertEqual(self.coverage["registry_sources"], after["source_registry"])
-        self.assertEqual(self.coverage["json_files_checked"], after["json_files_checked"])
         self.assertFalse(self.coverage["publication_ready"])
         self.assertFalse(self.batch["publication_ready"])
         self.assertEqual(publication_report()["publication_completed_entries"], after["core_completed"])

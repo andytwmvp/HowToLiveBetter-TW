@@ -13,6 +13,10 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 import retroactive_audit as audit
 from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from recheck_history_assertions import (
+    assert_historical_recheck_record,
+    assert_recheck_history_reaches_current,
+)
 from review_contract import validate_runtime
 
 BASE = "0869a12e6566f65cbb13736152ca57581d309c6b"
@@ -120,6 +124,62 @@ class COFireColdSnakeRecheckTests(unittest.TestCase):
                     row["prior_review_sha256"],
                     digest(read_at(BASE, f"localization/reviews/{item_id}.json", json_value=False)),
                 )
+
+                if item_id == "TW-13-028" and current["reviewed_at"] != DATE:
+                    _historical_before, historical_reviewed = assert_historical_recheck_record(
+                        self, item_id, row
+                    )
+                    self.assertEqual(
+                        digest(historical_reviewed["body"].encode("utf-8")),
+                        row["after_sha256"],
+                    )
+                    self.assertEqual(historical_reviewed["reviewed_at"], DATE)
+                    self.assertEqual(historical_reviewed["review_due_at"], DUE)
+                    self.assertEqual(historical_reviewed["source_ids"], row["source_ids"])
+                    historical_urls = set(re.findall(
+                        r"\]\((https?://[^)]+)\)", historical_reviewed["body"]
+                    ))
+                    historical_source_urls = {
+                        self.sources[source_id]["url"]
+                        for source_id in historical_reviewed["source_ids"]
+                    }
+                    self.assertEqual(historical_urls, historical_source_urls)
+                    self.assertEqual(
+                        {check["url"] for check in row["source_checks"]},
+                        historical_source_urls,
+                    )
+
+                    current_sha = digest(body_bytes)
+                    latest_record = next(
+                        record for record in reversed(self.register["substantive_rechecks"])
+                        if record["id"] == item_id
+                    )
+                    assert_recheck_history_reaches_current(self, item_id, row, current_sha)
+                    self.assertEqual(current["body"].encode("utf-8"), body_bytes)
+                    self.assertEqual(review["target_sha256"], current_sha)
+                    self.assertEqual(review["source_reviewed_sha256"], current_sha)
+                    self.assertEqual(
+                        (current["reviewed_at"], current["review_due_at"]),
+                        (latest_record["reviewed_at"], latest_record["review_due_at"]),
+                    )
+                    self.assertEqual(review["source_ids"], current["source_ids"])
+                    self.assertEqual(entry["sources"], current["source_ids"])
+                    self.assertEqual(
+                        {check["source_id"] for check in review["source_checks"]},
+                        set(current["source_ids"]),
+                    )
+                    self.assertEqual(
+                        {check["url"] for check in review["source_checks"]},
+                        {self.sources[source_id]["url"] for source_id in current["source_ids"]},
+                    )
+                    self.assertEqual(row["source_bundle_sha256"], digest(
+                        (ROOT / BUNDLE_PATH).read_bytes()
+                    ))
+                    self.assertTrue(review["professional_review"]["required"])
+                    self.assertFalse(review["professional_review"]["obtained"])
+                    self.assertEqual(review["professional_review"]["status"], "pending")
+                    continue
+
                 assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], body_sha)
                 current_review_sha = digest((ROOT / f"localization/reviews/{item_id}.json").read_bytes())
                 cleanups = [record for record in self.register["reader_copy_cleanups"]
@@ -234,9 +294,10 @@ class COFireColdSnakeRecheckTests(unittest.TestCase):
 
         cold = self.items["TW-13-028"]["body"]
         self.assertIn("立即直撥119", cold)
-        self.assertIn("112，依語音指示按9轉119", cold)
-        self.assertIn("112需經語音轉接，可能較慢", cold)
-        self.assertIn("完全無訊號時也不能保證接通", cold)
+        self.assertIn("若無法接通119，且現場有任一家電信業者訊號，可試撥112", cold)
+        self.assertIn("聽到語音後按9轉119", cold)
+        self.assertIn("112須經語音轉接，可能比直接撥119久", cold)
+        self.assertIn("完全沒有任何電信業者訊號時，手機無法保證接通", cold)
 
         snake = self.items["TW-13-029"]["body"]
         self.assertIn("不為辨識蛇而延誤求醫", snake)

@@ -16,6 +16,7 @@ from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import (
     assert_chapter_entries_preserved_or_rechecked,
+    assert_reviewed_body_chain,
     assert_recheck_records_match_prior_runtime,
 )
 from review_contract import validate_runtime
@@ -93,7 +94,9 @@ class WholegrainTopicFidelityTests(unittest.TestCase):
         self.assertEqual(record["prior_revision"], prior_revision)
         previous_records = [row for row in self.records if row.get("after_sha256")]
         if len(previous_records) > 1:
-            self.assertEqual(record["before_sha256"], previous_records[-2]["after_sha256"])
+            assert_reviewed_body_chain(
+                self, ITEM_ID, previous_records[-2]["after_sha256"], record["before_sha256"]
+            )
 
     def test_reader_article_keeps_research_and_separates_taiwan_guidance(self):
         item = self.items[ITEM_ID]
@@ -194,7 +197,9 @@ class WholegrainTopicFidelityTests(unittest.TestCase):
             current_sha = sha(current["body"].encode("utf-8"))
             assert_recheck_records_match_prior_runtime(self, later)
             for previous, following in zip(later, later[1:]):
-                self.assertEqual(following["before_sha256"], previous["after_sha256"], item_id)
+                assert_reviewed_body_chain(
+                    self, item_id, previous["after_sha256"], following["before_sha256"]
+                )
             assert_body_version_matches_review_or_cleanup(
                 self, item_id, later[-1]["after_sha256"], current_sha
             )

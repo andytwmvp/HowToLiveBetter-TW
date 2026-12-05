@@ -1166,13 +1166,17 @@ def _reader_copy_cleanup_for(
     return rows[0] if rows else None
 
 
-def validate_reader_copy_cleanup_history(root: Path, record: dict, new: dict) -> dict:
-    """Validate a non-substantive reader-copy edit against its exact prior Git version."""
+def validate_reader_copy_cleanup_history(
+    root: Path, record: dict, new: dict, *, snapshot_revision: str | None = None,
+) -> dict:
+    """Validate a non-substantive reader-copy edit against its exact Git snapshots."""
     key = new.get("id")
     revision = record.get("prior_revision", "")
     if (not re.fullmatch(r"[0-9a-f]{40}", revision)
             or record.get("transform") not in {"reader_copy_cleanup_v1", "reader_copy_cleanup_v2", "reader_copy_cleanup_v3", "reader_copy_cleanup_v4", "reader_copy_cleanup_v5", "reader_copy_cleanup_v6"}
-            or record.get("id") != key):
+            or record.get("id") != key
+            or (snapshot_revision is not None
+                and not re.fullmatch(r"[0-9a-f]{40}", snapshot_revision))):
         raise ValueError("讀者正文整理紀錄的版本或轉換種類不符：" + str(key))
     transform = record["transform"]
     try:
@@ -1195,7 +1199,10 @@ def validate_reader_copy_cleanup_history(root: Path, record: dict, new: dict) ->
             or not (documented_reader_cleanup(previous, new, record) if transform == "reader_copy_cleanup_v1"
                     else documented_reader_item_cleanup(previous, new, record))):
         raise ValueError("讀者正文整理沒有逐字對應已審閱版本：" + str(key))
-    current_review = load(root, review_path)
+    current_review = (
+        _git_json(root, snapshot_revision, review_path)
+        if snapshot_revision is not None else load(root, review_path)
+    )
     expected_review = dict(previous_review)
     expected_review["target_sha256"] = after
     expected_review["source_reviewed_sha256"] = before
@@ -1216,7 +1223,7 @@ def validate_reader_copy_cleanup_history(root: Path, record: dict, new: dict) ->
             or current_review.get("limits") != previous_review.get("limits")):
         raise ValueError("讀者正文整理不得更新或覆寫原審閱結論：" + str(key))
     if new.get("target_path"):
-        raw = checked_markdown(root, new["target_path"])
+        raw = checked_markdown(root, new["target_path"], revision=snapshot_revision)
         if raw.decode("utf-8") != new["body"]:
             raise ValueError("整理後Markdown與runtime不同步：" + str(key))
     return previous
@@ -2131,7 +2138,7 @@ def load(root: Path, relative: str) -> dict:
     return json.loads((root / relative).read_text(encoding="utf-8"))
 
 
-def checked_markdown(root: Path, path: str) -> bytes:
+def checked_markdown(root: Path, path: str, *, revision: str | None = None) -> bytes:
     # 僅允許儲存庫已存在之繁體中文正文明確路徑，不跟隨路徑跳脫。
     if not isinstance(path, str) or not path.startswith("locales/zh-TW/"):
         raise ValueError("臺灣正文位置不符")
@@ -2139,10 +2146,15 @@ def checked_markdown(root: Path, path: str) -> bytes:
         raise ValueError("無效正文路徑")
     target = root / path
     allowed = root / "locales/zh-TW"
-    if not target.is_file() or not target.resolve().is_relative_to(allowed.resolve()):
+    if (not target.resolve().is_relative_to(allowed.resolve())
+            or (revision is None and not target.is_file())):
         raise ValueError("臺灣正文不存在或超出允許目錄：" + path)
     if target.suffix != ".md":
         raise ValueError("臺灣正文格式不是 Markdown：" + path)
+    if revision is not None:
+        if not re.fullmatch(r"[0-9a-f]{40}", revision):
+            raise ValueError("歷史正文版本 SHA 格式不符")
+        return _git_blob(root, revision, path)
     return target.read_bytes()
 
 

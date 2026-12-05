@@ -4,7 +4,13 @@ import json
 import subprocess
 from pathlib import Path
 
-from retroactive_audit import assert_preserved_or_rechecked, documented_revision
+import retroactive_audit as audit
+from retroactive_audit import (
+    _historical_reader_copy_edges,
+    _historical_recheck_edges,
+    assert_preserved_or_rechecked,
+    documented_revision,
+)
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -38,6 +44,190 @@ def assert_recheck_records_match_prior_runtime(testcase, records, *, root=ROOT):
         testcase.assertIsNotNone(prior_item, record["id"])
         prior_sha = hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest()
         testcase.assertEqual(record["before_sha256"], prior_sha, record["id"])
+
+
+def assert_reviewed_body_chain(testcase, item_id, start_sha, end_sha, *, root=ROOT):
+    """Require ordered, committed reader-copy edits between adjacent reviews.
+
+    Substantive review edges must be checked by the caller as separate events;
+    they cannot fill a gap in a reader-copy-only interval.
+    """
+    testcase.assertRegex(start_sha, r"^[0-9a-f]{64}$", item_id)
+    testcase.assertRegex(end_sha, r"^[0-9a-f]{64}$", item_id)
+    if start_sha == end_sha:
+        return
+    register_path = "localization/retroactive-review-register-20261019.json"
+    register = audit.load(root, register_path)
+    item_rechecks = [
+        row for row in register.get("substantive_rechecks", [])
+        if row.get("id") == item_id
+    ]
+    starts = [row for row in item_rechecks if row.get("after_sha256") == start_sha]
+    ends = [row for row in item_rechecks if row.get("before_sha256") == end_sha]
+    testcase.assertEqual(len(starts), 1, f"{item_id} 起始實質再審紀錄須唯一")
+    testcase.assertEqual(len(ends), 1, f"{item_id} 結束實質再審紀錄須唯一")
+    start_record, end_record = starts[0], ends[0]
+    testcase.assertLess(
+        item_rechecks.index(start_record), item_rechecks.index(end_record),
+        f"{item_id} 實質再審紀錄順序錯誤",
+    )
+
+    # The next review's immutable base must contain the starting review but no
+    # intervening substantive review for this item.
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    revision_index = audit._history_register_revision_index(root, head)
+    start_revision = revision_index.get(
+        audit._register_record_signature("substantive_rechecks", start_record)
+    )
+    testcase.assertIsNotNone(start_revision, f"{item_id} 起始再審必須有已提交快照")
+    start_edges = [
+        record for _old, _new, record in _historical_recheck_edges(root, item_id)
+        if record == start_record
+    ]
+    testcase.assertEqual(len(start_edges), 1, f"{item_id} 起始再審快照須有效")
+    end_base = end_record.get("prior_revision", "")
+    testcase.assertRegex(end_base, r"^[0-9a-f]{40}$", item_id)
+    testcase.assertEqual(
+        subprocess.run(["git", "merge-base", "--is-ancestor", start_revision, end_base], cwd=root).returncode,
+        0,
+        f"{item_id} 結束再審基線須延續起始再審",
+    )
+    start_register = audit._git_json(root, start_revision, register_path)
+    end_register = audit._git_json(root, end_base, register_path)
+    start_item_rechecks = [
+        row for row in start_register.get("substantive_rechecks", [])
+        if row.get("id") == item_id
+    ]
+    end_item_rechecks = [
+        row for row in end_register.get("substantive_rechecks", [])
+        if row.get("id") == item_id
+    ]
+    testcase.assertEqual(end_item_rechecks, start_item_rechecks, f"{item_id} 不可略過中間實質再審")
+    start_cleanups = start_register.get("reader_copy_cleanups", [])
+    end_cleanups = end_register.get("reader_copy_cleanups", [])
+    testcase.assertEqual(
+        end_cleanups[:len(start_cleanups)], start_cleanups,
+        f"{item_id} 讀者文字校正登錄必須追加且不可改寫",
+    )
+
+    validated_edges = {}
+    for old_item, new_item, record in _historical_reader_copy_edges(root, item_id):
+        signature = json.dumps(record, ensure_ascii=False, sort_keys=True)
+        validated_edges.setdefault(signature, []).append((old_item, new_item))
+
+    current_sha = start_sha
+    interval_records = [
+        row for row in end_cleanups[len(start_cleanups):]
+        if row.get("id") == item_id
+    ]
+    for record in interval_records:
+        signature = json.dumps(record, ensure_ascii=False, sort_keys=True)
+        matches = validated_edges.get(signature, [])
+        testcase.assertEqual(len(matches), 1, f"{item_id} 中間文字校正須有唯一已提交快照")
+        old_item, new_item = matches[0]
+        before_sha = hashlib.sha256(old_item["body"].encode("utf-8")).hexdigest()
+        after_sha = hashlib.sha256(new_item["body"].encode("utf-8")).hexdigest()
+        testcase.assertEqual(before_sha, current_sha, f"{item_id} 文字校正須依登錄順序銜接")
+        current_sha = after_sha
+    testcase.assertEqual(
+        current_sha, end_sha,
+        f"{item_id} 起始與結束審閱間須由有序且已驗證的讀者文字校正完整銜接",
+    )
+
+
+def _assert_copy_sha_sequence(testcase, item_id, edges, start_sha, end_sha):
+    """Validate a supplied reader-copy sequence without graph/path search."""
+    current_sha = start_sha
+    for before_sha, after_sha in edges:
+        testcase.assertEqual(before_sha, current_sha, f"{item_id} 文字校正順序或鏈結錯誤")
+        current_sha = after_sha
+    testcase.assertEqual(current_sha, end_sha, f"{item_id} 文字校正鏈不完整")
+
+
+def _validated_recheck_edge(testcase, item_id, record, *, root=ROOT):
+    """Validate a committed recheck or the exact uncommitted worktree suffix."""
+    committed = [
+        (old_item, new_item)
+        for old_item, new_item, historical in _historical_recheck_edges(root, item_id)
+        if historical == record
+    ]
+    if committed:
+        testcase.assertEqual(len(committed), 1, f"{item_id} 實質再審歷史快照須唯一")
+        assert_historical_recheck_record(testcase, item_id, record, root=root)
+        return committed[0]
+
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    testcase.assertEqual(record.get("prior_revision"), head, f"{item_id} 未提交再審只能接在目前 HEAD")
+    register_path = "localization/retroactive-review-register-20261019.json"
+    base_register = audit._git_json(root, head, register_path)
+    current_register = audit.load(root, register_path)
+    for field in ("substantive_rechecks", "reader_copy_cleanups"):
+        baseline = base_register.get(field, [])
+        current = current_register.get(field, [])
+        testcase.assertEqual(current[:len(baseline)], baseline, f"{item_id} {field} 必須追加而不可改寫")
+    prior_runtime = audit._git_json(root, head, "localization/tw-edition/runtime.json")
+    current_runtime = audit.load(root, "localization/tw-edition/runtime.json")
+    prior_item = next(row for row in prior_runtime["items"] if row["id"] == item_id)
+    current_item = next(row for row in current_runtime["items"] if row["id"] == item_id)
+    reviewed_item = audit._substantive_recheck_item(root, record, current_item)
+    testcase.assertTrue(
+        audit._historical_edge_is_valid(
+            root, "WORKTREE", record, prior_item, current_item, reviewed_item
+        ),
+        f"{item_id} 尚未提交再審必須符合完整工作樹契約",
+    )
+    return prior_item, reviewed_item
+
+
+def assert_recheck_history_reaches_current(testcase, item_id, start_record, current_sha, *, root=ROOT):
+    """Walk every append-only substantive recheck after a selected record to current body."""
+    register = audit.load(root, "localization/retroactive-review-register-20261019.json")
+    rows = [row for row in register.get("substantive_rechecks", []) if row.get("id") == item_id]
+    start_matches = [index for index, row in enumerate(rows) if row == start_record]
+    testcase.assertEqual(len(start_matches), 1, f"{item_id} 指定再審紀錄須唯一")
+    selected = rows[start_matches[0]:]
+    current = start_record["after_sha256"]
+    _validated_recheck_edge(testcase, item_id, start_record, root=root)
+    for following in selected[1:]:
+        assert_reviewed_body_chain(
+            testcase, item_id, current, following["before_sha256"], root=root
+        )
+        _validated_recheck_edge(testcase, item_id, following, root=root)
+        current = following["after_sha256"]
+    assert_body_version_matches_review_or_cleanup(testcase, item_id, current, current_sha)
+
+
+def assert_historical_recheck_record(testcase, item_id, record, *, root=ROOT):
+    """Validate a recheck against its immutable commit snapshot, even after later reviews."""
+    matches = [
+        (old_item, reviewed_item)
+        for old_item, reviewed_item, historical_record in _historical_recheck_edges(root, item_id)
+        if historical_record == record
+    ]
+    testcase.assertEqual(len(matches), 1, f"{item_id} 歷史再審快照須唯一且有效")
+    old_item, reviewed_item = matches[0]
+    testcase.assertEqual(
+        hashlib.sha256(old_item["body"].encode("utf-8")).hexdigest(),
+        record["before_sha256"],
+        item_id,
+    )
+    testcase.assertEqual(
+        hashlib.sha256(reviewed_item["body"].encode("utf-8")).hexdigest(),
+        record["after_sha256"],
+        item_id,
+    )
+    if record.get("review_sha256"):
+        head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+        revision = audit._history_register_revision_index(root, head).get(
+            audit._register_record_signature("substantive_rechecks", record)
+        )
+        testcase.assertIsNotNone(revision, f"{item_id} 審閱檔版本須可追溯")
+        review_path = f"localization/reviews/{item_id}.json"
+        review_bytes = subprocess.check_output(
+            ["git", "show", f"{revision}:{review_path}"], cwd=root
+        )
+        testcase.assertEqual(hashlib.sha256(review_bytes).hexdigest(), record["review_sha256"], item_id)
+    return old_item, reviewed_item
 
 
 def assert_tracked_formal_items_follow_append_only_rechecks(
@@ -137,7 +327,9 @@ def assert_chapter_entries_preserved_or_rechecked(
         new_sha = hashlib.sha256(new_item["body"].encode("utf-8")).hexdigest()
         testcase.assertEqual(records[0]["before_sha256"], old_sha, item_id)
         for previous, following in zip(records, records[1:]):
-            testcase.assertEqual(following["before_sha256"], previous["after_sha256"], item_id)
+            assert_reviewed_body_chain(
+                testcase, item_id, previous["after_sha256"], following["before_sha256"]
+            )
         assert_body_version_matches_review_or_cleanup(
             testcase, item_id, records[-1]["after_sha256"], new_sha
         )

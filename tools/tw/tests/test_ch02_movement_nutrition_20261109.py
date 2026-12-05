@@ -13,6 +13,7 @@ from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import (
     assert_chapter_entries_preserved_or_rechecked,
+    assert_reviewed_body_chain,
     assert_recheck_records_match_prior_runtime,
 )
 from review_contract import ROOT, publication_report, validate_runtime
@@ -117,10 +118,14 @@ class Chapter2MovementNutritionTests(unittest.TestCase):
                     self, item_id, review["source_reviewed_sha256"], digest
                 )
                 if later_rechecks:
-                    self.assertEqual(record["after_sha256"], later_rechecks[0]["before_sha256"])
+                    assert_reviewed_body_chain(
+                        self, item_id, record["after_sha256"], later_rechecks[0]["before_sha256"]
+                    )
                     self.assertEqual(record["source_ids"], later_rechecks[0]["previous_source_ids"])
                     for previous, following in zip(later_rechecks, later_rechecks[1:]):
-                        self.assertEqual(following["before_sha256"], previous["after_sha256"])
+                        assert_reviewed_body_chain(
+                            self, item_id, previous["after_sha256"], following["before_sha256"]
+                        )
                         self.assertEqual(following["previous_source_ids"], previous["source_ids"])
                     self.assertEqual(later_rechecks[-1]["after_sha256"], digest)
                     self.assertEqual(item["source_ids"][:len(record["source_ids"])], record["source_ids"])
@@ -190,7 +195,9 @@ class Chapter2MovementNutritionTests(unittest.TestCase):
             current_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
             assert_recheck_records_match_prior_runtime(self, rechecks)
             for previous, following in zip(rechecks, rechecks[1:]):
-                self.assertEqual(following["before_sha256"], previous["after_sha256"])
+                assert_reviewed_body_chain(
+                    self, item_id, previous["after_sha256"], following["before_sha256"]
+                )
             assert_body_version_matches_review_or_cleanup(
                 self, item_id, rechecks[-1]["after_sha256"], current_sha
             )
