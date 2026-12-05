@@ -11,6 +11,10 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
+from recheck_history_assertions import (
+    assert_historical_recheck_record,
+    assert_recheck_history_reaches_current,
+)
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "91c74820f6e0230b0b527d4ef11b27b4a180ef59"
@@ -106,6 +110,58 @@ class Ch01GasFallOshRecheck20261122Tests(unittest.TestCase):
                 self.assertEqual(row["before_sha256"], digest(old["body"].encode()))
                 self.assertEqual(row["previous_body"], old["body"])
                 self.assertEqual(row["prior_review_sha256"], digest(prior_review))
+                if key == "TW-NAV-011":
+                    _historical_before, historical_reviewed = assert_historical_recheck_record(
+                        self, key, row
+                    )
+                    self.assertEqual(
+                        digest(historical_reviewed["body"].encode("utf-8")),
+                        row["after_sha256"],
+                    )
+                    self.assertEqual(historical_reviewed["reviewed_at"], DATE)
+                    self.assertEqual(historical_reviewed["review_due_at"], DUE)
+                    self.assertEqual(historical_reviewed["source_ids"], row["source_ids"])
+                    historical_body_urls = {
+                        url.rstrip(".,;，。；")
+                        for url in re.findall(
+                            r"https://[^\s)>]+", historical_reviewed["body"]
+                        )
+                    }
+                    historical_source_urls = {
+                        self.sources[source_id]["url"]
+                        for source_id in historical_reviewed["source_ids"]
+                    }
+                    self.assertEqual(historical_body_urls, historical_source_urls)
+                    self.assertEqual(
+                        {check["url"] for check in row["source_checks"]},
+                        historical_source_urls,
+                    )
+
+                    current_sha = digest(raw)
+                    latest = next(
+                        record for record in reversed(self.rows)
+                        if record["id"] == key
+                    )
+                    assert_recheck_history_reaches_current(self, key, row, current_sha)
+                    self.assertEqual(item["body"].encode(), raw)
+                    self.assertEqual(review["target_sha256"], current_sha)
+                    self.assertEqual(review["source_reviewed_sha256"], current_sha)
+                    self.assertEqual(
+                        (item["reviewed_at"], item["review_due_at"]),
+                        (latest["reviewed_at"], latest["review_due_at"]),
+                    )
+                    self.assertEqual(review["reviewed_at"], item["reviewed_at"])
+                    self.assertEqual(review["source_ids"], item["source_ids"])
+                    self.assertEqual(
+                        {check["source_id"] for check in review["source_checks"]},
+                        set(item["source_ids"]),
+                    )
+                    self.assertEqual(
+                        row["source_bundle_sha256"],
+                        digest((ROOT / BUNDLE).read_bytes()),
+                    )
+                    continue
+
                 self.assertEqual(row["after_sha256"], digest(raw))
                 self.assertEqual(row["review_sha256"], digest(
                     (ROOT / f"localization/reviews/{key}.json").read_bytes()

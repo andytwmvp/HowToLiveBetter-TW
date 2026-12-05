@@ -76,7 +76,18 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
             }[review['reviewed_at']]
             self.assertEqual(review['review_due_at'], expected_due)
             self.assertEqual(review['target_sha256'], body_sha)
-            self.assertEqual(review['source_reviewed_sha256'], body_sha)
+            copy_cleanup = next(
+                (cleanup for cleanup in reversed(self.register['reader_copy_cleanups'])
+                 if cleanup.get('id') == item_id and cleanup.get('after_sha256') == body_sha),
+                None,
+            )
+            if copy_cleanup is not None:
+                self.assertEqual(copy_cleanup['before_sha256'], row['after_sha256'])
+                self.assertEqual(review['source_reviewed_sha256'], row['after_sha256'])
+                self.assertEqual(review['reader_copy_cleanup']['before_sha256'], copy_cleanup['before_sha256'])
+                self.assertEqual(review['reader_copy_cleanup']['after_sha256'], body_sha)
+            else:
+                self.assertEqual(review['source_reviewed_sha256'], body_sha)
             if item_id in self.current_batch_items:
                 current_record = self.current_batch_items[item_id]
                 self.assertEqual(row['before_sha256'], current_record['before_sha256'])
@@ -85,7 +96,8 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
                 self.assertEqual(row['prior_review_sha256'], current_record['prior_review_sha256'])
             else:
                 self.assertEqual(row['before_sha256'], history['before_body_sha256'])
-                self.assertEqual(row['after_sha256'], body_sha)
+                if copy_cleanup is None:
+                    self.assertEqual(row['after_sha256'], body_sha)
                 self.assertEqual(row['prior_revision'], BASE)
                 self.assertEqual(row['prior_review_sha256'], history['prior_review_sha256'])
             self.assertEqual(row['status'], 'ai_source_rechecked_professional_pending')
@@ -175,10 +187,27 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
             if item_id in self.current_batch_items:
                 current_record = self.current_batch_items[item_id]
                 self.assertEqual(correction['final_sha256'], current_record['before_sha256'])
-                self.assertEqual(review['target_sha256'], current_record['after_sha256'])
-                self.assertEqual(current_record['after_sha256'], body_sha)
+                copy_cleanup = next(
+                    (cleanup for cleanup in reversed(self.register['reader_copy_cleanups'])
+                     if cleanup.get('id') == item_id and cleanup.get('after_sha256') == body_sha),
+                    None,
+                )
+                if copy_cleanup is not None:
+                    self.assertEqual(copy_cleanup['before_sha256'], current_record['after_sha256'])
+                    self.assertEqual(review['target_sha256'], body_sha)
+                else:
+                    self.assertEqual(review['target_sha256'], current_record['after_sha256'])
+                    self.assertEqual(current_record['after_sha256'], body_sha)
             else:
-                self.assertEqual(correction['final_sha256'], body_sha)
+                copy_cleanup = next(
+                    (cleanup for cleanup in reversed(self.register['reader_copy_cleanups'])
+                     if cleanup.get('id') == item_id and cleanup.get('after_sha256') == body_sha),
+                    None,
+                )
+                if copy_cleanup is not None:
+                    self.assertEqual(correction['final_sha256'], copy_cleanup['before_sha256'])
+                else:
+                    self.assertEqual(correction['final_sha256'], body_sha)
                 self.assertEqual(review['target_sha256'], body_sha)
             self.assertIn(correction['supporting_source_url'], {row['url'] for row in review['source_checks']})
             if item_id == 'TW-17-005':

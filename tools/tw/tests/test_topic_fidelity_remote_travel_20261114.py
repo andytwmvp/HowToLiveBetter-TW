@@ -10,11 +10,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
-from retroactive_audit import _reader_fields_sha256, validate_reader_copy_cleanup_history, validate_recheck_history
-from review_contract import validate_runtime
+from retroactive_audit import (
+    _historical_recheck_edges,
+    _reader_fields_sha256,
+    validate_reader_copy_cleanup_history,
+)
 
 
 BASE = "f8793d7013577bc6c3a507681fbb3a0bf82ef3e4"
+# This historical contract describes the reader state after PR #215. Later
+# substantive rechecks may change the live article without adding a copy-edit
+# edge, so keep this batch test pinned to its actual post-cleanup snapshot.
+COPY_BASE = "ca2edffc1137a8d55ceaca92eb94ff945924606f"
 ITEM_ID = "TW-13-027"
 BODY_PATH = "locales/zh-TW/book/ch13/TW-13-027.md"
 REVIEW_PATH = f"localization/reviews/{ITEM_ID}.json"
@@ -28,6 +35,10 @@ def read(path):
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
 
+def read_at(revision, path):
+    return json.loads(git_bytes(revision, path).decode("utf-8"))
+
+
 def git_bytes(revision, path):
     return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
 
@@ -39,15 +50,16 @@ def sha(data):
 class RemoteTravelTopicFidelityTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        cls.runtime = read_at(COPY_BASE, "localization/tw-edition/runtime.json")
         cls.items = {item["id"]: item for item in cls.runtime["items"]}
         cls.sources = {source["id"]: source for source in cls.runtime["sources"]}
         cls.manifest = {
-            item["id"]: item for item in read("localization/manifest.json")["entries"]
+            item["id"]: item
+            for item in read_at(COPY_BASE, "localization/manifest.json")["entries"]
         }
-        cls.review = read(REVIEW_PATH)
-        cls.register = read(REGISTER_PATH)
-        cls.batch = read(BATCH_PATH)
+        cls.review = read_at(COPY_BASE, REVIEW_PATH)
+        cls.register = read_at(COPY_BASE, REGISTER_PATH)
+        cls.batch = read_at(COPY_BASE, BATCH_PATH)
         cls.item = cls.items[ITEM_ID]
         cls.entry = cls.manifest[ITEM_ID]
         cls.record = next(
@@ -75,7 +87,7 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
     def test_recheck_is_append_only_hash_bound_and_source_complete(self):
         prior_body = git_bytes(BASE, BODY_PATH)
         prior_review = git_bytes(BASE, REVIEW_PATH)
-        current_body = (ROOT / BODY_PATH).read_bytes()
+        current_body = git_bytes(COPY_BASE, BODY_PATH)
         body_sha = sha(current_body)
 
         self.assertEqual(self.batch["baseline_main_sha"], BASE)
@@ -109,8 +121,18 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
         self.assertEqual(self.record["statistics_assessed"], self.review["statistics_assessed"])
         self.assertFalse(self.review["professional_review"]["obtained"])
         self.assertEqual(self.review["review_due_at"], "2027-02-14")
-        validate_reader_copy_cleanup_history(ROOT, self.copy_cleanup, self.item)
-        validate_recheck_history(ROOT, self.record, self.item)
+        validate_reader_copy_cleanup_history(
+            ROOT, self.copy_cleanup, self.item, snapshot_revision=COPY_BASE
+        )
+        historical_rechecks = [
+            edge for edge in _historical_recheck_edges(ROOT, ITEM_ID)
+            if edge[2] == self.record
+        ]
+        self.assertEqual(len(historical_rechecks), 1)
+        self.assertEqual(
+            sha(historical_rechecks[0][1]["body"].encode("utf-8")),
+            self.record["after_sha256"],
+        )
 
         body = current_body.decode("utf-8")
         body_urls = set(re.findall(r"\]\((https://[^)]+)\)", body))
@@ -146,7 +168,7 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
         self.assertIn("臺灣日常山域需求", topic["reason"])
         self.assertIsNone(self.review["statistics_assessed"][-1]["value"])
         self.assertIsNone(self.review["statistics_assessed"][-1]["denominator"])
-        policy = (ROOT / "localization/TAIWAN_REUSE_POLICY.md").read_text(encoding="utf-8")
+        policy = git_bytes(COPY_BASE, "localization/TAIWAN_REUSE_POLICY.md").decode("utf-8")
         self.assertIn("不得把所有外地題目一律抓回", policy)
         self.assertIn("不設單一分數或「海外研究一律收錄」規則", policy)
 
