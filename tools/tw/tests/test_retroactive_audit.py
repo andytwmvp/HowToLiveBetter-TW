@@ -55,6 +55,20 @@ class RetroactiveAuditTests(unittest.TestCase):
                 if close_reader:
                     close_reader(root)
 
+    def test_historical_markdown_lookup_still_rejects_paths_outside_taiwan_content(self):
+        with tempfile.TemporaryDirectory(prefix="tw-historical-path-test-") as folder:
+            root = Path(folder)
+            outside = root / "outside"
+            outside.mkdir()
+            allowed = root / "locales/zh-TW"
+            allowed.mkdir(parents=True)
+            (allowed / "linked").symlink_to(outside, target_is_directory=True)
+            path = "locales/zh-TW/linked/article.md"
+            with patch.object(audit, "_git_blob") as git_blob:
+                with self.assertRaisesRegex(ValueError, "超出允許目錄"):
+                    audit.checked_markdown(root, path, revision="1" * 40)
+            git_blob.assert_not_called()
+
     def test_history_register_index_includes_pull_request_commits_in_merge_commit(self):
         with tempfile.TemporaryDirectory(prefix="tw-merge-history-test-") as folder:
             root = Path(folder)
@@ -628,8 +642,38 @@ class RetroactiveAuditTests(unittest.TestCase):
                                   if row["transform"] == "reader_copy_cleanup_v5"
                                   else audit.apply_reader_copy_field_edits)
                 normalized = normalize_copy(previous, row)
-                self.assertEqual(normalized, items[key], key)
-                audit.validate_reader_copy_cleanup_history(audit.ROOT, row, items[key])
+                normalized_sha = hashlib.sha256(normalized["body"].encode("utf-8")).hexdigest()
+                current_sha = hashlib.sha256(items[key]["body"].encode("utf-8")).hexdigest()
+                if normalized == items[key]:
+                    audit.validate_reader_copy_cleanup_history(audit.ROOT, row, items[key])
+                else:
+                    # A later substantive recheck may supersede a previously
+                    # validated reader-copy edge. Validate the immutable edge
+                    # at its historical snapshot, then follow it to the live
+                    # substantive review instead of comparing old text to the
+                    # newer runtime body.
+                    historical_edges = [
+                        edge for edge in audit._historical_reader_copy_edges(audit.ROOT, key)
+                        if edge[2] == row
+                    ]
+                    self.assertEqual(len(historical_edges), 1, key)
+                    self.assertEqual(historical_edges[0][0], previous, key)
+                    self.assertEqual(historical_edges[0][1], normalized, key)
+                    linked_rechecks = [
+                        item for item in register["substantive_rechecks"]
+                        if item["id"] == key
+                        and item["before_sha256"] == normalized_sha
+                        and item["after_sha256"] == current_sha
+                    ]
+                    self.assertEqual(len(linked_rechecks), 1, key)
+                    recheck = linked_rechecks[0]
+                    self.assertEqual(recheck["previous_body"], normalized["body"], key)
+                    prior_runtime = audit._git_json(
+                        audit.ROOT, recheck["prior_revision"], "localization/tw-edition/runtime.json"
+                    )
+                    prior_item = next(item for item in prior_runtime["items"] if item["id"] == key)
+                    self.assertEqual(prior_item["body"], normalized["body"], key)
+                    audit.validate_recheck_history(audit.ROOT, recheck, items[key])
                 continue
             normalize = {
                 "reader_copy_cleanup_v2": audit.normalize_reader_item,

@@ -63,15 +63,29 @@ class EldercareTopicFidelityTests(unittest.TestCase):
         self.assertEqual(self.record["previous_body"].encode("utf-8"), old_body)
         self.assertEqual(self.record["prior_review_sha256"], sha(old_review))
         self.assertNotEqual(self.record["before_sha256"], self.record["after_sha256"])
-        self.assertEqual(self.record["after_sha256"], sha(body))
-        self.assertEqual(self.review["target_sha256"], sha(body))
-        self.assertEqual(self.review["source_reviewed_sha256"], sha(body))
+        body_sha = sha(body)
+        self.assertEqual(self.review["target_sha256"], body_sha)
+        copy_cleanup = next(
+            (row for row in reversed(self.register["reader_copy_cleanups"])
+             if row.get("id") == ITEM_ID and row.get("after_sha256") == body_sha),
+            None,
+        )
+        if copy_cleanup:
+            self.assertEqual(copy_cleanup["before_sha256"], self.record["after_sha256"])
+            self.assertEqual(self.review["source_reviewed_sha256"], self.record["after_sha256"])
+            self.assertEqual(self.review["reader_copy_cleanup"]["after_sha256"], body_sha)
+        else:
+            self.assertEqual(self.record["after_sha256"], body_sha)
+            self.assertEqual(self.review["source_reviewed_sha256"], body_sha)
         self.assertEqual(self.manifest["verified_at"], self.review["reviewed_at"])
         self.assertEqual(self.manifest["sources"], self.item["source_ids"])
         self.assertEqual(self.review["source_ids"], self.item["source_ids"])
         self.assertEqual(self.review["source_checks"], self.record["source_checks"])
         self.assertEqual(self.review["limits"], self.record["limits"])
-        self.assertEqual(self.batch["items"][0]["review_sha256"], sha((ROOT / REVIEW_PATH).read_bytes()))
+        if copy_cleanup:
+            self.assertEqual(copy_cleanup["prior_review_sha256"], self.batch["items"][0]["review_sha256"])
+        else:
+            self.assertEqual(self.batch["items"][0]["review_sha256"], sha((ROOT / REVIEW_PATH).read_bytes()))
         self.assertFalse(self.review["professional_review"]["obtained"])
         validate_recheck_history(ROOT, self.record, self.item)
 

@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
 from ci_language_policy import audit_drafts
-from recheck_history_assertions import assert_append_only_rechecks
+from recheck_history_assertions import assert_append_only_rechecks, assert_reviewed_body_chain
 from review_contract import validate_runtime
 
 BASE = "0ec4aa20cf8272582f6625a9edeb755a4fc0d972"
@@ -119,7 +119,9 @@ class SleepDurationTopicFidelityTests(unittest.TestCase):
         self.assertTrue(item_rechecks)
         self.assertEqual(item_rechecks[0], row)
         for previous, following in zip(item_rechecks, item_rechecks[1:]):
-            self.assertEqual(following["before_sha256"], previous["after_sha256"])
+            assert_reviewed_body_chain(
+                self, ITEM_ID, previous["after_sha256"], following["before_sha256"]
+            )
         current_sha = sha((ROOT / TARGET).read_bytes())
         cleanup = self.review.get("reader_copy_cleanup")
         if cleanup and cleanup.get("after_sha256") == current_sha:

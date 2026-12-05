@@ -10,7 +10,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
 from review_contract import ROOT, validate_runtime
-from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
+from recheck_history_assertions import (
+    assert_chapter_entries_preserved_or_rechecked,
+    assert_reviewed_body_chain,
+)
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 
 BASE = "5571669a51ac5d3999b0249c584a905cb631ee07"
@@ -110,10 +113,14 @@ class ChapterTwoHealthHabitsTests(unittest.TestCase):
                 assert_body_version_matches_review_or_cleanup(self, item_id, reviewed_sha, digest)
                 self.assertIsNone(batch["before_sha256"])
                 if later_rechecks:
-                    self.assertEqual(batch["after_sha256"], later_rechecks[0]["before_sha256"])
+                    assert_reviewed_body_chain(
+                        self, item_id, batch["after_sha256"], later_rechecks[0]["before_sha256"]
+                    )
                     self.assertEqual(batch["source_ids"], later_rechecks[0]["previous_source_ids"])
                     for previous, following in zip(later_rechecks, later_rechecks[1:]):
-                        self.assertEqual(following["before_sha256"], previous["after_sha256"])
+                        assert_reviewed_body_chain(
+                            self, item_id, previous["after_sha256"], following["before_sha256"]
+                        )
                         self.assertEqual(following["previous_source_ids"], previous["source_ids"])
                     self.assertEqual(later_rechecks[-1]["after_sha256"], reviewed_sha)
                     self.assertEqual(item["source_ids"][:len(batch["source_ids"])], batch["source_ids"])

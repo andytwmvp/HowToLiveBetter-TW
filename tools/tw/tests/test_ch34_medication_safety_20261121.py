@@ -163,18 +163,17 @@ class Chapter34MedicationSafetyPublicationTests(unittest.TestCase):
                 self.assertEqual(item["review_status"], "source_checked")
                 self.assertEqual((item["reviewed_at"], item["review_due_at"]), (DATE, DUE))
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], batch["after_sha256"])
                 self.assertEqual(review["after_sha256"], batch["after_sha256"])
                 cleanup = audit._reader_copy_cleanup_for(
                     ROOT, key, digest, audit._reader_fields_sha256(item)
                 )
                 if cleanup:
-                    previous = audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
-                    self.assertEqual(cleanup["before_sha256"], batch["after_sha256"])
+                    audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                    self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
                     self.assertEqual(cleanup["after_sha256"], digest)
                     self.assertEqual(review["reader_copy_cleanup"]["after_sha256"], digest)
-                    self.assertEqual(previous["title"], batch["title"])
                 else:
+                    self.assertEqual(review["source_reviewed_sha256"], batch["after_sha256"])
                     self.assertEqual(batch["after_sha256"], digest)
                     self.assertEqual(batch["target_sha256"], digest)
                 self.assertIsNone(review["before_sha256"])
