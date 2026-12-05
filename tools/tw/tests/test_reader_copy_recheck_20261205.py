@@ -1,4 +1,4 @@
-"""Regression coverage for the 2026-12-05 reader-copy and recheck batch."""
+"""Regression coverage for the December reader-copy and recheck batches."""
 import hashlib
 import json
 import subprocess
@@ -141,6 +141,8 @@ EXPECTED_SURFACE_EDITS = {
     "locales/zh-TW/book/ch19/README.md": [
         ("資遣費拆分新舊年資，以平均工資而非只用本薪計算",
          "資遣費先確認終止事由，再按新舊制年資與平均工資計算", 1),
+        ("換工作或搬縣市先接續健保與提繳，不付跨省年資轉移費",
+         "換工作時分開核對勞保、就保、健保與勞退", 1),
     ],
     "locales/zh-TW/book/ch25/README.md": [
         ("死亡證明先核對內容與用途，不保證一日核發或只需一份",
