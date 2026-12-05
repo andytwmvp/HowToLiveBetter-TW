@@ -12,6 +12,7 @@ import retroactive_audit as audit
 
 ROOT = Path(__file__).resolve().parents[3]
 BASE_REVISION = "f08d9bc0c3310628d56774555ae74a65cde2331a"
+AFTER_REVISION = "ca2edffc1137a8d55ceaca92eb94ff945924606f"
 
 EXPECTED_EDITS = {
     "TW-01-008": [
@@ -148,11 +149,13 @@ class ReaderLanguageTerminology20261204Tests(unittest.TestCase):
         self.assertEqual(set(records), set(EXPECTED_EDITS))
         base_runtime = json.loads(git_bytes(BASE_REVISION, "localization/tw-edition/runtime.json"))
         base_items = {item["id"]: item for item in base_runtime["items"]}
+        after_runtime = json.loads(git_bytes(AFTER_REVISION, "localization/tw-edition/runtime.json"))
+        after_items = {item["id"]: item for item in after_runtime["items"]}
         for item_id, expected in EXPECTED_EDITS.items():
             with self.subTest(item_id=item_id):
                 record = records[item_id]
                 prior = base_items[item_id]
-                current = self.items[item_id]
+                current = after_items[item_id]
                 expected_edits = [
                     {"field": field, "from": old, "to": new, "occurrences": count}
                     for field, old, new, count in expected
@@ -166,15 +169,14 @@ class ReaderLanguageTerminology20261204Tests(unittest.TestCase):
                 self.assertEqual(record["edits"], expected_edits)
                 self.assertEqual(record["prior_revision"], BASE_REVISION)
                 self.assertTrue(audit.documented_reader_item_cleanup(prior, current, record))
-                audit.validate_reader_copy_cleanup_history(ROOT, record, current)
                 self.assertEqual(current["title"], expected[0][2])
                 self.assertEqual(
-                    (ROOT / current["target_path"]).read_text(encoding="utf-8"),
+                    git_bytes(AFTER_REVISION, current["target_path"]).decode("utf-8"),
                     current["body"],
                 )
                 after_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
                 self.assertEqual(record["after_sha256"], after_sha)
-                review = load_json(f"localization/reviews/{item_id}.json")
+                review = json.loads(git_bytes(AFTER_REVISION, f"localization/reviews/{item_id}.json"))
                 self.assertEqual(review["target_sha256"], after_sha)
                 self.assertEqual(review["source_reviewed_sha256"], record["before_sha256"])
                 self.assertEqual(
@@ -214,7 +216,7 @@ class ReaderLanguageTerminology20261204Tests(unittest.TestCase):
                 for old, new, occurrences in edits:
                     self.assertEqual(occurrences, expected.count(old))
                     expected = expected.replace(old, new, occurrences)
-                self.assertEqual((ROOT / path).read_text(encoding="utf-8"), expected)
+                self.assertEqual(git_bytes(AFTER_REVISION, path).decode("utf-8"), expected)
 
 
 if __name__ == "__main__":

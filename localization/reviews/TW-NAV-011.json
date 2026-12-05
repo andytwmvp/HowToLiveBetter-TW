@@ -1,13 +1,13 @@
 {
   "id": "TW-NAV-011",
-  "reviewer": "ChatGPT（臺灣官方及原始研究來源逐項AI輔助核對；非獨立專業簽證）",
+  "reviewer": "ChatGPT（2026-12-05 AI輔助逐主張核對職安官方法規、施行日期與風險控制指引；非獨立專業簽證）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-22",
-  "review_due_at": "2027-02-22",
+  "reviewed_at": "2026-12-05",
+  "review_due_at": "2027-03-05",
   "target_path": "locales/zh-TW/guides/職業安全與健康.md",
-  "target_sha256": "78c1fb267d2aeff64c2f8e8ec82c314b73fa1e5c32aa09d4db6bfa58e170af60",
-  "source_reviewed_sha256": "78c1fb267d2aeff64c2f8e8ec82c314b73fa1e5c32aa09d4db6bfa58e170af60",
-  "prior_review_sha256": "e5dbce005b628dbdfcda7c4e87b8a17f749488b74fa1152875a3cb6fed349cc2",
+  "target_sha256": "c57574204e31b639ae91b9da6648441acd9c50e69c65c99c067d856d2d938f3d",
+  "source_reviewed_sha256": "c57574204e31b639ae91b9da6648441acd9c50e69c65c99c067d856d2d938f3d",
+  "prior_review_sha256": "3fa103c02f8bfa9c6475df46d893be2180ed9e76ac32105a6bd60ac5e2a29cbe",
   "source_ids": [
     "oshact",
     "nav11_osh_history",
@@ -15,7 +15,11 @@
     "nav11_confined_osha_current_20261122",
     "nav11_osh_bullying_local_complaint_20260623",
     "nav11_heat_osha",
-    "ch01_osha_fall_2026q3_pdf"
+    "ch01_osha_fall_2026q3_pdf",
+    "nav11_osh_management_rules_12_1_20260629",
+    "nav11_osh_management_rules_12_1_effective_20260624",
+    "nav11_osha_risk_assessment_guideline_20260918",
+    "nav11_osh_management_rules_history_20260629"
   ],
   "source_checks": [
     {
@@ -80,6 +84,42 @@
       "supporting_passage": "統計截至2026-09-30全產業重大職災死亡193人，事故類型「墜落」死亡91人（營造63、製造13）；2025同期全產業死亡213人、「墜落」105人（營造58、製造21）。屬勞檢接報後現場調查報告中的死亡案件，待判定案件未列，無工作者或工時分母；「墜落」與「跌倒」是不同類別。",
       "accessed_at": "2026-11-22",
       "retrieval_method": "2026-11-22讀取職安署5頁原始PDF方法說明及附表2；依同期、災害類別、行業核數，不以工作者或工時未提供的數字推算個人風險。"
+    },
+    {
+      "source_id": "nav11_osh_management_rules_12_1_20260629",
+      "title": "全國法規資料庫：職業安全衛生管理辦法第12條之1（2026-06-29修正）",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12-1&pcode=N0060027",
+      "claim": "現行《職業安全衛生管理辦法》第12條之1要求雇主使勞工工作前，對工作場所及作業可能引起的危害因素實施風險評估，並依事業規模、性質及評估結果訂定職安管理計畫。",
+      "supporting_passage": "第12條之1第1項要求工作前就工作場所及作業可能引起之危害因素實施風險評估，並依事業規模、性質及評估結果訂定職業安全衛生管理計畫；第2項另定30人以下事業單位之紀錄例外，第3項另定100人以上之管理規章要求。",
+      "accessed_at": "2026-12-05",
+      "retrieval_method": "2026-12-05直接閱讀全國法規資料庫第12條之1現行條文，核對各項要求及事業規模條件。"
+    },
+    {
+      "source_id": "nav11_osh_management_rules_12_1_effective_20260624",
+      "title": "職安署：職業安全衛生管理辦法第12條之1施行說明",
+      "url": "https://www.osha.gov.tw/48110/48713/48735/207062/post",
+      "claim": "職安署2026-06-24公告說明部分修正條文自2026-07-01施行，含第12條之1的工作前危害評估義務。",
+      "supporting_passage": "公告明示部分修正條文定於民國115年7月1日施行，並說明第12條之1工作前風險評估及管理計畫要求。",
+      "accessed_at": "2026-12-05",
+      "retrieval_method": "2026-12-05直接閱讀職安署公告全文，核對發布日、施行日及第12條之1說明。"
+    },
+    {
+      "source_id": "nav11_osha_risk_assessment_guideline_20260918",
+      "title": "職安署：風險評估指引（2026-09-18修正）",
+      "url": "https://www.osha.gov.tw/media/rqjoqrgq/%E9%A2%A8%E9%9A%AA%E8%A9%95%E4%BC%B0%E6%8C%87%E5%BC%95.pdf",
+      "claim": "職安署2026-09-18修正的風險評估指引第5節（五）3列出控制層級優先順序：消除、較低危害取代、工程控制及工作安排、管理控制、個人防護具。",
+      "supporting_passage": "PDF第1頁封面記載2026-09-18函修正；PDF第8頁（印刷頁碼8）第5節（五）3明列五個控制層級並要求依序選擇措施。",
+      "accessed_at": "2026-12-05",
+      "retrieval_method": "2026-12-05直接閱讀職安署官方81頁PDF封面與第8頁，核對修正函日期及控制層級。"
+    },
+    {
+      "source_id": "nav11_osh_management_rules_history_20260629",
+      "title": "全國法規資料庫：職業安全衛生管理辦法沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0060027",
+      "claim": "法規沿革記載2026-06-29修正，並標示第12條之1相關修正自2026-07-01施行。",
+      "supporting_passage": "沿革表列民國115年6月29日修正；生效日期欄列民國115年7月1日。",
+      "accessed_at": "2026-12-05",
+      "retrieval_method": "2026-12-05直接閱讀法規沿革頁，核對第12條之1修正及生效日期。"
     }
   ],
   "statistics_assessed": [
@@ -177,16 +217,43 @@
           ]
         }
       ]
+    },
+    {
+      "article_id": "TW-NAV-011",
+      "checks": [
+        {
+          "law": "職業安全衛生管理辦法",
+          "checked_at": "2026-12-05",
+          "relevant_provision_amendments": [
+            {
+              "provisions": [
+                "第12條之1"
+              ],
+              "promulgated_at": "2026-06-29",
+              "effective_at": "2026-07-01",
+              "basis": "全國法規資料庫官方搜尋結果標示2026-06-29修正；職安署2026-06-24公告說明部分修正條文自2026-07-01施行，2026-09-21函頒風險評估指引公告再確認第12條之1的工作前危害評估義務。法規全文擷取工具本次無法載入，施行日及義務以職安署兩份可直接閱讀公告交叉核對。"
+            }
+          ],
+          "latest_law_version_context": "截至2026-12-05，現行第12條之1自2026-07-01施行；雇主應在勞工工作前評估工作場所與作業危害，並依規模、性質及評估結果訂定職安管理計畫。",
+          "sources": [
+            "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060027",
+            "https://www.osha.gov.tw/48110/48713/48735/207062/post",
+            "https://www.osha.gov.tw/48110/48417/48423/212509/post"
+          ]
+        }
+      ]
     }
   ],
-  "taiwan_context": "臺灣職場涵蓋工廠、營造、清潔維修、物流、餐飲、農事與服務工作；本次將現行職安法、2026-07-01生效的霸凌申訴規則與可操作的地方求助方式放在讀者能找到的總指引。",
-  "frequency_assessment": "職安署前三季重大職災有墜落死亡行政案件數，但沒有工作暴露人時分母；局限空間圖表只到2024年。這些資料支持風險管理優先次序，不能估算個人發生率。",
-  "localization_changes": "以職安署現行局限空間頁取代舊列印入口；統計更新至2026年前三季，並新增2026-06-23發布、2026-07-01施行的最高負責人霸凌申訴辦法。清楚區分一般雇主申訴與法定最高負責人案件之地方主管機關書面申訴、證據資料及期限。",
-  "review_method": "重新閱讀原作固定ID主題、現行正文、前次審閱、來源登錄及來源可讀段落；逐項核對台灣情境、可執行步驟、急迫分流、法規適用範圍、公告與施行日期、統計對象及分母。AI輔助來源核對不等於專業審查。",
+  "taiwan_context": "臺灣工作現場涵蓋營造、製造、餐飲、物流、清潔維修、農事、照護及服務；依2026-07-01施行之工作前危害評估規定，先辨識與消除危害，再按職安署風險控制層級配置措施，依現場工作和適用規範決定防護。",
+  "frequency_assessment": "既有職災行政統計缺乏全體工作者或工時暴露分母，局限空間統計資料範圍亦有限；不能據此估算個人事故發生率。本次新增法規與控制層級核對，沒有新增或推估統計。",
+  "localization_changes": "補明《職業安全衛生管理辦法》第12條之1於2026-07-01施行，雇主須在勞工工作前評估工作場所及作業危害；依職安署2026-09-18修正的風險評估指引，按消除、較低危害取代、工程控制與工作安排、管理控制、個人防護具的順序說明防護層級。安全帽、口罩等個人防護具不取代前置控制。",
+  "review_method": "2026-12-05重讀職業安全與健康指引、前次review及相應讀者出口，聚焦核對風險控制層級和現行工作前風險評估義務。直接閱讀全國法規資料庫《職業安全衛生管理辦法》第12條之1現行條文與沿革頁、職安署2026-06-24施行說明，以及2026-09-18修正之《風險評估指引》PDF第1及第8頁。其他原有法律、統計及各作業主張沿用2026-11-22既有逐篇證據，未宣稱本次重新取得所有專業審閱。",
   "limits": [
     "職安署重大職災統計沒有全體工作者或工時分母，且少數待判定案件未列；局限空間重大職災資料只公布至2024年，沒有2025或2026同口徑資料，不能換算個人風險。",
     "只有符合法定最高負責人範圍的職場霸凌案件，才可依職安法第22條之3逕向地方主管機關申訴；一般案件向雇主申訴。申訴程序與期限可能依個案身分、事件日期和法規更新而異，應向所在地勞動主管機關確認。",
-    "本文是跨行業入門指引，不代替特定作業的現場危害評估、合格訓練、職業醫學或法律意見。"
+    "本文是跨行業入門指引，不代替特定作業的現場危害評估、合格訓練、職業醫學或法律意見。",
+    "職安署《風險評估指引》屬管理制度參考指引；現場措施仍須依具體作業危害和適用法規決定。",
+    "全國法規資料庫全文頁本輪擷取工具無法載入；修正日期由官方搜尋結果核對，施行日期與第12條之1內容另以職安署2026-06-24及2026-09-21公告全文交叉確認。"
   ],
   "unresolved_questions": [
     "職安署統計沒有工作者／工時分母，局限空間圖表亦未提供2025、2026同口徑資料。",
@@ -204,9 +271,9 @@
     "status": "pending",
     "reason": "本輪為AI輔助的來源與正文再核對，尚未取得具名且具資格的獨立專業審閱。"
   },
-  "prior_reviewed_at": "2026-10-20",
-  "prior_review_due_at": "2026-12-31",
-  "source_bundle_path": "localization/tw-edition/sources/ch01-gas-fall-osh-recheck-20261122.json",
+  "prior_reviewed_at": "2026-11-22",
+  "prior_review_due_at": "2027-02-22",
+  "source_bundle_path": "localization/tw-edition/sources/high-risk-reader-clarity-recheck-20261205.json",
   "target_kind": "markdown",
-  "source_bundle_sha256": "fa80fae705f4e336d1788bcf286de9449af8676b85b7e7b8df1066c05d144333"
+  "source_bundle_sha256": "2812149fc7db6b31353e90e3e4e5e2e59d0012a3c5ec882a9867af592117a09f"
 }

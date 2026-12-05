@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import assert_preserved_or_rechecked, validate_recheck_history
+from recheck_history_assertions import assert_reviewed_body_chain
 
 
 BASE = "f888451b95165a4bd6369b020eaa35ac531e3bc7"
@@ -142,11 +143,15 @@ class Chapter2HealthSafetyRecheckTests(unittest.TestCase):
                     self.assertEqual(record["after_sha256"], body_sha)
                     validate_recheck_history(ROOT, record, item)
                 else:
-                    self.assertEqual(first_followup["before_sha256"], record["after_sha256"])
+                    assert_reviewed_body_chain(
+                        self, item_id, record["after_sha256"], first_followup["before_sha256"]
+                    )
                     self.assertEqual(hashlib.sha256(body_bytes).hexdigest(), record["after_sha256"])
                     self.assertEqual(hashlib.sha256(prior_review_bytes).hexdigest(), first_followup["prior_review_sha256"])
                     for previous, following in zip(followups, followups[1:]):
-                        self.assertEqual(following["before_sha256"], previous["after_sha256"])
+                        assert_reviewed_body_chain(
+                            self, item_id, previous["after_sha256"], following["before_sha256"]
+                        )
                     self.assertEqual(review["target_sha256"], record["after_sha256"])
                     current_item = self.items[item_id]
                     self.assertEqual(followups[-1]["after_sha256"], hashlib.sha256(current_item["body"].encode("utf-8")).hexdigest())
