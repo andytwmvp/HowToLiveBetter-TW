@@ -60742,6 +60742,357 @@
       "source_bundle_path": "localization/tw-edition/sources/high-risk-reader-clarity-recheck-20261205.json",
       "source_bundle_sha256": "2812149fc7db6b31353e90e3e4e5e2e59d0012a3c5ec882a9867af592117a09f",
       "source_reviewed_sha256": "242bdc47f5979eae49f2c46d869f7748f7f8a4c6108f91a43492862461decf28"
+    },
+    {
+      "id": "TW-20-008",
+      "title": "未滿3個月寶寶疑似發燒，儘速就醫評估",
+      "before_sha256": "9d3580f14e0c4da3e32465c93331d0b639bf8f2b773407ac56fae03eb4cfa136",
+      "after_sha256": "558d46c64059605f2d01889797a90eacefa627249d986947ede0768517332016",
+      "prior_revision": "10d80f20ae7e35293c62c2e37ef39643a0ce9387",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "5265ef619745acd6be0cf9e65957a07f11088f1eb9f472f328cb537cb2b1bbe1",
+      "prior_reviewed_at": "2026-11-21",
+      "prior_review_due_at": "2027-02-21",
+      "prior_source_reviewed_sha256": "9d3580f14e0c4da3e32465c93331d0b639bf8f2b773407ac56fae03eb4cfa136",
+      "reviewed_at": "2026-12-06",
+      "review_due_at": "2027-03-06",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "適用於台灣家庭照顧未滿3個月嬰兒時疑似發燒或出現異常狀況；依國健署現行量測說明及台灣院所、119求援流程處理。",
+      "frequency_assessment": "沒有找到能以台灣未滿3個月嬰兒人口、統一病例定義及暴露分母計算發燒感染個人機率的全國資料；急診人次、通報數或單院病例不能換算個人風險。",
+      "changes": "改用國健署2025年發燒衛教，移除舊頁內不一致的腋溫門檻與中心體溫門檻並列方式；明確說明中心體溫定義、未滿3個月耳溫限制、未滿1個月或體重很低新生兒的量測限制、儘速就醫分流及危急時119求援，並明示不應等候院所回覆才出發。保留資料不足界線，不用病例數推算個人機率。",
+      "source_ids": [
+        "tw20_hpa_fever_2025",
+        "nfa_ambulance_guide_2018"
+      ],
+      "previous_source_ids": [
+        "tw20_hpa_infant_health",
+        "tw34_pids_fever_2019"
+      ],
+      "new_source_ids": [
+        "tw20_hpa_fever_2025"
+      ],
+      "retired_sources": [
+        {
+          "id": "tw20_hpa_infant_health",
+          "replacement_ids": [
+            "tw20_hpa_fever_2025",
+            "nfa_ambulance_guide_2018"
+          ],
+          "reason": "本次改以較新或更直接支持台灣讀者主張的來源取代；原來源物件、URL及歷史版本保留於全域來源登錄。",
+          "prior_source_sha256": "2198e13971ddc58d943e09fbbc68db221c9f4772acfa8bcf966a94b790afb7e3"
+        },
+        {
+          "id": "tw34_pids_fever_2019",
+          "replacement_ids": [
+            "tw20_hpa_fever_2025",
+            "nfa_ambulance_guide_2018"
+          ],
+          "reason": "本次改以較新或更直接支持台灣讀者主張的來源取代；原來源物件、URL及歷史版本保留於全域來源登錄。",
+          "prior_source_sha256": "58b079c469464246e27fc83047c3e81a5cc5b4a6cace27ea4737c5549f921132"
+        }
+      ],
+      "source_records_reused": [
+        "nfa_ambulance_guide_2018"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw20_hpa_fever_2025",
+          "url": "https://mammy.hpa.gov.tw/Articles/1016/3642",
+          "claim": "中心體溫達38°C為發燒；未滿3個月嬰兒耳溫與中心體溫相關較差，且出現發燒症狀應儘速就醫；未滿1個月或體重很低新生兒不適合量耳溫或肛溫。",
+          "supporting_passage": "2025-09-01頁面列中心體溫≧38°C、未滿3個月嬰兒耳溫與中心體溫相關性較差、未滿1個月或體重很低新生兒量測注意事項，並將3個月以下嬰兒出現發燒症狀列為應儘速就醫的危險病徵。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06直接閱讀國民健康署頁面，核對發布日期、發燒定義、不同月齡量測限制與就醫警訊。"
+        },
+        {
+          "source_id": "nfa_ambulance_guide_2018",
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=3355&code=list&flag=detail&ids=605",
+          "claim": "呼吸困難、呼吸暫停、抽搐、發紺或意識反應嚴重異常時屬急迫求援情境，應撥台灣119；可配合119派遣員指示。",
+          "supporting_passage": "消防署《消防救護車使用指南》官方頁列有「需要立刻叫救護車的症狀－小兒」圖文、119報案方法及送醫交通資訊；官方頁標示指南為107年1月發行。此來源支持緊急求援與交通分流，不作為發燒發生率資料。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06核對消防署官方指南頁面標示的兒科急救車症狀、119報案及送醫交通章節；未將此指南用於估算發燒頻率。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "kind": "frequency_not_estimated",
+          "topic": "台灣未滿3個月嬰兒發燒感染的全國個人發生機率",
+          "value": null,
+          "unit": null,
+          "period": "截至2026-12-06查核",
+          "scope": "台灣全國",
+          "population": "未滿3個月嬰兒及發燒感染事件",
+          "numerator": null,
+          "denominator": null,
+          "denominator_definition": "未找到事件定義一致且可對應全國未滿3個月嬰兒暴露人口的資料；不以急診人次或單院病例推估。",
+          "event_definition": "未找到同時提供全國未滿3個月嬰兒發燒感染事件數、母群分母與一致事件定義的統計。",
+          "data_type": "資料不足；不以行政服務量或單院病例替代發生率。",
+          "source_ids": [
+            "tw20_hpa_fever_2025"
+          ],
+          "accessed_at": "2026-12-06",
+          "limitations": "無可信的全國分子與分母，不能估算個人機率；不應因此延誤依年齡和症狀就醫。"
+        }
+      ],
+      "limits": [
+        "國健署列未滿3個月嬰兒發燒症狀為儘速就醫警訊；量測部位會影響判讀，體溫數值不是診斷工具。沒有一致定義和全國分母可估算個人感染機率。",
+        "本次為AI輔助逐主張來源與台灣情境再核對，未取得具名獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "兒科急診",
+          "新生兒醫學",
+          "兒童感染症"
+        ],
+        "reason": "未滿3個月嬰兒發燒分流、體溫量測方式及急迫症狀仍需具名兒科專業人士獨立審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-20-008 -->\n\n# 未滿3個月嬰兒發燒，儘速到醫院接受評估\n\n## 適用情境與第一步\n\n未滿3個月的寶寶發燒，應儘速由醫療人員評估；即使看起來還有精神，也不要先在家觀察幾天或只等待退燒。國民健康署指出，未滿3個月嬰兒耳溫可能不準；依其衛教，腋溫高於37.2°C屬發燒警訊，中心體溫超過38°C也屬發燒。測量時記下數值、時間和測量部位，告訴醫療人員，不要為了反覆量溫而延後就醫。\n\n請直接聯絡出生院所、兒科醫療院所或醫院急診，依院所指示儘速前往。若寶寶呼吸困難、嘴唇發紫、抽搐、叫不醒、反應明顯變差或臉色灰白，立即撥119。不要為了先退燒、洗澡或尋找診所而延誤評估；未經醫師指示，不自行給嬰兒退燒藥或使用成人藥品。\n\n## 就醫時準備\n\n帶上兒童健康手冊、體溫紀錄及正在使用的藥品。告訴醫師寶寶出生日期、出生週數、發燒開始時間、測量方式、吃奶與尿布情形，以及有無嘔吐、呼吸異常或接觸感染者。未滿3個月嬰兒可能需要醫院進一步檢查；是否抽血、驗尿、住院或治療由醫療團隊依狀況決定。\n\n急診候診時間、檢查和費用會依病情、醫院與健保身分而異。先讓寶寶接受適當評估，不要因為擔心候診或費用而在家等待。\n\n## 發生頻率與限制\n\n本篇依嬰兒年齡與發燒警訊提供就醫分流，並非診斷工具。沒有找到能以台灣未滿3個月嬰兒總數及一致病例定義計算的全國發燒感染機率；急診就醫人次或單院感染病例都不能換算成個別寶寶的機率。資料不足不應成為延誤就醫的理由。\n\n## 參考資料\n\n- [國民健康署：常見的嬰兒健康問題及處理方法](https://mammy.hpa.gov.tw/Home/NewsKBContent?id=2491&type=01)\n- [台灣兒童感染症醫學會、國家衛生研究院兒童醫學及健康研究中心：兒童發燒衛教](https://www.pids.org.tw/image/files/health/%E5%85%92%E7%AB%A5%E7%99%BC%E7%87%92%E8%A1%9B%E6%95%99-%E7%AC%AC%E4%B8%80%E7%89%8820190216.pdf)\n",
+      "review_path": "localization/reviews/TW-20-008.json",
+      "review_sha256": "a6500a5d3650b3303202755f44e61155cf9f287bdac7c38596e94fc06d312c3f",
+      "source_bundle_path": "localization/tw-edition/sources/ch20-infant-safety-recheck-20261206.json",
+      "source_bundle_sha256": "08aa3ac1e86d15969bba71804f9c302c2d5c70a8f05b32a3bd0deacdec32016b",
+      "source_reviewed_sha256": "1ef89d13bafe87e69ef3207a0501ad592414d4aa533e9b29392c846d986e713a",
+      "body": "<!-- TW-ID: TW-20-008 -->\n\n# 未滿3個月寶寶疑似發燒，儘速就醫評估\n\n## 先做什麼\n\n未滿3個月的寶寶若出現發燒症狀，應儘速接受醫療評估；即使還有精神，或退燒後看起來好轉，也不要自行在家觀察幾天。國民健康署2025年9月1日的衛教以中心體溫達38°C界定發燒，並將未滿3個月嬰兒出現發燒症狀列為應儘速就醫的警訊。這個年齡的耳溫與中心體溫相關性較差；未滿1個月或體重很低的新生兒，也不適合量耳溫或肛溫。不要用耳溫未達38°C排除發燒，也不要自行把腋溫換算成中心體溫。\n\n記下測量部位、數值、時間，以及吃奶、尿布和精神狀況；如果尚未量到體溫或不確定量法，不要為了重複測量而延誤求助。儘速安排就醫；若不確定前往哪家院所，可聯絡出生院所、兒科醫療院所或醫院急診詢問，但不要等候回覆才出發。寶寶若呼吸困難、呼吸暫停、嘴唇發紫、抽搐、叫不醒或反應明顯變差，立即撥119。不要先等退燒、泡澡或自行給藥再觀察；退燒藥依醫療人員指示使用。\n\n## 就醫時準備\n\n帶上兒童健康手冊、體溫紀錄及正在使用的藥品。告訴醫療人員寶寶的出生日期與週數、症狀開始時間、體溫測量方式、吃奶和尿布情形，以及是否嘔吐、呼吸異常或曾接觸感染者。是否需要抽血、驗尿、住院或治療，由醫療團隊依寶寶狀況評估。\n\n候診、檢查與費用會因病情、院所和健保身分而異；若需要交通協助或病情突然惡化，依現場狀況聯絡119。不要因為擔心候診或費用而在家等待。\n\n## 發生頻率與資料限制\n\n目前沒有找到能以台灣未滿3個月嬰兒人口、統一病例定義及暴露分母計算發燒感染個人機率的全國資料。急診就醫人次、通報數或單一醫院病例都不能換算成個別寶寶的風險；資料不足不應成為延誤就醫的理由。\n\n## 參考資料\n\n- [國民健康署：發燒的正確處置（2025年9月1日發布）](https://mammy.hpa.gov.tw/Articles/1016/3642)：發燒定義、未滿3個月嬰兒的量測限制與就醫警訊。\n- [內政部消防署：消防救護車使用指南（2018年1月發行）](https://www.nfa.gov.tw/cht/index.php?article_id=3355&code=list&flag=detail&ids=605)：119求援、嚴重兒科症狀及就醫交通資訊；實際求援依當下症狀和派遣人員指示。\n"
+    },
+    {
+      "id": "TW-20-009",
+      "title": "寶寶哭鬧時先換手求援；不可猛烈搖晃、拋接或撞擊",
+      "before_sha256": "ba52da207672e25acdfcf4816f6a96fa1c24dcc26ae57ea77548d483ec61d9a4",
+      "after_sha256": "314030c17b489fddae6e870faf1565a1d32f54ae30cabce5b44496a7ffc5fcd7",
+      "prior_revision": "10d80f20ae7e35293c62c2e37ef39643a0ce9387",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "6bc7385b5d7524c68936e6b9ee9a0bd12b19a30b021206345f3bd2aed9c64e7c",
+      "prior_reviewed_at": "2026-11-21",
+      "prior_review_due_at": "2027-02-21",
+      "prior_source_reviewed_sha256": "ba52da207672e25acdfcf4816f6a96fa1c24dcc26ae57ea77548d483ec61d9a4",
+      "reviewed_at": "2026-12-06",
+      "review_due_at": "2027-03-06",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "適用於台灣家庭、親友及托育者照顧嬰兒時；用國健署與衛福部的台灣照顧方式及求助入口，安全睡眠空間依台灣仰睡指引，短暫離開的概念另明示參考美國兒科學會家長衛教。",
+      "frequency_assessment": "台灣有2006至2015年全國健保人口研究，估計未滿1歲兒童受虐性頭部外傷在窄、廣定義下每10萬人年18.7及20.0例；這是歷史行政資料率，病例數受編碼及病例定義影響，不能換算個別嬰兒或照顧者機率。",
+      "changes": "更新台灣受虐性腦傷預防與求助步驟，區分日常照顧與猛烈外力；依美國兒科學會家長衛教補明短暫離開約10至15分鐘、仍未平復時回來查看並在冷靜前不抱起；補上消防署小兒救護車指引支持119分流。同步國健署孕產兒專線與113／110服務範圍；歷史發生率明確限於2006至2015年行政資料及病例定義，不推估個人機率。",
+      "source_ids": [
+        "tw20_mohw_no_shake_2023",
+        "tw20_mohw_crying_5q2y_2024",
+        "tw20_hpa_aht_2021",
+        "tw20_hpa_safe_sleep_5ng",
+        "tw20_aap_safe_break_2025",
+        "tw20_taiwan_aht_incidence_2021",
+        "tw20_hpa_parentline_2026",
+        "tw20_mohw_113_hotline_2026",
+        "nfa_ambulance_guide_2018"
+      ],
+      "previous_source_ids": [
+        "tw20_hpa_infant_health",
+        "tw20_hpa_no_shake",
+        "tw20_mohw_3hearts",
+        "tw20_hpa_calm_baby"
+      ],
+      "new_source_ids": [
+        "tw20_mohw_no_shake_2023",
+        "tw20_mohw_crying_5q2y_2024",
+        "tw20_hpa_aht_2021",
+        "tw20_aap_safe_break_2025",
+        "tw20_taiwan_aht_incidence_2021",
+        "tw20_hpa_parentline_2026",
+        "tw20_mohw_113_hotline_2026"
+      ],
+      "retired_sources": [
+        {
+          "id": "tw20_hpa_infant_health",
+          "replacement_ids": [
+            "tw20_mohw_no_shake_2023",
+            "tw20_mohw_crying_5q2y_2024",
+            "tw20_hpa_aht_2021",
+            "tw20_hpa_safe_sleep_5ng",
+            "tw20_aap_safe_break_2025",
+            "tw20_taiwan_aht_incidence_2021",
+            "tw20_hpa_parentline_2026",
+            "tw20_mohw_113_hotline_2026",
+            "nfa_ambulance_guide_2018"
+          ],
+          "reason": "本次改以較新或更直接支持台灣讀者主張的來源取代；原來源物件、URL及歷史版本保留於全域來源登錄。",
+          "prior_source_sha256": "2198e13971ddc58d943e09fbbc68db221c9f4772acfa8bcf966a94b790afb7e3"
+        },
+        {
+          "id": "tw20_hpa_no_shake",
+          "replacement_ids": [
+            "tw20_mohw_no_shake_2023",
+            "tw20_mohw_crying_5q2y_2024",
+            "tw20_hpa_aht_2021",
+            "tw20_hpa_safe_sleep_5ng",
+            "tw20_aap_safe_break_2025",
+            "tw20_taiwan_aht_incidence_2021",
+            "tw20_hpa_parentline_2026",
+            "tw20_mohw_113_hotline_2026",
+            "nfa_ambulance_guide_2018"
+          ],
+          "reason": "本次改以較新或更直接支持台灣讀者主張的來源取代；原來源物件、URL及歷史版本保留於全域來源登錄。",
+          "prior_source_sha256": "59a611a33642e5b909b6191b7673dd7137f334413142a5e1e8407abf64403d7e"
+        },
+        {
+          "id": "tw20_mohw_3hearts",
+          "replacement_ids": [
+            "tw20_mohw_no_shake_2023",
+            "tw20_mohw_crying_5q2y_2024",
+            "tw20_hpa_aht_2021",
+            "tw20_hpa_safe_sleep_5ng",
+            "tw20_aap_safe_break_2025",
+            "tw20_taiwan_aht_incidence_2021",
+            "tw20_hpa_parentline_2026",
+            "tw20_mohw_113_hotline_2026",
+            "nfa_ambulance_guide_2018"
+          ],
+          "reason": "本次改以較新或更直接支持台灣讀者主張的來源取代；原來源物件、URL及歷史版本保留於全域來源登錄。",
+          "prior_source_sha256": "bc47ab428596827b56fc7f0dccdb72d510ae4fdfd5aab72e0e592d36496c3ec3"
+        },
+        {
+          "id": "tw20_hpa_calm_baby",
+          "replacement_ids": [
+            "tw20_mohw_no_shake_2023",
+            "tw20_mohw_crying_5q2y_2024",
+            "tw20_hpa_aht_2021",
+            "tw20_hpa_safe_sleep_5ng",
+            "tw20_aap_safe_break_2025",
+            "tw20_taiwan_aht_incidence_2021",
+            "tw20_hpa_parentline_2026",
+            "tw20_mohw_113_hotline_2026",
+            "nfa_ambulance_guide_2018"
+          ],
+          "reason": "本次改以較新或更直接支持台灣讀者主張的來源取代；原來源物件、URL及歷史版本保留於全域來源登錄。",
+          "prior_source_sha256": "985b471e40badf12b322744f5b0838f4882e4c431f06f81f16204558b1bcb448"
+        }
+      ],
+      "source_records_reused": [
+        "tw20_hpa_safe_sleep_5ng",
+        "nfa_ambulance_guide_2018"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw20_mohw_no_shake_2023",
+          "url": "https://www.mohw.gov.tw/cp-2704-74773-1.html",
+          "claim": "國健署區分正常照顧或親子遊戲晃動與可能造成傷害的猛烈搖晃，並提醒避免劇烈晃動、拋接、撞擊及照顧者換手。",
+          "supporting_passage": "衛福部頁面2023-08-02更新；「3不2要」包括不亂晃、不拋接、不撞擊及要支撐、要耐心，並指出正常照顧或與寶寶玩耍而有一般晃動不會造成腦部受傷。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06直接閱讀衛福部全文，核對官方病名、一般照顧與危險外力區分及照顧者支持。"
+        },
+        {
+          "source_id": "tw20_mohw_crying_5q2y_2024",
+          "url": "https://www.mohw.gov.tw/cp-2704-80314-1.html",
+          "claim": "先確認嬰兒哭鬧需求，抱起時支撐頭頸；照顧者感到不耐煩時可請另一照顧者換手，避免劇烈搖晃或拋擲。",
+          "supporting_passage": "衛福部頁面建議檢視飢餓、尿布、想睡、脹氣或需要陪伴等哭鬧原因；抱起時用雙手支撐頭頸，無法承受時與其他照顧者換手；頁面標示建檔113-10-23、更新113-10-28。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06直接閱讀衛福部全文與更新欄位，逐項核對安撫、換手、頭頸支撐和禁止危險動作。"
+        },
+        {
+          "source_id": "tw20_hpa_aht_2021",
+          "url": "https://mammy.hpa.gov.tw/Articles/1020/1857",
+          "claim": "猛烈搖晃或嬰兒頭部撞擊可造成受虐性腦傷；可能出現嗜睡、嘔吐、抽搐、意識不清或呼吸困難等症狀，發生後應儘速送醫。",
+          "supporting_passage": "國健署頁面2021-10-22發布，說明劇烈快速來回搖晃或頭部直接撞擊堅硬平面、列出可能症狀，並提醒發生後儘速送醫且如實告知醫師。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06直接閱讀國健署頁面，核對發布日期、機轉、症狀及送醫建議。"
+        },
+        {
+          "source_id": "tw20_hpa_safe_sleep_5ng",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19020",
+          "claim": "寶寶暫時放置時應使用適合嬰兒睡眠的平坦、堅實、淨空空間並仰睡，不以沙發、成人床或高處替代。",
+          "supporting_passage": "國健署2025-04-17更新的仰睡指引支持未滿1歲嬰兒每次睡眠仰睡，睡眠環境維持平坦堅實並移除枕頭、棉被及鬆軟物品。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06直接核對國健署2025年仰睡安全指引；本篇只使用其安全睡眠原則，不將其睡眠統計換算個人風險。"
+        },
+        {
+          "source_id": "tw20_aap_safe_break_2025",
+          "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Abusive-Head-Trauma-Shaken-Baby-Syndrome.aspx",
+          "claim": "照顧者感到可能失控時，可先將嬰兒置於安全嬰兒床等空間、短暫離開冷靜、回來查看並向可信任者求助。",
+          "supporting_passage": "美國兒科學會家長衛教於2025-02-20更新，建議照顧者快失控時先把寶寶放在沒有棉被或填充玩具的安全睡眠空間、短暫離開冷靜、冷靜後回去查看並聯絡親友或醫師；本篇不採用美國電話或服務流程。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06直接閱讀美國兒科學會家長衛教，僅借用通用的照顧者短暫冷靜概念；睡眠空間和求助入口依台灣官方來源調整。"
+        },
+        {
+          "source_id": "tw20_taiwan_aht_incidence_2021",
+          "url": "https://doi.org/10.1136/injuryprev-2020-043805",
+          "claim": "台灣2006至2015年全國健保資料研究，辨識未滿1歲兒童受虐性頭部外傷窄定義356例、廣定義381例；估計發生率分別每10萬兒童人年18.7、20.0例。",
+          "supporting_passage": "原始研究摘要與年齡分層表列出未滿1歲兒童窄、廣病例定義及每100,000 person-years發生率18.7與20.0；研究以全國健保研究資料和ICD-9-CM病例定義回溯2006至2015年。摘要未列未滿1歲分層的精確累積人年分母。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06核對原始研究摘要、年齡分層表及全文可取得版本；記錄其全國資料來源、病例定義、統計期間與原文未列的分層人年分母，不自行反推。"
+        },
+        {
+          "source_id": "tw20_hpa_parentline_2026",
+          "url": "https://mammy.hpa.gov.tw/AboutUs",
+          "claim": "國健署孕產兒關懷專線0800-870-870提供孕產及育兒諮詢、支持與資源轉介，服務時間為週一至週五上午9時至下午5時，國定假日除外。",
+          "supporting_passage": "國健署孕產兒關懷網站「關於我們」頁列孕產兒關懷專線0800-870-870，服務包括孕產育兒諮詢、傾聽、支持及資源轉介；服務時間週一至週五上午9時至下午5時，國定假日除外。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06直接閱讀國健署孕產兒關懷網站官方頁面，核對專線名稱、號碼、服務內容、時段及國定假日限制。"
+        },
+        {
+          "source_id": "tw20_mohw_113_hotline_2026",
+          "url": "https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html",
+          "claim": "113全年24小時受理兒少保護諮詢、通報或求助；立即人身安全危險時依官方指引聯絡警察。",
+          "supporting_passage": "衛福部保護服務司頁面列113服務對象為全國民眾、服務時間24小時全年無休，並含兒童少年保護事件通報或求助諮詢；頁面更新時間為115-10-28。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06直接閱讀衛福部保護服務司頁面及更新欄位，核對服務範圍、時段與緊急危險分流。"
+        },
+        {
+          "source_id": "nfa_ambulance_guide_2018",
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=3355&code=list&flag=detail&ids=605",
+          "claim": "消防署指南的小兒求援項目列出頭部強力撞擊、呼吸困難、意識喪失或抽搐等應立即叫救護車的情況；台灣緊急醫療求援使用119。",
+          "supporting_passage": "消防署《消防救護車使用指南》官方頁提供「需要立刻叫救護車的症狀－小兒」頁面，並列有兒童頭部受到強力撞擊、呼吸困難、意識喪失或痙攣等情況；指南另有救護報案方法。入口標示指南於民國107年1月發行。",
+          "accessed_at": "2026-12-06",
+          "retrieval_method": "2026-12-06核對消防署官方指南入口及小兒求援項目；僅用於支持緊急救護分流，不把其舊附錄的地方服務資訊當成現行保證。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "kind": "historical_national_claims_incidence",
+          "indicator": "台灣未滿1歲兒童受虐性頭部外傷年發生率：窄、廣病例定義",
+          "period": "2006-01-01至2015-12-31",
+          "scope": "台灣全國人口研究，使用全國健保研究資料",
+          "population": "未滿1歲兒童；原研究整體研究對象為未滿5歲兒童並另按年齡分層",
+          "numerator": {
+            "窄定義病例": 356,
+            "廣定義病例": 381
+          },
+          "denominator": null,
+          "denominator_definition": "發生率以每100,000兒童人年呈現；原研究可核對摘要未列未滿1歲分層精確累積人年數，因此不自行反推。",
+          "value": {
+            "窄定義": 18.7,
+            "廣定義": 20.0
+          },
+          "unit": "病例／每100,000名未滿1歲兒童人年",
+          "event_definition": "依研究採用之ICD-9-CM窄、廣病例定義識別兒童受虐性頭部外傷；涵蓋受虐性頭部外傷，不限於搖晃單一機轉。",
+          "data_type": "全國健保研究資料回溯分析與行政申報病例識別，不是抽樣調查；病例可能受診斷、編碼與定義影響。",
+          "source_ids": [
+            "tw20_taiwan_aht_incidence_2021"
+          ],
+          "accessed_at": "2026-12-06",
+          "limitations": "研究期間截至2015年，不能代表2026年現況；病例定義不同產生不同數值；原文摘要未列未滿1歲分層精確人年分母；不能換算個人或單次照顧情境機率。"
+        }
+      ],
+      "limits": [
+        "台灣全國資料研究回溯2006至2015年兒童受虐性頭部外傷，未滿1歲發生率依窄、廣定義為每10萬人年18.7及20.0例；這是歷史健保申報估計，不是搖晃單一機轉或2026年個人風險。",
+        "本次為AI輔助逐主張來源與台灣情境再核對，未取得具名獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "兒科",
+          "兒童保護",
+          "親職支持",
+          "流行病學"
+        ],
+        "reason": "受虐性腦傷急迫症狀、外力事件後就醫分流、照顧者短暫離開冷靜措辭及歷史病例率解讀仍需具名專業人士獨立審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-20-009 -->\n\n# 寶寶哭鬧時先求援，絕不劇烈搖晃或拋接\n\n## 寶寶哭鬧時怎麼做\n\n先確認寶寶是否餓了、尿布濕了、太熱或太冷、身體不舒服；抱著安撫、輕聲說話或請另一位照顧者接手。嬰兒哭鬧可能很難立即停止，照顧者輪流休息、向親友求援，比勉強自己撐下去安全。\n\n絕不可劇烈搖晃、拋接、旋轉或用力甩動寶寶。若感到快要失控，先把寶寶仰躺放在[平坦堅實、沒有枕頭棉被玩具的安全睡眠空間](TW-20-001.md)，再打電話請可信任的人來接手；不要把寶寶留在沙發、成人床或高處。短暫放在安全的嬰兒床哭泣，也比抱著寶寶在憤怒或極度疲倦時搖晃安全。\n\n## 如果曾經劇烈搖晃或撞擊\n\n劇烈搖晃可能造成受虐性頭部外傷，外表不一定看得出傷勢。若曾發生劇烈搖晃、拋接或撞擊，不要等到有明顯瘀青才處理，儘速帶寶寶到醫院急診評估。若寶寶嗜睡叫不醒、反覆嘔吐、抽搐、呼吸異常、意識改變或反應變差，立即撥119，並告知醫護實際發生的動作與時間。\n\n若哭鬧伴隨發燒、呼吸急促、吃奶明顯變少、嘔吐或精神活動力變差，也要聯絡醫療人員；未滿3個月嬰兒發燒時，依[發燒就醫指引](TW-20-008.md)儘速接受醫院評估。\n\n## 支持與限制\n\n嬰兒照護可以由家人、伴侶或其他可信任成人輪流分擔。照顧者若持續睡眠不足、情緒無法控制或擔心會傷害自己或寶寶，先讓另一位成人接手並聯絡醫師或社區支持資源。台灣沒有找到可用一致病例定義及嬰兒暴露分母估算受虐性頭部外傷個人風險的全國資料；不引用美國病例數當作台灣發生率。\n\n## 參考資料\n\n- [國民健康署：常見的嬰兒健康問題及處理方法](https://mammy.hpa.gov.tw/Home/NewsKBContent?id=2491&type=01)\n- [國民健康署：不要劇烈搖晃、拋接或旋轉寶寶](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4576&pid=15712)\n- [衛生福利部：安撫哭鬧寶寶的「3心」妙招](https://www.mohw.gov.tw/cp-5269-69963-1.html)\n- [國民健康署：新生兒哭鬧如何安撫](https://mammy.hpa.gov.tw/Home/NewsKBContent?id=2295&type=01)\n",
+      "review_path": "localization/reviews/TW-20-009.json",
+      "review_sha256": "4222b8ac71db927c19e93d7fa47a6b380153fea5f05bdc45f2dddea785054540",
+      "source_bundle_path": "localization/tw-edition/sources/ch20-infant-safety-recheck-20261206.json",
+      "source_bundle_sha256": "08aa3ac1e86d15969bba71804f9c302c2d5c70a8f05b32a3bd0deacdec32016b",
+      "source_reviewed_sha256": "00cf7357467f898f9eb1586607b03dab5c597af52625f53c9ed40f56c01ae714",
+      "body": "<!-- TW-ID: TW-20-009 -->\n\n# 寶寶哭鬧時先換手求援；不可猛烈搖晃、拋接或撞擊\n\n## 哭鬧時先確認需求\n\n哭是寶寶表達需求的方式。先看看是否餓了、尿布濕了、太熱或太冷，或有發燒、嘔吐、呼吸異常等不舒服；抱著安撫、輕聲說話，並用雙手支撐頭頸。寶寶不一定會馬上停止哭泣，可以請另一位照顧者接手，避免疲倦或煩躁時硬撐。\n\n日常抱哄、輕柔搖睡或一般親子遊戲，不等於會造成受虐性腦傷的猛烈、反覆搖晃或撞擊；不必因這項安全提醒而害怕正常抱抱。真正要避免的是用力、快速反覆搖晃、拋接或讓寶寶頭部撞到硬物。\n\n## 覺得快失控時\n\n先停止抱、搖或拋接。能交接時，請可信任的成人立刻接手；如果當下只有你一人，先讓寶寶仰躺在[平坦、堅實且淨空的嬰兒睡眠空間](TW-20-001.md)，再短暫離開旁邊冷靜約10至15分鐘；如果仍未平復，先回來查看，等情緒穩定後再抱起。不要把寶寶放在沙發、成人床、尿布台或其他可能跌落的地方，也不要把短暫離開當成一般哭鬧時的照顧方式。這項短暫休息建議參考美國兒科學會家長衛教；睡眠空間依國民健康署的台灣指引。\n\n若常因哭鬧而快失控、缺乏睡眠或沒有可換手的人，可向家人、親友或醫療院所求助，也可在週一至週五上午9時至下午5時（國定假日除外）撥國健署孕產兒關懷專線0800-870-870。若擔心自己可能傷害寶寶，先讓寶寶處在安全處並找可信任成人陪同；需要兒少保護協助可撥24小時113專線。若人身安全有立即危險，撥110；寶寶有立即醫療危險時，撥119。\n\n## 曾猛烈搖晃、拋接或撞擊時\n\n這類外力可能造成「受虐性腦傷」，初期外表不一定看得出傷勢。即使寶寶暫時看起來正常，若曾猛烈搖晃、拋接、摔擲或撞擊頭部，仍應儘速到醫院評估，並如實告訴醫療人員發生的動作和時間。嗜睡叫不醒、反覆嘔吐、抽搐、呼吸異常、意識改變或反應變差時，立即撥119。\n\n## 台灣資料與限制\n\n一項以台灣全國健保資料進行的研究，回溯2006至2015年兒童受虐性頭部外傷。未滿1歲族群依兩種ICD-9-CM病例定義辨識出窄定義356例、廣定義381例；估計發生率分別為每10萬未滿1歲兒童人年18.7例及20.0例。這是歷史行政申報資料，涵蓋受虐性頭部外傷，不是只有搖晃造成的傷害；病例數和估計值會受病例定義、診斷及申報影響。研究資料截至2015年，不能當成2026年的現況或個別嬰兒、照顧者的發生機率。原文摘要未提供該年齡層精確的人年分母，不能自行反推。\n\n## 參考資料\n\n- [衛生福利部國民健康署：不要劇烈搖晃、拋接或撞擊寶寶（2023年更新）](https://www.mohw.gov.tw/cp-2704-74773-1.html)：說明正常照顧或遊戲中的一般晃動不會造成腦傷，並建議照顧者換手。\n- [衛生福利部國民健康署：認識寶寶為什麼哭哭！「5問2要」遠離腦傷危害（2024年10月）](https://www.mohw.gov.tw/cp-2704-80314-1.html)：確認哭鬧可能原因、支撐頭頸及照顧者換手。\n- [國民健康署：受虐性腦傷（2021年10月22日發布）](https://mammy.hpa.gov.tw/Articles/1020/1857)：受傷機轉、可能症狀，以及發生猛烈外力後應儘速送醫。\n- [國民健康署：仰睡最安全，避免5大NG睡眠行為（2025年4月17日更新）](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19020)：嬰兒仰睡及平坦、堅實、淨空的睡眠環境。\n- [美國兒科學會家長衛教：保護嬰兒免於受虐性腦傷（2025年2月20日更新）](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Abusive-Head-Trauma-Shaken-Baby-Syndrome.aspx)：照顧者快失控時先讓寶寶待在安全嬰兒床、短暫離開冷靜並回來查看；本篇依台灣安全睡眠指引調整睡眠空間，不採用其美國服務資訊。\n- [Chang等人：台灣2006至2015年兒童受虐性頭部外傷全國人口研究](https://doi.org/10.1136/injuryprev-2020-043805)：病例定義、歷史病例數及未滿1歲族群發生率。\n- [國民健康署孕產兒關懷網站：關於我們（孕產兒關懷專線）](https://mammy.hpa.gov.tw/AboutUs)：專線0800-870-870的服務內容、時段及國定假日限制。\n- [衛生福利部保護服務司：113保護專線介紹（2026年10月28日更新）](https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html)：兒少保護求助及通報服務，全年24小時。\n- [內政部消防署：消防救護車使用指南（2018年1月發行）](https://www.nfa.gov.tw/cht/index.php?article_id=3355&code=list&flag=detail&ids=605)：小兒頭部強力撞擊、呼吸困難、意識喪失或抽搐等情況的救護車求援指引；實際求援依派遣人員指示。\n"
     }
   ],
   "reader_copy_cleanups": [
