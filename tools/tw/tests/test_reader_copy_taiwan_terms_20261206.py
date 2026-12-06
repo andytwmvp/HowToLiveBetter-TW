@@ -16,14 +16,26 @@ ITEM_ID = "TW-19-019"
 OLD_QUESTION = "我已瞭解「換工作或搬縣市先接續健保與提繳，不付跨省年資轉移費」的做法與適用限制。"
 NEW_QUESTION = "我已瞭解「換工作時分開核對勞保、就保、健保與勞退」的做法與適用限制。"
 NAVIGATION_EDITS = {
-    "locales/zh-TW/book/ch13/README.md": (
-        "成人或一歲以上孩子嚴重哽塞，立即119並依臺灣消防急救法處置",
-        "成人與一歲以上兒童嚴重哽塞，先打119並交替拍背、腹部推擠",
-    ),
-    "locales/zh-TW/book/ch19/README.md": (
-        "換工作或搬縣市先接續健保與提繳，不付跨省年資轉移費",
-        "換工作時分開核對勞保、就保、健保與勞退",
-    ),
+    "locales/zh-TW/book/ch13/README.md": [
+        (
+            "成人或一歲以上孩子嚴重哽塞，立即119並依臺灣消防急救法處置",
+            "成人與一歲以上兒童嚴重哽塞，先打119並交替拍背、腹部推擠",
+        ),
+        (
+            "熱衰竭清醒且能吞嚥才少量補水，重症優先降溫與119",
+            "高溫不適先移到陰涼處；意識改變立即降溫並撥119",
+        ),
+        (
+            "一歲以下嬰兒嚴重哽塞，五次拍背與五次胸部衝擊並撥119",
+            "未滿一歲嬰兒嚴重哽塞：五次拍背、五次胸部推擠，立刻打119",
+        ),
+    ],
+    "locales/zh-TW/book/ch19/README.md": [
+        (
+            "換工作或搬縣市先接續健保與提繳，不付跨省年資轉移費",
+            "換工作時分開核對勞保、就保、健保與勞退",
+        ),
+    ],
 }
 
 
@@ -104,15 +116,17 @@ class ReaderCopyTaiwanTerms20261206Tests(unittest.TestCase):
     def test_navigation_uses_taiwan_guidance_terms_not_false_law_or_province_terms(self):
         runtime = load_json("localization/tw-edition/runtime.json")
         items = {item["id"]: item for item in runtime["items"]}
-        for path, (old, new) in NAVIGATION_EDITS.items():
+        for path, edits in NAVIGATION_EDITS.items():
             before = git_bytes(BASE_REVISION, path).decode("utf-8")
             expected = before
-            self.assertEqual(expected.count(old), 1)
-            expected = expected.replace(old, new, 1)
+            for old, new in edits:
+                self.assertEqual(expected.count(old), 1)
+                expected = expected.replace(old, new, 1)
             actual = (ROOT / path).read_text(encoding="utf-8")
             self.assertEqual(actual, expected)
-            self.assertIn(new, actual)
-            self.assertNotIn(old, actual)
+            for old, new in edits:
+                self.assertIn(new, actual)
+                self.assertNotIn(old, actual)
 
         self.assertEqual(
             items["TW-13-026"]["title"],
@@ -120,7 +134,7 @@ class ReaderCopyTaiwanTerms20261206Tests(unittest.TestCase):
         )
         self.assertEqual(items[ITEM_ID]["title"], NAVIGATION_EDITS[
             "locales/zh-TW/book/ch19/README.md"
-        ][1])
+        ][0][1])
         self.assertNotIn("跨省", items[ITEM_ID]["question"])
         self.assertNotIn("臺灣消防急救法", (ROOT / "locales/zh-TW/book/ch13/README.md").read_text(
             encoding="utf-8"

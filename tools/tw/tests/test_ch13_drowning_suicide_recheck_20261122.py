@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 
 import retroactive_audit as audit
 from retroactive_audit import validate_recheck_history
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import validate_runtime
 
 BASE = "df9344795067a3fa3bcf83de205a576c88a5d08f"
@@ -131,9 +132,20 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
                 self.assertEqual(record["prior_review_sha256"], sha256(prior_review))
                 self.assertEqual(record["prior_reviewed_at"], baseline_item["reviewed_at"])
                 self.assertEqual(record["prior_review_due_at"], baseline_item["review_due_at"])
-                self.assertEqual(record["after_sha256"], digest)
-                self.assertEqual(record["source_reviewed_sha256"], digest)
-                self.assertEqual(record["review_sha256"], sha256((ROOT / f"localization/reviews/{item_id}.json").read_bytes()))
+                self.assertEqual(record["source_reviewed_sha256"], record["after_sha256"])
+                assert_body_version_matches_review_or_cleanup(
+                    self, item_id, record["after_sha256"], digest)
+                if record["after_sha256"] == digest:
+                    self.assertEqual(
+                        record["review_sha256"],
+                        sha256((ROOT / f"localization/reviews/{item_id}.json").read_bytes()),
+                    )
+                else:
+                    cleanup = next(
+                        row for row in self.register["reader_copy_cleanups"]
+                        if row["id"] == item_id and row["after_sha256"] == digest
+                    )
+                    self.assertEqual(record["review_sha256"], cleanup["prior_review_sha256"])
                 self.assertEqual(record["source_bundle_sha256"], sha256((ROOT / BUNDLE_PATH).read_bytes()))
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(record["professional_review"]["status"], "pending")
@@ -147,7 +159,7 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
                 self.assertEqual(runtime_item["review_due_at"], DUE)
                 self.assertEqual(manifest_item["verified_at"], DATE)
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], digest)
+                self.assertEqual(review["source_reviewed_sha256"], record["after_sha256"])
                 self.assertEqual(review["reviewed_at"], DATE)
                 self.assertEqual(review["review_due_at"], DUE)
                 self.assertEqual(review["source_checks"], record["source_checks"])
