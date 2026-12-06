@@ -8,7 +8,7 @@
 
 ## 補充指引
 
-[全民安全與防災準備](locales/zh-TW/guides/全民安全與防災準備.md) · [職業安全與健康](locales/zh-TW/guides/職業安全與健康.md)
+[全民安全與防災準備](locales/zh-TW/guides/全民安全與防災準備.md) · [職業安全與健康](locales/zh-TW/guides/職業安全與健康.md) · [行動電源安全](locales/zh-TW/guides/行動電源安全.md)
 
 <div align="center">
 
