@@ -26,6 +26,35 @@ def assert_append_only_rechecks(testcase, baseline_rows, current_rows, *, expect
     return appended
 
 
+def assert_manifest_preserved_or_reader_title_cleanup(
+    testcase, baseline_entry, current_entry, runtime_item, *, root=ROOT
+):
+    """Allow a manifest title only when the active copy-cleanup records it exactly."""
+    changed = {
+        key for key in set(baseline_entry) | set(current_entry)
+        if baseline_entry.get(key) != current_entry.get(key)
+    }
+    if not changed:
+        return
+    testcase.assertEqual(changed, {"title"})
+    testcase.assertIsNotNone(runtime_item)
+    testcase.assertEqual(current_entry.get("title"), runtime_item.get("title"))
+
+    body_sha = hashlib.sha256(runtime_item["body"].encode("utf-8")).hexdigest()
+    cleanup = audit._reader_copy_cleanup_for(
+        root,
+        runtime_item["id"],
+        body_sha,
+        audit._reader_fields_sha256(runtime_item),
+    )
+    testcase.assertIsNotNone(cleanup, runtime_item["id"])
+    title_edits = [edit for edit in cleanup.get("edits", []) if edit.get("field") == "title"]
+    testcase.assertEqual(len(title_edits), 1, runtime_item["id"])
+    previous = audit.validate_reader_copy_cleanup_history(root, cleanup, runtime_item)
+    testcase.assertEqual(previous.get("title"), title_edits[0].get("from"))
+    testcase.assertEqual(runtime_item.get("title"), title_edits[0].get("to"))
+
+
 def assert_recheck_records_match_prior_runtime(testcase, records, *, root=ROOT):
     """Bind each recheck's before hash to the exact runtime it names.
 

@@ -260,7 +260,7 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
     def test_history_lookup_recovers_prior_reader_fields_when_body_sha_is_unchanged(self):
         base_runtime = json.loads(git_bytes(BASE_REVISION, "localization/tw-edition/runtime.json"))
         base_items = {item["id"]: item for item in base_runtime["items"]}
-        for item_id in ("TW-01-001", "TW-02-033"):
+        for item_id in ("TW-02-033",):
             with self.subTest(item_id=item_id):
                 prior = base_items[item_id]
                 current = self.items[item_id]
@@ -284,6 +284,27 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
                 )
                 self.assertEqual(recovered, prior)
                 audit.assert_preserved_or_rechecked(self, prior, current)
+
+    def test_history_lookup_recovers_reviewed_body_before_later_copy_edit(self):
+        base_runtime = json.loads(git_bytes(BASE_REVISION, "localization/tw-edition/runtime.json"))
+        prior = next(item for item in base_runtime["items"] if item["id"] == "TW-01-001")
+        current = self.items["TW-01-001"]
+        prior_sha = hashlib.sha256(prior["body"].encode("utf-8")).hexdigest()
+        current_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
+        self.assertNotEqual(prior_sha, current_sha)
+        cleanup = audit._reader_copy_cleanup_for(
+            ROOT, current["id"], current_sha, audit._reader_fields_sha256(current)
+        )
+        self.assertIsNotNone(cleanup)
+        recovered = audit._pre_cleanup_reviewed_item(
+            ROOT,
+            current,
+            cleanup,
+            prior_sha,
+            audit._reader_fields_sha256(prior),
+        )
+        self.assertEqual(recovered, prior)
+        audit.assert_preserved_or_rechecked(self, prior, current)
 
     def test_cleanup_lookup_does_not_match_after_hash_to_its_before_snapshot(self):
         item = self.items["TW-26-003"]

@@ -16,6 +16,7 @@ from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import (
     assert_chapter_entries_preserved_or_rechecked,
+    assert_manifest_preserved_or_reader_title_cleanup,
     assert_reviewed_body_chain,
     assert_recheck_records_match_prior_runtime,
 )
@@ -227,12 +228,18 @@ class WholegrainTopicFidelityTests(unittest.TestCase):
                 self.assertEqual(review["source_ids"], item["source_ids"], item_id)
                 self.assertEqual(review["reviewed_at"], item["reviewed_at"], item_id)
                 continue
-            self.assertTrue(
-                any(
-                    row["id"] == item_id and row["reviewed_at"] >= DATE
-                    for row in self.register["substantive_rechecks"]
-                ),
-                f"{item_id} has an additional manifest change without a current historical review",
+            later_reviews = [
+                row for row in self.register["substantive_rechecks"]
+                if row["id"] == item_id and row["reviewed_at"] >= DATE
+            ]
+            if later_reviews:
+                continue
+            assert_manifest_preserved_or_reader_title_cleanup(
+                self,
+                old_entry,
+                current_entry,
+                self.items.get(item_id),
+                root=ROOT,
             )
 
         base_chapter = json.loads(git_bytes(BASE, "localization/tw-edition/chapters/02.json"))
