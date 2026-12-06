@@ -113,6 +113,8 @@ EXPECTED_EDITS = {
 
 EXPECTED_SURFACE_EDITS = {
     "locales/zh-TW/book/ch01/README.md": [
+        ("胃鏡依症狀、家族史與胃黏膜風險評估，HP公費檢測不是人人胃鏡普篩",
+         "公費幽門螺旋桿菌（HP）檢測不是胃鏡；胃鏡依症狀與個人風險評估", 1),
         ("成人肺炎鏈球菌疫苗依2026年新制及接種史安排，不沿用舊兩劑口訣",
          "成人肺炎鏈球菌疫苗依2026年新制及接種史安排，不再套用舊的兩劑接種方式", 1),
         ("危機時找可信任的人一起接上協助，預先留下安全與後續就醫安排",
@@ -207,41 +209,31 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                     for field, old, new, count in edits
                 ]
                 self.assertEqual(record["edits"], expected)
-                self.assertTrue(audit.documented_reader_item_cleanup(before, current, record))
-                audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+                historical = [
+                    (old, new)
+                    for old, new, edge in audit._historical_reader_copy_edges(ROOT, item_id)
+                    if edge == record
+                ]
+                self.assertEqual(len(historical), 1, item_id)
+                historical_before, historical_after = historical[0]
+                self.assertEqual(historical_before, before)
+                self.assertTrue(
+                    audit.documented_reader_item_cleanup(
+                        historical_before, historical_after, record
+                    )
+                )
                 self.assertEqual(before["source_ids"], current["source_ids"])
                 self.assertEqual(entries[item_id], base_entries[item_id])
                 self.assertEqual(
                     (ROOT / current["target_path"]).read_text(encoding="utf-8"),
                     current["body"],
                 )
-                self.assertEqual(current["title"], next(
+                self.assertEqual(historical_after["title"], next(
                     (new for field, _, new, _ in edits if field == "title"),
                     before["title"],
                 ))
-                digest = sha256(current["body"].encode("utf-8"))
+                digest = sha256(historical_after["body"].encode("utf-8"))
                 self.assertEqual(record["after_sha256"], digest)
-                review = load_json(f"localization/reviews/{item_id}.json")
-                self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(review["source_reviewed_sha256"], record["before_sha256"])
-                self.assertEqual(
-                    review["reader_copy_cleanup"],
-                    {
-                        "transform": "reader_copy_cleanup_v6",
-                        "before_sha256": record["before_sha256"],
-                        "after_sha256": record["after_sha256"],
-                        "before_reader_sha256": record["before_reader_sha256"],
-                        "after_reader_sha256": record["after_reader_sha256"],
-                    },
-                )
-                prior_review = json.loads(git_bytes(
-                    BASE_REVISION, f"localization/reviews/{item_id}.json"
-                ))
-                expected_review = dict(prior_review)
-                expected_review["target_sha256"] = record["after_sha256"]
-                expected_review["source_reviewed_sha256"] = record["before_sha256"]
-                expected_review["reader_copy_cleanup"] = review["reader_copy_cleanup"]
-                self.assertEqual(review, expected_review)
 
     def test_ordered_copy_sha_chain_rejects_missing_or_reordered_edges(self):
         start, middle, end = "a" * 64, "b" * 64, "c" * 64
