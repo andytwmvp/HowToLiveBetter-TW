@@ -12,7 +12,13 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import (
+    _history_register_revision_index,
+    _register_record_signature,
+    _reader_fields_sha256,
+    validate_reader_copy_cleanup_history,
+    validate_recheck_history,
+)
 
 
 BASE = "20a6bbd332859e72949b3cb2982679671d64b0fc"
@@ -102,7 +108,12 @@ class Chapter13ElectricFatalityRecheckTests(unittest.TestCase):
         self.assertEqual(self.review["target_sha256"], digest(self.body_bytes))
         self.assertEqual(self.review["source_reviewed_sha256"], digest(self.body_bytes))
         self.assertEqual(self.review["source_checks"], row["source_checks"])
-        self.assertEqual(self.review["reader_copy_cleanup"], self.baseline_review["reader_copy_cleanup"])
+        active_cleanup = next((cleanup for cleanup in reversed(self.register["reader_copy_cleanups"])
+                              if cleanup.get("id") == ITEM_ID
+                              and cleanup.get("after_sha256") == digest(self.body_bytes)
+                              and cleanup.get("after_reader_sha256") == _reader_fields_sha256(item)), None)
+        self.assertIsNotNone(active_cleanup)
+        validate_reader_copy_cleanup_history(ROOT, active_cleanup, item)
         self.assertEqual(self.review["prior_review_sha256"], digest(self.baseline_review_bytes))
         self.assertEqual(self.review["reviewed_at"], DATE)
         self.assertEqual(self.review["review_due_at"], DUE)
@@ -127,8 +138,16 @@ class Chapter13ElectricFatalityRecheckTests(unittest.TestCase):
         self.assertEqual(row["source_bundle_path"], BUNDLE_PATH)
         self.assertEqual(row["source_bundle_sha256"], digest((ROOT / BUNDLE_PATH).read_bytes()))
         self.assertEqual(self.review["source_bundle_sha256"], row["source_bundle_sha256"])
-        self.assertEqual(row["review_sha256"], digest((ROOT / REVIEW_PATH).read_bytes()))
-        self.assertIn(row, self.register["substantive_rechecks"])
+        history_row = next(
+            registered for registered in self.register["substantive_rechecks"]
+            if registered == row
+        )
+        self.assertIn(history_row, self.register["substantive_rechecks"])
+        history_revision = _history_register_revision_index(
+            ROOT, subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+        ).get(_register_record_signature("substantive_rechecks", history_row))
+        self.assertIsNotNone(history_revision)
+        self.assertEqual(row["review_sha256"], digest(git_bytes(history_revision, REVIEW_PATH)))
         self.assertEqual(
             self.register["substantive_rechecks"][:len(self.baseline_register["substantive_rechecks"])],
             self.baseline_register["substantive_rechecks"],

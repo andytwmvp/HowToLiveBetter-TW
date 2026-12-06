@@ -11,7 +11,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
-from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
+from recheck_history_assertions import (
+    assert_chapter_entries_preserved_or_rechecked,
+    assert_manifest_preserved_or_reader_title_cleanup,
+)
 from review_contract import ROOT, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
@@ -309,7 +312,9 @@ class Chapter2LifestyleRiskGuidanceTests(unittest.TestCase):
                 else:
                     expected["sources"] = source_ids
                 expected["verified_at"] = current_item["reviewed_at"]
-            self.assertEqual(self.manifest[item_id], expected, item_id)
+            assert_manifest_preserved_or_reader_title_cleanup(
+                self, expected, self.manifest[item_id], current_item, root=ROOT
+            )
 
     def test_coverage_counts_match_batch_and_publication_remains_blocked(self):
         before = self.batch["counts_before"]

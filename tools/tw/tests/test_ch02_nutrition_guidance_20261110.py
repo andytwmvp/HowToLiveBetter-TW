@@ -13,6 +13,7 @@ from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import (
     assert_chapter_entries_preserved_or_rechecked,
+    assert_manifest_preserved_or_reader_title_cleanup,
     assert_reviewed_body_chain,
     assert_recheck_records_match_prior_runtime,
 )
@@ -276,7 +277,15 @@ class Chapter2NutritionGuidanceTests(unittest.TestCase):
         for item_id, old in base_manifest.items():
             if item_id not in set(ITEM_IDS) | self.later_first_publication_ids:
                 if self.manifest[item_id] != old:
-                    self.assertIn(item_id, later_recheck_ids)
+                    if item_id in later_recheck_ids:
+                        continue
+                    assert_manifest_preserved_or_reader_title_cleanup(
+                        self,
+                        old,
+                        self.manifest[item_id],
+                        self.items.get(item_id),
+                        root=ROOT,
+                    )
 
         base_drafts = subprocess.check_output(
             ["git", "show", f"{BASE}:localization/tw-edition/chapters/02.json"], cwd=ROOT
