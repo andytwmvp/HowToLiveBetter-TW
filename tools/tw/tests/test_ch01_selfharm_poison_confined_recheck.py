@@ -84,11 +84,8 @@ class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
                 self.assertEqual(item["reviewed_at"], latest["reviewed_at"])
                 self.assertEqual(item["review_due_at"], latest["review_due_at"])
                 self.assertEqual(latest["status"], "ai_source_rechecked_professional_pending")
-                if latest["reviewed_at"] == "2026-10-25":
-                    assert_body_version_matches_review_or_cleanup(
-                        self, item_id, latest["after_sha256"], digest)
-                else:
-                    self.assertEqual(latest["after_sha256"], digest)
+                assert_body_version_matches_review_or_cleanup(
+                    self, item_id, latest["after_sha256"], digest)
                 for check in review["source_checks"]:
                     self.assertGreaterEqual(len(check["supporting_passage"]), 50)
                     self.assertIn("非逐字引文", check["supporting_passage"])
