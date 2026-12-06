@@ -11,6 +11,10 @@ ADDITIVE_CHAPTER_CATALOG_LINKS = (
 TERMINAL_ADDITIVE_CHAPTER_LINK = (
     "[第34章：家庭用藥安全](book/ch34/README.md)".encode("utf-8")
 )
+ADDITIVE_POWERBANK_GUIDE_LINKS = {
+    "README.md": " · [行動電源安全](locales/zh-TW/guides/行動電源安全.md)".encode("utf-8"),
+    "locales/zh-TW/README.md": " · [行動電源安全](guides/行動電源安全.md)".encode("utf-8"),
+}
 
 
 def historical_reader_copy_sha256(path, content):
@@ -20,6 +24,9 @@ def historical_reader_copy_sha256(path, content):
     those immutable records, normalize only the exact known links; any other
     catalog or wording change remains part of the digest.
     """
+    additive_guide_link = ADDITIVE_POWERBANK_GUIDE_LINKS.get(path)
+    if additive_guide_link and content.count(additive_guide_link) == 1:
+        content = content.replace(additive_guide_link, b"", 1)
     if path == "locales/zh-TW/README.md":
         for link in ADDITIVE_CHAPTER_CATALOG_LINKS:
             if content.count(link) == 1:

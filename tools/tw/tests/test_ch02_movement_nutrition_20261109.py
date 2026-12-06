@@ -243,7 +243,13 @@ class Chapter2MovementNutritionTests(unittest.TestCase):
         self.assertGreaterEqual(coverage["publication_completed_entries"], after["core_reviewed"])
         self.assertEqual(coverage["core_reviewed_entries"], report["publication_completed_entries"])
         self.assertFalse(coverage["publication_ready"])
-        self.assertEqual(len(self.runtime["items"]), coverage["publication_completed_entries"] + 11)
+        navigation_count = sum(
+            item["id"].startswith("TW-NAV-") for item in self.runtime["items"]
+        )
+        self.assertEqual(
+            len(self.runtime["items"]),
+            coverage["publication_completed_entries"] + navigation_count,
+        )
         self.assertGreaterEqual(len(self.runtime["sources"]), after["runtime_sources"])
         self.assertGreaterEqual(coverage["registry_sources"], after["source_registry"])
         self.assertGreaterEqual(coverage["json_files_checked"], after["json_files_checked"])
