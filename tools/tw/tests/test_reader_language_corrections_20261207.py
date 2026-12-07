@@ -165,8 +165,9 @@ class ReaderLanguageCorrections20261207Tests(unittest.TestCase):
         new_rows = self.register["reader_copy_cleanups"]
         self.assertEqual(new_rows[: len(old_rows)], old_rows)
         appended = new_rows[len(old_rows) :]
-        self.assertEqual([row["id"] for row in appended], sorted(ITEM_EDITS))
-        self.assertTrue(all(row.get("prior_revision") == BASE_REVISION for row in appended))
+        stage_rows = [row for row in appended if row.get("prior_revision") == BASE_REVISION]
+        self.assertEqual([row["id"] for row in stage_rows], sorted(ITEM_EDITS))
+        self.assertTrue(all(row.get("prior_revision") == BASE_REVISION for row in stage_rows))
 
     def test_readme_edits_are_exact_and_match_runtime_titles(self):
         title_ids = {

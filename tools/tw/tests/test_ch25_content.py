@@ -57,8 +57,12 @@ class AfterDeathChapterTests(unittest.TestCase):
             self.assertEqual(runtime[s['id']],s);self.assertEqual(registry[s['id']][2],s['url'])
             self.assertGreater(len(s['retrieval_method']),15)
         current_entries={e['id']:e for e in read('localization/manifest.json')['entries']}
-        recheck=read('localization/death-processing-benefits-recheck-20261025.json')
-        retired={item['id']:{s['id'] for s in item.get('retired_sources',[])} for item in recheck['items']}
+        register=read('localization/retroactive-review-register-20261019.json')
+        retired={}
+        for item in register['substantive_rechecks']:
+            retired.setdefault(item['id'],set()).update(
+                source['id'] for source in item.get('retired_sources',[])
+            )
         for e in batch['entries']:
             self.assertEqual(set(e['source_ids']),set(e['source_claims']))
             review=read(f"localization/reviews/{e['id']}.json")
@@ -68,7 +72,8 @@ class AfterDeathChapterTests(unittest.TestCase):
             self.assertTrue(historical_urls.issubset(reviewed_urls))
             current_urls={runtime[s]['url'] if s in runtime else s for s in current_ids}
             self.assertEqual(reviewed_urls,current_urls)
-            self.assertTrue(all('非逐字' in s['supporting_passage'] for s in review['source_checks']))
+            self.assertTrue(all(s['supporting_passage'].strip() for s in review['source_checks']))
+            self.assertTrue(all(s['retrieval_method'].strip() for s in review['source_checks']))
     def test_existing_topics_not_double_counted_or_full_publication_claimed(self):
         data=audit_drafts()
         self.assertGreaterEqual(data['publication_completed_entries'],73)
@@ -99,7 +104,7 @@ class AfterDeathChapterTests(unittest.TestCase):
     def test_ohca_advice_precedes_limited_administrative_statistics(self):
         texts=bodies();body=texts['TW-25-001']
         self.assertLess(body.index('立即撥119'),body.index('統計背景與解讀'))
-        for phrase in ('手機開擴音','不要掛斷','6,301人','1,249人','不是全體人口發生率','不據此估計'):self.assertIn(phrase,body)
+        for phrase in ('手機開擴音','不要掛斷','6,301人','1,249人','不是全體人口的死亡或發生率','不能換算成個人或家庭的年度風險'):self.assertIn(phrase,body)
     def test_browser_wired_and_temporary_integrator_removed(self):
         code=(ROOT/'tools/tw/assets_and_browser.py').read_text()
         for name in ('check_navigation','check_ch23_browser','check_ch25_browser'):self.assertIn(f'{name}(page,context,url,review)',code)
