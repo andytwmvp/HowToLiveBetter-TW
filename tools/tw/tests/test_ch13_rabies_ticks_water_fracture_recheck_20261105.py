@@ -8,13 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from review_contract import ROOT, validate_runtime
-import retroactive_audit as audit
-from retroactive_audit import validate_recheck_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from review_contract import ROOT
+from retroactive_audit import documented_revision
 
 
 BASE = "48269f3f6b18c0474f5ce78beaa6acd8266011c8"
+SNAPSHOT = "59afe839b5ded515c9967bfc3ffbe2a76354179d"
 BATCH = "localization/ch13-rabies-ticks-water-fracture-recheck-20261105.json"
 SOURCE_INDEX = "localization/tw-edition/sources/ch13-rabies-ticks-water-fracture-recheck-20261105.json"
 IDS = ("TW-13-013", "TW-13-034", "TW-13-035", "TW-13-041")
@@ -24,22 +23,33 @@ def read_json(path):
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
 
+def git_bytes(revision, path):
+    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+
+
+def json_at(revision, path):
+    return json.loads(git_bytes(revision, path).decode("utf-8"))
+
+
 class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        cls.runtime = json_at(SNAPSHOT, "localization/tw-edition/runtime.json")
         cls.items = {item["id"]: item for item in cls.runtime["items"]}
         cls.sources = {source["id"]: source for source in cls.runtime["sources"]}
-        cls.manifest = {item["id"]: item for item in read_json("localization/manifest.json")["entries"]}
-        cls.reviews = {key: read_json(f"localization/reviews/{key}.json") for key in IDS}
-        cls.register = read_json("localization/retroactive-review-register-20261019.json")
-        cls.batch = read_json(BATCH)
+        cls.live_runtime = read_json("localization/tw-edition/runtime.json")
+        cls.live_sources = {source["id"]: source for source in cls.live_runtime["sources"]}
+        cls.manifest = {item["id"]: item for item in json_at(SNAPSHOT, "localization/manifest.json")["entries"]}
+        cls.reviews = {key: json_at(SNAPSHOT, f"localization/reviews/{key}.json") for key in IDS}
+        cls.register = json_at(SNAPSHOT, "localization/retroactive-review-register-20261019.json")
+        cls.live_register = read_json("localization/retroactive-review-register-20261019.json")
+        cls.batch = json_at(SNAPSHOT, BATCH)
         cls.batch_items = {item["id"]: item for item in cls.batch["items"]}
-        cls.base_runtime = json.loads(subprocess.check_output(
-            ["git", "show", f"{BASE}:localization/tw-edition/runtime.json"], cwd=ROOT, text=True
-        ))
+        cls.source_index = json_at(SNAPSHOT, SOURCE_INDEX)
+        cls.coverage = json_at(SNAPSHOT, "localization/tw-edition/coverage.json")
+        cls.base_runtime = json_at(BASE, "localization/tw-edition/runtime.json")
 
-    def test_four_rechecks_match_current_runtime_and_append_only_history(self):
+    def test_four_historical_rechecks_match_the_immutable_snapshot(self):
         self.assertEqual(self.batch["baseline_main_sha"], BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-05")
         self.assertEqual(self.batch["review_due_at"], "2027-02-05")
@@ -52,8 +62,8 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
                 item = self.items[key]
                 record = self.batch_items[key]
                 review = self.reviews[key]
-                body_path = ROOT / item["target_path"]
-                body_bytes = body_path.read_bytes()
+                body_path = item["target_path"]
+                body_bytes = git_bytes(SNAPSHOT, body_path)
                 body_sha = hashlib.sha256(body_bytes).hexdigest()
                 history = [row for row in self.register["substantive_rechecks"]
                            if row["id"] == key and row["reviewed_at"] == "2026-11-05"]
@@ -61,19 +71,10 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
                 self.assertEqual(history[0], record)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(record["prior_revision"], BASE)
-                self.assertEqual(body_path.read_text(encoding="utf-8"), item["body"])
-                assert_body_version_matches_review_or_cleanup(self, key, record["after_sha256"], body_sha)
+                self.assertEqual(body_bytes.decode("utf-8"), item["body"])
+                self.assertEqual(record["after_sha256"], body_sha)
                 self.assertEqual(body_sha, review["target_sha256"])
-                cleanup = audit._reader_copy_cleanup_for(
-                    ROOT, key, body_sha, audit._reader_fields_sha256(item)
-                )
-                if cleanup:
-                    audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
-                    self.assertEqual(cleanup["before_sha256"], record["after_sha256"])
-                    self.assertEqual(cleanup["after_sha256"], body_sha)
-                    self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
-                else:
-                    self.assertEqual(body_sha, review["source_reviewed_sha256"])
+                self.assertEqual(body_sha, review["source_reviewed_sha256"])
                 self.assertEqual(review["source_checks"], record["source_checks"])
                 self.assertEqual(self.manifest[key]["sources"], item["source_ids"])
                 self.assertEqual(self.manifest[key]["status"], "verified")
@@ -90,7 +91,20 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
                                   "denominator", "event_definition", "data_type", "accessed_at",
                                   "limitations"):
                         self.assertTrue(statistic[field], f"{key}: missing statistics field {field}")
-                validate_recheck_history(ROOT, record, item)
+                prior_body = git_bytes(BASE, body_path)
+                prior_review = git_bytes(BASE, f"localization/reviews/{key}.json")
+                self.assertEqual(record["before_sha256"], hashlib.sha256(prior_body).hexdigest())
+                self.assertEqual(record["previous_body"].encode("utf-8"), prior_body)
+                self.assertEqual(record["prior_review_sha256"], hashlib.sha256(prior_review).hexdigest())
+                prior_item = next(row for row in self.base_runtime["items"] if row["id"] == key)
+                self.assertTrue(documented_revision(prior_item, item, record))
+
+        for field in ("substantive_rechecks", "draft_substantive_rechecks", "reader_copy_cleanups"):
+            self.assertEqual(
+                self.live_register[field][:len(self.register[field])],
+                self.register[field],
+                f"current register rewrote historical {field}",
+            )
 
     def test_retired_sources_keep_baseline_objects_and_prior_hashes(self):
         base_sources = {source["id"]: source for source in self.base_runtime["sources"]}
@@ -102,6 +116,7 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
             self.assertEqual(set(old_ids) - set(record["source_ids"]), set(retired))
             for source_id, row in retired.items():
                 self.assertEqual(self.sources[source_id], base_sources[source_id])
+                self.assertEqual(self.live_sources[source_id], base_sources[source_id])
                 self.assertEqual(row["prior_source_sha256"], hashlib.sha256(
                     json.dumps(base_sources[source_id], ensure_ascii=False, sort_keys=True).encode("utf-8")
                 ).hexdigest())
@@ -124,8 +139,8 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
         self.assertIn("末端發白發紫或冰冷", fracture)
 
     def test_new_sources_and_coverage_are_recorded_without_claiming_ready(self):
-        source_rows = read_json(SOURCE_INDEX)["sources"]
-        coverage = read_json("localization/tw-edition/coverage.json")
+        source_rows = self.source_index["sources"]
+        coverage = self.coverage
         self.assertEqual({row[0] for row in source_rows}, set(self.batch["new_source_ids"]))
         for row in source_rows:
             self.assertEqual(row, [self.sources[row[0]]["id"], self.sources[row[0]]["title"],
@@ -135,14 +150,14 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
             ["git", "show", f"{BASE}:localization/tw-edition/coverage.json"], cwd=ROOT, text=True
         ))
         self.assertEqual(after["core_reviewed"], baseline_coverage["publication_completed_entries"])
-        self.assertGreaterEqual(coverage["core_reviewed_entries"], after["core_reviewed"])
+        self.assertEqual(coverage["core_reviewed_entries"], after["core_reviewed"])
         self.assertEqual(after["runtime_items"], self.batch["counts_before"]["runtime_items"])
         self.assertEqual(after["runtime_items"], len(self.base_runtime["items"]))
-        self.assertGreaterEqual(len(self.runtime["items"]), after["runtime_items"])
-        self.assertGreaterEqual(len(self.runtime["sources"]), after["runtime_sources"])
-        self.assertGreaterEqual(coverage["registry_sources"], after["source_registry"])
-        self.assertGreaterEqual(coverage["json_files_checked"], after["json_files_checked"])
-        self.assertGreaterEqual(len(self.register["substantive_rechecks"]), after["substantive_rechecks"])
+        self.assertEqual(len(self.runtime["items"]), after["runtime_items"])
+        self.assertEqual(len(self.runtime["sources"]), after["runtime_sources"])
+        self.assertEqual(coverage["registry_sources"], after["source_registry"])
+        self.assertEqual(coverage["json_files_checked"], after["json_files_checked"])
+        self.assertEqual(len(self.register["substantive_rechecks"]), after["substantive_rechecks"])
         self.assertFalse(coverage["publication_ready"])
 
 

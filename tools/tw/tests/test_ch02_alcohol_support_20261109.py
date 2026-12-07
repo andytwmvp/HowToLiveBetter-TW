@@ -8,10 +8,10 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ci_language_policy import audit_drafts
-from review_contract import ROOT, validate_runtime
+from review_contract import ROOT
 
 BASE = "592f56f73d7b7cc440b53bb3e6c6c80d471783e0"
+SNAPSHOT = "81c995b923e804040a2a1f8842278a6dcbfb60e3"
 DATE = "2026-11-09"
 DUE = "2027-02-09"
 ARTICLE_PATH = "locales/zh-TW/book/ch02/TW-02-021.md"
@@ -36,25 +36,30 @@ def json_at(revision, path):
     return json.loads(raw)
 
 
+def git_bytes(revision, path):
+    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+
+
 class ChapterTwoAlcoholSupportTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        cls.runtime = json_at(SNAPSHOT, "localization/tw-edition/runtime.json")
         cls.items = {item["id"]: item for item in cls.runtime["items"]}
         cls.sources = {source["id"]: source for source in cls.runtime["sources"]}
         cls.manifest = {
-            entry["id"]: entry for entry in read_json("localization/manifest.json")["entries"]
+            entry["id"]: entry for entry in json_at(SNAPSHOT, "localization/manifest.json")["entries"]
         }
-        cls.review = read_json("localization/reviews/TW-02-021.json")
-        cls.batch = read_json(BATCH_PATH)
-        cls.source_bundle = read_json(SOURCE_PATH)
-        cls.coverage = read_json("localization/tw-edition/coverage.json")
-        cls.body = (ROOT / ARTICLE_PATH).read_text(encoding="utf-8")
+        cls.review = json_at(SNAPSHOT, "localization/reviews/TW-02-021.json")
+        cls.batch = json_at(SNAPSHOT, BATCH_PATH)
+        cls.source_bundle = json_at(SNAPSHOT, SOURCE_PATH)
+        cls.coverage = json_at(SNAPSHOT, "localization/tw-edition/coverage.json")
+        cls.register = json_at(SNAPSHOT, "localization/retroactive-review-register-20261019.json")
+        cls.body = git_bytes(SNAPSHOT, ARTICLE_PATH).decode("utf-8")
 
-    def test_first_formal_publication_matches_manifest_runtime_review_and_hashes(self):
+    def test_historical_formal_publication_matches_manifest_runtime_review_and_hashes(self):
         item = self.items["TW-02-021"]
         entry = self.manifest["TW-02-021"]
-        digest = hashlib.sha256((ROOT / ARTICLE_PATH).read_bytes()).hexdigest()
+        digest = hashlib.sha256(self.body.encode("utf-8")).hexdigest()
 
         self.assertEqual(self.batch["baseline_main_sha"], BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
@@ -134,6 +139,12 @@ class ChapterTwoAlcoholSupportTests(unittest.TestCase):
         self.assertEqual(read_json(review_path), previous_review)
         self.assertEqual(current_register["draft_substantive_rechecks"], previous_register["draft_substantive_rechecks"])
         self.assertEqual(current_chapter["entries"][20], previous_chapter["entries"][20])
+        for key in ("substantive_rechecks", "draft_substantive_rechecks", "reader_copy_cleanups"):
+            self.assertEqual(
+                current_register[key][:len(self.register[key])],
+                self.register[key],
+                f"current register rewrote historical {key}",
+            )
         self.assertEqual(self.review["prior_structured_draft_sha256"], previous_review["after_sha256"])
         self.assertEqual(
             self.review["prior_structured_draft_review"]["sha256"],
@@ -141,20 +152,27 @@ class ChapterTwoAlcoholSupportTests(unittest.TestCase):
         )
         self.assertGreater(self.review["reviewed_at"], previous_review["reviewed_at"])
 
-    def test_coverage_matches_live_draft_and_publication_audits(self):
-        report = audit_drafts()
-        self.assertEqual(self.coverage, report)
+    def test_historical_coverage_counts_reconcile_without_claiming_ready(self):
+        baseline_coverage = json_at(BASE, "localization/tw-edition/coverage.json")
+        baseline_runtime = json_at(BASE, "localization/tw-edition/runtime.json")
+        baseline_manifest = json_at(BASE, "localization/manifest.json")
+        baseline_register = json_at(BASE, "localization/retroactive-review-register-20261019.json")
+        before = self.batch["counts_before"]
         after = self.batch["counts_after"]
-        self.assertEqual(after["core_reviewed"], 298)
-        self.assertEqual(after["runtime_items"], 309)
-        self.assertEqual(after["runtime_sources"], 1207)
-        self.assertEqual(after["source_registry"], 1290)
-        self.assertEqual(after["json_files_checked"], 595)
-        self.assertGreaterEqual(self.coverage["core_reviewed_entries"], after["core_reviewed"])
-        self.assertGreaterEqual(len(self.runtime["items"]), after["runtime_items"])
-        self.assertGreaterEqual(len(self.runtime["sources"]), after["runtime_sources"])
-        self.assertGreaterEqual(self.coverage["registry_sources"], after["source_registry"])
-        self.assertGreaterEqual(self.coverage["json_files_checked"], after["json_files_checked"])
+        self.assertEqual(before["core_reviewed"], baseline_coverage["core_reviewed_entries"])
+        self.assertEqual(before["runtime_items"], len(baseline_runtime["items"]))
+        self.assertEqual(before["runtime_sources"], len(baseline_runtime["sources"]))
+        self.assertEqual(before["source_registry"], baseline_coverage["registry_sources"])
+        self.assertEqual(before["substantive_rechecks"], len(baseline_register["substantive_rechecks"]))
+        self.assertEqual(before["json_files_checked"], baseline_coverage["json_files_checked"])
+        self.assertEqual(after["core_reviewed"], self.coverage["core_reviewed_entries"])
+        self.assertEqual(after["runtime_items"], len(self.runtime["items"]))
+        self.assertEqual(after["runtime_sources"], len(self.runtime["sources"]))
+        self.assertEqual(after["source_registry"], self.coverage["registry_sources"])
+        self.assertEqual(after["json_files_checked"], self.coverage["json_files_checked"])
+        self.assertEqual(after["substantive_rechecks"], len(self.register["substantive_rechecks"]))
+        self.assertEqual(after["unresolved_source_ids"], len(self.coverage["unresolved_source_ids"]))
+        self.assertEqual(after["unresolved_reference_occurrences"], self.coverage["unresolved_reference_occurrences"])
         self.assertFalse(self.coverage["publication_ready"])
 
 

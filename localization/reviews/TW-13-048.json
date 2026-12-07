@@ -1,11 +1,11 @@
 {
   "id": "TW-13-048",
-  "reviewer": "ChatGPT（臺灣公立醫院／衛福部醫院及國際原始牙科期刊公開HTML的AI輔助核對；非獨立專家簽證）",
+  "reviewer": "AI輔助逐主張來源與臺灣情境再核對；未取得獨立專業審閱",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-06",
-  "review_due_at": "2027-02-06",
+  "reviewed_at": "2026-12-07",
+  "review_due_at": "2027-03-07",
   "target_path": "locales/zh-TW/book/ch13/TW-13-048.md",
-  "target_sha256": "bd33beff6e73230d6ddf2de7ab1b866d7a9b2e30c652ce68d2c13b74160e26d4",
+  "target_sha256": "9c9e9fe2dca8db042499821f3f7cb6d3a71b0f93f77fa5195ec2f823073218c1",
   "source_checks": [
     {
       "source_id": "avulsed_tooth_vghtpe",
@@ -36,8 +36,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/19208012/",
       "claim": "台灣南部15至18歲學生牙外傷研究樣本與19.9%多種牙外傷盛行率。",
       "supporting_passage": "PubMed公開摘要說明抽樣6312名南部15至18歲高中生接受臨床檢查與問卷，多種牙外傷盛行率19.9%；摘要沒有列確切調查年月或發生人數分子，本文未取得全文。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "2026-11-06重讀PubMed公開摘要之研究方法與結果；只採摘要資訊，不聲稱讀過完整論文。"
+      "accessed_at": "2026-12-07",
+      "retrieval_method": "2026-12-07重新查閱PubMed摘要；明載臺灣南部15至18歲高中生隨機樣本6,312人及創傷性牙齒損傷盛行比例19.9%。摘要未列原始陽性人數、收案日期或回溯時間窗；此數據只代表特定樣本多類牙外傷盛行，不是恆牙整顆脫落發生率。"
     },
     {
       "source_id": "urgent_dental_iadt_index_20261106",
@@ -48,12 +48,12 @@
       "retrieval_method": "2026-11-06直接重讀IADT官方索引中永久牙脫落及乳牙外傷2020指引項目。"
     },
     {
-      "source_id": "urgent_dental_mohw_directory_20261106",
+      "source_id": "urgent_dental_mohw_directory_20261207",
       "url": "https://dep.mohw.gov.tw/dooh/cp-6495-1929-124.html",
-      "claim": "台灣衛福部提供平時與節期牙醫急診名單入口。",
-      "supporting_passage": "衛福部口腔健康司牙醫急診頁面標示2026-11-04更新，列有平時名單及2026年春節名單附件。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "2026-11-06直接重讀衛福部口腔健康司頁面，確認網頁更新日期和附件清單。"
+      "claim": "衛福部牙醫急診入口頁最後更新日、資料區更新時間及附件名稱。",
+      "supporting_passage": "衛福部頁首115-12-04，內容區115-01-26，附件為平時名單1140303.pdf及115年春節名單。",
+      "accessed_at": "2026-12-07",
+      "retrieval_method": "2026-12-07直接閱讀衛福部口腔健康司頁面並分別核對頁首、內容區與附件檔名；不推定附件同步更新。"
     },
     {
       "source_id": "urgent_dental_mohw_regular_20250303",
@@ -64,16 +64,12 @@
       "retrieval_method": "2026-11-06直接重讀衛福部平時牙醫急診PDF首頁及院所服務時段欄。"
     }
   ],
-  "localization_changes": "按現行IADT指引區分恆牙與乳牙、補上可確認恆牙時的安全植回條件、髒汙牙齒的輕柔沖洗與保濕；新增衛福部牙科急診官方名單入口及時效限制，保留研究樣本與分母邊界。",
-  "review_method": "逐篇重讀台灣正文、固定ID原作主題、前次審閱與所列來源；查核台灣現場、急迫程度、法律／服務條件、官方統計口徑與分母限制；本次為AI輔助來源再審，未宣稱正式專業簽證。",
+  "localization_changes": "衛福部頁首更新日為2026-12-04，內容區時間為2026-01-26，平時附件檔名1140303；三者分開標示。牙齒脫落臨床內容未因頁面日期更新而改寫。",
+  "review_method": "2026-12-07重讀恆牙脫落正文、前次review及衛福部入口，核對頁首更新日、內容區更新時間和附件檔名；不推定附件同步更新。",
   "limits": [
-    "只有能確認的恆牙才可考慮植回；乳牙不可植回。無法辨認牙齒種類、傷者不清醒、顏面嚴重受傷或不能安全操作時，不要自行放回，先保濕並儘快就醫。牙科急診名單與時段可能變動，出發前先打電話確認；南部青少年牙外傷研究不代表整顆恆牙脫落的發生率。",
-    "IADT/AAPD指引為2020年專業指引，不等於台灣治療成效研究；是否植回、固定或安排後續處置由牙醫依個別傷勢判斷。",
-    "衛福部牙醫急診頁2026-11-04更新，但平時附件標示2025-03-03，另有節期名單；清單不保證院所當下開診或能處理特定外傷。",
-    "2009年研究摘要缺確切調查年月和分子，不能從19.9%反推人數或推估恆牙脫落率。",
-    "本次未取得牙醫或急診專業人員獨立審閱。"
+    "目前沒有可估算臺灣恆牙整顆脫落發生率的全國資料；2009年南部青少年多種牙外傷盛行率不能代替此數字。急診名單及時段須先向院所確認。"
   ],
-  "source_reviewed_sha256": "bd33beff6e73230d6ddf2de7ab1b866d7a9b2e30c652ce68d2c13b74160e26d4",
+  "source_reviewed_sha256": "9c9e9fe2dca8db042499821f3f7cb6d3a71b0f93f77fa5195ec2f823073218c1",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v2",
     "before_sha256": "c3f02bd508a08d0b6909a12accacfc42c368ed2def3dd1634570d6132db2f1b1",
@@ -84,6 +80,52 @@
   "unresolved_questions": [
     "牙齒外傷需依個別牙齒、牙槽、頭顏面與全身傷勢由牙醫診斷；本篇不能保證再植成功或治療費用。",
     "牙科急診院所與實際服務時段可能異動，出發前須向院所確認。",
-    "待取得牙醫或急診專業人員審閱。"
-  ]
+    "待取得牙醫或急診專業人員審閱。",
+    "本次為AI輔助再核對，仍待具名適當專業人士獨立審閱。"
+  ],
+  "source_ids": [
+    "avulsed_tooth_vghtpe",
+    "pediatric_dental_vghtpe",
+    "urgent_dental_iadt2020",
+    "urgent_dental_tw2009",
+    "urgent_dental_iadt_index_20261106",
+    "urgent_dental_mohw_directory_20261207",
+    "urgent_dental_mohw_regular_20250303"
+  ],
+  "frequency_assessment": "未找到臺灣恆牙整顆脫落全國發生率；既有6,312名南部青少年多種牙外傷19.9%是盛行比例，不是整顆脫落率。",
+  "statistics_assessed": [
+    {
+      "topic": "臺灣南部15至18歲高中生曾有各類牙齒外傷的盛行比例",
+      "value": {
+        "prevalence_percent": 19.9
+      },
+      "unit": "曾有各類牙齒外傷的盛行比例",
+      "period": "研究於2009年發表；PubMed摘要未載實際收案日期及外傷時間窗",
+      "geographic_scope": "臺灣南部高中生樣本，不是全國估計",
+      "population": "隨機抽樣的6,312名15至18歲高中生",
+      "numerator": "PubMed摘要未提供具牙外傷者的原始人數",
+      "denominator": "6,312名受檢高中生",
+      "denominator_definition": "研究從臺灣南部15至18歲高中生抽樣，並以標準臨床檢查程序及問卷蒐集資料。",
+      "event_definition": "研究報告的創傷性牙齒損傷（TDI）盛行；摘要未提供更細的診斷分類和回溯時間窗，不是恆牙整顆脫落。",
+      "data_type": "橫斷面學生調查，結合臨床檢查與問卷",
+      "source_ids": [
+        "urgent_dental_tw2009"
+      ],
+      "accessed_at": "2026-12-07",
+      "limitations": "僅為南部特定年齡高中生的多類牙外傷盛行資料；摘要未提供原始分子及實際收案時間窗。不能代表全臺人口、成人、目前發生率或恆牙整顆脫落機率。"
+    }
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "specialties": [
+      "牙髓病學",
+      "兒童牙科",
+      "口腔顎面外科",
+      "急診牙科"
+    ],
+    "reason": "恆牙脫落現場處置及兒童／顏面外傷分流仍需具名專業審閱。"
+  },
+  "taiwan_context": "臺灣兒童及成人可能因運動、跌倒、交通事故或撞擊造成牙齒外傷；本次更新衛福部牙醫急診入口頁首日期、資料區時間與附件名單狀態，避免把入口更新誤認為名單更新。"
 }
