@@ -89,7 +89,7 @@ class LivingSupportChapterTests(unittest.TestCase):
  def test_labor_and_debt_procedures_preserve_limits(self):
   texts=bodies()
   for phrase in ('從屬性','不受契約名稱','不是勾一項','民事'):self.assertIn(phrase,texts['TW-07-022'])
-  for phrase in ('第151條','最大債權金融機構','鄉鎮市區','免責','不脫產'):self.assertIn(phrase,texts['TW-07-023'])
+  for phrase in ('第151條','最大債權金融機構','鄉、鎮、市、區調解委員會','免責','不脫產'):self.assertIn(phrase,texts['TW-07-023'])
   for phrase in ('刑事更生保護','消費者債務更生','本人意願'):self.assertIn(phrase,texts['TW-07-019'])
  def test_insurance_and_pension_distinct(self):
   texts=bodies()

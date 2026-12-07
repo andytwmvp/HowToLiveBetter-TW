@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
+import retroactive_audit as audit
 from review_contract import ROOT, validate_runtime
 
 
@@ -143,7 +144,14 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
             for item_id, baseline_item in baseline_items.items()
             if current_items[item_id] != baseline_item
         }
-        self.assertEqual(changed_runtime_ids, changed_entry_ids)
+        cleanup_ids = {
+            row["id"]
+            for row in register["reader_copy_cleanups"]
+            if row.get("id") in changed_runtime_ids
+            and row.get("after_reader_sha256")
+            == audit._reader_fields_sha256(current_items[row["id"]])
+        }
+        self.assertEqual(changed_runtime_ids, changed_entry_ids | cleanup_ids)
 
         baseline_sources = {row["id"]: row for row in baseline_runtime["sources"]}
         current_sources = {row["id"]: row for row in self.runtime["sources"]}
