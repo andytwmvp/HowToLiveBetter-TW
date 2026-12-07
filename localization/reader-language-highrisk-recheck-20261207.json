@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "stage": "第13章狂犬病動物暴露與第25章親友離世後急救、死亡證明及相驗實質再審；第7章法律用語整理",
+  "reviewed_at": "2026-12-07",
+  "review_due_at": "2027-03-07",
+  "baseline_main_sha": "d0b8f1ddea1bc865123b886810889558a7aae4d7",
+  "scope": "重核TW-13-013與TW-25-001的臺灣情境、求援分流、官方統計、現行醫療／刑事法律及來源；更正TW-07-023中與消費者債務清理條例第151條用詞不符的「住居所地」。不新增核心條目或完成數。",
+  "counts_before": {
+    "core_reviewed_entries": 354,
+    "runtime_items": 366,
+    "runtime_sources": 1612,
+    "source_registry": 1695,
+    "json_files_checked": 784,
+    "substantive_rechecks": 484,
+    "reader_copy_cleanups": 433,
+    "publication_ready": false,
+    "core_completed": 354,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 784,
+    "publication_completed_entries": 354,
+    "publication_total_entries": 765
+  },
+  "counts_after": {
+    "core_reviewed_entries": 354,
+    "runtime_items": 366,
+    "runtime_sources": 1618,
+    "source_registry": 1701,
+    "json_files_checked": 786,
+    "substantive_rechecks": 486,
+    "reader_copy_cleanups": 434,
+    "publication_ready": false,
+    "core_completed": 354,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 786,
+    "publication_completed_entries": 354,
+    "publication_total_entries": 765
+  },
+  "new_source_ids": [
+    "care_rabies_aphia_sop_20261207",
+    "care_rabies_aphia_20261130",
+    "ch25_steps_20261207",
+    "ch25_medical_act_76_20261207",
+    "ch25_medical_rules_53_20261207",
+    "ch25_inquest_20261207"
+  ],
+  "updated_source_ids": [],
+  "source_records_reused": [
+    "ch13_animal_report_aphia",
+    "ch13_bleeding_mnd",
+    "ch13_rabies_2026",
+    "ch13_rabies_intro",
+    "ch25_nfa_dacpr",
+    "ch25_nfa_ohca_stats"
+  ],
+  "retired_from_items": [
+    {
+      "id": "TW-13-013",
+      "source_ids": [
+        "ch13_rabies_qna",
+        "care_rabies_aphia_20261031"
+      ]
+    },
+    {
+      "id": "TW-25-001",
+      "source_ids": [
+        "ch25_rescue",
+        "ch25_steps",
+        "ch25_inquest"
+      ]
+    }
+  ],
+  "reader_copy_cleanup": {
+    "id": "TW-07-023",
+    "prior_revision": "d0b8f1ddea1bc865123b886810889558a7aae4d7",
+    "prior_review_sha256": "8d56f1fe2c808762a4be7c054914131374d8352c3df599b18e6f133fe24ab298",
+    "transform": "reader_copy_cleanup_v6",
+    "before_sha256": "e820078cdd8e89c757a828d5d6f4c2f0ef92368e158b87191bec51c2a37d4987",
+    "after_sha256": "49f7f4eac9166c6367c8b2b2528a450b4c641cffa692760647d3e1d5006f83e4",
+    "before_reader_sha256": "241dcf0d912bba0cb7ca642f8ad7f3f6eaccad38e58c38736b5c5720e9bbd435",
+    "after_reader_sha256": "045b88c3733d3ea8993aefea3e2eb890429f5085cd94b7712187669a04035960",
+    "edits": [
+      {
+        "field": "body",
+        "from": "住居所地法院、鄉鎮市區調解委員會",
+        "to": "其住、居所地的法院或鄉、鎮、市、區調解委員會",
+        "occurrences": 1
+      }
+    ]
+  },
+  "source_bundle_path": "localization/tw-edition/sources/reader-language-highrisk-recheck-20261207.json",
+  "source_bundle_sha256": "00be900397ea76c7763dfbd33739e0917782e9c194755e8a7cd528b29e678aa5",
+  "items": [
+    {
+      "id": "TW-13-013",
+      "title": "動物抓咬傷先沖洗十五分鐘，狂犬病疫苗須按臺灣風險評估",
+      "before_sha256": "6ae9d1d7699f1a93a909233fd2c59a5ebc62e1554d4b035734f267999e57ffd7",
+      "after_sha256": "95fc87c0c195159e4bc20cfccc19d9466564faf708d2c5846e9daa115f2caad5",
+      "prior_revision": "d0b8f1ddea1bc865123b886810889558a7aae4d7",
+      "prior_reviewed_at": "2026-11-05",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "dc93cf8a2bfaf15fadbc6ae83c8c642637748e2acbdfda85827e0957d771998f",
+      "reviewed_at": "2026-12-07",
+      "review_due_at": "2027-03-07",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "care_rabies_aphia_sop_20261207",
+        "ch13_rabies_2026",
+        "ch13_bleeding_mnd",
+        "ch13_rabies_intro",
+        "ch13_animal_report_aphia",
+        "care_rabies_aphia_20261130"
+      ],
+      "previous_source_ids": [
+        "ch13_rabies_qna",
+        "ch13_rabies_2026",
+        "ch13_bleeding_mnd",
+        "ch13_rabies_intro",
+        "ch13_animal_report_aphia",
+        "care_rabies_aphia_20261031"
+      ],
+      "new_source_ids": [
+        "care_rabies_aphia_sop_20261207",
+        "care_rabies_aphia_20261130"
+      ],
+      "retired_sources": [
+        {
+          "id": "ch13_rabies_qna",
+          "replacement_ids": [
+            "ch13_rabies_2026",
+            "care_rabies_aphia_sop_20261207"
+          ],
+          "reason": "疾管署原問答的疫苗資格與沖洗說明改由疾管署當期疫苗入口及防檢署現行處理程序分別支持；保留舊來源於歷史版本。",
+          "prior_source_sha256": "12eb833a21cf316f5ab87f5210682fbfc4b50741b55457f3503bc409b119fb58"
+        },
+        {
+          "id": "care_rabies_aphia_20261031",
+          "replacement_ids": [
+            "care_rabies_aphia_20261130"
+          ],
+          "reason": "更新為防檢署2026年11月30日監測報告；舊月報保留在原版本來源中。",
+          "prior_source_sha256": "54e3baa4d767b21b9b0211186702a5186d0a608837496fb3dffab24691bf70d1"
+        }
+      ],
+      "source_records_reused": [
+        "ch13_rabies_intro",
+        "ch13_rabies_2026",
+        "ch13_animal_report_aphia",
+        "ch13_bleeding_mnd"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_rabies_intro",
+          "claim": "動物唾液接觸抓咬傷口、既有傷口或黏膜可構成暴露，狂犬病症狀發作後致死風險極高，暴露後應儘速就醫。",
+          "supporting_passage": "逐段閱讀疾管署疾病介紹後的摘要：國內確認的動物疫情涉及鼬獾、白鼻心等野生動物；暴露後應及時就醫，不能由動物送驗比例推算人類感染風險。",
+          "retrieval_method": "2026-12-07重讀疾管署狂犬病疾病介紹及其暴露後預防入口；未將全球估計或境外病例套作臺灣個人風險。",
+          "title": "疾管署：狂犬病疾病介紹與傳播方式",
+          "url": "https://www.cdc.gov.tw/Category/Page/iHUOIaLSAbQowJjnNGH2uQ",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "care_rabies_aphia_sop_20261207",
+          "claim": "動物抓咬後先用肥皂與大量清水沖洗15分鐘並迅速就醫；不要自行捕捉；咬人犬貓由飼主依防疫機關程序隔離觀察至少10日。",
+          "supporting_passage": "逐段閱讀防檢署標準程序後的摘要：立即沖洗15分鐘、儘速就醫、勿自行捕捉；飼主配合主管機關將抓咬傷人犬貓送隔離觀察至少10天。",
+          "retrieval_method": "2026-12-07直接讀取防檢署程序正文；頁面未標示可確認的發布或更新日，故不推定時效日期。",
+          "title": "防檢署：被疑似罹病動物抓咬傷的標準處理程序",
+          "url": "https://www.aphia.gov.tw/ws.php?id=10997",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "ch13_rabies_2026",
+          "claim": "目前暴露後人用疫苗及HRIG接種對象與服務院所須查疾管署當期頁面並由醫療團隊判定。",
+          "supporting_passage": "疾管署疫苗與HRIG專區提供接種對象、疫苗服務醫院及HRIG儲備醫院入口；主頁最後更新日為2026-09-02，個別附件更新日各異。",
+          "retrieval_method": "2026-12-07重讀疾管署疫苗與HRIG專區，核對主頁最後更新日期及各附件日期不同；不沿用舊問答中的過往接種資格或費用。",
+          "title": "疾管署：115年度疫苗與免疫球蛋白資訊",
+          "url": "https://www.cdc.gov.tw/Category/MPage/rgHQjk8gZoHETGkifRdfeA",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "ch13_animal_report_aphia",
+          "claim": "疑似異常野生動物可通報防檢署狂犬病專線0800-761-590或所在地動物防疫機關。",
+          "supporting_passage": "防檢署通報頁列出0800-761-590及地方動物防疫機關資訊，並建議勿靠近異常動物。",
+          "retrieval_method": "2026-12-07直接讀取防檢署通報專頁的電話及地方機關入口。",
+          "title": "防檢署：狂犬病通報專線與地方動物防疫機關",
+          "url": "https://www.aphia.gov.tw/ws.php?id=11004",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "care_rabies_aphia_20261130",
+          "claim": "2026年1至11月送驗動物檢體1,406件、陽性52件（鼬獾49、白鼻心3）；11月74件、陽性6件；食肉目野生動物咬人通報7件，相關動物3陽性、4陰性、0未捕獲送檢。",
+          "supporting_passage": "防檢署115年11月30日監測PDF第1頁記累計陽性52件（鼬獾49、白鼻心3）；第5頁總數1,406件及11月新增74件、6陽性；第17頁列2026年咬人通報7件，3陽性、4陰性、0未捕獲。",
+          "retrieval_method": "2026-12-07逐表閱讀官方PDF第1、5、17頁；區分動物檢體、陽性數與野生動物咬人通報，不把動物數視為人類病例。",
+          "title": "防檢署：2026年11月狂犬病監測結果",
+          "url": "https://www.aphia.gov.tw/upload/aphia/files/web_structure/10980/Rabies%20ppt%201151130.pdf",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "ch13_bleeding_mnd",
+          "claim": "大量出血先撥119，再依出血部位採取安全止血並等候救護。",
+          "supporting_passage": "國防部全民安全指引列大量出血先撥119，再依出血部位進行緊急止血；各部位禁忌不同。",
+          "retrieval_method": "2026-12-07重讀國防部全民安全指引大量出血章節；正文只保留先求援的分流，不將技術細節寫成完整止血教學。",
+          "title": "國防部全民安全指引：傷患處理與大量出血",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "accessed_at": "2026-12-07"
+        }
+      ],
+      "frequency_assessment": "臺灣有食肉目野生動物狂犬病監測陽性及咬人通報，故抓咬後應按暴露立即沖洗、就醫並由醫療團隊評估。2026年1至11月1,406件送驗動物檢體中52件陽性，並非隨機抽樣；同期間7件野生食肉目咬人通報沒有全部人類暴露分母。現有數據不能估算全體民眾發生率或個人感染機率。",
+      "statistics_assessed": [
+        {
+          "kind": "frequency_not_estimated",
+          "topic": "臺灣動物狂犬病送驗結果與食肉目野生動物咬人通報；非人類感染率",
+          "value": {
+            "submitted_animal_specimens": 1406,
+            "positive_specimens": 52,
+            "positive_ferret_badgers": 49,
+            "positive_masked_palm_civets": 3,
+            "november_specimens": 74,
+            "november_positive": 6,
+            "human_bite_reports_involving_wild_carnivores": 7,
+            "related_animals_positive": 3,
+            "related_animals_negative": 4,
+            "not_captured": 0
+          },
+          "unit": "動物檢體件數、陽性件數；以及野生食肉目動物咬人通報件數",
+          "period": "2026年1月1日至11月30日；單月統計為2026年11月",
+          "geographic_scope": "臺灣全國官方監測資料；陽性動物分佈於公告所列縣市與鄉鎮",
+          "population": "由獸醫所、國立中興大學、屏東科技大學等通報送驗之動物檢體；另列食肉目野生動物咬人通報",
+          "numerator": "1,406件送驗動物檢體中52件陽性（鼬獾49、白鼻心3）；11月74件中6件陽性。2026年食肉目野生動物咬人通報7件，相關動物3件陽性、4件陰性、0件未捕獲送驗。",
+          "denominator": "1,406件動物送驗檢體；咬人通報7件。兩者均不是所有動物或人類暴露的母數。",
+          "denominator_definition": "行政監測中實際收到並檢驗的動物檢體；咬人資料是已通報的野生食肉目動物事件，沒有受咬總人數或所有動物接觸者分母。",
+          "event_definition": "實驗室確認狂犬病陽性的動物檢體；咬人表是與食肉目野生動物接觸並通報的事件，非人類確診病例。",
+          "data_type": "防疫行政監測送驗結果與事件通報，不是隨機抽樣、人口調查或人類病例登錄。",
+          "source_ids": [
+            "care_rabies_aphia_20261130"
+          ],
+          "accessed_at": "2026-12-07",
+          "limitations": "送驗對象受發現、通報及送驗選擇影響，不能推估全部野生動物陽性率；咬人通報也沒有全部暴露人數分母。禁止把52件動物陽性或7件動物咬人通報轉成個人狂犬病感染機率。"
+        }
+      ],
+      "limits": [
+        "2026年送驗動物檢體不是一般動物的隨機樣本；陽性檢體比例不能代表所有野生動物、家犬貓或民眾的暴露風險。",
+        "食肉目野生動物咬人通報數沒有所有接觸者或暴露人數分母，無法計算人類感染率或個人機率。",
+        "疾管署不同疫苗與HRIG附件更新時間各異，資格、庫存、費用及療程須由醫療團隊按就診當時資料確認。",
+        "本次為AI輔助來源再核對，尚未取得感染科、急診、獸醫及動物防疫專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "感染科",
+          "急診醫學",
+          "獸醫",
+          "動物防疫"
+        ],
+        "reason": "狂犬病暴露處置、疫苗與免疫球蛋白資格及人畜共通防疫協作仍需具名專業人士獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-013.json",
+      "review_sha256": "34ebfd5affd10502f3149eb487e3a58b11d93acb4c29bb89382c67d8dde53b34",
+      "source_bundle_path": "localization/tw-edition/sources/reader-language-highrisk-recheck-20261207.json",
+      "source_bundle_sha256": "00be900397ea76c7763dfbd33739e0917782e9c194755e8a7cd528b29e678aa5",
+      "body": "<!-- TW-ID: TW-13-013 -->\n\n# 動物抓咬傷先沖洗十五分鐘，狂犬病疫苗須按臺灣風險評估\n\n## 適用情境與第一步\n\n居家、巷弄、農地、郊山或旅途中被犬、貓、鼬獾、白鼻心、蝙蝠等哺乳動物抓咬，或唾液沾到破皮處及眼口黏膜，都先以可能暴露處理；看不見深傷或沒有流血，不代表一定不必評估。先離開動物可攻擊的範圍，不追捕或徒手碰觸牠。\n\n## 臺灣實作與下一步\n\n若有大量出血或其他立即生命危險，先撥119並依派遣指示止血；安全後再清洗傷口。其餘抓咬傷立即用肥皂和大量流動清水沖洗至少15分鐘，儘速就醫。眼睛或口腔黏膜接觸唾液時，以大量清水沖洗並立即就醫，不把肥皂或消毒劑灌入眼內。向醫療人員說明發生時間、地點、動物種類、接觸方式、傷口位置，以及過去的破傷風和狂犬病疫苗紀錄。\n\n被抓咬的犬貓應由飼主依防疫機關程序隔離觀察至少10日。傷者是否需要狂犬病疫苗或免疫球蛋白，由醫療團隊依動物種類、接觸方式、地點及個人接種史評估；不要等觀察結果才就醫。野生動物、蝙蝠或境外暴露不能套用犬貓的觀察方式。不要把咬人的動物帶進醫院，也不要自行捕捉；疑似異常野生動物可撥防檢署狂犬病通報專線0800-761-590，或聯絡所在地動物防疫機關。\n\n目前疾管署的「疫苗與HRIG」專區列有暴露後疫苗與免疫球蛋白接種對象及服務院所，資格和院所資訊可能更新；請由醫療團隊依現行資料判斷，不自行決定療程或停針。\n\n## 成本與可期待的效益\n\n沖洗傷口只需大量清水和肥皂，不必先買特殊用品。是否需要清創、破傷風處置、狂犬病疫苗或免疫球蛋白，由醫師按暴露風險和現行規定處理；實際費用及健保適用情形請向院所確認。及早沖洗與就醫可以減少延誤評估的風險，但不能保證沒有細菌感染、破傷風或其他傷害。\n\n## 限制與常見誤解\n\n家犬貓、野生哺乳動物、蝙蝠和境外暴露的風險及處理方式不同。不要因為傷口小、動物看起來健康或尚在觀察期，就自行排除就醫。臺灣狂犬病動物監測是送驗資料，不是一般動物的隨機抽樣，也沒有提供所有人類抓咬暴露的分母，不能換算個人感染機率。\n\n防檢署截至2026年11月30日的監測資料顯示，2026年1至11月共檢驗1,406件動物檢體，其中52件陽性（鼬獾49件、白鼻心3件）；11月新增74件送驗、6件陽性。這是送驗動物檢體的監測結果，不是一般動物的隨機抽樣。同期食肉目野生動物咬人通報7件，相關動物中3件陽性、4件陰性；這些數字沒有所有人類暴露的分母，也不代表人類感染病例或個人感染機率。\n\n## 參考資料\n\n- [疾管署：狂犬病疾病介紹](https://www.cdc.gov.tw/Category/Page/iHUOIaLSAbQowJjnNGH2uQ)：說明唾液可經抓咬傷口、既有傷口或黏膜進入人體，動物抓咬後應儘速處理。\n- [防檢署：疑似罹病動物抓咬傷的標準處理程序](https://www.aphia.gov.tw/ws.php?id=10997)：傷口沖洗15分鐘、迅速就醫、不要自行捕捉動物；犬貓觀察由飼主依防疫機關程序配合。\n- [疾管署：疫苗與HRIG接種對象及服務院所](https://www.cdc.gov.tw/Category/MPage/rgHQjk8gZoHETGkifRdfeA)：查詢現行暴露後接種對象、疫苗服務院所及免疫球蛋白儲備院所。\n- [防檢署：狂犬病通報專線與地方動物防疫機關](https://www.aphia.gov.tw/ws.php?id=11004)：疑似異常動物通報電話0800-761-590，並列各縣市動物防疫機關聯絡方式。\n- [防檢署：2026年11月狂犬病監測結果](https://www.aphia.gov.tw/upload/aphia/files/web_structure/10980/Rabies%20ppt%201151130.pdf)：列出2026年1至11月動物檢驗、陽性案例及食肉目野生動物咬人通報；不是人類感染率。\n- [國防部全民安全指引：大量出血處理](https://prepare.mnd.gov.tw/casualty-care-procedures)：大量出血立即撥119並依出血部位止血。\n"
+    },
+    {
+      "id": "TW-25-001",
+      "title": "先確認急救需求，再依死亡情形分流醫療與司法相驗",
+      "before_sha256": "2055a10dda665a388e4fa19eac0a928b3211b9a50902151e57d95e4e09d8c0d8",
+      "after_sha256": "18683e4f7634414a33d5ae4a79671f0177c16ab44a30344859466db82903b7a2",
+      "prior_revision": "d0b8f1ddea1bc865123b886810889558a7aae4d7",
+      "prior_reviewed_at": "2026-10-25",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e0b899add3b982479eceeffae587663dd0248a8792cfb07778dc111ccb182c0c",
+      "reviewed_at": "2026-12-07",
+      "review_due_at": "2027-03-07",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch25_steps_20261207",
+        "ch25_medical_act_76_20261207",
+        "ch25_medical_rules_53_20261207",
+        "ch25_inquest_20261207",
+        "ch25_nfa_dacpr",
+        "ch25_nfa_ohca_stats"
+      ],
+      "previous_source_ids": [
+        "ch25_rescue",
+        "ch25_steps",
+        "ch25_inquest",
+        "ch25_nfa_dacpr",
+        "ch25_nfa_ohca_stats"
+      ],
+      "new_source_ids": [
+        "ch25_steps_20261207",
+        "ch25_medical_act_76_20261207",
+        "ch25_medical_rules_53_20261207",
+        "ch25_inquest_20261207"
+      ],
+      "retired_sources": [
+        {
+          "id": "ch25_rescue",
+          "replacement_ids": [
+            "ch25_nfa_dacpr"
+          ],
+          "reason": "文章改用消防署全國急救資訊支持先行求援，移除單一地方消防局來源；舊來源保留於歷史版本。",
+          "prior_source_sha256": "ef7c87fd382532ebd65082bc71229356e0b9a45ebb03a2b88d39e7ff33147853"
+        },
+        {
+          "id": "ch25_steps",
+          "replacement_ids": [
+            "ch25_steps_20261207"
+          ],
+          "reason": "更新我的E政府程序導航來源日期與內容；舊來源保留於歷史版本。",
+          "prior_source_sha256": "19891aa1a537d59e8869aa6448148efccae57cc8ee19ff76d33d692428a5daff"
+        },
+        {
+          "id": "ch25_inquest",
+          "replacement_ids": [
+            "ch25_inquest_20261207"
+          ],
+          "reason": "更新為直接查核刑事訴訟法第218條的現行法規頁面；舊來源保留於歷史版本。",
+          "prior_source_sha256": "546485eb135da56243f89cbd530d9631d6c3b5cd4ac3dd4cda0da620de79b18b"
+        }
+      ],
+      "source_records_reused": [
+        "ch25_nfa_dacpr",
+        "ch25_nfa_ohca_stats"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch25_steps_20261207",
+          "claim": "我的E政府於2026-12-01更新的程序導航，概分院內死亡、在家疾病或自然死亡、意外或其他事故；在家聯絡衛生所，事故向警察求助。",
+          "supporting_passage": "頁面列「因病在醫院死亡」由醫院開立；「在家生病或自然死亡」通知衛生所後由醫師到宅相驗；「意外或其他事故死亡」向警察報案後依檢察官等權責人員程序處理。",
+          "retrieval_method": "2026-12-07直接讀取我的E政府頁面；記錄頁面更新日2026-12-01，並將其定位為導航總覽，不推定各縣市細節一致。",
+          "title": "我的E政府：親友離世之後，需要處理哪些事情（2026-12-01更新）",
+          "url": "https://www.gov.tw/News_Content_26_402190",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "ch25_medical_act_76_20261207",
+          "claim": "對醫療院所診治的病人，除法令規定理由外不得拒絕開立死亡證明書；非病死或可疑非病死須報請檢察機關依法相驗。",
+          "supporting_passage": "醫療法第76條明文記載醫院、診所對其診治病人不得無法令理由拒絕死亡證明書，並應對非病死或可疑非病死者報請檢察機關依法相驗。",
+          "retrieval_method": "2026-12-07直接查閱醫療法第76條；未把法規資料庫整編截止日當成公告或施行日。",
+          "title": "醫療法第76條：死亡證明書與可疑非病死通報",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=76&pcode=L0020021",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "ch25_medical_rules_53_20261207",
+          "claim": "原診治院所、就診或轉診途中死亡，以及無法取得原證明時，法規分別規定開立或由所在地衛生所／指定醫療機構檢驗開立。",
+          "supporting_passage": "醫療法施行細則第53條第一至四項分別規定診治病人死亡、轉診途中死亡，以及其他情形無法取得證明時的檢驗及開立方式。",
+          "retrieval_method": "2026-12-07直接讀取醫療法施行細則第53條；沒有將一般程序概化成所有在家個案均由同一單位到宅。",
+          "title": "醫療法施行細則第53條：死亡證明書開立情形",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=L0020023",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "ch25_inquest_20261207",
+          "claim": "非病死或可疑為非病死者依法由該管檢察官速行相驗；家屬不需先自行證明犯罪。",
+          "supporting_passage": "刑事訴訟法第218條規定遇有非病死或可疑為非病死者，該管檢察官應速相驗，並列明可依法命相關法定人員執行或會同。",
+          "retrieval_method": "2026-12-07直接讀取刑事訴訟法第218條現行條文；不將所有死因不明或所有居家死亡一律描述成犯罪。",
+          "title": "刑事訴訟法第218條：非病死或可疑非病死相驗",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=218&pcode=C0010001",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "ch25_nfa_dacpr",
+          "claim": "對方無反應或呼吸不正常時撥119，開擴音、不掛斷，依派遣員指示並請旁人取AED。",
+          "supporting_passage": "消防署民眾版CPR資訊說明撥119、不掛斷及聽從派遣指導；正文未將該頁改寫成完整CPR訓練。",
+          "retrieval_method": "2026-12-07重讀消防署民眾版成人CPR與119求援說明；只用於急救求援分流。",
+          "title": "內政部消防署：民眾版成人CPR常見問答",
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=905&code=list&flag=detail&ids=21",
+          "accessed_at": "2026-12-07"
+        },
+        {
+          "source_id": "ch25_nfa_ohca_stats",
+          "claim": "消防署113年度（2024）全國消防機關統計列到院前心肺功能停止急救成功6,301人及康復出院1,249人。",
+          "supporting_passage": "消防署2025-02-28發布的113年緊急救護統計分析寫出6,301名急救成功者及1,249名康復出院者；這是全國消防機關行政結果計數。",
+          "retrieval_method": "2026-12-07重讀消防署消防月刊2025-02-28統計分析文字；未把案件結果人數換算為個人發生率，表格圖片母數不作個人風險依據。",
+          "title": "內政部消防署：全國消防機關113年緊急救護統計分析",
+          "url": "https://mag.nfa.gov.tw/article.php?id=3885",
+          "accessed_at": "2026-12-07"
+        }
+      ],
+      "frequency_assessment": "本批沒有找到可將所有居家死亡或死亡證明需求換算成個人發生率的同口徑分母。消防署2024年OHCA統計提供救護案件結果計數，不是全人口死亡或發生率；死亡處理指引依安全與法律分流，不以頻率取代急救優先順序。",
+      "statistics_assessed": [
+        {
+          "kind": "frequency_not_estimated",
+          "topic": "臺灣消防機關到院前心肺功能停止（OHCA）救護結果；非一般人口死亡發生率",
+          "value": {
+            "ems_ohca_emergency_successful_cases": 6301,
+            "discharged_alive": 1249
+          },
+          "unit": "消防機關記錄之人數／個案結果計數",
+          "period": "2024年（民國113年）",
+          "geographic_scope": "全國消防機關統計（含港務消防大隊）",
+          "population": "由消防機關執行緊急救護並記錄為OHCA的傷病患；非所有人口、所有死亡或所有在家死亡者",
+          "numerator": "行政報告列6,301名OHCA急救成功者、1,249名康復出院者；兩者是不同救護結果指標。",
+          "denominator": "報告文字列示上述人數；未提供一般人口或所有居家死亡者分母。文中即使另列消防機關OHCA急救成功率，也不能轉成個人年度風險。",
+          "denominator_definition": "全國消防機關OHCA救護案件之行政統計口徑；不是全人口或單一家庭的暴露母數。",
+          "event_definition": "消防機關記錄的OHCA緊急救護、急救成功及康復出院結果；不是死亡證明或所有死亡事件。",
+          "data_type": "消防機關年度行政救護統計分析。",
+          "source_ids": [
+            "ch25_nfa_ohca_stats"
+          ],
+          "accessed_at": "2026-12-07",
+          "limitations": "案件結果計數只能描述消防救護系統服務對象，不代表全體人口的OHCA發生率、居家死亡率或個人存活機率。正文先提供119急救和後續辦理分流。"
+        }
+      ],
+      "limits": [
+        "我的E政府是全國程序導航，實際到宅確認、文件與辦理順序可能依縣市不同；應向所在地衛生所或主管機關詢問。",
+        "消防署2024年統計是消防機關OHCA急救結果人數，不是一般人口死亡率或個人風險。",
+        "本次為AI輔助來源再核對，尚未取得急診醫療、法醫／相驗、醫療法律及地方衛生行政專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "急診醫學",
+          "法醫／相驗",
+          "醫療法律",
+          "地方衛生行政"
+        ],
+        "reason": "急救分流、死亡證明及地方相驗流程涉及醫療、法律與行政實務，仍需具名專業人士獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-25-001.json",
+      "review_sha256": "71f46e35a11c2f4e88958acf95142b22926e56f475968f86a617d41a6fda7939",
+      "source_bundle_path": "localization/tw-edition/sources/reader-language-highrisk-recheck-20261207.json",
+      "source_bundle_sha256": "00be900397ea76c7763dfbd33739e0917782e9c194755e8a7cd528b29e678aa5",
+      "body": "<!-- TW-ID: TW-25-001 -->\n\n# 先確認急救需求，再依死亡情形分流醫療與司法相驗\n\n## 適用情境與第一步\n\n發現親友沒有反應、呼吸不正常或無法確認是否有正常呼吸時，先確保現場安全並立即撥119。報出地址、樓層與入口，說明對方的反應及你看到的呼吸；不確定就直接告訴接線員。手機開擴音、先不要掛斷，依派遣員指示處理；若有旁人在場，請他去拿附近的AED。不要僅憑摸起來冰冷、年紀大或聽旁人說已經走了，就自行停止求救；也不要為保留現場而耽誤救命。\n\n## 死亡確認後的處理\n\n由醫療人員確認死亡後，再依情況找辦理窗口：\n\n- 若死者曾在醫院或診所接受診治，先聯絡原院所詢問死亡證明書。醫療法規定，醫療院所對其診治的病人，除法律另有規定外，不得拒絕開立死亡證明書。\n- 若在家中因病或看似自然死亡，先聯絡所在地衛生所詢問程序。我的E政府目前列出的流程是由衛生所安排醫師到宅確認；若無法由原診治院所取得證明，法規另有由衛生所或地方政府指定醫療機構檢驗並開立的情形。實際安排依所在地窗口說明。\n- 若是意外、暴力，或死亡經過不明且有外力或其他疑點，先聯絡警方，由權責機關判斷是否依法相驗。刑事訴訟法第218條規定，非病死或可疑為非病死者由檢察官相驗；家屬不必先自行證明犯罪才求助。\n\n記下受理單位、承辦人及聯絡時間。辦理時程和個別服務費用依所在地及實際服務而異，先向衛生所、警方、醫療院所或殯葬服務提供者確認。\n\n## 成本與預期效益\n\n先聯絡119、正式醫療及警政窗口，不必先購買禮儀套裝才有資格求助。接運、保存或其他殯葬服務的收費與時間依地區及業者而異；委託前先問清項目、費用並索取收據。依正式窗口分流能減少找錯證明或相驗單位的風險，但不能保證當天完成或立即確定死因。\n\n## 限制與容易誤讀的地方\n\n需要救援或避開立即危險時以安全為先。其餘情形在警方、醫療人員確認前，不任意搬動遺體、清洗或丟棄現場物品，也不要讓未經家屬確認的業者先行接運。獨居、在家或高齡本身，不代表已判定自然死亡或犯罪；境外死亡與傳染病事件另有程序。各縣市的到宅確認安排及殯葬服務項目可能不同，需向所在地窗口確認。\n\n## 統計背景與解讀\n\n消防署113年度（2024年）全國消防機關統計列出到院前心肺功能停止急救成功6,301人、康復出院1,249人。這是消防救護體系記錄的案件結果，不是全體人口的死亡或發生率，也不能換算成個人或家庭的年度風險；遇到緊急情況仍以立即撥119為先。\n\n## 參考資料\n\n- [我的E政府：親友離世之後，需要處理哪些事情](https://www.gov.tw/News_Content_26_402190)：整理醫院、在家自然死亡及意外事故等常見窗口；各地實際流程仍依所在地主管機關說明。\n- [醫療法第76條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=76&pcode=L0020021)：醫療院所對其診治病人的死亡證明書及非病死、可疑非病死的通報規定。\n- [醫療法施行細則第53條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=L0020023)：說明就診或轉診途中死亡，以及無法從原診治院所取得證明時的處理方式。\n- [刑事訴訟法第218條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=218&pcode=C0010001)：非病死或可疑為非病死者的相驗程序。\n- [內政部消防署：民眾版成人CPR常見問答](https://www.nfa.gov.tw/cht/index.php?article_id=905&code=list&flag=detail&ids=21)：撥119後開擴音、不要掛斷並聽從派遣員指示；本文不以該頁取代完整CPR教學。\n- [內政部消防署：113年度全國消防機關緊急救護統計分析](https://mag.nfa.gov.tw/article.php?id=3885)：列出2024年到院前心肺功能停止急救成功與康復出院人數；是行政案件結果，不能換算個人發生機率。\n\n法規資料依全國法規資料庫查閱日所示現行條文；個案證明、相驗及地方辦理方式仍由權責單位確認。\n"
+    }
+  ],
+  "publication_ready": false
+}

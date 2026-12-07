@@ -17,8 +17,9 @@ IDS = {f'TW-13-{n:03}' for n in (13, 34, 35, 42, 47)}
 class BitesTicksWaterAssaultAmputationTests(unittest.TestCase):
     def test_actionable_safety_boundaries(self):
         b = {i['id']: i['body'] for i in validate_runtime()['items']}
-        for text in ('大量出血', '撥119', '止血', '黏膜', '至少15分鐘', '1,332件', '46件', '不能換算個人感染機率'):
+        for text in ('大量出血', '撥119', '止血', '黏膜', '至少15分鐘', '1,406件', '52件', '不能換算個人感染機率'):
             self.assertIn(text, b['TW-13-013'])
+        self.assertNotIn('1,332件', b['TW-13-013'])
         for text in ('儘快移除', '不要扭轉', '不要等商業蜱蟲檢測結果', '商業蜱蟲檢測'):
             self.assertIn(text, b['TW-13-034'])
         for text in ('不要直接取溪水、山泉水煮食或飲用', '煮沸、消毒錠和一般濾水器都不能保證安全',
