@@ -1,39 +1,97 @@
 {
   "id": "TW-NAV-002",
   "jurisdiction": "TW",
-  "reviewer": "ChatGPT（臺灣官方來源之AI輔助核對，非專業簽證）",
-  "reviewed_at": "2026-10-20",
-  "review_due_at": "2027-01-15",
+  "reviewer": "ChatGPT（臺灣官方來源逐主張AI輔助核對，非專業簽證）",
+  "reviewed_at": "2026-12-08",
+  "review_due_at": "2027-03-08",
   "target_path": "localization/tw-edition/runtime.json",
-  "target_sha256": "7f7a9035d3e250f8dbd59a0d35a3240daedc05f62510203adaa6acbc4870a631",
+  "target_sha256": "85f47e95905cbc69ebd14b53120bdcfd621f9ad0a4ff8c34a94244c919fec190",
   "source_checks": [
     {
-      "url": "https://www.mohw.gov.tw/cp-2704-85748-1.html",
-      "claim": "疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
-      "supporting_passage": "編輯摘要（非引文）：疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
-      "accessed_at": "2026-10-20",
-      "retrieval_method": "本輪實讀官方HTML指定相關段落，編者獨立摘要，非逐字引文；未採整頁所有醫療操作。"
-    },
-    {
+      "source_id": "nav_deaths_2025",
+      "title": "衛福部：114年死因統計結果分析第1至3頁",
       "url": "https://www.mohw.gov.tw/dl-100895-54a44151-2be8-48d7-a1b7-6914bb0ad75d.html",
-      "claim": "2025腦血管疾病死亡12425人、粗死亡率每十萬53.2；心臟疾病（高血壓性疾病除外）22907人、每十萬98.1。非新發中風、急性心肌梗塞或個人機率。",
-      "supporting_passage": "編輯摘要（非引文）：2025腦血管疾病死亡12425人、粗死亡率每十萬53.2；心臟疾病（高血壓性疾病除外）22907人、每十萬98.1。非新發中風、急性心肌梗塞或個人機率。",
-      "accessed_at": "2026-10-20",
-      "retrieval_method": "34頁官方PDF本輪實讀第1至3頁，第3頁表1已目視；不宣稱其餘31頁全文查核。"
+      "claim": "2025年臺灣全國腦血管疾病與心臟疾病死亡人數及粗死亡率。",
+      "supporting_passage": "衛福部114年死因統計結果分析第3頁表1列腦血管疾病死亡12,425人、粗死亡率53.2/十萬人口；心臟疾病（高血壓性疾病除外）死亡22,907人、98.1/十萬人口。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "以衛福部官方報告搜尋索引取得第3頁表格並逐項核對死因名稱、死亡人數與粗死亡率；不把死亡資料當成新發事件率。"
     },
     {
-      "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
-      "claim": "失去意識無反應先請人打119，等待時確認正常呼吸；無呼吸持續CPR、取AED並按語音，僅採失去意識段，不採毒化事故喝水等其他段落。",
-      "supporting_passage": "編輯摘要（非引文）：失去意識無反應先請人打119，等待時確認正常呼吸；無呼吸持續CPR、取AED並按語音，僅採失去意識段，不採毒化事故喝水等其他段落。",
-      "accessed_at": "2026-10-20",
-      "retrieval_method": "本輪實讀官方HTML指定相關段落，編者獨立摘要，非逐字引文；未採整頁所有醫療操作。"
+      "source_id": "ch01_hpa_cardiac_stroke_202603",
+      "title": "國健署：低溫來襲，心血管急症與中風徵兆",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19830",
+      "claim": "胸悶、胸痛、心悸、呼吸困難、噁心、冒冷汗、頭暈或暈厥等心臟病症狀應立即119，不自行開車並記下時間。",
+      "supporting_passage": "國健署2026-02-06更新頁列上述心臟病症狀，建議勿自行開車、立即撥119並記下發作時間。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "直接閱讀國健署官方HTML第451-462行；只採急症警訊與求援行動，不把寒冷溫差的背景敘述寫成個人急症機率。"
+    },
+    {
+      "source_id": "mohw_public_cpr_aed_2021",
+      "title": "衛生福利部：民眾版心肺復甦術參考指引摘要表",
+      "url": "https://dep.mohw.gov.tw/doma/dl-13882-22bd0839-e9ad-45b6-8665-1bdd2344446a.html",
+      "claim": "現場安全、患者無反應後先打119並開擴音聽指示，再確認呼吸；無正常呼吸或無法確定時進行胸外按壓與AED。",
+      "supporting_passage": "衛福部2021-04-23修訂指引列先確認現場安全、無反應後先打119與取得AED並聽指示，之後檢查呼吸；沒有呼吸或幾乎沒有正常呼吸時胸外按壓，無法確定時開始按壓。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "直接閱讀衛福部公開民眾版CPR+AED指引表格第12-29行及簡易流程圖第83-141行；正文不取代119派遣員即時指示，也不展開兒童或嬰兒的操作細節。"
+    },
+    {
+      "source_id": "nav_mohw_death_rate_definition_20261208",
+      "title": "衛福部統計處：死因統計相關問題",
+      "url": "https://dep.mohw.gov.tw/dos/cp-5196-61330-113.html",
+      "claim": "粗死亡率分母為年中人口；公式是死亡數除以年中人口再乘十萬。",
+      "supporting_passage": "衛福部統計處問答第27行列死亡率（每十萬人口）=(死亡數/年中人口數)×100,000；頁面最後更新日為2026-12-02。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "直接閱讀衛福部統計處官方問答，核對公式及年中人口分母；不以此推論死亡率等同發生率或個人機率。"
     }
   ],
-  "localization_changes": "不等15分鐘、量測或藥效；無反應且無正常呼吸119及CPR/AED分流；心臟死因不當心肌梗塞率。",
-  "review_method": "台灣實際求救與避難情境、死因統計定義及指定HTML段落實質再核對；非專家驗收。",
+  "localization_changes": "把心臟警訊後立即119及發作時間放在最前；依衛福部民眾版CPR流程改成無反應後先119、開擴音、再確認呼吸並分流胸外按壓／AED；移除不適合當本導航求援依據的泛用來源，補上統計分母及非急性心肌梗塞率限制。",
+  "review_method": "逐條重讀main正文、2026-10-20審閱及其來源；直接核對國健署中風警訊、國健署心臟警訊、健保署中風症狀與求援、臺大醫院最後正常時間、衛福部民眾版CPR流程、2025全國死因表及統計處死亡率分母。剔除來源頁面中不適用的門診泛稱、硝酸甘油後等待及舊治療時限；未進行正式專業審查。",
   "limits": [
-    "不設「先等滿15分鐘」的求助門檻。本頁不判斷病因，不指示自行服用未經醫師開立的藥物。",
-    "AI來源核對非醫療、救護、災防、法律或著作權專業簽證；未實測報案、真實避難、App、設施當下開放；不保證治療或救援結果。"
+    "本頁不診斷病因，也不取代119派遣員或醫療人員判斷；不要自行新增、加量或服用他人的藥物。",
+    "本次為AI輔助官方來源核對，未取得醫師、神經科、急診或救護專業人員獨立審閱；未在真實急救情境實測，請依119派遣員即時指示。"
   ],
-  "target_kind": "runtime_body"
+  "target_kind": "runtime_body",
+  "source_reviewed_sha256": "85f47e95905cbc69ebd14b53120bdcfd621f9ad0a4ff8c34a94244c919fec190",
+  "source_ids": [
+    "nav_deaths_2025",
+    "ch01_hpa_cardiac_stroke_202603",
+    "mohw_public_cpr_aed_2021",
+    "nav_mohw_death_rate_definition_20261208"
+  ],
+  "prior_review_sha256": "eebe7f94963ba53ca35ecc7f17fad4da2b63ebf4413b7cdafc2a8f127fd71c65",
+  "source_bundle_path": "localization/tw-edition/sources/nav-stroke-cardiac-recheck-20261208.json",
+  "source_bundle_sha256": "b2a7ce0ba8f9935953c180c3319a42d492792b7b7d90cc8ae3eccb392ea13ddf",
+  "frequency_assessment": "心臟急症可能危及生命，故採警訊即求援，不設等候門檻。2025年全國心臟疾病死亡數與粗死亡率涵蓋多種心臟死因；本次未取得與上述警訊同一定義的急性心肌梗塞／院外心跳停止發生率及暴露分母，不推估個人風險。",
+  "statistics_assessed": [
+    {
+      "kind": "cause_specific_death_count_and_crude_mortality",
+      "topic": "2025年全國心臟疾病（高血壓性疾病除外）死亡；非急性心肌梗塞或OHCA發生率",
+      "value": {
+        "deaths": 22907,
+        "crude_death_rate_per_100000": 98.1
+      },
+      "unit": "死亡人數；每十萬人口粗死亡率",
+      "period": "2025（民國114年）",
+      "geographic_scope": "臺灣全國",
+      "population": "全年齡人口；死亡依死因登記分類",
+      "numerator": 22907,
+      "denominator": "2025年年中全國人口；此為粗死亡率分母，不是胸痛、急性心肌梗塞或OHCA暴露母數",
+      "denominator_definition": "衛福部統計處：死亡數除以年中人口數，再乘100,000",
+      "event_definition": "死亡登記之心臟疾病（高血壓性疾病除外）類別，涵蓋多種心臟疾病；不是急性心肌梗塞、院外心跳停止或胸痛事件",
+      "data_type": "全國死因行政登記與粗死亡率；非抽樣調查或特定急症登錄",
+      "source_ids": [
+        "nav_deaths_2025",
+        "nav_mohw_death_rate_definition_20261208"
+      ],
+      "accessed_at": "2026-12-08",
+      "limitations": "沒有與心臟急症警訊相配的全國新發事件與暴露母數；廣義心臟疾病死因數及粗死亡率不可換算急性心肌梗塞或個人胸痛風險。"
+    }
+  ],
+  "taiwan_context": "依臺灣119緊急醫療救護系統處理疑似心臟急症；患者倒地時可用手機開擴音讓派遣員指導，請旁人取AED，並依民眾版CPR指引先求援再快速評估呼吸。",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "scope": "神經科／急診／救護專業人員核閱急症文字及119分流"
+  }
 }
