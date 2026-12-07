@@ -1,46 +1,127 @@
 {
   "id": "TW-NAV-001",
   "jurisdiction": "TW",
-  "reviewer": "ChatGPT（臺灣官方來源之AI輔助核對，非專業簽證）",
-  "reviewed_at": "2026-10-20",
-  "review_due_at": "2027-01-15",
+  "reviewer": "ChatGPT（臺灣官方來源逐主張AI輔助核對，非專業簽證）",
+  "reviewed_at": "2026-12-08",
+  "review_due_at": "2027-03-08",
   "target_path": "localization/tw-edition/runtime.json",
-  "target_sha256": "21eb3414a4a1742790f0b39baa2bf2eb84efc9b2ad892c3f27c385037c2e6567",
+  "target_sha256": "f9be74f9fc89523b2c587575b6b6ab5d9382f71607a3acd344ef215fcbead681",
   "source_checks": [
     {
-      "url": "https://www.mohw.gov.tw/cp-2704-85748-1.html",
-      "claim": "疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
-      "supporting_passage": "編輯摘要（非引文）：疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
-      "accessed_at": "2026-10-20",
-      "retrieval_method": "本輪實讀官方HTML指定相關段落，編者獨立摘要，非逐字引文；未採整頁所有醫療操作。"
-    },
-    {
+      "source_id": "nav_deaths_2025",
+      "title": "衛福部：114年死因統計結果分析第1至3頁",
       "url": "https://www.mohw.gov.tw/dl-100895-54a44151-2be8-48d7-a1b7-6914bb0ad75d.html",
-      "claim": "2025腦血管疾病死亡12425人、粗死亡率每十萬53.2；心臟疾病（高血壓性疾病除外）22907人、每十萬98.1。非新發中風、急性心肌梗塞或個人機率。",
-      "supporting_passage": "編輯摘要（非引文）：2025腦血管疾病死亡12425人、粗死亡率每十萬53.2；心臟疾病（高血壓性疾病除外）22907人、每十萬98.1。非新發中風、急性心肌梗塞或個人機率。",
-      "accessed_at": "2026-10-20",
-      "retrieval_method": "34頁官方PDF本輪實讀第1至3頁，第3頁表1已目視；不宣稱其餘31頁全文查核。"
+      "claim": "2025年臺灣全國腦血管疾病與心臟疾病死亡人數及粗死亡率。",
+      "supporting_passage": "衛福部114年死因統計結果分析第3頁表1列腦血管疾病死亡12,425人、粗死亡率53.2/十萬人口；心臟疾病（高血壓性疾病除外）死亡22,907人、98.1/十萬人口。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "以衛福部官方報告搜尋索引取得第3頁表格並逐項核對死因名稱、死亡人數與粗死亡率；不把死亡資料當成新發事件率。"
     },
     {
+      "source_id": "nav_last_normal",
+      "title": "臺大醫院：時間急症之緊急處置（只採腦中風段）",
       "url": "https://www.ntuh.gov.tw/RMC/Fpage.action?fid=7843",
-      "claim": "腦中風辨識要確認最後正常時間並盡速送醫；只採此段，不採同頁先服NTG等候五分鐘、全球推估或舊療程給付。",
-      "supporting_passage": "編輯摘要（非引文）：腦中風辨識要確認最後正常時間並盡速送醫；只採此段，不採同頁先服NTG等候五分鐘、全球推估或舊療程給付。",
-      "accessed_at": "2026-10-20",
-      "retrieval_method": "本輪實讀官方HTML指定相關段落，編者獨立摘要，非逐字引文；未採整頁所有醫療操作。 只採中風段的最後正常時間，不採同頁NTG後等五分鐘、全球推估或舊給付時窗。"
+      "claim": "疑似中風需提供最後正常時間；該來源同頁的硝酸甘油等候五分鐘與治療時窗不作本導航依據。",
+      "supporting_passage": "臺大醫院腦中風段指出急性中風需確認最後正常時間並盡速送醫；同頁另有心臟NTG後等候和舊治療時窗，本導航不採用。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "直接閱讀臺大醫院2024時間急症頁第44-47行；本次僅取最後正常時間資訊，明確排除同頁『先用NTG、5分鐘後再評估』及舊有治療時窗／速度目標。"
     },
     {
-      "url": "https://ihealth.vghtpe.gov.tw/media/513",
-      "claim": "2025年修訂衛教列出突然失衡、看東西兩個影像、眼睛突然看不見等警訊，檢查需醫師評估。",
-      "supporting_passage": "編輯摘要（非引文）：2025年修訂衛教列出突然失衡、看東西兩個影像、眼睛突然看不見等警訊，檢查需醫師評估。",
-      "accessed_at": "2026-10-20",
-      "retrieval_method": "本輪web工具取得官方HTML文字全文，實讀2025-04-24修訂標示及症狀段（失衡／視物重影）；直接HTTPS另回403，不繞過、不宣稱影片實看。突發症狀不採同頁可門診的泛稱分流。"
+      "source_id": "hpa_stroke_signs_20261208",
+      "title": "國民健康署：3大關鍵行動 預防中風 守護腦健康",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19537",
+      "claim": "突然失衡、走路困難、視力模糊、頭痛、意識混亂、言語或理解困難及肢體無力麻木都可能是中風警訊，任一項出現立即撥119。",
+      "supporting_passage": "國健署2025-10-28更新頁列出突然頭暈不平衡及走路困難、臉手腳無力或麻木、視力模糊、不明原因頭痛、意識混亂、言語表達或理解障礙；任一症狀出現應立即撥119。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "直接閱讀國健署官方HTML正文第474行附近警訊段及頁面發布／更新日期；採用症狀辨識與119分流，不從該頁預防內容推論個人發生機率。"
+    },
+    {
+      "source_id": "ch13_hpa_stroke_20261028",
+      "title": "衛福部國民健康署：預防中風關鍵5招 辨識徵兆分秒必爭",
+      "url": "https://www.mohw.gov.tw/cp-16-88307-1.html",
+      "claim": "常見FAST警訊須立即119並記下時間；送醫前不自行服阿斯匹靈、餵水、食物或藥物。",
+      "supporting_passage": "衛福部／國健署2026-10-28更新頁列突發嘴角歪斜、單側手腳無力或說話不清應撥119並記錄時間；送醫前不可自行服用阿斯匹靈或餵食水、食物、藥物。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "2026-12-08直接閱讀衛福部官方HTML第125、145-150行；只採求援與送醫前禁忌，不採該頁全球數字或預防風險敘述作臺灣發生率。"
+    },
+    {
+      "source_id": "ch13_stroke_resolved_symptoms_ambulance_nhia_20230605",
+      "title": "衛生福利部中央健康保險署委託醫藥品查驗中心：急性缺血性腦中風醫療科技評估報告補充資料（2023年6月5日完成）",
+      "url": "https://www.nhi.gov.tw/ch/dl-47977-0b0c7e6d2d824b78a20a40313153d14a-1.pdf",
+      "claim": "突然失衡、視力模糊或複視等警訊即使症狀消退，仍應記錄時間並叫救護車送醫。",
+      "supporting_passage": "健保署委託醫藥品查驗中心報告第4頁列突然失去平衡、單眼或雙眼視力模糊／複視／喪失及其他警訊；任一症狀即使消退，仍須記下發生時間並叫救護車送醫。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "直接閱讀衛福部健保署公開PDF第4頁症狀與求援段；僅採辨識及叫救護車建議，排除其後治療時窗、藥品適應症及給付條件。"
+    },
+    {
+      "source_id": "ch01_hpa_cardiac_stroke_202603",
+      "title": "國健署：低溫來襲，心血管急症與中風徵兆",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19830",
+      "claim": "胸悶、胸痛、心悸、呼吸困難、噁心、冒冷汗、頭暈或暈厥等心臟病症狀應立即119，不自行開車並記下時間。",
+      "supporting_passage": "國健署2026-02-06更新頁列上述心臟病症狀，建議勿自行開車、立即撥119並記下發作時間。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "直接閱讀國健署官方HTML第451-462行；只採急症警訊與求援行動，不把寒冷溫差的背景敘述寫成個人急症機率。"
+    },
+    {
+      "source_id": "nav_mohw_death_rate_definition_20261208",
+      "title": "衛福部統計處：死因統計相關問題",
+      "url": "https://dep.mohw.gov.tw/dos/cp-5196-61330-113.html",
+      "claim": "粗死亡率分母為年中人口；公式是死亡數除以年中人口再乘十萬。",
+      "supporting_passage": "衛福部統計處問答第27行列死亡率（每十萬人口）=(死亡數/年中人口數)×100,000；頁面最後更新日為2026-12-02。",
+      "accessed_at": "2026-12-08",
+      "retrieval_method": "直接閱讀衛福部統計處官方問答，核對公式及年中人口分母；不以此推論死亡率等同發生率或個人機率。"
     }
   ],
-  "localization_changes": "最後正常與發現異常時間分開、不猜睡醒發作時間；FAST陰性不排除中風；先119後死亡統計且非發生率。",
-  "review_method": "台灣實際求救與避難情境、死因統計定義及指定HTML段落實質再核對；非專家驗收。",
+  "localization_changes": "將FAST以外的突發失衡、步態困難、視力變化、頭痛及理解／意識改變明確連到立即119；補上症狀改善仍求援、最後正常時間、送醫前不餵食給藥。改以直接求援的國健署／健保署來源支持，移除可能讓人誤走門診分流的臺北榮總泛稱來源；保留死因統計但明確不當發生率。",
+  "review_method": "逐條重讀main正文、2026-10-20審閱及其來源；直接核對國健署中風警訊、國健署心臟警訊、健保署中風症狀與求援、臺大醫院最後正常時間、衛福部民眾版CPR流程、2025全國死因表及統計處死亡率分母。剔除來源頁面中不適用的門診泛稱、硝酸甘油後等待及舊治療時限；未進行正式專業審查。",
   "limits": [
-    "這是辨識與求助資訊，不是診斷工具。不要等待症狀自行消失，也不要為了完成自查而延誤求助。",
-    "AI來源核對非醫療、救護、災防、法律或著作權專業簽證；未實測報案、真實避難、App、設施當下開放；不保證治療或救援結果。"
+    "這是辨識與求助資訊，不是診斷工具；突發警訊即使改善仍應立即求援。",
+    "本次為AI輔助官方來源核對，未取得醫師、神經科、急診或救護專業人員獨立審閱；未在真實急救情境實測，請依119派遣員即時指示。"
   ],
-  "target_kind": "runtime_body"
+  "target_kind": "runtime_body",
+  "source_reviewed_sha256": "f9be74f9fc89523b2c587575b6b6ab5d9382f71607a3acd344ef215fcbead681",
+  "source_ids": [
+    "nav_deaths_2025",
+    "nav_last_normal",
+    "hpa_stroke_signs_20261208",
+    "ch13_hpa_stroke_20261028",
+    "ch13_stroke_resolved_symptoms_ambulance_nhia_20230605",
+    "ch01_hpa_cardiac_stroke_202603",
+    "nav_mohw_death_rate_definition_20261208"
+  ],
+  "prior_review_sha256": "e63499ae6e8634f05bb97eef25c635874458b4c00d9c0489f049f1514d31dbd4",
+  "source_bundle_path": "localization/tw-edition/sources/nav-stroke-cardiac-recheck-20261208.json",
+  "source_bundle_sha256": "b2a7ce0ba8f9935953c180c3319a42d492792b7b7d90cc8ae3eccb392ea13ddf",
+  "frequency_assessment": "臺灣的中風警訊一旦突然出現須立即119，因死亡統計不是警訊發生頻率。現有全國資料可確認2025年腦血管疾病死亡數與粗死亡率，但本次未取得與這些警訊同一定義的新發病例及症狀暴露分母；不換算個人機率。",
+  "statistics_assessed": [
+    {
+      "kind": "cause_specific_death_count_and_crude_mortality",
+      "topic": "2025年全國腦血管疾病死亡；非中風新發病例率",
+      "value": {
+        "deaths": 12425,
+        "crude_death_rate_per_100000": 53.2
+      },
+      "unit": "死亡人數；每十萬人口粗死亡率",
+      "period": "2025（民國114年）",
+      "geographic_scope": "臺灣全國",
+      "population": "全年齡人口；死亡依死因登記分類",
+      "numerator": 12425,
+      "denominator": "2025年年中全國人口；此為粗死亡率分母，不是症狀暴露或新發中風母數",
+      "denominator_definition": "衛福部統計處：死亡數除以年中人口數，再乘100,000",
+      "event_definition": "死亡登記之腦血管疾病死因類別；不是新發中風病例、疑似中風警訊或致死率",
+      "data_type": "全國死因行政登記與粗死亡率；非抽樣調查或新發病例登錄",
+      "source_ids": [
+        "nav_deaths_2025",
+        "nav_mohw_death_rate_definition_20261208"
+      ],
+      "accessed_at": "2026-12-08",
+      "limitations": "無中風新發病例與同定義症狀暴露母數；死亡件數與粗死亡率不可換算個人發生機率、急診中風機率或致死率。"
+    }
+  ],
+  "taiwan_context": "臺灣民眾遇疑似中風可直接撥119，由救護派遣及救護人員分流；常見的FAST以外，突然失衡、走路困難、視力變化與理解障礙也在國健署警訊範圍。",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "scope": "神經科／急診／救護專業人員核閱急症文字及119分流"
+  }
 }
