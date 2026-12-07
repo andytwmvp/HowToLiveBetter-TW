@@ -13,8 +13,12 @@ import retroactive_audit as audit
 ROOT = audit.ROOT
 BASE = "171783959adfc988ad6cd2cff04cfcdf21a745f6"
 DRAFT_RECHECK_SNAPSHOT = "349bbc8957a9ceff7d75dcec2327c6544af764ec"
+# This commit captured the first published recheck from the reviewed drafts,
+# before later reviews added TW-02-021 to the same historical register.
+PUBLISHED_RECHECK_SNAPSHOT = "c396867f415b8de6448992476e8f0abccc5e0084"
 IDS = {"TW-02-006", "TW-02-008", "TW-02-021", "TW-02-045"}
 PUBLISHED_FROM_REVIEWED_DRAFT = {"TW-02-006", "TW-02-008", "TW-02-021", "TW-02-045"}
+REGISTER_PATH = "localization/retroactive-review-register-20261019.json"
 
 
 def read(relative):
@@ -26,7 +30,14 @@ class ChapterTwoHealthDraftRecheckTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read("localization/manifest.json")
         cls.runtime = read("localization/tw-edition/runtime.json")
-        cls.register = read("localization/retroactive-review-register-20261019.json")
+        cls.register = read(REGISTER_PATH)
+        cls.register_at_snapshot = json.loads(
+            subprocess.check_output(
+                ["git", "show", f"{PUBLISHED_RECHECK_SNAPSHOT}:{REGISTER_PATH}"],
+                cwd=ROOT,
+                text=True,
+            )
+        )
         cls.chapter = read("localization/tw-edition/chapters/02.json")
 
     def test_a_formally_published_item_keeps_its_historical_draft_review(self):
@@ -100,13 +111,27 @@ class ChapterTwoHealthDraftRecheckTests(unittest.TestCase):
         self.assertEqual(len(records), len(self.register["draft_substantive_rechecks"]))
         self.assertTrue(IDS.issubset({item["id"] for item in records}))
         draft_records = {item["id"]: item for item in records}
+        historical_published_rechecks = [
+            item
+            for item in self.register_at_snapshot["substantive_rechecks"]
+            if item["id"] in IDS
+        ]
         published_rechecks = [
             item for item in self.register["substantive_rechecks"] if item["id"] in IDS
         ]
-        self.assertEqual([item["id"] for item in published_rechecks], ["TW-02-006"])
+        self.assertEqual([item["id"] for item in historical_published_rechecks], ["TW-02-006"])
+        self.assertEqual(
+            published_rechecks[: len(historical_published_rechecks)],
+            historical_published_rechecks,
+            "later published rechecks must append without rewriting the historical snapshot",
+        )
+        self.assertTrue(all(item["status"] != "ai_source_rechecked_draft_unpublished" for item in published_rechecks))
         self.assertEqual(draft_records["TW-02-006"]["status"], "ai_source_rechecked_draft_unpublished")
-        self.assertEqual(published_rechecks[0]["reviewed_at"], "2026-11-18")
-        self.assertNotEqual(draft_records["TW-02-006"]["review_path"], published_rechecks[0]["review_path"])
+        self.assertEqual(historical_published_rechecks[0]["reviewed_at"], "2026-11-18")
+        self.assertNotEqual(
+            draft_records["TW-02-006"]["review_path"],
+            historical_published_rechecks[0]["review_path"],
+        )
         self.assertTrue(PUBLISHED_FROM_REVIEWED_DRAFT.issubset({item["id"] for item in records}))
         self.assertFalse(audit.load(ROOT, "localization/tw-edition/coverage.json")["publication_ready"])
 

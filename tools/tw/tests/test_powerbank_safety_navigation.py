@@ -79,8 +79,46 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
         coverage = read_json("localization/tw-edition/coverage.json")
         base_manifest = read_at(BASE, "localization/manifest.json")
         base_coverage = read_at(BASE, "localization/tw-edition/coverage.json")
+        register = read_json("localization/retroactive-review-register-20261019.json")
         self.assertNotIn(ITEM_ID, {row["id"] for row in manifest["entries"]})
-        self.assertEqual(manifest, base_manifest)
+        current_entries = {row["id"]: row for row in manifest["entries"]}
+        baseline_entries = {row["id"]: row for row in base_manifest["entries"]}
+        self.assertEqual(set(current_entries), set(baseline_entries))
+        changed_entry_ids = set()
+        rechecks_by_id = {}
+        for row in register["substantive_rechecks"]:
+            rechecks_by_id.setdefault(row["id"], []).append(row)
+        for item_id, baseline_entry in baseline_entries.items():
+            current_entry = current_entries[item_id]
+            if current_entry == baseline_entry:
+                continue
+            changed_entry_ids.add(item_id)
+            with self.subTest(rechecked_item=item_id):
+                changed_fields = {
+                    key
+                    for key in baseline_entry
+                    if baseline_entry[key] != current_entry.get(key)
+                }
+                self.assertLessEqual(changed_fields, {"sources", "verified_at"})
+                self.assertEqual(current_entry["target_path"], baseline_entry["target_path"])
+                self.assertEqual(current_entry["status"], baseline_entry["status"])
+                body = (ROOT / current_entry["target_path"]).read_bytes()
+                digest = hashlib.sha256(body).hexdigest()
+                review = read_json(f"localization/reviews/{item_id}.json")
+                runtime_item = self.items[item_id]
+                self.assertEqual(current_entry["verified_at"], review["reviewed_at"])
+                self.assertEqual(current_entry["sources"], review["source_ids"])
+                self.assertEqual(runtime_item["body"].encode("utf-8"), body)
+                self.assertEqual(runtime_item["source_ids"], current_entry["sources"])
+                self.assertEqual(review["target_sha256"], digest)
+                self.assertTrue(
+                    any(
+                        record.get("after_sha256") == digest
+                        and record.get("review_path") == f"localization/reviews/{item_id}.json"
+                        for record in rechecks_by_id.get(item_id, [])
+                    ),
+                    f"{item_id} changed without a matching append-only recheck",
+                )
         self.assertEqual(coverage, audit_drafts())
         for key in set(coverage) - {"json_files_checked", "registry_sources"}:
             self.assertEqual(coverage[key], base_coverage[key], key)
@@ -94,16 +132,25 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
         self.assertTrue(self.markdown_path.is_file())
 
         baseline_runtime = read_at(BASE, "localization/tw-edition/runtime.json")
-        baseline_item_ids = {row["id"] for row in baseline_runtime["items"]}
-        baseline_source_ids = {row["id"] for row in baseline_runtime["sources"]}
-        self.assertEqual(
-            [row for row in self.runtime["items"] if row["id"] != ITEM_ID],
-            baseline_runtime["items"],
-        )
-        self.assertEqual(
-            [row for row in self.runtime["sources"] if row["id"] not in SOURCE_IDS],
-            baseline_runtime["sources"],
-        )
+        baseline_items = {row["id"]: row for row in baseline_runtime["items"]}
+        current_items = {
+            row["id"]: row for row in self.runtime["items"] if row["id"] != ITEM_ID
+        }
+        baseline_item_ids = set(baseline_items)
+        self.assertEqual(set(current_items), baseline_item_ids)
+        changed_runtime_ids = {
+            item_id
+            for item_id, baseline_item in baseline_items.items()
+            if current_items[item_id] != baseline_item
+        }
+        self.assertEqual(changed_runtime_ids, changed_entry_ids)
+
+        baseline_sources = {row["id"]: row for row in baseline_runtime["sources"]}
+        current_sources = {row["id"]: row for row in self.runtime["sources"]}
+        baseline_source_ids = set(baseline_sources)
+        self.assertTrue(baseline_source_ids.issubset(current_sources))
+        for source_id, baseline_source in baseline_sources.items():
+            self.assertEqual(current_sources[source_id], baseline_source, source_id)
         self.assertTrue(baseline_item_ids.isdisjoint({ITEM_ID}))
         self.assertTrue(baseline_source_ids.isdisjoint(SOURCE_IDS))
 

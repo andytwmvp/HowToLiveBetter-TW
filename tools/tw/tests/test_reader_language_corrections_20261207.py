@@ -196,10 +196,55 @@ class ReaderLanguageCorrections20261207Tests(unittest.TestCase):
                 readme = (ROOT / path).read_text(encoding="utf-8")
                 self.assertIn(f"[{item['title']}]({item_id}.md)", readme)
 
-    def test_manifest_and_publication_status_are_unchanged(self):
+    def test_manifest_changes_require_substantive_reviews_and_publication_stays_blocked(self):
         manifest = load_json("localization/manifest.json")
         base_manifest = json.loads(git_bytes(BASE_REVISION, "localization/manifest.json"))
-        self.assertEqual(manifest, base_manifest)
+        current_entries = {row["id"]: row for row in manifest["entries"]}
+        base_entries = {row["id"]: row for row in base_manifest["entries"]}
+        self.assertEqual(set(current_entries), set(base_entries))
+        rechecks_by_id = {}
+        for record in self.register["substantive_rechecks"]:
+            rechecks_by_id.setdefault(record["id"], []).append(record)
+        for item_id, previous_entry in base_entries.items():
+            current_entry = current_entries[item_id]
+            if current_entry == previous_entry:
+                continue
+            with self.subTest(rechecked_item=item_id):
+                changed_fields = {
+                    key
+                    for key in previous_entry
+                    if previous_entry[key] != current_entry.get(key)
+                }
+                self.assertLessEqual(changed_fields, {"sources", "verified_at"})
+                self.assertEqual(current_entry["target_path"], previous_entry["target_path"])
+                self.assertEqual(current_entry["status"], previous_entry["status"])
+                review_path = f"localization/reviews/{item_id}.json"
+                review = load_json(review_path)
+                item = self.items[item_id]
+                body = (ROOT / current_entry["target_path"]).read_bytes()
+                digest = sha256(body)
+                self.assertEqual(item["body"].encode("utf-8"), body)
+                self.assertEqual(item["source_ids"], current_entry["sources"])
+                self.assertEqual(review["source_ids"], current_entry["sources"])
+                self.assertEqual(current_entry["verified_at"], review["reviewed_at"])
+                self.assertEqual(review["target_sha256"], digest)
+                self.assertTrue(
+                    any(
+                        record.get("after_sha256") == digest
+                        and record.get("review_path") == review_path
+                        for record in rechecks_by_id.get(item_id, [])
+                    ),
+                    f"{item_id} changed without a matching append-only recheck",
+                )
+
+        for item_id in ITEM_EDITS:
+            self.assertEqual(current_entries[item_id], base_entries[item_id], item_id)
+        coverage = load_json("localization/tw-edition/coverage.json")
+        self.assertEqual(coverage["publication_total_entries"], 765)
+        self.assertLessEqual(
+            coverage["core_reviewed_entries"], coverage["publication_total_entries"]
+        )
+        self.assertFalse(coverage["publication_ready"])
 
 
 if __name__ == "__main__":
