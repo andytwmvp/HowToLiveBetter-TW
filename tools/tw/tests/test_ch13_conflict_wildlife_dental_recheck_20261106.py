@@ -8,10 +8,10 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from review_contract import ROOT, validate_runtime
-from retroactive_audit import validate_recheck_history
-
+from review_contract import ROOT
+from retroactive_audit import documented_revision
 BASE = "9a5a971e2ee62d872bc15465837614b6059775fe"
+SNAPSHOT = "97290f32743a35d85ef3998566708528c690f568"
 BATCH = "localization/ch13-conflict-wildlife-dental-recheck-20261106.json"
 SOURCE_INDEX = "localization/tw-edition/sources/ch13-conflict-wildlife-dental-recheck-20261106.json"
 IDS = ("TW-13-031", "TW-13-036", "TW-13-037", "TW-13-048")
@@ -31,6 +31,10 @@ def git_bytes(revision, path):
     return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
 
 
+def json_at(revision, path):
+    return json.loads(git_bytes(revision, path).decode("utf-8"))
+
+
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -38,20 +42,25 @@ def sha(data):
 class Chapter13ConflictWildlifeDentalRecheckTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        cls.runtime = json_at(SNAPSHOT, "localization/tw-edition/runtime.json")
         cls.items = {item["id"]: item for item in cls.runtime["items"]}
         cls.sources = {source["id"]: source for source in cls.runtime["sources"]}
-        cls.manifest = {entry["id"]: entry for entry in read_json("localization/manifest.json")["entries"]}
-        cls.reviews = {item_id: read_json(f"localization/reviews/{item_id}.json") for item_id in IDS}
-        cls.register = read_json("localization/retroactive-review-register-20261019.json")
-        cls.batch = read_json(BATCH)
+        cls.live_runtime = read_json("localization/tw-edition/runtime.json")
+        cls.live_sources = {source["id"]: source for source in cls.live_runtime["sources"]}
+        cls.manifest = {entry["id"]: entry for entry in json_at(SNAPSHOT, "localization/manifest.json")["entries"]}
+        cls.reviews = {item_id: json_at(SNAPSHOT, f"localization/reviews/{item_id}.json") for item_id in IDS}
+        cls.register = json_at(SNAPSHOT, "localization/retroactive-review-register-20261019.json")
+        cls.live_register = read_json("localization/retroactive-review-register-20261019.json")
+        cls.batch = json_at(SNAPSHOT, BATCH)
         cls.batch_items = {item["id"]: item for item in cls.batch["items"]}
-        cls.baseline_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))
+        cls.source_index = json_at(SNAPSHOT, SOURCE_INDEX)
+        cls.coverage = json_at(SNAPSHOT, "localization/tw-edition/coverage.json")
+        cls.baseline_runtime = json_at(BASE, "localization/tw-edition/runtime.json")
         cls.baseline_reviews = {
             item_id: git_bytes(BASE, f"localization/reviews/{item_id}.json") for item_id in IDS
         }
 
-    def test_four_rechecks_match_formal_content_and_append_only_history(self):
+    def test_four_historical_rechecks_match_the_immutable_snapshot(self):
         self.assertEqual(self.batch["baseline_main_sha"], BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-06")
         self.assertEqual(self.batch["review_due_at"], "2027-02-06")
@@ -66,8 +75,8 @@ class Chapter13ConflictWildlifeDentalRecheckTests(unittest.TestCase):
                 record = self.batch_items[item_id]
                 review = self.reviews[item_id]
                 entry = self.manifest[item_id]
-                body_path = ROOT / item["target_path"]
-                body_bytes = body_path.read_bytes()
+                body_path = item["target_path"]
+                body_bytes = git_bytes(SNAPSHOT, body_path)
                 body = body_bytes.decode("utf-8")
                 body_sha = sha(body_bytes)
                 history = [row for row in self.register["substantive_rechecks"]
@@ -92,6 +101,7 @@ class Chapter13ConflictWildlifeDentalRecheckTests(unittest.TestCase):
                 self.assertEqual(item["reviewed_at"], "2026-11-06")
                 self.assertEqual(item["review_due_at"], "2027-02-06")
                 self.assertEqual(sha(self.baseline_reviews[item_id]), record["prior_review_sha256"])
+                self.assertTrue(documented_revision(old_item, item, record))
                 self.assertEqual(old_item["target_path"], item["target_path"])
                 self.assertEqual(old_item["eligibility"], item["eligibility"])
                 self.assertEqual(old_item["review_status"], item["review_status"])
@@ -108,7 +118,16 @@ class Chapter13ConflictWildlifeDentalRecheckTests(unittest.TestCase):
                     for field in ("period", "geographic_scope", "population", "numerator", "denominator",
                                   "event_definition", "data_type", "accessed_at", "limitations"):
                         self.assertTrue(statistic.get(field), f"{item_id} missing {field}")
-                validate_recheck_history(ROOT, record, item)
+                self.assertEqual(record["source_checks"], review["source_checks"])
+                self.assertEqual(record["limits"], review["limits"])
+                self.assertEqual(record["prior_review_sha256"], sha(self.baseline_reviews[item_id]))
+
+        for field in ("substantive_rechecks", "draft_substantive_rechecks", "reader_copy_cleanups"):
+            self.assertEqual(
+                self.live_register[field][:len(self.register[field])],
+                self.register[field],
+                f"current register rewrote historical {field}",
+            )
 
     def test_retired_sources_are_unchanged_and_prior_order_is_preserved(self):
         old_sources = {source["id"]: source for source in self.baseline_runtime["sources"]}
@@ -121,23 +140,24 @@ class Chapter13ConflictWildlifeDentalRecheckTests(unittest.TestCase):
             self.assertEqual(set(old_ids) - set(current_ids), set(retired))
             for source_id, row in retired.items():
                 self.assertEqual(self.sources[source_id], old_sources[source_id])
+                self.assertEqual(self.live_sources[source_id], old_sources[source_id])
                 self.assertEqual(row["prior_source_sha256"], sha(json.dumps(
                     old_sources[source_id], ensure_ascii=False, sort_keys=True).encode("utf-8")))
                 self.assertTrue(set(row["replacement_ids"]).issubset(current_ids))
 
     def test_new_sources_and_live_counts_are_recorded(self):
-        source_rows = read_json(SOURCE_INDEX)["sources"]
+        source_rows = self.source_index["sources"]
         self.assertEqual({row[0] for row in source_rows}, set(NEW_SOURCE_IDS))
         for row in source_rows:
             source = self.sources[row[0]]
             self.assertEqual(row, [source["id"], source["title"], source["url"], source["supports"]])
         counts = self.batch["counts_after"]
-        coverage = read_json("localization/tw-edition/coverage.json")
-        self.assertGreaterEqual(len(self.runtime["items"]), counts["runtime_items"])
-        self.assertGreaterEqual(len(self.runtime["sources"]), counts["runtime_sources"])
-        self.assertGreaterEqual(coverage["registry_sources"], counts["registry_sources"])
-        self.assertGreaterEqual(coverage["json_files_checked"], counts["json_files"])
-        self.assertGreaterEqual(len(self.register["substantive_rechecks"]), counts["substantive_rechecks"])
+        coverage = self.coverage
+        self.assertEqual(len(self.runtime["items"]), counts["runtime_items"])
+        self.assertEqual(len(self.runtime["sources"]), counts["runtime_sources"])
+        self.assertEqual(coverage["registry_sources"], counts["registry_sources"])
+        self.assertEqual(coverage["json_files_checked"], counts["json_files"])
+        self.assertEqual(len(self.register["substantive_rechecks"]), counts["substantive_rechecks"])
         self.assertFalse(coverage["publication_ready"])
         self.assertEqual(self.batch["new_source_ids"], list(NEW_SOURCE_IDS))
 
