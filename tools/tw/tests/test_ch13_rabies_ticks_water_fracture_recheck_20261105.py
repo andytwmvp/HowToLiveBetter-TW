@@ -127,7 +127,11 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
         water = self.items["TW-13-035"]["body"]
         fracture = self.items["TW-13-041"]["body"]
         self.assertIn("0800-761-590", rabies)
-        self.assertIn("1,332件動物檢體", rabies)
+        # This test is bound to the 2026-11-05 historical snapshot; newer live
+        # surveillance belongs to the later 2026-12-07 recheck tests.
+        self.assertIn("2026年1至10月共檢驗1,332件動物檢體", rabies)
+        self.assertIn("46件陽性", rabies)
+        self.assertIn("同期食肉目野生動物咬人通報7件", rabies)
         self.assertIn("不是7名人類感染者", rabies)
         self.assertIn("2026年累計1例", ticks)
         self.assertIn("蜱蟲主要活動季節為4至10月", ticks)
