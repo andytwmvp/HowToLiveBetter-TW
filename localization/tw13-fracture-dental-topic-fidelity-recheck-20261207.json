@@ -1,0 +1,805 @@
+{
+  "schema_version": 1,
+  "stage": "第2章口腔與酒精研究、第13章骨折求援與牙科急診入口實質再審",
+  "reviewed_at": "2026-12-07",
+  "review_due_at": "2027-03-07",
+  "baseline_main_sha": "f53f20c3f87287e93ee84ff43de4701b8186cffa",
+  "scope": "重新核對TW-02-010、TW-02-021、TW-13-041與TW-13-048；補入有界線的臺北口腔隊列及國際研究，校正酒精介入時長定義，明確疑似重大骨折119分流，更新衛福部牙醫急診入口與附件日期差異。未新增核心完成數。",
+  "counts_before": {
+    "core_reviewed_entries": 354,
+    "runtime_items": 366,
+    "runtime_sources": 1605,
+    "source_registry": 1688,
+    "json_files_checked": 782,
+    "substantive_rechecks": 480,
+    "publication_ready": false,
+    "core_completed": 354,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 782,
+    "publication_completed_entries": 354,
+    "publication_total_entries": 765
+  },
+  "counts_after": {
+    "core_reviewed_entries": 354,
+    "runtime_items": 366,
+    "runtime_sources": 1612,
+    "source_registry": 1695,
+    "json_files_checked": 784,
+    "substantive_rechecks": 484,
+    "publication_ready": false,
+    "core_completed": 354,
+    "core_total": 765,
+    "unresolved_source_id_kinds": 100,
+    "unresolved_reference_occurrences": 239,
+    "coverage_json_files": 784,
+    "publication_completed_entries": 354,
+    "publication_total_entries": 765
+  },
+  "new_source_ids": [
+    "tw02_taipei_tooth_mortality_cohort_2015",
+    "tw02_tooth_mortality_meta_2026",
+    "tw02_cochrane_brief_alcohol_2018",
+    "tw02_bmj_japan_ultrabrief_2025",
+    "urgent_fracture_nantou_119_20251228",
+    "urgent_fracture_tainan_ems_20261207",
+    "urgent_dental_mohw_directory_20261207"
+  ],
+  "updated_source_ids": [],
+  "source_records_reused": [
+    "avulsed_tooth_vghtpe",
+    "ch13_bleeding_mnd",
+    "pediatric_dental_vghtpe",
+    "tw02_cochrane_powered_brushing_2014",
+    "tw02_jages_oral_mortality_2026",
+    "tw02_mohw_alcohol_center_20261109",
+    "tw02_mohw_alcohol_plan_115_20261109",
+    "tw02_mohw_alcohol_plan_116_20261109",
+    "tw02_mohw_oral_care_20261109",
+    "tw02_nhi_dental_scaling_20261109",
+    "tw02_nhi_periodontal_services_20261109",
+    "tw02_springer_audit_2018_2026",
+    "tw02_tph_dental_emergency_20261109",
+    "urgent_dental_iadt2020",
+    "urgent_dental_iadt_index_20261106",
+    "urgent_dental_mohw_regular_20250303",
+    "urgent_dental_tw2009",
+    "urgent_fracture_aha"
+  ],
+  "retired_from_items": [
+    "urgent_dental_mohw_directory_20261106"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/tw13-fracture-dental-topic-fidelity-recheck-20261207.json",
+  "source_bundle_sha256": "8b6bf1756bd27374894e0ecab71d0cc4713ffb59432b1188b96ba811ae983964",
+  "items": [
+    {
+      "id": "TW-02-010",
+      "title": "每天刷牙兩次、清潔牙縫：牙痛腫脹要盡快就醫",
+      "before_sha256": "4d42fc0322b601166cc1baaf2015b928ed5774639ed93c91b84c520bd093d0da",
+      "after_sha256": "1c70c891ee984e81942b58ebd62a1595f474167f37a7114079d6a1beaa14ee0a",
+      "prior_revision": "f53f20c3f87287e93ee84ff43de4701b8186cffa",
+      "prior_reviewed_at": "2026-11-15",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "48ba19e242cc98a08a85e983bf22dca6a2efd6f2c0d8b08df152dfb431a3606a",
+      "reviewed_at": "2026-12-07",
+      "review_due_at": "2027-03-07",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_mohw_oral_care_20261109",
+        "tw02_nhi_dental_scaling_20261109",
+        "tw02_nhi_periodontal_services_20261109",
+        "tw02_tph_dental_emergency_20261109",
+        "tw02_jages_oral_mortality_2026",
+        "tw02_cochrane_powered_brushing_2014",
+        "tw02_taipei_tooth_mortality_cohort_2015",
+        "tw02_tooth_mortality_meta_2026"
+      ],
+      "previous_source_ids": [
+        "tw02_mohw_oral_care_20261109",
+        "tw02_nhi_dental_scaling_20261109",
+        "tw02_nhi_periodontal_services_20261109",
+        "tw02_tph_dental_emergency_20261109",
+        "tw02_jages_oral_mortality_2026",
+        "tw02_cochrane_powered_brushing_2014"
+      ],
+      "new_source_ids": [
+        "tw02_taipei_tooth_mortality_cohort_2015",
+        "tw02_tooth_mortality_meta_2026"
+      ],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_mohw_oral_care_20261109",
+        "tw02_nhi_dental_scaling_20261109",
+        "tw02_nhi_periodontal_services_20261109",
+        "tw02_tph_dental_emergency_20261109",
+        "tw02_jages_oral_mortality_2026",
+        "tw02_cochrane_powered_brushing_2014"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_mohw_oral_care_20261109",
+          "title": "衛福部口腔健康司：牙周病預防與日常口腔清潔",
+          "url": "https://dep.mohw.gov.tw/DOOH/cp-6545-72339-124.html",
+          "claim": "建議餐後及睡前刷牙，每次至少2分鐘，使用含氟量至少1,000 ppm牙膏；滿12歲民眾健保給付每6個月洗牙一次。",
+          "supporting_passage": "建議餐後及睡前刷牙，每次至少2分鐘，使用含氟量至少1,000 ppm牙膏；滿12歲民眾健保給付每6個月洗牙一次。",
+          "accessed_at": "2026-11-15",
+          "retrieval_method": "直接查閱衛福部口腔健康司頁面；頁面顯示最後更新115-11-04，核對餐後及睡前刷牙至少2分鐘、含氟牙膏及滿12歲一般民眾每6個月洗牙資訊。"
+        },
+        {
+          "source_id": "tw02_nhi_dental_scaling_20261109",
+          "title": "健保署：孕期及特定族群口腔照護服務",
+          "url": "https://www.nhi.gov.tw/ch/cp-1649-f6465-3255-1.html",
+          "claim": "特定懷孕、疾病或風險族群可能適用不同口腔照護或洗牙服務；須由牙醫師和健保規定判定實際資格。",
+          "supporting_passage": "特定懷孕、疾病或風險族群可能適用不同口腔照護或洗牙服務；須由牙醫師和健保規定判定實際資格。",
+          "accessed_at": "2026-11-15",
+          "retrieval_method": "直接查閱健保署頁面；頁面發布111-11-11、更新112-11-29，核對一般民眾每半年洗牙及懷孕、糖尿病、口乾症等特定族群可能有不同服務安排。正文不將新聞資訊寫成每個人的固定資格或治療處方。"
+        },
+        {
+          "source_id": "tw02_nhi_periodontal_services_20261109",
+          "title": "健保署：健保給付牙周病治療與自費項目說明",
+          "url": "https://www.nhi.gov.tw/ch/cp-6968-7f6d8-3255-1.html",
+          "claim": "健保給付範圍內牙周病治療不得另向民眾收費；部分非給付治療或材料可能涉及自費。",
+          "supporting_passage": "健保給付範圍內牙周病治療不得另向民眾收費；部分非給付治療或材料可能涉及自費。",
+          "accessed_at": "2026-11-15",
+          "retrieval_method": "直接查閱健保署頁面；頁面發布102-03-22、更新112-11-29，核對符合健保給付規定的牙周治療不得另立名目收費、未給付項目須治療前說明並取得同意。實際適用仍依現行規定與個別治療計畫確認。"
+        },
+        {
+          "source_id": "tw02_tph_dental_emergency_20261109",
+          "title": "衛福部臺北醫院：牙科感染與急症警訊",
+          "url": "https://www.tph.mohw.gov.tw/?aid=801&iid=1035&page_name=detail&pid=20",
+          "claim": "牙科感染若合併臉部腫脹、發燒、張口困難或吞嚥／呼吸問題，需儘速醫療評估；呼吸困難屬急症。",
+          "supporting_passage": "牙科感染若合併臉部腫脹、發燒、張口困難或吞嚥／呼吸問題，需儘速醫療評估；呼吸困難屬急症。",
+          "accessed_at": "2026-11-15",
+          "retrieval_method": "2026-11-15重新查核衛福部臺北醫院官方頁面；直接開啟回應403，官方搜尋索引仍顯示頁面標題、2021-12-13張貼日期及口腔顎面頸部感染可出現臉腫、張口困難、吞嚥不易或呼吸困難；另沿用2026-11-09直接查閱紀錄。來源可讀性限制已保留，未宣稱本次能直接讀取全文。"
+        },
+        {
+          "source_id": "tw02_jages_oral_mortality_2026",
+          "title": "Wang等：日本高齡者日常口腔衛生習慣與全因死亡的6年世代研究（2026）",
+          "url": "https://doi.org/10.1016/j.jdent.2026.106789",
+          "claim": "日本JAGES社區居住長者世代研究，基線9,676名65歲以上長者，約追蹤6年；牙間清潔工具使用者調整後HR 0.89（95%信賴區間0.80–0.99），舌苔清潔工具使用者0.77（0.68–0.87）。模型估計為觀察性關聯，不能解讀為工具造成死亡下降。",
+          "supporting_passage": "出版社摘要記載研究使用日本JAGES資料，參與者平均73.7歲、共9,676人，追蹤全因死亡；牙間清潔工具HR=0.89（95% CI 0.80–0.99），舌清潔工具HR=0.77（0.68–0.87）。研究摘要也說明入選者未取得日本長照保險需要認定，排除全口無牙及生活功能不獨立者。",
+          "accessed_at": "2026-11-15",
+          "retrieval_method": "以DOI核對出版社文章及可讀摘要；直接開啟ScienceDirect全文頁時回應403，未讀取全文。參與者條件另與作者所屬東京科學大學研究公告交叉核對。僅採摘要及公告明示資料，不推定未公開的原始分組分母或未讀取的敏感度分析。"
+        },
+        {
+          "source_id": "tw02_cochrane_powered_brushing_2014",
+          "title": "Yaacob等：Cochrane電動牙刷與手動牙刷口腔健康系統性回顧（2014）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7133541/",
+          "claim": "納入56項隨機試驗及5,068人；電動牙刷相較手動牙刷可降低牙菌斑指數與牙齦炎指標，效果依1至3個月或超過3個月分列。證據為中等確定性，長期口腔健康的臨床意義尚不清楚，費用、可靠性及副作用資料不一致。",
+          "supporting_passage": "Cochrane回顧摘要列56項隨機試驗、5,068名參與者；電動牙刷於1至3個月及超過3個月的牙菌斑指數約低11%及21%，牙齦炎指標約低6%及11%。作者指出長期健康意義不清楚，證據品質中等，成本、可靠性及副作用報告不一致。",
+          "accessed_at": "2026-11-15",
+          "retrieval_method": "直接閱讀PubMed Central公開的Cochrane全文摘要及結論；核對搜尋截至日、研究數、參與者數、指標與追蹤期間。正文只作工具選擇比較，不把牙菌斑或牙齦炎指數當成死亡、缺牙或長期疾病事件。"
+        },
+        {
+          "source_id": "tw02_taipei_tooth_mortality_cohort_2015",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4616854/",
+          "claim": "臺北市長者健康檢查資料中牙齒數與全因死亡的觀察性關聯及樣本範圍。",
+          "supporting_passage": "公開全文摘要、方法及結果記載臺北市2005至2007年長者健檢；最終樣本55,651名65歲以上市民，追蹤至2010年底、177,601人年、平均3.04年，3,530人死亡；相較20顆以上者，0顆、1至9顆、10至19顆的調整HR為1.36、1.24、1.19。",
+          "accessed_at": "2026-12-07",
+          "retrieval_method": "2026-12-07閱讀PMC公開全文摘要、樣本排除、追蹤期間、死亡數及多變項結果；確認為臺北市自願健檢回溯世代，不推論牙科療效或全臺機率。"
+        },
+        {
+          "source_id": "tw02_tooth_mortality_meta_2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41051730/",
+          "claim": "多國社區長者口腔健康與死亡統合分析的樣本、OR及異質性。",
+          "supporting_passage": "PubMed摘要載明搜尋更新至2025-02-24、32篇、441,508名50歲以上社區居民；22篇研究死亡、3篇同時研究死亡與失能。少於20顆牙OR 2.04（95% CI 1.67–2.49，I²=89.7%），無牙OR 1.87（1.35–2.59，I²=97.0%）；摘要未列各估計分子／分母。",
+          "accessed_at": "2026-12-07",
+          "retrieval_method": "2026-12-07閱讀PubMed摘要及書目日期，區分2025-10-06線上先刊和2026期刊卷期；非臺灣個人風險或治療效果。"
+        }
+      ],
+      "frequency_assessment": "目前沒有可代表全臺居民缺牙與個人死亡機率的資料。臺北自願健檢隊列與多國統合分析是特定樣本關聯；後者死亡估計分子、分母未見摘要。",
+      "statistics_assessed": [
+        {
+          "topic": "日本社區居住長者日常口腔清潔習慣與全因死亡的關聯",
+          "value": {
+            "mortality_incidence_rate": 17.3,
+            "interdental_cleaner_adjusted_HR": 0.89,
+            "interdental_cleaner_95_CI": [
+              0.8,
+              0.99
+            ],
+            "tongue_cleaner_adjusted_HR": 0.77,
+            "tongue_cleaner_95_CI": [
+              0.68,
+              0.87
+            ]
+          },
+          "unit": "全因死亡發生率每1,000人年17.3件；調整後危險比（HR）",
+          "period": "2016年10月3日至11月14日基線問卷，死亡追蹤至2023年6月20日；論文稱約6年追蹤",
+          "geographic_scope": "日本JAGES全國性社區長者研究",
+          "population": "9,676名社區居住65歲以上長者；平均73.7歲、46.5%男性；未取得日本長期照護保險需要認定、生活功能獨立且至少有一顆牙",
+          "numerator": "出版社摘要未列HR比較的原始死亡事件分組分子；摘要只報全體每1,000人年發生率17.3",
+          "denominator": "全體樣本9,676人；摘要未提供計算17.3/1,000人年所用總人年分母；調整後HR為加權Cox模型估計，不能以總樣本數代替分母",
+          "denominator_definition": "基線符合資格且完成含口腔習慣題組的社區長者；不是台灣居民或清潔工具使用者的分母",
+          "event_definition": "追蹤期間全因死亡；不是口腔疾病發生、急診或個人終生死亡機率",
+          "data_type": "日本觀察性世代研究；自陳口腔習慣，逆機率加權Cox比例風險模型；研究採target trial emulation分析框架，並非隨機分派清潔工具",
+          "source_ids": [
+            "tw02_jages_oral_mortality_2026"
+          ],
+          "accessed_at": "2026-11-15",
+          "limitations": "外國、特定高齡且生活功能獨立樣本；問卷自陳與殘餘混雜限制因果判斷。調整後HR不等於個人絕對風險或工具的因果效益，不能外推為台灣發生率。出版社全文頁回應403，未讀取全文；摘要未列HR比較原始分子及人年分母。"
+        },
+        {
+          "topic": "電動牙刷與手動牙刷的短期牙菌斑及牙齦炎指標",
+          "value": {
+            "plaque_index_reduction_1_to_3_months_percent": 11,
+            "plaque_index_reduction_over_3_months_percent": 21,
+            "gingivitis_index_reduction_1_to_3_months_percent": 6,
+            "gingivitis_index_reduction_over_3_months_percent": 11
+          },
+          "unit": "相對於手動牙刷的牙菌斑指數與牙齦炎指標平均降低百分比；非疾病發生率或死亡率",
+          "period": "資料庫搜尋截至2014年1月23日；納入研究於1964至2011年間發表，依1至3個月及超過3個月追蹤分組",
+          "geographic_scope": "56項多國隨機試驗的系統性回顧；非台灣疾病盛行率",
+          "population": "5,068名隨機分派至電動或手動牙刷的參與者；回顧主要納入沒有影響刷牙能力之障礙者",
+          "numerator": "不適用：合併分析的是牙菌斑與牙齦炎指數變化，並非死亡或新發病例數",
+          "denominator": "56項試驗、共5,068人；各效果比較納入人數依研究與指標而異",
+          "denominator_definition": "可納入隨機試驗且完成指定期間指標測量的參與者；不是台灣人口樣本",
+          "event_definition": "牙菌斑量表分數與牙齦炎量表分數；不是心血管事件、缺牙或全因死亡",
+          "data_type": "隨機試驗系統性回顧與統合分析；作者評定中等品質證據",
+          "source_ids": [
+            "tw02_cochrane_powered_brushing_2014"
+          ],
+          "accessed_at": "2026-11-15",
+          "limitations": "證據搜尋截至2014年，結果是替代性口腔指標；長期臨床意義不明，費用、可靠性及副作用資料不一致。不能推論牙刷能延長壽命，也不能表示手動牙刷無效。"
+        },
+        {
+          "kind": "taiwan_retrospective_cohort_association",
+          "topic": "臺北市65歲以上長者牙齒數與全因死亡",
+          "value": {
+            "deaths": 3530,
+            "sample_death_proportion_percent": 6.34,
+            "hazard_ratios_vs_20_or_more_teeth": {
+              "0": {
+                "hr": 1.36,
+                "ci": [
+                  1.15,
+                  1.61
+                ]
+              },
+              "1_to_9": {
+                "hr": 1.24,
+                "ci": [
+                  1.08,
+                  1.42
+                ]
+              },
+              "10_to_19": {
+                "hr": 1.19,
+                "ci": [
+                  1.09,
+                  1.31
+                ]
+              }
+            },
+            "person_years": 177601,
+            "mean_followup_years": 3.04
+          },
+          "period": "收案2005至2007；追蹤至2010-12-31",
+          "geographic_scope": "臺北市",
+          "population": "55,651名65歲以上且資料完整的自願健檢參與者",
+          "numerator": "3,530人死亡",
+          "denominator": "55,651名分析樣本、177,601人年",
+          "denominator_definition": "自願參加健檢並排除缺漏資料者，不代表全臺母群。",
+          "event_definition": "追蹤期間全因死亡；按0、1–9、10–19、≥20顆牙分組。",
+          "data_type": "回溯世代研究；死亡檔連結及多變項Cox HR。",
+          "source_ids": [
+            "tw02_taipei_tooth_mortality_cohort_2015"
+          ],
+          "accessed_at": "2026-12-07",
+          "limitations": "單一城市自願健檢樣本；關聯不證明牙齒數造成死亡差異或修復缺牙可延壽。",
+          "unit": "追蹤期間死亡人數與樣本比例；總人年及調整後危險比（HR）"
+        },
+        {
+          "kind": "international_systematic_review_meta_analysis",
+          "topic": "社區居住50歲以上成人牙齒數與死亡統合分析",
+          "value": {
+            "<20_OR": 2.04,
+            "<20_CI": [
+              1.67,
+              2.49
+            ],
+            "<20_I2": 89.7,
+            "edentulous_OR": 1.87,
+            "edentulous_CI": [
+              1.35,
+              2.59
+            ],
+            "edentulous_I2": 97.0
+          },
+          "period": "搜尋更新至2025-02-24；線上先刊2025-10-06；期刊2026-04",
+          "geographic_scope": "多國研究統合",
+          "population": "50歲以上社區居民；32篇共441,508人，其中22篇研究死亡、3篇兼含死亡及失能",
+          "numerator": "公開摘要未列各合併死亡估計事件數",
+          "denominator": "各死亡估計分母未見摘要；441,508為全部32篇總人數，非死亡分析合併分母。",
+          "denominator_definition": "死亡結果定義及追蹤期依原研究。",
+          "event_definition": "隨機效應系統性回顧／統合；I² 89.7%與97.0%。",
+          "data_type": "多國觀察性研究系統性回顧及隨機效應統合分析",
+          "source_ids": [
+            "tw02_tooth_mortality_meta_2026"
+          ],
+          "accessed_at": "2026-12-07",
+          "limitations": "OR不是個人死亡機率；異質性高。公開摘要未列各合併估計的事件分子與分母，不能推論補牙、假牙或植牙降低死亡率。",
+          "unit": "合併勝算比（OR）；I²表示研究間異質性百分比"
+        }
+      ],
+      "limits": [
+        "臺北市自願參加健康檢查的長者隊列與多國觀察性統合分析都只呈現關聯；不能由此推估臺灣個人死亡機率或推論補牙、假牙、植牙可以延壽。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "牙科",
+          "牙周病學",
+          "老年流行病學"
+        ],
+        "reason": "缺牙與死亡研究因果限制及臺灣處置建議仍需具名專業人士審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-010.json",
+      "review_sha256": "ddd3ebeb8e3ec9000983196dc17dea4dfd7ae06a580238c55c3589969ce41753",
+      "source_bundle_path": "localization/tw-edition/sources/tw13-fracture-dental-topic-fidelity-recheck-20261207.json",
+      "source_bundle_sha256": "8b6bf1756bd27374894e0ecab71d0cc4713ffb59432b1188b96ba811ae983964",
+      "body": "<!-- TW-ID: TW-02-010 -->\n\n# 每天刷牙兩次、清潔牙縫：牙痛腫脹要盡快就醫\n\n## 每天把牙齒和牙縫都清乾淨\n\n早晚各刷牙一次，睡前那次不要省略；使用含氟量至少1,000 ppm的牙膏，每次刷約兩分鐘，輕刷牙齒外側、內側、咬合面和牙齦交界。每天用牙線或適合自己牙縫的牙間刷清潔牙縫，假牙、牙橋和植牙周圍也要清潔。兒童需要照顧者協助選牙膏用量並確認刷乾淨；若有吞嚥或手部活動困難，可請牙醫師或照顧團隊示範較安全的工具和方式。\n\n## 用健保服務，也先問清楚自費項目\n\n符合資格者可利用健保給付的口腔檢查與洗牙；一般滿12歲民眾每六個月一次。懷孕、糖尿病、口乾症等特定情況可能有不同的照護或給付安排，先向牙醫師或健保署確認個人資格，不自行把一般間隔改成固定治療處方。牙周病治療中若醫療院所建議額外自費項目，請先問清楚治療目的、健保是否給付、各項費用和替代方式，再決定是否接受。\n\n牙齦反覆出血、口臭、牙齒鬆動、咬合疼痛或缺牙都值得安排牙科評估；止痛藥只能暫時緩解，不能處理蛀牙或感染。臉部或下顎快速腫大、發燒，尤其合併吞嚥或呼吸困難時，不要等一般門診；呼吸困難或狀況迅速惡化請打119，其他急症儘速到急診或牙科急診。\n\n## 研究能提供線索，不能證明延壽\n\n日本JAGES一項全國性世代研究納入9,676名社區居住、生活功能獨立、仍有至少一顆牙，且未被日本長期照護保險認定需照護的65歲以上長者，平均年齡73.7歲，追蹤約6年。研究以問卷記錄日常口腔照護，再追蹤全因死亡。統計模型顯示，牙間清潔工具使用與較低死亡危險比相關，調整後HR為0.89（95%信賴區間0.80–0.99）；舌苔清潔工具為0.77（0.68–0.87）。這些數字是研究族群的觀察性關聯，不是個人死亡機率，也不代表使用工具就能降低個人的死亡風險。\n\n同一研究沒有發現每天刷牙至少兩次、使用牙膏、漱口水或過去一年看牙與全因死亡有統計上顯著的關聯；這不表示刷牙、牙膏或牙科治療沒有預防蛀牙與牙周病的作用，因研究觀察的是全因死亡，並非口腔疾病療效。這項研究未隨機分派清潔工具，不能證明工具本身延長壽命；研究對象也不是台灣居民的效果估計。不要為追求研究數字而過度刷舌或延誤牙科治療。\n\n若在選擇牙刷時考慮電動牙刷，2014年Cochrane系統性回顧納入56項隨機試驗、5,068人。相較手動牙刷，電動牙刷在使用1至3個月時的牙菌斑指數約低11%、牙齦炎指標約低6%；超過3個月時分別約低21%與11%。證據確定性為中等，但這些指標對長期牙齒健康的實際影響仍不清楚，費用、耐用度和副作用資料也不完整。這不是延長壽命的證據；選能清潔到位、自己容易操作且負擔得起的牙刷即可。\n\n臺北市政府長者健康檢查資料的回溯世代研究，分析2005至2007年自願參加檢查且資料完整的55,651名65歲以上市民，追蹤至2010年底，合計177,601人年、平均追蹤3.04年；期間觀察到3,530人死亡（樣本的6.34%）。以有20顆以上牙齒者為比較組，無牙者的全因死亡調整後危險比（HR）為1.36（95%信賴區間1.15–1.61），有1至9顆者為1.24（1.08–1.42），有10至19顆者為1.19（1.09–1.31）。這是單一城市、健康檢查參與者的觀察性關聯，不代表全臺人口或個人死亡機率，也不能證明補牙或裝假牙能降低死亡率。\n\n### 缺牙與死亡的研究關聯不能證明補牙延壽\n\n2026年一篇涵蓋多國研究的系統性回顧與統合分析納入32篇研究、共441,508名50歲以上社區居住成人；其中22篇分析死亡結果，另有3篇同時分析死亡與身體失能。少於20顆牙及無牙分別與較高的合併死亡勝算相關（OR 2.04，95%信賴區間1.67–2.49，I²=89.7%；OR 1.87，95%信賴區間1.35–2.59，I²=97.0%）。研究間差異很大，公開摘要沒有列出這些合併估計各自的死亡事件分子與分母。這些是觀察到的關聯，不是臺灣居民的個人死亡機率，也不能證明假牙、植牙或補齊缺牙能降低死亡率。缺牙仍應依口腔疾病、咀嚼和生活功能需求，與牙醫討論合適處置，不必為了延壽而接受高價療程。\n\n## 發生頻率與限制\n\n本篇不提供台灣牙痛、牙周病或牙科急診的個人發生機率；這些問題的盛行率會受年齡、疾病定義、抽樣方式及就醫情形影響，不能用單一院所或舊調查推估每個人的風險。健保給付資格與自費項目也可能依現行規定和個別治療計畫不同，安排前可用健保署網站或電話再次確認。\n\n[Wang K等：Routine oral health practices and all-cause mortality among older Japanese adults: A 6-year cohort study. Journal of Dentistry. 2026;172:106789](https://doi.org/10.1016/j.jdent.2026.106789)\n\n[Yaacob M等：Powered versus manual toothbrushing for oral health. Cochrane Database of Systematic Reviews. 2014;(6):CD002281](https://pmc.ncbi.nlm.nih.gov/articles/PMC7133541/)\n\n[Hu等：臺灣長者缺牙與全因死亡關聯（臺北市回溯世代研究，2015）](https://pmc.ncbi.nlm.nih.gov/articles/PMC4616854/)\n\n[Ko M-J等：口腔健康與功能退化對社區長者身體失能及死亡的系統性回顧與統合分析（2026）](https://pubmed.ncbi.nlm.nih.gov/41051730/)\n\n## 參考資料\n\n[衛福部口腔健康司：牙周病預防與口腔清潔](https://dep.mohw.gov.tw/DOOH/cp-6545-72339-124.html)\n\n[健保署：孕期及特定族群口腔照護與洗牙服務](https://www.nhi.gov.tw/ch/cp-1649-f6465-3255-1.html)\n\n[健保署：健保給付牙周病治療與自費項目說明](https://www.nhi.gov.tw/ch/cp-6968-7f6d8-3255-1.html)\n\n[衛福部臺北醫院：牙科感染與急症警訊](https://www.tph.mohw.gov.tw/?aid=801&iid=1035&page_name=detail&pid=20)\n"
+    },
+    {
+      "id": "TW-02-021",
+      "title": "想減少飲酒：記下喝多少與生活影響，再找專業協助",
+      "before_sha256": "a46e5f04b03187f47bd9823c373e2ac4e6771bd43f57cf619cd57f7d52971716",
+      "after_sha256": "03c043b13fd616e6d84584a691409faf02d5fbe1c09ebdf8827c04bb2549d4d8",
+      "prior_revision": "f53f20c3f87287e93ee84ff43de4701b8186cffa",
+      "prior_reviewed_at": "2026-11-09",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "74dfbc264f84b8e2f1972bb86c6a1912e6bbc30756936f2547e41af9eb6a0a9b",
+      "reviewed_at": "2026-12-07",
+      "review_due_at": "2027-03-07",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_mohw_alcohol_center_20261109",
+        "tw02_mohw_alcohol_plan_115_20261109",
+        "tw02_mohw_alcohol_plan_116_20261109",
+        "tw02_springer_audit_2018_2026",
+        "tw02_cochrane_brief_alcohol_2018",
+        "tw02_bmj_japan_ultrabrief_2025"
+      ],
+      "previous_source_ids": [
+        "tw02_mohw_alcohol_center_20261109",
+        "tw02_mohw_alcohol_plan_115_20261109",
+        "tw02_mohw_alcohol_plan_116_20261109",
+        "tw02_springer_audit_2018_2026"
+      ],
+      "new_source_ids": [
+        "tw02_cochrane_brief_alcohol_2018",
+        "tw02_bmj_japan_ultrabrief_2025"
+      ],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_mohw_alcohol_center_20261109",
+        "tw02_mohw_alcohol_plan_115_20261109",
+        "tw02_mohw_alcohol_plan_116_20261109",
+        "tw02_springer_audit_2018_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_mohw_alcohol_center_20261109",
+          "title": "衛福部心理健康司：台灣戒酒暨酒癮防治中心諮詢與轉介",
+          "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-502-86310-107.html",
+          "claim": "本人或家人可使用免付費酒防中心專線0800-255959，於週一至週六09:00至17:00詢問飲酒困擾、減酒或戒酒支持及醫療轉介。",
+          "supporting_passage": "心理健康司頁面最後更新115-11-06。頁面說明中心免付費專線0800-255959，服務時間週一至週六上午9時至下午5時；本人或家庭可詢問飲酒問題、減酒與戒酒支持及醫療轉介。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接讀取衛福部心理健康司頁面全文及更新日期；核對免付費、號碼、服務時間、可由家人來電及諮詢／轉介範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_alcohol_plan_115_20261109",
+          "title": "衛福部心理健康司：115年度酒癮治療費用補助方案說明書",
+          "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-4100-84400-107.html",
+          "claim": "115年度方案有效期為2026-01-01至2026-12-31，每人每年補助合計上限40,000元，藥品與藥事服務費上限20,000元；僅適用方案對象、指定機構和指定非健保給付自費治療，採部分補助。",
+          "supporting_passage": "頁面列115年度說明書附件，修訂日期115-03-30；附件載明方案期間2026-01-01至2026-12-31，每人每年補助合計上限新臺幣40,000元，酒癮藥品及藥事服務費合計上限20,000元。只補助方案規定對象、指定治療機構的指定非健保給付自費酒癮治療，採部分補助，差額由個案負擔。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "讀取官方方案頁面及其115-03-30修訂附件Word全文（https://www.mohw.gov.tw/dl-97528-8a1feb01-917a-4c12-91df-55864dbe5b0a.html）；逐項核對方案期間、對象分類、每人年度總上限、藥品／藥事服務子上限、非健保自費範圍、部分補助與差額負擔。"
+        },
+        {
+          "source_id": "tw02_mohw_alcohol_plan_116_20261109",
+          "title": "衛福部心理健康司：116年度酒癮治療費用補助方案說明書",
+          "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4100-87866-107.html",
+          "claim": "116年度方案已於2026-09-09公告，2027-01-01至2027-12-31適用；每人每年補助合計上限40,000元，藥品與藥事服務費上限20,000元；指定非健保給付自費項目僅部分補助。",
+          "supporting_passage": "心理健康司於115-09-09公告116年度方案說明書；附件載明方案期間2027-01-01至2027-12-31，每人每年補助合計上限新臺幣40,000元，酒癮藥品及藥事服務費合計上限20,000元。只補助方案規定對象、指定治療機構的指定非健保給付自費酒癮治療，採部分補助，差額由個案負擔。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "讀取官方116年度方案頁面及其Word附件全文（https://www.mohw.gov.tw/dl-102437-bdd23626-18bf-442f-ab05-8552bcd8130f.html）；核對公告日、方案有效期間、年度補助上限、藥品／藥事服務子上限、適用對象及自費差額規則，並與115年度附件分開比對。"
+        },
+        {
+          "source_id": "tw02_springer_audit_2018_2026",
+          "title": "Chen等：台灣2018年全國物質使用調查飲酒型態研究",
+          "url": "https://link.springer.com/article/10.1007/s11136-025-04108-5",
+          "claim": "台灣2018年全國物質使用調查分析樣本包括15,028名18至64歲成人；AUDIT≥8「有害飲酒」分類的加權盛行率為6.21%。",
+          "supporting_passage": "論文方法摘要列15,028名18至64歲成人、2018年台灣全國物質使用調查及AUDIT分類；結果摘要報告AUDIT≥8 harmful-drinker分類的加權盛行率6.21%。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接讀取同儕審查論文的摘要、方法與結果、調查年、樣本數、年齡範圍及AUDIT分類；論文頁標示2025-12-29發表。原摘要未提供該加權估計的原始分子或加權母數，未自行重算。"
+        },
+        {
+          "source_id": "tw02_cochrane_brief_alcohol_2018",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491186/",
+          "claim": "Cochrane介入定義、試驗數、主要分析母數、一年平均差與異質性。",
+          "supporting_passage": "Cochrane摘要及全文列69項試驗、33,642人，主分析34項、15,197人；最多5次且總時間未滿60分鐘；12個月每週飲酒量平均差−20 g（95% CI −28至−12），I²=73%，中等確定性。",
+          "accessed_at": "2026-12-07",
+          "retrieval_method": "2026-12-07閱讀Cochrane證據摘要及公開全文，核對母群、介入定義、主分析及一年結果；不作臺灣個人療效保證。"
+        },
+        {
+          "source_id": "tw02_bmj_japan_ultrabrief_2025",
+          "url": "https://www.bmj.com/content/390/bmj-2024-083985",
+          "claim": "日本基層診所不到1分鐘酒精介入試驗之母群、介入、24週飲酒量和意願分析限制。",
+          "supporting_passage": "BMJ摘要記載40家日本診所、1,133名20至74歲門診病人；不到1分鐘建議加單張相較簡化評估，24週差+27.8 g/4週（95% CI −149.7至205.4，P=0.75），未支持降低總飲酒量；意願分析未預先指定。",
+          "accessed_at": "2026-12-07",
+          "retrieval_method": "2026-12-07閱讀BMJ可檢索摘要及全文PDF索引資訊，核對設計、診所數、受試者、介入及24週結果；事後意願不視為主要療效。"
+        }
+      ],
+      "frequency_assessment": "新增隨機試驗報告介入效果，不是臺灣酒精使用障礙發生率或個人風險；臺灣盛行資料沿用既有2018年調查與分母限制。",
+      "statistics_assessed": [
+        {
+          "topic": "2018年台灣全國物質使用調查之AUDIT≥8有害飲酒篩檢分類",
+          "value": "加權盛行率6.21%",
+          "unit": "調查加權盛行率",
+          "period": "調查資料為2018年；論文於2025-12-29線上發表並列入2026年卷期",
+          "geographic_scope": "台灣全國調查分析",
+          "population": "15,028名18至64歲成人分析樣本；不含18歲以下與65歲以上族群",
+          "numerator": "摘要未報告AUDIT≥8未加權人數或該加權估計的加權分子",
+          "denominator": "加權盛行率所用的加權母數未見於論文摘要；分析樣本數15,028不能直接當成加權母數",
+          "event_definition": "AUDIT總分≥8，研究分類名稱為harmful drinking；屬篩檢分類，不是臨床診斷",
+          "data_type": "2018年全國調查之次級分析，論文摘要報告加權盛行率",
+          "limitations": "資料年份較舊且限18至64歲；加權估計不是未加權樣本比例；摘要未列原始分子或加權母數；不能換算個人發病機率或代表2026／2027現況。",
+          "source_ids": [
+            "tw02_springer_audit_2018_2026"
+          ],
+          "denominator_definition": "依2018年全國物質使用調查抽樣權數計算的加權估計；15,028是分析樣本數，不是加權盛行率的直接分母。",
+          "accessed_at": "2026-11-09"
+        },
+        {
+          "kind": "international_randomized_trial_meta_analysis",
+          "topic": "基層醫療及急診危險／有害飲酒者簡短介入效果",
+          "value": {
+            "trials": 69,
+            "participants": 33642,
+            "main_trials": 34,
+            "main_participants": 15197,
+            "mean_difference_g_week_12m": -20,
+            "ci": [
+              -28,
+              -12
+            ],
+            "i_squared": 73,
+            "certainty": "moderate"
+          },
+          "period": "檢索截至2017-09；12個月結果；Cochrane 2018",
+          "geographic_scope": "多國基層醫療及急診",
+          "population": "基層或急診評估出的危險／有害飲酒成人",
+          "numerator": "非發生率研究",
+          "denominator": "主要分析15,197名試驗參與者，不是臺灣飲酒人口分母。",
+          "denominator_definition": "12個月每週飲酒量平均差；最多5次、未滿60分鐘。",
+          "event_definition": "隨機試驗回顧與統合分析；平均差−20 g/week，中等確定性，I²=73%。",
+          "data_type": "多國隨機對照試驗系統性回顧與統合分析",
+          "source_ids": [
+            "tw02_cochrane_brief_alcohol_2018"
+          ],
+          "accessed_at": "2026-12-07",
+          "limitations": "國際研究平均效果不保證臺灣個人結果；研究間異質性I²=73%，未提供臺灣個人因果效果。",
+          "unit": "一年時每週飲酒量平均差，公克純酒精／週"
+        },
+        {
+          "kind": "japan_pragmatic_cluster_randomized_trial",
+          "topic": "日本基層醫療不到1分鐘酒精介入",
+          "value": {
+            "clinics": 40,
+            "participants": 1133,
+            "ages": [
+              20,
+              74
+            ],
+            "difference_g_4weeks_24w": 27.8,
+            "ci": [
+              -149.7,
+              205.4
+            ],
+            "p": 0.75
+          },
+          "period": "2025；主要追蹤24週",
+          "geographic_scope": "日本40家基層診所",
+          "population": "1,133名20至74歲、符合該研究危險飲酒篩檢條件的門診者",
+          "numerator": "非發生率研究",
+          "denominator": "試驗參與者，不是臺灣門診或人口分母。",
+          "denominator_definition": "24週每4週飲酒量；不到1分鐘口頭建議加單張對照簡化評估。",
+          "event_definition": "務實叢集隨機試驗；未顯示飲酒量下降，改變意願為事後分析。",
+          "data_type": "日本務實叢集隨機對照試驗",
+          "source_ids": [
+            "tw02_bmj_japan_ultrabrief_2025"
+          ],
+          "accessed_at": "2026-12-07",
+          "limitations": "日本基層診所結果不可直接當成臺灣療效；主要估計的信賴區間同時涵蓋飲酒量增加與減少。改變意願屬事後分析。",
+          "unit": "24週時每4週飲酒量組間差，公克／4週"
+        }
+      ],
+      "limits": [
+        "酒精介入試驗平均效果不代表個人保證；日本不到1分鐘介入沒有顯示飲酒量下降，不能與較完整短介入當成同一做法。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "成癮醫學",
+          "家庭醫學",
+          "精神醫學",
+          "公共衛生"
+        ],
+        "reason": "戒斷分流、簡短介入證據與臺灣治療流程需具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-021.json",
+      "review_sha256": "cd8b14685e9b28d82a9d2ee11bf6e2a36bd46e2611f3591ae86a3c22c2d92fdb",
+      "source_bundle_path": "localization/tw-edition/sources/tw13-fracture-dental-topic-fidelity-recheck-20261207.json",
+      "source_bundle_sha256": "8b6bf1756bd27374894e0ecab71d0cc4713ffb59432b1188b96ba811ae983964",
+      "body": "<!-- TW-ID: TW-02-021 -->\n\n# 想減少飲酒：記下喝多少與生活影響，再找專業協助\n\n## 先確認現在安全\n\n若幾乎每天飲酒、早上需要喝酒，或曾在減量、停酒後手抖、冒汗、心悸、抽搐、幻覺或明顯混亂，先聯絡醫療人員評估；不要為了完成飲酒紀錄而延後求助，也不要獨自突然停酒或借用安眠藥、鎮靜藥處理。若抽搐、幻覺、意識混亂、叫不醒、呼吸異常或狀況快速惡化，立即撥119。詳見[停酒後出現不適時的戒斷風險與求援方式](TW-02-020.md)。\n\n## 記錄實際飲酒情形\n\n如果目前沒有急症，也沒有需要先處理的戒斷風險，可從今天開始記錄近一週的飲酒情形，帶去和醫療人員討論：日期與時間、喝的酒類、瓶罐容量或大約喝下的量、包裝標示的酒精濃度、飲酒場合，以及睡眠、情緒、工作、家庭互動和花費的變化。不同大小的杯子不能都算成同一杯；不確定容量或濃度時就註明不確定，或拍下瓶罐、酒標，不必自行換算成看似精確的數字。\n\n同時想想自己希望先改善什麼，例如睡眠、身體狀況、工作表現或與家人的相處。若有固定用藥、慢性病，或曾因減量而不舒服，也一併告訴醫療人員。這份紀錄是協助說清楚近況，不是自行診斷，也不是要求你在沒有評估前先減量或停酒。\n\n## 安排醫療與家人支持\n\n可掛家醫科、身心科或成癮治療門診，直接說明喝酒的時間、種類與大約份量，以及對生活造成的影響和想改變的目標。醫療人員可依個人情況討論評估、心理支持、治療方式與後續追蹤；每個人的需要不同，不必先自行判定是否「酒癮」，也不要自行購買或調整藥物。\n\n家人或朋友可以用具體觀察開啟談話，例如睡眠、情緒或工作最近有哪些改變，詢問對方希望怎麼獲得協助，並提出陪同掛號或一起打電話。避免羞辱、逼迫或在對方喝醉時爭辯；若談話可能引發暴力或危及人身安全，先離開危險處並尋求協助。\n\n### 簡短介入的研究結果不完全相同\n\n2018年Cochrane系統性回顧納入69項隨機試驗、共33,642人；主要分析的34項試驗有15,197人，研究對象是在基層醫療或急診就醫、但不是為酒精治療而來的危險或有害飲酒者。該回顧將簡短介入定義為不超過5次、總時間未滿60分鐘的口頭建議或生活型態諮詢。與極少或沒有介入相比，這些介入在一年時平均每週飲酒量少約20公克純酒精（95%信賴區間少12至28公克）；證據確定性中等，但研究間差異大（I²=73%）。這是研究族群的平均差異，不是每個人都會有相同改變。\n\n2025年日本40家基層診所的叢集隨機試驗納入1,133名20至74歲、符合該研究危險飲酒篩檢條件的門診病人。不到1分鐘的口頭建議加單張，與只做簡化評估相比，24週飲酒量差異為每4週多27.8公克（95%信賴區間少149.7至多205.4公克，P=0.75），沒有顯示飲酒量下降。研究另觀察到改變飲酒的意願較高，但作者註明這項結果未列入原先的研究計畫，屬事後分析，解讀要保留。這項不到1分鐘的介入，和前述最多5次、總時間未滿60分鐘的介入，在做法、比較組及追蹤時間都不同，不能當成同一種治療的直接比較。兩項研究都不是臺灣個人效果估計，也不能保證個人療效；有戒斷風險時仍先接受醫療評估，不要因為研究結果自行停酒或調整藥物。\n\n## 台灣可用的諮詢與費用資訊\n\n本人或家人都可撥打衛福部台灣戒酒暨酒癮防治中心免付費專線 **0800-255959**，服務時間為週一至週六上午9時至下午5時，可詢問飲酒困擾、減酒或戒酒支持及醫療轉介。若有立即危險或急症，請撥119。\n\n衛福部115年度酒癮治療費用補助方案適用期間為2026年1月1日至12月31日；116年度方案已公告，適用期間為2027年1月1日至12月31日。兩年度方案都列每人每年累計補助上限新臺幣4萬元，其中酒癮治療藥品及藥事服務費合計上限2萬元。補助只適用方案規定的對象、指定治療機構及非健保給付的自費治療項目，採部分補助；法律規定治療與自願治療等資格條件不同，未補助的項目或差額仍可能需要自付，不代表每個人都能申請或療程全免。預約前先向治療機構確認資格、方案年度、可補助項目、實際自付額及候診安排。一般門診、檢查或藥品的費用與健保適用情況，也要依個別處置向院所確認。\n\n## 台灣統計怎麼看\n\n一篇分析台灣2018年全國物質使用調查的研究納入15,028名18至64歲成人，依酒精使用障礙辨識測驗（AUDIT）分組；研究以加權方式估計，6.21%落在該研究定義的AUDIT達8分以上「有害飲酒」分類。這是調查中的篩檢分類，不是醫師診斷的酒精使用障礙症，也不是每年新發病例或個人發生機率。資料來自2018年、年齡限於18至64歲，不能當成2026或2027年的現況；論文摘要未列加權分子與加權母數，不能從15,028人直接換算未加權病例數。\n\n## 參考資料\n\n- [衛福部心理健康司：台灣戒酒暨酒癮防治中心諮詢與轉介](https://dep.mohw.gov.tw/DOMHAOH/fp-502-86310-107.html)\n- [衛福部心理健康司：115年度酒癮治療費用補助方案](https://dep.mohw.gov.tw/DOMHAOH/fp-4100-84400-107.html)\n- [衛福部心理健康司：116年度酒癮治療費用補助方案](https://dep.mohw.gov.tw/DOMHAOH/cp-4100-87866-107.html)\n- [Chen等：台灣2018年全國物質使用調查飲酒型態研究](https://link.springer.com/article/10.1007/s11136-025-04108-5)\n- [Kaner等：基層醫療酒精簡短介入的成效，Cochrane系統性回顧（2018）](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491186/)\n- [Kojima等：日本基層醫療危險飲酒篩檢與超短介入的叢集隨機試驗（2025）](https://www.bmj.com/content/390/bmj-2024-083985)\n- [少喝或不喝酒：不為健康開始喝，也不在有戒斷風險時自行停酒](TW-02-019.md)\n- [停酒後出現不適時的戒斷風險與求援方式](TW-02-020.md)\n"
+    },
+    {
+      "id": "TW-13-041",
+      "title": "懷疑骨折先固定原姿勢避免二次傷害，重大外傷立即119",
+      "before_sha256": "f9e5920a624eaaab96de2372c0ee16e63700a422b3985b6c5b7b3fce8ea57d43",
+      "after_sha256": "40fc29dd9d480efd7f9ccc40571b6067422f32a89cc96c50b7a89e50d2e113b2",
+      "prior_revision": "f53f20c3f87287e93ee84ff43de4701b8186cffa",
+      "prior_reviewed_at": "2026-11-05",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e5f75179380f48b0a270079f69116effa598d2543c05f0a680268c1fc8b470a9",
+      "reviewed_at": "2026-12-07",
+      "review_due_at": "2027-03-07",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch13_bleeding_mnd",
+        "urgent_fracture_aha",
+        "urgent_fracture_nantou_119_20251228",
+        "urgent_fracture_tainan_ems_20261207"
+      ],
+      "previous_source_ids": [
+        "ch13_bleeding_mnd",
+        "urgent_fracture_aha"
+      ],
+      "new_source_ids": [
+        "urgent_fracture_nantou_119_20251228",
+        "urgent_fracture_tainan_ems_20261207"
+      ],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_bleeding_mnd",
+        "urgent_fracture_aha"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_bleeding_mnd",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "大量出血立即撥119並依部位止血；非必要不要移動傷患，立即火勢等危險時才考慮移動。",
+          "supporting_passage": "本輪閱讀來源相關段落後的獨立摘要（非逐字引文）：大量出血立即撥119並依部位止血；非必要不要移動傷患，立即火勢等危險時才考慮移動。",
+          "accessed_at": "2026-11-05",
+          "retrieval_method": "2026-11-05重讀國防部全民安全指引的大量出血及搬運段落；未引用未讀影片或附件。"
+        },
+        {
+          "source_id": "urgent_fracture_aha",
+          "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines",
+          "claim": "骨折可能造成嚴重內外出血；大出血依止血建議處理，支撐原姿勢、覆蓋開放傷口，末端顏色改變立即求專業救護；部分建議基於專家共識。",
+          "supporting_passage": "本輪閱讀來源相關段落後的獨立摘要（非逐字引文）：骨折可能造成嚴重內外出血；大出血依止血建議處理，支撐原姿勢、覆蓋開放傷口，末端顏色改變立即求專業救護；部分建議基於專家共識。",
+          "accessed_at": "2026-11-05",
+          "retrieval_method": "2026-11-05重讀美國心臟協會／美國紅十字會2024年指南第9.7節及其證據說明；該指南說明未找到骨折第一急救研究，不代表臺灣試驗或統計。"
+        },
+        {
+          "source_id": "urgent_fracture_nantou_119_20251228",
+          "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=6160",
+          "claim": "南投消防局疑似骨折與輕傷119分流指引。",
+          "supporting_passage": "南投消防局2025-12-28公告將嚴重創傷、大量出血、疑似骨折列為應撥119，並列輕微小傷可自行就醫。",
+          "accessed_at": "2026-12-07",
+          "retrieval_method": "2026-12-07直接閱讀公告並核對日期；不將地方指引當骨折發生率。"
+        },
+        {
+          "source_id": "urgent_fracture_tainan_ems_20261207",
+          "url": "https://119.tainan.gov.tw/News_Content.aspx?n=25518&s=7694532",
+          "claim": "臺南市119適用於事故傷病、無法移動及需急診者。",
+          "supporting_passage": "臺南消防局官方中文Q&A搜尋索引列出事故傷病、無法移動及需急診的服務對象；官方英文平行Q&A明列相同對象與送醫安排。",
+          "accessed_at": "2026-12-07",
+          "retrieval_method": "2026-12-07核對中文頁索引並閱讀官方英文平行Q&A第125–136行；中文頁未能由瀏覽器擷取直接載入，故不推廣成全國派遣規範。"
+        }
+      ],
+      "frequency_assessment": "沒有臺灣全國同口徑的各類疑似骨折案件數和暴露分母；不以髖部骨折、跌倒死亡或單院就醫數替代。",
+      "statistics_assessed": [
+        {
+          "kind": "frequency_not_estimated",
+          "topic": "臺灣一般民眾各類疑似骨折全國發生率",
+          "value": null,
+          "period": "截至2026-12-07",
+          "geographic_scope": "臺灣全國",
+          "population": "一般民眾各年齡層疑似骨折",
+          "numerator": null,
+          "denominator": null,
+          "denominator_definition": "未找到涵蓋全部疑似骨折的全國暴露分母。",
+          "event_definition": "地方119服務指引不提供病例發生數；髖部骨折及跌倒死亡定義不同。",
+          "data_type": "資料不足，不以急診量、消防出勤或死亡數代替。",
+          "source_ids": [
+            "urgent_fracture_nantou_119_20251228",
+            "urgent_fracture_tainan_ems_20261207"
+          ],
+          "accessed_at": "2026-12-07",
+          "limitations": "缺少全國同口徑事件數與暴露分母，不能估算個人機率。",
+          "unit": "未估算；目前沒有可用的全國病例分子與暴露分母"
+        }
+      ],
+      "limits": [
+        "目前沒有可估算一般民眾各類疑似骨折全國發生率的同口徑統計；119求援依傷勢、行動能力及現場安全評估。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "急診醫學",
+          "骨科",
+          "緊急醫療救護"
+        ],
+        "reason": "疑似骨折119分流與固定處置仍需具名專業人士審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-041.json",
+      "review_sha256": "4b5e39e53a3da26d4be72e3b406d0356932d9ff4b8c1d33b7422340e3d91c25e",
+      "source_bundle_path": "localization/tw-edition/sources/tw13-fracture-dental-topic-fidelity-recheck-20261207.json",
+      "source_bundle_sha256": "8b6bf1756bd27374894e0ecab71d0cc4713ffb59432b1188b96ba811ae983964",
+      "body": "<!-- TW-ID: TW-13-041 -->\n\n# 懷疑骨折先固定原姿勢避免二次傷害，重大外傷立即119\n\n## 適用情境與第一步\n\n跌倒、球場碰撞、交通事故或機具夾壓後，如果有劇痛、腫脹、變形、無法承重、麻木或骨頭外露，先當成可能骨折處理。一般人不容易只靠外觀分清骨折、脫臼和嚴重扭傷；沒有變形或還能活動，也不能自行排除骨折。先確認周圍沒有車流、火勢、落下物或機械危險，並觀察傷者意識、呼吸及出血。\n\n## 臺灣實作與下一步\n\n若傷者昏迷、呼吸異常、大量出血、骨頭外露、肢體明顯變形、末端發白發紫或冰冷、麻木加劇，或懷疑頭頸、脊椎、骨盆等重大傷勢，立即撥119。若劇痛、無法承重，尤其懷疑髖部、骨盆或長骨骨折，或傷者不能在不加重傷勢下安全站立和移動，即使看不出變形，也應在安全位置撥119；告知事故地點、受傷方式、疼痛位置、能否站立移動及肢體是否麻木或變色，依派遣人員指示處理。等待救援時不要讓傷者站起來、走動、騎車或自行開車就醫。\n\n不要拉直、扭轉或試著把骨頭推回去。非必要不要搬動傷者；可用手邊衣物、毛巾或軟墊支撐受傷部位當下的位置，避免綁得太緊。若有開放傷口，用乾淨敷料輕輕覆蓋；不要把外露骨頭推回、挖洗傷口，或直接壓在外露骨頭上。合併大量出血時先打119並按派遣指示止血。若只是輕微、穩定的單一肢體傷勢，傷者清醒、呼吸正常、肢體末端顏色和感覺正常，且能安全移動，可由他人陪同儘快前往醫療院所評估；途中疼痛加劇、麻木或肢體顏色改變時，停下並撥119。不要扶著疑似重大骨折者勉強走到車邊。\n\n## 成本與可期待的效益\n\n一般家庭或運動場所不必為了疑似骨折預先購買專業夾板；乾淨布料或軟墊可先用來支撐患部，並把救護動線、地址和通報方式準備好。適當支撐可能減少等待與搬運時的疼痛及拉扯，但不能取代影像檢查、骨折復位或醫療處置。就醫與復原費用依實際傷勢、健保規定和治療方式而異。\n\n## 限制與常見誤解\n\n長骨骨折可能伴隨嚴重內出血，開放性骨折有感染風險；末端發白、發紫或冰冷可能表示血液循環受影響，須儘速由專業人員處理。不要強行測試能不能走、不要自行復位，也不要為了找冰或製作完美夾板延誤119或就醫。冰敷不是疑似骨折的必要急救步驟。\n\n目前未找到可用來估算一般民眾各類疑似骨折發生率的全國同口徑事件數與暴露分母；跌倒死亡、髖部骨折或單一醫院就診數都不能代替所有骨折。美國心臟協會與紅十字會2024指引說明，骨折初步固定建議主要依專家共識，並非臺灣臨床試驗結果；個案處置仍由119派遣和醫療團隊判斷。\n\n## 參考資料\n\n- [國防部全民安全指引：大量出血與傷患搬運](https://prepare.mnd.gov.tw/casualty-care-procedures)：大量出血先撥119；非必要不要移動傷患，現場有立即危險時才考慮移動。\n- [美國心臟協會／美國紅十字會2024急救指引：骨折](https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines)：說明長骨骨折可能造成內外出血、肢體循環警訊、覆蓋開放傷口及維持發現時的位置；未找到骨折急救研究，因此部分建議以專家共識為主。\n- [南投縣政府消防局：珍惜救護資源，留給最需要的生命](https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=6160)：將疑似骨折列為應撥119的情況；輕微傷勢可依實際狀況自行就醫。\n- [臺南市政府消防局：救護科 Q&A](https://119.tainan.gov.tw/News_Content.aspx?n=25518&s=7694532)：說明意外受傷急待救護及傷病無法行動者的救護服務範圍，實際派遣及送醫由救護人員評估。\n"
+    },
+    {
+      "id": "TW-13-048",
+      "title": "恆牙整顆脫落：儘速找牙醫並保持牙根濕潤；乳牙不可植回",
+      "before_sha256": "bd33beff6e73230d6ddf2de7ab1b866d7a9b2e30c652ce68d2c13b74160e26d4",
+      "after_sha256": "9c9e9fe2dca8db042499821f3f7cb6d3a71b0f93f77fa5195ec2f823073218c1",
+      "prior_revision": "f53f20c3f87287e93ee84ff43de4701b8186cffa",
+      "prior_reviewed_at": "2026-11-06",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "73408f5abddff2490603ec31962eb1d4ba0073c956f7dc214c643a874dd60964",
+      "reviewed_at": "2026-12-07",
+      "review_due_at": "2027-03-07",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "avulsed_tooth_vghtpe",
+        "pediatric_dental_vghtpe",
+        "urgent_dental_iadt2020",
+        "urgent_dental_tw2009",
+        "urgent_dental_iadt_index_20261106",
+        "urgent_dental_mohw_directory_20261207",
+        "urgent_dental_mohw_regular_20250303"
+      ],
+      "previous_source_ids": [
+        "avulsed_tooth_vghtpe",
+        "pediatric_dental_vghtpe",
+        "urgent_dental_iadt2020",
+        "urgent_dental_tw2009",
+        "urgent_dental_iadt_index_20261106",
+        "urgent_dental_mohw_directory_20261106",
+        "urgent_dental_mohw_regular_20250303"
+      ],
+      "new_source_ids": [
+        "urgent_dental_mohw_directory_20261207"
+      ],
+      "retired_sources": [
+        {
+          "id": "urgent_dental_mohw_directory_20261106",
+          "replacement_ids": [
+            "urgent_dental_mohw_directory_20261207"
+          ],
+          "reason": "重查衛福部入口後以最新頁面日期與附件狀態替代；舊來源物件和歷史版本保留。",
+          "prior_source_sha256": "2a0c5a4889dbcc2a25523c2a441afc3a91d4f6cbb1ad0ff3e7e5993d0abebd1e"
+        }
+      ],
+      "source_records_reused": [
+        "avulsed_tooth_vghtpe",
+        "pediatric_dental_vghtpe",
+        "urgent_dental_iadt2020",
+        "urgent_dental_tw2009",
+        "urgent_dental_iadt_index_20261106",
+        "urgent_dental_mohw_regular_20250303"
+      ],
+      "source_checks": [
+        {
+          "source_id": "avulsed_tooth_vghtpe",
+          "url": "https://ihealth.vghtpe.gov.tw/media/622",
+          "claim": "牙齒脫落後處理、牙冠拿取、保濕與儘速就醫。",
+          "supporting_passage": "台北榮總護理部衛教說明先找到牙齒、牙冠拿取、避免刷洗牙根，以牛奶、唾液或生理食鹽水保存並儘速送醫。",
+          "accessed_at": "2026-11-06",
+          "retrieval_method": "2026-11-06直接重讀臺北榮總公開衛教頁之牙冠拿取、保存及就醫段落。"
+        },
+        {
+          "source_id": "pediatric_dental_vghtpe",
+          "url": "https://wd.vghtpe.gov.tw/dent/Fpage.action?fid=2904&muid=3644",
+          "claim": "乳牙外傷可能影響下方恆牙胚，需由兒童牙醫評估及追蹤。",
+          "supporting_passage": "台北榮總口腔醫學部兒童牙齒外傷頁面指出乳牙外傷可能影響恆牙胚，應及時由兒童牙醫評估追蹤。",
+          "accessed_at": "2026-11-06",
+          "retrieval_method": "2026-11-06重讀臺北榮總口腔醫學部兒童牙齒外傷頁之乳牙與恆牙胚說明。"
+        },
+        {
+          "source_id": "urgent_dental_iadt2020",
+          "url": "https://www.aapd.org/media/policies_guidelines/e_avulsion.pdf",
+          "claim": "IADT永久牙脫落指引的拿取、清潔、植回和保存方法。",
+          "supporting_passage": "IADT 2020指引重刊本第2頁建議確認為恆牙，只拿牙冠，髒汙時以牛奶、生理食鹽水或唾液輕柔沖洗；能否安全時儘快植回，不便則以牛奶、HBSS、唾液或生理食鹽水保存，水雖較差仍好過晾乾，立即看牙醫。",
+          "accessed_at": "2026-11-06",
+          "retrieval_method": "2026-11-06直接重讀AAPD重刊IADT 2020永久牙脫落指引第2頁現場處置段落。"
+        },
+        {
+          "source_id": "urgent_dental_tw2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19208012/",
+          "claim": "台灣南部15至18歲學生牙外傷研究樣本與19.9%多種牙外傷盛行率。",
+          "supporting_passage": "PubMed公開摘要說明抽樣6312名南部15至18歲高中生接受臨床檢查與問卷，多種牙外傷盛行率19.9%；摘要沒有列確切調查年月或發生人數分子，本文未取得全文。",
+          "accessed_at": "2026-12-07",
+          "retrieval_method": "2026-12-07重新查閱PubMed摘要；明載臺灣南部15至18歲高中生隨機樣本6,312人及創傷性牙齒損傷盛行比例19.9%。摘要未列原始陽性人數、收案日期或回溯時間窗；此數據只代表特定樣本多類牙外傷盛行，不是恆牙整顆脫落發生率。"
+        },
+        {
+          "source_id": "urgent_dental_iadt_index_20261106",
+          "url": "https://iadt-dentaltrauma.org/guidelines-and-resources/guidelines/",
+          "claim": "IADT官方索引目前列有恆牙脫落及乳牙外傷兩類2020年指引。",
+          "supporting_passage": "IADT官方指引索引直接列出2020年創傷性牙齒傷害指引及永久牙脫落、乳牙外傷章節；具體步驟引用同學會指引全文。",
+          "accessed_at": "2026-11-06",
+          "retrieval_method": "2026-11-06直接重讀IADT官方索引中永久牙脫落及乳牙外傷2020指引項目。"
+        },
+        {
+          "source_id": "urgent_dental_mohw_directory_20261207",
+          "url": "https://dep.mohw.gov.tw/dooh/cp-6495-1929-124.html",
+          "claim": "衛福部牙醫急診入口頁最後更新日、資料區更新時間及附件名稱。",
+          "supporting_passage": "衛福部頁首115-12-04，內容區115-01-26，附件為平時名單1140303.pdf及115年春節名單。",
+          "accessed_at": "2026-12-07",
+          "retrieval_method": "2026-12-07直接閱讀衛福部口腔健康司頁面並分別核對頁首、內容區與附件檔名；不推定附件同步更新。"
+        },
+        {
+          "source_id": "urgent_dental_mohw_regular_20250303",
+          "url": "https://www.mohw.gov.tw/dl-93862-a464bf2b-1105-4988-9c25-dbc078a06760.html",
+          "claim": "平時牙醫急診表區分一般牙科及口腔顏面重症，部分院所僅限門診時段。",
+          "supporting_passage": "衛福部平時PDF首頁標示2025-03-03製表，區分一般牙科急診與口腔顏面重症急診；表內多院備註限門診時段。",
+          "accessed_at": "2026-11-06",
+          "retrieval_method": "2026-11-06直接重讀衛福部平時牙醫急診PDF首頁及院所服務時段欄。"
+        }
+      ],
+      "frequency_assessment": "未找到臺灣恆牙整顆脫落全國發生率；既有6,312名南部青少年多種牙外傷19.9%是盛行比例，不是整顆脫落率。",
+      "statistics_assessed": [
+        {
+          "topic": "臺灣南部15至18歲高中生曾有各類牙齒外傷的盛行比例",
+          "value": {
+            "prevalence_percent": 19.9
+          },
+          "unit": "曾有各類牙齒外傷的盛行比例",
+          "period": "研究於2009年發表；PubMed摘要未載實際收案日期及外傷時間窗",
+          "geographic_scope": "臺灣南部高中生樣本，不是全國估計",
+          "population": "隨機抽樣的6,312名15至18歲高中生",
+          "numerator": "PubMed摘要未提供具牙外傷者的原始人數",
+          "denominator": "6,312名受檢高中生",
+          "denominator_definition": "研究從臺灣南部15至18歲高中生抽樣，並以標準臨床檢查程序及問卷蒐集資料。",
+          "event_definition": "研究報告的創傷性牙齒損傷（TDI）盛行；摘要未提供更細的診斷分類和回溯時間窗，不是恆牙整顆脫落。",
+          "data_type": "橫斷面學生調查，結合臨床檢查與問卷",
+          "source_ids": [
+            "urgent_dental_tw2009"
+          ],
+          "accessed_at": "2026-12-07",
+          "limitations": "僅為南部特定年齡高中生的多類牙外傷盛行資料；摘要未提供原始分子及實際收案時間窗。不能代表全臺人口、成人、目前發生率或恆牙整顆脫落機率。"
+        }
+      ],
+      "limits": [
+        "目前沒有可估算臺灣恆牙整顆脫落發生率的全國資料；2009年南部青少年多種牙外傷盛行率不能代替此數字。急診名單及時段須先向院所確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "specialties": [
+          "牙髓病學",
+          "兒童牙科",
+          "口腔顎面外科",
+          "急診牙科"
+        ],
+        "reason": "恆牙脫落現場處置及兒童／顏面外傷分流仍需具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-048.json",
+      "review_sha256": "b509246fd6bfde7aa82ddf6b0af107abf5d7b8bac2bfc9dbb8156401bdb972f3",
+      "source_bundle_path": "localization/tw-edition/sources/tw13-fracture-dental-topic-fidelity-recheck-20261207.json",
+      "source_bundle_sha256": "8b6bf1756bd27374894e0ecab71d0cc4713ffb59432b1188b96ba811ae983964",
+      "body": "<!-- TW-ID: TW-13-048 -->\n\n# 恆牙整顆脫落：儘速找牙醫並保持牙根濕潤；乳牙不可植回\n\n## 適用情境與第一步\n\n運動、跌倒、交通事故或其他撞擊可能使牙齒連牙根整顆脫出齒槽。先確認傷者有沒有嚴重頭部或顏面外傷、呼吸困難、意識不清或大量出血；危急時先打119。傷者狀況穩定後，盡快找回牙齒並分辨乳牙或恆牙。**乳牙不可植回；恆牙則應儘速交由牙醫評估，正確保存有助後續處置，但不能保證牙齒一定留得住。**\n\n## 恆牙的現場處理\n\n1. 找到牙齒後只拿白色牙冠，不要碰牙根、刷洗或刮除上面的組織。若有髒汙，可用牛奶、生理食鹽水或傷者唾液輕輕沖洗。\n2. 只有在能確認是恆牙、傷者清醒合作、沒有嚴重顏面外傷，而且能辨認方向並安全操作時，才可嘗試輕輕放回原牙槽並咬住乾淨紗布固定；不能確定牙齒種類或放回方式時，不要硬塞。\n3. 若不能安全放回，儘快把牙齒放進乾淨容器，以冷牛奶保存；也可用牙齒外傷保存液、生理食鹽水，或讓傷者把唾液吐入容器保存。不要讓幼童把牙齒含在嘴裡，避免吞下或嗆到。\n4. 不要為了找牛奶或保存液延誤就醫。若手邊都沒有，短暫放在清水中仍比讓牙根乾掉好；清水不是理想的保存方式，也不要長時間浸泡。\n5. 立即聯絡牙醫或醫院，說明牙齒脫落時間、乳恆牙是否能確認及目前保存方式，並帶上牙齒。若牙齒曾放回，不要反覆拔出檢查。\n\n## 乳牙或不確定牙齒種類\n\n乳牙不可植回，因為可能傷到下方恆牙胚；但乳牙撞傷、移位或脫落仍應安排兒童牙醫評估和追蹤。若看不出是乳牙或恆牙、牙齒只是斷裂或被撞進牙槽，或傷者不清醒、無法配合，不要自行植回，先把牙齒妥善保存並儘速就醫。\n\n## 台灣牙科急診與費用\n\n截至2026年12月7日，衛福部口腔健康司「醫院牙醫急診提供一覽表」入口頁標示最後更新日為2026年12月4日，資料更新時間則為2026年1月26日；目前可下載的平時名單仍標示2025年3月3日製表，另有2026年春節專用名單。入口頁更新日期不代表附件名單同步更新；平時表區分一般牙科急診與口腔顏面重症急診，部分院所只在門診時段提供服務。2026年春節名單僅供當次公告期間使用，現在查牙科急診應以平時名單為起點，並先打電話確認院所當日服務。\n\n出發前先打電話向醫院確認當天是否有牙科急診、服務時段及能否處理牙齒外傷。急診與後續治療費用會依健保、自費項目、牙齒和顏面傷勢、是否需要固定或根管治療而不同；不要因查費用或比價耽誤急症處理。\n\n## 發生頻率資料的限制\n\n2009年發表的一項台灣南部研究，以臨床檢查及問卷調查6,312名15至18歲高中生，報告牙外傷盛行比例19.9%。這是特定年齡、地區和研究方法下的多種牙外傷資料，不是整顆恆牙脫落的發生率，也不能代表2026年全台人口或每場球賽的風險。公開摘要未列出確切調查年月及受傷人數分子，不能從19.9%自行反推人數。\n\n## 常見誤解\n\n牙齒脫落後越快保濕並就醫越好；30分鐘不是超過就不必治療的界線。不能自行判斷的牙齒外傷、牙槽或顏面傷勢要由牙醫檢查。若傷者呼吸或意識有急迫問題，救命和119優先於保存牙齒。\n\n## 參考資料\n\n- [臺北榮總：牙齒意外脫落之照護](https://ihealth.vghtpe.gov.tw/media/622)：拿取牙齒、保存及儘速就醫方式。\n- [臺北榮總口腔醫學部：兒童牙齒外傷](https://wd.vghtpe.gov.tw/dent/Fpage.action?fid=2904&muid=3644)：乳牙外傷可能影響恆牙胚，須由兒童牙醫評估。\n- [IADT 2020恆牙脫落指引（AAPD重刊）](https://www.aapd.org/media/policies_guidelines/e_avulsion.pdf)：恆牙拿取、再植、保存和儘速就醫原則。\n- [國際牙齒外傷學會：牙齒外傷指引](https://iadt-dentaltrauma.org/guidelines-and-resources/guidelines/)：目前指引頁列有2020年恆牙脫落與乳牙外傷指引。\n- [衛福部口腔健康司：醫院牙醫急診提供一覽表](https://dep.mohw.gov.tw/dooh/cp-6495-1929-124.html)：查找平時和節期牙醫急診資訊；入口頁更新日期不代表附件名單已更新，出發前仍須向醫院確認。\n- [衛福部平時牙醫急診名單（2025年3月3日）](https://www.mohw.gov.tw/dl-93862-a464bf2b-1105-4988-9c25-dbc078a06760.html)：列有牙科急診類型與各院所服務時段；資料可能更新，先電話確認。\n- [台灣南部青少年牙外傷研究摘要（2009）](https://pubmed.ncbi.nlm.nih.gov/19208012/)：6,312名15至18歲高中生中，多種牙外傷的盛行比例19.9%；不是整顆恆牙脫落發生率。\n"
+    }
+  ],
+  "publication_ready": false
+}

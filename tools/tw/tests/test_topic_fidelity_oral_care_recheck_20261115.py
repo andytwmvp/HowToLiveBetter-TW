@@ -10,11 +10,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 
-from ci_language_policy import audit_drafts
-from retroactive_audit import validate_recheck_history
-from review_contract import publication_report, validate_runtime
+from retroactive_audit import documented_revision
 
 BASE = "52aad87ab9034492f71807a12bbc0683df45ca9f"
+SNAPSHOT = "c8f2f077593b42e95fda65c9a1d8ff1326e54535"
 ITEM_ID = "TW-02-010"
 BODY_PATH = "locales/zh-TW/book/ch02/TW-02-010.md"
 REVIEW_PATH = f"localization/reviews/{ITEM_ID}.json"
@@ -35,6 +34,10 @@ def git_bytes(revision, path):
     return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
 
 
+def json_at(revision, path):
+    return json.loads(git_bytes(revision, path).decode("utf-8"))
+
+
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -42,48 +45,68 @@ def sha(data):
 class OralCareTopicFidelityTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        cls.runtime = json_at(SNAPSHOT, "localization/tw-edition/runtime.json")
         cls.item = next(row for row in cls.runtime["items"] if row["id"] == ITEM_ID)
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
         cls.manifest = next(
-            row for row in read("localization/manifest.json")["entries"]
+            row for row in json_at(SNAPSHOT, "localization/manifest.json")["entries"]
             if row["id"] == ITEM_ID
         )
-        cls.review = read(REVIEW_PATH)
-        cls.register = read(REGISTER_PATH)
+        cls.review = json_at(SNAPSHOT, REVIEW_PATH)
+        cls.register = json_at(SNAPSHOT, REGISTER_PATH)
+        cls.live_register = read(REGISTER_PATH)
         cls.record = next(
             row for row in reversed(cls.register["substantive_rechecks"])
             if row["id"] == ITEM_ID and row["reviewed_at"] == "2026-11-15"
         )
-        cls.batch = read(BATCH_PATH)
+        cls.batch = json_at(SNAPSHOT, BATCH_PATH)
+        cls.source_bundle = json_at(SNAPSHOT, SOURCE_PATH)
+        cls.coverage = json_at(SNAPSHOT, "localization/tw-edition/coverage.json")
+        cls.body = git_bytes(SNAPSHOT, BODY_PATH)
 
-    def test_recheck_is_append_only_and_hash_bound_to_latest_main(self):
+    def test_historical_recheck_snapshot_is_append_only_and_hash_bound(self):
         prior_body = git_bytes(BASE, BODY_PATH)
         prior_review = git_bytes(BASE, REVIEW_PATH)
+        prior_runtime = json_at(BASE, "localization/tw-edition/runtime.json")
+        prior_item = next(row for row in prior_runtime["items"] if row["id"] == ITEM_ID)
         prior_register = json.loads(git_bytes(BASE, REGISTER_PATH))
-        body = (ROOT / BODY_PATH).read_bytes()
 
         self.assertEqual(self.batch["baseline_main_sha"], BASE)
         self.assertEqual(self.record["prior_revision"], BASE)
         self.assertEqual(self.record["before_sha256"], sha(prior_body))
         self.assertEqual(self.record["previous_body"].encode("utf-8"), prior_body)
         self.assertEqual(self.record["prior_review_sha256"], sha(prior_review))
-        self.assertEqual(self.record["after_sha256"], sha(body))
-        self.assertEqual(self.review["target_sha256"], sha(body))
-        self.assertEqual(self.review["source_reviewed_sha256"], sha(body))
+        self.assertEqual(self.record["after_sha256"], sha(self.body))
+        self.assertEqual(self.item["body"].encode("utf-8"), self.body)
+        self.assertEqual(self.review["target_sha256"], sha(self.body))
+        self.assertEqual(self.review["source_reviewed_sha256"], sha(self.body))
+        self.assertEqual(self.batch["items"][0]["after_sha256"], sha(self.body))
         self.assertEqual(self.manifest["verified_at"], self.review["reviewed_at"])
+        self.assertEqual(self.manifest["target_path"], BODY_PATH)
         self.assertEqual(self.manifest["sources"], self.item["source_ids"])
         self.assertEqual(self.review["source_ids"], self.item["source_ids"])
         self.assertEqual(self.review["source_checks"], self.record["source_checks"])
         self.assertEqual(self.review["limits"], self.record["limits"])
+        self.assertEqual(self.batch["items"][0]["review_sha256"], sha(git_bytes(SNAPSHOT, REVIEW_PATH)))
         self.assertEqual(
             self.register["substantive_rechecks"][:len(prior_register["substantive_rechecks"])],
             prior_register["substantive_rechecks"],
         )
-        self.assertEqual(self.batch["items"][0]["review_sha256"], sha((ROOT / REVIEW_PATH).read_bytes()))
+        for key in ("substantive_rechecks", "draft_substantive_rechecks", "reader_copy_cleanups"):
+            self.assertEqual(
+                self.live_register[key][:len(self.register[key])],
+                self.register[key],
+                f"current register rewrote historical {key}",
+            )
         self.assertTrue(self.review["professional_review"]["required"])
         self.assertFalse(self.review["professional_review"]["obtained"])
-        validate_recheck_history(ROOT, self.record, self.item)
+        self.assertEqual(self.record["status"], "ai_source_rechecked_professional_pending")
+        self.assertEqual(self.record["source_checks"], self.review["source_checks"])
+        self.assertEqual(self.record["limits"], self.review["limits"])
+        self.assertTrue(documented_revision(prior_item, self.item, self.record))
+        urls = {source["url"] for source in self.sources.values()
+                if source["id"] in self.item["source_ids"]}
+        self.assertEqual(urls, {check["url"] for check in self.review["source_checks"]})
 
     def test_only_relevant_research_is_restored_with_clear_limits(self):
         body = self.item["body"]
@@ -111,7 +134,7 @@ class OralCareTopicFidelityTests(unittest.TestCase):
         body_urls = set(re.findall(r"\]\((https://[^)]+)\)", body))
         runtime_urls = {self.sources[source_id]["url"] for source_id in self.item["source_ids"]}
         review_urls = {row["url"] for row in self.review["source_checks"]}
-        source_rows = read(SOURCE_PATH)["sources"]
+        source_rows = self.source_bundle["sources"]
 
         self.assertEqual(body_urls, runtime_urls)
         self.assertEqual(runtime_urls, review_urls)
@@ -162,31 +185,21 @@ class OralCareTopicFidelityTests(unittest.TestCase):
         self.assertEqual(before["publication_completed_entries"], baseline_coverage["publication_completed_entries"])
         self.assertEqual(before["publication_ready"], baseline_coverage["publication_ready"])
 
-        self.assertEqual(after["manifest_entries"], before["manifest_entries"])
-        self.assertEqual(after["verified_core_entries"], before["verified_core_entries"])
-        self.assertEqual(after["runtime_items"], before["runtime_items"])
-        self.assertEqual(after["runtime_sources"], before["runtime_sources"] + len(NEW_SOURCE_IDS))
-        self.assertEqual(after["source_registry"], before["source_registry"] + len(NEW_SOURCE_IDS))
-        self.assertEqual(after["review_rechecks"], before["review_rechecks"] + 1)
-        self.assertEqual(after["coverage_json_files"], before["coverage_json_files"] + 2)
-        self.assertEqual(after["unresolved_source_ids"], before["unresolved_source_ids"])
-        self.assertEqual(after["unresolved_reference_occurrences"], before["unresolved_reference_occurrences"])
-        self.assertEqual(after["publication_completed_entries"], before["publication_completed_entries"])
-        self.assertFalse(after["publication_ready"])
+        self.assertEqual(after["manifest_entries"], len(self.manifest_at_snapshot_entries()))
+        self.assertEqual(after["verified_core_entries"], self.coverage["core_reviewed_entries"])
+        self.assertEqual(after["runtime_items"], len(self.runtime["items"]))
+        self.assertEqual(after["runtime_sources"], len(self.runtime["sources"]))
+        self.assertEqual(after["source_registry"], self.coverage["registry_sources"])
+        self.assertEqual(after["review_rechecks"], len(self.register["substantive_rechecks"]))
+        self.assertEqual(after["coverage_json_files"], self.coverage["json_files_checked"])
+        self.assertEqual(after["unresolved_source_ids"], len(self.coverage["unresolved_source_ids"]))
+        self.assertEqual(after["unresolved_reference_occurrences"], self.coverage["unresolved_reference_occurrences"])
+        self.assertEqual(after["publication_completed_entries"], self.coverage["publication_completed_entries"])
+        self.assertEqual(after["publication_ready"], self.coverage["publication_ready"])
+        self.assertFalse(self.coverage["publication_ready"])
 
-        audit = audit_drafts()
-        coverage = read("localization/tw-edition/coverage.json")
-        publication = publication_report()
-        self.assertEqual(coverage, audit)
-        self.assertFalse(publication["publication_ready"])
-        self.assertGreaterEqual(coverage["core_reviewed_entries"], after["verified_core_entries"])
-        self.assertGreaterEqual(len(self.runtime["items"]), after["runtime_items"])
-        self.assertGreaterEqual(len(self.runtime["sources"]), after["runtime_sources"])
-        self.assertGreaterEqual(coverage["registry_sources"], after["source_registry"])
-        self.assertGreaterEqual(len(self.register["substantive_rechecks"]), after["review_rechecks"])
-        self.assertGreaterEqual(coverage["json_files_checked"], after["coverage_json_files"])
-        self.assertGreaterEqual(coverage["publication_completed_entries"], after["publication_completed_entries"])
-        self.assertFalse(coverage["publication_ready"])
+    def manifest_at_snapshot_entries(self):
+        return json_at(SNAPSHOT, "localization/manifest.json")["entries"]
 
 
 if __name__ == "__main__":

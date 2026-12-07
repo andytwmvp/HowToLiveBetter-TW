@@ -1,11 +1,11 @@
 {
   "id": "TW-13-041",
-  "reviewer": "ChatGPT（AI輔助逐主張再核對，非獨立專業簽證）",
+  "reviewer": "AI輔助逐主張來源與臺灣情境再核對；未取得獨立專業審閱",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-05",
-  "review_due_at": "2027-02-05",
+  "reviewed_at": "2026-12-07",
+  "review_due_at": "2027-03-07",
   "target_path": "locales/zh-TW/book/ch13/TW-13-041.md",
-  "target_sha256": "f9e5920a624eaaab96de2372c0ee16e63700a422b3985b6c5b7b3fce8ea57d43",
+  "target_sha256": "40fc29dd9d480efd7f9ccc40571b6067422f32a89cc96c50b7a89e50d2e113b2",
   "source_checks": [
     {
       "source_id": "ch13_bleeding_mnd",
@@ -22,19 +22,74 @@
       "supporting_passage": "本輪閱讀來源相關段落後的獨立摘要（非逐字引文）：骨折可能造成嚴重內外出血；大出血依止血建議處理，支撐原姿勢、覆蓋開放傷口，末端顏色改變立即求專業救護；部分建議基於專家共識。",
       "accessed_at": "2026-11-05",
       "retrieval_method": "2026-11-05重讀美國心臟協會／美國紅十字會2024年指南第9.7節及其證據說明；該指南說明未找到骨折第一急救研究，不代表臺灣試驗或統計。"
+    },
+    {
+      "source_id": "urgent_fracture_nantou_119_20251228",
+      "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=6160",
+      "claim": "南投消防局疑似骨折與輕傷119分流指引。",
+      "supporting_passage": "南投消防局2025-12-28公告將嚴重創傷、大量出血、疑似骨折列為應撥119，並列輕微小傷可自行就醫。",
+      "accessed_at": "2026-12-07",
+      "retrieval_method": "2026-12-07直接閱讀公告並核對日期；不將地方指引當骨折發生率。"
+    },
+    {
+      "source_id": "urgent_fracture_tainan_ems_20261207",
+      "url": "https://119.tainan.gov.tw/News_Content.aspx?n=25518&s=7694532",
+      "claim": "臺南市119適用於事故傷病、無法移動及需急診者。",
+      "supporting_passage": "臺南消防局官方中文Q&A搜尋索引列出事故傷病、無法移動及需急診的服務對象；官方英文平行Q&A明列相同對象與送醫安排。",
+      "accessed_at": "2026-12-07",
+      "retrieval_method": "2026-12-07核對中文頁索引並閱讀官方英文平行Q&A第125–136行；中文頁未能由瀏覽器擷取直接載入，故不推廣成全國派遣規範。"
     }
   ],
-  "localization_changes": "重新核讀國防部119止血及搬運內容、AHA／紅十字會2024骨折建議及其證據等級；移除健保署對一般肌肉關節傷害的廣泛冰敷來源與編輯流程尾句，補入119分流、循環警訊和全國統計缺口。",
-  "review_method": "2026-11-05逐條重讀臺灣正文、固定ID上游主題、前次審閱與來源；查核官方頁面及可讀指南對應主張、台灣情境、處置、頻率口徑與限制。此為AI輔助來源再審，沒有宣稱正式專業簽證。",
+  "localization_changes": "依臺灣消防局民眾指引補清119與自行就醫界線，重大骨折或不能安全移動時求援，穩定輕傷可陪同就醫，途中惡化改撥119。",
+  "review_method": "2026-12-07重讀骨折正文及前次來源，核對南投和臺南消防局119資訊；清楚區分重大傷勢與穩定輕傷，不以地方指引估算頻率。",
   "limits": [
-    "目前未找到可用來估算一般民眾各類疑似骨折發生率的全國同口徑事件數與暴露分母；跌倒死亡、髖部骨折或單一醫院就診數都不能代替所有骨折。美國心臟協會與紅十字會2024指引說明，骨折初步固定建議主要依專家共識，並非臺灣臨床試驗結果；個案處置仍由119派遣和醫療團隊判斷。",
-    "AHA／紅十字會2024骨折急救建議主要為專家共識，未找到臺灣急救試驗；專業救護依119派遣和醫療團隊判斷。",
-    "未取得骨科、急診或緊急救護專業人員獨立審閱。"
+    "目前沒有可估算一般民眾各類疑似骨折全國發生率的同口徑統計；119求援依傷勢、行動能力及現場安全評估。"
   ],
-  "source_reviewed_sha256": "f9e5920a624eaaab96de2372c0ee16e63700a422b3985b6c5b7b3fce8ea57d43",
+  "source_reviewed_sha256": "40fc29dd9d480efd7f9ccc40571b6067422f32a89cc96c50b7a89e50d2e113b2",
   "unresolved_questions": [
     "未找到一般民眾各類疑似骨折的臺灣全國同口徑病例數及暴露分母；本次查核不是完整全國統計盤點。",
     "AHA／紅十字會2024骨折急救建議主要為專家共識，未找到臺灣急救試驗；專業救護依119派遣和醫療團隊判斷。",
-    "未取得骨科、急診或緊急救護專業人員獨立審閱。"
-  ]
+    "未取得骨科、急診或緊急救護專業人員獨立審閱。",
+    "本次為AI輔助再核對，仍待具名適當專業人士獨立審閱。"
+  ],
+  "source_ids": [
+    "ch13_bleeding_mnd",
+    "urgent_fracture_aha",
+    "urgent_fracture_nantou_119_20251228",
+    "urgent_fracture_tainan_ems_20261207"
+  ],
+  "frequency_assessment": "沒有臺灣全國同口徑的各類疑似骨折案件數和暴露分母；不以髖部骨折、跌倒死亡或單院就醫數替代。",
+  "statistics_assessed": [
+    {
+      "kind": "frequency_not_estimated",
+      "topic": "臺灣一般民眾各類疑似骨折全國發生率",
+      "value": null,
+      "period": "截至2026-12-07",
+      "geographic_scope": "臺灣全國",
+      "population": "一般民眾各年齡層疑似骨折",
+      "numerator": null,
+      "denominator": null,
+      "denominator_definition": "未找到涵蓋全部疑似骨折的全國暴露分母。",
+      "event_definition": "地方119服務指引不提供病例發生數；髖部骨折及跌倒死亡定義不同。",
+      "data_type": "資料不足，不以急診量、消防出勤或死亡數代替。",
+      "source_ids": [
+        "urgent_fracture_nantou_119_20251228",
+        "urgent_fracture_tainan_ems_20261207"
+      ],
+      "accessed_at": "2026-12-07",
+      "limitations": "缺少全國同口徑事件數與暴露分母，不能估算個人機率。",
+      "unit": "未估算；目前沒有可用的全國病例分子與暴露分母"
+    }
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "specialties": [
+      "急診醫學",
+      "骨科",
+      "緊急醫療救護"
+    ],
+    "reason": "疑似骨折119分流與固定處置仍需具名專業人士審閱。"
+  }
 }
