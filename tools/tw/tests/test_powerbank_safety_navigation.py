@@ -151,7 +151,24 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
             and row.get("after_reader_sha256")
             == audit._reader_fields_sha256(current_items[row["id"]])
         }
-        self.assertEqual(changed_runtime_ids, changed_entry_ids | cleanup_ids)
+        substantive_recheck_ids = {
+            item_id
+            for item_id in changed_runtime_ids
+            if any(
+                record.get("id") == item_id
+                and record.get("after_sha256")
+                == hashlib.sha256(
+                    current_items[item_id]["body"].encode("utf-8")
+                ).hexdigest()
+                and record.get("review_path")
+                == f"localization/reviews/{item_id}.json"
+                for record in register["substantive_rechecks"]
+            )
+        }
+        self.assertEqual(
+            changed_runtime_ids,
+            changed_entry_ids | cleanup_ids | substantive_recheck_ids,
+        )
 
         baseline_sources = {row["id"]: row for row in baseline_runtime["sources"]}
         current_sources = {row["id"]: row for row in self.runtime["sources"]}

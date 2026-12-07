@@ -18,7 +18,11 @@ class SafetyNavigationTests(unittest.TestCase):
   rows={r['id']:r for r in load('localization/retroactive-review-register-20261019.json')['substantive_rechecks']};items={i['id']:i for i in validate_runtime()['items']}
   for key in IDS:
    record=rows[key];audit.validate_recheck_history(ROOT,record,items[key]);review=load('localization/reviews/'+key+'.json');self.assertEqual(review['target_sha256'],hashlib.sha256(items[key]['body'].encode()).hexdigest())
-   if key!='TW-NAV-010':self.assertEqual(record['prior_review_kind'],'runtime_item');self.assertEqual(review['target_kind'],'runtime_body')
+   if key!='TW-NAV-010':
+    self.assertEqual(record['prior_review_kind'],'review_file')
+    prior_review_bytes=subprocess.check_output(['git','show',record['prior_revision']+':localization/reviews/'+key+'.json'],cwd=ROOT)
+    self.assertEqual(record['prior_review_sha256'],hashlib.sha256(prior_review_bytes).hexdigest())
+    self.assertEqual(review['target_kind'],'runtime_body')
  def test_corrupt_current_navigation_hash_is_rejected(self):
   key='TW-NAV-001';row=next(r for r in load('localization/retroactive-review-register-20261019.json')['substantive_rechecks'] if r['id']==key);item=next(i for i in validate_runtime()['items'] if i['id']==key);original=audit.load
   def changed(root,path):
@@ -31,8 +35,8 @@ class SafetyNavigationTests(unittest.TestCase):
  def test_emergency_first_and_denominators(self):
   items={i['id']:i for i in validate_runtime()['items']}
   for key in ('TW-NAV-001','TW-NAV-002'):
-   b=items[key]['body'];self.assertLess(b.index('119'),b.index('2025年'));self.assertIn('死亡',b);self.assertIn('不是',b);self.assertIn('不自行開車',b)
-  self.assertIn('最後正常',items['TW-NAV-001']['body']);self.assertIn('15分鐘',items['TW-NAV-002']['body'])
+   b=items[key]['body'];self.assertLess(b.index('119'),b.index('2025年'));self.assertIn('死亡',b);self.assertIn('不是',b);self.assertIn('不要自行開車',b)
+  self.assertIn('最後正常',items['TW-NAV-001']['body']);self.assertIn('不要等症狀滿特定時間',items['TW-NAV-002']['body'])
   b=items['TW-NAV-010']['body'];self.assertIn('不要等待警報',b);self.assertIn('發生率',b);self.assertIn('先撤離',b);self.assertNotIn('剩餘40條',b)
  def test_navigation_not_added_to_core_or_professional_completion(self):
   self.assertTrue(IDS.isdisjoint({e['id'] for e in load('localization/manifest.json')['entries']}))
