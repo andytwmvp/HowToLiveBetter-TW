@@ -116,13 +116,18 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
                 body = (ROOT / item["target_path"]).read_bytes()
                 body_sha = hashlib.sha256(body).hexdigest()
                 review_raw = (ROOT / f"localization/reviews/{item_id}.json").read_bytes()
+                item_history = [row for row in history if row["id"] == item_id]
+                self.assertTrue(item_history)
+                latest_record = item_history[-1]
+                if latest_record != record:
+                    self.assertEqual(latest_record["before_sha256"], record["after_sha256"])
                 self.assertEqual(body.decode("utf-8"), item["body"])
-                self.assertEqual(body_sha, record["after_sha256"])
+                self.assertEqual(body_sha, latest_record["after_sha256"])
                 self.assertEqual(body_sha, review["target_sha256"])
-                self.assertEqual(hashlib.sha256(review_raw).hexdigest(), record["review_sha256"])
-                self.assertEqual(review["source_checks"], record["source_checks"])
+                self.assertEqual(hashlib.sha256(review_raw).hexdigest(), latest_record["review_sha256"])
+                self.assertEqual(review["source_checks"], latest_record["source_checks"])
                 self.assertEqual(self.manifest[item_id]["sources"], item["source_ids"])
-                self.assertEqual(review["review_due_at"], record["review_due_at"])
+                self.assertEqual(review["review_due_at"], latest_record["review_due_at"])
 
     def test_source_bundle_contains_only_new_registry_rows_and_counts_match(self):
         bundle_path = self.batch["source_bundle_path"]
@@ -138,8 +143,16 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
 
         for item_id in IDS:
             review = read_json(f"localization/reviews/{item_id}.json")
-            self.assertEqual(review["source_bundle_sha256"], bundle_sha)
-            self.assertEqual(review["source_bundle_path"], bundle_path)
+            item_history = [row for row in self.register["substantive_rechecks"] if row["id"] == item_id]
+            self.assertTrue(item_history)
+            latest_record = item_history[-1]
+            self.assertEqual(latest_record["source_bundle_sha256"], review["source_bundle_sha256"])
+            self.assertEqual(latest_record["source_bundle_path"], review["source_bundle_path"])
+            current_bundle_raw = (ROOT / review["source_bundle_path"]).read_bytes()
+            self.assertEqual(hashlib.sha256(current_bundle_raw).hexdigest(), review["source_bundle_sha256"])
+            historical_record = next(row for row in self.batch["items"] if row["id"] == item_id)
+            self.assertEqual(historical_record["source_bundle_sha256"], bundle_sha)
+            self.assertEqual(historical_record["source_bundle_path"], bundle_path)
 
         self.assertEqual(audit_drafts(), self.coverage)
         after = self.batch["counts_after"]
@@ -174,7 +187,7 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
         long_term_care = self.items["TW-17-011"]["body"]
         for phrase in (
             "每月補助新臺幣1萬5,000元", "全年最高18萬元", "每月最高5,000元",
-            "全年最高6萬元", "2026年9月30日前已入住者", "12月16日前",
+            "全年最高6萬元", "2026年9月30日前已實際入住者", "第二階段申請期限為2026年12月16日",
             "申請書填寫日期認定", "申請人的申請意思",
         ):
             self.assertIn(phrase, long_term_care)

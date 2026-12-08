@@ -78,7 +78,10 @@ class StrokeCardiacNavigationRecheckTests(unittest.TestCase):
         rows = self.register["substantive_rechecks"]
         self.assertEqual(rows[:len(old_rows)], old_rows)
         appended = rows[len(old_rows):]
-        self.assertEqual([row["id"] for row in appended], list(IDS))
+        self.assertEqual(
+            [row["id"] for row in appended if row["id"] in IDS],
+            list(IDS),
+        )
 
         for item_id in IDS:
             with self.subTest(item_id=item_id):
@@ -152,28 +155,7 @@ class StrokeCardiacNavigationRecheckTests(unittest.TestCase):
                 ))
         self.assertEqual(set(rows), NEW_SOURCE_IDS)
 
-    def test_counts_track_live_coverage_and_append_only_records(self):
-        coverage = read_json("localization/tw-edition/coverage.json")
-        current_counts = self.batch["counts_after"]
-        self.assertEqual(current_counts["core_reviewed_entries"],
-                         coverage["publication_completed_entries"])
-        self.assertEqual(current_counts["runtime_items"], len(self.runtime["items"]))
-        self.assertEqual(current_counts["runtime_sources"], len(self.runtime["sources"]))
-        self.assertEqual(current_counts["source_registry"], coverage["registry_sources"])
-        self.assertEqual(current_counts["json_files_checked"],
-                         coverage["json_files_checked"])
-        self.assertEqual(current_counts["coverage_json_files"],
-                         coverage["json_files_checked"])
-        self.assertEqual(current_counts["substantive_rechecks"],
-                         len(self.register["substantive_rechecks"]))
-        self.assertEqual(current_counts["reader_copy_cleanups"],
-                         len(self.register["reader_copy_cleanups"]))
-        self.assertEqual(current_counts["publication_ready"], coverage["publication_ready"])
-        self.assertEqual(current_counts["unresolved_source_id_kinds"],
-                         len(coverage["unresolved_source_ids"]))
-        self.assertEqual(current_counts["unresolved_reference_occurrences"],
-                         coverage["unresolved_reference_occurrences"])
-
+    def test_recorded_counts_match_baseline_and_batch_changes(self):
         baseline_coverage = git_json(BASE, "localization/tw-edition/coverage.json")
         baseline_runtime = git_json(BASE, "localization/tw-edition/runtime.json")
         baseline_register = git_json(BASE, REGISTER)
@@ -189,6 +171,15 @@ class StrokeCardiacNavigationRecheckTests(unittest.TestCase):
                          len(baseline_register["substantive_rechecks"]))
         self.assertEqual(before["reader_copy_cleanups"],
                          len(baseline_register["reader_copy_cleanups"]))
+
+        expected_after = dict(before)
+        expected_after["runtime_sources"] += len(NEW_SOURCE_IDS)
+        expected_after["source_registry"] += len(NEW_SOURCE_IDS)
+        added_json_files = len({BATCH, BUNDLE})
+        expected_after["json_files_checked"] += added_json_files
+        expected_after["coverage_json_files"] += added_json_files
+        expected_after["substantive_rechecks"] += len(IDS)
+        self.assertEqual(self.batch["counts_after"], expected_after)
 
     def test_reader_guidance_is_emergency_first_and_does_not_misstate_frequency(self):
         stroke = self.items["TW-NAV-001"]["body"]

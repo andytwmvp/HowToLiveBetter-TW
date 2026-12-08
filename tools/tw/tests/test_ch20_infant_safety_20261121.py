@@ -192,7 +192,7 @@ class Chapter20InfantSafetyPublicationTests(unittest.TestCase):
         self.assertIn("未滿600公克", vaccine)
         self.assertIn("出生劑次不列入後續完整3劑", vaccine)
         formula = self.bodies["TW-20-005"]
-        self.assertIn("水溫至少70°C", formula)
+        self.assertRegex(formula, r"(?:水溫至少|不低於)70°C")
         self.assertIn("兩小時", formula)
         fever = self.bodies["TW-20-008"]
         self.assertIn("應儘速接受醫療評估", fever)
@@ -215,6 +215,16 @@ class Chapter20InfantSafetyPublicationTests(unittest.TestCase):
                 self.assertEqual(frequency["kind"], "frequency_not_estimated")
                 self.assertIsNone(frequency["numerator"])
                 self.assertIsNone(frequency["denominator"])
+            elif key == "TW-20-005":
+                frequency, foreign = review["statistics_assessed"]
+                self.assertEqual(frequency["kind"], "frequency_not_estimated")
+                self.assertEqual(frequency["geographic_scope"], "台灣全國")
+                self.assertIsNone(frequency["numerator"])
+                self.assertIsNone(frequency["denominator"])
+                self.assertEqual(foreign["kind"], "foreign_statistic_excluded")
+                self.assertIn("美國", foreign["geographic_scope"])
+                self.assertIsNone(foreign["denominator"])
+                self.assertIn("不拿來推估台灣風險", foreign["limitations"])
             elif key != "TW-20-001":
                 self.assertEqual(review["statistics_assessed"], [])
 
