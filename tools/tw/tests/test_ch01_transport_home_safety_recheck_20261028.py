@@ -124,7 +124,7 @@ class Chapter01TransportHomeSafetyRecheckTests(unittest.TestCase):
         )
         self.assertIn("同一營業車告知例外也適用", body["TW-01-001"])
         self.assertNotIn("乘客可處新臺幣1,500元", body["TW-01-001"])
-        self.assertIn("1,055人", body["TW-01-002"])
+        self.assertIn("1,208人", body["TW-01-002"])
         self.assertNotIn("932人", body["TW-01-002"])
         self.assertIn("機車騎士", body["TW-01-002"])
         self.assertNotIn("安全帽相關死亡數", body["TW-01-002"].split("官方來源及改寫說明")[0])

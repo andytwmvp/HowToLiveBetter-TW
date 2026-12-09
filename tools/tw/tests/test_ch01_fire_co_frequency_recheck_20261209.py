@@ -96,7 +96,7 @@ class Chapter01FireCoFrequencyRecheckTests(unittest.TestCase):
         ))
         old_rows = old_register["substantive_rechecks"]
         self.assertEqual(self.register["substantive_rechecks"][:len(old_rows)], old_rows)
-        self.assertEqual(self.register["substantive_rechecks"][-1], self.record)
+        self.assertIn(self.record, self.register["substantive_rechecks"][len(old_rows):])
         audit.validate_recheck_history(ROOT, self.record, self.item)
 
     def test_current_co_statistics_have_explicit_scope_and_denominator_limits(self):

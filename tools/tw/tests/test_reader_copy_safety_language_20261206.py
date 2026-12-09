@@ -107,8 +107,23 @@ class ReaderCopySafetyLanguage20261206Tests(unittest.TestCase):
             before = self.base_items[item_id]
             current = self.items[item_id]
             self.assertEqual(record["edits"], expected[item_id])
-            self.assertTrue(audit.documented_reader_item_cleanup(before, current, record))
-            audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+            historical = [
+                (old, new)
+                for old, new, edge in audit._historical_reader_copy_edges(ROOT, item_id)
+                if edge == record
+            ]
+            self.assertEqual(len(historical), 1, item_id)
+            historical_before, historical_after = historical[0]
+            self.assertEqual(historical_before, before)
+            self.assertTrue(
+                audit.documented_reader_item_cleanup(
+                    historical_before, historical_after, record
+                )
+            )
+            self.assertEqual(
+                audit.apply_reader_copy_field_edits(historical_before, record),
+                historical_after,
+            )
             self.assertEqual(
                 (ROOT / current["target_path"]).read_text(encoding="utf-8"), current["body"]
             )

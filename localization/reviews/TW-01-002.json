@@ -1,67 +1,335 @@
 {
   "id": "TW-01-002",
-  "reviewer": "ChatGPT（臺灣官方法規、統計及原始公開資料逐項AI輔助核對；非獨立專業簽證）",
+  "reviewer": "ChatGPT（AI協助核對臺灣現行法規、官方交通統計、標檢局抽測及研究索引；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-28",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-10",
+  "review_due_at": "2027-03-10",
   "target_path": "locales/zh-TW/book/ch01/TW-01-002.md",
-  "target_sha256": "3009c8994044a692687981665afa859f3a333d37ee5af5abf1ba0675d6973b44",
+  "target_sha256": "73df07d6857bcd3b10e15aead156fc3e5dc26fdb590cbdf63ce2cc5d222438ac",
+  "before_sha256": "3009c8994044a692687981665afa859f3a333d37ee5af5abf1ba0675d6973b44",
+  "after_sha256": "73df07d6857bcd3b10e15aead156fc3e5dc26fdb590cbdf63ce2cc5d222438ac",
   "source_checks": [
     {
+      "source_id": "ch01_moj_micro_helmet",
+      "title": "全國法規資料庫：道路交通安全規則第115條之7",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=K0040013",
-      "claim": "微型電動二輪車依法可使用符合標檢局檢驗標識的機車用或自行車用安全帽，帽體完整、合頭、扣緊且不遮視線；與機車規則分開。",
-      "supporting_passage": "重讀全國法規資料庫第115條之7；不把微型電動二輪車條件外推到一般機車。",
-      "accessed_at": "2026-10-28",
-      "retrieval_method": "2026-10-28直接重讀官方來源並核對所列主張。"
+      "claim": "微型電動二輪車駕駛人可使用經標檢局檢驗合格並貼有商品檢驗標識的機車用或自行車用安全帽；帽體及配件須完整、帽子位置正確、扣緊且不遮蔽視線。",
+      "supporting_passage": "重讀現行第115條之7各款，確認法條只列微型電動二輪車駕駛人及兩種合格帽種，沒有把這個例外延伸至一般機車。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接查閱全國法規資料庫道路交通安全規則第115條之7現行條文。"
     },
     {
+      "source_id": "ch01_moj_motorcycle_helmet_art88",
+      "title": "全國法規資料庫：道路交通安全規則第88條（機車安全帽）",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=K0040013",
-      "claim": "現行道路交通安全規則第88條要求機車駕駛及附載座人配戴合格機車用安全帽；第115條之7另規範微型電動二輪車。",
-      "supporting_passage": "2026-10-28讀取全國法規資料庫現行全文；頁面整體最後修正日期為2026-06-26，不據此宣稱第88條或第115條之7在該日個別修正。",
-      "accessed_at": "2026-10-28",
-      "retrieval_method": "直接讀取全國法規資料庫現行全文第88條及第115條之7；分開一般機車與微型電動二輪車規則。"
+      "claim": "除駕艙機車外，一般機車駕駛人及乘客應戴合格機車用安全帽，帽體完整、合頭、位置正確並扣緊；駕艙機車駕駛人及乘客應繫妥安全帶。",
+      "supporting_passage": "重讀第88條有關駕駛人及附載座人戴帽、除駕艙機車外的安全帽規格及駕艙機車繫安全帶各段；未以法規全文最近修正日取代個別條文施行日。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接查閱全國法規資料庫道路交通安全規則第88條現行全文。"
     },
     {
+      "source_id": "ch01_bsmi_helmet_retest_report_202607",
+      "title": "經濟部標準檢驗局：2026年市售機車安全帽抽測公告",
       "url": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=9689&mp=1&xItem=128246",
-      "claim": "標檢局2026-07-15通路抽購10頂機車防護頭盔，1頂品質項目不符合；中文標示及商品檢驗標識全數符合。",
-      "supporting_passage": "重讀標檢局公告正文；10頂是該次樣品，不是機率抽樣或全臺市場不合格率。",
-      "accessed_at": "2026-10-28",
-      "retrieval_method": "直接讀取標檢局公告正文與發布日期；不將通路購樣結果外推為市場母體比例。"
+      "claim": "標檢局2026-07-15從實體店面等販售通路購買10頂機車用防護頭盔，1頂品質項目不符合；中文標示及商品檢驗標識全數符合。",
+      "supporting_passage": "重讀官方公告發布日期及10件購樣、1件品質項目不符合和標示檢驗標識符合的說明；該通路樣本不是市場機率抽樣。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接查閱標檢局2026-07-15公告全文；不將10件樣品外推為全臺市場比例。"
     },
     {
+      "source_id": "ch01_bsmi_helmet_materials_202607",
+      "title": "標檢局：2026年機車安全帽抽測結果彙整表（項次6）",
       "url": "https://www.bsmi.gov.tw/bsmiGIP/wSite/record/file_act.jsp?ixCuAttach=36547",
-      "claim": "標檢局彙整表項次6失敗項目是材料規定，不是衝擊吸收試驗；表內所列衝擊吸收結果合格。",
-      "supporting_passage": "直接核對官方PDF第2頁項次6與品質檢測欄，避免把材料項目寫成衝擊吸收失敗。",
-      "accessed_at": "2026-10-28",
-      "retrieval_method": "讀取標檢局官方5頁PDF彙整表，核對第2頁項次6材料列及衝擊吸收列；未把單一樣品外推全臺。"
+      "claim": "第6項材料規定不符合，原因是活動組合偶件非金屬製造；表列衝擊吸收性及其他相關品質項目符合。",
+      "supporting_passage": "直接核對官方PDF第2頁第6項，確認總評及材料欄不符合原因，並確認衝擊吸收性欄為符合；沒有把材料項目誤寫成衝擊吸收失敗。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "讀取標檢局官方購樣檢測PDF，核對第2頁第6項的逐項結果。"
     },
     {
+      "source_id": "head_2026_vghtc",
+      "title": "臺中榮總：頭部受傷離院病人注意事項",
       "url": "https://ihealth.vghtc.gov.tw/media/340",
-      "claim": "臺中榮總2026-06-25修訂頭部外傷衛教列出意識改變、持續頭痛、嘔吐、視野變化、嗜睡難喚醒或肢體無力等急診警訊。",
-      "supporting_passage": "重讀公立醫療機構衛教及修訂日期；症狀提示不代替醫療診斷。",
-      "accessed_at": "2026-10-28",
-      "retrieval_method": "2026-10-28直接重讀官方來源並核對所列主張。"
+      "claim": "頭部外傷後，若症狀惡化、新症狀、嚴重持續頭痛、混亂、嗜睡難喚醒、持續嘔吐、癲癇、視野改變或手腳無力，需緊急就醫。",
+      "supporting_passage": "重讀2026-06-25修訂頁面的需就醫警訊，保留醫療衛教的症狀分流界線；症狀清單不是診斷工具。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接查閱臺中榮總護理衛教頁面，核對修訂日期與返家後需緊急就醫症狀。"
     },
     {
-      "url": "https://roadsafety.tw/AccOrder?Order=Age&projectId=Q1VTMDA1MQ%3D%3D%2CQ1VTMDA5Nw%3D%3D%2CQ1VTMDA1MQ%3D%3DQ1VTMDA5Nw%3D%3D&type=%25E6%25A9%259F%25E8%25BB%258A",
-      "claim": "交通部道安總動員於2026-10-28查閱時顯示，115年1至8月全國交通事故30日死亡1,777人，其中機車騎士（含大型重型機車）死亡1,055人。該頁未提供騎乘里程、旅次或安全帽使用分組；不能換算個人風險或安全帽相關死亡數。",
-      "supporting_passage": "2026-10-28直接讀取交通部道安總動員互動統計頁的可見摘要，核對統計期間、30日死亡定義及機車騎士數；並以交通部2026-10-27新聞稿交叉核對同期全體死亡總數1,777人。頁面讀取時未見明示初估／定稿標籤，故正文不自行標示為初估或定稿。",
-      "accessed_at": "2026-10-28",
-      "retrieval_method": "2026-10-28直接讀取交通部道安總動員互動統計頁的可見摘要，核對統計期間、30日死亡定義及機車騎士數；並以交通部2026-10-27新聞稿交叉核對同期全體死亡總數1,777人。頁面讀取時未見明示初估／定稿標籤，故正文不自行標示為初估或定稿。"
+      "source_id": "ch01_motc_moto_rider_deaths_2026sep",
+      "title": "交通部道安總動員：2026年1至9月機車騎士30日死亡初估",
+      "url": "https://www.roadsafety.tw/Dashboard/Custom?type=%E6%AF%8F%E6%9C%8830%E6%97%A5%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B8",
+      "claim": "民國115年1至9月全國機車騎士（含大型重型機車）30日死亡1,208人；該期為初估值。",
+      "supporting_passage": "道安總動員的30日死亡統計頁列115年1-9月總死亡2,006人，機車騎士死亡1,208人；統計快覽標示機車騎士含大重機，頁面標註115年1-9月查詢結果為初估值。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接查閱道安總動員30日死亡頁及官方統計快覽，逐項核對期間、運具分類、人數與初估標示。"
+    },
+    {
+      "source_id": "ch01_motc_30day_death_method_2026",
+      "title": "交通部：交通事故30日死亡月報的資料來源及統計限制",
+      "url": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=5f545080-e563-40e0-a76e-34f5f0240224",
+      "claim": "交通部30日死亡月報依警政署交通事故死傷資料比對戶政系統30日內除戶紀錄，可能包含自然死亡或其他非交通因素死亡案例。",
+      "supporting_passage": "交通部新聞稿明確說明月報資料來源及自然死亡、其他非交通因素可能造成與衛福部死因統計的差異；新聞稿指出衛福部依ICD-10及醫療專業審核，約有8個月落差。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接閱讀交通部官方新聞稿的統計方法段落；將其作為資料型態和誤差界線說明，不改稱每一件均為醫療審核的交通因果死亡。"
+    },
+    {
+      "source_id": "ch01_taipei_road_rule_art88_amendment_20260626",
+      "title": "臺北市法規查詢系統：道路交通安全規則2026年6月修正歷史",
+      "url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL012455?date=20260626",
+      "claim": "道路交通安全規則第88條修正於2026-06-26發布，並自2026-06-30施行；修正納入駕艙機車相關定義及規範。",
+      "supporting_passage": "查閱官方中央法規歷史版本的沿革與第88條文字，確認修正令所列條文、發布日及施行日；駕艙機車文字為具封閉式車室及方向盤式轉向系統之三輪機車。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接查閱臺北市法規查詢系統道路交通安全規則2026-06-26歷史版本，並與現行全國法規資料庫第88條交叉核對。"
+    },
+    {
+      "source_id": "ch01_east_helmet_meta_2025",
+      "title": "Ratnasekera等：成人機車騎士安全帽使用及安全帽法規統合分析（2025）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40462278/",
+      "claim": "安全帽使用問題納入28項成人機車騎士研究；死亡統合OR 0.48（95% CI 0.41–0.56），整體證據確定性因偏差風險而偏低。",
+      "supporting_passage": "PubMed索引摘要列出PICO 1納入28項研究、死亡統合OR與信賴區間，並明示整體GRADE證據確定性偏低；摘要未列可核對的合併樣本總數。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "查閱PubMed書目索引摘要，未取得全文，僅使用摘要直接支持的數字和研究結論，不推估總樣本數或臺灣個人效果。"
+    },
+    {
+      "source_id": "ch01_taiwan_moto_helmet_case_control_2011",
+      "title": "Yu等：臺灣機車安全帽配戴與頭部傷害病例對照研究（2011）",
+      "url": "https://hub.tmu.edu.tw/zh/publications/effectiveness-of-different-types-of-motorcycle-helmets-and-effect/",
+      "claim": "臺灣中部單一醫學中心八個月病例對照研究，458名頭部傷害／現場死亡病例與458名非頭部傷害對照；未戴帽OR 4.54（95% CI 1.25–16.5），鬆戴帽帶OR 1.94（1.33–2.82）。",
+      "supporting_passage": "臺北醫學大學研究資料庫摘要交代435名頭傷急診者、23名現場死亡者、458名對照和兩項勝算比；摘要未列精確收案起訖日期。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接閱讀臺北醫學大學研究資料庫中英文摘要，核對研究設計、病例與對照分母、研究地區、八個月期間及信賴區間；不臆測年份、發生率或全臺代表性。"
+    },
+    {
+      "source_id": "ch01_168_motc_preliminary_stats_note",
+      "title": "交通部168：全國統計快覽的初步統計發布與修正說明",
+      "url": "https://168.motc.gov.tw/citydata",
+      "claim": "交通部全國統計快覽說明道路交通事故統計次次月25日發布初步統計數，近一年資料可能修正；故115年1至9月平台數字仍可能變動。",
+      "supporting_passage": "統計註記寫明交通事故統計次次月25日發布初步統計數，警政署道路交通事故檔及衛福部死因統計資料或有修正，近1年資料均可能修正。",
+      "accessed_at": "2026-12-10",
+      "retrieval_method": "直接查閱交通部168全國統計快覽統計註記；限於說明統計版本狀態，不作騎乘暴露或安全帽效果推論。"
     }
   ],
-  "localization_changes": "把交通部死亡統計從已過時的2026年1至7月932人，更新為10月28日儀表板最新可見2026年1至8月1,055人，增註含大型重型機車、30日死亡定義及未見初估／定稿標籤的限制。更新正文、來源、review及runtime SHA。重新核對道路交通安全規則第88、115-7條；全法修正日不代表相關條文個別修正日。",
-  "review_method": "2026-10-28逐篇重讀臺灣正文及所列官方法規、統計、消防／醫療／交通來源；分別核對本地情境、法律義務與違法條件、資料期間與事件定義、分子分母、緊急行動順序及來源時效。AI輔助來源再核對，不等於獨立法律、消防、醫療、交通、燃氣或統計專業審閱。",
+  "localization_changes": "保留原主題的機車安全帽選用與正確配戴，依臺灣現行規則補清一般機車、駕艙機車與微型電動二輪車的帽種／安全帶差異；把緊急求援步驟移至統計之前。將過時的115年1至8月1,055人更新為115年1至9月1,208人初估，補充交通部30日死亡月報可能涵蓋非交通因素死亡的統計限制；加入EAST 2025統合分析及臺灣病例對照效果值，逐項說明研究族群、分母與外推限制；保留並澄清標檢局1/10通路樣品不是市場比例且不符合項目不是衝擊吸收失敗。",
+  "review_method": "從固定ID重讀原作主題、目前正文、2026-10-28 review與歷史回溯、manifest/runtime及所有舊來源；逐條查閱現行道路交通安全規則第88及115-7條、2026-06-26法規歷史版本及施行日、交通部道安總動員最新初估與統計方法說明、EAST PubMed索引摘要、臺北醫學大學病例對照摘要、標檢局公告／檢測PDF及臺中榮總頭傷衛教。核對事故期間、行政統計定義、資料來源、分子分母、研究設計、勝算比、信賴區間及不可外推範圍。PubMed與臺灣研究均未取得可核對完整研究全文的資料，故只採用可讀摘要支持的主張並揭露限制；本次AI輔助核對不等於交通、醫療、流行病學或商品檢測專業簽證。",
   "limits": [
-    "2026年1至8月機車騎士30日死亡1,055人是官方儀表板最新可見數，無騎乘暴露或安全帽使用分母；不能當作未戴安全帽死亡數或個人風險。標檢局10頂通路樣品不是機率抽樣。",
-    "法規資料庫顯示道路交通安全規則全文最後修正日2026-06-26；未據此聲稱第88條或第115-7條在該日個別修正。未取得創傷醫療、商品檢測或監理專業獨立審閱。"
+    "交通部1,208人是民國115年1至9月機車騎士30日死亡人數；交通部說明初步統計及近一年資料可能修正；行政資料可能包含非交通因素死亡，沒有騎乘暴露或安全帽分組，不能換算個人風險或安全帽效果。",
+    "EAST統合估計證據確定性偏低；可查摘要沒有合併樣本總數，OR不是臺灣發生率或個人絕對風險。",
+    "臺灣病例對照研究來自單一醫學中心八個月事故樣本，個案與對照不是全臺機車騎士母群分母，不能推算個人機率。",
+    "標準檢驗局的10頂通路樣品不是機率抽樣，1頂不符合不能換算市場不合格率；該項是材料規定，不是衝擊吸收失敗。"
   ],
-  "source_reviewed_sha256": "46b6d0f69d0dd5364638c4bbe1b986d0cda3fcae3bcd92b4de89d2e3a0c2f9ea",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "46b6d0f69d0dd5364638c4bbe1b986d0cda3fcae3bcd92b4de89d2e3a0c2f9ea",
-    "after_sha256": "3009c8994044a692687981665afa859f3a333d37ee5af5abf1ba0675d6973b44",
-    "before_reader_sha256": "a6e878bba0c1084060252a08c7f22454759be0ec98fac4c6386276932f18e8bb",
-    "after_reader_sha256": "a4baa229aae86c6ad5a8c86b881de585cca1053d865928655bbbe8a400f80d8d"
-  }
+  "source_reviewed_sha256": "73df07d6857bcd3b10e15aead156fc3e5dc26fdb590cbdf63ce2cc5d222438ac",
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "097771f617c14bf25053a240267daa5fe574816b71c33c3f59acec8a9a3df86b",
+  "source_ids": [
+    "ch01_moj_micro_helmet",
+    "ch01_moj_motorcycle_helmet_art88",
+    "ch01_bsmi_helmet_retest_report_202607",
+    "ch01_bsmi_helmet_materials_202607",
+    "head_2026_vghtc",
+    "ch01_motc_moto_rider_deaths_2026sep",
+    "ch01_168_motc_preliminary_stats_note",
+    "ch01_motc_30day_death_method_2026",
+    "ch01_taipei_road_rule_art88_amendment_20260626",
+    "ch01_east_helmet_meta_2025",
+    "ch01_taiwan_moto_helmet_case_control_2011"
+  ],
+  "frequency_assessment": "臺灣全國事故後30日死亡的交通部行政統計顯示民國115年1至9月機車騎士死亡1,208人，且依交通部統計快覽的發布規則，初步數字及近一年資料可能修正；交通部另說明月報比對警政署事故資料與戶政30日內除戶紀錄，可能包含自然死亡或其他非交通因素。此數沒有騎士人數、里程、旅次或安全帽狀態分母，不能轉成個人機率或安全帽效果。臺灣安全帽防護效果的個人絕對風險資料不足；病例對照與跨國統合分析僅提供事故族群的相對勝算，須明示研究對象與設計。",
+  "statistics_assessed": [
+    {
+      "topic": "全國機車騎士交通事故後30日死亡行政統計",
+      "value": 1208,
+      "unit": "人；初估死亡人數，不是發生率",
+      "period": "2026-01-01至2026-09-30",
+      "geographic_scope": "臺灣全國",
+      "population": "交通部道安總動員分類為機車騎士（含大型重型機車）者",
+      "numerator": 1208,
+      "denominator": null,
+      "denominator_definition": "沒有機車騎士暴露人口、里程、旅次或安全帽狀態分組；無個人機率分母。",
+      "event_definition": "交通事故當場或事故後30日內死亡之行政統計；依交通部說明可能納入自然死亡或其他非交通因素死亡案例。",
+      "data_type": "交通部道安總動員初估行政統計；以警政署事故死傷資料比對戶政30日內除戶紀錄。",
+      "source_ids": [
+        "ch01_motc_moto_rider_deaths_2026sep",
+        "ch01_168_motc_preliminary_stats_note",
+        "ch01_motc_30day_death_method_2026"
+      ],
+      "accessed_at": "2026-12-10",
+      "limitations": "未按安全帽配戴狀況分組；沒有騎乘暴露分母；交通部統計快覽說明初步數與近一年資料可能修正，交通部說明此統計可能含自然死亡或其他非交通因素，不能解讀為安全帽相關死亡或個人發生率。"
+    },
+    {
+      "topic": "安全帽使用與成人機車騎士死亡勝算之統合估計",
+      "value": {
+        "studies": 28,
+        "mortality_odds_ratio": 0.48,
+        "95_percent_CI": [
+          0.41,
+          0.56
+        ]
+      },
+      "unit": "跨研究死亡勝算比（OR），安全帽使用相較未使用",
+      "period": "2025年發表；各納入研究期間不同且PubMed摘要未列合併期間",
+      "geographic_scope": "成人機車騎士的國際研究；非臺灣發生率",
+      "population": "安全帽使用問題納入28項研究；合併參與者總數在可查摘要未載",
+      "numerator": "各納入研究死亡事件；摘要沒有可合併總死亡數。",
+      "denominator": "摘要未提供合併樣本總數；OR是事故研究族群中的相對勝算，不是個人風險分母。",
+      "event_definition": "各納入研究定義的機車事故死亡結果；具體操作定義依研究而異。",
+      "data_type": "EAST實證系統性回顧、統合分析及GRADE評估；證據確定性偏低，主要限制為偏差風險。",
+      "source_ids": [
+        "ch01_east_helmet_meta_2025"
+      ],
+      "accessed_at": "2026-12-10",
+      "limitations": "沒有臺灣個人風險估計；研究結果是相對勝算而非風險降低百分點，不能保證個別效果或推算絕對死亡人數。"
+    },
+    {
+      "topic": "臺灣單一醫學中心機車安全帽病例對照研究",
+      "value": {
+        "cases": 458,
+        "controls": 458,
+        "nonhelmeted_vs_helmeted_head_injury_OR": 4.54,
+        "nonhelmeted_vs_helmeted_95_percent_CI": [
+          1.25,
+          16.5
+        ],
+        "loosely_vs_firmly_fastened_head_injury_OR": 1.94,
+        "loosely_vs_firmly_fastened_95_percent_CI": [
+          1.33,
+          2.82
+        ]
+      },
+      "unit": "單一醫學中心抽取的事故病例／對照及頭部傷害勝算比",
+      "period": "八個月；可查摘要沒有標明收案起訖日期；研究於2011年發表",
+      "geographic_scope": "臺灣中部單一醫學中心",
+      "population": "435名頭部受傷急診者加23名事故現場死亡者為458病例；458名非頭部受傷騎士為對照，事故時間與病例相近。",
+      "numerator": {
+        "head_injury_cases_treated_in_ED": 435,
+        "head_injury_deaths_at_scene": 23,
+        "nonhead_injury_controls": 458
+      },
+      "denominator": "病例458人、對照458人；病例對照抽樣數不是臺灣騎士或騎乘暴露分母。",
+      "event_definition": "事故後頭部傷害／腦傷病例相較同時段非頭部傷害事故對照；比較未戴與有戴、帽帶鬆戴與扣緊的勝算。",
+      "data_type": "單中心病例對照觀察研究；摘要報告條件邏輯斯迴歸OR。",
+      "source_ids": [
+        "ch01_taiwan_moto_helmet_case_control_2011"
+      ],
+      "accessed_at": "2026-12-10",
+      "limitations": "樣本限中部一所醫學中心、事故受傷／現場死亡個案及非頭傷事故對照；信賴區間寬，非全臺代表樣本、發生率、死亡率或個人絕對風險；摘要未載精確收案日期。"
+    },
+    {
+      "topic": "標準檢驗局2026年機車用防護頭盔通路購樣結果",
+      "value": {
+        "nonconforming_quality_samples": 1,
+        "purchased_samples": 10,
+        "nonconformity": "材料要求；衝擊吸收列符合"
+      },
+      "unit": "購樣件數；非市場不合格率",
+      "period": "2026年7月15日公告之市場購樣檢測",
+      "geographic_scope": "臺灣實體店面等販售通路購買之樣品",
+      "population": "標檢局購買10頂機車用防護頭盔；非機率抽樣市場母體。",
+      "numerator": 1,
+      "denominator": 10,
+      "event_definition": "項次6活動組合偶件材質不符CNS 2396附錄4第4節；衝擊吸收試驗列符合。",
+      "data_type": "政府市場購樣檢測公告及官方結果表。",
+      "source_ids": [
+        "ch01_bsmi_helmet_retest_report_202607",
+        "ch01_bsmi_helmet_materials_202607"
+      ],
+      "accessed_at": "2026-12-10",
+      "limitations": "樣品少且非機率抽樣，不能推算市場或全臺不合格比例；該次唯一不符合項目不是衝擊吸收試驗。"
+    }
+  ],
+  "unresolved_questions": [
+    "交通部30日死亡初估是否含非交通因素死亡，不能由平台騎士分類逐案判定；目前沒有按安全帽配戴與騎乘暴露連結的全國資料。",
+    "EAST摘要未提供安全帽問題統合分析的總樣本數；臺灣病例對照摘要未載精確收案年份／起訖日，未取得可核對全文。",
+    "安全帽帽型、尺寸、事故情境及頭部傷害嚴重度的個別防護效果仍需專業人士依完整研究評估；本次AI核對不能替代醫療與交通安全專業審查。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "scope": [
+      "道路交通法規與監理實務",
+      "交通事故統計方法與流行病學",
+      "創傷醫療與頭部外傷",
+      "安全帽商品檢驗與個人防護"
+    ],
+    "reason": "內容涉及頭部傷害求援、交通事故死亡統計、法規車種差異及安全帽商品檢測；AI及摘要核對不足以作正式專業審閱。"
+  },
+  "topic_fidelity_assessment": "保留原題的機車安全帽選用及扣緊帽帶核心，不把內容縮成商品檢驗或一般交通宣導；補入原題防護效果所需的安全帽研究，並依臺灣通勤常見的機車、微型電動二輪車及2026年新納入規則的駕艙機車分流。",
+  "topic_fidelity_review": {
+    "decision": "retain_helmet_fit_and_fastening_topic_with_taiwan_vehicle_rules_and_relevant_protection_evidence",
+    "original_question": "騎機車或電動自行車時，如何選用安全帽並正確扣緊？",
+    "reader_content_decision": "保留選對帽種、合頭、扣緊及事故後求援的核心，按臺灣法規區分一般機車、駕艙機車和微型電動二輪車；加入可支持防護效果但明示研究限制的跨國統合分析及臺灣病例對照研究。",
+    "historical_claim_decisions": [
+      {
+        "prior_claim": "115年1至8月機車騎士30日死亡1,055人為最新值",
+        "decision": "replace_with_current_preliminary_115_1_to_9_value_and_method_limits",
+        "reason": "交通部儀表板已列出115年1至9月1,208人初估值；交通部另說明30日統計的行政資料限制。"
+      },
+      {
+        "prior_claim": "一般機車與微型電動二輪車規則不同",
+        "decision": "retain_and_expand_to_cabin_motorcycles",
+        "reason": "第88條2026年修正新增駕艙機車相關規定；需說清一般機車戴帽、駕艙機車繫安全帶及微型電動二輪車可用帽種。"
+      },
+      {
+        "prior_claim": "標檢局抽測品質不符合",
+        "decision": "retain_with_exact_failed_item",
+        "reason": "官方結果表顯示材料項目不符而衝擊吸收列符合，樣本不是機率抽樣。"
+      }
+    ]
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch01-motorcycle-helmet-safety-recheck-20261210.json",
+  "source_bundle_sha256": "ccbcab2afda1b4eeb56464a8df24d1958584ea29a4b810002d66056ab4726806",
+  "new_source_ids": [
+    "ch01_motc_moto_rider_deaths_2026sep",
+    "ch01_168_motc_preliminary_stats_note",
+    "ch01_motc_30day_death_method_2026",
+    "ch01_taipei_road_rule_art88_amendment_20260626",
+    "ch01_east_helmet_meta_2025",
+    "ch01_taiwan_moto_helmet_case_control_2011"
+  ],
+  "previous_source_ids": [
+    "ch01_moj_micro_helmet",
+    "ch01_moj_motorcycle_helmet_art88",
+    "ch01_bsmi_helmet_retest_report_202607",
+    "ch01_bsmi_helmet_materials_202607",
+    "head_2026_vghtc",
+    "ch01_motc_moto_rider_deaths_2026aug"
+  ],
+  "source_records_reused": [
+    "ch01_moj_micro_helmet",
+    "ch01_moj_motorcycle_helmet_art88",
+    "ch01_bsmi_helmet_retest_report_202607",
+    "ch01_bsmi_helmet_materials_202607",
+    "head_2026_vghtc"
+  ],
+  "retired_sources": [
+    {
+      "id": "ch01_motc_moto_rider_deaths_2026aug",
+      "disposition": "replaced",
+      "reason": "交通部道安總動員已公布更新至民國115年1至9月的機車騎士30日死亡初估數；舊1至8月快照不再支持正文目前期間。保留舊來源物件與雜湊供歷史追溯。",
+      "replacement_ids": [
+        "ch01_motc_moto_rider_deaths_2026sep"
+      ],
+      "prior_source_sha256": "17dfbbba8d8cacff2b31af93f7eaa17571c05d97c05bd6ad0a4853e3eb7a37bb",
+      "current_source_object_unchanged": true
+    }
+  ],
+  "prior_review_sha256": "bb26d429191d9f75fd65e5df075650fe767a1aa274bf84020f773dabc65d38ad",
+  "prior_reviewed_at": "2026-10-28",
+  "prior_review_due_at": "2027-01-31",
+  "prior_source_reviewed_sha256": "46b6d0f69d0dd5364638c4bbe1b986d0cda3fcae3bcd92b4de89d2e3a0c2f9ea",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-10",
+    "rules": [
+      {
+        "title": "道路交通安全規則第88條及第115條之7",
+        "latest_consolidated_revision": "2026-11-06（該次修正條文為第52-1、61-1條；未據此推稱安全帽條文於該日修正）",
+        "article_88_promulgated_at": "2026-06-26",
+        "article_88_effective_at": "2026-06-30",
+        "article_115_7_assessment": "依查閱日全國法規資料庫現行條文確認；本次未將法規全文修正日誤記為第115條之7個別修正日。",
+        "current_text_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=K0040013",
+        "history_url": "https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL012455?date=20260626"
+      }
+    ]
+  },
+  "cost_time_benefit_assessment": "正確選帽、試戴、檢查帽體及扣緊帽帶不需另辦申請；購置價格依帽型、尺寸、品牌及附件而異，沒有足以代表全臺的統一價格。以檢驗標識、合頭與扣帶功能作選購檢查，可避免把微型電動二輪車帽種例外錯用於一般機車；撞擊後依產品說明更換會有額外購置成本。"
 }
