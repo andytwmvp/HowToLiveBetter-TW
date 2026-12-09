@@ -145,7 +145,11 @@ class Ch01GasFallOshRecheck20261122Tests(unittest.TestCase):
                     assert_recheck_history_reaches_current(self, key, row, current_sha)
                     self.assertEqual(item["body"].encode(), raw)
                     self.assertEqual(review["target_sha256"], current_sha)
-                    self.assertEqual(review["source_reviewed_sha256"], current_sha)
+                    cleanup = review["reader_copy_cleanup"]
+                    self.assertEqual(cleanup["after_sha256"], current_sha)
+                    self.assertEqual(
+                        review["source_reviewed_sha256"], cleanup["before_sha256"]
+                    )
                     self.assertEqual(
                         (item["reviewed_at"], item["review_due_at"]),
                         (latest["reviewed_at"], latest["review_due_at"]),
