@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+from ci_language_policy import audit_drafts
 import retroactive_audit as audit
 
 BASE = "18f6f3e0e59f29814366c4ba43beac4b593ace47"
@@ -127,7 +128,22 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
                         self.assertEqual(review.get(field), previous_review[field])
 
     def test_copy_only_corrections_preserve_source_registry_coverage_and_manifest_contracts(self):
-        self.assertEqual(self.runtime["sources"], self.base_runtime["sources"])
+        base_sources = self.base_runtime["sources"]
+        current_sources = self.runtime["sources"]
+        self.assertEqual(current_sources[:len(base_sources)], base_sources)
+        appended_sources = current_sources[len(base_sources):]
+        latest_helmet_review = load_json("localization/reviews/TW-01-002.json")
+        helmet_recheck = next(
+            record
+            for record in reversed(self.register["substantive_rechecks"])
+            if record["id"] == "TW-01-002"
+            and record.get("after_sha256") == latest_helmet_review["target_sha256"]
+        )
+        self.assertEqual(
+            {source["id"] for source in appended_sources},
+            set(helmet_recheck["new_source_ids"]),
+        )
+        self.assertEqual(len(appended_sources), len(helmet_recheck["new_source_ids"]))
         base_manifest = json.loads(git_blob(BASE, "localization/manifest.json"))
         current_manifest = load_json("localization/manifest.json")
         base_entries = {row["id"]: row for row in base_manifest["entries"]}
@@ -177,7 +193,19 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
 
         base_coverage = json.loads(git_blob(BASE, "localization/tw-edition/coverage.json"))
         current_coverage = load_json("localization/tw-edition/coverage.json")
-        self.assertEqual(current_coverage, base_coverage)
+        self.assertEqual(current_coverage, audit_drafts())
+        self.assertEqual(
+            current_coverage["json_files_checked"],
+            base_coverage["json_files_checked"] + 1,
+        )
+        self.assertEqual(
+            current_coverage["registry_sources"],
+            base_coverage["registry_sources"] + len(appended_sources),
+        )
+        for field in base_coverage.keys() | current_coverage.keys():
+            if field in {"json_files_checked", "registry_sources"}:
+                continue
+            self.assertEqual(current_coverage.get(field), base_coverage.get(field), field)
 
     def test_copy_only_corrections_preserve_the_substantive_history_chain(self):
         for item_id in EDITS:
