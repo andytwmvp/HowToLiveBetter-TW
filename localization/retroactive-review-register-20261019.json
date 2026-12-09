@@ -62851,6 +62851,215 @@
       "source_reviewed_sha256": "1523ddeb81fbd0195e634c50c9c9fc5b8840408dce76a43a12404d822fc20de5",
       "taiwan_context": "台灣住宿機構分屬長照、老人福利及護理等不同制度，應先確認立案類型、主管機關、契約與申訴管道。2026住宿補助為有期限的年度方案；2026-12-16只適用FAQ所述的第二階段申請。",
       "changes": "重新核對來源並更新正文SHA；把第二階段申請期限明確寫成2026-12-16，補上逾期後重新詢問而不得沿用年度期限的步驟。保留住宿式長照定型化契約與其他機構的適用界線，並將無法估算住民個人風險及待專業審閱事項記入證據。"
+    },
+    {
+      "id": "TW-01-003",
+      "title": "住宅火災警報器與一氧化碳防護要分開：臺灣公寓、透天及租屋防火",
+      "before_sha256": "8c2d4015912de6da255d601ced7ca074060bb9ed94caa8bee2a7c71458281a17",
+      "after_sha256": "d6f371765c6fd6d76329f71f2775d67b20fb3927261417569b58d206689e63f9",
+      "prior_revision": "4a9f808cdc8cc62f81d7df77f242c06f18e49c4b",
+      "prior_reviewed_at": "2026-10-28",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0bf8ea6bb01244487736f927bbe315178b84d5d8b9e20c2e7ce29b80aefc4855",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "8c2d4015912de6da255d601ced7ca074060bb9ed94caa8bee2a7c71458281a17",
+      "reviewed_at": "2026-12-09",
+      "review_due_at": "2027-03-09",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_nfa_fire_2025",
+        "ch01_nfa_smoke_alarm",
+        "ch01_nfa_co_detector_3714",
+        "ch01_wda_co_first_aid_2026",
+        "ch01_vghtpe_inhalation_firstaid",
+        "ch01_fire_services_act_current",
+        "ch01_nfa_fire_amendment_effective_202506",
+        "ch01_residential_alarm_installation_rule_current",
+        "ch01_nfa_home_fire_escape_202601",
+        "ch01_nfa_co_latest_20261120"
+      ],
+      "previous_source_ids": [
+        "ch01_nfa_fire_2025",
+        "ch01_nfa_smoke_alarm",
+        "ch01_nfa_co_detector_3714",
+        "ch01_wda_co_first_aid_2026",
+        "ch01_vghtpe_inhalation_firstaid",
+        "ch01_fire_services_act_current",
+        "ch01_nfa_fire_amendment_effective_202506",
+        "ch01_residential_alarm_installation_rule_current",
+        "ch01_nfa_home_fire_escape_202601"
+      ],
+      "new_source_ids": [
+        "ch01_nfa_co_latest_20261120"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_nfa_co_latest_20261120"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.tfdp.com.tw/cht/index.php?article_id=147&code=list&flag=detail&ids=54",
+          "claim": "消防署2025年全國建築物火災4,514次，其中獨立住宅1,688次、集合住宅1,483次。",
+          "supporting_passage": "重讀消防署消防防災館統計表；是行政事件次數，無住宅戶數或建物年分母。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接重讀官方來源並核對所列主張。"
+        },
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=6003&code=list&flag=detail&ids=1083&site_id=1",
+          "claim": "消防署住警器Q&A說明偵煙／定溫原理、房間位置及按測試鈕確認功能；警報若確認為火災，先通知、避難並119。",
+          "supporting_passage": "2026-10-28重讀消防署官方Q&A；不把住警器說成一氧化碳偵測器。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接重讀官方來源並核對所列主張。"
+        },
+        {
+          "url": "https://mag.nfa.gov.tw/article.php?id=3714",
+          "claim": "消防署資料區分住警器煙／熱偵測與另行評估一氧化碳偵測器，兩者不是同一設備。",
+          "supporting_passage": "直接閱讀消防署消防月刊公開頁，按原文區分用途，不擴大成個別住宅風險保證。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接重讀官方來源並核對所列主張。"
+        },
+        {
+          "url": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb393eded2e0193f23767970e30",
+          "claim": "勞動部官方急救教材建議疑似一氧化碳中毒者移至室外新鮮空氣處並撥119；只能在不延誤撤離且可安全操作時處理設備。",
+          "supporting_passage": "重讀勞動力發展署公開教材；救援者不進入未確認安全的疑似汙染區。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接重讀官方來源並核對所列主張。"
+        },
+        {
+          "url": "https://ihealth.vghtpe.gov.tw/media/728",
+          "claim": "臺北榮總吸入性損傷衛教要求迅速移離汙染現場、119送醫並提醒救援人員須有充分防護。",
+          "supporting_passage": "重讀公立醫院護理衛教；不把衛教當成個案醫囑或無防護救援許可。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接重讀官方來源並核對所列主張。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001",
+          "claim": "《消防法》第2條定義管理權人為依法令或契約對場所具實際支配管理權者；第6條第5項明定不屬於應設火警自動警報設備的住宅場所，其管理權人應設置並維護住宅用火災警報器。",
+          "supporting_passage": "2026-10-28直接閱讀全國法規資料庫消防法現行全文第2條及第6條第5項，核對管理權人定義與住宅場所管理權人設置、維護住宅用火災警報器的法定範圍；未將責任一概歸給所有房東或租客。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接閱讀全國法規資料庫消防法現行全文第2條及第6條第5項，核對管理權人定義與住宅場所管理權人設置、維護住宅用火災警報器的法定範圍；未將責任一概歸給所有房東或租客。"
+        },
+        {
+          "url": "https://www.nfa.gov.tw/pro/index.php?article_id=18604&code=list&flag=detail&ids=1470",
+          "claim": "消防署說明消防法部分修正於2024-11-29公布，行政院定自2025-06-01施行，相關子法同步施行；此日期指該次整體部分修正施行，不表示所有一般住戶自該日起一律負個人住警器設置義務。",
+          "supporting_passage": "2026-10-28直接閱讀消防署2025-06-02官方新聞稿及施行日期敘述；與現行消防法第2、6條交叉核對，避免把整體修法施行日誤當成所有住戶義務起算日。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接閱讀消防署2025-06-02官方新聞稿及施行日期敘述；與現行消防法第2、6條交叉核對，避免把整體修法施行日誤當成所有住戶義務起算日。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046",
+          "claim": "設置辦法第2條規定適用場所由管理權人設置並維護；依設備說明檢查並維持功能，第3條列寢室、廚房及樓梯等設置位置。",
+          "supporting_passage": "2026-10-28直接讀取全國法規資料庫住宅用火災警報器設置辦法第2、3、8條；分辨法定場所管理權責與消防署給一般住宅的防火建議。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接讀取全國法規資料庫住宅用火災警報器設置辦法第2、3、8條；分辨法定場所管理權責與消防署給一般住宅的防火建議。"
+        },
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=20255&code=list&flag=detail&ids=1468",
+          "claim": "消防署說明火場先沿可行路線往下、往外逃生；濃煙阻斷時不要硬闖，改在未起火、相對安全空間關門避難並撥119告知受困位置、等待救援；不搭電梯、不折返取物、不躲浴室。",
+          "supporting_passage": "2026-10-28直接閱讀消防署2026-01-03官方火場應變及家庭逃生計畫全文；先核對民眾立即行動與禁忌，再重排正文段落。",
+          "accessed_at": "2026-10-28",
+          "retrieval_method": "2026-10-28直接閱讀消防署2026-01-03官方火場應變及家庭逃生計畫全文；先核對民眾立即行動與禁忌，再重排正文段落。"
+        },
+        {
+          "source_id": "ch01_nfa_co_latest_20261120",
+          "title": "內政部消防署：2026年截至11月19日一氧化碳中毒事故與預防",
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=22367&code=list&flag=detail&ids=1468",
+          "claim": "消防署統計2026年1月1日至11月19日全國12起一氧化碳中毒事故、死亡1人、送醫48人，其中10起與屋外式熱水器安裝在通風不足場所相關。",
+          "supporting_passage": "消防署2026-11-20公告第2段：截至2026-11-19共12起一氧化碳中毒事故、1人死亡、48人送醫，其中10起為屋外式熱水器安裝於通風不足場所；公告沒有住宅戶數、設備數或使用暴露時間分母。",
+          "accessed_at": "2026-12-09",
+          "retrieval_method": "直接讀取消防署公告HTML主要內容（發布日2026-11-20），核對截至日期、事故數、死亡數、送醫數及原因分類；另確認這是未滿全年行政事故數且無暴露分母，不換算個人機率或偵測器效果。"
+        }
+      ],
+      "frequency_assessment": "消防署2025年全國建築物火災4,514次，其中獨立住宅1,688次、集合住宅1,483次；另統計2026-01-01至11-19一氧化碳中毒事故12起、死亡1人、送醫48人，其中10起與屋外式熱水器通風不足相關。前者無住宅戶數分母，後者為未滿全年行政事故數且無住宅、設備或暴露時間分母；兩者均不可換算個人機率、設備效益或直接比較年度趨勢。",
+      "statistics_assessed": [
+        {
+          "indicator": "全國建築物火災及住宅類別事故件數",
+          "period": "2025-01-01至2025-12-31",
+          "scope": "臺灣全國",
+          "population": "消防署按建築物類型分類的建築物火災事故",
+          "numerator": {
+            "building_fires": 4514,
+            "independent_residence_fires": 1688,
+            "collective_housing_fires": 1483,
+            "combined_residential_fires": 3171
+          },
+          "denominator": null,
+          "unit": {
+            "building_fires": "次",
+            "independent_residence_fires": "次",
+            "collective_housing_fires": "次",
+            "combined_residential_fires": "次"
+          },
+          "event_definition": "消防署統計的建築物火災次數，住宅分項為獨立住宅與集合住宅；不是住戶數或火警器失效件數。",
+          "data_type": "消防行政火災統計",
+          "source_ids": [
+            "ch01_nfa_fire_2025"
+          ],
+          "accessed_at": "2026-10-28",
+          "limitations": "沒有全臺住宅戶數或建物年分母，不能換算每戶起火率、死亡率或住警器效益。"
+        },
+        {
+          "indicator": "一氧化碳中毒事故及傷亡人數",
+          "period": "2026-01-01至2026-11-19",
+          "scope": "臺灣全國；未滿全年",
+          "population": "消防署截至公告日統計的一氧化碳中毒事故及相關傷亡",
+          "numerator": {
+            "incidents": 12,
+            "deaths": 1,
+            "sent_for_medical_care": 48
+          },
+          "denominator": null,
+          "unit": {
+            "incidents": "起事故",
+            "deaths": "人",
+            "sent_for_medical_care": "人送醫"
+          },
+          "event_definition": "消防署公告截至2026-11-19的一氧化碳事故數與相關傷亡人數；事故件數與死亡、送醫人數是不同統計單位。",
+          "data_type": "中央機關行政事故及傷亡統計",
+          "source_ids": [
+            "ch01_nfa_co_latest_20261120"
+          ],
+          "accessed_at": "2026-12-09",
+          "limitations": "期間未滿全年；沒有住宅戶數、燃氣設備數或暴露時間分母，不可換算個人發生率、致死率、偵測器效益或完整年度趨勢。"
+        },
+        {
+          "indicator": "12起一氧化碳事故中屋外式熱水器通風不足的原因分類",
+          "period": "2026-01-01至2026-11-19",
+          "scope": "臺灣全國；未滿全年",
+          "population": "消防署公告的12起一氧化碳中毒事故",
+          "numerator": 10,
+          "denominator": 12,
+          "unit": "起事故",
+          "event_definition": "截至2026-11-19，12起一氧化碳中毒事故中，10起與屋外式熱水器安裝在通風不足場所相關；這是事故原因分類，不是個人暴露或家戶風險。",
+          "data_type": "中央機關行政事故原因分類",
+          "source_ids": [
+            "ch01_nfa_co_latest_20261120"
+          ],
+          "accessed_at": "2026-12-09",
+          "limitations": "10/12只描述已統計事故中的原因分類；期間未滿全年，且沒有住宅戶數、燃氣設備數或使用暴露分母，不能換算個人發生率或設備效益。"
+        }
+      ],
+      "limits": [
+        "2025年建築物火災及住宅類別數為行政事件次數，沒有住宅戶數或建物年分母，不能推算住戶發生率或住警器效益。",
+        "2026年一氧化碳統計截至11月19日，為未滿全年的行政事故數與傷亡人數；沒有住宅戶數、燃氣設備數或暴露時間分母，不能換算個人機率、致死率、全年趨勢或偵測器效益。",
+        "住警器偵測煙或熱，不等於一氧化碳偵測器；設備安裝、排氣與個別消防條件須由合格業者或消防專業人員判斷。",
+        "本次為AI輔助來源核對，未取得消防設備、建築消防、醫療、統計或法律專業獨立簽證；緊急狀況先撤離並撥119。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "消防設備與建築消防",
+          "一氧化碳急救／醫療",
+          "統計方法"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-003.json",
+      "review_sha256": "6f1a1c937e60fdcb9e117eb2056d191ee6d30d43ed328cf2305c7222cbc6cb08",
+      "source_reviewed_sha256": "d6f371765c6fd6d76329f71f2775d67b20fb3927261417569b58d206689e63f9",
+      "taiwan_context": "臺灣住宅包括透天厝、老公寓、集合住宅及租屋；冬季關窗與屋外式熱水器裝設在通風不足處會形成一氧化碳風險。火災警報與一氧化碳偵測須分開處理，並依住家動線安排撤離與119求援。",
+      "changes": "依消防署2026-11-20公告補入2026年截至11月19日的一氧化碳事故、死亡、送醫及通風不足熱水器件數，明示期間未滿全年且無家戶／設備／暴露分母；原住宅火災數及急救、警報器區分與逃生指引維持原表述。"
     }
   ],
   "reader_copy_cleanups": [
