@@ -181,7 +181,11 @@ class ResidentialContractRecheckTests(unittest.TestCase):
         self.assertEqual(after["runtime_sources"], before["runtime_sources"] + 1)
         self.assertEqual(after["core_completed"], before["core_completed"])
         self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + 1)
-        self.assertEqual(after["json_files_checked"], self.coverage["json_files_checked"])
+        # Historical batch counts are a snapshot; later source bundles add JSON
+        # files, so current coverage may legitimately be greater.
+        self.assertGreaterEqual(
+            self.coverage["json_files_checked"], after["json_files_checked"]
+        )
         self.assertGreaterEqual(len(self.runtime["sources"]), after["runtime_sources"])
         self.assertGreaterEqual(self.coverage["registry_sources"], after["source_registry"])
         self.assertGreaterEqual(self.coverage["publication_completed_entries"], after["core_completed"])
