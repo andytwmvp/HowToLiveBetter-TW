@@ -1,0 +1,155 @@
+"""Pin verified 2026-12-09 Taiwanese wording corrections."""
+import hashlib
+import json
+import subprocess
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "tools/tw"))
+import retroactive_audit as audit
+
+BASE = "18f6f3e0e59f29814366c4ba43beac4b593ace47"
+REGISTER = "localization/retroactive-review-register-20261019.json"
+EDITS = {
+    "TW-01-030": [(
+        "body",
+        "從疾管署PEP頁面查目前服務院所及急門診時段；服務院所及門診時段依各院公告",
+        "從疾管署的 PEP 頁面查詢服務院所，並向院所確認可提供 PEP 評估的就醫方式與時間",
+        1,
+    )],
+    "TW-13-001": [(
+        "body",
+        "開擴音並留在線上，說明地址、樓層和患者狀況",
+        "開擴音並保持通話，聽從派遣員指示並說明地址、樓層和患者狀況",
+        1,
+    )],
+    "TW-19-012": [(
+        "body",
+        "或網絡醫院的職業醫學服務",
+        "或職業傷病診治網絡醫院提供的職業醫學服務",
+        1,
+    )],
+    "TW-NAV-011": [(
+        "body",
+        "自營工作者",
+        "自營作業者",
+        1,
+    )],
+}
+
+
+def load_json(path):
+    return json.loads((ROOT / path).read_text(encoding="utf-8"))
+
+
+def git_blob(revision, path):
+    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.runtime = load_json("localization/tw-edition/runtime.json")
+        cls.items = {row["id"]: row for row in cls.runtime["items"]}
+        cls.register = load_json(REGISTER)
+        cls.base_runtime = json.loads(git_blob(BASE, "localization/tw-edition/runtime.json"))
+        cls.base_items = {row["id"]: row for row in cls.base_runtime["items"]}
+        cls.base_register = json.loads(git_blob(BASE, REGISTER))
+
+    def test_exact_edits_replay_and_markdown_runtime_hashes_match(self):
+        for item_id, edits in EDITS.items():
+            with self.subTest(item_id=item_id):
+                old = self.base_items[item_id]
+                current = self.items[item_id]
+                expected = dict(old)
+                for field, before, after, count in edits:
+                    self.assertEqual(expected[field].count(before), count)
+                    expected[field] = expected[field].replace(before, after)
+                self.assertEqual(current, expected)
+                self.assertEqual(
+                    (ROOT / current["target_path"]).read_text(encoding="utf-8"),
+                    current["body"],
+                )
+                self.assertEqual(
+                    digest(current["body"].encode("utf-8")),
+                    load_json(f"localization/reviews/{item_id}.json")["target_sha256"],
+                )
+
+    def test_cleanup_history_is_append_only_and_preserves_source_and_review_conclusions(self):
+        old_rows = self.base_register["reader_copy_cleanups"]
+        rows = self.register["reader_copy_cleanups"]
+        self.assertEqual(rows[:len(old_rows)], old_rows)
+        appended = rows[len(old_rows):]
+        records = {row["id"]: row for row in appended if row.get("prior_revision") == BASE}
+        self.assertEqual(set(records), set(EDITS))
+        self.assertEqual([row["id"] for row in appended], sorted(EDITS))
+
+        for item_id, edits in EDITS.items():
+            with self.subTest(item_id=item_id):
+                record = records[item_id]
+                self.assertEqual(record["transform"], "reader_copy_cleanup_v6")
+                self.assertEqual(
+                    record["edits"],
+                    [
+                        {"field": field, "from": before, "to": after, "occurrences": count}
+                        for field, before, after, count in edits
+                    ],
+                )
+                old = self.base_items[item_id]
+                current = self.items[item_id]
+                self.assertEqual(old["source_ids"], current["source_ids"])
+                self.assertTrue(audit.documented_reader_item_cleanup(old, current, record))
+                audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+
+                review_path = f"localization/reviews/{item_id}.json"
+                previous_review_raw = git_blob(BASE, review_path)
+                previous_review = json.loads(previous_review_raw)
+                review = load_json(review_path)
+                expected_review = dict(previous_review)
+                expected_review["target_sha256"] = record["after_sha256"]
+                expected_review["source_reviewed_sha256"] = record["before_sha256"]
+                expected_review["reader_copy_cleanup"] = {
+                    key: record[key]
+                    for key in (
+                        "transform", "before_sha256", "after_sha256",
+                        "before_reader_sha256", "after_reader_sha256",
+                    )
+                }
+                self.assertEqual(review, expected_review)
+                for field in ("reviewed_at", "review_due_at", "source_checks", "limits", "professional_review"):
+                    if field in previous_review:
+                        self.assertEqual(review.get(field), previous_review[field])
+
+    def test_sources_manifest_and_coverage_are_unchanged(self):
+        self.assertEqual(self.runtime["sources"], self.base_runtime["sources"])
+        for path in ("localization/manifest.json", "localization/tw-edition/coverage.json"):
+            self.assertEqual(
+                load_json(path),
+                json.loads(git_blob(BASE, path)),
+                path,
+            )
+
+    def test_copy_only_corrections_preserve_the_substantive_history_chain(self):
+        for item_id in EDITS:
+            with self.subTest(item_id=item_id):
+                audit.assert_preserved_or_rechecked(
+                    self, self.base_items[item_id], self.items[item_id]
+                )
+
+    def test_reviewed_taiwan_terms_are_explicit(self):
+        self.assertIn("疾管署的 PEP 頁面", self.items["TW-01-030"]["body"])
+        self.assertIn("可提供 PEP 評估的就醫方式與時間", self.items["TW-01-030"]["body"])
+        self.assertIn("保持通話，聽從派遣員指示", self.items["TW-13-001"]["body"])
+        self.assertIn("職業傷病診治網絡醫院", self.items["TW-19-012"]["body"])
+        self.assertIn("自營作業者", self.items["TW-NAV-011"]["body"])
+        self.assertNotIn("自營工作者", self.items["TW-NAV-011"]["body"])
+
+
+if __name__ == "__main__":
+    unittest.main()
