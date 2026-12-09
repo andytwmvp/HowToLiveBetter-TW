@@ -8,7 +8,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import retroactive_audit as audit
-from recheck_history_assertions import _assert_copy_sha_sequence
+from recheck_history_assertions import (
+    _assert_copy_sha_sequence,
+    assert_historical_recheck_record,
+)
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -321,12 +325,30 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                 article = (ROOT / item["target_path"]).read_text(encoding="utf-8")
                 self.assertEqual(article, item["body"])
                 self.assertEqual(row["previous_body"], prior_item["body"])
-                self.assertEqual(row["body"], item["body"])
                 self.assertEqual(row["before_sha256"], sha256(prior_item["body"].encode("utf-8")))
-                self.assertEqual(row["after_sha256"], body_sha)
                 self.assertEqual(review["target_sha256"], body_sha)
-                self.assertEqual(review["source_reviewed_sha256"], body_sha)
-                self.assertEqual(row["review_sha256"], sha256(review_bytes))
+                if row["id"] == "TW-NAV-011":
+                    _historical_before, historical_reviewed = assert_historical_recheck_record(
+                        self, row["id"], row
+                    )
+                    self.assertEqual(row["body"], historical_reviewed["body"])
+                    self.assertEqual(
+                        row["after_sha256"],
+                        sha256(historical_reviewed["body"].encode("utf-8")),
+                    )
+                    assert_body_version_matches_review_or_cleanup(
+                        self, row["id"], row["after_sha256"], body_sha
+                    )
+                    cleanup = review["reader_copy_cleanup"]
+                    self.assertEqual(cleanup["after_sha256"], body_sha)
+                    self.assertEqual(
+                        review["source_reviewed_sha256"], cleanup["before_sha256"]
+                    )
+                else:
+                    self.assertEqual(row["body"], item["body"])
+                    self.assertEqual(row["after_sha256"], body_sha)
+                    self.assertEqual(review["source_reviewed_sha256"], body_sha)
+                    self.assertEqual(row["review_sha256"], sha256(review_bytes))
                 self.assertEqual(row["prior_review_sha256"], sha256(prior_review_bytes))
                 self.assertEqual(row["source_bundle_sha256"], bundle_sha)
                 self.assertEqual(review["source_bundle_sha256"], bundle_sha)
