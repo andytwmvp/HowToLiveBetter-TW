@@ -97,7 +97,11 @@ class ResidentialContractRecheckTests(unittest.TestCase):
         previous_rows = self.base_register["substantive_rechecks"]
         self.assertEqual(self.history[:len(previous_rows)], previous_rows)
         appended = self.history[len(previous_rows):]
-        self.assertEqual([row["id"] for row in appended], ["TW-20-005", ITEM_ID])
+        # The saved batch snapshot includes the preceding TW-20-005 review and
+        # this article's review. Later substantive rechecks are append-only and
+        # must not make this historical batch expect an exact live suffix.
+        self.assertEqual([row["id"] for row in appended[:2]], ["TW-20-005", ITEM_ID])
+        self.assertIn(self.history_record, appended)
         audit.validate_recheck_history(ROOT, self.history_record, self.item)
 
         self.assertEqual(
@@ -181,7 +185,9 @@ class ResidentialContractRecheckTests(unittest.TestCase):
         self.assertGreaterEqual(len(self.runtime["sources"]), after["runtime_sources"])
         self.assertGreaterEqual(self.coverage["registry_sources"], after["source_registry"])
         self.assertGreaterEqual(self.coverage["publication_completed_entries"], after["core_completed"])
-        self.assertGreaterEqual(after["substantive_rechecks"], len(self.history))
+        # The snapshot must be represented in the live append-only history;
+        # later reviews may make the current history longer than the snapshot.
+        self.assertGreaterEqual(len(self.history), after["substantive_rechecks"])
         self.assertFalse(after["publication_ready"])
         self.assertFalse(self.coverage["publication_ready"])
 

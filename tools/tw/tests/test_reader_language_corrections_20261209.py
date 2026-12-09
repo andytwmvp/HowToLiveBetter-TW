@@ -126,14 +126,58 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
                     if field in previous_review:
                         self.assertEqual(review.get(field), previous_review[field])
 
-    def test_sources_manifest_and_coverage_are_unchanged(self):
+    def test_copy_only_corrections_preserve_source_registry_coverage_and_manifest_contracts(self):
         self.assertEqual(self.runtime["sources"], self.base_runtime["sources"])
-        for path in ("localization/manifest.json", "localization/tw-edition/coverage.json"):
-            self.assertEqual(
-                load_json(path),
-                json.loads(git_blob(BASE, path)),
-                path,
-            )
+        base_manifest = json.loads(git_blob(BASE, "localization/manifest.json"))
+        current_manifest = load_json("localization/manifest.json")
+        base_entries = {row["id"]: row for row in base_manifest["entries"]}
+        current_entries = {row["id"]: row for row in current_manifest["entries"]}
+        self.assertEqual(set(current_entries), set(base_entries))
+
+        rechecks_by_id = {}
+        for record in self.register["substantive_rechecks"]:
+            rechecks_by_id.setdefault(record["id"], []).append(record)
+        for item_id, before in base_entries.items():
+            after = current_entries[item_id]
+            with self.subTest(item_id=item_id):
+                changed_fields = {
+                    key for key in before if before[key] != after.get(key)
+                }
+                self.assertLessEqual(changed_fields, {"sources", "verified_at"})
+                self.assertEqual(after["target_path"], before["target_path"])
+                self.assertEqual(after["status"], before["status"])
+                if not changed_fields:
+                    continue
+
+                body = (ROOT / after["target_path"]).read_bytes()
+                body_sha = digest(body)
+                review_path = f"localization/reviews/{item_id}.json"
+                review = load_json(review_path)
+                self.assertEqual(review["target_sha256"], body_sha)
+                self.assertEqual(after["sources"], review["source_ids"])
+                self.assertEqual(after["verified_at"], review["reviewed_at"])
+                matching_rechecks = [
+                    record
+                    for record in rechecks_by_id.get(item_id, [])
+                    if record.get("after_sha256") == body_sha
+                    and record.get("review_path") == review_path
+                ]
+                self.assertTrue(
+                    matching_rechecks,
+                    f"{item_id} manifest change lacks a matching substantive recheck",
+                )
+                self.assertTrue(
+                    any(
+                        record.get("source_ids") == after["sources"]
+                        and record.get("reviewed_at") == after["verified_at"]
+                        for record in matching_rechecks
+                    ),
+                    f"{item_id} source/date update is not recorded by its substantive review",
+                )
+
+        base_coverage = json.loads(git_blob(BASE, "localization/tw-edition/coverage.json"))
+        current_coverage = load_json("localization/tw-edition/coverage.json")
+        self.assertEqual(current_coverage, base_coverage)
 
     def test_copy_only_corrections_preserve_the_substantive_history_chain(self):
         for item_id in EDITS:
