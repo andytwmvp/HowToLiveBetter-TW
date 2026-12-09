@@ -1556,11 +1556,34 @@ def validate_recheck_history(
             raise ValueError("再審追加來源未完整登錄或對應審閱：" + key)
     if key.startswith("TW-NAV-"):
         reviewed_digest = hashlib.sha256(reviewed_new["body"].encode("utf-8")).hexdigest()
+        source_reviewed_digest = current_review.get(
+            "source_reviewed_sha256", current_review.get("target_sha256")
+        )
+        source_review_matches = source_reviewed_digest == reviewed_digest
+        if not source_review_matches:
+            # A later copy-only edit may follow an earlier copy-only edit.
+            # In that case source_reviewed_sha256 is the immediate pre-copy
+            # body, while the substantive review is an earlier ancestor in
+            # the append-only cleanup chain. Validate both edges and require
+            # the chain to reach this exact substantively reviewed body.
+            cleanup = _reader_copy_cleanup_for(
+                root, key, digest, _reader_fields_sha256(new)
+            )
+            if cleanup and source_reviewed_digest == cleanup.get("before_sha256"):
+                reviewed_ancestor = _pre_cleanup_reviewed_item(
+                    root, new, cleanup, reviewed_digest
+                )
+                source_review_matches = (
+                    hashlib.sha256(
+                        reviewed_ancestor.get("body", "").encode("utf-8")
+                    ).hexdigest()
+                    == reviewed_digest
+                )
         if (current_review.get("id") != key or current_review.get("jurisdiction") != "TW"
                 or current_review.get("reviewed_at") != new.get("reviewed_at")
                 or current_review.get("review_due_at") != new.get("review_due_at")
                 or current_review.get("target_sha256") != digest
-                or current_review.get("source_reviewed_sha256", current_review.get("target_sha256")) != reviewed_digest):
+                or not source_review_matches):
             raise ValueError("導航正文與現行審閱雜湊或日期不符：" + key)
         if new.get("target_path"):
             raw = checked_markdown(root, new["target_path"])
@@ -2077,6 +2100,7 @@ def assert_preserved_or_rechecked(case, old: dict, new: dict) -> None:
     """
     if old == new:
         return
+    key = old.get("id", "")
     current_digest = hashlib.sha256(new.get("body", "").encode("utf-8")).hexdigest()
     register = load(ROOT, "localization/retroactive-review-register-20261019.json")
     records = [r for r in register.get("substantive_rechecks", []) if r.get("id") == old.get("id")]
@@ -2127,9 +2151,16 @@ def assert_preserved_or_rechecked(case, old: dict, new: dict) -> None:
         if (documented_revision(old, reviewed_new, record)
                 or _registered_history_connects(ROOT, old, reviewed_new, record)):
             # A copy-only cleanup is a separate, already hash-validated edge.
-            # Validate the substantive review against its intermediate body,
-            # before that final reader-copy edge.
-            validate_recheck_history(ROOT, record, new, rechecked_item=reviewed_new)
+            # A committed substantive review must be checked against its
+            # immutable Git snapshot. Its current review file may describe
+            # later copy-only edits, so validating that old edge against the
+            # mutable current review would compare unrelated SHA values.
+            historical_edge = any(
+                edge[1] == reviewed_new and edge[2] == record
+                for edge in _historical_recheck_edges(ROOT, key)
+            )
+            if not historical_edge:
+                validate_recheck_history(ROOT, record, new, rechecked_item=reviewed_new)
             return
     case.fail("未登錄、證據缺漏或雜湊不同的正文修訂歷史鏈")
 
@@ -2444,7 +2475,10 @@ def audit(root: Path = ROOT) -> dict:
                        for earlier in item_records):
                 raise ValueError("實質再審取代指標未精確指向較早紀錄：" + key)
         if len(item_records) == 1:
-            validate_recheck_history(root, item_records[0], published_map[key])
+            record = item_records[0]
+            if any(edge[2] == record for edge in _historical_recheck_edges(root, key)):
+                continue
+            validate_recheck_history(root, record, published_map[key])
             continue
         historical = _historical_recheck_edges(root, key)
         for record in item_records:

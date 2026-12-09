@@ -193,8 +193,12 @@ class ReaderLanguageHighRiskRecheckTests(unittest.TestCase):
         old_cleanup_rows = self.base_register["reader_copy_cleanups"]
         self.assertEqual(cleanup_rows[: len(old_cleanup_rows)], old_cleanup_rows)
         appended = cleanup_rows[len(old_cleanup_rows) :]
-        self.assertEqual(len(appended), 1)
-        record = appended[0]
+        records = [
+            row for row in appended
+            if row.get("id") == COPY_ID and row.get("prior_revision") == BASE
+        ]
+        self.assertEqual(len(records), 1)
+        record = records[0]
         self.assertEqual(record["id"], COPY_ID)
         self.assertEqual(record["prior_revision"], BASE)
         self.assertEqual(record["transform"], "reader_copy_cleanup_v6")
