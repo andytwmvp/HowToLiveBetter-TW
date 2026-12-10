@@ -116,7 +116,10 @@ class Chapter01DrivingChildFallRecheckTests(unittest.TestCase):
         self.assertNotIn("2,858", items["TW-01-010"])
         self.assertIn("不可把不同事故類型的死亡合計當成窗戶或陽台墜落發生率", items["TW-01-011"])
         self.assertNotIn("239人", items["TW-01-011"])
-        self.assertIn("不是跌倒後的致死率", items["TW-01-013"])
+        self.assertIn(
+            "不是跌倒事件數或跌倒者的致死率，也不能解讀為個人每年跌倒的機率",
+            items["TW-01-013"],
+        )
 
     def test_counts_and_publication_state_are_dynamic(self):
         evidence = load(EVIDENCE)

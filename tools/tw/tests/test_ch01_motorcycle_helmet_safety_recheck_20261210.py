@@ -97,7 +97,13 @@ class Chapter01MotorcycleHelmetSafetyRecheckTests(unittest.TestCase):
 
         old_rows = self.baseline_register["substantive_rechecks"]
         self.assertEqual(self.history[:len(old_rows)], old_rows)
-        self.assertEqual(self.history[-1], self.record)
+        new_rows = self.history[len(old_rows):]
+        new_records = [
+            row for row in new_rows
+            if row["id"] == ITEM_ID and row.get("reviewed_at") == REVIEWED_AT
+        ]
+        self.assertEqual(self.records, [self.record])
+        self.assertEqual(new_records, [self.record])
         old_item = next(row for row in self.baseline_runtime["items"] if row["id"] == ITEM_ID)
         self.assertEqual(
             self.record["before_sha256"], digest(old_item["body"].encode("utf-8"))

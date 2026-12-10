@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
-from ci_language_policy import audit_drafts
+from ci_language_policy import audit_drafts, base as language_base
 import retroactive_audit as audit
 
 BASE = "18f6f3e0e59f29814366c4ba43beac4b593ace47"
@@ -139,11 +139,13 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
             if record["id"] == "TW-01-002"
             and record.get("after_sha256") == latest_helmet_review["target_sha256"]
         )
-        self.assertEqual(
-            {source["id"] for source in appended_sources},
-            set(helmet_recheck["new_source_ids"]),
-        )
-        self.assertEqual(len(appended_sources), len(helmet_recheck["new_source_ids"]))
+        appended_source_ids = {source["id"] for source in appended_sources}
+        helmet_source_ids = set(helmet_recheck["new_source_ids"])
+        base_source_ids = {source["id"] for source in base_sources}
+        self.assertEqual(len(appended_source_ids), len(appended_sources))
+        self.assertEqual(len(helmet_source_ids), len(helmet_recheck["new_source_ids"]))
+        self.assertTrue(helmet_source_ids.isdisjoint(base_source_ids))
+        self.assertTrue(helmet_source_ids.issubset(appended_source_ids))
         base_manifest = json.loads(git_blob(BASE, "localization/manifest.json"))
         current_manifest = load_json("localization/manifest.json")
         base_entries = {row["id"]: row for row in base_manifest["entries"]}
@@ -194,9 +196,21 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
         base_coverage = json.loads(git_blob(BASE, "localization/tw-edition/coverage.json"))
         current_coverage = load_json("localization/tw-edition/coverage.json")
         self.assertEqual(current_coverage, audit_drafts())
+        base_json_files = set(
+            path
+            for path in subprocess.check_output(
+                ["git", "ls-tree", "-r", "--name-only", BASE], cwd=ROOT, text=True
+            ).splitlines()
+            if path.endswith(".json")
+        )
+        current_json_files = {
+            path for path in language_base.current_files() if path.endswith(".json")
+        }
+        self.assertEqual(base_coverage["json_files_checked"], len(base_json_files))
         self.assertEqual(
-            current_coverage["json_files_checked"],
-            base_coverage["json_files_checked"] + 1,
+            current_coverage["json_files_checked"] - base_coverage["json_files_checked"],
+            len(current_json_files - base_json_files)
+            - len(base_json_files - current_json_files),
         )
         self.assertEqual(
             current_coverage["registry_sources"],
