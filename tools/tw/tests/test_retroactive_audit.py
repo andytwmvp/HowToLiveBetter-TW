@@ -520,7 +520,7 @@ class RetroactiveAuditTests(unittest.TestCase):
             r"改(?:為|成)臺灣|(?:加入|補入|新增)臺灣|改採院前症狀|此為公開臺灣.*編輯核對|"
             r"本篇不是.{0,35}(?:專業|正式認證|驗收)|本文不採用.{0,60}(?:比率|比例|風險)|"
             r"查閱日期：20\d{2}|實質再審（20\d{2}|資料查閱日期：|"
-            r"AI輔助(?:來源)?(?:核對|再審)|資料庫整編(?:截止|至)|"
+            r"AI(?:輔助)?(?:來源)?(?:核對|再審)|資料庫整編(?:截止|至)|"
             r"預定複查日|下次複查|非獨立(?:法律|醫療|專業)審閱"
         )
         for item in runtime["items"]:
@@ -546,6 +546,10 @@ class RetroactiveAuditTests(unittest.TestCase):
             for field in ("title", "body", "limits", "question"):
                 with self.subTest(item=item["id"], field=field):
                     self.assertFalse(workflow.search(cleaned.get(field, "")))
+
+        fall_item = next(item for item in runtime["items"] if item["id"] == "TW-01-013")
+        self.assertIn("未列該估計的原始事件人數", fall_item["limits"])
+        self.assertNotIn("AI來源核對", fall_item["limits"])
 
     def test_reader_runtime_uses_taiwan_terms_and_descriptive_cross_references(self):
         runtime = json.loads((audit.ROOT / "localization/tw-edition/runtime.json").read_text(encoding="utf-8"))
@@ -577,7 +581,14 @@ class RetroactiveAuditTests(unittest.TestCase):
         self.assertIn("這項研究不代表所有科目和課程", items["TW-23-017"]["body"])
         self.assertIn("臺灣考試或資訊科技職務", items["TW-23-019"]["body"])
         self.assertIn("全道路死亡數不能用來估算安全座椅的保護效果", items["TW-01-010"]["body"])
-        self.assertIn("分齡死亡率也不是個人年度跌倒機率", items["TW-01-013"]["body"])
+        self.assertIn(
+            "這是依死因分類的死亡統計，不是跌倒事件數或跌倒者的致死率，也不能解讀為個人每年跌倒的機率。",
+            items["TW-01-013"]["body"],
+        )
+        self.assertIn(
+            "不能與上方調查比例相除或合併，也不能將不同年齡層的粗死亡率直接取平均",
+            items["TW-01-013"]["body"],
+        )
         self.assertIn("不能視為臺灣目前盛行率", items["TW-01-029"]["body"])
         self.assertIn("2021年結果", items["TW-01-044"]["body"])
         self.assertNotIn("罰則依物品、來源地、行為及現行法令判斷，罰則", items["TW-21-013"]["body"])
