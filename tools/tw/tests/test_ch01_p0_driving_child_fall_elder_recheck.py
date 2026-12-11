@@ -101,7 +101,7 @@ class Chapter01DrivingChildFallRecheckTests(unittest.TestCase):
     def test_safety_actions_precede_statistics_and_removed_claims_stay_removed(self):
         items = {item["id"]: item["body"] for item in validate_runtime()["items"]}
         markers = {
-            "TW-01-009": "## 臺灣事件數與統計界線",
+            "TW-01-009": "## 臺灣交通統計及限制",
             "TW-01-010": "## 臺灣資料與法規範圍",
             "TW-01-011": "## 臺灣統計能說到哪裡",
             "TW-01-013": "## 臺灣頻率與統計口徑",
@@ -110,8 +110,12 @@ class Chapter01DrivingChildFallRecheckTests(unittest.TestCase):
             self.assertIn("119", items[key])
             self.assertLess(items[key].index("## 適用情境"), items[key].index(markers[key]))
         self.assertIn("沒有車流量、行駛里程或旅次暴露分母", items["TW-01-009"])
-        self.assertIn("約占整體事故五成", items["TW-01-009"])
-        self.assertIn("未提供可換算個人酒駕機率的道路暴露分母", items["TW-01-009"])
+        self.assertIn("分心與疲勞分別列出", items["TW-01-009"])
+        self.assertIn("不能換算個人機率", items["TW-01-009"])
+        self.assertNotIn("約占整體事故五成", items["TW-01-009"])
+        self.assertNotIn("14名死者", items["TW-01-009"])
+        self.assertIn("暴露分母", items["TW-01-009"])
+        self.assertIn("不能換算個人事故機率", items["TW-01-009"])
         self.assertIn("乘車旅次、正確使用情形與事故結果配對資料", items["TW-01-010"])
         self.assertNotIn("2,858", items["TW-01-010"])
         self.assertIn("不可把不同事故類型的死亡合計當成窗戶或陽台墜落發生率", items["TW-01-011"])
