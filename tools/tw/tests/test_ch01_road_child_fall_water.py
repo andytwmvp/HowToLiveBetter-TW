@@ -20,7 +20,7 @@ class Chapter01ChildSafetyTests(unittest.TestCase):
     self.assertEqual({x["url"] for x in rev["source_checks"]},{sources[x]["url"] for x in items[key]["source_ids"]})
  def test_frequency_denominator_and_local_safety(self):
   b={x["id"]:x["body"] for x in validate_runtime()["items"]}
-  self.assertIn("143人",b["TW-01-009"]);self.assertIn("14名死者",b["TW-01-009"]);self.assertIn("沒有車流量",b["TW-01-009"])
+  self.assertIn("143人",b["TW-01-009"]);self.assertIn("89人",b["TW-01-009"]);self.assertIn("25件、26人死亡",b["TW-01-009"]);self.assertIn("沒有車流量",b["TW-01-009"]);self.assertNotIn("14名死者",b["TW-01-009"])
   self.assertIn("後向",b["TW-01-010"]);self.assertIn("乘車旅次、正確使用情形與事故結果配對資料",b["TW-01-010"]);self.assertNotIn("2,858人",b["TW-01-010"])
   self.assertIn("沒有可核對的臺灣兒童窗戶或陽台墜落全國統計及居住暴露分母",b["TW-01-011"])
   self.assertIn("不可把不同事故類型的死亡合計當成窗戶或陽台墜落發生率",b["TW-01-011"])

@@ -75,33 +75,21 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
 
         for item_id in ITEM_IDS:
             with self.subTest(item_id=item_id):
-                item = self.items[item_id]
-                record = self.batch_items[item_id]
-                review = self.reviews[item_id]
-                body = (ROOT / item["target_path"]).read_text(encoding="utf-8")
-                body_sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
+                historical = self.batch_items[item_id]
                 history = [
                     row for row in self.register["substantive_rechecks"]
                     if row["id"] == item_id and row["reviewed_at"] == "2026-11-08"
                 ]
-
-                self.assertEqual(history, [record])
-                self.assertEqual(record["prior_revision"], BASE)
-                self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
-                reviewed_body_sha = review.get("source_reviewed_sha256", body_sha)
-                self.assertEqual(record["after_sha256"], reviewed_body_sha)
-                self.assertEqual(item["body"], body)
-                self.assertEqual(review["target_sha256"], body_sha)
-                self.assertEqual(review["source_reviewed_sha256"], reviewed_body_sha)
-                self.assertEqual(review["source_checks"], record["source_checks"])
-                self.assertEqual(item["reviewed_at"], "2026-11-08")
-                self.assertEqual(item["review_due_at"], "2027-02-08")
-                self.assertEqual(review["reviewed_at"], "2026-11-08")
-                self.assertEqual(review["review_due_at"], "2027-02-08")
-                self.assertEqual(record["previous_body"], self.base_item(item_id)["body"])
-                self.assertEqual(record["before_sha256"], hashlib.sha256(record["previous_body"].encode()).hexdigest())
+                self.assertEqual(history, [historical])
+                self.assertEqual(historical["prior_revision"], BASE)
+                self.assertEqual(historical["status"], "ai_source_rechecked_professional_pending")
+                self.assertEqual(historical["previous_body"], self.base_item(item_id)["body"])
                 self.assertEqual(
-                    record["prior_review_sha256"],
+                    historical["before_sha256"],
+                    hashlib.sha256(historical["previous_body"].encode()).hexdigest(),
+                )
+                self.assertEqual(
+                    historical["prior_review_sha256"],
                     hashlib.sha256(
                         subprocess.check_output(
                             ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"],
@@ -109,31 +97,84 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
                         )
                     ).hexdigest(),
                 )
+                self.assertEqual(
+                    {self.sources[source_id]["url"] for source_id in historical["source_ids"]},
+                    {check["url"] for check in historical["source_checks"]},
+                )
+                self.assertRegex(historical["after_sha256"], r"^[0-9a-f]{64}$")
+                self.assertTrue(historical["limits"])
+                self.assertTrue(historical["statistics_assessed"])
+                for statistic in historical["statistics_assessed"]:
+                    for field in (
+                        "period", "geographic_scope", "population", "numerator",
+                        "denominator", "event_definition", "data_type", "limitations",
+                    ):
+                        self.assertTrue(statistic[field], (item_id, statistic["topic"], field))
+
+                item = self.items[item_id]
+                review = self.reviews[item_id]
+                body = (ROOT / item["target_path"]).read_text(encoding="utf-8")
+                body_sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
+                if item_id == "TW-01-009":
+                    current_record = next(
+                        row for row in reversed(self.register["substantive_rechecks"])
+                        if row["id"] == item_id
+                    )
+                    base_body = subprocess.check_output(
+                        ["git", "show", f"{current_record['prior_revision']}:{item['target_path']}"],
+                        cwd=ROOT,
+                    )
+                    self.assertEqual(
+                        current_record["before_sha256"], hashlib.sha256(base_body).hexdigest()
+                    )
+                    self.assertEqual(
+                        current_record["prior_revision"],
+                        "1e5c80b1aafe69149b2c12332f8f53052e67590a",
+                    )
+                    bridge = [
+                        row for row in self.register["reader_copy_cleanups"]
+                        if row["id"] == item_id
+                        and row["before_sha256"] == historical["after_sha256"]
+                        and row["after_sha256"] == current_record["before_sha256"]
+                    ]
+                    self.assertEqual(len(bridge), 1)
+                    self.assertEqual(item["body"], body)
+                    self.assertEqual(review["target_sha256"], body_sha)
+                    self.assertEqual(review["source_reviewed_sha256"], body_sha)
+                    self.assertEqual(review["source_checks"], current_record["source_checks"])
+                    self.assertEqual(review["reviewed_at"], current_record["reviewed_at"])
+                    self.assertEqual(review["review_due_at"], current_record["review_due_at"])
+                    self.assertEqual(item["reviewed_at"], current_record["reviewed_at"])
+                    self.assertEqual(item["review_due_at"], current_record["review_due_at"])
+                    validate_recheck_history(ROOT, current_record, item)
+                else:
+                    self.assertEqual(historical["after_sha256"], body_sha)
+                    self.assertEqual(item["body"], body)
+                    self.assertEqual(review["target_sha256"], body_sha)
+                    self.assertEqual(review.get("source_reviewed_sha256", body_sha), body_sha)
+                    self.assertEqual(review["source_checks"], historical["source_checks"])
+                    self.assertEqual(item["reviewed_at"], "2026-11-08")
+                    self.assertEqual(item["review_due_at"], "2027-02-08")
+                    self.assertEqual(review["reviewed_at"], "2026-11-08")
+                    self.assertEqual(review["review_due_at"], "2027-02-08")
+                    validate_recheck_history(ROOT, historical, item)
 
                 body_urls = set(re.findall(r"\]\((https?://[^)]+)\)", body))
                 source_urls = {self.sources[source_id]["url"] for source_id in item["source_ids"]}
                 review_urls = {check["url"] for check in review["source_checks"]}
                 self.assertEqual(body_urls, source_urls)
                 self.assertEqual(review_urls, source_urls)
-                self.assertEqual(record["source_ids"], item["source_ids"])
+                if item_id != "TW-01-009":
+                    self.assertEqual(historical["source_ids"], item["source_ids"])
 
                 if not item_id.startswith("TW-NAV-"):
                     self.assertEqual(self.manifest[item_id]["sources"], item["source_ids"])
-                    self.assertEqual(self.manifest[item_id]["verified_at"], "2026-11-08")
+                    self.assertEqual(self.manifest[item_id]["verified_at"], item["reviewed_at"])
                     self.assertEqual(self.manifest[item_id]["status"], "verified")
                 self.assertNotRegex(
                     body,
                     r"(?:批次摘要|本次.{0,12}(?:AI|審查|再審|核對)|CI\s*(?:成功|通過)|PR\s*#\d+|非律師|非醫師)",
                 )
-                self.assertTrue(record["limits"])
-                self.assertTrue(record["statistics_assessed"])
-                for statistic in record["statistics_assessed"]:
-                    for field in (
-                        "period", "geographic_scope", "population", "numerator",
-                        "denominator", "event_definition", "data_type", "limitations",
-                    ):
-                        self.assertTrue(statistic[field], (item_id, statistic["topic"], field))
-                validate_recheck_history(ROOT, record, item)
 
     def base_item(self, item_id):
         return next(item for item in self.base_runtime["items"] if item["id"] == item_id)
@@ -161,12 +202,16 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
         self.assertIn("全年無休、24小時免費諮詢", mushroom)
         self.assertIn("頁面未說明是否免費", self.items["TW-01-005"]["limits"])
 
-        for phrase in ("2026年1至8月", "76人", "5,169人", "37,158件", "19,853件", "2026年8月17日"):
+        for phrase in ("2026年1至8月", "76人", "5,169人", "37,158件", "19,853件"):
             self.assertIn(phrase, driving)
+        for phrase in ("2026年1至9月", "89人", "2026年1至10月", "25件、26人死亡", "分心與疲勞分別列出"):
+            self.assertIn(phrase, driving)
+        self.assertNotIn("14名死者", driving)
+        self.assertNotIn("約占整體事故五成", driving)
         self.assertIn("第31-1條", driving)
         self.assertIn("2026年1月14日公布修正", driving)
         self.assertIn("自3月31日起施行", driving)
-        self.assertIn("多項自10月31日起施行", driving)
+        self.assertIn("截至2026年12月12日查閱", driving)
 
         self.assertIn("新北市動保處建議", guide)
         self.assertIn("3至5天份食物", guide)
