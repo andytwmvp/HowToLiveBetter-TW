@@ -246,7 +246,10 @@ class Chapter01FallFrequencyRecheckTests(unittest.TestCase):
         )
         appended = self.runtime["sources"][len(previous_sources):]
         expected_order = [row[0] for row in self.bundle["sources"]]
-        self.assertEqual([source["id"] for source in appended], expected_order)
+        appended_ids = [source["id"] for source in appended]
+        # Later reviews may append sources after this batch. Keep this historical
+        # contract focused on the sources introduced by this batch.
+        self.assertEqual(appended_ids[:len(expected_order)], expected_order)
         self.assertEqual(set(expected_order), NEW_SOURCE_IDS)
 
 
