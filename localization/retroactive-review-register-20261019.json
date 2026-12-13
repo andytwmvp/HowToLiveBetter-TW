@@ -64866,6 +64866,234 @@
       "source_bundle_path": "localization/tw-edition/sources/ch01-youth-mental-health-support-20261213.json",
       "source_bundle_sha256": "53e93cdc9b848aee0eb4c6bd7328ed811d6785c680fedc0f677183a4628fb8f3",
       "professional_review_status": "pending"
+    },
+    {
+      "id": "TW-24-013",
+      "before_sha256": "f6b098d091f30363dbf9c52ed1500f9a99c1001195097e53e2cf01eb3104d6ce",
+      "after_sha256": "bc5d5911f41ec21477753f39c08ffce24c2fd4bdf3cdf6ea956feda6cd7fc857",
+      "prior_revision": "a4ed6eeb19cf6579367f8ad76b989898e1501974",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e89647df7f227dd9b1555a8aed29509b6b628829e997e7f967fbeb345bb1afa2",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "9ed37d672ef7d7dc41767b03e961e6bde8de92dbc86c5811e9574a61b57bf342",
+      "reviewed_at": "2026-12-14",
+      "review_due_at": "2027-03-14",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "臺灣民眾常在醫院、診所及社區健保特約藥局間接續領取處方藥；領不到時，實際可用的方式取決於處方效期、院所是否能開立院外處方、特約藥局藥品品項與現貨，以及藥師和原處方醫師的判斷。中國原作的「雙通道」指定藥店及報銷流程不是臺灣制度，本篇改以臺灣健保處方、特約藥局合約及現行藥事規範說明相同的用藥接續需求。",
+      "frequency_assessment": "截至2026-12-14未找到以全體處方病人為分母、採一致缺藥事件定義的可比較全國資料，不能推估個人發生機率。單一藥局無現貨、單一廠牌供應不足、中央短缺通報及病人無法取得任何可用治療須分開看；是否緊急取決於藥品、病況、剩餘用量與下一次給藥時間，不能由頻率資料代替個別醫療評估。",
+      "changes": "將條目收斂為臺灣處方藥暫時領不到時的接續流程，將嚴重藥物過敏交由既有TW-13-015專篇處理；移除中國「雙通道」制度暗示及過時的2026-08-23供應快照；新增健保處方效期、院所限制轉出、特約藥局宜轉介、藥師法與合規廠牌替代條件，釐清合規同成分替代和任意換藥的差異；補上全國缺藥頻率資料不足及即時庫存限制。 並在正文揭露法規資料庫整編截止日2026-12-04，保留未能確認其後法規變動的限制。 自我檢視題目亦同步更新，避免保留原先混合過敏與缺藥的舊題目。",
+      "source_ids": [
+        "tw24_mohw_medicine_supply_hub_20261214",
+        "tw24_nhi_medical_rules_20261214",
+        "tw24_nhi_pharmacy_contract_20261214",
+        "tw24_pharmacists_act_20261214",
+        "tw24_pharmacists_act_history_20261214",
+        "tw02_nfa_emergency_119"
+      ],
+      "previous_source_ids": [
+        "follow_nhi_rules",
+        "ch13_ana_hch",
+        "tw24_tfda_supply_20260823"
+      ],
+      "new_source_ids": [
+        "tw24_mohw_medicine_supply_hub_20261214",
+        "tw24_nhi_medical_rules_20261214",
+        "tw24_nhi_pharmacy_contract_20261214",
+        "tw24_pharmacists_act_20261214",
+        "tw24_pharmacists_act_history_20261214"
+      ],
+      "source_records_reused": [
+        "tw02_nfa_emergency_119"
+      ],
+      "retired_sources": [
+        {
+          "id": "follow_nhi_rules",
+          "reason": "舊來源摘要不足以支持本次新增的處方效期、院所限制轉介與特約藥局流程；改以本次逐條核對的現行法規及合約來源取代。",
+          "replacement_ids": [
+            "tw24_nhi_medical_rules_20261214",
+            "tw24_nhi_pharmacy_contract_20261214",
+            "tw24_pharmacists_act_20261214"
+          ],
+          "prior_source_sha256": "5dbbce45bad12f4a19f21e092ec303b2720a6eb2f81364db0240cc594c4757d1"
+        },
+        {
+          "id": "ch13_ana_hch",
+          "reason": "嚴重全身過敏是獨立急救主題，改由既有TW-13-015專篇承接；本篇不再引用該過敏主張。",
+          "replacement_ids": [],
+          "prior_source_sha256": "5b5955bec640371b127036260d943732c1449289966605244cad97b65f415a33",
+          "disposition": "claim_removed_from_scope"
+        },
+        {
+          "id": "tw24_tfda_supply_20260823",
+          "reason": "2026-08-23三項藥品公告是已過時的特定日期快照，不能代表目前供應或病人風險；改用衛福部現行供應資訊入口並提醒直接向調劑單位確認。",
+          "replacement_ids": [
+            "tw24_mohw_medicine_supply_hub_20261214"
+          ],
+          "prior_source_sha256": "82bf6e3c64d156286614bb01d9908b2b8b090420dde081be86e30bdb3a6c60c2"
+        }
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.mohw.gov.tw/medicine",
+          "claim": "衛生福利部藥品供應通報處理中心提供通往食藥署西藥供應資訊平台的入口，可查供應狀態和替代品等資訊；平台不是每家藥局即時庫存。",
+          "supporting_passage": "編者核對摘要，非逐字：中心頁列出西藥醫療器材供應資訊平台，可查短缺線上通報、產品供應狀態、替代品及專案進口或製造資訊；頁面未提供逐家藥局即時庫存或處方病人分母。",
+          "accessed_at": "2026-12-14",
+          "retrieval_method": "直接讀取衛生福利部藥品供應通報處理中心頁及其平台說明連結，未把中心入口解讀成個別院所庫存。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060009",
+          "claim": "第6條的院所能力限制轉介、第23條一般處方期限和慢箋期限、第26條同成分廠牌替代條件，以及第28條生效規定。",
+          "supporting_passage": "編者核對摘要，非逐字：現行第6條列人員、設施、設備或專長能力限制；第23條列其他門診處方及藥品處方箋三日、慢箋末次調劑用藥末日，期限末日逢例假日順延；第26條列未註不可替代、同成分同劑型同含量、同價或較低價及告知條件。第28條及沿革確認2018-04-27發布及第23條2018-06-01施行；2024-06-20修正第22、28條且第22條2024-08-01施行。法規資料庫頁尾標示資料整編截止2026-12-04。",
+          "accessed_at": "2026-12-14",
+          "retrieval_method": "直接讀取全國法規資料庫現行合併條文第6、23、26、28條、法規沿革及資料庫更新截止資訊；逐條核對公告與施行日期。資料庫整編截止為2026-12-04，因此未將其後可能公布的法規變動視為已確認。"
+        },
+        {
+          "url": "https://www.nhi.gov.tw/ch/dl-99946-3fb39bcfc8c544108beb710f0f16ccc4-1.pdf",
+          "claim": "特約藥局因藥品品項限制而無法完整調劑時，應告知保險對象並宜轉介至適當特約藥局。",
+          "supporting_passage": "編者核對摘要，非逐字：合約第3條原文規定因限於藥品品項而無法完整調劑時，應即告知保險對象並宜轉介至適當之特約藥局；保留「宜」的規範強度。",
+          "accessed_at": "2026-12-14",
+          "retrieval_method": "直接讀取健保署提供的特約藥局合約PDF第3條，核對條文適用對象及「應告知、宜轉介」用語。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030066",
+          "claim": "藥品未備或缺乏時，藥師應通知原處方醫師請其更換，不得任意省略或代以他藥；法律第43條載有一般施行日規則。",
+          "supporting_passage": "編者核對摘要，非逐字：現行藥師法第17條明文要求藥品未備或缺乏時通知原處方醫師請其更換，不得任意省略或代以他藥；第43條規定本法公布日施行，但第19條另有例外。",
+          "accessed_at": "2026-12-14",
+          "retrieval_method": "直接讀取全國法規資料庫現行《藥師法》第17、43條；以第17條作調劑責任依據，未將其擴張成禁止第26條明定的合規廠牌替代。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0030066",
+          "claim": "《藥師法》第17條現行文字的沿革及其後續修正情形。",
+          "supporting_passage": "編者核對摘要，非逐字：沿革列出1979-03-26全文修正公布；後續修正年份和條次未包含第17條。沿革資料不單獨證明個案調劑合法與否。",
+          "accessed_at": "2026-12-14",
+          "retrieval_method": "直接讀取全國法規資料庫《藥師法》沿革，將條文沿革與現行第17、43條分開核對。"
+        },
+        {
+          "url": "https://www.nfa.gov.tw/cht/index.php?code=list&ids=66",
+          "claim": "危及生命的急症應以119緊急求援；本篇正文只引用119的急救用途。",
+          "supporting_passage": "編者核對摘要，非逐字：消防署說明119為24小時緊急報案專線；112可於手機收訊不佳且有其他業者訊號時語音轉接，本文僅以119作為一般緊急救護入口。",
+          "accessed_at": "2026-12-14",
+          "retrieval_method": "直接讀取內政部消防署119、112專線說明，確認119的緊急報案用途及服務時段。"
+        }
+      ],
+      "prior_source_checks": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0060009",
+          "claim": "現行第26條規定未註明不可替代時，由藥師（藥劑生）以同成分、同劑型、同含量且價格相同或較低的其他廠牌藥品替代並告知；慢箋總量與分次調劑是不同規定。",
+          "supporting_passage": "編者摘要，非逐字：同成分劑型含量替代須未註不可替代、同價或較低價、藥師調劑及告知；慢箋劑量與個別例外，2024第22條08-01施行。",
+          "accessed_at": "2026-11-07",
+          "retrieval_method": "直接讀取全國法規資料庫《全民健康保險醫療辦法》第22、26及28條：2024-06-20修正發布的第22條自2024-08-01施行，第26條規範藥師替代條件。"
+        },
+        {
+          "url": "https://www.hch.gov.tw/?aid=503&iid=490&page_name=detail&pid=0",
+          "claim": "新竹臺大分院2026年兒科案例提醒全身紅疹合併臉、嘴唇或眼皮腫脹可能快速惡化，需及時接受醫療評估。",
+          "supporting_passage": "編者摘要，非逐字：2026年5月兒急案例說明全身紅疹合併臉或眼皮腫脹可能迅速惡化，應及時醫療評估。",
+          "accessed_at": "2026-11-07",
+          "retrieval_method": "原官方頁面直接開啟受限；僅核對官方搜尋索引回傳的2026-05-11文章標題與警訊段落，未宣稱讀到完整頁面。"
+        },
+        {
+          "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t634627",
+          "claim": "食藥署2026-08-23公告當時三項注射藥供應不穩，採公開徵求方式協助供應，且要求審查後核准並持續安全監視。",
+          "supporting_passage": "編者摘要，非逐字：食藥署2026-08-23公告當時因供應不穩及臨床必要性，公開徵求Ifosfamide、Melphalan及Desferrioxamine三項注射藥；是公告快照，不是病人數、缺貨率或目前各院所庫存。",
+          "accessed_at": "2026-11-07",
+          "retrieval_method": "直接讀取食藥署2026-08-23官方新聞稿，核對三項藥品及公開徵求背景；這是當日公告快照，不代表目前院所庫存或病人缺藥率。"
+        }
+      ],
+      "legal_temporal_checks": [
+        {
+          "law": "全民健康保險醫療辦法",
+          "articles": [
+            "第6條",
+            "第26條"
+          ],
+          "published_at": "2018-04-27全文修正發布；現行合併法規另於2024-06-20修正第22、28條",
+          "effective_at": "第6、26條依2018-04-27沿革所載，除另列延後施行條文外自發布日施行；2024年修正第22條自2024-08-01施行，與本文第26條條件不同",
+          "source_database_cutoff": "2026-12-04",
+          "source_id": "tw24_nhi_medical_rules_20261214",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "law": "全民健康保險醫療辦法",
+          "articles": [
+            "第23條"
+          ],
+          "published_at": "2018-04-27修正發布",
+          "effective_at": "2018-06-01施行；條文規定其他門診處方及藥品處方箋三日期限、慢性病連續處方箋期限另計且末日遇例假日順延",
+          "source_database_cutoff": "2026-12-04",
+          "source_id": "tw24_nhi_medical_rules_20261214",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "law": "藥師法",
+          "articles": [
+            "第17條",
+            "第43條"
+          ],
+          "published_at": "第17條現行文字可追溯至1979-03-26全文修正公布；後續修正清單未列第17條",
+          "effective_at": "現行第43條規定本法自公布日施行，第19條另有延後施行規定；本次未發現第17條後續修正",
+          "source_database_cutoff": "2026-12-04",
+          "source_id": "tw24_pharmacists_act_history_20261214",
+          "checked_at": "2026-12-14"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "臺灣處方病人無法按處方取得藥品的全國頻率",
+          "value": "資料不足；未找到可估算個人機率的全國同口徑資料",
+          "unit": "未估算發生率或個人機率",
+          "period": "截至2026-12-14查核",
+          "geographic_scope": "臺灣全國；供應平台為行政供應資訊，並非逐院所即時庫存",
+          "population": "持有不同藥品處方並於醫療院所或特約藥局調劑的民眾",
+          "numerator": "未提供涵蓋各藥品、各調劑單位且依一致定義統計的未領得處方患者數",
+          "denominator": "未提供相對應處方病人數、處方總量或用藥人時",
+          "event_definition": "藥局當下無現貨、單一廠牌供應不足、主管機關短缺通報、未能完整調劑及病人無法取得任何可用治療為不同事件，不可合併推算",
+          "data_type": "官方供應資訊入口與法規查核；沒有病人層級分子或分母，未作機率估算",
+          "source_id": "tw24_mohw_medicine_supply_hub_20261214",
+          "accessed_at": "2026-12-14",
+          "limitations": "平台提供供應狀態和替代資訊，不代表逐間藥局即時庫存；資料不支持全國缺藥率或個人風險估計。"
+        }
+      ],
+      "limits": [
+        "目前未取得全國一致事件定義及處方病人分母的資料，無法估算個人遇到缺藥的機率；藥局現貨、廠牌短缺、主管機關通報和病人無法取得治療不是同一事件。",
+        "供應資訊平台不是每家醫院或藥局的即時庫存；實際可領藥方式、處方效期與能否替代，須由調劑藥局和原處方團隊依藥品及病況確認。",
+        "本次為AI輔助來源核對，尚未取得醫師、藥師或醫療法規專業人員的獨立審閱。",
+        "全國法規資料庫資料整編至2026-12-04；2026-12-05至12-14的修法資訊尚未由該資料庫確認，使用前請另查主管機關公告。"
+      ],
+      "unresolved_questions": [
+        "尚未取得藥師或臨床藥事人員對不同處方與調劑情境的獨立專業審閱。",
+        "尚未取得醫療法規專業人員對健保醫療辦法第6、23、26條與藥師法第17條交互適用的獨立審閱。",
+        "各院所、藥局實際庫存會隨時間變動，無法由中央供應平台確認個別處方當下是否可領。",
+        "全國法規資料庫資料整編截止2026-12-04；尚未獨立確認2026-12-05至12-14期間是否另有尚未整編且影響本文的相關修法，需於下次複查前核對主管機關公告。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "reason": "本輪為AI輔助來源逐主張核對，未取得具名且具資格的獨立專業審閱。",
+        "status": "pending",
+        "requested_domains": [
+          "藥事專業或臨床藥學",
+          "健保處方與社區藥局調劑實務",
+          "醫療法規"
+        ],
+        "scope": [
+          "健保醫療辦法第6、23、26條與藥師法第17條的適用界線",
+          "處方效期與藥局缺貨時的實際調劑流程",
+          "藥品替代及緊急用藥銜接安全性"
+        ]
+      },
+      "source_reviewed_sha256": "bc5d5911f41ec21477753f39c08ffce24c2fd4bdf3cdf6ea956feda6cd7fc857",
+      "review_path": "localization/reviews/TW-24-013.json",
+      "review_sha256": "853dd4164232f39d09de8a967330cbc7c3ab5d7dd1a255ed0a11f802bff65c74",
+      "source_bundle_path": "localization/tw-edition/sources/medication-access-recheck-20261214.json",
+      "source_bundle_sha256": "2cbc54fa8c02022a1c61d1099438c7da0b3da43cd593e789df0ea81bdf4cead0",
+      "review_method": "逐項重讀固定ID原作主題、2026-11-07審閱及正文歷史、現行臺灣正文與來源；直接讀取衛福部供應中心、現行健保醫療辦法與沿革、健保署特約藥局合約PDF、藥師法與沿革、消防署緊急專線說明。逐條對應來源可支持的法律主張，分開記錄行政供應資訊與病人發生率，不將AI來源核對稱為專業審閱。 法規資料庫頁尾資料截止為2026-12-04，故將12-05至12-14尚未整編期間列為明確限制，不推定沒有後續公告。",
+      "question_change": {
+        "decision": "align_question_with_current_article_scope",
+        "previous_question": "我已理解「遇到缺藥或藥效疑慮，先找醫師、藥師評估替代方案」的臺灣適用條件、費用、來源與例外嗎？",
+        "current_question": "我已理解「處方藥暫時領不到時，先聯絡藥局和原處方院所」的臺灣適用條件、費用、來源與例外嗎？",
+        "reason": "原自查題把藥物過敏與缺藥混在一起，且沒有對應前一版標題；本次正文已將嚴重過敏連回TW-13-015，因此將題目聚焦在處方藥暫時領不到時的臺灣接續流程。"
+      }
     }
   ],
   "reader_copy_cleanups": [

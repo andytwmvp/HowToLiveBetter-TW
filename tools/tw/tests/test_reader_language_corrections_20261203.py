@@ -220,7 +220,7 @@ README_EXPECTATIONS = {
     ),
     "locales/zh-TW/book/ch13/README.md": "大量出血先打119並持續加壓；四肢危及生命且加壓無效時，評估使用止血帶",
     "locales/zh-TW/book/ch16/README.md": "腎結石患者若發燒、尿不出來或持續嘔吐，應立即到急診；預防復發飲水量依心腎狀況調整",
-    "locales/zh-TW/book/ch24/README.md": "嚴重藥物過敏打119或到急診；缺藥先聯絡原院所和藥局，不自行換藥",
+    "locales/zh-TW/book/ch24/README.md": "處方藥暫時領不到時，先聯絡藥局和原處方院所",
     "locales/zh-TW/book/ch19/README.md": "預告期間不足時，按不足日數計給預告工資",
     "locales/zh-TW/book/ch25/README.md": "遇到不明加價，先核對契約並保留證據；申訴處理期限不等於退款保證",
     "locales/zh-TW/book/ch26/README.md": "網站收費前，確認公司或商業登記、稅籍及特定業務規範",
@@ -405,6 +405,24 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
             values = (expected,) if isinstance(expected, str) else expected
             for value in values:
                 self.assertIn(value, content, f"{relative}: {value}")
+
+    def test_december_2026_ch24_title_remains_in_its_historical_snapshot(self):
+        historical_readme = subprocess.check_output(
+            ["git", "show", f"{FOLLOWUP_REVISION}:locales/zh-TW/book/ch24/README.md"],
+            cwd=ROOT, text=True,
+        )
+        historical_runtime = json.loads(subprocess.check_output(
+            ["git", "show", f"{FOLLOWUP_REVISION}:localization/tw-edition/runtime.json"],
+            cwd=ROOT, text=True,
+        ))
+        historical_item = next(
+            item for item in historical_runtime["items"] if item["id"] == "TW-24-013"
+        )
+        self.assertIn("嚴重藥物過敏打119或到急診；缺藥先聯絡原院所和藥局，不自行換藥", historical_readme)
+        self.assertEqual(
+            historical_item["title"],
+            "嚴重藥物過敏打119或到急診；缺藥先聯絡原院所和藥局，不自行換藥",
+        )
 
     def test_reader_surface_corrections_are_exact_and_versioned(self):
         evidence = load_json("localization/reader-surface-language-corrections-20261203.json")
