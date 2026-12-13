@@ -26,7 +26,9 @@ NEW_SOURCE_IDS = {
     "aid_firefighter_injury_report_111",
     "aid_civil_law_150_recheck_20261106",
 }
-MERGED_REVISION = "6a7c41f2759184485601c3af9bf14c2e8f218efc"
+# Use the commit that actually landed on main; the original branch merge commit
+# is not reachable from main and is not guaranteed to exist in CI checkouts.
+MERGED_REVISION = "f888451b95165a4bd6369b020eaa35ac531e3bc7"
 
 
 def read_json(path):
