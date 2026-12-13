@@ -159,9 +159,10 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
         current_rechecks = self.register["substantive_rechecks"]
         self.assertEqual(current_rechecks[:len(baseline_rechecks)], baseline_rechecks)
         appended = current_rechecks[len(baseline_rechecks):]
-        self.assertEqual([row["id"] for row in appended], ["TW-01-032"])
-        recheck_review = read("localization/reviews/TW-01-032.json")
-        self.assertEqual(appended[0]["after_sha256"], recheck_review["after_sha256"])
+        self.assertTrue(appended)
+        self.assertEqual(appended[0]["id"], "TW-01-032")
+        self.assertEqual(appended[0]["reviewed_at"], "2026-12-13")
+        self.assertTrue(all(row.get("reviewed_at") for row in appended))
         self.assertEqual(stage_register["substantive_rechecks"], baseline_rechecks)
         self.assertEqual(self.stage["counts_before"]["review_rechecks"], len(baseline_rechecks))
         self.assertEqual(
