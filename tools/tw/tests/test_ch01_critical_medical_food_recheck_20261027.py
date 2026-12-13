@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 from content_validation import load_json
 from ci_language_policy import audit_drafts
+from recheck_history_assertions import assert_historical_recheck_record
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
@@ -90,30 +91,88 @@ class Ch01CriticalMedicalFoodRecheckTests(unittest.TestCase):
                 review_path = f'localization/reviews/{item_id}.json'
                 review_raw = (ROOT / review_path).read_bytes()
                 review = json.loads(review_raw)
-                record = self.records[item_id]
+                matching_records = [
+                    row for row in self.register['substantive_rechecks']
+                    if row.get('id') == item_id
+                    and row.get('before_sha256') == item['before_sha256']
+                    and row.get('after_sha256') == item['after_sha256']
+                ]
+                self.assertEqual(len(matching_records), 1, item_id)
+                record = matching_records[0]
                 manifest_entry = self.manifest[item_id]
 
                 assert_body_version_matches_review_or_cleanup(self, item_id, item['after_sha256'], body_hash)
-                self.assertEqual(body_hash, review['target_sha256'])
                 self.assertEqual(markdown, runtime_item['body'])
-                self.assertEqual(item['source_ids'], runtime_item['source_ids'])
-                self.assertEqual(item['source_ids'], manifest_entry['sources'])
-                self.assertEqual(self.evidence['reviewed_at'], manifest_entry['verified_at'])
-                self.assertEqual(review['reviewed_at'], self.evidence['reviewed_at'])
-                self.assertEqual(review['review_due_at'], record['review_due_at'])
+                runtime_source_urls = [
+                    self.sources[source_id]['url']
+                    for source_id in runtime_item['source_ids']
+                ]
+                self.assertIn(
+                    manifest_entry['sources'],
+                    [runtime_item['source_ids'], runtime_source_urls],
+                )
+                if 'source_ids' in review:
+                    self.assertEqual(review['source_ids'], runtime_item['source_ids'])
+                self.assertEqual(review['target_sha256'], body_hash)
+                self.assertEqual(review['reviewed_at'], runtime_item['reviewed_at'])
+                self.assertEqual(review['review_due_at'], runtime_item['review_due_at'])
                 self.assertEqual(record['prior_revision'], BASE)
                 self.assertEqual(record['before_sha256'], item['before_sha256'])
                 self.assertEqual(record['after_sha256'], item['after_sha256'])
                 self.assertEqual(record['source_ids'], item['source_ids'])
-                self.assertEqual(record['source_checks'], review['source_checks'])
-                self.assertEqual(record['limits'], review['limits'])
-                assert_reader_limits_match_review_or_cleanup(self, runtime_item["id"], review['limits'][0])
+                self.assertEqual(record['source_checks'], item['source_checks'])
+                self.assertEqual(
+                    {self.sources[source_id]['url'] for source_id in record['source_ids']},
+                    {check['url'] for check in record['source_checks']},
+                )
+                historical_before, historical_reviewed = assert_historical_recheck_record(
+                    self, item_id, record
+                )
+                self.assertEqual(
+                    hashlib.sha256(historical_before['body'].encode('utf-8')).hexdigest(),
+                    record['before_sha256'],
+                )
+                self.assertEqual(
+                    hashlib.sha256(historical_reviewed['body'].encode('utf-8')).hexdigest(),
+                    record['after_sha256'],
+                )
+                current_source_review_sha = review.get(
+                    'source_reviewed_sha256', review['target_sha256']
+                )
+                current_records = [
+                    row for row in self.register['substantive_rechecks']
+                    if row.get('id') == item_id
+                    and row.get('after_sha256') == current_source_review_sha
+                ]
+                if len(current_records) == 1:
+                    validate_recheck_history(ROOT, current_records[0], runtime_item)
+                elif body_hash == record['after_sha256']:
+                    self.assertEqual(self.evidence['reviewed_at'], review['reviewed_at'])
+                    self.assertEqual(record['source_checks'], review['source_checks'])
+                    self.assertEqual(record['limits'], review['limits'])
+                    assert_reader_limits_match_review_or_cleanup(
+                        self, runtime_item["id"], review['limits'][0]
+                    )
+                else:
+                    cleanup = review.get('reader_copy_cleanup', {})
+                    self.assertEqual(cleanup.get('after_sha256'), body_hash)
+                    cleanup_records = [
+                        row for row in self.register['reader_copy_cleanups']
+                        if row.get('id') == item_id
+                        and row.get('after_sha256') == body_hash
+                        and row.get('transform') == cleanup.get('transform')
+                        and row.get('before_sha256') == cleanup.get('before_sha256')
+                    ]
+                    self.assertEqual(len(cleanup_records), 1, item_id)
+                    self.assertEqual(
+                        review.get('source_reviewed_sha256'),
+                        cleanup.get('before_sha256'),
+                    )
+                    assert_reader_limits_match_review_or_cleanup(
+                        self, runtime_item["id"], review['limits'][0]
+                    )
                 self.assertEqual(record['status'], 'ai_source_rechecked_professional_pending')
                 self.assertEqual(record['review_path'], review_path)
-                self.assertEqual(
-                    {self.sources[source_id]['url'] for source_id in item['source_ids']},
-                    {check['url'] for check in review['source_checks']},
-                )
 
                 prior_body = subprocess.check_output(
                     ['git', 'show', item['prior_body_git_ref']], cwd=ROOT
@@ -123,7 +182,6 @@ class Ch01CriticalMedicalFoodRecheckTests(unittest.TestCase):
                 )
                 self.assertEqual(hashlib.sha256(prior_body).hexdigest(), item['before_sha256'])
                 self.assertEqual(hashlib.sha256(prior_review).hexdigest(), item['prior_review_sha256'])
-                validate_recheck_history(ROOT, record, runtime_item)
 
     def test_sources_are_additive_and_retired_objects_are_preserved(self):
         previous_runtime = old('localization/tw-edition/runtime.json')

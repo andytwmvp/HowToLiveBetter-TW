@@ -244,8 +244,34 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                         historical_before, historical_after, record
                     )
                 )
-                self.assertEqual(before["source_ids"], current["source_ids"])
-                self.assertEqual(entries[item_id], base_entries[item_id])
+                self.assertEqual(historical_after["source_ids"], before["source_ids"])
+                head = subprocess.check_output(
+                    ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True
+                ).strip()
+                revision_index = audit._history_register_revision_index(ROOT, head)
+                cleanup_revision = revision_index.get(
+                    audit._register_record_signature("reader_copy_cleanups", record)
+                )
+                self.assertIsNotNone(cleanup_revision, item_id)
+                cleanup_manifest = json.loads(
+                    git_bytes(cleanup_revision, "localization/manifest.json")
+                )
+                cleanup_entries = {
+                    entry["id"]: entry for entry in cleanup_manifest["entries"]
+                }
+                self.assertEqual(cleanup_entries[item_id], base_entries[item_id])
+                # Later substantive reviews may add sources and update the
+                # current manifest. Preserve the cleanup snapshot separately,
+                # while still requiring today's runtime and manifest to agree.
+                current_source_urls = [
+                    next(source["url"] for source in self.runtime["sources"]
+                         if source["id"] == source_id)
+                    for source_id in current["source_ids"]
+                ]
+                self.assertIn(
+                    entries[item_id]["sources"],
+                    [current["source_ids"], current_source_urls],
+                )
                 self.assertEqual(
                     (ROOT / current["target_path"]).read_text(encoding="utf-8"),
                     current["body"],
