@@ -50,13 +50,33 @@ def assert_body_version_matches_review_or_cleanup(
     substantive_sha256: str,
     observed_sha256: str,
 ) -> None:
-    """Check the current body against the substantive review or its exact copy-edit edge."""
+    """Check current text against a reviewed version and its recorded history chain."""
     items, _cleanups = _current_reader_state()
     item = items[item_id]
     actual_sha256 = hashlib.sha256(item["body"].encode("utf-8")).hexdigest()
     testcase.assertEqual(actual_sha256, observed_sha256, f"{item_id} runtime body hash")
     if actual_sha256 == substantive_sha256:
         return
+    register = load_json(ROOT / "localization/retroactive-review-register-20261019.json")
+    has_substantive_record = any(
+        record.get("id") == item_id and record.get("after_sha256") == substantive_sha256
+        for record in register.get("substantive_rechecks", [])
+    )
+    if has_substantive_record:
+        reviewed = [
+            new for _old, new, record in audit._historical_recheck_edges(ROOT, item_id)
+            if record.get("after_sha256") == substantive_sha256
+        ]
+        if len(reviewed) != 1:
+            raise AssertionError(f"{item_id} 的歷史實質審閱版本不唯一")
+        # A later substantive re-review may follow one or more copy-only edits.
+        # Validate the full registered history graph instead of requiring today's
+        # body to remain at the older review's exact SHA.
+        audit.assert_preserved_or_rechecked(testcase, reviewed[0], item)
+        return
+
+    # First publications can have no substantive-recheck row. Their reader-copy
+    # cleanup history still has to lead back to the exact reviewed body.
     current_reader_sha256 = audit._reader_fields_sha256(item)
     rows = [
         row for row in _current_reader_state()[1]
@@ -66,15 +86,16 @@ def assert_body_version_matches_review_or_cleanup(
     ]
     if len(rows) != 1:
         raise AssertionError(f"{item_id} 的讀者正文整理版本不唯一")
-    reviewed = audit._pre_cleanup_reviewed_item(
+    reviewed_item = audit._pre_cleanup_reviewed_item(
         ROOT, item, rows[0], target_sha256=substantive_sha256
     )
-    prior_sha256 = hashlib.sha256(reviewed["body"].encode("utf-8")).hexdigest()
+    prior_sha256 = hashlib.sha256(reviewed_item["body"].encode("utf-8")).hexdigest()
     testcase.assertEqual(
         prior_sha256,
         substantive_sha256,
         f"{item_id} copy cleanup chain must reach the substantively reviewed body",
     )
+    audit.assert_preserved_or_rechecked(testcase, reviewed_item, item)
 
 
 def assert_reader_limits_match_review_or_cleanup(testcase, item_id: str, reviewed_limit: str) -> None:

@@ -96,6 +96,17 @@ def git_bytes(revision, path):
     return result.stdout if result.returncode == 0 else None
 
 
+def git_added_revision(path):
+    revisions = subprocess.check_output(
+        ["git", "log", "--reverse", "--format=%H", "--diff-filter=A", "--", path],
+        cwd=ROOT,
+        text=True,
+    ).splitlines()
+    if len(revisions) != 1:
+        raise AssertionError(f"{path} 的首次加入版本應唯一，實際為 {len(revisions)} 筆")
+    return revisions[0]
+
+
 def digest(raw):
     return hashlib.sha256(raw).hexdigest()
 
@@ -114,11 +125,13 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
         cls.coverage = read("localization/tw-edition/coverage.json")
         cls.register = read(REGISTER)
 
-    def test_fixed_ids_are_first_publications_and_history_is_unchanged(self):
+    def test_fixed_ids_remain_first_publications_and_recheck_history_is_append_only(self):
         baseline_manifest = {row["id"]: row for row in git_json(BASE, "localization/manifest.json")["entries"]}
         baseline_runtime = git_json(BASE, "localization/tw-edition/runtime.json")
         baseline_runtime_ids = [row["id"] for row in baseline_runtime["items"]]
         baseline_register = git_json(BASE, REGISTER)
+        stage_revision = git_added_revision(STAGE)
+        stage_register = git_json(stage_revision, REGISTER)
         current_ids = [row["id"] for row in self.runtime["items"]]
         self.assertEqual(current_ids[:-len(ARTICLES)], baseline_runtime_ids)
         self.assertEqual(current_ids[-len(ARTICLES):], list(ARTICLES))
@@ -143,9 +156,18 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
                 self.assertIsNone(git_bytes(BASE, f"localization/reviews/{key}.json"))
         self.assertEqual(self.register["unpublished_core_inventory"], baseline_register["unpublished_core_inventory"])
         baseline_rechecks = baseline_register["substantive_rechecks"]
-        self.assertEqual(self.register["substantive_rechecks"], baseline_rechecks)
+        current_rechecks = self.register["substantive_rechecks"]
+        self.assertEqual(current_rechecks[:len(baseline_rechecks)], baseline_rechecks)
+        appended = current_rechecks[len(baseline_rechecks):]
+        self.assertEqual([row["id"] for row in appended], ["TW-01-032"])
+        recheck_review = read("localization/reviews/TW-01-032.json")
+        self.assertEqual(appended[0]["after_sha256"], recheck_review["after_sha256"])
+        self.assertEqual(stage_register["substantive_rechecks"], baseline_rechecks)
         self.assertEqual(self.stage["counts_before"]["review_rechecks"], len(baseline_rechecks))
-        self.assertEqual(self.stage["counts_after"]["review_rechecks"], len(baseline_rechecks))
+        self.assertEqual(
+            self.stage["counts_after"]["review_rechecks"],
+            len(stage_register["substantive_rechecks"]),
+        )
 
     def test_body_runtime_review_bundle_and_hashes_are_bound(self):
         chapter = (ROOT / "locales/zh-TW/book/ch34/README.md").read_text(encoding="utf-8")
@@ -259,6 +281,8 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
         self.assertFalse(self.coverage["publication_ready"])
         self.assertEqual(self.coverage["publication_completed_entries"], publication_report()["publication_completed_entries"])
         before, after = self.stage["counts_before"], self.stage["counts_after"]
+        stage_revision = git_added_revision(STAGE)
+        stage_coverage = git_json(stage_revision, "localization/tw-edition/coverage.json")
         self.assertEqual(after["manifest_entries"], before["manifest_entries"])
         self.assertEqual(after["verified_core_entries"], before["verified_core_entries"] + 4)
         self.assertEqual(after["runtime_items"], before["runtime_items"] + 4)
@@ -266,8 +290,8 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
         self.assertEqual(after["source_registry"], before["source_registry"] + len(NEW_SOURCE_IDS))
         self.assertEqual(after["coverage_json_files"], before["coverage_json_files"] + 6)
         self.assertEqual(after["review_rechecks"], before["review_rechecks"])
-        self.assertEqual(self.coverage["json_files_checked"], after["coverage_json_files"])
-        self.assertEqual(self.coverage["registry_sources"], after["source_registry"])
+        self.assertEqual(stage_coverage["json_files_checked"], after["coverage_json_files"])
+        self.assertEqual(stage_coverage["registry_sources"], after["source_registry"])
         self.assertEqual(self.coverage["unresolved_reference_occurrences"], after["unresolved_reference_occurrences"])
         self.assertFalse(after["publication_ready"])
 

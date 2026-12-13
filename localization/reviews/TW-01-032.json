@@ -2,10 +2,10 @@
   "id": "TW-01-032",
   "reviewer": "ChatGPT（AI輔助臺灣原始來源再核對，非醫療或食品安全專業簽證）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-27",
-  "review_due_at": "2026-12-15",
+  "reviewed_at": "2026-12-13",
+  "review_due_at": "2027-01-15",
   "target_path": "locales/zh-TW/book/ch01/TW-01-032.md",
-  "target_sha256": "6f36d2c0ce7de934afacf692c11d83a093907eb2f1cdfe3ede661386404277f9",
+  "target_sha256": "3cb06d693112658a4b7d3646ae4f61847efd3172ad20d70acc958c3ceeb6a911",
   "source_checks": [
     {
       "url": "https://beipu.hcshb.gov.tw/News_Content.aspx?n=363&s=109351&sms=9314",
@@ -38,9 +38,9 @@
     {
       "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4906-54077-107.html",
       "claim": "1925安心專線由心理健康司提供24小時免付費心理諮詢；立即生命危險應走119。",
-      "supporting_passage": "心理健康司頁面更新日期2026-10-22，正文列1925及24小時免付費心理諮詢；本篇維持119緊急分流。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取心理健康司官方服務頁，並以本地危機專線查詢工具核對國內服務資訊。"
+      "supporting_passage": "心理健康司服務頁資料欄的更新時間為114-08-28，正文列1925及24小時免付費心理諮詢；共用頁首另顯示115-12-08。本文只援引正文服務內容，不把共用頁首更新日期當成服務頁正文更新日，並維持立即生命危險先119的分流。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13直接檢視衛福部心理健康司1925服務頁、頁面資料欄與正文，並交叉核對衛福部中央諮詢服務專線頁；確認官方頁仍列24小時免付費心理諮詢。"
     },
     {
       "url": "https://www.mohw.gov.tw/dl-102761-e04590c0-1e41-4680-856e-bbfa70bab330.html",
@@ -48,22 +48,100 @@
       "supporting_passage": "衛福部統計處2026-09-11製表PDF表列死亡人數、粗死亡率及WHO 2000世界標準人口年齡標準化死亡率。",
       "accessed_at": "2026-10-27",
       "retrieval_method": "直接下載官方PDF並以文字擷取核對原表；死亡登記不代表自傷意念、通報或諮商人次。"
+    },
+    {
+      "source_id": "ch01_mohw_mental_support_116_plan_20261208",
+      "title": "總統府：健康台灣推動委員會第9次會議心理健康簡報（第8頁）",
+      "url": "https://www.president.gov.tw/File/Doc/f806ce13-ce0f-462d-b3a2-d474819e20a4#page=8",
+      "claim": "總統府2026-12-08會議簡報將116年度心理健康支持方案向下延伸至12歲列為規劃，未列正式起辦日、完整資格、補助次數、費用或未成年知情同意規則。",
+      "supporting_passage": "非逐字摘要：簡報第8頁標題為「116年度起規劃 心理健康支持方案 向前延伸」，列「116年投入4.3億元，規劃向前延伸至12歲」；後續精進方向包括建立兒少心理諮商知情同意能力評估指引。簡報沒有列出完整服務辦法或起辦日。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接開啟總統府公開PDF並閱讀第8頁；將簡報標示的年度政策規劃與已施行的2026方案、正式服務規則分開，不以索引摘要代替文件內容。"
     }
   ],
-  "localization_changes": "新增衛福部114年自殺死亡官方PDF數值與統計口徑，與意念、通報及諮商人次分開；增加心理健康司現行1925服務入口，核對15至45歲2026方案資格、3次、預約／費用及12月31日屆期。",
-  "review_method": "2026-10-27逐條閱讀臺灣中央／地方官方HTML、官方PDF、專業學會指引及公立醫院衛教；逐項記錄來源摘要、統計母體與分母、政策期間及擷取限制。出版者全文無法存取時只採摘要；未以機器關鍵字或數字出現取代實質內容判讀。",
+  "localization_changes": "重讀全文並定向更新即將屆期的心理諮商補助資訊：保留2026年15至45歲、每人3次及12月31日屆期等現行規則；新增總統府2026-12-08簡報所列116年度向下延伸至12歲的政策規劃，明確標示尚非正式服務規則，補上查詢新年度公告及等待期間可詢問現有支持的行動。同步將衛福部2026方案連結更新為目前正式頁面。 另修正1925來源頁更新日期的誤讀：正文不再標示2026-10-22，改保留官方服務頁實際列出的服務內容；來源紀錄分清頁面資料欄日期與網站共用頁首日期。",
+  "review_method": "2026-12-13重新閱讀全文及現有來源清單，直接讀取總統府健康台灣推動委員會2026-12-08公開簡報第8頁、衛福部2026年度方案公告、我的E政府方案期間與費用說明，以及衛福部1925安心專線頁。此次更新範圍為方案年度時效及讀者行動；未重新計算前次記錄的2025年死因統計，也不宣稱已完成精神醫療專業審查。 另於2026-12-13重讀原登錄的衛福部官方方案頁，確認仍可正常讀取且支持2026年度資訊；因此保留原登錄網址，讓正文連結與runtime來源資料一致。 另於2026-12-13重讀心理健康司1925服務頁，確認頁面資料欄為114-08-28，網站共用頁首顯示115-12-08；移除正文將2026-10-22當作該服務頁更新日的說法，並以衛福部中央諮詢服務專線頁交叉確認服務時段。",
   "limits": [
     "**臺灣死亡統計背景：**衛福部統計處於2026-09-11製表的114年（2025）全國死因資料列自殺死亡3,951人，粗死亡率16.9／10萬人口，依WHO 2000年世界標準人口計算的標準化死亡率為12.9／10萬人口。這是死亡登記，不是自傷意念盛行率、專線來電或諮商人次，也不能推算個人危機機率或判定單一個案安全。本文未取得可直接採用的2026年全國自傷意念調查母數，也不承諾一通電話或特定分鐘數能解除危險。具體照護與安全安排仍需精神醫療及心理專業評估，尊重隱私且不將多元性別等身分病理化。",
-    "精神醫療及心理專業尚未獨立審閱；2026心理健康支持方案尚未宣布2027年是否延續，需於到期前複查。"
+    "精神醫療及心理專業尚未獨立審閱；截至2026-12-13，116年度方案僅見政策規劃簡報，正式服務辦法、起辦日期、完整資格、費用與未成年知情同意流程尚待主管機關公布。",
+    "本次定向更新年度方案政策與1925服務頁日期判讀；2025年死因數值及其他先前核對的正文主張未重新估算。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "a6a00778124c7ce9e700c6642eefb3a06d417638ba234202d27f3caeff8720eb",
-  "source_reviewed_sha256": "f78a68b431a8df2981eaf9a50b4dd01678764a0d09d28cfca721b46f4d4a6f23",
+  "source_reviewed_sha256": "3cb06d693112658a4b7d3646ae4f61847efd3172ad20d70acc958c3ceeb6a911",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v6",
     "before_sha256": "f78a68b431a8df2981eaf9a50b4dd01678764a0d09d28cfca721b46f4d4a6f23",
     "after_sha256": "6f36d2c0ce7de934afacf692c11d83a093907eb2f1cdfe3ede661386404277f9",
     "before_reader_sha256": "df1f8d0c4a7a331dbb73bdf06c087faa9c19be1b8495c049638775675c1fc3c3",
     "after_reader_sha256": "ef5494bc2a892ab7cc736cee7fce68336391a5a773bac41d2a010179933762cd"
-  }
+  },
+  "source_ids": [
+    "ch01_crisis_gatekeeper_2026",
+    "ch01_crisis_vgh_safety",
+    "ch01_mental_support_2026",
+    "ch01_mental_support_fees",
+    "ch01_crisis_mohw_1925_2026",
+    "ch01_mohw_suicide_stats_114",
+    "ch01_mohw_mental_support_116_plan_20261208"
+  ],
+  "before_sha256": "6f36d2c0ce7de934afacf692c11d83a093907eb2f1cdfe3ede661386404277f9",
+  "after_sha256": "3cb06d693112658a4b7d3646ae4f61847efd3172ad20d70acc958c3ceeb6a911",
+  "unresolved_questions": [
+    "衛福部尚未公布116年度方案正式起辦日、適用資格、次數、費用及12至未滿18歲者知情同意與家長參與細節；須於2027-01-15前後複查官方公告。",
+    "尚未取得精神醫療、心理諮商或兒少心理健康專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "scope": [
+      "精神醫療",
+      "心理諮商",
+      "兒少心理健康與轉介"
+    ],
+    "reason": "本次為AI輔助來源核對與讀者資訊更新，尚未取得具名且具資格的專業人員獨立審閱。"
+  },
+  "frequency_assessment": "本次更新方案年度與資格時效，沒有新增事件頻率資料；沿用前次核對的2025年全國自殺死亡登記統計及其限制，不把死亡數換算成自傷意念盛行率或個人危機機率。116年度預算與年齡延伸是政策規劃，不是疾病頻率統計。",
+  "taiwan_context": "台灣15至45歲民眾可依2026年度規則使用當年心理諮商補助；2027年度規劃向下延伸至12歲，但正式服務辦法未公布。保留119緊急救護、1925心理支持，以及學校、社區心理衛生中心和醫療院所等現有求助方向。",
+  "cost_time_benefit_assessment": "2026年度方案規則與費用仍按當年度官方公告；116年度規劃尚非可申請的正式辦法，尚無法確認起辦日、實際名額或行政費用。讀者應查最新官方方案公告，不等待補助處理急迫危機。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-13",
+    "assessment": "總統府於2026-12-08公開的會議簡報是116年度政策規劃，未提供正式方案公告或實際起辦日期；不將預算規劃或政策方向表述為已施行的服務資格。"
+  },
+  "topic_fidelity_assessment": "保留原題中危機時尋找支持與接續協助的實用問題；本次只更新會到期的台灣方案資訊，未以補助政策取代危機安全與持續照護內容。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_update_taiwan_service_details",
+    "original_topic": "心理危機時尋求可信任支持，安排安全與後續協助。",
+    "taiwan_relevance": "自傷危機求援、心理諮商及兒少服務銜接均為台灣讀者的實際需求；補助資格具有年度時效。",
+    "reader_content_decision": "保留即時安全和支持者行動；分開說明2026現行方案與116年度下修年齡規劃，待官方發布完整辦法後再更新。",
+    "reason": "年度政策規劃不能當成已開放申請或完整資格公告。"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch01-youth-mental-health-support-20261213.json",
+  "source_bundle_sha256": "53e93cdc9b848aee0eb4c6bd7328ed811d6785c680fedc0f677183a4628fb8f3",
+  "new_source_ids": [
+    "ch01_mohw_mental_support_116_plan_20261208"
+  ],
+  "updated_source_ids": [],
+  "previous_source_ids": [
+    "ch01_crisis_gatekeeper_2026",
+    "ch01_crisis_vgh_safety",
+    "ch01_mental_support_2026",
+    "ch01_mental_support_fees",
+    "ch01_crisis_mohw_1925_2026",
+    "ch01_mohw_suicide_stats_114"
+  ],
+  "source_records_reused": [
+    "ch01_crisis_gatekeeper_2026",
+    "ch01_crisis_vgh_safety",
+    "ch01_mental_support_2026",
+    "ch01_mental_support_fees",
+    "ch01_crisis_mohw_1925_2026",
+    "ch01_mohw_suicide_stats_114"
+  ],
+  "retired_sources": [],
+  "prior_review_sha256": "2bb32be440d2feaeb0daba9be84ee25fb7fb01abd2fb9c4f23683f0999913669",
+  "prior_reviewed_at": "2026-10-27",
+  "prior_review_due_at": "2026-12-15",
+  "prior_source_reviewed_sha256": "f78a68b431a8df2981eaf9a50b4dd01678764a0d09d28cfca721b46f4d4a6f23"
 }
