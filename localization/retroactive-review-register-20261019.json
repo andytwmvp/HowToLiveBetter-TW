@@ -249,6 +249,28 @@
       "official_statistics_and_denominators": "not_reverified_in_this_scan"
     },
     {
+      "id": "TW-01-046",
+      "title": "化糞池、汙水槽與坑井先禁止擅入，有人倒下不可入內救人",
+      "kind": "core",
+      "chapter": 1,
+      "priority": "P0",
+      "prior_reviewer_date": "2026-11-21",
+      "prior_source_ids": [
+        "ch01_confined_osha",
+        "ch01_confined_facilities_29",
+        "ch01_confined_osha_sequence_20260924",
+        "ch01_osh_confined_space_warning_20231106"
+      ],
+      "heuristic_only": {
+        "tw_context_marker": true,
+        "frequency_term_marker": true,
+        "year_marker": true
+      },
+      "new_standard_substantive_review": "ai_source_rechecked_professional_pending",
+      "frequency_applicability": "relevant_but_no_individual_exposure_denominator; legal_status_reviewed_separately",
+      "official_statistics_and_denominators": "職安署局限空間重大職災圖表列至2024年，當年2件事故、2死，無作業人次或工時分母；另有2026-10-15連江單一初步事故3死，不是年度統計或個人發生率。"
+    },
+    {
       "id": "TW-07-001",
       "title": "非自願離職後先辦失業認定，不把離職或線上登記當成已領款",
       "kind": "core",
@@ -1371,10 +1393,20 @@
       "kind": "core",
       "chapter": 13,
       "priority": "P0",
-      "prior_reviewer_date": "2026-10-18",
+      "prior_reviewer_date": "2026-12-13",
       "prior_source_ids": [
         "lightning_taipei_fire",
-        "lightning_nps_2025"
+        "disaster_nws_overview",
+        "disaster_nws_tips",
+        "lightning_cwa_qpeplus_20261106",
+        "lightning_cwa_observation_spec_20261106",
+        "lightning_cwa_thunder_alert_20261106",
+        "lightning_mohw_death_stats_114",
+        "lightning_nps_mountain_plan_20260613",
+        "lightning_nps_weather_trail_20260608",
+        "lightning_hike_open_status_20261213",
+        "lightning_hike_county_weather_20261213",
+        "lightning_hike_np_weather_20261213"
       ],
       "heuristic_only": {
         "tw_context_marker": true,
@@ -1383,7 +1415,7 @@
       },
       "new_standard_substantive_review": "ai_source_rechecked_professional_pending",
       "frequency_applicability": "relevant_but_no_individual_exposure_denominator; legal_status_reviewed_separately",
-      "official_statistics_and_denominators": "臺灣可查中央氣象署的閃電事件觀測，但觀測事件不等於人員傷亡。衛福部114年死因年報沒有可與戶外活動暴露人次配對的雷擊分母，且工作簿未找到可辨認的雷擊專項欄位；不由此推論零死亡，不引用臺中市政府文件由美國死亡數推估的「每年3至4人」，也不換算個人機率。"
+      "official_statistics_and_denominators": "中央氣象署閃電觀測是天氣事件資料，不是人員傷亡；衛福部114年死因年報沒有戶外活動暴露分母。本次不推估臺灣年傷亡或單次活動個人機率；國家公園署資料只支持山域準備步驟。"
     },
     {
       "id": "TW-13-033",
@@ -64351,6 +64383,403 @@
         "目前未找到可將國道「分心疲勞」事故分拆為分心、疲勞各自的全國同口徑統計或暴露率；不自行估算。",
         "未取得交通安全統計、法律或道路工程專業人士的獨立審閱。"
       ]
+    },
+    {
+      "id": "TW-01-046",
+      "title": "化糞池、汙水槽與坑井先禁止擅入，有人倒下不可入內救人",
+      "status": "ai_source_rechecked_professional_pending",
+      "prior_revision": "8d7a3f042153eb46aa4e0d802ff062d490e885f2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7bccc73229d178333c676679a73d2a226348936834d32ac71c7cf3af7a260d93",
+      "prior_source_reviewed_sha256": "7f3e714d86c69eb6ae37081182b0a8d034f9789a7b5033dd9799f06097c22dc0",
+      "before_sha256": "7f3e714d86c69eb6ae37081182b0a8d034f9789a7b5033dd9799f06097c22dc0",
+      "after_sha256": "5994f8ea8128686a80acf733875aac2233b84ead056d2068c83eb270ca690486",
+      "reviewed_at": "2026-12-13",
+      "review_due_at": "2027-03-13",
+      "taiwan_context": "以社區委外清理化糞池或汙水槽、維修下水道人孔，以及工業和農業場域的局限空間作業呈現臺灣情境，區分雇主職安責任與一般住戶進槽權限。",
+      "frequency_assessment": "職安署重大職災圖表列2011至2024年，2024年2件事故、2人死亡，沒有作業人次或工時分母。另有2026-12-01公布的連江單一事故案例，3人死亡，屬初步個案通報而非年度總數；不能換算一般民眾或個人發生率。",
+      "legal_status_assessment": "截至2026-12-13，第29-1至29-7條仍是局限空間作業現行規定；法定義務依雇主、作業及個別條文要件判斷。住戶可提出安全疑慮並請施工負責人暫停確認，但正文不宣稱住戶具有法定停工權。",
+      "changes": "保留局限空間防護與旁人不得入內救援主題；改正臺灣不自然用語並刪除重複句，補入職安署2026年連江單一事故及初步調查界線，與2011至2024統計分開呈現，區分雇主職安義務與一般住戶。 修正住戶遇防護安排不明時的處理方式，避免將一般安全請求寫成法定停工權；明列2026年修法與現行局限空間條文的日期界線。 將不可入內救援的首要禁忌以語意化強調標示。 明確以委外清理與維修情境說明，不暗示所有公寓社區皆有相同設施。",
+      "new_source_ids": [
+        "ch01_confined_lienchiang_20261015"
+      ],
+      "updated_source_ids": [],
+      "source_records_reused": [
+        "ch01_confined_osha",
+        "ch01_confined_facilities_29",
+        "ch01_confined_osha_sequence_20260924",
+        "ch01_osh_confined_space_warning_20231106"
+      ],
+      "previous_source_ids": [
+        "ch01_confined_osha",
+        "ch01_confined_facilities_29",
+        "ch01_confined_osha_sequence_20260924",
+        "ch01_osh_confined_space_warning_20231106"
+      ],
+      "retired_sources": [],
+      "review_path": "localization/reviews/TW-01-046.json",
+      "review_sha256": "bc5211c6b290c156b5c92e2a8288b8b049b366c9feeb4821fc368add2eecec0b",
+      "source_bundle_path": "localization/tw-edition/sources/highrisk-confined-lightning-recheck-20261213.json",
+      "source_bundle_sha256": "d2057b9d6701684c8f1719021f740705db050d099a1f06a3a9efdb0ee1dad724",
+      "source_ids": [
+        "ch01_confined_osha",
+        "ch01_confined_facilities_29",
+        "ch01_confined_osha_sequence_20260924",
+        "ch01_osh_confined_space_warning_20231106",
+        "ch01_confined_lienchiang_20261015"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.osha.gov.tw/48110/48207/48299/48301/50484/?cprint=pt",
+          "claim": "職安署公開圖表涵蓋民國100至113年，113年局限空間重大職災2件、死亡2人。",
+          "supporting_passage": "非逐字引文摘要：職安署專區目前標示的局限空間統計圖涵蓋民國100至113年；2024年格數沿用先前對官方圖像的直接核對結果，本輪重開頁面確認統計期間未延伸到2025或2026。資料未提供作業人次或工時。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接重開職安署局限空間專區，確認頁面仍標示民國100至113年圖表；2024年2件、2人死亡採此前直接檢視官方圖表的留存核對結果，本輪未重新辨讀圖像格數。頁面資料是職業行政統計，沒有進入作業分母。",
+          "source_id": "ch01_confined_osha",
+          "title": "職安署：局限空間作業危害介紹與2011至2024圖表"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+          "claim": "第29-1至29-7條現行規定的內容與雇主適用範圍；2026-06-30修正條文及分別施行日期。",
+          "supporting_passage": "非逐字引文摘要：全國法規資料庫標示《職業安全衛生設施規則》於2026-06-30修正；第29-1至29-7條在現行全文中仍列為局限空間規定，該次修正列出的其他條文多數自2026-07-01施行，第21-3、57、116、185-1至185-4條自2027-01-01施行，未與本文所引條文混用。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13重新查核全國法規資料庫現行全文、115年6月30日修正日期及生效註記，確認第29-1至29-7條未列入該次修正，並區分2026-07-01與2027-01-01施行條文。",
+          "source_id": "ch01_confined_facilities_29",
+          "title": "全國法規資料庫：職業安全衛生設施規則第29-1至29-7條"
+        },
+        {
+          "source_id": "ch01_confined_osha_sequence_20260924",
+          "title": "職安署：局限空間作業應先通風、再測定、後作業（2026-09-24）",
+          "url": "https://www.osha.gov.tw/48110/48417/48419/212701/",
+          "claim": "職安署官方公告提醒局限空間作業應先通風、再測定、後作業。",
+          "supporting_passage": "非逐字引文摘要：職安署公告以臺電工程事故檢討為背景，局限空間段落列出通風、氣體測定及其後作業的基本順序，並要求現場監督及承攬管理。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接重讀職安署公告，核對局限空間作業「先通風、再測定、後作業」及作業管制、監督、承攬管理脈絡。"
+        },
+        {
+          "source_id": "ch01_osh_confined_space_warning_20231106",
+          "title": "職安署：台南醬油槽清理事故防災提醒（2023-11-06）",
+          "url": "https://www.osha.gov.tw/48110/48417/48419/158904/post",
+          "claim": "進入儲槽、地窖或下水道等局限空間前，須先通風換氣、測定氣體並確認安全。",
+          "supporting_passage": "非逐字引文摘要：職安署公告記載醬油槽作業者暈倒後，另兩名勞工進槽救援也倒下；公告要求進槽前通風並以儀器監測氣體，個案不表示一般人的發生率。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接重讀職安署事故公告，核對槽內人員倒下後同事進入搶救、通風與儀器測定建議；事故個案只支持危害示例，不用來估算發生率。"
+        },
+        {
+          "source_id": "ch01_confined_lienchiang_20261015",
+          "title": "職安署：連江船艙局限空間事故初步說明（2026-12-01）",
+          "url": "https://www.osha.gov.tw/48110/48417/48423/218114/?cprint=pt",
+          "claim": "職安署公告的一件連江船艙事故造成3人缺氧死亡，救援者亦進入艙內。",
+          "supporting_passage": "非逐字引文摘要：職安署公告記載115年10月15日連江船艙維修事故造成3人缺氧死亡，並把事故經過標示為初步說明，提到另兩名勞工進入船艙救援也倒下；不是年度統計。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接重讀職安署2026-12-01公告，核對2026-10-15連江船艙事故、3人缺氧死亡及公告所載的初步事故事實；不當作年度總數或最終原因判定。"
+        }
+      ],
+      "limits": [
+        "職安署重大職災圖表是職業行政統計，沒有局限空間作業人次或工時分母；本次重開專區確認圖表仍列至2024年。",
+        "2026年連江案例是職安署初步說明的一件事故，不是年度全國總數或最終原因判定。",
+        "住戶清槽報價、設備與時間依槽體及施工條件不同，沒有全臺固定費用或通用等待時間。",
+        "AI來源核對不等於職安、消防救援或法律專業審閱；尚未取得獨立審閱。"
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "職安署局限空間重大職災統計圖表",
+          "value": {
+            "2024_incidents": 2,
+            "2024_deaths": 2
+          },
+          "unit": "重大職災事故件數與死亡人數",
+          "period": "圖表涵蓋2011至2024年；值為2024年",
+          "geographic_scope": "臺灣職業安全衛生重大職災行政統計",
+          "population": "圖表列載的局限空間重大職災，不是全部民間事故",
+          "numerator": "2024年2件重大職災、2人死亡",
+          "denominator": "沒有進入作業人次或工時分母",
+          "event_definition": "職安署圖表所列局限空間重大職災",
+          "data_type": "職業災害行政統計圖表",
+          "limitations": "圖表目前列至2024年；無作業暴露分母，不推算致死率或個人率。",
+          "source_ids": [
+            "ch01_confined_osha"
+          ],
+          "accessed_at": "2026-12-13"
+        },
+        {
+          "topic": "連江船艙局限空間事故個案",
+          "value": {
+            "reported_incidents": 1,
+            "reported_deaths": 3
+          },
+          "unit": "一件事故、3名死亡者",
+          "period": "事故2026-10-15；公告2026-12-01",
+          "geographic_scope": "連江縣單一船艙作業事故",
+          "population": "該案維修及進入搶救的工作者",
+          "numerator": "一件事故、3人缺氧死亡；兩名同事進入搶救也倒下",
+          "denominator": "單一個案無年度作業或暴露分母",
+          "event_definition": "職安署初步說明的一件局限空間職災",
+          "data_type": "官方個案通報，不是年度統計",
+          "limitations": "單一個案不推算年度總數或個人率；原因說明為初步說明。",
+          "source_ids": [
+            "ch01_confined_lienchiang_20261015"
+          ],
+          "accessed_at": "2026-12-13"
+        }
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "職業安全衛生",
+          "局限空間救援",
+          "勞動法令"
+        ],
+        "reason": "尚未取得相關專業人員獨立審閱。"
+      },
+      "topic_fidelity_assessment": "保留局限空間防護與救援安全核心，沒有用其他情境取代；補入臺灣常見設施與近期官方個案。",
+      "topic_fidelity_review": {
+        "decision": "retain_current_topic_with_taiwan_evidence_and_actions",
+        "original_topic": "下化糞池、窨井、汙水池、菜窖地窖、發酵罐之前先打開通風，有人倒在裡面別跟著下去，打 119 和 120",
+        "taiwan_relevance": "社區委外清理化糞池或汙水槽、維修下水道人孔及工業或農業場域作業，都可能遇到局限空間風險。",
+        "reader_content_decision": "保留固定ID與安全主題，先寫不得入內及119求援，再說明委外確認事項、法規界線和統計限制。",
+        "question_change": "未替換原始安全問題。"
+      },
+      "legal_date_assessment": {
+        "checked_at": "2026-12-13",
+        "assessment": "《職業安全衛生設施規則》於2026-06-30修正部分條文，多數自2026-07-01施行，第21-3、57、116、185-1至185-4條自2027-01-01施行；第29-1至29-7條未列入該次修正，截至查閱日依現行條文適用。"
+      },
+      "cost_time_benefit_assessment": "專業測定、通風、隔離、監視及救援準備會增加施工成本與時間，依場所而異；要求施工單位說明並在防護不足時停工，避免自行進入造成重大傷亡。",
+      "unresolved_questions": [
+        "尚未取得職安、局限空間救援及勞動法令專業審閱。",
+        "後續年度局限空間重大職災圖表尚未發布時，不能計算2025或2026年度統計。",
+        "沒有作業暴露分母，不能估算個人風險。"
+      ],
+      "prior_reviewed_at": "2026-11-21",
+      "prior_review_due_at": "2027-02-21"
+    },
+    {
+      "id": "TW-13-032",
+      "title": "臺灣雷雨與山區雷擊：聽到雷聲就離開戶外，進入建築物或封閉車廂",
+      "status": "ai_source_rechecked_professional_pending",
+      "prior_revision": "8d7a3f042153eb46aa4e0d802ff062d490e885f2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ac847e365934cfe16aaa84c6c256486969cb01b46713742a48d7dc54cbfa8ef1",
+      "prior_source_reviewed_sha256": "0392b8e8abbe10a92892822badc083d9a0b96ced00a8437a5402af57e36d62d0",
+      "before_sha256": "0392b8e8abbe10a92892822badc083d9a0b96ced00a8437a5402af57e36d62d0",
+      "after_sha256": "1dda0366e0bf73704698980f025d1aa2fc7949674e65eeb71a9153e34c085e07",
+      "reviewed_at": "2026-12-13",
+      "review_due_at": "2027-03-13",
+      "taiwan_context": "臺灣山區登山、郊山、溪海活動與日常戶外通勤均可能遇到雷雨；先找可靠掩蔽並規劃停止、撤退和求援方式。",
+      "frequency_assessment": "中央氣象署閃電觀測是天氣事件監測，不是傷亡數。衛福部114年死因年報與目前查核的臺灣官方資料沒有可與戶外活動人次配對的雷擊傷亡率；不推估臺灣年傷亡數或個人活動機率。",
+      "legal_status_assessment": "本篇不規定臺灣法定等待分鐘數；美國國家氣象局的30分鐘建議明確標為外國一般安全建議，並優先遵循臺灣現場管理者及主管機關指示。",
+      "changes": "保留雷雨與雷擊避難固定主題，不以外國情境取代；新增臺灣山區行前查天氣與步道、留守聯絡、離線地圖及撤退規劃。重核氣象署、消防、國家公園與死因年報入口；保留活動暴露分母不足的限制，移除以美國傷亡數推估臺灣每年傷亡的說法。 新增國家公園署官方路線開放、縣市預報及國家公園天氣入口，並標明未涵蓋路線與天氣點位的限制。",
+      "new_source_ids": [
+        "lightning_nps_mountain_plan_20260613",
+        "lightning_nps_weather_trail_20260608",
+        "lightning_hike_open_status_20261213",
+        "lightning_hike_county_weather_20261213",
+        "lightning_hike_np_weather_20261213"
+      ],
+      "updated_source_ids": [],
+      "source_records_reused": [
+        "lightning_taipei_fire",
+        "disaster_nws_overview",
+        "disaster_nws_tips",
+        "lightning_cwa_qpeplus_20261106",
+        "lightning_cwa_observation_spec_20261106",
+        "lightning_cwa_thunder_alert_20261106",
+        "lightning_mohw_death_stats_114"
+      ],
+      "previous_source_ids": [
+        "lightning_taipei_fire",
+        "disaster_nws_overview",
+        "disaster_nws_tips",
+        "lightning_cwa_qpeplus_20261106",
+        "lightning_cwa_observation_spec_20261106",
+        "lightning_cwa_thunder_alert_20261106",
+        "lightning_mohw_death_stats_114"
+      ],
+      "retired_sources": [],
+      "review_path": "localization/reviews/TW-13-032.json",
+      "review_sha256": "2e4a1d1b44f2b6bdf043dd8a2b8af41558ddbf8b36d12b13c69634dd72798d5d",
+      "source_bundle_path": "localization/tw-edition/sources/highrisk-confined-lightning-recheck-20261213.json",
+      "source_bundle_sha256": "d2057b9d6701684c8f1719021f740705db050d099a1f06a3a9efdb0ee1dad724",
+      "source_ids": [
+        "lightning_taipei_fire",
+        "disaster_nws_overview",
+        "disaster_nws_tips",
+        "lightning_cwa_qpeplus_20261106",
+        "lightning_cwa_observation_spec_20261106",
+        "lightning_cwa_thunder_alert_20261106",
+        "lightning_mohw_death_stats_114",
+        "lightning_nps_mountain_plan_20260613",
+        "lightning_nps_weather_trail_20260608",
+        "lightning_hike_open_status_20261213",
+        "lightning_hike_county_weather_20261213",
+        "lightning_hike_np_weather_20261213"
+      ],
+      "source_checks": [
+        {
+          "url": "https://fsm.119.gov.taipei/w/fsm119/OtherDisasters_21103020191025470",
+          "claim": "聽到雷聲或看到閃電時進入堅固建築物或封閉車廂，並避開稜線、孤立高物、開闊處及水域。",
+          "supporting_passage": "非逐字引文摘要：臺北市消防局頁面提醒聽到雷聲或看到烏雲接近時，進入建築物或車內，遠離稜線、孤立高物、空曠地和水域；頁面也提及蹲低，但本文不把戶外蹲低說成安全避難。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接重讀臺北市消防局防災科學教育館頁面，核對雷聲時進入建築或車內及避開稜線、孤立高物、空曠地和水域的建議。",
+          "source_id": "lightning_taipei_fire"
+        },
+        {
+          "url": "https://www.weather.gov/safety/lightning-safety-overview",
+          "claim": "進入堅固建築或封閉硬頂車，室內避開電線、水管及窗戶，最後雷聲或閃電後至少等待30分鐘；雷擊傷者不會殘留電荷。",
+          "supporting_passage": "非逐字引文摘要：美國國家氣象局建議雷雨時儘速進入堅固建築或封閉硬頂車，室內避開水管、插電設備、門窗；最後雷聲或閃電後等30分鐘再外出，並說明雷擊傷者不會帶電。本文採臺灣119求援方式。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接重讀美國國家氣象局官方安全頁，核對可靠掩蔽、室內避開水管和電器、最後雷聲或閃電後等待30分鐘、傷者不帶電等主張；僅作一般安全資料，不套用美國求援電話或臺灣發生率。",
+          "source_id": "disaster_nws_overview"
+        },
+        {
+          "url": "https://www.weather.gov/safety/lightning-tips",
+          "claim": "雷雨時沒有安全的戶外位置；無掩蔽時遠離高點、孤樹、水域及懸崖突出處，降低姿勢只是最後手段。",
+          "supporting_passage": "非逐字引文摘要：美國國家氣象局指出雷雨時戶外沒有安全處所；無掩蔽時離開稜線和水域、不要躺平、不要躲孤樹或懸崖突出處。這些是降低暴露的最後手段，不能替代可靠掩蔽。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接重讀美國國家氣象局官方戶外最後手段段落，確認降低暴露方式不能取代安全掩蔽，也不把其轉作臺灣法定程序。",
+          "source_id": "disaster_nws_tips"
+        },
+        {
+          "url": "https://qpeplus.cwa.gov.tw/",
+          "claim": "中央氣象署提供閃電觀測及劇烈天氣即時資訊，可作為出發前和活動中的監測入口。",
+          "supporting_passage": "非逐字引文摘要：中央氣象署QPEplus為劇烈天氣監測入口，可查看閃電觀測等產品；即時觀測是已偵測現象，不是個人傷亡風險或安全保證。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13開啟中央氣象署QPEplus官方監測入口，確認其提供劇烈天氣監測；即時觀測不作未來安全保證。",
+          "source_id": "lightning_cwa_qpeplus_20261106"
+        },
+        {
+          "url": "https://www.cwa.gov.tw/Data/data_catalog/3-1-1.pdf",
+          "claim": "臺灣本島、離島及鄰近海域的監測產品記錄閃電時間、位置及型態，資料以5分鐘更新過去1小時觀測。",
+          "supporting_passage": "非逐字引文摘要：中央氣象署2026-01-08產品規格說明監測網涵蓋臺灣本島、離島及鄰近海域，記錄閃電時間、位置和雲對地／雲間型態；資料每5分鐘更新，內容為過去1小時觀測，不是人員傷亡資料。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接讀取中央氣象署2026-01-08產品規格PDF，核對監測範圍、時間位置型態欄位、五分鐘更新及過去一小時資料用途。",
+          "source_id": "lightning_cwa_observation_spec_20261106"
+        },
+        {
+          "url": "https://www.cwa.gov.tw/Data/data_catalog/6-4-2.pdf",
+          "claim": "大雷雨即時訊息用於局部短時劇烈天氣提醒，可能涉及雷擊、強降雨、強陣風及冰雹。",
+          "supporting_passage": "非逐字引文摘要：中央氣象署2026-03-02規格將大雷雨即時訊息定位為短延時、小區域劇烈天氣警示，可涵蓋雷擊、強降雨、強陣風及冰雹；未收到訊息不代表沒有危險。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13直接讀取中央氣象署2026-03-02產品規格PDF，核對大雷雨訊息的短延時、小區域用途與警示類型。",
+          "source_id": "lightning_cwa_thunder_alert_20261106"
+        },
+        {
+          "url": "https://dep.mohw.gov.tw/dos/fp-5069-87715-113.html",
+          "claim": "114年死因年報沒有戶外活動暴露人次，不能從沒有辨認出雷擊專項列推論零死亡或計算個人機率。",
+          "supporting_passage": "非逐字引文摘要：衛福部114年死因統計年報提供人口死因資料，與戶外活動暴露人次不配對，不能換算每次登山、戲水、戶外運動或通勤的雷擊風險。本次檢視官方XLSX工作表字串，未找到雷擊相關字詞；此結果不證明零死亡。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13從衛福部統計處官方年報頁重新下載XLSX，檢視工作簿71張工作表的文字欄位；本次未找到「雷擊、雷電、閃電、X33」字詞。這只記錄表格字串檢視結果，不推論零死亡；年報也沒有戶外活動暴露分母。",
+          "source_id": "lightning_mohw_death_stats_114"
+        },
+        {
+          "source_id": "lightning_nps_mountain_plan_20260613",
+          "title": "內政部國家公園署：登山活動準備與撤退計畫（2026-06-13）",
+          "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/news/33530",
+          "claim": "國家公園署建議行前查天氣、下載離線地圖、分享路線與撤退計畫，雷雨時暫避且不強行登頂。",
+          "supporting_passage": "非逐字引文摘要：國家公園署2026-06-13登山公告建議留守聯絡、下載離線地圖、交代行程與撤退計畫、留意天氣；遇雷雨或暴雨找安全地點暫避，不強行登頂。這是山域準備建議，不是雷擊傷亡統計。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13重讀國家公園署官方登山公告，核對天氣評估、離線地圖、留守、行程和撤退計畫、雷雨暫避及取消登頂建議。"
+        },
+        {
+          "source_id": "lightning_nps_weather_trail_20260608",
+          "title": "內政部國家公園署：梅雨期間戶外及登山活動安全（2026-06-08）",
+          "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/news/33518",
+          "claim": "國家公園署建議登山前查天氣預報與步道開放狀況並評估風險。",
+          "supporting_passage": "非逐字引文摘要：國家公園署2026-06-08公告提醒登山前查最新天氣及步道開放資訊，並依降雨與路況評估活動風險；沒有提供雷擊傷亡率或活動暴露分母。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "2026-12-13重讀國家公園署官方梅雨及登山公告，核對最新天氣預報、步道開放資訊與活動風險評估提醒。"
+        },
+        {
+          "source_id": "lightning_hike_open_status_20261213",
+          "title": "內政部國家公園署：臺灣登山申請一站式服務網—登山路線開放狀態",
+          "url": "https://hike.taiwan.gov.tw/open.aspx",
+          "claim": "行前可由官方入口查部分登山路線的開放或管制狀態；未列路線或狀態臨時變動時仍須確認實際管理機關。",
+          "supporting_passage": "非逐字引文摘要：國家公園署一站式服務網設有「登山路線開放狀態」頁，列出管理機關、路線、可否申請及路線現況；網站說明整合特定國家公園、林業及自然保育署與警政署服務，並非所有路線的單一即時管制來源。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "直接開啟官方路線開放狀態頁，核對管理機關篩選、路線現況欄位及服務整合範圍；將未涵蓋路線及臨時變動列為讀者查核限制。"
+        },
+        {
+          "source_id": "lightning_hike_county_weather_20261213",
+          "title": "內政部國家公園署：臺灣登山申請一站式服務網—各縣市天氣預報",
+          "url": "https://hike.taiwan.gov.tw/information_2.aspx",
+          "claim": "官方入口提供以中央氣象署資料為來源的各縣市天氣預報，適合作為行前規劃參考。",
+          "supporting_passage": "非逐字引文摘要：頁面列出臺灣各縣市及外島預報，並註明資料來源為中央氣象署、實際資料以中央氣象署為準；此為縣市預報，不保證代表山區路線或山頂的局部即時天氣。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "直接開啟官方縣市天氣預報頁，核對縣市範圍及中央氣象署來源註記；沒有將預報點位解讀成全線山區預報。"
+        },
+        {
+          "source_id": "lightning_hike_np_weather_20261213",
+          "title": "內政部國家公園署：臺灣登山申請一站式服務網—國家公園天氣資訊",
+          "url": "https://hike.taiwan.gov.tw/information_3.aspx",
+          "claim": "官方入口提供玉山、雪霸及太魯閣國家公園部分地點的天氣資訊，供行前參考。",
+          "supporting_passage": "非逐字引文摘要：頁面分列玉山、雪霸及太魯閣國家公園內的遊客中心、登山服務中心或管理站天氣欄位，並標示資料來源為中央氣象署；這些代表點資訊不等同每條步道和山頂的即時狀況。",
+          "accessed_at": "2026-12-13",
+          "retrieval_method": "直接開啟官方國家公園天氣資訊頁，核對三個國家公園及展示點位、中央氣象署來源註記；明確保留地點代表性限制。"
+        }
+      ],
+      "limits": [
+        "沒有可將臺灣雷擊傷亡與戶外活動暴露人次配對的風險率；氣象觀測不是傷亡統計。",
+        "先前以美國資料推估臺灣每年3至4人死亡或其他傷亡，沒有臺灣分子及活動暴露分母，本次移除。",
+        "雷聲或閃電後等待30分鐘是NWS一般建議，不是臺灣法定時間；現場管理者或主管機關指示優先。",
+        "國家公園署公告是山域準備建議，不是全臺雷擊研究或個人風險資料。",
+        "尚未取得獨立氣象、消防救護、醫療或山域安全專業審閱。",
+        "登山一站式服務網只整合特定機關及路線；未列路線、臨時管制與現地天氣仍須向實際管理機關或現場公告確認。"
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "臺灣雷擊傷亡與戶外活動暴露率資料缺口",
+          "value": null,
+          "unit": "未取得可配對傷亡率；非數值估計",
+          "period": "衛福部114年死因統計年報於2026-08-31建檔，頁面於2026-12-11更新；本次查閱2026-12-13",
+          "geographic_scope": "臺灣全國死因年報；戶外活動暴露未分層",
+          "population": "一般人口死因統計及登山、戲水、戶外運動或通勤活動者",
+          "numerator": "未取得可與戶外活動暴露配對的雷擊傷亡人數",
+          "denominator": "沒有相同期間、地區和活動定義的戶外暴露人次",
+          "event_definition": "雷擊造成之死亡或受傷，須能與相同活動暴露人次配對才能計算活動率",
+          "data_type": "官方死亡統計欄位檢視與中央氣象署天氣觀測產品；不是傷亡發生率調查",
+          "limitations": "工作簿未匹配到雷擊相關字詞不代表零死亡；閃電觀測件數也不是人員傷亡或活動暴露。不能換算單次活動個人機率。",
+          "source_ids": [
+            "lightning_mohw_death_stats_114",
+            "lightning_cwa_observation_spec_20261106"
+          ],
+          "accessed_at": "2026-12-13"
+        }
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "氣象",
+          "消防救護",
+          "醫療",
+          "山域安全"
+        ],
+        "reason": "尚未取得相關專業人員獨立審閱。"
+      },
+      "topic_fidelity_assessment": "保留雷雨及雷擊避難與求援原題，加入臺灣山域行前計畫作為相同安全需求的補充，不以山域主題取代原題。",
+      "topic_fidelity_review": {
+        "decision": "retain_lightning_topic_add_taiwan_mountain_preparation",
+        "original_topic": "野外遇上雷雨，進入有硬頂的車或建築，避開山脊、孤樹、水面和金屬",
+        "taiwan_relevance": "臺灣有登山、郊山、溪海及其他戶外活動，雷雨仍有需立即避難的風險；山域規劃能補強撤退與求援行動。",
+        "reader_content_decision": "保留雷擊主題，加入查天氣、步道開放、留守聯絡、離線地圖與撤退計畫；不宣稱臺灣個人雷擊機率。",
+        "question_change": "更新正式標題以明示臺灣雷雨與山區行動，固定ID不變。"
+      },
+      "legal_date_assessment": {
+        "checked_at": "2026-12-13",
+        "assessment": "未找到臺灣法規訂定雷雨後統一等待30分鐘；該時間標為美國國家氣象局一般建議，非臺灣法定時限。"
+      },
+      "cost_time_benefit_assessment": "行前查天氣、步道開放和撤退方案可能增加等待、改道或取消成本；偏遠行程通訊設備依路線和預算評估，不購買特殊用品取代可靠掩蔽。",
+      "unresolved_questions": [
+        "尚未取得氣象、消防救護、醫療及山域安全專業審閱。",
+        "臺灣缺乏可與戶外活動暴露人次配對的雷擊傷亡分母，不能估算個人機率。",
+        "NWS等待30分鐘是美國一般建議，臺灣現場管理者或主管機關可能另有指示。",
+        "登山一站式服務網的路線和天氣入口涵蓋範圍有限，使用者仍須確認目的地管理機關及現場狀況。"
+      ],
+      "prior_reviewed_at": "2026-11-06",
+      "prior_review_due_at": "2027-02-06"
     }
   ],
   "reader_copy_cleanups": [

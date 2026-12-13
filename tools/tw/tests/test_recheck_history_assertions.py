@@ -131,6 +131,49 @@ class ChapterRowHistoryAssertionTests(unittest.TestCase):
                 self, baseline, current, appended
             )
 
+    def test_tracked_existing_item_must_follow_latest_recheck_not_any_older_record(self):
+        baseline = [{
+            "id": "TW-13-032",
+            "prior_reviewer_date": "2026-10-18",
+            "prior_source_ids": ["original-source"],
+        }]
+        current = [{
+            "id": "TW-13-032",
+            "prior_reviewer_date": "2026-11-06",
+            "prior_source_ids": ["intermediate-source"],
+        }]
+        appended = [
+            {
+                "id": "TW-13-032",
+                "reviewed_at": "2026-11-06",
+                "source_ids": ["intermediate-source"],
+                "status": "ai_source_rechecked_professional_pending",
+            },
+            {
+                "id": "TW-13-032",
+                "reviewed_at": "2026-12-13",
+                "source_ids": ["latest-source"],
+                "status": "ai_source_rechecked_professional_pending",
+            },
+        ]
+        with self.assertRaises(AssertionError):
+            assert_tracked_formal_items_follow_append_only_rechecks(
+                self, baseline, current, appended
+            )
+
+    def test_tracked_existing_item_rejects_unrecorded_title_change(self):
+        baseline = [{"id": "TW-13-032", "title": "雷擊安全"}]
+        current = [{"id": "TW-13-032", "title": "其他內容"}]
+        appended = [{
+            "id": "TW-13-032",
+            "reviewed_at": "2026-12-13",
+            "source_ids": ["latest-source"],
+        }]
+        with self.assertRaises(AssertionError):
+            assert_tracked_formal_items_follow_append_only_rechecks(
+                self, baseline, current, appended
+            )
+
 
 if __name__ == "__main__":
     unittest.main()
