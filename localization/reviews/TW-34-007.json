@@ -1,0 +1,169 @@
+{
+  "id": "TW-34-007",
+  "reviewer": "ChatGPT（AI協助查核臺灣主管機關、法規、產品標示及原始研究；未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-13",
+  "review_due_at": "2027-03-13",
+  "target_path": "locales/zh-TW/book/ch34/TW-34-007.md",
+  "target_sha256": "4ac8063f0ea4c8fd2c29767a251df0ceaf30441a718684fa4903f8515a170655",
+  "source_reviewed_sha256": "4ac8063f0ea4c8fd2c29767a251df0ceaf30441a718684fa4903f8515a170655",
+  "before_sha256": null,
+  "after_sha256": "4ac8063f0ea4c8fd2c29767a251df0ceaf30441a718684fa4903f8515a170655",
+  "source_bundle_path": "localization/tw-edition/sources/ch34-medication-safety-20261213.json",
+  "source_bundle_sha256": "be404fbc0356f1cd181518a68b8b1242eef8c12770be50792a485b1dc332464a",
+  "source_checks": [
+    {
+      "source_id": "tw34_nhi_antimicrobial_rule_20261123",
+      "title": "健保署：抗微生物劑藥品給付規定第10節",
+      "url": "https://www.nhi.gov.tw/ch/dl-50614-51b47002f99f4ba38f69bb432ca23477-1.pdf",
+      "claim": "健保署給付規定第10節10.1第3點指出，一般感冒或病毒性感染不應使用抗生素；如需使用，應有細菌性感染的臨床佐證，例如細菌性中耳炎、鼻竇炎或咽喉炎。此為健保給付規定，不是民眾自行診斷標準。",
+      "supporting_passage": "第10節10.1第3點：一般感冒或病毒性感染不應使用抗生素；如需使用，須有細菌性感染臨床佐證。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀健保署官方PDF第10節第1頁第10.1第3點，核對條文及其給付規範性質。"
+    },
+    {
+      "source_id": "tw34_nhi_antimicrobial_listing_20261123",
+      "title": "健保署：最新版藥品給付規定內容（分章節）",
+      "url": "https://www.nhi.gov.tw/ch/cp-7593-ad2a9-3397-1.html",
+      "claim": "健保署分章節清單標示第10節抗微生物劑於2026-11-23更新；清單日期用來追蹤該節版本，不代表每項規定均於該日新增或施行。",
+      "supporting_passage": "官方清單第十節標示「抗微生物劑（115.11.23更新）」並連至PDF、ODT及DOC檔案。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀健保署官方分章節清單，核對第十節標示的更新日期及其與PDF下載項目的連結。"
+    },
+    {
+      "source_id": "tw34_nhi_antibiotic_denial_codes_2026",
+      "title": "健保署：西醫專業審查不予支付理由代碼（新版）",
+      "url": "https://www.nhi.gov.tw/ch/dl-34915-2854a590e1334c0698ad5ae60f33e345-1.pdf",
+      "claim": "健保署專業審查代碼將僅因黃痰或濃鼻涕即使用抗生素列為不予支付理由；這是醫療費用專業審查規範，不是病人自行診斷規則或刑罰。",
+      "supporting_passage": "不予支付理由中列有「有黃痰、濃鼻涕即給抗生素使用」等審查事由。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀健保署官方審查代碼PDF，核對黃痰／濃鼻涕事由及其屬費用審查的範圍。"
+    },
+    {
+      "source_id": "tw34_tfda_medicine_classification_20250115",
+      "title": "食藥署：成藥、指示藥分不清？藥師來解答！（2025-01-15）",
+      "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t623365",
+      "claim": "食藥署說明處方藥須經醫師診斷開立並由藥事人員調劑，指示藥可依規定於藥局取得；使用指示藥後症狀持續三天以上未改善應儘速就醫，口服抗生素屬處方藥。",
+      "supporting_passage": "食藥署說明處方藥與指示藥取得方式不同，並提醒指示藥使用三天以上未改善應儘速就醫；口服抗生素屬處方藥。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀食藥署用藥分級衛教頁，核對處方藥、指示藥與就醫提醒的原文範圍。"
+    },
+    {
+      "source_id": "tw34_tfda_antimicrobial_resistance_2026",
+      "title": "食藥署：抗藥性與耐受性的差別",
+      "url": "https://www.fda.gov.tw/tc/PublishOtherEpaperContent.aspx?id=1542&r=1051977474&tid=5003",
+      "claim": "食藥署區分病原體對抗微生物藥物不敏感的抗藥性，與人體對藥物產生適應的耐受性；兩者不可混為一談。",
+      "supporting_passage": "抗藥性描述病原體對藥物的敏感性下降；耐受性是人體對藥物反應改變，屬不同概念。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀食藥署藥物食品安全週報相關衛教，核對抗藥性及耐受性的定義。"
+    },
+    {
+      "source_id": "tw34_cdc_influenza_faq_20260731",
+      "title": "疾管署：季節性流感防治問答（2026-07-31更新）",
+      "url": "https://www.cdc.gov.tw/Category/QAPage/DQWXG19u2cXMH1jwGKXHug",
+      "claim": "疾管署列出流感重症高風險族群及需儘速就醫的警訊；這些是流感風險與重症資訊，不是一般感冒病因或細菌感染診斷條件。",
+      "supporting_passage": "高風險族群含年長者、幼兒、孕婦、長照機構住民及特定慢性病或免疫功能不全者；呼吸困難、發紺、血痰、胸痛或意識改變須緊急評估。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀疾管署季節性流感問答，核對頁面更新日期、高風險族群與重症警訊段落。"
+    },
+    {
+      "source_id": "tw34_nhi_antibiotic_rate_20261108",
+      "title": "政府資料開放平臺：抗生素使用率（西醫基層總額指標）",
+      "url": "https://data.gov.tw/dataset/23065",
+      "claim": "資料集說明其分子為西醫基層門診給藥案件中的抗生素處方案件，分母為門診給藥案件，按季更新；不是唯一患者數、普通感冒專屬率或個人感染機率。",
+      "supporting_passage": "資料集的指標範圍是西醫基層總額門診給藥案件，分子、分母均為申報案件，更新週期為每三個月。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀政府資料開放平臺資料集欄位、統計口徑和更新資訊；未以案件率推估個人感染機率。"
+    },
+    {
+      "source_id": "ch01_nfa_ambulance_use_guide_2018",
+      "title": "內政部消防署：消防救護車使用指南",
+      "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+      "claim": "支持嚴重呼吸道警訊下的119求援方式。",
+      "supporting_passage": "指南說明成人呼吸困難、失去意識等應立即撥119並提供地點及患者狀況。",
+      "accessed_at": "2026-12-12",
+      "retrieval_method": "直接閱讀消防署PDF封面發行資訊、119報案方法及成人與事故急症章節；依文件明示的發行月份記錄版本，不把該指南當成醫療診斷。"
+    }
+  ],
+  "localization_changes": "普通感冒多由病毒引起，抗生素不能治療病毒；健保給付規定與專業審查規範僅提供醫療支付及臨床用藥脈絡，不是病人自我診斷工具，口服抗生素須經醫師評估。 原作固定ID及來源版本保留；正文以臺灣產品、健保、急救或頭痛醫療情境獨立撰寫。",
+  "review_method": "首次正式發布。逐條核對原作固定ID、原始標題與正文、manifest原作版本及本批前未完成狀態；直接查讀臺灣官方法規、主管機關規定、產品許可／仿單及原始研究，記錄來源支持主張、資料日期、適用對象與限制。分開統計分母、行政規範及臨床診斷界線，檢查讀者在臺灣可實際採取的行動；沒有可信代表性發生率時不推估。本批是新稿首次發布，不計入歷史條目再審數。",
+  "limits": [
+    "沒有可信的臺灣普通感冒個人發生率或細菌併發機率資料。抗生素使用率是健保門診給藥案件指標，不是唯一患者、普通感冒專屬率或個人感染風險；給付規定不是民眾自行診斷標準。",
+    "本次為AI輔助來源查核與獨立撰寫，沒有取得具名專業審閱。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "4f1037c7409ae4c5cc199de2c5d22b101c887cd9759a0d77ffd6521413aaa983",
+  "source_ids": [
+    "tw34_nhi_antimicrobial_rule_20261123",
+    "tw34_nhi_antimicrobial_listing_20261123",
+    "tw34_nhi_antibiotic_denial_codes_2026",
+    "tw34_tfda_medicine_classification_20250115",
+    "tw34_tfda_antimicrobial_resistance_2026",
+    "tw34_cdc_influenza_faq_20260731",
+    "tw34_nhi_antibiotic_rate_20261108",
+    "ch01_nfa_ambulance_use_guide_2018"
+  ],
+  "frequency_assessment": "尚未找到具全國代表性、可估算臺灣民眾普通感冒個人發生率或細菌併發機率的資料。健保抗生素指標按門診給藥案件計算，可描述醫療服務申報口徑，不能換算個人感染風險。",
+  "statistics_assessed": [
+    {
+      "indicator": "健保署西醫基層門診抗生素使用率指標（僅核對口徑，正文未引用比例值）",
+      "period": "資料集按季更新；政府資料開放平臺頁面最後更新2026-11-08",
+      "scope": "西醫基層總額門診給藥申報案件",
+      "population": "符合資料集定義的門診給藥案件，並非去重患者",
+      "numerator": {
+        "value": null,
+        "unit": "門診給藥案件中含抗生素處方的案件"
+      },
+      "denominator": {
+        "value": null,
+        "unit": "門診給藥案件"
+      },
+      "unit": "申報案件比例；本篇未抄錄比例值",
+      "event_definition": "資料集以門診藥品給藥案件作分子與分母，不區分普通感冒個案，也非感染發生事件",
+      "data_type": "健保醫療服務申報行政資料衍生指標，按季更新",
+      "source_ids": [
+        "tw34_nhi_antibiotic_rate_20261108"
+      ],
+      "accessed_at": "2026-12-13",
+      "limitations": "案件不等於獨立病人，資料集不是普通感冒專屬統計，也沒有一般民眾個人暴露分母；不以此推算個人罹病機率或細菌併發率。"
+    }
+  ],
+  "unresolved_questions": [
+    "沒有臺灣普通感冒及細菌性併發症的全國代表性個人發生率分母。",
+    "健保抗生素指標是申報案件口徑，無法分辨一般感冒患者或去重病人。",
+    "尚未取得感染症、家庭醫學及臨床藥學專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "感染症",
+      "家庭醫學",
+      "臨床藥學",
+      "醫療品質"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對與獨立撰寫，尚未取得具名且具資格的相關醫療／藥事專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留感冒與不必要抗生素使用問題，改用臺灣健保給付規定、處方藥制度、看診溝通和疾管署求醫警訊；明確界定給付審查不等於自行診斷或刑法。",
+  "topic_fidelity_review": {
+    "decision": "retain_common_cold_antibiotic_question_with_Taiwan_reimbursement_and_care_context",
+    "original_question": "普通感冒別找醫生要抗生素",
+    "reader_content_decision": "保留感冒與不必要抗生素使用問題，改用臺灣健保給付規定、處方藥制度、看診溝通和疾管署求醫警訊；明確界定給付審查不等於自行診斷或刑法。",
+    "excluded_original_content": "不移植中國醫療制度、藥品取得規則或原作對患者／醫師的責任推定；不把抗生素使用件數換算成個人風險。",
+    "reason": "臺灣居民同樣遇到呼吸道感染與抗生素溝通需求，但應依本地健保規定、藥品分級和就醫路徑重寫。"
+  },
+  "cost_time_benefit_assessment": "記錄症狀開始、變化、發燒、呼吸、既有疾病及用藥，向醫師詢問感染診斷線索與回診警訊；不自行買藥、使用剩藥、加減量或只憑黃鼻涕判斷。嚴重呼吸症狀、發紺、胸痛或意識改變立即求醫／撥119。 核對藥袋、記錄症狀或詢問藥師通常不需購買工具；掛號、檢查、交通與替代安排費用依個人情況及院所而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-13",
+    "assessment": "健保署第10節PDF是健保藥品給付規範，分章節清單標示第10節於2026-11-23更新；更新標示不是所有條文同日公布或施行。本文明確將給付規定、專業審查代碼與病人自行診斷／刑責分開。",
+    "instrument": "全民健康保險藥品給付規定第10節及專業審查不予支付理由代碼",
+    "promulgated_at": null,
+    "effective_at": null,
+    "note": "第10節的版本更新日據健保署分章節清單；沒有將其當成個別規定的施行日期。",
+    "effective_date_note": "第10節的版本更新日據健保署分章節清單；沒有將其當成個別規定的施行日期。"
+  }
+}

@@ -8,10 +8,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import retroactive_audit as audit
+from publication_growth_test_support import first_publication_ids
 
 
 ROOT = Path(__file__).resolve().parents[3]
 BASE_REVISION = "65300371b25acc9b3a6a5e27856d74fd6b6198e5"
+FIRST_PUBLICATION_IDS = first_publication_ids(Path(__file__).resolve().parents[3])
 
 ITEM_EDITS = {
     "TW-01-037": [
@@ -209,6 +211,8 @@ class ReaderLanguageCorrections20261207Tests(unittest.TestCase):
         for item_id, previous_entry in base_entries.items():
             current_entry = current_entries[item_id]
             if current_entry == previous_entry:
+                continue
+            if item_id in FIRST_PUBLICATION_IDS:
                 continue
             with self.subTest(rechecked_item=item_id):
                 changed_fields = {

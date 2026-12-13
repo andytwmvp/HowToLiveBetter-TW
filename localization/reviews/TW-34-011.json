@@ -1,0 +1,115 @@
+{
+  "id": "TW-34-011",
+  "reviewer": "ChatGPT（AI協助查核臺灣主管機關、法規、產品標示及原始研究；未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-13",
+  "review_due_at": "2027-03-13",
+  "target_path": "locales/zh-TW/book/ch34/TW-34-011.md",
+  "target_sha256": "ba940cedb9e3821d7778d0546fe730aa7f35427e42b80f62f53a4146218de6cd",
+  "source_reviewed_sha256": "ba940cedb9e3821d7778d0546fe730aa7f35427e42b80f62f53a4146218de6cd",
+  "before_sha256": null,
+  "after_sha256": "ba940cedb9e3821d7778d0546fe730aa7f35427e42b80f62f53a4146218de6cd",
+  "source_bundle_path": "localization/tw-edition/sources/ch34-medication-safety-20261213.json",
+  "source_bundle_sha256": "be404fbc0356f1cd181518a68b8b1242eef8c12770be50792a485b1dc332464a",
+  "source_checks": [
+    {
+      "source_id": "tw34_tfda_alcohol_interactions_20250128",
+      "title": "食藥署：飲酒需謹慎，小心藥品交互作用（2025-01-28）",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t623393",
+      "claim": "食藥署列出metronidazole、co-trimoxazole及cefamandole等可能與酒精交互作用的藥品，建議用藥期間儘量避免飲酒、核對產品仿單並諮詢醫師或藥師；提醒勿自行停藥或減藥，未訂通用療程後等待期。",
+      "supporting_passage": "公告列出上述藥品例子，提醒避免飲酒、查看仿單及諮詢專業人員，且不要因擔心交互作用自行停藥或減藥。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀食藥署2025-01-28用藥提醒，核對列舉成分及建議範圍；未將例子外推至全部抗生素。"
+    },
+    {
+      "source_id": "tw34_tfda_brosym_permit_058156",
+      "title": "食藥署藥品許可證資料：博益欣注射劑（衛部藥製字第058156號）",
+      "url": "https://mcp.fda.gov.tw/im_detail_pdf/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC058156%E8%99%9F",
+      "claim": "食藥署許可資料識別「博益欣注射劑」之許可證與有效成分，供核對產品身份；酒精間隔以產品仿單為準。",
+      "supporting_passage": "許可證資料對應衛部藥製字第058156號博益欣注射劑；其成分為cefoperazone/sulbactam。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀食藥署官方藥品許可證資料頁，核對產品名稱、許可證字號與成分。"
+    },
+    {
+      "source_id": "tw34_tty_brosym_insert_20240521",
+      "title": "博益欣注射劑產品仿單第2版（2024-05-21）",
+      "url": "https://ch.tty.com.tw/rwd1181/store/F3/Brosym.pdf",
+      "claim": "製造商提供的繁體中文第2版仿單明列博益欣注射劑治療期間及療程結束後至少一週避免飲酒；僅適用此產品，不是同類抗生素通則。",
+      "supporting_passage": "仿單標示治療期間及治療結束後至少一週避免飲酒。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀製造商繁體中文產品仿單第2版，核對版本日期、產品成分與酒精警語；限縮為該產品標示。"
+    },
+    {
+      "source_id": "tw34_orire_metronidazole_alcohol_review_2026",
+      "title": "Orire等人：口服metronidazole與酒精交互作用系統性回顧（2026；2025-12-05電子出版）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41366815/",
+      "claim": "系統性回顧搜尋1970年至2024-11-22的文獻，納入11項研究，指出口服metronidazole與酒精相關臨床證據有限且不一致；不能取代臺灣食藥署提醒或產品仿單。",
+      "supporting_passage": "摘要記載搜尋至2024-11-22、納入11項研究，臨床證據有限且結果不一致。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀PubMed摘要與出版資訊，核對研究問題、搜尋截止日期、納入研究數及結論限制。"
+    },
+    {
+      "source_id": "ch01_nfa_ambulance_use_guide_2018",
+      "title": "內政部消防署：消防救護車使用指南",
+      "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+      "claim": "支持呼吸困難、昏厥或意識改變時立即撥119。",
+      "supporting_passage": "消防署指南列呼吸困難、失去意識等立即求援情形，並說明提供地點及患者意識、呼吸狀況。",
+      "accessed_at": "2026-12-12",
+      "retrieval_method": "直接閱讀消防署PDF封面發行資訊、119報案方法及成人與事故急症章節；依文件明示的發行月份記錄版本，不把該指南當成醫療診斷。"
+    }
+  ],
+  "localization_changes": "臺灣食藥署列出部分抗生素與酒精的交互作用例子，沒有通用停藥後間隔；特定cefoperazone/sulbactam產品仿單的至少一週限制只適用該產品，不能推及全類。 原作固定ID及來源版本保留；正文以臺灣產品、健保、急救或頭痛醫療情境獨立撰寫。",
+  "review_method": "首次正式發布。逐條核對原作固定ID、原始標題與正文、manifest原作版本及本批前未完成狀態；直接查讀臺灣官方法規、主管機關規定、產品許可／仿單及原始研究，記錄來源支持主張、資料日期、適用對象與限制。分開統計分母、行政規範及臨床診斷界線，檢查讀者在臺灣可實際採取的行動；沒有可信代表性發生率時不推估。本批是新稿首次發布，不計入歷史條目再審數。",
+  "limits": [
+    "沒有能按抗生素、酒精暴露和藥物時序估算臺灣交互作用發生率的全國分母。口服metronidazole系統性回顧證據不一致，不取代臺灣食藥署提醒或個別產品仿單。",
+    "本次為AI輔助來源查核與獨立撰寫，沒有取得具名專業審閱。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "546cf7c64c963c016dd1a0b7543a64ef5179efed63ab22981944f5d5f0b67c90",
+  "source_ids": [
+    "tw34_tfda_alcohol_interactions_20250128",
+    "tw34_tfda_brosym_permit_058156",
+    "tw34_tty_brosym_insert_20240521",
+    "tw34_orire_metronidazole_alcohol_review_2026",
+    "ch01_nfa_ambulance_use_guide_2018"
+  ],
+  "frequency_assessment": "目前沒有可信且具藥物暴露分母的臺灣全國資料，可估算酒精與抗生素交互作用的個人發生率；通報或個案不能換算個人機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "沒有臺灣抗生素使用者與飲酒時序的全國暴露分母。",
+    "不同成分、劑型及產品仿單的警語可能不同；後續應核對手上產品現行標示。",
+    "尚未取得臨床藥學、感染症及藥物安全專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床藥學",
+      "感染症",
+      "藥物安全"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對與獨立撰寫，尚未取得具名且具資格的相關醫療／藥事專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留抗生素與酒精交互作用的安全問題，以臺灣食藥署列舉成分、產品許可證和繁體中文仿單說明；停藥後至少一週明確限於博益欣cefoperazone/sulbactam注射劑。",
+  "topic_fidelity_review": {
+    "decision": "retain_antibiotic_alcohol_safety_correct_product_specific_interval",
+    "original_question": "用頭孢、甲硝唑這類抗菌藥期間和停藥後7天內不喝酒，藿香正氣水、止咳糖漿這類含酒精的藥也不碰",
+    "reader_content_decision": "保留抗生素與酒精交互作用的安全問題，以臺灣食藥署列舉成分、產品許可證和繁體中文仿單說明；停藥後至少一週明確限於博益欣cefoperazone/sulbactam注射劑。",
+    "excluded_original_content": "不把所有頭孢或metronidazole概括成停藥後七天禁酒，不沿用中國產品、藥水名稱或未核實的跨產品規則。",
+    "reason": "臺灣居民可能遇到聚餐、用藥與含酒精藥品情境；保留主題但以在臺灣可取得產品的官方提醒和個別仿單限定答案。"
+  },
+  "cost_time_benefit_assessment": "先看藥袋有效成分及產品標示，詢問藥師或開藥醫師用藥期間、療程後等待時間與含乙醇產品的注意事項；已飲酒且無嚴重症狀時記錄時間並詢問，不自行停藥／加量；呼吸困難、昏厥或意識改變撥119。 核對藥袋、記錄症狀或詢問藥師通常不需購買工具；掛號、檢查、交通與替代安排費用依個人情況及院所而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-13",
+    "assessment": "食藥署2025-01-28為用藥安全提醒，不是法規；博益欣仿單第2版日期2024-05-21列特定產品至少一週限制。未把衛教公告日或仿單日期說成法規施行日。",
+    "instrument": "食藥署用藥安全公告與博益欣產品仿單（非法律施行日期）",
+    "promulgated_at": null,
+    "effective_at": null,
+    "note": "仿單版本日期僅識別來源版本；用藥前須核對現行產品標示。",
+    "effective_date_note": "仿單版本日期僅識別來源版本；用藥前須核對現行產品標示。"
+  }
+}

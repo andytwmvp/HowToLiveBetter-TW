@@ -1,0 +1,148 @@
+{
+  "id": "TW-34-006",
+  "reviewer": "ChatGPT（AI協助查核臺灣主管機關、法規、產品標示及原始研究；未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-13",
+  "review_due_at": "2027-03-13",
+  "target_path": "locales/zh-TW/book/ch34/TW-34-006.md",
+  "target_sha256": "cd4f17118a47922178ecf71fe07895327265a3bf28fa431993a7a8b571e8dcb9",
+  "source_reviewed_sha256": "cd4f17118a47922178ecf71fe07895327265a3bf28fa431993a7a8b571e8dcb9",
+  "before_sha256": null,
+  "after_sha256": "cd4f17118a47922178ecf71fe07895327265a3bf28fa431993a7a8b571e8dcb9",
+  "source_bundle_path": "localization/tw-edition/sources/ch34-medication-safety-20261213.json",
+  "source_bundle_sha256": "be404fbc0356f1cd181518a68b8b1242eef8c12770be50792a485b1dc332464a",
+  "source_checks": [
+    {
+      "source_id": "tw34_tfda_omeprazole_otc_060479",
+      "title": "食藥署藥品許可證資料：衛部藥製字第060479號「吉賜胃逆延遲釋放微粒膠囊20毫克」",
+      "url": "https://mcp.fda.gov.tw/exportpdf/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC060479%E8%99%9F",
+      "claim": "食藥署許可資料於查閱日列此產品為醫師藥師藥劑生指示藥品，適用18歲以上短期緩解每週至少兩天火燒心；標示每日早餐前20毫克、一次最多14天，兩療程至少間隔4個月。另列出禁用情況，包括對質子幫浦抑制劑過敏、有吞嚥障礙或吞嚥困難，以及正在服用愛滋病毒治療藥物；並列出新發或改變症狀等警訊。產品頁未明示結構化標示版次。",
+      "supporting_passage": "標示用於每週兩天以上火燒心；每日早餐前一次20毫克，最多14天，兩次自行用藥療程至少間隔4個月。產品標示列出對質子幫浦抑制劑過敏、有吞嚥障礙或吞嚥困難、正在服用愛滋病毒治療藥物者不得使用；需整粒吞服並依現行仿單核對警語。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀食藥署藥品許可證官方匯出頁及產品標示欄位；依查閱日記錄許可狀態與內容，不把產品標示外推至同成分其他許可證。"
+    },
+    {
+      "source_id": "tw34_tfda_omeprazole_rx_045016",
+      "title": "食藥署藥品許可證資料：衛署藥製字第045016號「生達」瘍寧膠囊20毫克",
+      "url": "https://mcp.fda.gov.tw/exportpdf/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC045016%E8%99%9F",
+      "claim": "食藥署許可資料列同成分產品為處方藥；截至查閱日許可有效，不能套用另一項指示藥產品的自我用藥標示。",
+      "supporting_passage": "許可資料顯示此奧美拉唑產品屬處方藥；處方療程依醫師診斷及指示。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀食藥署藥品許可證官方匯出頁，核對成分、藥品類別、許可狀態與效期。"
+    },
+    {
+      "source_id": "tw34_tfda_medicine_classification_20250115",
+      "title": "食藥署：成藥、指示藥分不清？藥師來解答！（2025-01-15）",
+      "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t623365",
+      "claim": "食藥署說明處方藥須經醫師診斷開立並由藥事人員調劑，指示藥可依規定於藥局取得；使用指示藥後症狀持續三天以上未改善應儘速就醫，口服抗生素屬處方藥。",
+      "supporting_passage": "食藥署說明處方藥與指示藥取得方式不同，並提醒指示藥使用三天以上未改善應儘速就醫；口服抗生素屬處方藥。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀食藥署用藥分級衛教頁，核對處方藥、指示藥與就醫提醒的原文範圍。"
+    },
+    {
+      "source_id": "tw34_nhi_er_triage_20231225",
+      "title": "健保署：檢傷分類民眾衛教版（2023-07-13發布、2023-12-25更新）",
+      "url": "https://www.nhi.gov.tw/ch/cp-2655-9ad69-2950-1.html",
+      "claim": "健保署民眾版檢傷資料列出大量血便、黑便、嘔血與咖啡色嘔吐物等急診例子；檢傷等級供急診分流，不是居家等待時間。",
+      "supporting_passage": "大量血便、黑便、嘔血或咖啡色嘔吐物列為應由急診評估的情形；分級並非居家觀察倒數。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀健保署民眾版檢傷分類頁，核對消化道出血例子及其用途界線。"
+    },
+    {
+      "source_id": "ch01_nfa_ambulance_use_guide_2018",
+      "title": "內政部消防署：消防救護車使用指南",
+      "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+      "claim": "支持胸痛伴呼吸困難、昏厥或意識改變時的119求援及報案資訊。",
+      "supporting_passage": "消防署指南列呼吸困難、突然胸痛、失去意識等立即求援情形，並提醒報案提供地點和意識、呼吸狀況。",
+      "accessed_at": "2026-12-12",
+      "retrieval_method": "直接閱讀消防署PDF封面發行資訊、119報案方法及成人與事故急症章節；依文件明示的發行月份記錄版本，不把該指南當成醫療診斷。"
+    },
+    {
+      "source_id": "tw34_twb_gerd_study_2024",
+      "title": "臺灣人體生物資料庫研究：胃食道逆流問卷資料分析（2024-05-15）",
+      "url": "https://link.springer.com/article/10.1186/s12876-024-03254-3",
+      "claim": "研究分析臺灣人體生物資料庫2012至2018年蒐集、30至70歲且無癌症病史的121,583名參與者；16,664人自述曾有胃食道逆流。這是特定資料庫樣本的自述比例，不代表全臺盛行率或奧美拉唑自我用藥比例。",
+      "supporting_passage": "樣本121,583人中16,664人自述胃食道逆流（13.7%）；研究對象與自述定義限制其全國代表性。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀研究全文／摘要與方法、樣本和結果表，核對收案期間、年齡與排除條件、分子分母及自述定義；不把資料庫樣本當作全臺抽樣。"
+    }
+  ],
+  "localization_changes": "臺灣奧美拉唑產品分為指示藥與處方藥；只把衛部藥製字第060479號特定指示藥產品的18歲以上、早餐前20毫克及最多14天標示用於短期自我照護，不推及其他同成分藥品。 原作固定ID及來源版本保留；正文以臺灣產品、健保、急救或頭痛醫療情境獨立撰寫。",
+  "review_method": "首次正式發布。逐條核對原作固定ID、原始標題與正文、manifest原作版本及本批前未完成狀態；直接查讀臺灣官方法規、主管機關規定、產品許可／仿單及原始研究，記錄來源支持主張、資料日期、適用對象與限制。分開統計分母、行政規範及臨床診斷界線，檢查讀者在臺灣可實際採取的行動；沒有可信代表性發生率時不推估。本批是新稿首次發布，不計入歷史條目再審數。",
+  "limits": [
+    "臺灣沒有可代表全國的奧美拉唑自我用藥暴露分母。胃食道逆流數據來自特定臺灣人體生物資料庫樣本的自述，不是全臺盛行率或用藥比例；產品標示只對該許可證適用。",
+    "本次為AI輔助來源查核與獨立撰寫，沒有取得具名專業審閱。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c87d3dbd7d54fb8e382be944fdb6321b526aca14e40c1e22750b8eaffdd7ae29",
+  "source_ids": [
+    "tw34_tfda_omeprazole_otc_060479",
+    "tw34_tfda_omeprazole_rx_045016",
+    "tw34_tfda_medicine_classification_20250115",
+    "tw34_nhi_er_triage_20231225",
+    "ch01_nfa_ambulance_use_guide_2018",
+    "tw34_twb_gerd_study_2024"
+  ],
+  "frequency_assessment": "未找到能估算臺灣民眾自行使用奧美拉唑比例的全國資料。臺灣人體生物資料庫研究為30至70歲、無癌症病史的特定參與者自述胃食道逆流盛行比例，不能代表全臺人口、年度新發病例或自我用藥頻率。",
+  "statistics_assessed": [
+    {
+      "indicator": "臺灣人體生物資料庫參與者自述曾有胃食道逆流",
+      "period": "2012至2018年收集；研究2024-05-15發表",
+      "scope": "臺灣人體生物資料庫參與者",
+      "population": "30至70歲、無癌症病史之研究參與者",
+      "numerator": {
+        "value": 16664,
+        "unit": "名自述曾有胃食道逆流者"
+      },
+      "denominator": {
+        "value": 121583,
+        "unit": "名參與者"
+      },
+      "unit": "樣本自述盛行比例",
+      "event_definition": "參與者問卷自述曾有胃食道逆流；不是年度新發病例或奧美拉唑使用",
+      "data_type": "資料庫觀察性研究的問卷資料分析",
+      "source_ids": [
+        "tw34_twb_gerd_study_2024"
+      ],
+      "accessed_at": "2026-12-13",
+      "limitations": "參與者年齡、癌症排除條件及資料庫招募方式限制全國代表性；自述不等於臨床診斷，沒有奧美拉唑自我用藥分母，不能推估全臺盛行率或個人機率。"
+    }
+  ],
+  "unresolved_questions": [
+    "無全國代表性奧美拉唑自我用藥率及產品別暴露分母。",
+    "食藥署匯出頁未明示結構化標示版次，使用前應核對手上產品當期仿單。",
+    "尚未取得消化醫學及臨床藥學專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "消化醫學",
+      "臨床藥學",
+      "藥事"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對與獨立撰寫，尚未取得具名且具資格的相關醫療／藥事專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留火燒心短期用藥與警訊辨識，但依臺灣個別許可證區分指示藥和處方藥，遵循該指示藥產品18歲以上、14天上限及警語；出血和呼吸／心血管警訊採臺灣求援流程。",
+  "topic_fidelity_review": {
+    "decision": "retain_short_term_omeprazole_self_care_with_Taiwan_product_class_and_label",
+    "original_question": "反酸燒心自己買奧美拉唑，最多吃7天；吞嚥困難、嘔血、黑便就直接去醫院",
+    "reader_content_decision": "保留火燒心短期用藥與警訊辨識，但依臺灣個別許可證區分指示藥和處方藥，遵循該指示藥產品18歲以上、14天上限及警語；出血和呼吸／心血管警訊採臺灣求援流程。",
+    "excluded_original_content": "不照搬原作中國產品的7天用藥上限或購買規則，不以簡繁轉換或單一同成分推論取代臺灣許可證核對。",
+    "reason": "臺灣確有特定奧美拉唑指示藥，但同成分產品分類和標示不同；以許可證限定的標示與本地急救入口可保留原題且避免泛化。"
+  },
+  "cost_time_benefit_assessment": "核對外盒／藥袋完整品名、許可證、分類及現行仿單；不確定時問藥師。符合該產品標示者依每日一次、早餐前、整粒吞服、最多14天及至少間隔4個月的限制使用；警訊、症狀惡化或超過三天未改善時儘速就醫。 核對藥袋、記錄症狀或詢問藥師通常不需購買工具；掛號、檢查、交通與替代安排費用依個人情況及院所而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-13",
+    "assessment": "本篇依食藥署藥品許可證及產品標示敘述，不涉及將公告日等同個別標示生效日。060479產品許可資料查閱時列有效至2030-04-15；此日期是許可效期欄位，不是本篇法律施行日期。",
+    "instrument": "藥品許可證與核准產品標示（非法律施行日期）",
+    "promulgated_at": null,
+    "effective_at": null,
+    "note": "使用者應核對手上產品的當期許可證與仿單；未推定不同同成分產品版次相同。",
+    "effective_date_note": "使用者應核對手上產品的當期許可證與仿單；未推定不同同成分產品版次相同。"
+  }
+}

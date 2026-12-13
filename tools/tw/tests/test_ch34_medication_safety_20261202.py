@@ -117,7 +117,10 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
     def test_body_runtime_review_source_bundle_and_hashes_are_bound(self):
         chapter = (ROOT / "locales/zh-TW/book/ch34/README.md").read_text(encoding="utf-8")
         listed = [int(n) for n in re.findall(r"TW-34-(\d{3})\.md", chapter)]
-        self.assertEqual(listed, [1, 2, 3, 4, 5, 8, 12])
+        self.assertEqual(len(listed), len(set(listed)), "章節目錄不可重複列出同一篇文章")
+        self.assertEqual(listed, sorted(listed), "章節目錄須依固定條目 ID 排序")
+        earlier_batch_ids = [1, 2, 3, 4, 5, 8, 12]
+        self.assertEqual([number for number in listed if number in earlier_batch_ids], earlier_batch_ids)
         self.assertEqual(self.bundle["checked_at"], DATE)
         self.assertEqual({row[0] for row in self.bundle["sources"]}, NEW_SOURCE_IDS)
         bundle_hash = digest((ROOT / BUNDLE).read_bytes())
