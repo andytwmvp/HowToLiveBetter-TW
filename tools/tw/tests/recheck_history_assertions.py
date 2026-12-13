@@ -262,17 +262,26 @@ def assert_historical_recheck_record(testcase, item_id, record, *, root=ROOT):
 def assert_tracked_formal_items_follow_append_only_rechecks(
     testcase, baseline_rows, current_rows, appended_rechecks
 ):
-    """Allow a tracked review summary to change only when history was appended.
+    """Allow tracked summaries to follow rechecks without losing older entries.
 
-    Older first-publication tests compare repository state across a pinned
-    baseline. This keeps those tests valid as unrelated, legitimate historical
-    rechecks are appended later, while rejecting unsupported summary edits.
+    The tracked list is ID-ordered, so a newly tracked item can be inserted in
+    order. Existing IDs must retain their relative order; every newly tracked
+    ID must be backed by an appended recheck. A new row records the prior
+    review date and source set, while an updated existing row points to the
+    latest recheck summary.
     """
     baseline_ids = [row["id"] for row in baseline_rows]
     current_ids = [row["id"] for row in current_rows]
     testcase.assertEqual(len(baseline_ids), len(set(baseline_ids)))
     testcase.assertEqual(len(current_ids), len(set(current_ids)))
-    testcase.assertEqual(current_ids, baseline_ids)
+    testcase.assertEqual(current_ids, sorted(current_ids), "追蹤條目須依固定 ID 排序")
+    baseline_id_set = set(baseline_ids)
+    current_id_set = set(current_ids)
+    testcase.assertEqual(
+        [item_id for item_id in current_ids if item_id in baseline_id_set],
+        baseline_ids,
+        "既有追蹤條目須保留原順序",
+    )
 
     baseline_by_id = {row["id"]: row for row in baseline_rows}
     current_by_id = {row["id"]: row for row in current_rows}
@@ -280,23 +289,56 @@ def assert_tracked_formal_items_follow_append_only_rechecks(
     for record in appended_rechecks:
         appended_by_id.setdefault(record["id"], []).append(record)
 
+    added_ids = current_id_set - baseline_id_set
+    testcase.assertTrue(
+        added_ids <= set(appended_by_id),
+        f"新增追蹤條目必須有追加的實質再審紀錄：{sorted(added_ids - set(appended_by_id))}",
+    )
+    for item_id in added_ids:
+        records = appended_by_id[item_id]
+        testcase.assertTrue(records, f"{item_id} 新增追蹤條目必須有實質再審紀錄")
+        latest = records[-1]
+        current = current_by_id[item_id]
+        testcase.assertEqual(current.get("prior_reviewer_date"), latest.get("prior_reviewed_at"), item_id)
+        testcase.assertEqual(current.get("prior_source_ids"), latest.get("previous_source_ids"), item_id)
+        testcase.assertEqual(
+            current.get("new_standard_substantive_review"), latest.get("status"), item_id
+        )
+
     changed_ids = {
         item_id for item_id in baseline_ids
         if baseline_by_id[item_id] != current_by_id[item_id]
+    }
+    recheck_summary_fields = {
+        "prior_reviewer_date",
+        "prior_source_ids",
+        "new_standard_substantive_review",
+        "frequency_applicability",
+        "official_statistics_and_denominators",
     }
     for item_id in changed_ids:
         records = appended_by_id.get(item_id, [])
         testcase.assertTrue(records, f"{item_id} 追蹤摘要變更沒有追加再審紀錄")
         latest = records[-1]
+        baseline = baseline_by_id[item_id]
         current = current_by_id[item_id]
-        if latest.get("reviewed_at") is not None:
-            testcase.assertEqual(current.get("prior_reviewer_date"), latest["reviewed_at"], item_id)
-        if latest.get("source_ids") is not None:
-            testcase.assertEqual(current.get("prior_source_ids"), latest["source_ids"], item_id)
-        if latest.get("status") is not None:
-            testcase.assertEqual(
-                current.get("new_standard_substantive_review"), latest["status"], item_id
-            )
+        changed_fields = {
+            field for field in set(baseline) | set(current)
+            if baseline.get(field) != current.get(field)
+        }
+        testcase.assertTrue(
+            changed_fields <= recheck_summary_fields,
+            f"{item_id} 追蹤摘要含未授權欄位變更：{sorted(changed_fields - recheck_summary_fields)}",
+        )
+        expected_date = latest.get("reviewed_at", baseline.get("prior_reviewer_date"))
+        expected_sources = latest.get("source_ids", baseline.get("prior_source_ids", []))
+        expected_status = latest.get(
+            "status", baseline.get("new_standard_substantive_review")
+        )
+        testcase.assertEqual(current.get("prior_reviewer_date"), expected_date, item_id)
+        testcase.assertEqual(current.get("prior_source_ids", []), expected_sources, item_id)
+        if expected_status is not None:
+            testcase.assertEqual(current.get("new_standard_substantive_review"), expected_status, item_id)
     return changed_ids
 
 
@@ -412,25 +454,19 @@ def _blob_at(root, revision, path):
 def assert_historical_recheck_edge(testcase, root, record, *, merged_revision):
     """驗證歷史批次的前後正文、原審閱、來源及批次審閱快照。"""
     key = record["id"]
+    register = _json_at(root, merged_revision, "localization/retroactive-review-register-20261019.json")
+    matching_records = [row for row in register.get("substantive_rechecks", []) if row == record]
+    testcase.assertEqual(len(matching_records), 1, f"{key} 歷史提交須包含唯一且相同的再審紀錄")
     old_runtime = _json_at(root, record["prior_revision"], "localization/tw-edition/runtime.json")
     new_runtime = _json_at(root, merged_revision, "localization/tw-edition/runtime.json")
     old_item = next(item for item in old_runtime["items"] if item["id"] == key)
     new_item = next(item for item in new_runtime["items"] if item["id"] == key)
-    old_review = _blob_at(root, record["prior_revision"], f"localization/reviews/{key}.json")
-    new_review = _json_at(root, merged_revision, f"localization/reviews/{key}.json")
-
-    testcase.assertEqual(
-        hashlib.sha256(old_review).hexdigest(), record["prior_review_sha256"]
+    testcase.assertTrue(
+        audit._historical_edge_is_valid(root, merged_revision, record, old_item, new_item),
+        f"{key} 歷史提交須完整符合正文、來源、manifest、runtime 及審閱快照契約",
     )
-    testcase.assertEqual(
-        hashlib.sha256(old_item["body"].encode("utf-8")).hexdigest(),
-        record["before_sha256"],
+    historical_old, historical_reviewed = assert_historical_recheck_record(
+        testcase, key, record, root=root
     )
-    testcase.assertEqual(
-        hashlib.sha256(new_item["body"].encode("utf-8")).hexdigest(),
-        record["after_sha256"],
-    )
-    testcase.assertTrue(documented_revision(old_item, new_item, record))
-    testcase.assertEqual(new_review["target_sha256"], record["after_sha256"])
-    testcase.assertEqual(new_review["source_checks"], record["source_checks"])
-    testcase.assertEqual(new_review["limits"], record["limits"])
+    testcase.assertEqual(historical_old, old_item, key)
+    testcase.assertEqual(historical_reviewed, new_item, key)

@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import retroactive_audit as audit
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from recheck_history_assertions import assert_historical_recheck_edge
 from review_contract import ROOT, publication_report, validate_runtime
 
 BASE = "44b11fd28836d4fe109e207088c393629a4fa96c"
@@ -26,6 +27,7 @@ NEW_SOURCE_IDS = {
 BUNDLE = "localization/tw-edition/sources/ch01-highrisk-recheck-20261121.json"
 EVIDENCE = "localization/ch01-highrisk-recheck-20261121.json"
 REGISTER = "localization/retroactive-review-register-20261019.json"
+MERGED_REVISION = "0d27d112740dd9c237387a04f202ff7b4e8fa5d2"
 
 
 def read(path):
@@ -85,7 +87,9 @@ class Ch01HighriskRecheck20261121Tests(unittest.TestCase):
         self.assertNotIn("2025年截至3月16日", poison)
         self.assertNotIn("ch01_co_nfa_2025", poison)
 
-        confined = self.items["TW-01-046"]["body"]
+        historical_runtime = git_json(MERGED_REVISION, "localization/tw-edition/runtime.json")
+        confined = next(item["body"] for item in historical_runtime["items"]
+                        if item["id"] == "TW-01-046")
         self.assertIn("雇主使勞工", confined)
         self.assertIn("先通風、再測定、後作業", confined)
         self.assertIn("通風不會取代測定、隔離、監視及救援安排", confined)
@@ -115,6 +119,12 @@ class Ch01HighriskRecheck20261121Tests(unittest.TestCase):
 
         for item_id in IDS:
             with self.subTest(item_id=item_id):
+                if item_id == "TW-01-046":
+                    assert_historical_recheck_edge(
+                        self, ROOT, self.batch_rows[item_id],
+                        merged_revision=MERGED_REVISION,
+                    )
+                    continue
                 item = self.items[item_id]
                 review = self.reviews[item_id]
                 row = self.batch_rows[item_id]
