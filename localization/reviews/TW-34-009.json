@@ -1,0 +1,232 @@
+{
+  "id": "TW-34-009",
+  "reviewer": "ChatGPT（AI協助查核臺灣主管機關、法規、產品標示及原始研究；未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-13",
+  "review_due_at": "2027-03-13",
+  "target_path": "locales/zh-TW/book/ch34/TW-34-009.md",
+  "target_sha256": "bc12788f508394692effb79f7b6f7b673b7cfc85a9e2f680fee29da0091282ec",
+  "source_reviewed_sha256": "bc12788f508394692effb79f7b6f7b673b7cfc85a9e2f680fee29da0091282ec",
+  "before_sha256": null,
+  "after_sha256": "bc12788f508394692effb79f7b6f7b673b7cfc85a9e2f680fee29da0091282ec",
+  "source_bundle_path": "localization/tw-edition/sources/ch34-medication-safety-20261213.json",
+  "source_bundle_sha256": "be404fbc0356f1cd181518a68b8b1242eef8c12770be50792a485b1dc332464a",
+  "source_checks": [
+    {
+      "source_id": "tw34_ichd3_moh_2018",
+      "title": "國際頭痛疾病分類第3版：藥物過度使用頭痛",
+      "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/",
+      "claim": "ICHD-3將藥物過度使用頭痛列為頭痛至少每月15天、規律過度使用急性頭痛藥超過3個月，且有既存頭痛疾患等診斷條件；藥物類別另有不同門檻。",
+      "supporting_passage": "診斷條件含原有頭痛疾患、每月頭痛至少15天、規律過度使用超過3個月；分類門檻依藥品種類區分。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀國際頭痛學會ICHD-3官方分類頁及主要診斷條件；將診斷門檻與一般用藥安全建議分開。"
+    },
+    {
+      "source_id": "tw34_ichd3_simple_analgesic_2018",
+      "title": "ICHD-3：非鴉片類止痛藥過度使用頭痛",
+      "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-3-simple-analgesic-overuse-headache/",
+      "claim": "ICHD-3簡單止痛藥分類將乙醯胺酚及非類固醇抗發炎藥等非鴉片類止痛藥以每月使用至少15天作為相關診斷門檻，並說明不同非鴉片類品項可合併計算。",
+      "supporting_passage": "非鴉片類簡單止痛藥過度使用門檻為每月15天；不同藥品類別的使用日依該分類合併計算。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀ICHD-3分類頁，核對簡單止痛藥的門檻及合併計算註記。"
+    },
+    {
+      "source_id": "tw34_ichd3_multiple_class_moh_2018",
+      "title": "ICHD-3：未個別超量的多類藥物過度使用頭痛",
+      "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-6-medication-overuse-headache-attributed-to-multiple-drug-classes-not-individually-overused/",
+      "claim": "ICHD-3指出多種急性藥物類別合計每月使用至少10天、持續超過3個月，即使各類未個別超過門檻，也可能符合多類藥物過度使用頭痛分類。",
+      "supporting_passage": "多類藥物使用日合計每月至少10日且持續超過3個月；個別藥物類別可未各自達門檻。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀ICHD-3多類藥物分類頁，核對合計用藥日數與持續期間。"
+    },
+    {
+      "source_id": "tw34_ths_moh_education_2022",
+      "title": "臺灣頭痛學會：什麼是藥物過度使用頭痛？（摘錄2022年民眾衛教手冊）",
+      "url": "https://taiwanheadache.org.tw/headache-treatment/moh/",
+      "claim": "臺灣頭痛學會以臺灣常見止痛藥說明藥物過度使用頭痛及診斷門檻，提醒需由醫療人員依頭痛型態與用藥史評估。",
+      "supporting_passage": "衛教頁以常見止痛藥介紹用藥日數與頭痛惡化可能性，並提醒診斷須結合頭痛史及規律用藥情形。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀臺灣頭痛學會病人衛教頁，核對其對診斷、藥物分類和就醫評估的界線。"
+    },
+    {
+      "source_id": "tw34_ths_acute_migraine_guideline_2026",
+      "title": "臺灣頭痛學會：2026年成人急性偏頭痛藥物治療指引",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13792568/",
+      "claim": "2026臺灣指引針對成人急性偏頭痛，建議乙醯胺酚、NSAIDs、翠普登、麥角衍生物及複方止痛藥每週使用不超過2天，瑞美吉泮可能例外；不適用所有疼痛、年齡或藥物。",
+      "supporting_passage": "指引結語建議成人急性治療藥物包括NSAIDs、乙醯胺酚、翠普登、麥角衍生物及複方止痛藥每週不超過2日，可能例外為rimegepant。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀臺灣頭痛學會指引原文及PubMed／PMC全文，核對成人適用範圍、藥物類別、建議及出版日期。"
+    },
+    {
+      "source_id": "tw34_ths_headache_diary_2022",
+      "title": "臺灣頭痛學會：偏頭痛就醫前應準備哪些資料？",
+      "url": "https://taiwanheadache.org.tw/outpatient-notice/%E5%81%8F%E9%A0%AD%E7%97%9B%E5%B0%B1%E9%86%AB%E5%89%8D%E6%87%89%E6%BA%96%E5%82%99%E9%82%A3%E4%BA%9B%E8%B3%87%E6%96%99%EF%BC%9F",
+      "claim": "臺灣頭痛學會建議看診前記錄頭痛日數、症狀、用藥和效果，供醫療人員評估。",
+      "supporting_passage": "就醫準備資料包括頭痛日記、發作期間、相關症狀及藥物使用情形。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀臺灣頭痛學會病人就醫準備資料頁，核對可記錄的項目。"
+    },
+    {
+      "source_id": "tw34_ths_stroke_warning_2022",
+      "title": "臺灣頭痛學會：嚴重頭痛與中風警訊",
+      "url": "https://taiwanheadache.org.tw/outpatient-notice/%E6%88%91%E6%9C%89%E5%9A%B4%E9%87%8D%E7%9A%84%E9%A0%AD%E7%97%9B%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%AD%E9%A2%A8%E4%BA%86%EF%BC%9F/",
+      "claim": "臺灣頭痛學會衛教說明頭痛伴隨臉歪、單側無力、語言或意識改變等中風警訊應緊急求醫。",
+      "supporting_passage": "突發臉歪、單側手腳無力、說話困難等神經學徵兆需立即接受急症評估。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀臺灣頭痛學會警訊頁，核對症狀與求醫建議。"
+    },
+    {
+      "source_id": "tw34_vghtpe_headache_care",
+      "title": "臺北榮民總醫院：頭痛之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/347",
+      "claim": "臺北榮總列出突然劇烈頭痛、發燒合併頸部僵硬、意識改變、肢體無力或麻木、步態不穩及視覺改變等應儘速評估的警訊。",
+      "supporting_passage": "衛教列出突然劇烈頭痛、頸僵發燒、意識或肢體神經症狀及視力變化等警訊。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接閱讀臺北榮總健康衛教頁，核對頭痛急症警訊。"
+    },
+    {
+      "source_id": "ch01_nfa_ambulance_use_guide_2018",
+      "title": "內政部消防署：消防救護車使用指南",
+      "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+      "claim": "支持突然劇烈頭痛、臉歪、言語困難及單側無力等應立即119求援。",
+      "supporting_passage": "指南將突然劇烈且從未發生過的頭痛、臉歪、說話困難、單側無力列為急救求援情境。",
+      "accessed_at": "2026-12-12",
+      "retrieval_method": "直接閱讀消防署PDF封面發行資訊、119報案方法及成人與事故急症章節；依文件明示的發行月份記錄版本，不把該指南當成醫療診斷。"
+    },
+    {
+      "source_id": "tw34_taipei_community_headache_2001",
+      "title": "臺北成人社區頭痛調查（1997–1998年資料，2001年發表）",
+      "url": "https://journals.sagepub.com/doi/10.1046/j.1468-2982.2001.00294.x",
+      "claim": "大臺北社區兩階段抽樣調查於1997年8月至1998年6月訪問3,377名15歲以上居民，其中108人有慢性每日頭痛，37人符合當時較嚴格的Silberstein–Lipton藥物過度使用標準。屬舊時期、區域樣本及舊分類，不是現行全臺盛行率。",
+      "supporting_passage": "研究期間1997-08至1998-06；3,377名15歲以上受訪者中108名慢性每日頭痛、37名按當時標準藥物過度使用。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "核對期刊公開摘要與可讀研究索引的調查地區、期間、樣本數和結果；明確標示舊診斷分類及非全國代表性。"
+    },
+    {
+      "source_id": "tw34_taiwan_adolescent_headache_2006",
+      "title": "臺灣青少年頭痛調查（五所國中，2000年資料；2006年發表）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16434652/",
+      "claim": "2000年五所國中12至14歲學生調查納入7,900人，122人符合當時慢性每日頭痛定義；原研究報告24人有藥物過度使用，採用舊標準，不能代表目前全臺青少年。",
+      "supporting_passage": "五所國中12至14歲學生7,900人中122人符合慢性每日頭痛；其中24人按研究當時定義列為藥物過度使用。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接核對PubMed研究摘要／索引欄位及樣本方法，記錄學校數、年齡、收案年與分母；不將舊樣本外推為目前全臺比例。"
+    },
+    {
+      "source_id": "tw34_taiwan_moh_review_2008",
+      "title": "Wang與Fuh：臺灣藥物過度使用頭痛回顧（2008）",
+      "url": "https://journals.sagepub.com/doi/10.1111/j.1468-2982.2008.01733.x",
+      "claim": "回顧臺北、金門及青少年舊調查，說明2001年成人社區調查的37/3,377及37/108，以及青少年研究的24人舊標準和6人較嚴格Silberstein–Lipton標準。分類及樣本年代限制其目前適用性。",
+      "supporting_passage": "回顧表列成人3,377名樣本、108名慢性每日頭痛與37名舊標準過度使用；青少年24名舊標準個案中，較嚴格標準為6名。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "核對期刊公開摘要與研究回顧可讀欄位，對照其中所列原始樣本、舊ICHD-2與Silberstein–Lipton分類差異；不視為現行全國調查。"
+    }
+  ],
+  "localization_changes": "區分ICHD-3診斷分類門檻與一般用藥安全建議；成人急性偏頭痛的臺灣2026指引不宜超過每週兩天急性治療，但不外推至所有疼痛、藥物或年齡。 原作固定ID及來源版本保留；正文以臺灣產品、健保、急救或頭痛醫療情境獨立撰寫。",
+  "review_method": "首次正式發布。逐條核對原作固定ID、原始標題與正文、manifest原作版本及本批前未完成狀態；直接查讀臺灣官方法規、主管機關規定、產品許可／仿單及原始研究，記錄來源支持主張、資料日期、適用對象與限制。分開統計分母、行政規範及臨床診斷界線，檢查讀者在臺灣可實際採取的行動；沒有可信代表性發生率時不推估。本批是新稿首次發布，不計入歷史條目再審數。",
+  "limits": [
+    "臺灣現有頭痛及藥物過度使用資料為1997–2000年的區域或學校樣本，採舊診斷標準，不能代表目前全臺盛行率或個人風險。2026每週兩日建議限成人急性偏頭痛治療，不等同ICHD-3診斷門檻。",
+    "本次為AI輔助來源查核與獨立撰寫，沒有取得具名專業審閱。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "0e902bc115ac44fc6a623ade2405fb14f805f3970242543c8685609c0a41297b",
+  "source_ids": [
+    "tw34_ichd3_moh_2018",
+    "tw34_ichd3_simple_analgesic_2018",
+    "tw34_ichd3_multiple_class_moh_2018",
+    "tw34_ths_moh_education_2022",
+    "tw34_ths_acute_migraine_guideline_2026",
+    "tw34_ths_headache_diary_2022",
+    "tw34_ths_stroke_warning_2022",
+    "tw34_vghtpe_headache_care",
+    "ch01_nfa_ambulance_use_guide_2018",
+    "tw34_taipei_community_headache_2001",
+    "tw34_taiwan_adolescent_headache_2006",
+    "tw34_taiwan_moh_review_2008"
+  ],
+  "frequency_assessment": "臺灣舊社區／學校調查可描述當時特定樣本與舊分類，無法代表目前全臺。尚未找到採ICHD-3且具全國代表性的臺灣盛行率資料；不得用舊樣本推算個人發生率。",
+  "statistics_assessed": [
+    {
+      "indicator": "大臺北成人社區慢性每日頭痛與藥物過度使用頭痛（舊Silberstein–Lipton分類）",
+      "period": "1997-08至1998-06調查；2001年發表",
+      "scope": "大臺北社區兩階段抽樣",
+      "population": "15歲以上3,377名受訪者",
+      "numerator": {
+        "value": 108,
+        "unit": "名慢性每日頭痛者；其中37名符合當時舊藥物過度使用標準"
+      },
+      "denominator": {
+        "value": 3377,
+        "unit": "名15歲以上受訪者"
+      },
+      "unit": "樣本人數及比例；舊分類",
+      "event_definition": "調查依當時定義辨識慢性每日頭痛108人，舊Silberstein–Lipton標準藥物過度使用37人；成人MOH為37/3377約1.1%，於CDH中37/108約34%。",
+      "data_type": "區域性兩階段社區抽樣問卷研究；歷史觀察資料",
+      "source_ids": [
+        "tw34_taipei_community_headache_2001",
+        "tw34_taiwan_moh_review_2008"
+      ],
+      "accessed_at": "2026-12-13",
+      "limitations": "研究年代早、僅大臺北、採舊診斷標準，非目前全國代表性盛行率；不能推估個人風險或以ICHD-3重新分類。"
+    },
+    {
+      "indicator": "臺灣青少年慢性每日頭痛及藥物過度使用（舊ICHD-2與研究分類）",
+      "period": "2000年調查；2006年原始研究及2008年回顧發表",
+      "scope": "五所臺灣國中",
+      "population": "12至14歲7,900名學生",
+      "numerator": {
+        "value": 24,
+        "unit": "名按原研究舊標準報告藥物過度使用者；其中122名符合慢性每日頭痛，2008回顧依較嚴格Silberstein–Lipton標準列6名"
+      },
+      "denominator": {
+        "value": 7900,
+        "unit": "名12至14歲學生"
+      },
+      "unit": "學校樣本個案數及比例；歷史定義",
+      "event_definition": "原研究122/7900符合慢性每日頭痛，24人有藥物過度使用；2008回顧依不同舊分類嚴格標準為6人。",
+      "data_type": "五所學校問卷樣本；舊診斷分類及後續回顧重分類",
+      "source_ids": [
+        "tw34_taiwan_adolescent_headache_2006",
+        "tw34_taiwan_moh_review_2008"
+      ],
+      "accessed_at": "2026-12-13",
+      "limitations": "非全臺抽樣、資料已久、只含12至14歲學生；24人與6人採不同舊標準，不能互換或代表現行ICHD-3盛行率。"
+    }
+  ],
+  "unresolved_questions": [
+    "沒有使用ICHD-3且具全國代表性的臺灣盛行率調查。",
+    "成人及青少年歷史研究年代、取樣和舊分類限制外推；個別診斷須由醫師判斷。",
+    "尚未取得頭痛醫學／神經內科及臨床藥學專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "神經內科／頭痛醫學",
+      "臨床藥學",
+      "藥事"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對與獨立撰寫，尚未取得具名且具資格的相關醫療／藥事專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留頭痛與頻繁急性止痛藥使用的關聯，改以ICHD-3診斷分類、臺灣成人急性偏頭痛2026指引、頭痛日記與急症警訊分開說明；以台灣舊樣本提供歷史背景並清楚限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_headache_analgesic_overuse_topic_correct_diagnostic_vs_safety_thresholds",
+    "original_question": "止痛藥一個月別吃超過15天，複方止痛藥別超過10天，不然頭痛可能就是藥吃出來的",
+    "reader_content_decision": "保留頭痛與頻繁急性止痛藥使用的關聯，改以ICHD-3診斷分類、臺灣成人急性偏頭痛2026指引、頭痛日記與急症警訊分開說明；以台灣舊樣本提供歷史背景並清楚限制。",
+    "excluded_original_content": "不把原作各類藥物日數簡化成所有人通用安全上限，不沿用未有臺灣依據的個人發生率，也不將舊ICHD-2樣本當成現況。",
+    "reason": "臺灣有頭痛醫療與本地研究，主題具有實際價值；須保留研究問題並更新分類、指引和證據年代。"
+  },
+  "cost_time_benefit_assessment": "記錄頭痛日期、症狀、每種藥名／成分、劑量和使用日，帶至家庭醫學科或神經內科；不要為等記錄完整而延誤急症，也不要自行突然停用鴉片類或長期處方藥。突發劇烈或神經學警訊立即急診，臉歪、無力或說話困難撥119。 核對藥袋、記錄症狀或詢問藥師通常不需購買工具；掛號、檢查、交通與替代安排費用依個人情況及院所而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-13",
+    "assessment": "ICHD-3為診斷分類、臺灣頭痛學會指引為專業治療建議，均非法律或法規施行日期；成人適用界線已在正文說明。",
+    "instrument": "ICHD-3診斷分類與臺灣頭痛學會臨床指引（非法律）",
+    "promulgated_at": null,
+    "effective_at": null,
+    "note": "2026指引的發表日期為2026-09-11（期刊卷期2026-11）；未稱為法規或法律施行日。",
+    "effective_date_note": "2026指引的發表日期為2026-09-11（期刊卷期2026-11）；未稱為法規或法律施行日。"
+  }
+}
