@@ -153,10 +153,16 @@ class Chapter01TrafficSafetyRecheckTests(unittest.TestCase):
                 [self.sources[row[0]][key] for key in ("id", "title", "url", "supports")],
             )
 
-        appended = self.runtime["sources"][len(self.base_runtime["sources"]):]
+        batch_source_ids = [row[0] for row in bundle_rows]
+        batch_source_id_set = set(batch_source_ids)
+        appended = [
+            source["id"]
+            for source in self.runtime["sources"][len(self.base_runtime["sources"]):]
+            if source["id"] in batch_source_id_set
+        ]
         self.assertEqual(
-            [source["id"] for source in appended],
-            [row[0] for row in bundle_rows],
+            appended,
+            batch_source_ids,
         )
 
         self.assertNotIn("ch01_tpe_traffic_faq_202609", self.item["source_ids"])

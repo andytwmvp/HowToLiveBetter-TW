@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from recheck_history_assertions import assert_historical_recheck_edge
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history
 
@@ -25,6 +26,7 @@ NEW_SOURCE_IDS = {
     "aid_firefighter_injury_report_111",
     "aid_civil_law_150_recheck_20261106",
 }
+MERGED_REVISION = "6a7c41f2759184485601c3af9bf14c2e8f218efc"
 
 
 def read_json(path):
@@ -76,6 +78,12 @@ class Chapter13LightningRescueRecheckTests(unittest.TestCase):
 
         for item_id in ITEM_IDS:
             with self.subTest(item_id=item_id):
+                if item_id == "TW-13-032":
+                    assert_historical_recheck_edge(
+                        self, ROOT, self.batch_items[item_id],
+                        merged_revision=MERGED_REVISION,
+                    )
+                    continue
                 item = self.items[item_id]
                 record = self.batch_items[item_id]
                 review = self.reviews[item_id]
@@ -161,14 +169,30 @@ class Chapter13LightningRescueRecheckTests(unittest.TestCase):
 
     def test_taiwan_frequency_and_safety_distinctions_are_explicit(self):
         lightning = self.items["TW-13-032"]["body"]
+        historical_runtime = json.loads(
+            subprocess.check_output(
+                ["git", "show", f"{MERGED_REVISION}:localization/tw-edition/runtime.json"],
+                cwd=ROOT,
+                text=True,
+            )
+        )
+        historical_lightning = next(
+            item["body"] for item in historical_runtime["items"]
+            if item["id"] == "TW-13-032"
+        )
         rescue = self.items["TW-13-039"]["body"]
-        self.assertIn("一聽見雷聲或看到閃電", lightning)
-        self.assertIn("QPEplus", lightning)
-        self.assertIn("不能把年報未列出可辨認的雷擊死因項目解讀成零死亡", lightning)
-        self.assertIn("沒有可與戶外活動人次配對的雷擊傷亡發生率", lightning)
-        self.assertNotIn("臺灣國家公園", lightning)
-        self.assertIn("蹲低只能作為無處可躲時的最後手段", lightning)
-        self.assertIn("最後一次雷聲或閃電後30分鐘", lightning)
+        self.assertIn("一聽見雷聲或看到閃電", historical_lightning)
+        self.assertIn("QPEplus", historical_lightning)
+        self.assertIn("不能把年報未列出可辨認的雷擊死因項目解讀成零死亡", historical_lightning)
+        self.assertIn("沒有可與戶外活動人次配對的雷擊傷亡發生率", historical_lightning)
+        self.assertIn("蹲低只能作為無處可躲時的最後手段", historical_lightning)
+        self.assertIn("最後一次雷聲或閃電後30分鐘", historical_lightning)
+        self.assertIn("登山前先規劃避難與撤退", lightning)
+        self.assertIn("下載離線地圖", lightning)
+        self.assertIn("留守聯絡人", lightning)
+        self.assertIn("沒有可將臺灣雷擊傷亡與登山、戲水、戶外運動或通勤暴露人次配對的統計", lightning)
+        self.assertNotIn("臺灣每年約3至4人", lightning)
+        self.assertNotIn("lightning_nps_2025", self.items["TW-13-032"]["source_ids"])
         self.assertIn("2013年1月18日生效", rescue)
         self.assertIn("2023年7月1日施行", rescue)
         self.assertIn("205件事件", rescue)

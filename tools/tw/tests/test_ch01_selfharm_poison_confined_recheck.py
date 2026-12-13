@@ -126,12 +126,12 @@ class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
 
         confined = items["TW-01-046"]["body"]
         self.assertIn("第29-1至29-7條", confined)
-        self.assertIn("雇主使勞工", confined)
-        self.assertIn("一般住戶取得許可後自行下槽", confined)
+        self.assertIn("雇主安排勞工進入", confined)
+        self.assertIn("不是一般住戶取得進入許可後自行下槽的依據", confined)
         self.assertIn("先通風、再測定、後作業", confined)
         self.assertNotIn("2027-01-01施行", confined)
-        self.assertIn("113年（2024）列2件事故、2人死亡", confined)
-        self.assertIn("沒有進入作業人次分母", confined)
+        self.assertIn("113年（2024）列出2件重大職災、2人死亡", confined)
+        self.assertIn("沒有局限空間作業人次或工時分母", confined)
 
     def test_sources_retirements_and_batch_progress_snapshot(self):
         source_batch = read(

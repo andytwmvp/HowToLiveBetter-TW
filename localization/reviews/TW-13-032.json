@@ -1,69 +1,227 @@
 {
   "id": "TW-13-032",
-  "reviewer": "ChatGPT（AI輔助逐主張來源核對；非獨立專業簽證）",
+  "reviewer": "AI輔助逐主張核對臺灣消防、氣象、國家公園與統計來源；尚未取得獨立專業審閱",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-06",
-  "review_due_at": "2027-02-06",
+  "reviewed_at": "2026-12-13",
+  "review_due_at": "2027-03-13",
   "target_path": "locales/zh-TW/book/ch13/TW-13-032.md",
-  "target_sha256": "0392b8e8abbe10a92892822badc083d9a0b96ced00a8437a5402af57e36d62d0",
+  "target_sha256": "1dda0366e0bf73704698980f025d1aa2fc7949674e65eeb71a9153e34c085e07",
   "source_checks": [
     {
       "url": "https://fsm.119.gov.taipei/w/fsm119/OtherDisasters_21103020191025470",
       "claim": "聽到雷聲或看到閃電時進入堅固建築物或封閉車廂，並避開稜線、孤立高物、開闊處及水域。",
-      "supporting_passage": "臺北市消防局防災科學教育館頁面建議聽到雷聲或看到烏雲接近時進入建築物或汽車、公車內部，並遠離山頂、稜線、孤立樹木、空曠地及水域；本篇只把建築物及車廂作為掩蔽建議，不把蹲低當成可靠避難處。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "直接讀取消防局官方 HTML 正文及相關防護建議；未把其中降低姿勢的說法當成可留在戶外的安全保證。"
+      "supporting_passage": "非逐字引文摘要：臺北市消防局頁面提醒聽到雷聲或看到烏雲接近時，進入建築物或車內，遠離稜線、孤立高物、空曠地和水域；頁面也提及蹲低，但本文不把戶外蹲低說成安全避難。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13直接重讀臺北市消防局防災科學教育館頁面，核對雷聲時進入建築或車內及避開稜線、孤立高物、空曠地和水域的建議。",
+      "source_id": "lightning_taipei_fire"
     },
     {
       "url": "https://www.weather.gov/safety/lightning-safety-overview",
       "claim": "進入堅固建築或封閉硬頂車，室內避開電線、水管及窗戶，最後雷聲或閃電後至少等待30分鐘；雷擊傷者不會殘留電荷。",
-      "supporting_passage": "美國國家氣象局頁面建議在第一聲雷或可見雷電時進入有實質防護的建築或封閉硬頂車，室內避開電器、電話線路、水管和窗戶，最後一次雷聲或閃電後至少等待30分鐘；遭雷擊的人不會帶有殘餘電荷。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "直接讀取美國國家氣象局安全頁面；僅作一般防護方法的補充來源，不當作臺灣法規或臺灣發生率。"
+      "supporting_passage": "非逐字引文摘要：美國國家氣象局建議雷雨時儘速進入堅固建築或封閉硬頂車，室內避開水管、插電設備、門窗；最後雷聲或閃電後等30分鐘再外出，並說明雷擊傷者不會帶電。本文採臺灣119求援方式。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13直接重讀美國國家氣象局官方安全頁，核對可靠掩蔽、室內避開水管和電器、最後雷聲或閃電後等待30分鐘、傷者不帶電等主張；僅作一般安全資料，不套用美國求援電話或臺灣發生率。",
+      "source_id": "disaster_nws_overview"
     },
     {
       "url": "https://www.weather.gov/safety/lightning-tips",
       "claim": "雷雨時沒有安全的戶外位置；無掩蔽時遠離高點、孤樹、水域及懸崖突出處，降低姿勢只是最後手段。",
-      "supporting_passage": "美國國家氣象局說明雷雨時戶外沒有安全處所，應離開稜線、孤立樹木、水面、峭壁及懸崖下方突出處；找不到掩蔽時可降低身體暴露，但不能把此作法視為安全或取代尋找室內掩蔽。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "直接讀取美國國家氣象局室內、戶外及最後手段的雷擊安全段落；不把低姿勢說成避雷保證。"
+      "supporting_passage": "非逐字引文摘要：美國國家氣象局指出雷雨時戶外沒有安全處所；無掩蔽時離開稜線和水域、不要躺平、不要躲孤樹或懸崖突出處。這些是降低暴露的最後手段，不能替代可靠掩蔽。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13直接重讀美國國家氣象局官方戶外最後手段段落，確認降低暴露方式不能取代安全掩蔽，也不把其轉作臺灣法定程序。",
+      "source_id": "disaster_nws_tips"
     },
     {
       "url": "https://qpeplus.cwa.gov.tw/",
       "claim": "中央氣象署提供閃電觀測及劇烈天氣即時資訊，可作為出發前和活動中的監測入口。",
-      "supporting_passage": "中央氣象署 QPEplus 官方入口提供新一代劇烈天氣監測產品及閃電觀測導覽；即時監測只能協助查看已觀測到的現象，頁面無標記或未收到警示不代表戶外安全。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "直接開啟中央氣象署官方即時監測入口並確認目前可用的閃電產品；未將即時觀測作為預測或保證。"
+      "supporting_passage": "非逐字引文摘要：中央氣象署QPEplus為劇烈天氣監測入口，可查看閃電觀測等產品；即時觀測是已偵測現象，不是個人傷亡風險或安全保證。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13開啟中央氣象署QPEplus官方監測入口，確認其提供劇烈天氣監測；即時觀測不作未來安全保證。",
+      "source_id": "lightning_cwa_qpeplus_20261106"
     },
     {
       "url": "https://www.cwa.gov.tw/Data/data_catalog/3-1-1.pdf",
       "claim": "臺灣本島、離島及鄰近海域的監測產品記錄閃電時間、位置及型態，資料以5分鐘更新過去1小時觀測。",
-      "supporting_passage": "中央氣象署規格說明閃電落雷監測網涵蓋臺灣本島與離島及鄰近海域，記錄雲對地與雲間閃電的時間、位置及型態，產品每5分鐘更新前1小時資料；這是觀測產品規格，不是人員傷亡統計。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "直接讀取中央氣象署 2026-01-08 版產品規格 PDF 的範圍、欄位及更新頻率。"
+      "supporting_passage": "非逐字引文摘要：中央氣象署2026-01-08產品規格說明監測網涵蓋臺灣本島、離島及鄰近海域，記錄閃電時間、位置和雲對地／雲間型態；資料每5分鐘更新，內容為過去1小時觀測，不是人員傷亡資料。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13直接讀取中央氣象署2026-01-08產品規格PDF，核對監測範圍、時間位置型態欄位、五分鐘更新及過去一小時資料用途。",
+      "source_id": "lightning_cwa_observation_spec_20261106"
     },
     {
       "url": "https://www.cwa.gov.tw/Data/data_catalog/6-4-2.pdf",
       "claim": "大雷雨即時訊息用於局部短時劇烈天氣提醒，可能涉及雷擊、強降雨、強陣風及冰雹。",
-      "supporting_passage": "中央氣象署 2026-03-02 版規格將大雷雨即時訊息定義為短時間、局部區域的劇烈天氣產品，可提醒雷擊、強降雨、強陣風及冰雹；告警範圍和發布條件不表示未收到警示的地方必然安全。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "直接讀取中央氣象署大雷雨產品規格 PDF，核對事件類型、範圍及警示方式。"
+      "supporting_passage": "非逐字引文摘要：中央氣象署2026-03-02規格將大雷雨即時訊息定位為短延時、小區域劇烈天氣警示，可涵蓋雷擊、強降雨、強陣風及冰雹；未收到訊息不代表沒有危險。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13直接讀取中央氣象署2026-03-02產品規格PDF，核對大雷雨訊息的短延時、小區域用途與警示類型。",
+      "source_id": "lightning_cwa_thunder_alert_20261106"
     },
     {
       "url": "https://dep.mohw.gov.tw/dos/fp-5069-87715-113.html",
       "claim": "114年死因年報沒有戶外活動暴露人次，不能從沒有辨認出雷擊專項列推論零死亡或計算個人機率。",
-      "supporting_passage": "衛生福利部114年死因統計年報提供全國死因資料，但沒有可與登山、戲水、戶外運動或通勤暴露人次配對的雷擊分母；本次檢視的工作簿未找到可辨認的雷擊專項欄位，因此不把未列出解讀成零死亡。",
-      "accessed_at": "2026-11-06",
-      "retrieval_method": "直接讀取年報頁面並下載檢視官方工作簿的表格欄位；未取得雷擊暴露分母，也不推估死亡數。"
+      "supporting_passage": "非逐字引文摘要：衛福部114年死因統計年報提供人口死因資料，與戶外活動暴露人次不配對，不能換算每次登山、戲水、戶外運動或通勤的雷擊風險。本次檢視官方XLSX工作表字串，未找到雷擊相關字詞；此結果不證明零死亡。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13從衛福部統計處官方年報頁重新下載XLSX，檢視工作簿71張工作表的文字欄位；本次未找到「雷擊、雷電、閃電、X33」字詞。這只記錄表格字串檢視結果，不推論零死亡；年報也沒有戶外活動暴露分母。",
+      "source_id": "lightning_mohw_death_stats_114"
+    },
+    {
+      "source_id": "lightning_nps_mountain_plan_20260613",
+      "title": "內政部國家公園署：登山活動準備與撤退計畫（2026-06-13）",
+      "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/news/33530",
+      "claim": "國家公園署建議行前查天氣、下載離線地圖、分享路線與撤退計畫，雷雨時暫避且不強行登頂。",
+      "supporting_passage": "非逐字引文摘要：國家公園署2026-06-13登山公告建議留守聯絡、下載離線地圖、交代行程與撤退計畫、留意天氣；遇雷雨或暴雨找安全地點暫避，不強行登頂。這是山域準備建議，不是雷擊傷亡統計。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13重讀國家公園署官方登山公告，核對天氣評估、離線地圖、留守、行程和撤退計畫、雷雨暫避及取消登頂建議。"
+    },
+    {
+      "source_id": "lightning_nps_weather_trail_20260608",
+      "title": "內政部國家公園署：梅雨期間戶外及登山活動安全（2026-06-08）",
+      "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/news/33518",
+      "claim": "國家公園署建議登山前查天氣預報與步道開放狀況並評估風險。",
+      "supporting_passage": "非逐字引文摘要：國家公園署2026-06-08公告提醒登山前查最新天氣及步道開放資訊，並依降雨與路況評估活動風險；沒有提供雷擊傷亡率或活動暴露分母。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "2026-12-13重讀國家公園署官方梅雨及登山公告，核對最新天氣預報、步道開放資訊與活動風險評估提醒。"
+    },
+    {
+      "source_id": "lightning_hike_open_status_20261213",
+      "title": "內政部國家公園署：臺灣登山申請一站式服務網—登山路線開放狀態",
+      "url": "https://hike.taiwan.gov.tw/open.aspx",
+      "claim": "行前可由官方入口查部分登山路線的開放或管制狀態；未列路線或狀態臨時變動時仍須確認實際管理機關。",
+      "supporting_passage": "非逐字引文摘要：國家公園署一站式服務網設有「登山路線開放狀態」頁，列出管理機關、路線、可否申請及路線現況；網站說明整合特定國家公園、林業及自然保育署與警政署服務，並非所有路線的單一即時管制來源。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接開啟官方路線開放狀態頁，核對管理機關篩選、路線現況欄位及服務整合範圍；將未涵蓋路線及臨時變動列為讀者查核限制。"
+    },
+    {
+      "source_id": "lightning_hike_county_weather_20261213",
+      "title": "內政部國家公園署：臺灣登山申請一站式服務網—各縣市天氣預報",
+      "url": "https://hike.taiwan.gov.tw/information_2.aspx",
+      "claim": "官方入口提供以中央氣象署資料為來源的各縣市天氣預報，適合作為行前規劃參考。",
+      "supporting_passage": "非逐字引文摘要：頁面列出臺灣各縣市及外島預報，並註明資料來源為中央氣象署、實際資料以中央氣象署為準；此為縣市預報，不保證代表山區路線或山頂的局部即時天氣。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接開啟官方縣市天氣預報頁，核對縣市範圍及中央氣象署來源註記；沒有將預報點位解讀成全線山區預報。"
+    },
+    {
+      "source_id": "lightning_hike_np_weather_20261213",
+      "title": "內政部國家公園署：臺灣登山申請一站式服務網—國家公園天氣資訊",
+      "url": "https://hike.taiwan.gov.tw/information_3.aspx",
+      "claim": "官方入口提供玉山、雪霸及太魯閣國家公園部分地點的天氣資訊，供行前參考。",
+      "supporting_passage": "非逐字引文摘要：頁面分列玉山、雪霸及太魯閣國家公園內的遊客中心、登山服務中心或管理站天氣欄位，並標示資料來源為中央氣象署；這些代表點資訊不等同每條步道和山頂的即時狀況。",
+      "accessed_at": "2026-12-13",
+      "retrieval_method": "直接開啟官方國家公園天氣資訊頁，核對三個國家公園及展示點位、中央氣象署來源註記；明確保留地點代表性限制。"
     }
   ],
-  "localization_changes": "改以聽到雷聲或看到閃電立即尋找堅固建築物或封閉硬頂車為主；補入臺灣機車、山域、水域及日常戶外情境、中央氣象署即時觀測和大雷雨訊息入口、室內風險、等待30分鐘與傷者119處理。移除不可靠的國家公園舊頁來源及編輯流程文字，並將CWA事件觀測、MOHW死因統計和個人暴露風險分開說明。；補充臺灣官方統計未提供可與戶外活動暴露人次配對的雷擊傷亡發生率，避免讀者把缺少分母誤讀為個人風險估計。",
-  "review_method": "逐段檢查固定ID原作主題、基準正文及來源；直接核對臺灣官方產品、法規條文與沿革、服務頁和行政統計，區分觀測事件、執勤人員事件、一般民眾暴露及個人發生率；不以檢索片段或未讀附件作結論。",
+  "localization_changes": "保留雷雨與雷擊避難固定主題，不以外國情境取代；新增臺灣山區行前查天氣與步道、留守聯絡、離線地圖及撤退規劃。重核氣象署、消防、國家公園與死因年報入口；保留活動暴露分母不足的限制，移除以美國傷亡數推估臺灣每年傷亡的說法。 補入登山路線開放狀態、縣市天氣與國家公園天氣的官方即時查詢入口，並說明路線涵蓋及天氣點位限制。",
+  "review_method": "重讀固定ID原題、正文、舊review與歷史；直接核對臺北市消防局、中央氣象署產品規格與入口、衛福部死因年報、美國國家氣象局及國家公園署兩篇公告。核對掩蔽、產品用途、山域準備和分母，不把閃電事件換算成傷亡機率。 直接檢視國家公園署登山一站式服務的路線開放、縣市預報及國家公園天氣頁，核對管理機關範圍、中央氣象署資料來源與預報點位限制。",
   "limits": [
-    "目前沒有能與臺灣戶外活動暴露人次配對的雷擊傷亡資料；中央氣象署閃電觀測及衛福部死因統計都不能換算個人風險，也不能由統計表未列出可辨認的雷擊死因推論零死亡。最後雷聲或閃電後等30分鐘是美國國家氣象局的一般安全建議，不是臺灣法定等待時間。",
-    "文件所列臺灣每年約3至4人死亡及受傷人數，是從美國急診野外醫學委員會的美國死亡數推估，沒有臺灣死亡原始分子或戶外暴露分母；同頁另把山洞、騎樓、睡墊和蹲低列為做法，不能作可靠避雷掩蔽保證。",
-    "獨立氣象、消防、醫療及山域安全專業審閱尚未取得。"
+    "沒有可將臺灣雷擊傷亡與戶外活動暴露人次配對的風險率；氣象觀測不是傷亡統計。",
+    "先前以美國資料推估臺灣每年3至4人死亡或其他傷亡，沒有臺灣分子及活動暴露分母，本次移除。",
+    "雷聲或閃電後等待30分鐘是NWS一般建議，不是臺灣法定時間；現場管理者或主管機關指示優先。",
+    "國家公園署公告是山域準備建議，不是全臺雷擊研究或個人風險資料。",
+    "尚未取得獨立氣象、消防救護、醫療或山域安全專業審閱。",
+    "登山一站式服務網只整合特定機關及路線；未列路線、臨時管制與現地天氣仍須向實際管理機關或現場公告確認。"
   ],
-  "source_reviewed_sha256": "0392b8e8abbe10a92892822badc083d9a0b96ced00a8437a5402af57e36d62d0",
-  "reader_copy_cleanup": null
+  "source_reviewed_sha256": "1dda0366e0bf73704698980f025d1aa2fc7949674e65eeb71a9153e34c085e07",
+  "reader_copy_cleanup": null,
+  "before_sha256": "0392b8e8abbe10a92892822badc083d9a0b96ced00a8437a5402af57e36d62d0",
+  "after_sha256": "1dda0366e0bf73704698980f025d1aa2fc7949674e65eeb71a9153e34c085e07",
+  "source_ids": [
+    "lightning_taipei_fire",
+    "disaster_nws_overview",
+    "disaster_nws_tips",
+    "lightning_cwa_qpeplus_20261106",
+    "lightning_cwa_observation_spec_20261106",
+    "lightning_cwa_thunder_alert_20261106",
+    "lightning_mohw_death_stats_114",
+    "lightning_nps_mountain_plan_20260613",
+    "lightning_nps_weather_trail_20260608",
+    "lightning_hike_open_status_20261213",
+    "lightning_hike_county_weather_20261213",
+    "lightning_hike_np_weather_20261213"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/highrisk-confined-lightning-recheck-20261213.json",
+  "source_bundle_sha256": "d2057b9d6701684c8f1719021f740705db050d099a1f06a3a9efdb0ee1dad724",
+  "new_source_ids": [
+    "lightning_nps_mountain_plan_20260613",
+    "lightning_nps_weather_trail_20260608",
+    "lightning_hike_open_status_20261213",
+    "lightning_hike_county_weather_20261213",
+    "lightning_hike_np_weather_20261213"
+  ],
+  "updated_source_ids": [],
+  "previous_source_ids": [
+    "lightning_taipei_fire",
+    "disaster_nws_overview",
+    "disaster_nws_tips",
+    "lightning_cwa_qpeplus_20261106",
+    "lightning_cwa_observation_spec_20261106",
+    "lightning_cwa_thunder_alert_20261106",
+    "lightning_mohw_death_stats_114"
+  ],
+  "source_records_reused": [
+    "lightning_taipei_fire",
+    "disaster_nws_overview",
+    "disaster_nws_tips",
+    "lightning_cwa_qpeplus_20261106",
+    "lightning_cwa_observation_spec_20261106",
+    "lightning_cwa_thunder_alert_20261106",
+    "lightning_mohw_death_stats_114"
+  ],
+  "retired_sources": [],
+  "prior_review_sha256": "ac847e365934cfe16aaa84c6c256486969cb01b46713742a48d7dc54cbfa8ef1",
+  "prior_reviewed_at": "2026-11-06",
+  "prior_review_due_at": "2027-02-06",
+  "prior_source_reviewed_sha256": "0392b8e8abbe10a92892822badc083d9a0b96ced00a8437a5402af57e36d62d0",
+  "frequency_assessment": "中央氣象署閃電觀測是天氣事件監測，不是傷亡數。衛福部114年死因年報與目前查核的臺灣官方資料沒有可與戶外活動人次配對的雷擊傷亡率；不推估臺灣年傷亡數或個人活動機率。",
+  "statistics_assessed": [
+    {
+      "topic": "臺灣雷擊傷亡與戶外活動暴露率資料缺口",
+      "value": null,
+      "unit": "未取得可配對傷亡率；非數值估計",
+      "period": "衛福部114年死因統計年報於2026-08-31建檔，頁面於2026-12-11更新；本次查閱2026-12-13",
+      "geographic_scope": "臺灣全國死因年報；戶外活動暴露未分層",
+      "population": "一般人口死因統計及登山、戲水、戶外運動或通勤活動者",
+      "numerator": "未取得可與戶外活動暴露配對的雷擊傷亡人數",
+      "denominator": "沒有相同期間、地區和活動定義的戶外暴露人次",
+      "event_definition": "雷擊造成之死亡或受傷，須能與相同活動暴露人次配對才能計算活動率",
+      "data_type": "官方死亡統計欄位檢視與中央氣象署天氣觀測產品；不是傷亡發生率調查",
+      "limitations": "工作簿未匹配到雷擊相關字詞不代表零死亡；閃電觀測件數也不是人員傷亡或活動暴露。不能換算單次活動個人機率。",
+      "source_ids": [
+        "lightning_mohw_death_stats_114",
+        "lightning_cwa_observation_spec_20261106"
+      ],
+      "accessed_at": "2026-12-13"
+    }
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "scope": [
+      "氣象",
+      "消防救護",
+      "醫療",
+      "山域安全"
+    ],
+    "reason": "尚未取得相關專業人員獨立審閱。"
+  },
+  "legal_status_assessment": "本篇不規定臺灣法定等待分鐘數；美國國家氣象局的30分鐘建議明確標為外國一般安全建議，並優先遵循臺灣現場管理者及主管機關指示。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-13",
+    "assessment": "未找到臺灣法規訂定雷雨後統一等待30分鐘；該時間標為美國國家氣象局一般建議，非臺灣法定時限。"
+  },
+  "topic_fidelity_assessment": "保留雷雨及雷擊避難與求援原題，加入臺灣山域行前計畫作為相同安全需求的補充，不以山域主題取代原題。",
+  "topic_fidelity_review": {
+    "decision": "retain_lightning_topic_add_taiwan_mountain_preparation",
+    "original_topic": "野外遇上雷雨，進入有硬頂的車或建築，避開山脊、孤樹、水面和金屬",
+    "taiwan_relevance": "臺灣有登山、郊山、溪海及其他戶外活動，雷雨仍有需立即避難的風險；山域規劃能補強撤退與求援行動。",
+    "reader_content_decision": "保留雷擊主題，加入查天氣、步道開放、留守聯絡、離線地圖與撤退計畫；不宣稱臺灣個人雷擊機率。",
+    "question_change": "更新正式標題以明示臺灣雷雨與山區行動，固定ID不變。"
+  },
+  "taiwan_context": "臺灣山區登山、郊山、溪海活動與日常戶外通勤均可能遇到雷雨；先找可靠掩蔽並規劃停止、撤退和求援方式。",
+  "cost_time_benefit_assessment": "行前查天氣、步道開放和撤退方案可能增加等待、改道或取消成本；偏遠行程通訊設備依路線和預算評估，不購買特殊用品取代可靠掩蔽。",
+  "unresolved_questions": [
+    "尚未取得氣象、消防救護、醫療及山域安全專業審閱。",
+    "臺灣缺乏可與戶外活動暴露人次配對的雷擊傷亡分母，不能估算個人機率。",
+    "NWS等待30分鐘是美國一般建議，臺灣現場管理者或主管機關可能另有指示。",
+    "登山一站式服務網的路線和天氣入口涵蓋範圍有限，使用者仍須確認目的地管理機關及現場狀況。"
+  ]
 }
