@@ -191,7 +191,7 @@ class TaiwanSeizureHypoglycemiaRecheckTests(unittest.TestCase):
         self.assertEqual(self.coverage, audit_drafts())
         self.assertEqual(self.coverage["registry_sources"], len(self.source_registry))
         self.assertEqual(self.coverage["publication_completed_entries"], self.publication["publication_completed_entries"])
-        self.assertEqual(self.coverage["publication_completed_entries"], self.baseline_coverage["publication_completed_entries"])
+        self.assertEqual(self.batch["counts_after"]["publication_completed_entries"], self.baseline_coverage["publication_completed_entries"])
         self.assertEqual(self.coverage["publication_ready"], False)
         self.assertEqual(self.batch["counts_after"]["publication_ready"], False)
 

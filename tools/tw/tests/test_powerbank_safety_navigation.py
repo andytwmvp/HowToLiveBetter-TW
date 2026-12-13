@@ -10,6 +10,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
 import retroactive_audit as audit
+from publication_growth_test_support import (
+    assert_coverage_matches_first_publications,
+    first_publication_ids,
+)
 from review_contract import ROOT, validate_runtime
 
 
@@ -24,6 +28,7 @@ SOURCE_IDS = {
     "nav12_moenv_battery_recycling_20261110",
     "nav12_bsmi_powerbank_inspection_rule_20261117",
 }
+FIRST_PUBLICATION_IDS = first_publication_ids(ROOT)
 
 
 def read_json(path):
@@ -75,7 +80,7 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
             {row["source_id"] for row in self.review["source_checks"]}, SOURCE_IDS
         )
 
-    def test_supplemental_guide_is_linked_without_changing_core_coverage(self):
+    def test_supplemental_guide_is_linked_and_other_changes_are_accounted_for(self):
         manifest = read_json("localization/manifest.json")
         coverage = read_json("localization/tw-edition/coverage.json")
         base_manifest = read_at(BASE, "localization/manifest.json")
@@ -92,6 +97,33 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
         for item_id, baseline_entry in baseline_entries.items():
             current_entry = current_entries[item_id]
             if current_entry == baseline_entry:
+                continue
+            if item_id in FIRST_PUBLICATION_IDS:
+                with self.subTest(first_publication=item_id):
+                    changed_fields = {
+                        key
+                        for key in baseline_entry
+                        if baseline_entry[key] != current_entry.get(key)
+                    }
+                    self.assertEqual(
+                        changed_fields,
+                        {"sources", "status", "target_path", "treatment", "verified_at"},
+                    )
+                    self.assertEqual(baseline_entry["status"], "pending")
+                    self.assertEqual(current_entry["status"], "verified")
+                    self.assertEqual(current_entry["treatment"], "taiwan_independent_rewrite")
+                    review = read_json(f"localization/reviews/{item_id}.json")
+                    runtime_item = self.items[item_id]
+                    body = (ROOT / current_entry["target_path"]).read_bytes()
+                    digest = hashlib.sha256(body).hexdigest()
+                    self.assertEqual(current_entry["sources"], review["source_ids"])
+                    self.assertEqual(runtime_item["source_ids"], current_entry["sources"])
+                    self.assertEqual(runtime_item["body"].encode("utf-8"), body)
+                    self.assertIsNone(review["before_sha256"])
+                    self.assertEqual(review["after_sha256"], digest)
+                    self.assertEqual(review["target_sha256"], digest)
+                    self.assertEqual(review["source_reviewed_sha256"], digest)
+                    self.assertNotIn(item_id, rechecks_by_id)
                 continue
             changed_entry_ids.add(item_id)
             with self.subTest(rechecked_item=item_id):
@@ -121,8 +153,7 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
                     f"{item_id} changed without a matching append-only recheck",
                 )
         self.assertEqual(coverage, audit_drafts())
-        for key in set(coverage) - {"json_files_checked", "registry_sources"}:
-            self.assertEqual(coverage[key], base_coverage[key], key)
+        assert_coverage_matches_first_publications(self, coverage, base_coverage, ROOT)
 
         root_readme = (ROOT / "README.md").read_text(encoding="utf-8")
         catalog = (ROOT / "locales/zh-TW/README.md").read_text(encoding="utf-8")
@@ -135,7 +166,9 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
         baseline_runtime = read_at(BASE, "localization/tw-edition/runtime.json")
         baseline_items = {row["id"]: row for row in baseline_runtime["items"]}
         current_items = {
-            row["id"]: row for row in self.runtime["items"] if row["id"] != ITEM_ID
+            row["id"]: row
+            for row in self.runtime["items"]
+            if row["id"] not in FIRST_PUBLICATION_IDS | {ITEM_ID}
         }
         baseline_item_ids = set(baseline_items)
         self.assertEqual(set(current_items), baseline_item_ids)

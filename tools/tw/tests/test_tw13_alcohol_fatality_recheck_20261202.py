@@ -170,7 +170,10 @@ class TaiwanAlcoholFatalityRecheckTests(unittest.TestCase):
         self.assertEqual(self.coverage["publication_completed_entries"], self.publication["publication_completed_entries"])
         self.assertEqual(self.coverage["publication_total_entries"], self.publication["publication_total_entries"])
         self.assertEqual(self.coverage["publication_ready"], self.publication["publication_ready"])
-        self.assertEqual(self.coverage["publication_completed_entries"], self.baseline_coverage["publication_completed_entries"])
+        self.assertEqual(
+            self.batch["counts_after"]["publication_completed_entries"],
+            self.baseline_coverage["publication_completed_entries"],
+        )
         self.assertEqual(self.batch["counts_after"]["core_reviewed_entries"], self.baseline_coverage["publication_completed_entries"])
         self.assertEqual(self.batch["counts_before"]["source_registry"], self.baseline_coverage["registry_sources"])
 
