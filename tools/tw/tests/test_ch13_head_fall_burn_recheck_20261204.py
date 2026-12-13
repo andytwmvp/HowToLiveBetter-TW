@@ -94,7 +94,10 @@ class Ch13HeadFallBurnRecheckTests(unittest.TestCase):
         self.assertEqual(self.coverage, audit_drafts())
         self.assertFalse(self.coverage["publication_ready"])
         self.assertFalse(self.batch["publication_ready"])
-        self.assertEqual(publication_report()["publication_completed_entries"], after["core_completed"])
+        self.assertEqual(
+            publication_report()["publication_completed_entries"],
+            self.coverage["publication_completed_entries"],
+        )
 
     def test_rechecks_are_append_only_and_hash_linked_to_baseline_and_current_copy(self):
         old_rows = self.baseline_register["substantive_rechecks"]

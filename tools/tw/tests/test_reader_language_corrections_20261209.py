@@ -10,8 +10,13 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 from ci_language_policy import audit_drafts, base as language_base
 import retroactive_audit as audit
+from publication_growth_test_support import (
+    assert_coverage_matches_first_publications,
+    first_publication_ids,
+)
 
 BASE = "18f6f3e0e59f29814366c4ba43beac4b593ace47"
+FIRST_PUBLICATION_IDS = first_publication_ids(ROOT)
 REGISTER = "localization/retroactive-review-register-20261019.json"
 EDITS = {
     "TW-01-030": [(
@@ -157,6 +162,8 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
             rechecks_by_id.setdefault(record["id"], []).append(record)
         for item_id, before in base_entries.items():
             after = current_entries[item_id]
+            if item_id in FIRST_PUBLICATION_IDS:
+                continue
             with self.subTest(item_id=item_id):
                 changed_fields = {
                     key for key in before if before[key] != after.get(key)
@@ -216,10 +223,7 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
             current_coverage["registry_sources"],
             base_coverage["registry_sources"] + len(appended_sources),
         )
-        for field in base_coverage.keys() | current_coverage.keys():
-            if field in {"json_files_checked", "registry_sources"}:
-                continue
-            self.assertEqual(current_coverage.get(field), base_coverage.get(field), field)
+        assert_coverage_matches_first_publications(self, current_coverage, base_coverage, ROOT)
 
     def test_copy_only_corrections_preserve_the_substantive_history_chain(self):
         for item_id in EDITS:

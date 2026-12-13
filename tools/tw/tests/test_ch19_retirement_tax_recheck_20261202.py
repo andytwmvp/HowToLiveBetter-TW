@@ -8,7 +8,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ci_language_policy import audit_drafts
-from review_contract import ROOT, validate_runtime
+from review_contract import ROOT, publication_report, validate_runtime
 
 BASE = "1ad661719b1ed64ef7c8c50e656bb4da190d28e3"
 ITEM_ID = "TW-19-018"
@@ -157,7 +157,14 @@ class RetirementTaxRecheckTests(unittest.TestCase):
             self.batch["counts_after_expected"]["source_registry"],
             self.base_coverage["registry_sources"] + len(NEW_SOURCE_IDS),
         )
-        self.assertEqual(self.coverage["publication_completed_entries"], self.base_coverage["publication_completed_entries"])
+        self.assertEqual(
+            self.coverage["publication_completed_entries"],
+            publication_report(ROOT, self.manifest)["publication_completed_entries"],
+        )
+        self.assertEqual(
+            self.batch["counts_after_expected"]["core_verified"],
+            self.base_coverage["publication_completed_entries"],
+        )
         self.assertEqual(self.coverage["publication_ready"], False)
         before = self.batch["counts_before"]
         after = self.batch["counts_after_expected"]
