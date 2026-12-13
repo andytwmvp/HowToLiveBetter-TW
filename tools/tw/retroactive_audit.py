@@ -1390,6 +1390,17 @@ def documented_revision(old: dict, new: dict, record: dict) -> bool:
                 topic_question_change.get("reason", topic_question_change.get("rationale", "")).strip()
             )
         )
+        declared_question_change = record.get("question_change")
+        documented_title_alignment = (
+            isinstance(declared_question_change, dict)
+            and declared_question_change.get("decision") == "align_question_with_current_article_scope"
+            and declared_question_change.get("previous_question") == question
+            and declared_question_change.get("current_question") == new.get("question")
+            and isinstance(declared_question_change.get("reason"), str)
+            and bool(declared_question_change.get("reason", "").strip())
+            and isinstance(title, str)
+            and title in new.get("question", "")
+        )
         documented_safety_change = (
             old.get("id") == "TW-13-021"
             and isinstance(new.get("question"), str)
@@ -1403,7 +1414,8 @@ def documented_revision(old: dict, new: dict, record: dict) -> bool:
                 )
             )
         )
-        if not (title_substitution or documented_safety_change or documented_topic_fidelity_change):
+        if not (title_substitution or documented_safety_change or documented_topic_fidelity_change
+                or documented_title_alignment):
             return False
     if new.get("review_due_at") != old.get("review_due_at") and new.get("review_due_at") != record.get("review_due_at"):
         return False
@@ -1417,14 +1429,24 @@ def documented_revision(old: dict, new: dict, record: dict) -> bool:
             return False
         exact_match = limits in recorded_limits or limits == " ".join(recorded_limits)
         if not exact_match:
-            # The evidence record keeps professional-review and editorial limits,
-            # while the reader runtime may remove internal workflow copy through
-            # the same canonical normalizer used by publication validation.
-            reader_item, _ = normalize_reader_item_v5({
+            # Preserve the legacy joined-field representation for existing
+            # immutable reviews, while allowing new rows to normalize each
+            # independent statement so an internal note cannot hide adjacent
+            # reader-facing limits.
+            legacy_item, _ = normalize_reader_item_v5({
                 "id": old["id"],
                 "limits": " ".join(recorded_limits),
             })
-            if limits != reader_item.get("limits"):
+            reader_limits = []
+            for value in recorded_limits:
+                reader_item, _ = normalize_reader_item_v5({
+                    "id": old["id"],
+                    "limits": value,
+                })
+                normalized_limit = reader_item.get("limits", "").strip()
+                if normalized_limit:
+                    reader_limits.append(normalized_limit)
+            if limits not in {legacy_item.get("limits"), " ".join(reader_limits)}:
                 return False
     prior_ids, new_ids = old.get("source_ids", []), new.get("source_ids", [])
     if (not isinstance(prior_ids, list) or not isinstance(new_ids, list)
