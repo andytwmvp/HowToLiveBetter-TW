@@ -171,6 +171,15 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
             if row["id"] not in FIRST_PUBLICATION_IDS | {ITEM_ID}
         }
         baseline_item_ids = set(baseline_items)
+        added_navigation_ids = set(current_items) - baseline_item_ids
+        self.assertTrue(
+            all(item_id.startswith("TW-NAV-") for item_id in added_navigation_ids),
+            added_navigation_ids,
+        )
+        current_items = {
+            item_id: item for item_id, item in current_items.items()
+            if item_id in baseline_item_ids
+        }
         self.assertEqual(set(current_items), baseline_item_ids)
         changed_runtime_ids = {
             item_id

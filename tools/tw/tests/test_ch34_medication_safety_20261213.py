@@ -128,13 +128,31 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
     def test_fixed_ids_remain_first_publications_and_recheck_history_is_append_only(self):
         baseline_manifest = {row["id"]: row for row in git_json(BASE, "localization/manifest.json")["entries"]}
         baseline_runtime = git_json(BASE, "localization/tw-edition/runtime.json")
-        baseline_runtime_ids = [row["id"] for row in baseline_runtime["items"]]
+        baseline_core_ids = [
+            row["id"] for row in baseline_runtime["items"]
+            if not row["id"].startswith("TW-NAV-")
+        ]
+        baseline_nav_ids = [
+            row["id"] for row in baseline_runtime["items"]
+            if row["id"].startswith("TW-NAV-")
+        ]
         baseline_register = git_json(BASE, REGISTER)
         stage_revision = git_added_revision(STAGE)
         stage_register = git_json(stage_revision, REGISTER)
-        current_ids = [row["id"] for row in self.runtime["items"]]
-        self.assertEqual(current_ids[:-len(ARTICLES)], baseline_runtime_ids)
-        self.assertEqual(current_ids[-len(ARTICLES):], list(ARTICLES))
+        current_core_ids = [
+            row["id"] for row in self.runtime["items"]
+            if not row["id"].startswith("TW-NAV-")
+        ]
+        current_nav_ids = [
+            row["id"] for row in self.runtime["items"]
+            if row["id"].startswith("TW-NAV-")
+        ]
+        self.assertEqual(current_core_ids[:-len(ARTICLES)], baseline_core_ids)
+        self.assertEqual(current_core_ids[-len(ARTICLES):], list(ARTICLES))
+        self.assertEqual(current_nav_ids[:len(baseline_nav_ids)], baseline_nav_ids)
+        self.assertEqual(
+            current_nav_ids[len(baseline_nav_ids):], ["TW-NAV-013"]
+        )
         self.assertEqual(self.stage["baseline_main_sha"], BASE)
         self.assertEqual(self.stage["article_ids"], list(ARTICLES))
         for key, spec in ARTICLES.items():
