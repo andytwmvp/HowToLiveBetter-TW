@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from recheck_history_assertions import assert_historical_recheck_record
 from review_contract import ROOT, validate_runtime
 
-BASE = "e4935103417fec6f09305b15a3a42e3ed4a92e3d"
+BASE = "d8e4933376eac0ab677de47db2c9f2d63429144a"
 DATE = "2026-11-07"
 DUE = "2027-02-07"
 BATCH = "localization/medical-highrisk-recheck-20261107.json"
@@ -65,7 +66,7 @@ class MedicalHighRiskRecheckTests(unittest.TestCase):
         }
 
     def test_four_rechecks_match_runtime_manifest_reviews_and_append_only_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         self.assertEqual(self.batch["risk_order"], list(IDS))
@@ -89,7 +90,7 @@ class MedicalHighRiskRecheckTests(unittest.TestCase):
                 self.assertEqual(len(history), 1)
                 self.assertEqual(history[0], record)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["before_sha256"], hashlib.sha256(
                     self.base_runtime["items"][[x["id"] for x in self.base_runtime["items"]].index(key)]["body"].encode()
                 ).hexdigest())

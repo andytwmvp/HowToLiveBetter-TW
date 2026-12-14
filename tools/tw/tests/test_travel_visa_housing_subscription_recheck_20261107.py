@@ -7,13 +7,14 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
 
-BASE = "3cac9b35a0a3079c66b92c223a460cd6238e4e81"
-HISTORICAL_HEAD = "f20b9fc962c471779378f569c5baf3cff2d4c070"
+BASE = "3d5eb32a2a351f1414457323b2a5ccce2972359b"
+HISTORICAL_HEAD = "bfec98252716f2c9260a4178093293b9d4459192"
 IDS = ("TW-15-016", "TW-21-008", "TW-21-009", "TW-21-010", "TW-26-013")
 NEW_SOURCES = {
     "thb_idp_application_20261107",
@@ -42,7 +43,7 @@ def read(path):
 
 
 def read_at(revision, path):
-    return json.loads(subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True))
+    return json.loads(subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, text=True))
 
 
 class TravelHousingSubscriptionRecheckTests(unittest.TestCase):
@@ -63,7 +64,7 @@ class TravelHousingSubscriptionRecheckTests(unittest.TestCase):
         cls.batch = read("localization/travel-visa-housing-subscription-recheck-20261107.json")
 
     def test_articles_sources_reviews_manifest_and_append_only_history_match(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(set(self.batch["rechecked_ids"]), set(IDS))
         self.assertEqual(self.batch["new_core_ids"], [])
         self.assertEqual(set(self.records), set(IDS))

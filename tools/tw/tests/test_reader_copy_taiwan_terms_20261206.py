@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "f7ea03970ee6cac4b81dd6660ae649fcf2317b70"
+BASE_REVISION = "2367248f97751b6641664e96a449a22d9cb570ed"
 ITEM_ID = "TW-19-019"
 OLD_QUESTION = "我已瞭解「換工作或搬縣市先接續健保與提繳，不付跨省年資轉移費」的做法與適用限制。"
 NEW_QUESTION = "我已瞭解「換工作時分開核對勞保、就保、健保與勞退」的做法與適用限制。"
@@ -44,7 +45,7 @@ def load_json(relative_path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha256(data):
@@ -68,7 +69,7 @@ class ReaderCopyTaiwanTerms20261206Tests(unittest.TestCase):
         current_rows = current_register["reader_copy_cleanups"]
         rows = [
             row for row in current_rows
-            if row.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION
             and row.get("transform") == "reader_copy_cleanup_v6"
         ]
         self.assertEqual([row["id"] for row in rows], [ITEM_ID])

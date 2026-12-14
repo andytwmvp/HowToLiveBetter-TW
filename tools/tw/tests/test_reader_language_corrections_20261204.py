@@ -7,14 +7,15 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "6ffc1c56c06e0b91c8e37619e16f759fb75f3292"
+BASE_REVISION = "4ceb78d35988a9034d21fbf60a4c621041ef0662"
 # The base of the next append-only reader-copy batch preserves this phase's
 # finalized navigation snapshot while allowing later phases to edit it.
-SURFACE_SNAPSHOT_REVISION = "fefae7a3ca64297587d905106c0929147d17f53d"
+SURFACE_SNAPSHOT_REVISION = "4ef360ce64816a92626e7618e65438d7583a80b2"
 ITEM_IDS = (
     "TW-01-001",
     "TW-01-003",
@@ -110,7 +111,7 @@ def load_json(relative_path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class ReaderLanguageCorrections20261204Tests(unittest.TestCase):
@@ -124,7 +125,7 @@ class ReaderLanguageCorrections20261204Tests(unittest.TestCase):
         records = {
             row["id"]: row
             for row in self.register["reader_copy_cleanups"]
-            if row.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION
             and row.get("transform") == "reader_copy_cleanup_v6"
         }
         self.assertEqual(set(records), set(ITEM_IDS))

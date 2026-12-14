@@ -7,12 +7,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
-HISTORICAL_BASE = "ab6470599140fd7ed841aeea33b7f155e54efb3e"
-CURRENT_BATCH_BASE = "44b11fd28836d4fe109e207088c393629a4fa96c"
+HISTORICAL_BASE = "fd37e3a887ed1638f2a53ed29c97686d6dd6d0c5"
+CURRENT_BATCH_BASE = "f2f96ecc2ee41f92885de9508a3f979f30d22c26"
 IDS = ("TW-01-025", "TW-01-033", "TW-01-043", "TW-01-046")
 NEW_SOURCE_IDS = {
     "ch01_crisis_mohw_1925_2026",
@@ -30,7 +31,7 @@ def read(path):
 
 def git_json(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT))
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT))
 
 
 class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
@@ -55,12 +56,12 @@ class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
                 item = items[item_id]
                 history = [row for row in current_rows if row["id"] == item_id]
                 historic = next(row for row in history
-                                if row["prior_revision"] == HISTORICAL_BASE
+                                if git_history.rewritten_revision(row["prior_revision"]) == HISTORICAL_BASE
                                 and row["reviewed_at"] == "2026-10-25")
                 latest = history[-1]
                 preserved_historic = next(row for row in historical_rows
                                           if row["id"] == item_id
-                                          and row["prior_revision"] == HISTORICAL_BASE
+                                          and git_history.rewritten_revision(row["prior_revision"]) == HISTORICAL_BASE
                                           and row["reviewed_at"] == "2026-10-25")
                 review = read(f"localization/reviews/{item_id}.json")
                 old_item = next(entry for entry in historical_runtime["items"] if entry["id"] == item_id)
@@ -148,7 +149,7 @@ class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
         register = read("localization/retroactive-review-register-20261019.json")
         coverage = read("localization/tw-edition/coverage.json")
         report = publication_report()
-        self.assertEqual(evidence["base_main_sha"], HISTORICAL_BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), HISTORICAL_BASE)
         self.assertEqual(evidence["scope"]["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["core_completed"], 278)
         self.assertEqual(evidence["counts_after"]["core_completed"], 278)

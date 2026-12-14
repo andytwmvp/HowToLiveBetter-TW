@@ -9,13 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 sys.path.insert(0, str(ROOT / "tools/tw/tests"))
 
 from body_structure_test_support import body_structure_issues
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 
-BASE = "b2d80a276c27652bb55e4637234176cf777898dc"
+BASE = "3eae85be80655686886bea5d5d5592f739ba69cd"
 DATE = "2026-11-17"
 DUE = "2027-02-17"
 ITEM_ID = "TW-02-043"
@@ -41,7 +42,7 @@ def read(path):
 
 def git_show(revision, path):
     result = subprocess.run(
-        ["git", "show", f"{revision}:{path}"],
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")],
         cwd=ROOT,
         capture_output=True,
     )
@@ -72,7 +73,7 @@ class MenopauseTopicFidelityTests(unittest.TestCase):
     def test_baseline_first_publication_and_prior_draft_are_traceable(self):
         base_manifest = json.loads(git_show(BASE, "localization/manifest.json"))
         base_item = next(row for row in base_manifest["entries"] if row["id"] == ITEM_ID)
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(base_item["status"], "pending")
         self.assertIsNone(base_item["target_path"])
         self.assertIsNone(git_show(BASE, ARTICLE))

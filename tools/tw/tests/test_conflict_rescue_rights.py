@@ -6,12 +6,13 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime, validate_entry, publication_report
 from retroactive_audit import assert_preserved_or_rechecked
 from recheck_history_assertions import assert_historical_recheck_edge
 
-BASE = 'ee8f6ed08267350e3808302c8be9dc9f47cad0f9'
-BATCH_REVISION = 'b5c299375ba3b2a24ec3da72421b826bbabfb11e'
+BASE = 'bfc73b30553ec563b162d8ac1e3638fc9c262860'
+BATCH_REVISION = 'cb98bb6bd1871948b0abbdfdcf4670228204da4e'
 IDS = {f'TW-13-{n:03}' for n in (36, 37, 39)}
 
 class ConflictRescueRightsTests(unittest.TestCase):
@@ -36,7 +37,7 @@ class ConflictRescueRightsTests(unittest.TestCase):
         for key in IDS:
             with self.subTest(key=key):
                 row = records[key]
-                self.assertEqual(row['prior_revision'], BASE)
+                self.assertEqual(git_history.rewritten_revision(row['prior_revision']), BASE)
                 assert_historical_recheck_edge(self, ROOT, row, merged_revision=BATCH_REVISION)
                 self.assertTrue(validate_entry(manifest[key]))
                 review = json.loads((ROOT/f'localization/reviews/{key}.json').read_text())

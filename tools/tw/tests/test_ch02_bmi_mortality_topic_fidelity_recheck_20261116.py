@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
@@ -19,7 +20,7 @@ from retroactive_audit import (
 from source_bundle_test_support import source_bundle_ids_added_since
 
 
-BASE = "930f3332fcb94b041cac194e29bf4286d85f3ee9"
+BASE = "920ea566410a1e4cdb5f1465edf96766d41647c4"
 DATE = "2026-11-16"
 DUE = "2027-02-16"
 ITEM_ID = "TW-02-032"
@@ -35,7 +36,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(data):
@@ -67,19 +68,19 @@ class BmiMortalityTopicFidelityTests(unittest.TestCase):
             row for row in cls.register["reader_copy_cleanups"]
             if row.get("id") == ITEM_ID
             and row.get("transform") == "reader_copy_cleanup_v6"
-            and row.get("prior_revision") == "f3bbe103ada211c2e0f6381ef86439c6423ff37c"
+            and row.get("prior_revision") == 'f3bbe103ada211c2e0f6381ef86439c6423ff37c'
         )
         cls.reviewed_item = _pre_cleanup_reviewed_item(
             ROOT, cls.items[ITEM_ID], cls.cleanup, cls.row["after_sha256"]
         )
 
     def test_review_hashes_and_history_are_append_only(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         old_body = git_bytes(BASE, ARTICLE)
         old_review = git_bytes(BASE, REVIEW)
-        self.assertEqual(self.row["prior_revision"], subprocess.check_output(
+        self.assertEqual(git_history.rewritten_revision(self.row["prior_revision"]), subprocess.check_output(
             ["git", "log", "-1", "--format=%H", BASE, "--", ARTICLE],
             cwd=ROOT,
             text=True,

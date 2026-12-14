@@ -7,13 +7,14 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked, validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
 
 
-BASE = "3f2636d3a01ef38a3764323f3f1ba7666de92801"
+BASE = "72a4af3e15542f3491f8687a16356f0073948325"
 IDS = ("TW-01-035", "TW-21-005", "TW-21-006", "TW-21-012", "TW-21-013")
 NEW_SOURCES = {
     "ch21_mofa_overseas_job_20261028",
@@ -44,7 +45,7 @@ class CrossBorderRecheckTests(unittest.TestCase):
         cls.batch = read("localization/ch21-cross-border-recheck-20261028.json")
 
     def test_runtime_bodies_sources_manifest_and_history_are_synchronized(self):
-        self.assertEqual(self.batch["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["base_main_sha"]), BASE)
         for key in IDS:
             with self.subTest(id=key):
                 item = self.items[key]
@@ -80,7 +81,7 @@ class CrossBorderRecheckTests(unittest.TestCase):
 
     def test_append_only_register_supports_repeated_substantive_rechecks(self):
         original = json.loads(subprocess.check_output(
-            ["git", "show", "aebcc50e73df8bef92bfb8f884dde9e94b4e972e:localization/tw-edition/runtime.json"],
+            ["git", "show", "aecb11c816109bc26f6d69a82bf350d8e30b6e9d:localization/tw-edition/runtime.json"],
             cwd=ROOT, text=True,
         ))
         old = next(item for item in original["items"] if item["id"] == "TW-01-035")
@@ -91,9 +92,9 @@ class CrossBorderRecheckTests(unittest.TestCase):
         )
 
     def test_recovered_20261024_histories_match_immutable_mainline_records(self):
-        source_revision = "68742d9226d6f750175936d4c2040a4cc4570ec2"
+        source_revision = "435406fea38979e133920b27178c5cd45971d0e4"
         historical = json.loads(subprocess.check_output(
-            ["git", "show", f"{source_revision}:localization/retroactive-review-register-20261019.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{source_revision}:localization/retroactive-review-register-20261019.json")],
             cwd=ROOT, text=True,
         ))
         repaired_ids = {"TW-16-006", "TW-17-002", "TW-17-004", "TW-24-001"}
@@ -113,7 +114,7 @@ class CrossBorderRecheckTests(unittest.TestCase):
                     ["2026-10-24", "2026-10-25"],
                 )
                 before = json.loads(subprocess.check_output(
-                    ["git", "show", f"{original['prior_revision']}:localization/tw-edition/runtime.json"],
+                    ["git", "show", git_history.rewritten_git_object_spec(f"{original['prior_revision']}:localization/tw-edition/runtime.json")],
                     cwd=ROOT, text=True,
                 ))
                 old = next(item for item in before["items"] if item["id"] == key)

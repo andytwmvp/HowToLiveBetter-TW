@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from review_contract import ROOT, validate_runtime
 
 
-BASE = "4a9f808cdc8cc62f81d7df77f242c06f18e49c4b"
+BASE = "415f00410d061095203cf64c2273ccd2a65c20c8"
 ITEM_ID = "TW-01-003"
 SOURCE_ID = "ch01_nfa_co_latest_20261120"
 REVIEWED_AT = "2026-12-09"
@@ -87,7 +88,7 @@ class Chapter01FireCoFrequencyRecheckTests(unittest.TestCase):
         old_review = subprocess.check_output(
             ["git", "show", f"{BASE}:localization/reviews/{ITEM_ID}.json"], cwd=ROOT
         )
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["prior_review_sha256"], hashlib.sha256(old_review).hexdigest())
 
         old_register = json.loads(subprocess.check_output(

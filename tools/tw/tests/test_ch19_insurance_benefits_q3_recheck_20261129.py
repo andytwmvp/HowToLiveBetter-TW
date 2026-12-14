@@ -9,13 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from review_contract import validate_runtime
 import retroactive_audit as audit
 from retroactive_audit import validate_recheck_history
 
 
-BASE = "1fd2731f7a044c2c453c5413bb298722c28d218f"
+BASE = "1845d77a74bf0f72c640a055d26ef787b6cd6c95"
 DATE = "2026-11-29"
 DUE = "2027-02-28"
 ITEM_ID = "TW-19-015"
@@ -50,7 +51,7 @@ def digest(raw):
 
 
 def at_revision(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def batch_snapshot_revision(row):
@@ -131,7 +132,7 @@ class Ch19InsuranceBenefitsQ3RecheckTests(unittest.TestCase):
         row = self.row
         body_sha = digest(self.body_bytes)
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(self.batch["items"], [row])
         self.assertEqual(row["before_sha256"], digest(baseline_item["body"].encode("utf-8")))
@@ -170,7 +171,7 @@ class Ch19InsuranceBenefitsQ3RecheckTests(unittest.TestCase):
         for source_id, old_source in baseline_sources.items():
             self.assertEqual(self.sources[source_id], old_source)
         self.assertEqual(set(NEW_SOURCE_IDS) - set(self.live_sources), set())
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(self.bundle["checked_at"], DATE)
         self.assertEqual({source[0] for source in self.bundle["sources"]}, set(NEW_SOURCE_IDS))
         self.assertEqual(row["source_bundle_sha256"], digest((ROOT / BUNDLE).read_bytes()))

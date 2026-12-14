@@ -17,7 +17,7 @@ from review_contract import ROOT, publication_report, validate_entry, validate_r
 from body_renderer import body_blocks, body_html, reader_visible_text
 from edition import build_anki
 
-BASE='37d33f484ee85736170694754528f4392e8ee94d'
+BASE='fd3becc46691389dd9a23e0bb6b2cfd854919bad'
 IDS={f'TW-14-{n:03}' for n in range(1,13)}
 
 class ChapterContentTests(unittest.TestCase):

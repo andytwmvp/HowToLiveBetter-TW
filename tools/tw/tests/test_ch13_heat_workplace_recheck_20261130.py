@@ -7,10 +7,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 
 
-BASELINE = "bd42d9e4e9409fd4151c5aae376e37e3a4c6be24"
+BASELINE = "46129d9d4f222fb43b350be410e502fd423a9799"
 BATCH_PATH = "localization/ch13-heat-workplace-recheck-20261130.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch13-heat-workplace-recheck-20261130.json"
 ITEM_ID = "TW-13-023"
@@ -43,7 +44,7 @@ class Chapter13HeatWorkplaceRecheckTests(unittest.TestCase):
         cls.coverage = read_json("localization/tw-edition/coverage.json")
 
     def test_recheck_preserves_before_after_hashes_and_appends_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASELINE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASELINE)
         self.assertEqual(self.record["reviewed_at"], "2026-11-30")
         self.assertEqual(self.record["review_due_at"], "2027-02-28")
         self.assertEqual(self.record["status"], "ai_source_rechecked_professional_pending")

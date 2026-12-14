@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT,validate_runtime,publication_report
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
-BASE='525f87c5840ef437fbbdcdab36def0d1c171560c';IDS={'TW-24-006','TW-24-010','TW-24-012','TW-24-002'}
+BASE='70d1b12ecc5891d537cc151f17693e474d4caa30';IDS={'TW-24-006','TW-24-010','TW-24-012','TW-24-002'}
 def load(p):return json.loads((ROOT/p).read_text())
 class MedicalAccessRecheckTests(unittest.TestCase):
  def test_history_body_review_and_sources(self):

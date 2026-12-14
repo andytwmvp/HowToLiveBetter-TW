@@ -8,14 +8,15 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 
 ROOT = audit.ROOT
-BASE = "171783959adfc988ad6cd2cff04cfcdf21a745f6"
-DRAFT_RECHECK_SNAPSHOT = "349bbc8957a9ceff7d75dcec2327c6544af764ec"
+BASE = "03654f074a1a2bca6165d95ecbece71b323c6dab"
+DRAFT_RECHECK_SNAPSHOT = "7c2e1e73cc8e2eea2a70c80b1fac77137e97c790"
 # This commit captured the first published recheck from the reviewed drafts,
 # before later reviews added TW-02-021 to the same historical register.
-PUBLISHED_RECHECK_SNAPSHOT = "c396867f415b8de6448992476e8f0abccc5e0084"
+PUBLISHED_RECHECK_SNAPSHOT = "1ecf730dc3d4c375a56d24fe058befa1e5a2de7d"
 IDS = {"TW-02-006", "TW-02-008", "TW-02-021", "TW-02-045"}
 PUBLISHED_FROM_REVIEWED_DRAFT = {"TW-02-006", "TW-02-008", "TW-02-021", "TW-02-045"}
 REGISTER_PATH = "localization/retroactive-review-register-20261019.json"
@@ -54,7 +55,7 @@ class ChapterTwoHealthDraftRecheckTests(unittest.TestCase):
         self.assertIsInstance(rows, list)
         self.assertTrue(IDS.issubset({row["id"] for row in rows}))
         self.assertTrue(all(row["status"] == "ai_source_rechecked_draft_unpublished" for row in rows))
-        self.assertTrue(all(row["prior_revision"] == BASE for row in rows))
+        self.assertTrue(all(git_history.rewritten_revision(row["prior_revision"]) == BASE for row in rows))
 
     def test_drafts_use_taiwan_current_law_and_frequency_limits(self):
         rows = {f"TW-02-{row[0]:03}": row for row in self.chapter["entries"]}
@@ -184,7 +185,7 @@ class ChapterTwoHealthDraftRecheckTests(unittest.TestCase):
     @staticmethod
     def _row_at(revision, key):
         raw = subprocess.check_output(
-            ["git", "show", f"{revision}:localization/tw-edition/chapters/02.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:localization/tw-edition/chapters/02.json")],
             cwd=ROOT,
             text=True,
         )

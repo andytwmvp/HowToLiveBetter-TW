@@ -7,12 +7,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from review_contract import ROOT, validate_runtime
 
-BASE = "37756e57425903c75dfa54dd24ee201bf613b6c5"
+BASE = "63d3d77bf9d536164b10884ccb3cc3e5efd7f571"
 IDS = ["TW-01-003", "TW-01-004", "TW-01-002", "TW-01-001"]
 SOURCE_IDS = {
     "ch01_road_traffic_act31_current",
@@ -44,7 +45,7 @@ class Chapter01TransportHomeSafetyRecheckTests(unittest.TestCase):
         cls.historical_records = {
             record["id"]: record
             for record in cls.register["substantive_rechecks"]
-            if record["id"] in IDS and record["prior_revision"] == BASE
+            if record["id"] in IDS and git_history.rewritten_revision(record["prior_revision"]) == BASE
         }
         cls.latest_records = {
             record["id"]: record
@@ -55,7 +56,7 @@ class Chapter01TransportHomeSafetyRecheckTests(unittest.TestCase):
     def test_batch_counts_match_dynamic_source_inventory(self):
         before = self.batch["counts_before"]
         after = self.batch["counts_after"]
-        self.assertEqual(self.batch["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["base_main_sha"]), BASE)
         self.assertEqual((before["substantive_rechecks"], after["substantive_rechecks"]), (252, 256))
         self.assertEqual((before["runtime_sources"], after["runtime_sources"]), (902, 910))
         self.assertEqual((before["source_registry"], after["source_registry"]), (983, 991))

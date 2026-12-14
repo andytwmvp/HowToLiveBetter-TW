@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import assert_preserved_or_rechecked, validate_recheck_history
 from recheck_history_assertions import assert_reviewed_body_chain
 
 
-BASE = "f888451b95165a4bd6369b020eaa35ac531e3bc7"
+BASE = "9abeca3f91b2e731d0548391f0afa1e03e0dc2fe"
 BATCH_PATH = "localization/ch02-health-safety-recheck-20261106.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch02-health-safety-recheck-20261106.json"
 ITEM_IDS = ("TW-02-029", "TW-02-020", "TW-02-047", "TW-02-046")
@@ -54,7 +55,7 @@ class Chapter2HealthSafetyRecheckTests(unittest.TestCase):
         )
 
     def test_batch_matches_runtime_manifest_review_and_append_only_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-06")
         self.assertEqual(self.batch["review_due_at"], "2027-02-06")
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))
@@ -73,18 +74,18 @@ class Chapter2HealthSafetyRecheckTests(unittest.TestCase):
                     # its first later recheck; verify every append-only edge below.
                     revision = first_followup["prior_revision"]
                     snapshot_runtime = json.loads(subprocess.check_output(
-                        ["git", "show", f"{revision}:localization/tw-edition/runtime.json"],
+                        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:localization/tw-edition/runtime.json")],
                         cwd=ROOT,
                         text=True,
                     ))
                     item = next(row for row in snapshot_runtime["items"] if row["id"] == item_id)
                     prior_review_bytes = subprocess.check_output(
-                        ["git", "show", f"{revision}:localization/reviews/{item_id}.json"],
+                        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:localization/reviews/{item_id}.json")],
                         cwd=ROOT,
                     )
                     review = json.loads(prior_review_bytes)
                     snapshot_manifest = json.loads(subprocess.check_output(
-                        ["git", "show", f"{revision}:localization/manifest.json"],
+                        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:localization/manifest.json")],
                         cwd=ROOT,
                         text=True,
                     ))
@@ -107,7 +108,7 @@ class Chapter2HealthSafetyRecheckTests(unittest.TestCase):
                 self.assertEqual(len(history), 1)
                 self.assertEqual(history[0], record)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["after_sha256"], body_sha)
                 self.assertEqual(item["body"], body)
                 self.assertEqual(review["target_sha256"], body_sha)

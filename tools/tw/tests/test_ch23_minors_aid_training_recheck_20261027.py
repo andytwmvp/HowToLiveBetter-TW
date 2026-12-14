@@ -7,12 +7,13 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 from content_validation import load_json
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
-BASE = '9e164aa7840be5e34b63acd41f683467aeee414c'
+BASE = '30100fa258af0cce63275425ada646bea50a8757'
 EVIDENCE_PATH = 'localization/ch23-minors-aid-training-recheck-20261027.json'
 ITEM_IDS = {'TW-23-001', 'TW-23-004', 'TW-23-008', 'TW-23-009'}
 NEW_SOURCE_IDS = {
@@ -41,7 +42,7 @@ class Ch23MinorsAidTrainingRecheckTests(unittest.TestCase):
         cls.records = {record['id']: record for record in cls.register['substantive_rechecks']}
 
     def test_batch_identity_counts_and_publication_boundary(self):
-        self.assertEqual(self.evidence['base_main_sha'], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence['base_main_sha']), BASE)
         self.assertEqual(self.evidence['new_core_entries'], [])
         self.assertEqual({item['id'] for item in self.evidence['items']}, ITEM_IDS)
         self.assertEqual(self.evidence['counts_after']['substantive_rechecks'], self.evidence['counts_before']['substantive_rechecks'] + 4)
@@ -76,13 +77,13 @@ class Ch23MinorsAidTrainingRecheckTests(unittest.TestCase):
                 self.assertEqual(set(entry['sources']), {self.sources[source_id]['url'] for source_id in item['source_ids']})
                 self.assertEqual(record['before_sha256'], item['before_sha256'])
                 self.assertEqual(record['after_sha256'], item['after_sha256'])
-                self.assertEqual(record['prior_revision'], BASE)
+                self.assertEqual(git_history.rewritten_revision(record['prior_revision']), BASE)
                 self.assertEqual(record['source_ids'], item['source_ids'])
                 self.assertEqual(record['reviewed_at'], self.evidence['reviewed_at'])
                 self.assertEqual(record['review_due_at'], self.evidence['review_due_at'])
                 self.assertEqual(record['status'], 'ai_source_rechecked_professional_pending')
-                prior_body = subprocess.check_output(['git', 'show', item['prior_body_git_ref']], cwd=ROOT)
-                prior_review = subprocess.check_output(['git', 'show', item['prior_review_git_ref']], cwd=ROOT)
+                prior_body = subprocess.check_output(['git', 'show', git_history.rewritten_git_object_spec(item['prior_body_git_ref'])], cwd=ROOT)
+                prior_review = subprocess.check_output(['git', 'show', git_history.rewritten_git_object_spec(item['prior_review_git_ref'])], cwd=ROOT)
                 self.assertEqual(hashlib.sha256(prior_body).hexdigest(), item['before_sha256'])
                 self.assertEqual(hashlib.sha256(prior_review).hexdigest(), item['prior_review_sha256'])
                 self.assertEqual(review['reviewed_at'], self.evidence['reviewed_at'])

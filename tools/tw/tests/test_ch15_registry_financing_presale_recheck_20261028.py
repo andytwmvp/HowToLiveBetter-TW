@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
@@ -17,7 +18,7 @@ NEW_SOURCE_IDS = {
     "ch15_land_registration_rules_20261028",
     "ch15_miaoli_presale_shortfall_20241112",
 }
-BASE = "f85c55717d5505505d8698ce0239dfc6d2defcd5"
+BASE = "1d7057ee2be40a6955eabbcd152c4cf27ec5dd5e"
 
 
 def read(path):
@@ -38,7 +39,7 @@ class RegistryFinancingPresaleRecheckTests(unittest.TestCase):
         cls.batch = read("localization/ch15-registry-financing-presale-recheck-20261028.json")
 
     def test_articles_sources_reviews_and_historical_hashes_are_synchronized(self):
-        self.assertEqual(self.batch["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["base_main_sha"]), BASE)
         for key in IDS:
             with self.subTest(id=key):
                 item = self.items[key]

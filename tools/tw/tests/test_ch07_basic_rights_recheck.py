@@ -6,11 +6,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "25f163aeb6214a31fcf91deea8c0faaf9d1ae384"
+BASE = "6bd456bf1143ff0e808580342735e65f627ea5c1"
 IDS = ("TW-07-017", "TW-07-022", "TW-07-023", "TW-07-016", "TW-07-011")
 NEW_SOURCE_IDS = {
     "ris_lost_id_faq_2026",
@@ -79,7 +80,7 @@ class Ch07BasicRightsRecheckTests(unittest.TestCase):
                 body = (ROOT / item["target_path"]).read_bytes()
                 digest = hashlib.sha256(body).hexdigest()
 
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(
                     record["prior_review_sha256"], hashlib.sha256(old_review).hexdigest()
                 )
@@ -166,7 +167,7 @@ class Ch07BasicRightsRecheckTests(unittest.TestCase):
         self.assertIn("45,720件", items["TW-07-023"]["body"])
         self.assertIn("沒有全體負債者或符合條例消費者的母數", items["TW-07-023"]["body"])
 
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["scope"]["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["core_completed"], 278)
         self.assertEqual(evidence["counts_after"]["core_completed"], 278)

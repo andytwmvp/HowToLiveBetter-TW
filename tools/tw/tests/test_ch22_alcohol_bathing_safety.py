@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from retroactive_audit import _historical_reader_copy_edges, documented_reader_item_cleanup
@@ -16,7 +17,7 @@ from review_contract import validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
 
-BASE = "d1f33adf73104701eefaac24a79e875731a9a975"
+BASE = "8a9fea8f2b7b2c50d118d103195b0b6f6d8d24af"
 DATE = "2026-11-15"
 DUE = "2027-02-15"
 ITEM_ID = "TW-22-011"
@@ -32,7 +33,7 @@ def read_json(path):
 
 
 def git_json(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
@@ -78,7 +79,7 @@ class AlcoholBathingSafetyTests(unittest.TestCase):
         self.assertIsNone(self.batch["item"]["before_sha256"])
         self.assertIsNone(self.batch["item"]["prior_taiwan_body_sha256"])
         self.assertEqual(self.batch["phase"], "topic_fidelity_and_initial_taiwan_publication")
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
 
         # The batch records the substantive publication snapshot. Later
         # reader-copy cleanup may advance the target hash while preserving the
@@ -103,7 +104,7 @@ class AlcoholBathingSafetyTests(unittest.TestCase):
             cleanup["prior_review_sha256"], self.batch["item"]["review_sha256"]
         )
         historical_review = subprocess.check_output(
-            ["git", "show", f"{cleanup['prior_revision']}:{REVIEW}"], cwd=ROOT
+            ["git", "show", git_history.rewritten_git_object_spec(f"{cleanup['prior_revision']}:{REVIEW}")], cwd=ROOT
         )
         self.assertEqual(sha256(historical_review), self.batch["item"]["review_sha256"])
 

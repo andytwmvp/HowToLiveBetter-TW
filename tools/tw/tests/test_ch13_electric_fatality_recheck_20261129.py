@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
@@ -21,7 +22,7 @@ from retroactive_audit import (
 )
 
 
-BASE = "20a6bbd332859e72949b3cb2982679671d64b0fc"
+BASE = "4b0c522054bcd2010b88eb486b8cb4d9b69be04f"
 DATE = "2026-11-29"
 DUE = "2027-02-28"
 ITEM_ID = "TW-13-018"
@@ -43,7 +44,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(raw):
@@ -94,10 +95,10 @@ class Chapter13ElectricFatalityRecheckTests(unittest.TestCase):
         manifest_item = self.manifest[ITEM_ID]
         row = self.row
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(self.batch["items"], [row])
-        self.assertEqual(row["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
         self.assertEqual(row["before_sha256"], digest(git_bytes(BASE, BODY_PATH)))
         self.assertEqual(row["previous_body"], self.baseline_item["body"])
         self.assertEqual(row["prior_review_sha256"], digest(self.baseline_review_bytes))

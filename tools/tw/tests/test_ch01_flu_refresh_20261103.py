@@ -7,6 +7,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from content_validation import load_json
 from retroactive_audit import (
@@ -19,7 +20,7 @@ from retroactive_audit import (
 from review_contract import validate_runtime
 from reader_copy_test_support import assert_professional_review_pending
 
-BASE = "41fe7b26fc9643e4ed077d17f70909cc78a72f21"
+BASE = "575fa693cca4e884f152f360cbcabd4c06c601dc"
 EVIDENCE = "localization/ch01-flu-refresh-20261103.json"
 ITEM_ID = "TW-01-020"
 SOURCE_IDS = [
@@ -64,7 +65,7 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
         raw = (ROOT / manifest["target_path"]).read_bytes()
         body = raw.decode("utf-8")
         digest = hashlib.sha256(raw).hexdigest()
-        self.assertEqual(self.evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence["base_main_sha"]), BASE)
         self.assertEqual(self.evidence["new_core_ids"], [])
         self.assertEqual(self.evidence["rechecked_ids"], [ITEM_ID])
         self.assertEqual(self.evidence["reviewed_at"], "2026-11-03")
@@ -135,7 +136,7 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
         self.assertEqual(record["before_sha256"], self.evidence["review_history"]["before_sha256"])
         self.assertEqual(record["after_sha256"], self.item_evidence["after_sha256"])
         self.assertEqual(record["prior_review_sha256"], self.evidence["review_history"]["prior_review_sha256"])
-        self.assertEqual(record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
         self.assertEqual(record["review_due_at"], self.review["review_due_at"])
         self.assertEqual(record["source_checks"], self.review["source_checks"])
         self.assertEqual(record["limits"], self.review["limits"])
@@ -143,8 +144,8 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
         # The correction counts are a historical snapshot; later append-only reviews must remain valid.
         self.assertGreaterEqual(len(self.register["substantive_rechecks"]), self.correction["source_counts"]["substantive_rechecks_after"])
         self.assertIn(record, self.register["substantive_rechecks"])
-        prior_body = subprocess.check_output(["git", "show", self.evidence["review_history"]["prior_body_git_ref"]], cwd=ROOT)
-        prior_review = subprocess.check_output(["git", "show", self.evidence["review_history"]["prior_review_git_ref"]], cwd=ROOT)
+        prior_body = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(self.evidence["review_history"]["prior_body_git_ref"])], cwd=ROOT)
+        prior_review = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(self.evidence["review_history"]["prior_review_git_ref"])], cwd=ROOT)
         self.assertEqual(hashlib.sha256(prior_body).hexdigest(), record["before_sha256"])
         self.assertEqual(hashlib.sha256(prior_review).hexdigest(), record["prior_review_sha256"])
         assert_professional_review_pending(self, self.review["reviewer"])

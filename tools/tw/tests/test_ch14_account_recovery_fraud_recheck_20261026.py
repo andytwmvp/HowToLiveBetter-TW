@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_professional_review_pending
 from review_contract import ROOT, publication_report, validate_runtime
 from ci_language_policy import audit_drafts
 
-BASE = '899a5daf61da708b74b0223a22b019cae7436f50'
+BASE = 'cc9a4f75ec55aa476201e06c125c2ef374b844a4'
 IDS = {'TW-14-004', 'TW-14-005', 'TW-14-011', 'TW-14-012'}
 NEW_SOURCE_IDS = {
     'cib_lost_phone_faq_2026',
@@ -75,7 +76,7 @@ class Chapter14AccountRecoveryRecheckTests(unittest.TestCase):
             self.assertEqual(review['target_path'], path)
             self.assertEqual(review['jurisdiction'], 'TW')
             assert_professional_review_pending(self, review['reviewer'])
-            self.assertEqual(recheck['prior_revision'], BASE)
+            self.assertEqual(git_history.rewritten_revision(recheck['prior_revision']), BASE)
             self.assertEqual(recheck['prior_review_kind'], 'review_file')
             self.assertEqual(file_sha(git_show(path)), recheck['before_sha256'])
             self.assertEqual(file_sha(git_show(f'localization/reviews/{item_id}.json')), recheck['prior_review_sha256'])

@@ -12,6 +12,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from edition import build_anki, build_epub, refs as export_refs
@@ -82,10 +83,10 @@ class ReaderLanguageCleanupTests(unittest.TestCase):
         self.assertIn("AI輔助", review["reviewer"])
 
     def test_20261031_reader_scope_copy_is_synchronized_and_hash_tracked(self):
-        base = "b0367db7a5f817462020670bfafdfef3dd020fab"
+        base = "9cfeb5828b7411244e21d8e16d2bae61260e2bbe"
         evidence = json.loads(self.read("localization/reader-language-cleanup-20261031.json"))
         surfaces = {row["path"]: row for row in evidence["reader_surfaces"]}
-        self.assertEqual(evidence["prior_revision"], base)
+        self.assertEqual(git_history.rewritten_revision(evidence["prior_revision"]), base)
         self.assertEqual(evidence["reviewed_at"], "2026-10-31")
         expected_paths = {
             "README.md", "REPOSITORY_GUIDE.md", "locales/zh-TW/README.md",
@@ -113,7 +114,7 @@ class ReaderLanguageCleanupTests(unittest.TestCase):
             with self.subTest(path=path):
                 prior = subprocess.check_output(["git", "show", f"{base}:{path}"], cwd=ROOT)
                 recorded_after = subprocess.check_output(
-                    ["git", "show", f"{recorded_revision}:{path}"], cwd=ROOT
+                    ["git", "show", git_history.rewritten_git_object_spec(f"{recorded_revision}:{path}")], cwd=ROOT
                 )
                 current = (ROOT / path).read_bytes()
                 self.assertEqual(hashlib.sha256(prior).hexdigest(), row["before_sha256"])
@@ -208,14 +209,14 @@ class ReaderLanguageCleanupTests(unittest.TestCase):
             self.read("localization/tw-edition/runtime.json"))["scope"])
 
     def test_visible_source_title_uses_reader_copy_and_keeps_source_history(self):
-        base = "b747f1529e607d2970f1593be464b9f5e88203dc"
+        base = "8f0538e4453db28f8cf0cfad898f45404b559803"
         runtime = json.loads(self.read("localization/tw-edition/runtime.json"))
         cleanup = json.loads(self.read("localization/reader-language-cleanup-20261029.json"))
         batches = [row for row in cleanup["source_annotation_batches"]
                    if row.get("reviewed_at") == "2026-10-30"]
         self.assertEqual(len(batches), 1)
         batch = batches[0]
-        self.assertEqual(batch["base_main_sha"], base)
+        self.assertEqual(git_history.rewritten_revision(batch["base_main_sha"]), base)
         self.assertEqual(batch["source_count"], len(batch["sources"]))
         self.assertGreaterEqual(runtime["updated_at"], "2026-10-30")
 

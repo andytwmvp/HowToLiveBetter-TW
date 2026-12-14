@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history
 
-BASE = "720d4217ec6805d83046f33abbe335802a5791c1"
+BASE = "4dd74111dd1c50950556abd39058eda26b22ada9"
 DATE = "2026-11-29"
 ITEM_DATES = {"TW-13-021": "2026-11-30"}
 DUE = "2027-02-28"
@@ -33,7 +34,7 @@ def read_json(path):
 
 
 def git_json(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
@@ -54,7 +55,7 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
         cls.baseline_reviews = {key: git_json(BASE, f"localization/reviews/{key}.json") for key in IDS}
 
     def test_batch_and_append_only_history_match_runtime_manifest_and_hashes(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["finalized_at"], "2026-11-30")
         self.assertEqual(self.batch["review_due_at"], DUE)
@@ -86,7 +87,7 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
                 self.assertEqual(len(history), 1)
                 row = history[0]
                 self.assertEqual(record["reviewed_at"], reviewed_at)
-                self.assertEqual(row["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(row["after_sha256"], record["after_sha256"])
                 self.assertEqual(record["before_sha256"], row["before_sha256"])

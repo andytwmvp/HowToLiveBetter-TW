@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
 from retroactive_audit import (
@@ -17,7 +18,7 @@ from retroactive_audit import (
     validate_recheck_history,
 )
 
-BASE = "dec5c63e60ece2f3beef693cdfed5d22fb8e66b9"
+BASE = "88e23b29c840525cb24a3b879f02c4dfe2f98ccf"
 DATE = "2026-11-29"
 DUE = "2027-02-28"
 IDS = ["TW-01-017", "TW-01-018", "TW-01-019", "TW-01-024"]
@@ -38,7 +39,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(raw):
@@ -63,7 +64,7 @@ class CancerScreeningRecheckTests(unittest.TestCase):
         cls.rows = {row["id"]: row for row in cls.batch["items"]}
 
     def test_rechecks_preserve_prior_histories_and_bind_current_hashes(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["scope"], IDS)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         baseline_register = json.loads(git_bytes(BASE, REGISTER_PATH))
@@ -81,8 +82,11 @@ class CancerScreeningRecheckTests(unittest.TestCase):
             review = read_json(review_path)
             baseline_review_bytes = git_bytes(BASE, review_path)
             body_bytes = (ROOT / item["target_path"]).read_bytes()
-            self.assertEqual(row["prior_body_git_ref"], f"{BASE}:{item['target_path']}")
-            self.assertEqual(history_row["prior_revision"], BASE)
+            self.assertEqual(
+                git_history.rewritten_git_object_spec(row["prior_body_git_ref"]),
+                f"{BASE}:{item['target_path']}",
+            )
+            self.assertEqual(git_history.rewritten_revision(history_row["prior_revision"]), BASE)
             self.assertEqual(history_row["before_sha256"], digest(git_bytes(BASE, item["target_path"])))
             self.assertEqual(history_row["previous_body"], old_items[item_id]["body"])
             self.assertEqual(history_row["prior_review_sha256"], digest(baseline_review_bytes))
@@ -119,7 +123,7 @@ class CancerScreeningRecheckTests(unittest.TestCase):
 
     def test_sources_are_current_and_citations_match_each_item(self):
         self.assertEqual(self.batch["new_source_ids"], NEW_SOURCE_IDS)
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(self.bundle["checked_at"], DATE)
         expected_catalog = [
             [source_id, self.sources[source_id]["title"], self.sources[source_id]["url"], self.sources[source_id]["supports"]]

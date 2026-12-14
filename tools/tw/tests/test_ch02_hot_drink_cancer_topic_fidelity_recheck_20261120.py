@@ -9,13 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 sys.path.insert(0, str(ROOT / "tools/tw/tests"))
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "d105a46a83f3eb16e0c6bae321571c5a6f1c83dc"
+BASE = "916f530b45b104934bb9d6916ca60e7208e13227"
 DATE = "2026-11-20"
 DUE = "2027-02-20"
 ITEM_ID = "TW-02-030"
@@ -51,7 +52,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -107,7 +108,7 @@ class HotDrinkCancerTopicFidelityTests(unittest.TestCase):
         prior_revision = subprocess.check_output(
             ["git", "log", "-1", "--format=%H", BASE, "--", ARTICLE], cwd=ROOT, text=True
         ).strip()
-        self.assertEqual(self.record["prior_revision"], prior_revision)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), prior_revision)
         self.assertTrue(self.record["prior_structured_draft_sha256"])
 
     def test_reader_body_and_topic_fidelity_decisions_are_current(self):

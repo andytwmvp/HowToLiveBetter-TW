@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "a090c0121f35dfde3b097666cb1b6c292dbe494a"
+BASE = "7335e2d14aa0f94637ac19f5f1a9a1b857a7a1e4"
 IDS = ("TW-07-003", "TW-07-007", "TW-19-001", "TW-19-004")
 NEW_SOURCE_IDS = {
     "laf_application_2026",
@@ -55,7 +56,7 @@ class Ch07Ch19BenefitsOvertimeRecheckTests(unittest.TestCase):
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
                 body_bytes = (ROOT / item["target_path"]).read_bytes()
                 digest = hashlib.sha256(body_bytes).hexdigest()
-                self.assertEqual(row["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(prior_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_items[item_id]["body"].encode()).hexdigest())
                 assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], digest)
@@ -119,7 +120,7 @@ class Ch07Ch19BenefitsOvertimeRecheckTests(unittest.TestCase):
             self.assertEqual(sources[source_id]["supports"], supports)
         evidence = read("localization/ch07-ch19-benefits-overtime-recheck-20261026.json")
         coverage = read("localization/tw-edition/coverage.json")
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["scope"]["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["substantive_rechecks"], 147)
         self.assertEqual(evidence["counts_after"]["substantive_rechecks"], 151)

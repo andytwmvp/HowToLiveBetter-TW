@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 import retroactive_audit as audit
 from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
@@ -19,7 +20,7 @@ from recheck_history_assertions import (
 )
 from review_contract import validate_runtime
 
-BASE = "0869a12e6566f65cbb13736152ca57581d309c6b"
+BASE = "f3918aa09f50ebb14df969a7a0756ab0574e3b6b"
 DATE = "2026-11-24"
 DUE = "2027-02-24"
 IDS = ("TW-13-019", "TW-13-024", "TW-13-028", "TW-13-029")
@@ -38,7 +39,7 @@ def digest(raw):
 
 
 def read_at(revision, path, *, json_value=True):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw) if json_value else raw
 
 
@@ -67,7 +68,7 @@ class COFireColdSnakeRecheckTests(unittest.TestCase):
         baseline_items = {row["id"]: row for row in baseline_runtime["items"]}
         baseline_sources = {row["id"]: row for row in baseline_runtime["sources"]}
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(set(self.batch_items), set(IDS))
         self.assertEqual(set(self.batch["new_source_ids"]), NEW_SOURCE_IDS)
@@ -75,7 +76,7 @@ class COFireColdSnakeRecheckTests(unittest.TestCase):
             self.register["substantive_rechecks"][:len(baseline_register)],
             baseline_register,
         )
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(self.bundle["checked_at"], DATE)
         self.assertEqual({row[0] for row in self.bundle["sources"]}, NEW_SOURCE_IDS)
         before = self.batch["counts_before"]

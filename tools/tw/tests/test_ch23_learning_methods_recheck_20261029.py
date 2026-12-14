@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ci_language_policy import audit_drafts
 from content_validation import load_json
@@ -15,7 +16,7 @@ from reader_copy_snapshots import historical_reader_copy_sha256
 from review_contract import ROOT, validate_runtime
 
 
-BASE = "80b1df944cf6807d91bbf32a0c45a56d149c2136"
+BASE = "0cac9639d7c2e9fe7bd5308690a02d16a0c74f97"
 EVIDENCE = "localization/ch23-learning-methods-recheck-20261029.json"
 ITEM_IDS = (
     "TW-23-014",
@@ -59,7 +60,7 @@ def old(path):
 
 def runtime_at(revision):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:localization/tw-edition/runtime.json"],
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:localization/tw-edition/runtime.json")],
         cwd=ROOT, text=True,
     ))["items"]
 
@@ -83,7 +84,7 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
         before = self.evidence["counts_before"]
         after = self.evidence["counts_after"]
         coverage = read("localization/tw-edition/coverage.json")
-        self.assertEqual(self.evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence["base_main_sha"]), BASE)
         self.assertEqual(set(self.evidence_items), set(ITEM_IDS))
         self.assertEqual(self.evidence["new_core_entries"], [])
         self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + len(ITEM_IDS))
@@ -131,7 +132,7 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
                 self.assertEqual(digest, review["target_sha256"])
                 self.assertEqual(hashlib.sha256(prior_body).hexdigest(), evidence_item["before_sha256"])
                 self.assertEqual(hashlib.sha256(prior_review).hexdigest(), evidence_item["prior_review_sha256"])
-                self.assertEqual(history["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(history["prior_revision"]), BASE)
                 self.assertEqual(history["before_sha256"], evidence_item["before_sha256"])
                 self.assertEqual(history["after_sha256"], digest)
                 self.assertEqual(history["source_ids"], current["source_ids"])
@@ -209,10 +210,10 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
         self.assertEqual(set(documents), READER_DOCUMENTS)
         self.assertEqual(set(cleanups), {"README.md", "REPOSITORY_GUIDE.md", "locales/zh-TW/README.md"})
         self.assertTrue(set(cleanups).issubset(current_surfaces))
-        self.assertEqual(current_cleanup["prior_revision"], "b0367db7a5f817462020670bfafdfef3dd020fab")
+        self.assertEqual(current_cleanup["prior_revision"], 'b0367db7a5f817462020670bfafdfef3dd020fab')
         self.assertEqual(
             read("localization/reader-language-cleanup-20261029.json")["prior_revision"],
-            "454c0b6a193b2503749a5f579c882311631edc41",
+            '454c0b6a193b2503749a5f579c882311631edc41',
         )
         for path, row in documents.items():
             with self.subTest(path=path):
@@ -224,7 +225,7 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
                     self.assertEqual(row["after_sha256"], next_documents[path]["before_sha256"])
                     self.assertEqual(next_documents[path]["after_sha256"], cleanups[path]["before_sha256"])
                     main_prior = subprocess.check_output(
-                        ["git", "show", f"{current_cleanup['prior_revision']}:{path}"], cwd=ROOT
+                        ["git", "show", git_history.rewritten_git_object_spec(f"{current_cleanup['prior_revision']}:{path}")], cwd=ROOT
                     )
                     self.assertEqual(hashlib.sha256(main_prior).hexdigest(), cleanups[path]["after_sha256"])
                     self.assertEqual(current_surfaces[path]["before_sha256"], cleanups[path]["after_sha256"])
@@ -239,7 +240,7 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
                         [
                             "git",
                             "show",
-                            f"{new_surface_cleanup['prior_revision']}:{path}",
+                            git_history.rewritten_git_object_spec(f"{new_surface_cleanup['prior_revision']}:{path}"),
                         ],
                         cwd=ROOT,
                     )

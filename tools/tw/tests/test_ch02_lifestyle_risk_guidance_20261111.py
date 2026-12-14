@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
@@ -19,7 +20,7 @@ from review_contract import ROOT, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
 
-BASE = "886a47907fa0a70b9e9889357ccd2c92411ba519"
+BASE = "50b6267821129b8db0d366ac93ba1729d93ff148"
 DATE = "2026-11-11"
 DUE = "2027-02-11"
 BATCH_PATH = "localization/ch02-lifestyle-risk-guidance-20261111.json"
@@ -47,7 +48,7 @@ def read_json(path):
 
 def json_at(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, text=True
     ))
 
 
@@ -79,7 +80,7 @@ class Chapter2LifestyleRiskGuidanceTests(unittest.TestCase):
         )
 
     def test_runtime_manifest_reviews_sources_and_hashes_match(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))
         self.assertEqual(self.bundle["checked_at"], DATE)

@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
@@ -13,7 +14,7 @@ from review_contract import ROOT, publication_report, validate_runtime
 
 
 IDS = ("TW-15-007", "TW-15-012", "TW-15-015", "TW-15-017")
-BASE = "94f860d0ea977227c4d0a0c1445c20324a376673"
+BASE = "4ebafcf0c8c8ee0832674b0e0c4fb7d2c13cf741"
 NEW_SOURCES = {
     "ch15_moi_broker_fee_faq_20261028",
     "ch15_yilan_resale_transaction_safety_20261028",
@@ -47,7 +48,7 @@ class CrossDomainHousingRecheckTests(unittest.TestCase):
         cls.batch = read("localization/ch15-cross-domain-housing-recheck-20261028.json")
 
     def test_body_runtime_manifest_review_and_history_are_synchronized(self):
-        self.assertEqual(self.batch["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["base_main_sha"]), BASE)
         for key in IDS:
             with self.subTest(id=key):
                 item = self.items[key]

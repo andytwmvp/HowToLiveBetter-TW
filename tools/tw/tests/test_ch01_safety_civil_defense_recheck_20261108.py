@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
 
 
-BASE = "333667bb54ad11631baf61bf206509850840701a"
+BASE = "d62ea814515b94002d1f96acdf3840839cd57a4b"
 BATCH_PATH = "localization/ch01-safety-civil-defense-recheck-20261108.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch01-safety-civil-defense-recheck-20261108.json"
 ITEM_IDS = ("TW-01-005", "TW-01-009", "TW-NAV-010")
@@ -64,7 +65,7 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
         }
 
     def test_batch_matches_reader_runtime_manifest_review_and_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-08")
         self.assertEqual(self.batch["review_due_at"], "2027-02-08")
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))
@@ -81,7 +82,7 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
                     if row["id"] == item_id and row["reviewed_at"] == "2026-11-08"
                 ]
                 self.assertEqual(history, [historical])
-                self.assertEqual(historical["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(historical["prior_revision"]), BASE)
                 self.assertEqual(historical["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(historical["previous_body"], self.base_item(item_id)["body"])
                 self.assertEqual(
@@ -121,7 +122,7 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
                         if row["id"] == item_id
                     )
                     base_body = subprocess.check_output(
-                        ["git", "show", f"{current_record['prior_revision']}:{item['target_path']}"],
+                        ["git", "show", git_history.rewritten_git_object_spec(f"{current_record['prior_revision']}:{item['target_path']}")],
                         cwd=ROOT,
                     )
                     self.assertEqual(
@@ -129,7 +130,7 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
                     )
                     self.assertEqual(
                         current_record["prior_revision"],
-                        "1e5c80b1aafe69149b2c12332f8f53052e67590a",
+                        '1e5c80b1aafe69149b2c12332f8f53052e67590a',
                     )
                     bridge = [
                         row for row in self.register["reader_copy_cleanups"]

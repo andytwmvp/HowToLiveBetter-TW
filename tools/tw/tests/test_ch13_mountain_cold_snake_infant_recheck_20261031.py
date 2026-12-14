@@ -10,15 +10,16 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from recheck_history_assertions import assert_historical_recheck_edge
 from review_contract import publication_report, validate_runtime
 
 
-BASELINE = "79c0c7c51004763cb9f08ad867681cb8604b4499"
-HISTORICAL_HEAD = "171783959adfc988ad6cd2cff04cfcdf21a745f6"
-MOUNTAIN_FREQUENCY_HEAD = "c46443b55942139d0067e2011d2f004fad1e44eb"
+BASELINE = "98ffa0d63de10f9c63b402f1bb15e64a3286d21e"
+HISTORICAL_HEAD = "03654f074a1a2bca6165d95ecbece71b323c6dab"
+MOUNTAIN_FREQUENCY_HEAD = "2e50fbf9058faca2bf827e1d2d164ee21e081d05"
 ITEM_IDS = ("TW-13-027", "TW-13-028", "TW-13-029", "TW-13-043", "TW-13-044")
 
 
@@ -27,7 +28,7 @@ def read(path):
 
 
 def read_at(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
@@ -131,7 +132,7 @@ class Ch13MountainColdSnakeInfantRecheckTests(unittest.TestCase):
                 assert_historical_recheck_edge(
                     self, ROOT, record, merged_revision=HISTORICAL_HEAD
                 )
-                self.assertEqual(record["prior_revision"], BASELINE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASELINE)
                 self.assertEqual(record["after_sha256"], digest)
                 self.assertEqual(record["before_sha256"], sha256(record["previous_body"].encode("utf-8")))
                 self.assertEqual(item["body"], body)

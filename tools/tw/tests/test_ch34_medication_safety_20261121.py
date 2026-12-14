@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 import retroactive_audit as audit
 
-BASE = "0d27d112740dd9c237387a04f202ff7b4e8fa5d2"
+BASE = "d25325bb5b1c834a3db4a0c77e42f2b6f04f21a2"
 DATE = "2026-11-21"
 DUE = "2027-02-21"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -64,7 +65,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    result = subprocess.run(["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True)
+    result = subprocess.run(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True)
     return result.stdout if result.returncode == 0 else None
 
 
@@ -89,7 +90,7 @@ class Chapter34MedicationSafetyPublicationTests(unittest.TestCase):
         cls.batch_items = {row["id"]: row for row in cls.stage["items"]}
 
     def test_first_publication_preserves_fixed_ids_and_does_not_falsely_count_historical_rechecks(self):
-        self.assertEqual(self.stage["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.stage["baseline_main_sha"]), BASE)
         baseline_manifest = {row["id"]: row for row in json.loads(git_bytes(BASE, "localization/manifest.json"))["entries"]}
         baseline_register = json.loads(git_bytes(BASE, REGISTER))
         baseline_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))

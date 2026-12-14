@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from recheck_history_assertions import (
@@ -17,7 +18,7 @@ from recheck_history_assertions import (
 )
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "91c74820f6e0230b0b527d4ef11b27b4a180ef59"
+BASE = "429e2fc65e397d5f605d394e50b6daf9c552cdd9"
 DATE = "2026-11-22"
 DUE = "2027-02-22"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -52,7 +53,7 @@ def read(path):
 
 def git_bytes(revision, path):
     result = subprocess.run(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True
     )
     return result.stdout if result.returncode == 0 else None
 
@@ -76,7 +77,7 @@ class Ch01GasFallOshRecheck20261122Tests(unittest.TestCase):
         cls.batch_rows = {
             key: next(
                 row for row in reversed(cls.rows)
-                if row["id"] == key and row["prior_revision"] == BASE
+                if row["id"] == key and git_history.rewritten_revision(row["prior_revision"]) == BASE
             )
             for key in IDS
         }

@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import validate_runtime
 
-BASE = "72a6139a3426f75a8b40f8a5073520bb1a4477aa"
+BASE = "9ee0a157e1718de919b362d69a3bd3623fcef8fb"
 ITEM_ID = "TW-17-006"
 BODY_PATH = "locales/zh-TW/book/ch17/TW-17-006.md"
 REVIEW_PATH = f"localization/reviews/{ITEM_ID}.json"
@@ -28,7 +29,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -52,7 +53,7 @@ def assert_current_v6_cleanup(testcase, register, review, item, body_sha):
     testcase.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
 
     prior_register = json.loads(subprocess.check_output(
-        ["git", "show", f"{cleanup['prior_revision']}:{REGISTER_PATH}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{cleanup['prior_revision']}:{REGISTER_PATH}")], cwd=ROOT, text=True
     ))
     prior_cleanups = prior_register["reader_copy_cleanups"]
     testcase.assertEqual(register["reader_copy_cleanups"][:len(prior_cleanups)], prior_cleanups)
@@ -82,8 +83,8 @@ class ReverseMortgageTopicFidelityTests(unittest.TestCase):
         old_register = json.loads(git_bytes(BASE, REGISTER_PATH))
         old_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["before_sha256"], sha(old_body))
         self.assertEqual(self.record["previous_body"].encode("utf-8"), old_body)
         self.assertEqual(self.record["prior_review_sha256"], sha(old_review))

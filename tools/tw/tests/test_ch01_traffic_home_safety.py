@@ -5,7 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT, validate_entry, validate_runtime, publication_report
-BASE="0aa02aa0bf6f8ae32177c5d4fc88f5db24c10b44"
+BASE="b2a372497f32530fc462e3c1bc3e83b8bf7349b3"
 IDS={"TW-01-001","TW-01-002","TW-01-003","TW-01-004"}
 def load(p): return json.loads((ROOT/p).read_text(encoding="utf-8"))
 class Chapter01TrafficHomeTests(unittest.TestCase):
@@ -32,7 +32,7 @@ class Chapter01TrafficHomeTests(unittest.TestCase):
    self.assertNotIn("撥120",b[key]);self.assertNotIn("打120",b[key])
  def test_october_26_historical_rechecks_and_frequency_evidence(self):
   evidence=load("localization/ch01-p0-transport-fire-fall-recheck-20261026.json")
-  self.assertEqual(evidence["base_main_sha"],"ab51151e3cb4f3fc0e00a32e3f3295ad1bb3d502")
+  self.assertEqual(evidence["base_main_sha"],'ab51151e3cb4f3fc0e00a32e3f3295ad1bb3d502')
   self.assertEqual(set(evidence["scope"]["substantive_recheck_ids"]),{"TW-01-001","TW-01-002","TW-01-026","TW-01-034"})
   rt=validate_runtime();items={x["id"]:x for x in rt["items"]};entries={x["id"]:x for x in load("localization/manifest.json")["entries"]}
   sources={x["id"]:x for x in rt["sources"]};register=load("localization/retroactive-review-register-20261019.json")

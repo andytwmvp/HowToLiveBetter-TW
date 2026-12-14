@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from retroactive_audit import normalize_reader_item_v5
 from review_contract import ROOT, validate_runtime
 
-BASE = "a4ed6eeb19cf6579367f8ad76b989898e1501974"
+BASE = "7bb48657add2dd6076d59b6c56164501f6030fbf"
 DATE = "2026-12-14"
 DUE = "2027-03-14"
 ITEM_ID = "TW-24-013"
@@ -40,7 +41,7 @@ def digest(data):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class TW24013MedicationShortageRecheckTests(unittest.TestCase):
@@ -84,7 +85,7 @@ class TW24013MedicationShortageRecheckTests(unittest.TestCase):
         self.assertEqual(self.item["reviewed_at"], DATE)
         self.assertEqual(self.item["review_due_at"], DUE)
         self.assertEqual(self.review["review_due_at"], DUE)
-        self.assertEqual(self.review["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.review["prior_revision"]), BASE)
         self.assertEqual(self.review["before_sha256"], digest(git_bytes(BASE, ARTICLE_PATH)))
         self.assertEqual(self.review["prior_review_sha256"], digest(git_bytes(BASE, REVIEW_PATH)))
         self.assertEqual(self.row["prior_review_sha256"], self.review["prior_review_sha256"])
@@ -192,7 +193,7 @@ class TW24013MedicationShortageRecheckTests(unittest.TestCase):
         self.assertEqual(len(self.history), 1)
         self.assertEqual(self.register["substantive_rechecks"][:len(self.baseline_register["substantive_rechecks"])],
                          self.baseline_register["substantive_rechecks"])
-        self.assertEqual(self.row["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.row["prior_revision"]), BASE)
         self.assertEqual(self.row["reviewed_at"], DATE)
         self.assertEqual(self.row["review_due_at"], DUE)
         self.assertEqual(self.row["status"], "ai_source_rechecked_professional_pending")

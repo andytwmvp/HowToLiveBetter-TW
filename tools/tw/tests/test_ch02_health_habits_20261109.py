@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from review_contract import ROOT, validate_runtime
 from recheck_history_assertions import (
@@ -16,7 +17,7 @@ from recheck_history_assertions import (
 )
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 
-BASE = "5571669a51ac5d3999b0249c584a905cb631ee07"
+BASE = "2855c1346b9b3061eca4fc9318230f4b39ddba15"
 DATE = "2026-11-09"
 DUE = "2027-02-09"
 ITEM_IDS = ("TW-02-007", "TW-02-010", "TW-02-011", "TW-02-012", "TW-02-013")
@@ -73,7 +74,7 @@ class ChapterTwoHealthHabitsTests(unittest.TestCase):
         cls.readme = (ROOT / "locales/zh-TW/book/ch02/README.md").read_text(encoding="utf-8")
 
     def test_publication_hashes_sources_and_manifest_are_consistent(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))
         self.assertEqual(self.bundle["checked_at"], DATE)

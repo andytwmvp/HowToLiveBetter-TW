@@ -7,13 +7,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 
 from recheck_history_assertions import (
     assert_chapter_entries_preserved_or_rechecked,
     assert_tracked_formal_items_follow_append_only_rechecks,
 )
 
-BASE = "886a47907fa0a70b9e9889357ccd2c92411ba519"
+BASE = "50b6267821129b8db0d366ac93ba1729d93ff148"
 CHAPTER_PATH = "localization/tw-edition/chapters/02.json"
 RUNTIME_PATH = "localization/tw-edition/runtime.json"
 REGISTER_PATH = "localization/retroactive-review-register-20261019.json"
@@ -22,7 +23,7 @@ ITEM_ID = "TW-02-036"
 
 def json_at(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT
     ))
 
 

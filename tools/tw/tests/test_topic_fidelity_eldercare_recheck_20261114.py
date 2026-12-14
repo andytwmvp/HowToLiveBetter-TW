@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
 from review_contract import publication_report, validate_runtime
 
-BASE = "c46443b55942139d0067e2011d2f004fad1e44eb"
+BASE = "2e50fbf9058faca2bf827e1d2d164ee21e081d05"
 ITEM_ID = "TW-17-005"
 BODY_PATH = "locales/zh-TW/book/ch17/TW-17-005.md"
 REVIEW_PATH = f"localization/reviews/{ITEM_ID}.json"
@@ -30,7 +31,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -57,8 +58,8 @@ class EldercareTopicFidelityTests(unittest.TestCase):
         old_review = git_bytes(BASE, REVIEW_PATH)
         body = (ROOT / BODY_PATH).read_bytes()
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["before_sha256"], sha(old_body))
         self.assertEqual(self.record["previous_body"].encode("utf-8"), old_body)
         self.assertEqual(self.record["prior_review_sha256"], sha(old_review))

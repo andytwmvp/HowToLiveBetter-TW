@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history
 
 
-BASE = "8d7a3f042153eb46aa4e0d802ff062d490e885f2"
+BASE = "279687b2768bf3f5f99ae35cc2ac3342d5e95c92"
 DATE = "2026-12-13"
 DUE = "2027-03-13"
 BATCH_PATH = "localization/ch01-ch13-confined-lightning-recheck-20261213.json"
@@ -34,7 +35,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(data):
@@ -105,7 +106,7 @@ class ConfinedLightningRecheck20261213Tests(unittest.TestCase):
         baseline_rows = self.base_register["substantive_rechecks"]
         current_rows = self.register["substantive_rechecks"]
         self.assertEqual(current_rows[:len(baseline_rows)], baseline_rows)
-        self.assertEqual(self.batch["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["base_main_sha"]), BASE)
         self.assertEqual(self.batch["checked_at"], DATE)
         self.assertEqual(self.batch["scope"]["core_ids"], list(ITEM_IDS))
         self.assertEqual(self.batch["scope"]["new_core_ids"], [])
@@ -138,7 +139,7 @@ class ConfinedLightningRecheck20261213Tests(unittest.TestCase):
                 old_review = git_bytes(BASE, f"localization/reviews/{item_id}.json")
 
                 self.assertEqual(self.batch_items[item_id], record)
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["before_sha256"], digest(base_item["body"].encode("utf-8")))
                 self.assertEqual(record["prior_review_sha256"], digest(old_review))
                 self.assertEqual(record["after_sha256"], body_hash)

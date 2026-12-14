@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import _historical_recheck_edges
 
 
-BASE = "ce03f62026efddfe4d59aeb87fb75a66c430ffd2"
+BASE = "843f7c51bab3671ed714c0c879aa5c67dcf789d0"
 BATCH_PATH = "localization/ch13-p0-frequency-context-20261104.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch13-p0-frequency-context-20261104.json"
 ITEM_IDS = ("TW-13-002", "TW-13-006", "TW-13-009", "TW-13-011")
@@ -65,7 +66,7 @@ class Chapter13P0FrequencyContextRecheckTests(unittest.TestCase):
         }
 
     def test_batch_records_match_reader_content_sources_and_hashes(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-04")
         self.assertEqual(self.batch["review_due_at"], "2027-02-04")
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))

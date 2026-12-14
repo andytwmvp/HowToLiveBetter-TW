@@ -7,11 +7,12 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT
 
-BASE = "646cf6ca0a65d439234ec82d0e9d3c34f25ccd5d"
+BASE = "a29657f2ad983be97689955503a3deb651d1c601"
 IDS = ("TW-19-013", "TW-19-014", "TW-19-021")
 NEW_SOURCE_IDS = {
     "bli_injury_unreported_details_20261025",
@@ -65,7 +66,7 @@ class Ch19InsuranceBenefitsRecheckTests(unittest.TestCase):
                 current_body = (ROOT / item["target_path"]).read_bytes()
                 digest = hashlib.sha256(current_body).hexdigest()
 
-                self.assertEqual(row["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(old_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_item["body"].encode()).hexdigest())
                 assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], digest)
@@ -91,7 +92,7 @@ class Ch19InsuranceBenefitsRecheckTests(unittest.TestCase):
         self.assertEqual({row[0] for row in source_file["sources"]}, NEW_SOURCE_IDS)
         self.assertEqual(len(source_file["sources"]), 9)
         evidence = read("localization/ch19-insurance-benefits-recheck-20261025.json")
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["counts_after"]["ai_source_rechecks"], 116)
         self.assertEqual(evidence["counts_after"]["published_items_pending_new_standard_review"], 289)
         self.assertFalse(evidence["coverage_snapshot"]["publication_ready"])

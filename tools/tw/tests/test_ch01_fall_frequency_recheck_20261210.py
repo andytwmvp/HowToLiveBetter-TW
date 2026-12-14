@@ -7,10 +7,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_entry, validate_runtime
 
-BASE = "8f05a15cc46fb5dc54eeb084ff3024a0c3211b0d"
+BASE = "bc5498dd41286f84242bbe80847e11b583d1c900"
 ITEM_ID = "TW-01-013"
 NEW_SOURCE_IDS = {
     "ch01_cth_apixaban_head_injury_2025",
@@ -227,7 +228,7 @@ class Chapter01FallFrequencyRecheckTests(unittest.TestCase):
             and row.get("after_sha256") == self.review["target_sha256"]
         ]
         self.assertEqual(matching, [self.record])
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["new_source_ids"], sorted(NEW_SOURCE_IDS))
         self.assertEqual(self.record["status"], "ai_source_rechecked_professional_pending")
         self.assertFalse(self.record["professional_review"]["obtained"])

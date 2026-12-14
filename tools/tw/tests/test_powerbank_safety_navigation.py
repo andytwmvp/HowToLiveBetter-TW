@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 import retroactive_audit as audit
 from publication_growth_test_support import (
@@ -17,7 +18,7 @@ from publication_growth_test_support import (
 from review_contract import ROOT, validate_runtime
 
 
-BASE = "e333f9654e3fb6c647873d1b87baac11de27bdf0"
+BASE = "bbe1f7c2e7ffd43fd59efd0ffd3757832ac209aa"
 ITEM_ID = "TW-NAV-012"
 SOURCE_BUNDLE = "localization/tw-edition/sources/powerbank-safety-20261207.json"
 SOURCE_IDS = {
@@ -37,7 +38,7 @@ def read_json(path):
 
 def read_at(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, text=True
     ))
 
 
@@ -69,7 +70,7 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
             self.review["source_bundle_sha256"],
             hashlib.sha256((ROOT / SOURCE_BUNDLE).read_bytes()).hexdigest(),
         )
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
 
         review_urls = {row["url"] for row in self.review["source_checks"]}
         runtime_urls = {self.sources[source_id]["url"] for source_id in SOURCE_IDS}

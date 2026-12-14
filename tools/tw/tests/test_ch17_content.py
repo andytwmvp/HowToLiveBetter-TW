@@ -2,9 +2,10 @@
 import hashlib,json,subprocess,sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import git_history
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT, validate_runtime,validate_entry,publication_report
-BASE='72ea775426cdcbc4b716ae506152607b56fc5ca7'
+BASE='b7939e026cdd545ba5bc79ddd56efcd6c990dad9'
 IDS={f'TW-17-{i:03d}' for i in range(1,14)}
 REVERSE_MORTGAGE_RECHECK_BATCH='localization/topic-fidelity-reverse-mortgage-recheck-20261114.json'
 def get(path):return json.loads((ROOT/path).read_text(encoding='utf8'))
@@ -50,10 +51,10 @@ class Chapter17Tests(unittest.TestCase):
   sources=get(bundle_path)['sources']
   batch=get(REVERSE_MORTGAGE_RECHECK_BATCH)
   baseline_sources=json.loads(subprocess.check_output(
-   ['git','show',batch['baseline_main_sha']+':'+bundle_path],cwd=ROOT,text=True
+   ['git','show',git_history.rewritten_git_object_spec(batch['baseline_main_sha']+':'+bundle_path)],cwd=ROOT,text=True
   ))['sources']
   baseline_runtime=json.loads(subprocess.check_output(
-   ['git','show',batch['baseline_main_sha']+':localization/tw-edition/runtime.json'],cwd=ROOT,text=True
+   ['git','show',git_history.rewritten_git_object_spec(batch['baseline_main_sha']+':localization/tw-edition/runtime.json')],cwd=ROOT,text=True
   ))
   by_id={row[0]:row for row in sources}
   baseline_by_id={row[0]:row for row in baseline_sources}

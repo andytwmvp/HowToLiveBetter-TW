@@ -10,7 +10,7 @@ from content_validation import load_json
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT,validate_runtime,validate_entry
 from ci_language_policy import audit_drafts
-BASE='0c76f150b5979378e04c0fe79bf828f8de460236'
+BASE='3a622e80a073ea6eadf7e4ad9a2b7f810bb942bf'
 IDS={f'TW-23-{n:03}' for n in range(1,26)}
 def read(path):return load_json(ROOT/path)
 def old(path):return json.loads(subprocess.check_output(['git','show',BASE+':'+path],cwd=ROOT,text=True))

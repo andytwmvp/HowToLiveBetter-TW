@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from recheck_history_assertions import (
     assert_append_only_rechecks,
@@ -16,7 +17,7 @@ from recheck_history_assertions import (
 from review_contract import ROOT, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "c396867f415b8de6448992476e8f0abccc5e0084"
+BASE = "1ecf730dc3d4c375a56d24fe058befa1e5a2de7d"
 DATE = "2026-11-18"
 DUE = "2027-02-18"
 ITEM_IDS = ("TW-02-034", "TW-02-035", "TW-02-037", "TW-02-038")
@@ -37,7 +38,7 @@ def read_json(path):
 
 def git_bytes(revision, path):
     result = subprocess.run(
-        ["git", "show", f"{revision}:{path}"],
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")],
         cwd=ROOT,
         capture_output=True,
     )
@@ -72,7 +73,7 @@ class ChapterTwoSleepFoodPublicationTests(unittest.TestCase):
     def test_first_publication_baseline_and_structured_draft_history(self):
         base_manifest = read_json_from_git(BASE, "localization/manifest.json")
         base_chapter = read_json_from_git(BASE, "localization/tw-edition/chapters/02.json")
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))
         self.assertEqual(self.bundle["checked_at"], DATE)

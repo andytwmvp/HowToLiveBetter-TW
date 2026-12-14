@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT,validate_entry,validate_runtime,publication_report
-BASE="7a53257e911c0e5632ef59b522142ded3dfd46dc"
+BASE="ad59c8d5aeff9a67231f898636a623fc3f7cbddf"
 IDS={"TW-01-005","TW-01-006","TW-01-007","TW-01-008"}
 def load(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
 class Chapter01SecondBatchTests(unittest.TestCase):
@@ -43,7 +43,7 @@ class Chapter01SecondBatchTests(unittest.TestCase):
   reg=load("localization/retroactive-review-register-20261019.json")["substantive_rechecks"]
   entries={}
   for row in reg:
-   if row["id"] in {"TW-01-005","TW-01-007","TW-01-008"} and row.get("prior_revision")=="38d4c3d44fd164702d5e2ed44c9be2ebc5d788d9":
+   if row["id"] in {"TW-01-005","TW-01-007","TW-01-008"} and row.get("prior_revision")=='38d4c3d44fd164702d5e2ed44c9be2ebc5d788d9':
     entries[row["id"]]=row
   evidence=load("localization/ch01-p0-mushroom-bp-screening-recheck-20261026.json")
   articles={x["id"]:x for x in evidence["articles"]}

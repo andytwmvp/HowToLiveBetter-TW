@@ -9,13 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 
 
-BASE = "a5482a74c68ef521a3f306bd758398053436b8b9"
-HISTORICAL_HEAD = "886a47907fa0a70b9e9889357ccd2c92411ba519"
+BASE = "e5e868729a34fdbf273ef8bda3a628122b1997cd"
+HISTORICAL_HEAD = "50b6267821129b8db0d366ac93ba1729d93ff148"
 ITEM_ID = "TW-13-022"
 BODY_PATH = "locales/zh-TW/book/ch13/TW-13-022.md"
 REVIEW_PATH = "localization/reviews/TW-13-022.json"
@@ -33,11 +34,11 @@ def read(path):
 
 
 def read_at(revision, path):
-    return json.loads(subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT))
+    return json.loads(subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT))
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha256(data):
@@ -81,7 +82,7 @@ class HeatstrokeRecheckTests(unittest.TestCase):
         historical_body = self.historical_item["body"]
         historical_body_sha = sha256(historical_body.encode("utf-8"))
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-10")
         self.assertEqual(self.batch["review_due_at"], "2027-02-10")
         self.assertEqual(self.batch["new_source_ids"], list(EXPECTED_SOURCE_IDS))
@@ -91,7 +92,7 @@ class HeatstrokeRecheckTests(unittest.TestCase):
         ])
         self.assertEqual(len(self.history), 1)
         record = self.history[0]
-        self.assertEqual(record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
         self.assertEqual(record["previous_body"], previous_item["body"])
         self.assertEqual(record["before_sha256"], sha256(previous_item["body"].encode("utf-8")))
         self.assertEqual(record["prior_review_sha256"], sha256(previous_review))

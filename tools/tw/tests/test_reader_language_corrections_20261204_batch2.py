@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "a93a77adb62ac6f4a867e070388a19901dcf7797"
+BASE_REVISION = "50140778453dbf0ca694d8d540a1a7abc9ac0561"
 
 EXPECTED_EDITS = {
     "TW-01-048": [
@@ -60,7 +61,7 @@ def load_json(relative):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha256(value):
@@ -77,7 +78,7 @@ class ReaderLanguageCorrectionsBatch2Tests(unittest.TestCase):
         cls.register = load_json("localization/retroactive-review-register-20261019.json")
         cls.records = [
             row for row in cls.register["reader_copy_cleanups"]
-            if row.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION
             and row.get("transform") == "reader_copy_cleanup_v6"
         ]
 

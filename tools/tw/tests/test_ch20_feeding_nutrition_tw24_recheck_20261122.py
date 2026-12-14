@@ -9,13 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "968afd839664c869bd7c5834717ab8a0c6a5dbdd"
+BASE = "a5ca6c379ce60e25273ea8f0a8dc2ba4c7273550"
 DATE = "2026-11-22"
 DUE = "2027-02-22"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -76,7 +77,7 @@ def read(path):
 
 def git_bytes(revision, path):
     result = subprocess.run(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True
     )
     return result.stdout if result.returncode == 0 else None
 
@@ -101,7 +102,7 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
         cls.rows = cls.register["substantive_rechecks"]
         cls.batch_recheck = next(
             row for row in reversed(cls.rows)
-            if row["id"] == RECHECK_ID and row["prior_revision"] == BASE
+            if row["id"] == RECHECK_ID and git_history.rewritten_revision(row["prior_revision"]) == BASE
         )
         cls.bundle = read(BUNDLE)
         cls.stage = read(STAGE)
@@ -211,7 +212,7 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
         self.assertEqual(self.rows[:len(prefix)], prefix)
         appended_batch_rows = [
             row for row in self.rows[len(prefix):]
-            if row["id"] == RECHECK_ID and row["prior_revision"] == BASE
+            if row["id"] == RECHECK_ID and git_history.rewritten_revision(row["prior_revision"]) == BASE
         ]
         self.assertEqual(appended_batch_rows, [self.batch_recheck])
         baseline_cleanups = baseline.get("reader_copy_cleanups", [])
@@ -328,7 +329,7 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
         self.assertEqual(coverage["publication_completed_entries"], publication["publication_completed_entries"])
         self.assertFalse(publication["publication_ready"])
         self.assertFalse(coverage["publication_ready"])
-        self.assertEqual(self.stage["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.stage["baseline_main_sha"]), BASE)
         self.assertEqual(self.stage["counts_before"]["publication_ready"], False)
         baseline_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))
         baseline_coverage = json.loads(git_bytes(BASE, "localization/tw-edition/coverage.json"))

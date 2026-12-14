@@ -10,7 +10,7 @@ from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT, validate_runtime, validate_entry, publication_report
 from ci_language_policy import audit_drafts
 from reader_copy_test_support import assert_professional_review_pending
-BASE='c2472e69a50b9585b1a9e58576b0654fa238e3e2'
+BASE='a67106c764567cb7da9c413fd87d197ffefa7b02'
 NEW_IDS={f'TW-19-{n:03}' for n in (9,10,11,12,13,14,15,16,18,19,21)}
 ALL_IDS={f'TW-19-{n:03}' for n in range(1,25)}
 def read(path):return json.loads((ROOT/path).read_text(encoding='utf-8'))

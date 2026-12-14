@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from recheck_history_assertions import (
     _assert_copy_sha_sequence,
@@ -16,7 +17,7 @@ from reader_copy_test_support import assert_body_version_matches_review_or_clean
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "ca2edffc1137a8d55ceaca92eb94ff945924606f"
+BASE_REVISION = "d84b331656cd4a22a7797bc94bafec42ebc99028"
 RECHECK_DATE = "2026-12-05"
 
 EXPECTED_EDITS = {
@@ -180,7 +181,7 @@ def load_json(relative_path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha256(data):
@@ -205,7 +206,7 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
         current_cleanups = self.register["reader_copy_cleanups"]
         rows = [
             row for row in current_cleanups
-            if row.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION
             and row.get("transform") == "reader_copy_cleanup_v6"
         ]
         self.assertEqual([row["id"] for row in rows], sorted(EXPECTED_EDITS))
@@ -321,7 +322,7 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
         bundle_bytes = bundle_path.read_bytes()
         bundle_sha = sha256(bundle_bytes)
         bundle = json.loads(bundle_bytes)
-        self.assertEqual(bundle["baseline_main_sha"], BASE_REVISION)
+        self.assertEqual(git_history.rewritten_revision(bundle["baseline_main_sha"]), BASE_REVISION)
         self.assertEqual(bundle["checked_at"], RECHECK_DATE)
         bundle_source_ids = {source[0] for source in bundle["sources"]}
         self.assertEqual(

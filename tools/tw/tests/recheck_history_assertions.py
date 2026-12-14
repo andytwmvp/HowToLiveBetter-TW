@@ -11,6 +11,7 @@ from retroactive_audit import (
     assert_preserved_or_rechecked,
     documented_revision,
 )
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -114,7 +115,7 @@ def assert_reviewed_body_chain(testcase, item_id, start_sha, end_sha, *, root=RO
         if record == start_record
     ]
     testcase.assertEqual(len(start_edges), 1, f"{item_id} 起始再審快照須有效")
-    end_base = end_record.get("prior_revision", "")
+    end_base = git_history.rewritten_revision(end_record.get("prior_revision", ""))
     testcase.assertRegex(end_base, r"^[0-9a-f]{40}$", item_id)
     testcase.assertEqual(
         subprocess.run(["git", "merge-base", "--is-ancestor", start_revision, end_base], cwd=root).returncode,
@@ -253,7 +254,7 @@ def assert_historical_recheck_record(testcase, item_id, record, *, root=ROOT):
         testcase.assertIsNotNone(revision, f"{item_id} 審閱檔版本須可追溯")
         review_path = f"localization/reviews/{item_id}.json"
         review_bytes = subprocess.check_output(
-            ["git", "show", f"{revision}:{review_path}"], cwd=root
+            ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{review_path}")], cwd=root
         )
         testcase.assertEqual(hashlib.sha256(review_bytes).hexdigest(), record["review_sha256"], item_id)
     return old_item, reviewed_item
@@ -443,12 +444,12 @@ def _assert_draft_was_published_with_its_structured_hash(testcase, item_id, old_
 
 
 def _json_at(root, revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=root)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=root)
     return json.loads(raw)
 
 
 def _blob_at(root, revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=root)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=root)
 
 
 def assert_historical_recheck_edge(testcase, root, record, *, merged_revision):

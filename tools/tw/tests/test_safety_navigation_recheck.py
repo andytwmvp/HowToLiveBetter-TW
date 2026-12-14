@@ -3,9 +3,10 @@ import copy,hashlib,json,subprocess,sys,unittest
 from pathlib import Path
 from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from review_contract import ROOT,validate_runtime,publication_report
-BASE='b5c299375ba3b2a24ec3da72421b826bbabfb11e'
+BASE='cb98bb6bd1871948b0abbdfdcf4670228204da4e'
 IDS={'TW-NAV-001','TW-NAV-002','TW-NAV-010'}
 def load(p):return json.loads((ROOT/p).read_text())
 class SafetyNavigationTests(unittest.TestCase):
@@ -20,7 +21,7 @@ class SafetyNavigationTests(unittest.TestCase):
    record=rows[key];audit.validate_recheck_history(ROOT,record,items[key]);review=load('localization/reviews/'+key+'.json');self.assertEqual(review['target_sha256'],hashlib.sha256(items[key]['body'].encode()).hexdigest())
    if key!='TW-NAV-010':
     self.assertEqual(record['prior_review_kind'],'review_file')
-    prior_review_bytes=subprocess.check_output(['git','show',record['prior_revision']+':localization/reviews/'+key+'.json'],cwd=ROOT)
+    prior_review_bytes=subprocess.check_output(['git','show',git_history.rewritten_git_object_spec(record['prior_revision']+':localization/reviews/'+key+'.json')],cwd=ROOT)
     self.assertEqual(record['prior_review_sha256'],hashlib.sha256(prior_review_bytes).hexdigest())
     self.assertEqual(review['target_kind'],'runtime_body')
  def test_corrupt_current_navigation_hash_is_rejected(self):

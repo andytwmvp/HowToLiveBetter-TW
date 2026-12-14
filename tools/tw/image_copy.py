@@ -10,7 +10,7 @@ import subprocess
 from urllib.parse import quote
 from html.parser import HTMLParser
 from traditionalize import ROOT, read, git
-START='510111a8bd1003fff5e9adef8b95f6ffc489afba'
+START='c46b331630197042a97c1c0d760841b4d001041c'
 SPEC='localization/image-copy.zh-TW.json'
 REPORT='localization/image-copy-report.json'
 

@@ -8,13 +8,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 import retroactive_audit as audit
 from retroactive_audit import documented_revision
 from review_contract import validate_runtime
 
-BASE = "213cf4f0afc0be4b0d264ffe583676564bd51cae"
+BASE = "189781f2e3313ce0df22cff510555efc35cc5b4d"
 DATE = "2026-11-17"
 DUE = "2027-02-17"
 ITEM_ID = "TW-02-029"
@@ -35,7 +36,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(raw):
@@ -52,7 +53,7 @@ class CoFuelTopicFidelityTests(unittest.TestCase):
         )
         cls.batch_revision = cleanup["prior_revision"]
         subprocess.run(
-            ["git", "merge-base", "--is-ancestor", cls.batch_revision, "HEAD"],
+            ["git", "merge-base", "--is-ancestor", git_history.rewritten_revision(cls.batch_revision), "HEAD"],
             cwd=ROOT,
             check=True,
         )
@@ -93,7 +94,7 @@ class CoFuelTopicFidelityTests(unittest.TestCase):
         cls.batch_item = next(x for x in cls.batch["items"] if x["id"] == ITEM_ID)
 
     def test_review_history_is_append_only_and_hash_linked(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
 

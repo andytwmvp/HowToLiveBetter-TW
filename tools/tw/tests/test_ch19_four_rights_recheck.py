@@ -7,12 +7,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "779b870ba8b915fc561fcbb4cd21b207d99999fb"
-CURRENT_BASE = "1ad661719b1ed64ef7c8c50e656bb4da190d28e3"
+BASE = "c7d5ebedfeaab76e826ca2a6bd3142008b390787"
+CURRENT_BASE = "7e6443c4a3fda289c48bf13bf3978a3e56130ac4"
 IDS = ("TW-19-019", "TW-19-023", "TW-19-008", "TW-19-018")
 NEW_SOURCE_IDS = {
     "mol_labor_disputes_table_3_5_2025",
@@ -63,7 +64,7 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
             item_id: next(
                 row for row in register["substantive_rechecks"]
                 if row["id"] == item_id
-                and row.get("prior_revision") == BASE
+                and git_history.rewritten_revision(row.get("prior_revision")) == BASE
                 and row.get("reviewed_at") == "2026-10-26"
             )
             for item_id in IDS
@@ -79,7 +80,7 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
                 )
                 old_item = next(row for row in old_runtime["items"] if row["id"] == item_id)
 
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(
                     record["prior_review_sha256"], hashlib.sha256(old_review).hexdigest()
                 )
@@ -213,7 +214,7 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
     def test_progress_source_counts_and_publication_gate(self):
         evidence = read("localization/ch19-four-rights-recheck-20261026.json")
         coverage = read("localization/tw-edition/coverage.json")
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["scope"]["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["core_completed"], 278)
         self.assertEqual(evidence["counts_after"]["core_completed"], 278)

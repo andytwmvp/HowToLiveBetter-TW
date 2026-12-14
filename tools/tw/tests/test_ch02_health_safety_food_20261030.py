@@ -7,10 +7,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit
 from review_contract import ROOT, publication_report, validate_entry, validate_runtime
 
-BASE = "a853321583f76ef502ec88738af8d221b8d696d4"
+BASE = "942985964cda01316479926fcd6cbbefbf31eb9a"
 NEW_IDS = {"TW-02-020", "TW-02-029", "TW-02-046", "TW-02-047"}
 
 
@@ -146,7 +147,7 @@ class ChapterTwoHealthSafetyFoodTests(unittest.TestCase):
         self.assertIn(edge, current_rechecks[len(prior_rechecks):])
         edge_prior_runtime = json.loads(
             subprocess.check_output(
-                ["git", "show", f"{edge['prior_revision']}:localization/tw-edition/runtime.json"],
+                ["git", "show", git_history.rewritten_git_object_spec(f"{edge['prior_revision']}:localization/tw-edition/runtime.json")],
                 cwd=ROOT,
                 text=True,
             )

@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "e0d5245f98bca06be161f7bbbdd888eac7770b70"
+BASE = "9fa1fef74cc86eae20d3ef022b8dae99e26eef1e"
 IDS = ("TW-19-007", "TW-19-003", "TW-19-005", "TW-19-002")
 NEW_SOURCE_IDS = {
     "mol_special_leave_2025",
@@ -63,7 +64,7 @@ class Ch19LeaveProbationNoticeRecheckTests(unittest.TestCase):
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
                 body_bytes = (ROOT / item["target_path"]).read_bytes()
                 digest = hashlib.sha256(body_bytes).hexdigest()
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["prior_review_sha256"], hashlib.sha256(prior_review).hexdigest())
                 self.assertEqual(record["before_sha256"], hashlib.sha256(
                     next(row["body"] for row in old_runtime["items"] if row["id"] == item_id).encode()).hexdigest())
@@ -121,7 +122,7 @@ class Ch19LeaveProbationNoticeRecheckTests(unittest.TestCase):
     def test_progress_source_counts_and_publication_gate(self):
         evidence = read("localization/ch19-leave-probation-notice-recheck-20261026.json")
         coverage = read("localization/tw-edition/coverage.json")
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["scope"]["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["substantive_rechecks"], 151)
         self.assertEqual(evidence["counts_after"]["substantive_rechecks"], 155)

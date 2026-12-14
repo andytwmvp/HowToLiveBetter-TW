@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 import retroactive_audit as audit
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
@@ -14,7 +15,7 @@ from retroactive_audit import validate_reader_copy_cleanup_history, validate_rec
 from review_contract import ROOT, validate_runtime
 
 
-BASE = "dbacb6c37f0ec6e358923da0fb456f3f92bdfe42"
+BASE = "4014e4bc764610851db1940173835634c2cd9c7d"
 IDS = ("TW-21-002", "TW-21-001", "TW-21-007", "TW-26-005", "TW-26-004", "TW-26-002")
 NEW_SOURCES = {
     "ch26_tax_registration_display_20261107",
@@ -44,7 +45,7 @@ class TravelPlatformRecheckTests(unittest.TestCase):
         cls.batch = read("localization/travel-platform-compliance-recheck-20261107.json")
 
     def test_articles_sources_reviews_manifest_and_history_are_synchronized(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(set(self.batch["rechecked_ids"]), set(IDS))
         for key in IDS:
             with self.subTest(id=key):

@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_entry, validate_runtime
 
 
-BASE = "1e5c80b1aafe69149b2c12332f8f53052e67590a"
+BASE = "ede226071ef64a769ec7b44a6268f8fe846a9d5e"
 ITEM_ID = "TW-01-009"
 REVIEW_PATH = "localization/reviews/TW-01-009.json"
 BUNDLE_PATH = "localization/tw-edition/sources/ch01-road-safety-recheck-20261211.json"
@@ -74,7 +75,7 @@ class Chapter01TrafficSafetyRecheckTests(unittest.TestCase):
         self.assertEqual(self.review["source_reviewed_sha256"], body_sha)
         self.assertEqual(self.record["before_sha256"], self.review["before_sha256"])
         self.assertEqual(self.record["after_sha256"], body_sha)
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["prior_review_sha256"], digest(self.base_review))
         self.assertEqual(self.record["review_sha256"], digest((ROOT / REVIEW_PATH).read_bytes()))
         self.assertEqual(self.review["source_bundle_sha256"], digest((ROOT / BUNDLE_PATH).read_bytes()))

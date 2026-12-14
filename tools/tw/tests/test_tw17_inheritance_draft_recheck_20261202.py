@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 
 from retroactive_audit import normalize_reader_item_v5, validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
 
-BASE = "d4882bb2615492506962984a848d24cbac41c702"
+BASE = "64d383ed7aba89af187ed9e5f2918b11a435c07b"
 ITEM_ID = "TW-17-002"
 BATCH_PATH = "localization/ch17-inheritance-draft-recheck-20261202.json"
 BUNDLE_PATH = "localization/tw-edition/sources/ch17-inheritance-draft-recheck-20261202.json"
@@ -126,7 +127,7 @@ class TW17InheritanceDraftRecheckTests(unittest.TestCase):
         self.assertEqual(current_rows[:len(old_rows)], old_rows)
         self.assertEqual(sum(row == self.record for row in current_rows), 1)
         self.assertGreaterEqual(len(current_rows), len(old_rows) + 1)
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["prior_review_sha256"], sha256(self.base_review_raw))
         self.assertEqual(self.record["before_sha256"], sha256(self.base_item["body"]))
         self.assertEqual(self.record["prior_source_reviewed_sha256"], "ee288c4e3bccaacb5f1eb6a648e2fcefe3d789b0437949d96b00e7bc8a03e9f5")
@@ -152,8 +153,8 @@ class TW17InheritanceDraftRecheckTests(unittest.TestCase):
         self.assertEqual(self.record["professional_review"]["status"], "pending")
 
     def test_batch_evidence_hashes_and_live_coverage_are_consistent(self):
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.record["source_bundle_sha256"], sha256((ROOT / BUNDLE_PATH).read_bytes()))
         self.assertRegex(self.record["review_sha256"], r"^[0-9a-f]{64}$")
         progress = self.batch["progress_before_after"]

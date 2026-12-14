@@ -9,13 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "c5c4a8f48cae4040a69edc3b7d9caa6ceac5d112"
+BASE = "b449f034a15d24919902b5b00cee4369a51c086c"
 DATE = "2026-11-21"
 DUE = "2027-02-21"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -67,7 +68,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    result = subprocess.run(["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True)
+    result = subprocess.run(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True)
     return result.stdout if result.returncode == 0 else None
 
 
@@ -91,7 +92,7 @@ class FinancialConsumerSafetyPublicationTests(unittest.TestCase):
         cls.register = read(REGISTER)
 
     def test_first_publication_preserves_prior_topics_and_review_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         baseline_manifest = {
             row["id"]: row
             for row in json.loads(git_bytes(BASE, "localization/manifest.json"))["entries"]

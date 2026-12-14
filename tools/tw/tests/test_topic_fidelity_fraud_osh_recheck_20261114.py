@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
 from review_contract import validate_runtime
 
-BASE = "c2d62828028a01322bb24aa77b74118a4502712f"
+BASE = "a2a67de4ba40d345e239c7ca48656cb13a1986e5"
 BATCH = "localization/topic-fidelity-fraud-osh-recheck-20261114.json"
 REGISTER = "localization/retroactive-review-register-20261019.json"
 SOURCE_FILE = "localization/tw-edition/sources/topic-fidelity-fraud-osh-recheck-20261114.json"
@@ -26,7 +27,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -57,7 +58,7 @@ class TopicFidelityFraudOshRecheckTests(unittest.TestCase):
                     if row["id"] == item_id and row["reviewed_at"] == "2026-11-14"
                 )
                 item = next(row for row in self.batch["items"] if row["id"] == item_id)
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["before_sha256"], sha(before_body))
                 self.assertEqual(record["previous_body"].encode("utf-8"), before_body)
                 self.assertEqual(record["prior_review_sha256"], sha(before_review))

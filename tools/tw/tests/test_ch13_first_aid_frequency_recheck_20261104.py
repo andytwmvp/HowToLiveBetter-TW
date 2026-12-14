@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history
 
 
-BASE = "5b0235927b13f544aac9a46d9e618e4cae0ec120"
-HISTORICAL_HEAD = "1e2d6a4904123d09217c50c50107df76c7b3e80f"
+BASE = "548bdc6c76fbadee949062d6d69e85be35d1cd5c"
+HISTORICAL_HEAD = "8b4940d8cad3bb8208c92022f58c0c20bb25045c"
 BATCH_PATH = "localization/ch13-p0-first-aid-frequency-recheck-20261104.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch13-p0-first-aid-frequency-recheck-20261104.json"
 ITEM_IDS = (
@@ -95,7 +96,7 @@ class Chapter13FirstAidFrequencyRecheckTests(unittest.TestCase):
         }
 
     def test_six_rechecks_preserve_append_only_hash_and_review_edges(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-04")
         self.assertEqual(self.batch["review_due_at"], "2027-02-04")
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))

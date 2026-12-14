@@ -7,6 +7,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 from content_validation import load_json
 from ci_language_policy import audit_drafts
@@ -14,7 +15,7 @@ from recheck_history_assertions import assert_historical_recheck_record
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
-BASE = '14b71d87acf2acad5fea74c6de500cd5ed042d9b'
+BASE = '2b66a20a78de79e54dcf43a8d19a99e75948e51b'
 EVIDENCE_PATH = 'localization/ch01-critical-medical-food-recheck-20261027.json'
 ITEM_IDS = {'TW-01-015', 'TW-01-032', 'TW-01-044', 'TW-01-048'}
 NEW_SOURCE_IDS = {
@@ -58,7 +59,7 @@ class Ch01CriticalMedicalFoodRecheckTests(unittest.TestCase):
 
     def test_counts_and_publication_boundary(self):
         before, after = self.evidence['counts_before'], self.evidence['counts_after']
-        self.assertEqual(self.evidence['base_main_sha'], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence['base_main_sha']), BASE)
         self.assertEqual(set(self.evidence_items), ITEM_IDS)
         self.assertEqual(self.evidence['new_core_entries'], [])
         self.assertEqual(after['substantive_rechecks'], before['substantive_rechecks'] + 4)
@@ -116,7 +117,7 @@ class Ch01CriticalMedicalFoodRecheckTests(unittest.TestCase):
                 self.assertEqual(review['target_sha256'], body_hash)
                 self.assertEqual(review['reviewed_at'], runtime_item['reviewed_at'])
                 self.assertEqual(review['review_due_at'], runtime_item['review_due_at'])
-                self.assertEqual(record['prior_revision'], BASE)
+                self.assertEqual(git_history.rewritten_revision(record['prior_revision']), BASE)
                 self.assertEqual(record['before_sha256'], item['before_sha256'])
                 self.assertEqual(record['after_sha256'], item['after_sha256'])
                 self.assertEqual(record['source_ids'], item['source_ids'])
@@ -175,10 +176,10 @@ class Ch01CriticalMedicalFoodRecheckTests(unittest.TestCase):
                 self.assertEqual(record['review_path'], review_path)
 
                 prior_body = subprocess.check_output(
-                    ['git', 'show', item['prior_body_git_ref']], cwd=ROOT
+                    ['git', 'show', git_history.rewritten_git_object_spec(item['prior_body_git_ref'])], cwd=ROOT
                 )
                 prior_review = subprocess.check_output(
-                    ['git', 'show', item['prior_review_git_ref']], cwd=ROOT
+                    ['git', 'show', git_history.rewritten_git_object_spec(item['prior_review_git_ref'])], cwd=ROOT
                 )
                 self.assertEqual(hashlib.sha256(prior_body).hexdigest(), item['before_sha256'])
                 self.assertEqual(hashlib.sha256(prior_review).hexdigest(), item['prior_review_sha256'])

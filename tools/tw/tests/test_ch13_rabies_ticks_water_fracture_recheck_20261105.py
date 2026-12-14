@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT
 from retroactive_audit import documented_revision
 
 
-BASE = "48269f3f6b18c0474f5ce78beaa6acd8266011c8"
-SNAPSHOT = "59afe839b5ded515c9967bfc3ffbe2a76354179d"
+BASE = "4a5b4b8220db883e2738247c0c3092c6351fcc03"
+SNAPSHOT = "8bdb9e3d70e6486b21e0f45dc0b5d439f95ebb01"
 BATCH = "localization/ch13-rabies-ticks-water-fracture-recheck-20261105.json"
 SOURCE_INDEX = "localization/tw-edition/sources/ch13-rabies-ticks-water-fracture-recheck-20261105.json"
 IDS = ("TW-13-013", "TW-13-034", "TW-13-035", "TW-13-041")
@@ -24,7 +25,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def json_at(revision, path):
@@ -50,7 +51,7 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
         cls.base_runtime = json_at(BASE, "localization/tw-edition/runtime.json")
 
     def test_four_historical_rechecks_match_the_immutable_snapshot(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-05")
         self.assertEqual(self.batch["review_due_at"], "2027-02-05")
         self.assertEqual(set(self.batch_items), set(IDS))
@@ -70,7 +71,7 @@ class Chapter13RabiesTicksWaterFractureRecheckTests(unittest.TestCase):
                 self.assertEqual(len(history), 1)
                 self.assertEqual(history[0], record)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(body_bytes.decode("utf-8"), item["body"])
                 self.assertEqual(record["after_sha256"], body_sha)
                 self.assertEqual(body_sha, review["target_sha256"])

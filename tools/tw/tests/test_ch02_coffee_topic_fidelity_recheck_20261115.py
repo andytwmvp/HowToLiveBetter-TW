@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
 
 
-BASE = "93b22b66bf16ba0ccef10919e826e586ce6abb12"
+BASE = "64deb13c5177ec76a405c8bf20a80357b3d0f6e2"
 DATE = "2026-11-15"
 DUE = "2027-02-15"
 ITEM_ID = "TW-02-026"
@@ -30,7 +31,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -59,11 +60,11 @@ class CoffeeTopicFidelityTests(unittest.TestCase):
         )
 
     def test_baseline_and_append_only_history_are_hash_bound(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         old_body = git_bytes(BASE, ARTICLE)
         old_review = git_bytes(BASE, REVIEW_PATH)
-        self.assertEqual(self.record["prior_revision"], subprocess.check_output(
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), subprocess.check_output(
             ["git", "log", "-1", "--format=%H", BASE, "--", ARTICLE], cwd=ROOT, text=True
         ).strip())
         self.assertEqual(self.record["before_sha256"], sha(old_body))

@@ -7,10 +7,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, publication_report, validate_runtime
 from retroactive_audit import assert_preserved_or_rechecked, validate_recheck_history
 
-BASE = '794d51344b914da70ea430cb68e172683f5ed412'
+BASE = '6b3cf5cb0eee165efe8388423670acb7b023818a'
 IDS = {'TW-16-002', 'TW-17-010', 'TW-24-003', 'TW-24-004', 'TW-24-011'}
 BATCH = 'localization/medical-access-falls-20261025.json'
 
@@ -53,7 +54,7 @@ class MedicalAccessFallsRecheckTests(unittest.TestCase):
                 self.assertNotEqual(check['claim'], check['supporting_passage'])
                 self.assertIn('非逐字', check['supporting_passage'])
         for row in october_rows.values():
-            self.assertEqual(row['prior_revision'], BASE)
+            self.assertEqual(git_history.rewritten_revision(row['prior_revision']), BASE)
             self.assertEqual(row['review_due_at'], '2027-01-31')
 
     def test_previous_runtime_items_and_source_objects_are_preserved(self):

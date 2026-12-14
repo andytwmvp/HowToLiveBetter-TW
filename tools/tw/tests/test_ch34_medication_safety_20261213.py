@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 import retroactive_audit as audit
 
-BASE = "6a1234b8d32199aa5ba4987ee1a94dfe84e3c5a9"
+BASE = "9eda715bf8724e6b853fceddd9cdd5d3c1261c44"
 DATE = "2026-12-13"
 DUE = "2027-03-13"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -87,12 +88,12 @@ def read(path):
 
 
 def git_json(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
 def git_bytes(revision, path):
-    result = subprocess.run(["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True)
+    result = subprocess.run(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True)
     return result.stdout if result.returncode == 0 else None
 
 
@@ -153,7 +154,7 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
         self.assertEqual(
             current_nav_ids[len(baseline_nav_ids):], ["TW-NAV-013"]
         )
-        self.assertEqual(self.stage["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.stage["baseline_main_sha"]), BASE)
         self.assertEqual(self.stage["article_ids"], list(ARTICLES))
         for key, spec in ARTICLES.items():
             with self.subTest(id=key):

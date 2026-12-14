@@ -8,13 +8,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
 from retroactive_audit import documented_revision
 
 
-BASE = "96b871f6f87b3c15fd673bcf7ec9e47a63bc2a65"
+BASE = "2f67c505eb39ec3f4098c1d6e24b5b17e3b2d165"
 DATE = "2026-11-16"
 DUE = "2027-02-16"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -38,7 +39,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(data):
@@ -66,7 +67,7 @@ class NutMeatTopicFidelityTests(unittest.TestCase):
         cls.batch_items = {row["id"]: row for row in cls.batch["items"]}
 
     def test_review_hashes_and_register_history_are_append_only(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         baseline_register = json.loads(git_bytes(BASE, REGISTER))
@@ -79,7 +80,7 @@ class NutMeatTopicFidelityTests(unittest.TestCase):
             old_body = git_bytes(BASE, article_path)
             old_review = git_bytes(BASE, review_path)
             review = self.reviews[item_id]
-            self.assertEqual(row["prior_revision"], subprocess.check_output(
+            self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), subprocess.check_output(
                 ["git", "log", "-1", "--format=%H", BASE, "--", article_path],
                 cwd=ROOT, text=True,
             ).strip())
