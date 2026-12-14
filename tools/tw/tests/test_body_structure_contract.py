@@ -44,6 +44,15 @@ REQUIRED_HEADINGS = {
         "第五步：留出身心支持與變動時效的空間",
         "延伸資料",
     ),
+    "TW-NAV-013": (
+        "立即有危險時先離開低處並求援",
+        "平時先查風險並安排撤離",
+        "路面積水時不要穿越",
+        "地下空間與低窪住處",
+        "車輛已受困",
+        "臺灣案例與發生頻率限制",
+        "延伸資料",
+    ),
 }
 
 # These articles require their documented section set, but may grow additional
