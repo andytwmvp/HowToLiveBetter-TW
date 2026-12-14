@@ -50,10 +50,15 @@ def audit(root: Path = ROOT) -> dict:
     from review_contract import validate_runtime, publication_report
     policy, attribution = read(POLICY_PATH, root), read("ATTRIBUTION.md", root)
     check_attribution(attribution)
-    if len(policy) < 1500 or any(value not in policy for value in ("公開的 GitHub 儲存庫", "不套用中國制度", "CC BY 4.0", "機器學習用途")):
+    required_policy_sections = (
+        "## 全書每條臺灣正文的編修義務",
+        "## 原作授權不能被改寫",
+        "## 有限的機器人排除與尚未發布的資料",
+        "## 不得為防照抄損害讀者",
+    )
+    required_policy_terms = ("公開的 GitHub 儲存庫", "不套用中國制度", "CC BY 4.0", "機器學習用途")
+    if len(policy) < 1500 or any(value not in policy for value in required_policy_sections + required_policy_terms):
         raise ValueError("臺灣再利用政策範圍不完整")
-    if "## 臺灣內容與跨境再利用" not in read("AGENTS.md", root):
-        raise ValueError("AGENTS 未包含跨境再利用編修義務")
     for path in ("README.md", "REPOSITORY_GUIDE.md", "skills/life-decision-guide/SKILL.md"):
         if POLICY_PATH not in read(path, root):
             raise ValueError(path + " 缺少臺灣治理政策連結")

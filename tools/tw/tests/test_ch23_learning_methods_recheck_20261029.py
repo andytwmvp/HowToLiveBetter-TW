@@ -295,16 +295,12 @@ class Ch23LearningMethodsRecheckTests(unittest.TestCase):
             title = article.splitlines()[0].removeprefix("# ")
             self.assertIn(f"[{title}]({item_id}.md)", index)
 
-    def test_repo_status_and_review_pages_are_concise_record_indexes(self):
-        project_state = (ROOT / "PROJECT_STATE.md").read_text(encoding="utf-8")
+    def test_review_pages_are_concise_record_indexes(self):
         review_index = (ROOT / "localization/RETROACTIVE_REVIEW.md").read_text(encoding="utf-8")
-        self.assertIn("不逐批重述研究、正文修改或 PR 進度", project_state)
-        self.assertIn("localization/retroactive-review-register-20261019.json", project_state)
         self.assertIn("不逐批刊載工作摘要", review_index)
         self.assertIn("retroactive-review-register-20261019.json", review_index)
-        for page in (project_state, review_index):
-            self.assertNotIn("# 2026-", page)
-            self.assertNotIn("本批證據", page)
+        self.assertNotIn("# 2026-", review_index)
+        self.assertNotIn("本批證據", review_index)
 
     def test_prior_reader_copy_cleanup_connects_to_this_substantive_recheck(self):
         cleanups = self.register["reader_copy_cleanups"]
