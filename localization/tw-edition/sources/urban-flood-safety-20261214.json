@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-14",
+  "baseline_main_sha": "a9d06b6ff6db8c503d1ca375de0dddfa4385e4d9",
+  "sources": [
+    [
+      "nav13_nfa_flood_guidance",
+      "消防署全民防災e點通：淹水避難須知",
+      "https://bear.emic.gov.tw/MY2/topic/takeShelter/flood",
+      "淹水時避免涉水，行車遇地下道或低窪道路積淹水不要冒險穿越；低窪與需協助者應預作避難準備。"
+    ],
+    [
+      "nav13_wra_flood_evacuation_sop_20240606",
+      "水利署：水災危險潛勢地區疏散撤離標準作業程序",
+      "https://fhy.wra.gov.tw/fhyv2/pdf/knowledge/113%E5%B9%B4%E6%B0%B4%E7%81%BD%E7%81%BD%E5%AE%B3%E9%98%B2%E6%95%91%E8%A8%88%E7%95%AB%E5%87%BD.pdf#page=159",
+      "地下室住戶及需特別協助者屬特別注意對象；地方政府依警戒與現地狀況研判撤離時機，安全處所可為指定收容所、親友家或較高安全樓層。"
+    ],
+    [
+      "nav13_wra_flood_potential_map",
+      "水利署：淹水潛勢圖",
+      "https://www.wra.gov.tw/cp.aspx?n=6244",
+      "提供水利地理資訊平台的淹水潛勢圖圖層入口，可供平時查詢不同降雨情境。"
+    ],
+    [
+      "nav13_ncdr_hazard_map",
+      "國家災害防救科技中心：3D災害潛勢地圖",
+      "https://dmap.ncdr.nat.gov.tw/1109/map/",
+      "提供淹水潛勢及歷史淹水調查位置圖層，作為事前風險查看入口。"
+    ],
+    [
+      "nav13_wra_flood_potential_dataset",
+      "政府資料開放平臺：水利署淹水潛勢圖資料集",
+      "https://data.gov.tw/dataset/25766",
+      "淹水潛勢圖依設定降雨情境與模型模擬，供災前整備應變，不能預測未來單一事件的實際積淹水。"
+    ],
+    [
+      "nav13_wra_flood_services",
+      "水利署：防災避災工具與水情資訊",
+      "https://www.wra.gov.tw/cp.aspx?Create=1&n=3877",
+      "提供水利署防災資訊服務網、行動水情 APP 等防災避災資訊管道。"
+    ],
+    [
+      "nav13_nfa_vertical_evacuation_20250924",
+      "消防署／中央災害應變中心：水災避難方式說明",
+      "https://www.nfa.gov.tw/cht/index.php?article_id=19717&code=list&flag=detail&ids=26",
+      "水災避難可依條件採依親、指定收容處所或安全高處垂直避難；應依地方規劃及現場條件，不能一概採垂直避難。"
+    ],
+    [
+      "nav13_nfa_vehicle_water_dispatch",
+      "消防署：值勤常用語例（淹水車輛受困）",
+      "https://www.nfa.gov.tw/pro/index.php?code=list&ids=694&page=2",
+      "119派遣詢問受困位置、水流深度或速度、車輛是否漂移或水是否進入，並依生命危險情況引導應變。"
+    ],
+    [
+      "nav13_ncdr_suao_flood_cases_2010_2025",
+      "國家災害防救科技中心：蘇澳2010與2025年淹水案例",
+      "https://den.ncdr.nat.gov.tw/special/suao_disaster_exhibit/index.html",
+      "宜蘭縣蘇澳鎮2010梅姬及2025鳳凰颱風的最大淹水深度分別為3.3及2.84公尺；兩事件條件不同，不能直接等同防災成效或個人機率。"
+    ],
+    [
+      "nav13_changhua_underpass_closure_20260831",
+      "彰化縣政府：民生、曉陽地下道積水封閉公告",
+      "https://ctrl.chcg.gov.tw/ch/newsdetail.aspx?bull_id=437135",
+      "2026-08-30強降雨造成彰化市兩處地下道積水，警方封閉雙向並要求改道，不可強行涉水。"
+    ],
+    [
+      "nav13_nfa_119_reporting",
+      "消防署：119報案要領",
+      "https://www.nfa.gov.tw/cht/?code=list&ids=68",
+      "行動電話報案應優先說明案發地點、相對位置或座標，再說明原因；執勤員會以問答引導。"
+    ]
+  ],
+  "retrieval_notes": [
+    {
+      "source_id": "nav13_nfa_flood_guidance",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 確認官方頁面 HTTP 200；頁面主體由 JavaScript 載入，直接網頁擷取未回傳正文，另以官方搜尋索引可見文字核對支持段落及適用範圍。"
+    },
+    {
+      "source_id": "nav13_wra_flood_evacuation_sop_20240606",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 直接閱讀水利署官方 PDF 附件四，核對修正日期、保全對象、避難處所定義及地方政府撤離職責。"
+    },
+    {
+      "source_id": "nav13_wra_flood_potential_map",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 直接閱讀水利署官方淹水潛勢圖頁，核對圖台入口及服務用途。"
+    },
+    {
+      "source_id": "nav13_ncdr_hazard_map",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 直接檢視災防中心官方圖台與可見圖層說明，核對地圖用途與圖層名稱。"
+    },
+    {
+      "source_id": "nav13_wra_flood_potential_dataset",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 直接閱讀政府資料開放平臺資料集說明與更新日期，核對模擬範圍及不確定性。"
+    },
+    {
+      "source_id": "nav13_wra_flood_services",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 確認水利署官方頁 HTTP 200，閱讀官方搜尋索引摘要並檢查頁面資訊，核對服務入口與用途。"
+    },
+    {
+      "source_id": "nav13_nfa_vertical_evacuation_20250924",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 直接閱讀消防署／中央災害應變中心官方說明，核對發布日期及三種避難方式。"
+    },
+    {
+      "source_id": "nav13_nfa_vehicle_water_dispatch",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 以消防署官方搜尋索引核對值勤常用語表可見段落，並確認官方頁 HTTP 200；不把派遣員專用條件化引導擴寫成一般民眾固定破窗程序。"
+    },
+    {
+      "source_id": "nav13_ncdr_suao_flood_cases_2010_2025",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 直接閱讀災防科技中心官方特展，核對事件年份、地區、最大淹水深度及比較限制。"
+    },
+    {
+      "source_id": "nav13_changhua_underpass_closure_20260831",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 直接閱讀彰化縣政府官方公告；核對事件時間、地點、封閉處置及原文安全提醒。"
+    },
+    {
+      "source_id": "nav13_nfa_119_reporting",
+      "accessed_at": "2026-12-14",
+      "retrieval_method": "2026-12-14 直接閱讀消防署官方119報案要領，核對行動電話報案順序及派遣員引導方式。"
+    }
+  ],
+  "statistics_assessed": [
+    {
+      "indicator": "宜蘭縣蘇澳鎮2010與2025颱風事件的最大淹水深度",
+      "period": "2010-10-21至2010-10-23；2025-11-10至2025-11-12",
+      "scope": "宜蘭縣蘇澳鎮；兩次特定颱風事件",
+      "population": "災防科技中心整理的蘇澳鎮梅姬颱風與鳳凰颱風淹水事件",
+      "numerator": {
+        "maximum_flood_depth_m": [
+          3.3,
+          2.84
+        ]
+      },
+      "denominator": null,
+      "unit": "公尺（個案最大淹水深度）",
+      "event_definition": "兩次特定颱風期間，來源彙整的蘇澳鎮最大淹水深度；不是淹水件數、發生率、個人受困機率或可跨地區比較的年度風險。",
+      "data_type": "災害事件回顧與地方淹水調查彙整。",
+      "source_ids": [
+        "nav13_ncdr_suao_flood_cases_2010_2025"
+      ],
+      "accessed_at": "2026-12-14",
+      "limitations": "僅兩個不同年份、不同雨量及災害條件的地點事件；沒有全臺地下道或道路通行人車暴露分母，不可推估個人發生機率或趨勢。"
+    },
+    {
+      "indicator": "彰化市民生與曉陽地下道積水封閉公告",
+      "period": "2026-08-30至2026-08-31公告",
+      "scope": "彰化縣彰化市兩處地下道",
+      "population": "2026-08-30強降雨下發生積水並由警方封閉的兩處地下道",
+      "numerator": {
+        "underpasses_closed": 2
+      },
+      "denominator": null,
+      "unit": "處地下道",
+      "event_definition": "地方政府公告的一次強降雨封路事件；不是全國地下道年事故數或道路使用者受困風險。",
+      "data_type": "地方政府行政事件公告。",
+      "source_ids": [
+        "nav13_changhua_underpass_closure_20260831"
+      ],
+      "accessed_at": "2026-12-14",
+      "limitations": "單一縣市、單一事件，沒有全年或全國暴露分母，不能外推發生頻率或個人機率。"
+    }
+  ],
+  "legal_temporal_checks": [],
+  "taiwan_context": "以臺灣短延時強降雨、車行及人行地下道、低窪道路、地下停車場、公寓與地下商場情境撰寫；依臺灣水利署和所在地政府疏散警戒與道路封閉資訊行動，為地下室住戶、長者和行動不便者安排較早的撤離與求援。",
+  "frequency_assessment": "臺灣官方資料提供淹水潛勢情境與局部災害事件紀錄；本次查核未找到具有全國一致事件定義且附道路／地下道通行人車暴露分母的資料，故不估算個人淹水受困機率。蘇澳兩場颱風的最大深度及彰化一次地下道封閉事件只說明特定地點與時間的危害，不能外推全臺或作年度發生率。",
+  "localization_changes": "新增獨立的臺灣市區淹水、地下道、地下室及受困車輛避難指引；保留原題對洪水及車輛受困風險的核心知識需求，依臺灣官方警戒、撤離程序、即時封路和119派遣資訊重新組織。車輛受困段落僅建議立即聯絡119並依派遣員指示，不把派遣員條件式的破窗操作改寫成所有讀者通用程序。",
+  "review_method": "逐項閱讀消防署全民防災e點通淹水避難資訊、水利署2024-06-06修正的水災疏散程序及防災工具、淹水潛勢圖與開放資料、災防中心圖台及蘇澳事件彙整、彰化地方政府公告、消防署水災避難方式、119報案要領及值勤常用語例；對動態頁面的實際擷取限制另行註記，並區分情境模擬、個案深度、地方封路公告與個人發生率。未取得具名專業審閱。",
+  "limits": [
+    "淹水潛勢圖依設計降雨情境模擬，不能預測單次事件的實際積水或取代當下警戒與道路管制。",
+    "蘇澳兩次事件和彰化地下道封閉公告是局部、特定事件資料，沒有全國人車暴露分母，不能估算個人受困機率。",
+    "地下道、地下室受困與車輛進水的應變步驟以官方安全原則保守撰寫，尚未由具名災防、消防救援或水域救援專業人員獨立審閱。",
+    "避難處所、封路、警戒、救援派遣與無障礙安排會依地區和即時災情變動；本次未實地演練撤離或報案。"
+  ],
+  "unresolved_questions": [
+    "未找到全國一致的地下道積水受困事件統計與通行人車暴露分母，無法估算個人發生機率。",
+    "尚未取得災害防救、消防／水域救援及無障礙撤離專業人員的獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "災害防救與水災應變",
+      "消防與水域救援",
+      "無障礙撤離"
+    ],
+    "status": "pending",
+    "reason": "目前為AI輔助的臺灣官方來源逐項核對，尚未取得具名且具資格的獨立專業審閱。"
+  }
+}
