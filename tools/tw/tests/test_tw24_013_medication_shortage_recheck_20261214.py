@@ -200,13 +200,34 @@ class TW24013MedicationShortageRecheckTests(unittest.TestCase):
 
     def test_counts_match_refreshed_dynamic_coverage(self):
         coverage = read_json("localization/tw-edition/coverage.json")
+        before = self.batch["counts_before"]
         after = self.batch["counts_after"]
-        self.assertEqual(after["core_reviewed_entries"], coverage["core_reviewed_entries"])
-        self.assertEqual(after["runtime_items"], len(self.runtime["items"]))
-        self.assertEqual(after["runtime_sources"], len(self.runtime["sources"]))
-        self.assertEqual(after["source_registry"], coverage["registry_sources"])
-        self.assertEqual(after["json_files_checked"], coverage["json_files_checked"])
-        self.assertEqual(after["substantive_rechecks"], len(self.register["substantive_rechecks"]))
+
+        # This is a historical batch snapshot. Verify it against its exact
+        # baseline and declared additions, then allow later batches to advance
+        # the live counts without rewriting this record.
+        baseline_coverage = json.loads(git_bytes(BASE, "localization/tw-edition/coverage.json"))
+        baseline_register = json.loads(git_bytes(BASE, REGISTER_PATH))
+        self.assertEqual(before["core_reviewed_entries"], baseline_coverage["core_reviewed_entries"])
+        self.assertEqual(before["runtime_items"], len(self.baseline_runtime["items"]))
+        self.assertEqual(before["runtime_sources"], len(self.baseline_runtime["sources"]))
+        self.assertEqual(before["source_registry"], baseline_coverage["registry_sources"])
+        self.assertEqual(before["json_files_checked"], baseline_coverage["json_files_checked"])
+        self.assertEqual(before["substantive_rechecks"], len(baseline_register["substantive_rechecks"]))
+
+        self.assertEqual(after["core_reviewed_entries"], before["core_reviewed_entries"])
+        self.assertEqual(after["runtime_items"], before["runtime_items"])
+        self.assertEqual(after["runtime_sources"], before["runtime_sources"] + len(NEW_SOURCE_IDS))
+        self.assertEqual(after["source_registry"], before["source_registry"] + len(NEW_SOURCE_IDS))
+        self.assertEqual(after["json_files_checked"], before["json_files_checked"] + 2)
+        self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + 1)
+
+        self.assertGreaterEqual(coverage["core_reviewed_entries"], after["core_reviewed_entries"])
+        self.assertGreaterEqual(len(self.runtime["items"]), after["runtime_items"])
+        self.assertGreaterEqual(len(self.runtime["sources"]), after["runtime_sources"])
+        self.assertGreaterEqual(coverage["registry_sources"], after["source_registry"])
+        self.assertGreaterEqual(coverage["json_files_checked"], after["json_files_checked"])
+        self.assertGreaterEqual(len(self.register["substantive_rechecks"]), after["substantive_rechecks"])
         self.assertFalse(coverage["publication_ready"])
         self.assertFalse(after["publication_ready"])
 
