@@ -29,7 +29,7 @@ def build_html(output: Path, data: dict) -> None:
     page = page.replace('<script src="assets/tw-runtime.js"></script>', f'<script>window.__TW_RUNTIME__={payload};</script>\n<script>{script}</script>')
     page = page.replace('data-view="reader"', 'data-view="selfcheck"')
     repo = 'https://github.com/andytwmvp/HowToLiveBetter-TW/blob/main/'
-    for path in ('source.html','ATTRIBUTION.md','PROJECT_STATE.md'):
+    for path in ('source.html','ATTRIBUTION.md'):
         page = page.replace(f'href="{path}"', f'href="{repo}{path}"')
     for path in ('index.html','selfcheck.html'):
         page = page.replace(f'href="{path}"', 'href="#cards"')
