@@ -9,11 +9,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from retroactive_audit import documented_revision
 
-BASE = "52aad87ab9034492f71807a12bbc0683df45ca9f"
-SNAPSHOT = "c8f2f077593b42e95fda65c9a1d8ff1326e54535"
+BASE = "8641b852580d9e97324dec0fe93cf28a0aad1a5e"
+SNAPSHOT = "7b86a75eb1e18398f7dc43018376b75728f7c6de"
 ITEM_ID = "TW-02-010"
 BODY_PATH = "locales/zh-TW/book/ch02/TW-02-010.md"
 REVIEW_PATH = f"localization/reviews/{ITEM_ID}.json"
@@ -31,7 +32,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def json_at(revision, path):
@@ -71,8 +72,8 @@ class OralCareTopicFidelityTests(unittest.TestCase):
         prior_item = next(row for row in prior_runtime["items"] if row["id"] == ITEM_ID)
         prior_register = json.loads(git_bytes(BASE, REGISTER_PATH))
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["before_sha256"], sha(prior_body))
         self.assertEqual(self.record["previous_body"].encode("utf-8"), prior_body)
         self.assertEqual(self.record["prior_review_sha256"], sha(prior_review))

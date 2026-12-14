@@ -11,8 +11,8 @@ from review_contract import ROOT,validate_runtime,validate_entry
 from body_renderer import body_blocks
 from ci_language_policy import audit_drafts
 from reader_copy_test_support import assert_professional_review_pending
-BASE='8607d4dbcaf6bd54a891b227faa0f0b3f711409d'
-INTEGRATED='6eb1e418183b46f7174edc3595dcee5f8e0caef0'  # 固定本次初始整合保全，不凍結後續正文修訂。
+BASE='757638afd77151172b42dc4641f2314ea7616eab'
+INTEGRATED='499067f76ce56560dc7989a4195a42322aceb6d8'  # 固定本次初始整合保全，不凍結後續正文修訂。
 IDS={f'TW-15-{n:03}' for n in range(1,19)}
 def read(path):return load_json(ROOT/path)
 def at(ref,path):return json.loads(subprocess.check_output(['git','show',ref+':'+path],cwd=ROOT,text=True))

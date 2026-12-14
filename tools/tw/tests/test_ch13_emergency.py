@@ -2,10 +2,11 @@
 import hashlib,json,subprocess,sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import git_history
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
 from review_contract import ROOT,validate_entry,validate_runtime,publication_report
-BASE='5437a44b4d640657f5542a7e259e1e6ea294c9ad'
-BATCH_BASE='930acb1bd0bbdd7592e7cfd5b85e80f47767a91e'
+BASE='40a195e34bc18dae6a97c3207b8ba20fbfdf4291'
+BATCH_BASE='349262f774f4a7354a66aabcb6f7fb87ce24026c'
 IDS={'TW-13-001','TW-13-003','TW-13-007','TW-13-012','TW-13-030'}
 def read(p):return json.loads((ROOT/p).read_text(encoding='utf8'))
 class EmergencyTests(unittest.TestCase):
@@ -61,7 +62,7 @@ class EmergencyTests(unittest.TestCase):
   evidence=read('localization/ch13-highrisk-recheck-20261122.json')
   base=json.loads(subprocess.check_output(['git','show',BATCH_BASE+':localization/tw-edition/coverage.json'],cwd=ROOT,text=True))
   coverage=read('localization/tw-edition/coverage.json')
-  self.assertEqual(evidence['baseline_main_sha'],BATCH_BASE)
+  self.assertEqual(git_history.rewritten_revision(evidence['baseline_main_sha']),BATCH_BASE)
   self.assertEqual(evidence['reviewed_ids'],['TW-13-001','TW-13-003','TW-13-007','TW-13-012'])
   self.assertEqual(evidence['counts_before']['json_files_checked'],base['json_files_checked'])
   self.assertEqual(evidence['counts_before']['registry_sources'],base['registry_sources'])

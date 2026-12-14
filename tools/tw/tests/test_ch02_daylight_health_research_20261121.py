@@ -9,13 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from recheck_history_assertions import assert_chapter_entries_preserved_or_rechecked
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "9c0d0134435edc4a6879e42712ff1c60e004c1df"
+BASE = "ebc3d7a30e0f3d4f6c9d338e08f81f1a48a9b601"
 DATE = "2026-11-21"
 DUE = "2027-02-21"
 ITEM_ID = "TW-02-031"
@@ -44,7 +45,7 @@ def read(path):
 
 def git_bytes(revision, path):
     result = subprocess.run(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True
     )
     return result.stdout if result.returncode == 0 else None
 
@@ -73,7 +74,7 @@ class DaylightHealthResearchPublicationTests(unittest.TestCase):
         cls.body = cls.article_bytes.decode("utf-8")
 
     def test_first_publication_preserves_the_structured_draft_and_provenance(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertIsNone(git_bytes(BASE, ARTICLE_PATH))
         self.assertIsNone(git_bytes(BASE, REVIEW_PATH))
         baseline_manifest = json.loads(git_bytes(BASE, "localization/manifest.json"))

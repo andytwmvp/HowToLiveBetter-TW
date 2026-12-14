@@ -7,11 +7,12 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT
 
-BASE = "392c8b990eb1d172141a61706c2392e9c384337f"
+BASE = "ea374d0e461d9af352d2ca788ea2667cc9146b39"
 IDS = ("TW-25-005", "TW-25-006", "TW-25-007", "TW-25-008")
 
 
@@ -43,7 +44,7 @@ class Chapter25HouseholdFuneralsRecheckTests(unittest.TestCase):
                 markdown = (ROOT / current["target_path"]).read_bytes()
                 body_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
 
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["prior_review_sha256"], hashlib.sha256(review_bytes).hexdigest())
                 self.assertEqual(record["before_sha256"], hashlib.sha256(old["body"].encode("utf-8")).hexdigest())
                 self.assertNotEqual(record["before_sha256"], body_sha)

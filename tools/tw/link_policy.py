@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import subprocess
 from urllib.parse import unquote, urlsplit
+from git_history import rewritten_revision
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = 'localization/link-policy.json'
 SUFFIXES = {'.md','.html','.js','.mjs','.py','.yml','.yaml','.json','.xml','.txt','.typ','.svg'}
@@ -95,7 +96,7 @@ def own_target(value:str,policy:dict,root=ROOT):
             raise ValueError('repo Markdown錨點不存在：'+value)
         return target
     if re.fullmatch('[0-9a-f]{40}',ref):
-        check=subprocess.run(['git','cat-file','-e',f'{ref}:{destination}'],cwd=root,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+        check=subprocess.run(['git','cat-file','-e',f'{rewritten_revision(ref)}:{destination}'],cwd=root,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         if check.returncode:raise ValueError('固定歷史版本的目標不存在：'+value)
         return None
     raise ValueError('運作入口不可綁在舊工作分支：'+value)

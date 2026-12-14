@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, publication_report, validate_runtime
 
 
@@ -70,7 +71,7 @@ class Chapter01MicroEvFireSafetyRecheckTests(unittest.TestCase):
         self.assertEqual(bundle["sources"][0][0], NEW_SOURCE_ID)
 
         prior_runtime = json.loads(subprocess.check_output(
-            ["git", "show", batch["baseline_main_sha"] + ":localization/tw-edition/runtime.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(batch["baseline_main_sha"] + ":localization/tw-edition/runtime.json")],
             cwd=ROOT, text=True,
         ))
         prior_sources = {source["id"]: source for source in prior_runtime["sources"]}

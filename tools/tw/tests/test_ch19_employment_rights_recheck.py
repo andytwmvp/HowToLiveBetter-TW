@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "051db57bf41447898ff23286ebea255894814985"
+BASE = "bac7a379d2c41a694674752d9b0b427c33fa3c08"
 IDS = ("TW-19-017", "TW-19-020", "TW-19-022", "TW-19-024")
 NEW_SOURCE_IDS = {
     "ch19_service_false_info_2026",
@@ -51,7 +52,7 @@ class Ch19EmploymentRightsRecheckTests(unittest.TestCase):
                 markdown = (ROOT / item["target_path"]).read_bytes()
                 body_sha = hashlib.sha256(markdown).hexdigest()
 
-                self.assertEqual(row["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(old_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_item["body"].encode()).hexdigest())
                 assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], body_sha)
@@ -85,7 +86,7 @@ class Ch19EmploymentRightsRecheckTests(unittest.TestCase):
             self.assertEqual(runtime_sources[source_id]["supports"], supports)
 
         evidence = read("localization/ch19-employment-rights-recheck-20261025.json")
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["core_completed"], 278)
         self.assertEqual(evidence["counts_after"]["core_completed"], 278)

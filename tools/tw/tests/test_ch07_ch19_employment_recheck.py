@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "0149b4a25d9e2f79e92b8367323a36e1664de39d"
+BASE = "c1667f956462379a422e1df571a7bd1cd2e3e77f"
 IDS = ("TW-07-001", "TW-07-002", "TW-07-015", "TW-19-006")
 NEW_SOURCE_IDS = {
     "ch07_unemployment_stats_2025",
@@ -54,7 +55,7 @@ class Ch07Ch19EmploymentRecheckTests(unittest.TestCase):
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
                 body_bytes = (ROOT / item["target_path"]).read_bytes()
                 digest = hashlib.sha256(body_bytes).hexdigest()
-                self.assertEqual(row["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(prior_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_item["body"].encode()).hexdigest())
                 assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], digest)
@@ -103,7 +104,7 @@ class Ch07Ch19EmploymentRecheckTests(unittest.TestCase):
             self.assertEqual(sources[source_id]["url"], url)
             self.assertEqual(sources[source_id]["supports"], supports)
         evidence = read("localization/ch07-ch19-employment-recheck-20261026.json")
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["scope"]["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["substantive_rechecks"], 143)
         self.assertEqual(evidence["counts_after"]["substantive_rechecks"], 147)

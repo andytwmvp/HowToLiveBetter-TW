@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from review_contract import validate_runtime
 
 
-BASE = "915ab7ac3c8eecba8221facfa182bdaf8f54f281"
+BASE = "dfddf31615d6d4e16e44d7fe828a95ad52b1366b"
 DATE = "2026-11-24"
 DUE = "2027-02-24"
 BATCH = "localization/ch13-pediatric-emergency-recheck-20261124.json"
@@ -38,7 +39,7 @@ def digest(raw):
 
 
 def at_revision(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class PediatricEmergencyRecheckTests(unittest.TestCase):
@@ -63,7 +64,7 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
             row["id"]: row
             for row in json.loads(at_revision(BASE, "localization/manifest.json"))["entries"]
         }
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         self.assertEqual(set(self.batch_items), set(IDS))
@@ -71,7 +72,7 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
             self.register["substantive_rechecks"][:len(baseline_register["substantive_rechecks"])],
             baseline_register["substantive_rechecks"],
         )
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual({row[0] for row in self.bundle["sources"]}, NEW_SOURCE_IDS)
         self.assertTrue(self.batch["professional_review_pending"])
         self.assertFalse(self.batch["publication_ready"])
@@ -97,7 +98,7 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                     record for record in self.register["reader_copy_cleanups"]
                     if record.get("id") == item_id
                     and record.get("transform") == "reader_copy_cleanup_v6"
-                    and record.get("prior_revision") == "f3bbe103ada211c2e0f6381ef86439c6423ff37c"
+                    and record.get("prior_revision") == 'f3bbe103ada211c2e0f6381ef86439c6423ff37c'
                 ]
                 self.assertLessEqual(len(cleanups), 1)
                 if cleanups:

@@ -2,12 +2,13 @@
 import json
 import subprocess
 from pathlib import Path
+import git_history
 
 
 def source_bundle_ids_added_since(root: Path, revision: str) -> set[str]:
     bundle_dir = "localization/tw-edition/sources"
     changed_paths = subprocess.check_output(
-        ["git", "diff", "--name-only", revision, "--", bundle_dir],
+        ["git", "diff", "--name-only", git_history.rewritten_git_object_spec(revision), "--", bundle_dir],
         cwd=root,
         text=True,
     ).splitlines()
@@ -33,7 +34,7 @@ def source_bundle_ids_added_since(root: Path, revision: str) -> set[str]:
         current = json.loads(current_path.read_text(encoding="utf-8"))
         try:
             prior = json.loads(subprocess.check_output(
-                ["git", "show", f"{revision}:{relative_path}"],
+                ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{relative_path}")],
                 cwd=root,
                 stderr=subprocess.DEVNULL,
             ))

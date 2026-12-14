@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT, validate_runtime
 
-BASELINE = "f1c1579dbab76b12fc72a4243f9bbf3f40b2ad3f"
+BASELINE = "4f9221474ab7011170ec6fe284ccb3f68fa5cdcb"
 ITEM_ID = "TW-02-007"
 REVIEW_DATE = "2026-11-20"
 TARGET = "locales/zh-TW/book/ch02/TW-02-007.md"

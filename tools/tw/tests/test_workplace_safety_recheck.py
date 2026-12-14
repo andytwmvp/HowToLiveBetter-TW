@@ -7,6 +7,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_professional_review_pending
 import retroactive_audit as audit
 from review_contract import ROOT
@@ -39,7 +40,7 @@ class WorkplaceSafetyRecheckTests(unittest.TestCase):
                 # original snapshot is still the current revision baseline.
                 record = max(enumerate(history), key=lambda pair: (pair[1]["reviewed_at"], pair[0]))[1]
                 old_runtime = json.loads(subprocess.check_output(
-                    ["git", "show", record["prior_revision"] + ":localization/tw-edition/runtime.json"],
+                    ["git", "show", git_history.rewritten_git_object_spec(record["prior_revision"] + ":localization/tw-edition/runtime.json")],
                     cwd=ROOT,
                 ))
                 old = next(item for item in old_runtime["items"] if item["id"] == item_id)

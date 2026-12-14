@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 from ci_language_policy import audit_drafts, base as language_base
 import retroactive_audit as audit
 from publication_growth_test_support import (
@@ -15,7 +16,13 @@ from publication_growth_test_support import (
     first_publication_ids,
 )
 
-BASE = "18f6f3e0e59f29814366c4ba43beac4b593ace47"
+BASE = "b2868e20d04a66055eb0b05f0aca4422dfd67b3f"
+# This maintainer-only report was intentionally purged from every rewritten
+# Git branch. The historical coverage snapshot still counted it before the
+# purge, so include it when reconciling that snapshot to its filtered tree.
+HISTORY_PURGED_MAINTAINER_JSON = {
+    "localization/traditionalization-report.json",
+}
 FIRST_PUBLICATION_IDS = first_publication_ids(ROOT)
 REGISTER = "localization/retroactive-review-register-20261019.json"
 EDITS = {
@@ -51,7 +58,7 @@ def load_json(path):
 
 
 def git_blob(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(data):
@@ -92,7 +99,7 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
         rows = self.register["reader_copy_cleanups"]
         self.assertEqual(rows[:len(old_rows)], old_rows)
         appended = rows[len(old_rows):]
-        records = {row["id"]: row for row in appended if row.get("prior_revision") == BASE}
+        records = {row["id"]: row for row in appended if git_history.rewritten_revision(row.get("prior_revision")) == BASE}
         self.assertEqual(set(records), set(EDITS))
         self.assertEqual([row["id"] for row in appended], sorted(EDITS))
 
@@ -213,11 +220,25 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
         current_json_files = {
             path for path in language_base.current_files() if path.endswith(".json")
         }
-        self.assertEqual(base_coverage["json_files_checked"], len(base_json_files))
+        self.assertTrue(HISTORY_PURGED_MAINTAINER_JSON.isdisjoint(base_json_files))
+        self.assertTrue(
+            all(
+                subprocess.run(
+                    ["git", "check-ignore", "-q", path], cwd=ROOT, check=False
+                ).returncode
+                == 0
+                for path in HISTORY_PURGED_MAINTAINER_JSON
+            ),
+            "history-purged maintainer JSON must remain local-only",
+        )
+        historical_json_inventory = base_json_files | HISTORY_PURGED_MAINTAINER_JSON
+        self.assertEqual(
+            base_coverage["json_files_checked"], len(historical_json_inventory)
+        )
         self.assertEqual(
             current_coverage["json_files_checked"] - base_coverage["json_files_checked"],
-            len(current_json_files - base_json_files)
-            - len(base_json_files - current_json_files),
+            len(current_json_files - historical_json_inventory)
+            - len(historical_json_inventory - current_json_files),
         )
         self.assertEqual(
             current_coverage["registry_sources"],

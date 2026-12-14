@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, publication_report, validate_runtime
 from ci_language_policy import audit_drafts
 
 
-BASE = "6d9366c9d8bce48b5f819b220b8333589cbd0ddc"
+BASE = "ee54b7fccbcc1a5c5496a4ce2cb139b04d5d521b"
 ITEM_IDS = ("TW-13-016", "TW-13-017")
 BATCH_PATH = "localization/ch13-seizure-hypoglycemia-recheck-20261203.json"
 REGISTER_PATH = "localization/retroactive-review-register-20261019.json"
@@ -36,7 +37,7 @@ def digest(data):
 
 def git_json(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, text=True
     ))
 
 
@@ -179,7 +180,7 @@ class TaiwanSeizureHypoglycemiaRecheckTests(unittest.TestCase):
         self.assertIsNone(self.runtime_sources["ch13_hypo_tda_guideline_20261203"]["published_at"])
         self.assertEqual(len(self.runtime_sources), len(self.runtime["sources"]))
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["counts_before"]["json_files_checked"], self.baseline_coverage["json_files_checked"])
         self.assertEqual(self.batch["counts_after"]["json_files_checked"], self.baseline_coverage["json_files_checked"] + 2)
         self.assertEqual(self.batch["counts_after"]["source_registry"], self.baseline_coverage["registry_sources"] + len(NEW_SOURCE_IDS))

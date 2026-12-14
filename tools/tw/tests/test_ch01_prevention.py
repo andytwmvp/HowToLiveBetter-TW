@@ -26,7 +26,7 @@ class PreventionBatchTests(unittest.TestCase):
                 self.assertEqual({x['url'] for x in review['source_checks']},{sources[k]['url'] for k in items[key]['source_ids']})
 
     def test_current_baseline_preserved_or_documented(self):
-        prior=json.loads(subprocess.check_output(['git','show','6b85081cd806bea348523d486bf9e87efb686117:localization/tw-edition/runtime.json'],cwd=ROOT))
+        prior=json.loads(subprocess.check_output(['git','show','08f2144429525a67b700c12c68630cbef5f25bb6:localization/tw-edition/runtime.json'],cwd=ROOT))
         runtime=validate_runtime(); items={x['id']:x for x in runtime['items']}; sources={x['id']:x for x in runtime['sources']}
         for item in prior['items']: assert_preserved_or_rechecked(self,item,items[item['id']])
         for source in prior['sources']: self.assertEqual(source,sources[source['id']])

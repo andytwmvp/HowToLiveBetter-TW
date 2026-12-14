@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from review_contract import ROOT, publication_report, validate_runtime
 from recheck_history_assertions import assert_append_only_rechecks
 
-BASE = "463559ba83a4212480e793780ec669b11f4468dc"
+BASE = "08ed32e1eba0054fe74fd905c25a2674437f02c8"
 DATE = "2026-11-18"
 ITEM_ID = "TW-02-006"
 BATCH_PATH = "localization/ch02-ecig-topic-fidelity-recheck-20261118.json"
@@ -26,7 +27,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def git_json(revision, path):
@@ -130,8 +131,8 @@ class EcigTopicFidelityRecheckTests(unittest.TestCase):
         manifest = self.manifest_items[ITEM_ID]
         item = self.runtime_items[ITEM_ID]
         review_sha = hashlib.sha256((ROOT / REVIEW_PATH).read_bytes()).hexdigest()
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
-        self.assertEqual(self.latest_recheck["prior_revision"], "e2f0fe13bc91606ebde866fb9996e638dacabf42")
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
+        self.assertEqual(self.latest_recheck["prior_revision"], 'e2f0fe13bc91606ebde866fb9996e638dacabf42')
         self.assertEqual(self.latest_recheck["before_sha256"], self.batch_item["before_sha256"])
         self.assertEqual(self.latest_recheck["after_sha256"], self.article_sha)
         self.assertEqual(self.review["target_sha256"], self.article_sha)

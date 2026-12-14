@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "bf2400573a1f679a7bdc029454b9910731cc5926"
+BASE = "bddd113cd3e8a34889795c95f9ac8f4f8f362ed2"
 DATE = "2026-11-22"
 DUE = "2027-02-22"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -55,7 +56,7 @@ def read(path):
 
 def git_bytes(revision, path):
     result = subprocess.run(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True
     )
     return result.stdout if result.returncode == 0 else None
 
@@ -79,7 +80,7 @@ class Ch16GoutKidneyRecheck20261122Tests(unittest.TestCase):
         cls.batch_rows = {
             key: next(
                 row for row in reversed(cls.rows)
-                if row["id"] == key and row["prior_revision"] == BASE
+                if row["id"] == key and git_history.rewritten_revision(row["prior_revision"]) == BASE
             )
             for key in IDS
         }
@@ -276,7 +277,7 @@ class Ch16GoutKidneyRecheck20261122Tests(unittest.TestCase):
                          before["substantive_rechecks"] + len(IDS))
         self.assertFalse(after["publication_ready"])
         self.assertEqual(self.coverage, audit_drafts())
-        self.assertEqual(self.evidence["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence["baseline_main_sha"]), BASE)
         self.assertEqual(self.evidence["scope"]["new_core_ids"], [])
         self.assertEqual(self.evidence["scope"]["historical_core_ids"], list(IDS))
         self.assertEqual(self.evidence["scope"]["priority_order"], list(IDS))

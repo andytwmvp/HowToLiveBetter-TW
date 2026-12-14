@@ -6,12 +6,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 from ci_language_policy import audit_drafts
 from retroactive_audit import _reader_fields_sha256, validate_reader_copy_cleanup_history
 
 
-BASE = "b690d1ef566d4e1594278ba119b45b2a69e7f06b"
+BASE = "4bcdb45e9b688caab256bc8d4c8849c68fbd0789"
 BATCH_PATH = "localization/medical-pep-residential-subsidy-recheck-20261201.json"
 IDS = ("TW-13-038", "TW-17-011")
 
@@ -23,7 +24,7 @@ def read_json(path):
 def git_bytes(revision, path):
     import subprocess
 
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
@@ -38,7 +39,7 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
         cls.coverage = read_json("localization/tw-edition/coverage.json")
 
     def test_rechecks_are_append_only_and_hash_linked_to_baseline(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual({row["id"] for row in self.batch["items"]}, set(IDS))
 
         baseline_register = json.loads(git_bytes(
@@ -105,7 +106,7 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
                 record = current_rows[item_id]
                 batch_item = batch_items[item_id]
                 self.assertEqual(record, batch_item)
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(record["before_sha256"], hashlib.sha256(
                     baseline_items[item_id]["body"].encode("utf-8")

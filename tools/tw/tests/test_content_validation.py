@@ -19,7 +19,7 @@ ROOT = contract.ROOT
 
 
 def fixture():
-    return json.loads(subprocess.check_output(['git', 'show', '37d33f484ee85736170694754528f4392e8ee94d:localization/tw-edition/runtime.json'], cwd=ROOT, text=True))
+    return json.loads(subprocess.check_output(['git', 'show', 'fd3becc46691389dd9a23e0bb6b2cfd854919bad:localization/tw-edition/runtime.json'], cwd=ROOT, text=True))
 
 
 class RuntimeValidationTests(unittest.TestCase):

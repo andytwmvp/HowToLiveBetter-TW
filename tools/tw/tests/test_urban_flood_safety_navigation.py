@@ -8,10 +8,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 
 
-BASE = "a9d06b6ff6db8c503d1ca375de0dddfa4385e4d9"
+BASE = "1e2b1fd84967bd6cb158e509d0ada4045266fb37"
 ITEM_ID = "TW-NAV-013"
 ARTICLE = "locales/zh-TW/guides/市區淹水與地下空間安全.md"
 BUNDLE = "localization/tw-edition/sources/urban-flood-safety-20261214.json"
@@ -36,7 +37,7 @@ def read_json(path):
 
 def read_at(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, text=True
     ))
 
 
@@ -69,7 +70,7 @@ class UrbanFloodSafetyNavigationTests(unittest.TestCase):
             self.review["source_bundle_sha256"],
             hashlib.sha256((ROOT / BUNDLE).read_bytes()).hexdigest(),
         )
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
 
         reviewed_urls = {row["url"] for row in self.review["source_checks"]}
         runtime_urls = {self.sources[source_id]["url"] for source_id in SOURCE_IDS}

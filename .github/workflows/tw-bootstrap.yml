@@ -43,7 +43,7 @@ jobs:
           python3 tools/tw/traditionalize.py --check
           python3 tools/tw/ci_language_policy.py --check --audit --report "$TW_REVIEW_DIR/draft-coverage.json"
           python3 -m unittest discover -s tools/tw/tests -v
-          git diff --check 1271250f082732b50b1fda851453d4b4b8f1eefd..HEAD
+          git diff --check 4f4d1537f3be78b5de4ee20c410ce3662d8548ce..HEAD
           node tools/check-refs.mjs --check
           node tools/check-split.mjs
           node tools/sync-stats.mjs --check

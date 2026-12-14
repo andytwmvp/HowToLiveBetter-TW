@@ -10,7 +10,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT,validate_entry,validate_runtime,publication_report
 from ci_language_policy import audit_drafts
-BASE='23c6f7b506fa22b98cf0232c1f78c515308f6d6b'
+BASE='a687ce74611258be091b96aa9cde2134e5c7b8c7'
 IDS={f'TW-19-{n:03}' for n in (1,2,3,4,5,6,7,8,17,20,22,23,24)}
 
 def read(path):return json.loads((ROOT/path).read_text(encoding='utf-8'))

@@ -7,11 +7,12 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT
 
-BASE = "ff066b89ed649dccd8280d81f7134b960f9741d7"
+BASE = "b44255afb28f2cb29253f7cffc5c6104aa4d9581"
 IDS = ("TW-25-002", "TW-25-003", "TW-25-009", "TW-25-010")
 
 
@@ -39,7 +40,7 @@ class DeathProcessingBenefitsRecheckTests(unittest.TestCase):
                 review = read(f"localization/reviews/{item_id}.json")
                 body_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
                 markdown = (ROOT / current["target_path"]).read_bytes()
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["before_sha256"], hashlib.sha256(old["body"].encode()).hexdigest())
                 self.assertNotEqual(record["before_sha256"], body_sha)
                 assert_body_version_matches_review_or_cleanup(self, item_id, record["after_sha256"], body_sha)

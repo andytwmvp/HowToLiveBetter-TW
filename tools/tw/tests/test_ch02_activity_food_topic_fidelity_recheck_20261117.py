@@ -8,13 +8,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from retroactive_audit import documented_revision
 from review_contract import validate_runtime
 
 
-BASE = "4c458e0ef48db03bfa05b50af212b245b5e673a6"
+BASE = "f4f7d16e12a6cd38683b4cf9873c39dd146f0b21"
 DATE = "2026-11-17"
 DUE = "2027-02-17"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -57,7 +58,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def added_revision(path):
@@ -122,7 +123,7 @@ class ActivityFoodTopicFidelityTests(unittest.TestCase):
         }
 
     def test_review_hashes_and_append_only_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
 
@@ -152,7 +153,7 @@ class ActivityFoodTopicFidelityTests(unittest.TestCase):
                     text=True,
                 ).strip()
 
-                self.assertEqual(row["prior_revision"], prior_revision)
+                self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), prior_revision)
                 self.assertEqual(row["before_sha256"], digest(old_body))
                 self.assertEqual(row["previous_body"], old_body.decode("utf-8"))
                 self.assertEqual(row["prior_review_sha256"], digest(old_review))

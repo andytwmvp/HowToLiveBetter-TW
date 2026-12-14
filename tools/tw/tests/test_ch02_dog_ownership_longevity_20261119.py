@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from recheck_history_assertions import (
@@ -18,7 +19,7 @@ from recheck_history_assertions import (
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "0206632bb4c691238d663224c970bbb58754e4f7"
+BASE = "d5e5c1cafd597bbf44150f7bed313e55e55bdf30"
 DATE = "2026-11-19"
 DUE = "2027-02-19"
 ITEM_ID = "TW-02-044"
@@ -48,7 +49,7 @@ def read(path):
 
 def git_bytes(revision, path):
     result = subprocess.run(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True
     )
     return result.stdout if result.returncode == 0 else None
 
@@ -77,7 +78,7 @@ class DogOwnershipLongevityPublicationTests(unittest.TestCase):
         cls.body = cls.article_bytes.decode("utf-8")
 
     def test_first_publication_preserves_the_original_draft_and_provenance(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertIsNone(git_bytes(BASE, ARTICLE_PATH))
         self.assertIsNone(git_bytes(BASE, REVIEW_PATH))
         baseline_manifest = json.loads(git_bytes(BASE, "localization/manifest.json"))

@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "9714ed9e20980b3fa3221643003ed8cf6bc81eb9"
+BASE = "e86f3c72a5ba2912ce5badecab6a66de6f4ebf2e"
 IDS = ("TW-07-004", "TW-07-006", "TW-07-009", "TW-07-010")
 NEW_SOURCE_IDS = {
     "ch07_homeless_admin_2024",
@@ -54,7 +55,7 @@ class Ch07SocialSafetyHealthRecheckTests(unittest.TestCase):
                 markdown = (ROOT / item["target_path"]).read_bytes()
                 digest = hashlib.sha256(markdown).hexdigest()
 
-                self.assertEqual(row["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(old_review).hexdigest())
                 self.assertEqual(row["before_sha256"],
                                  hashlib.sha256(old_item["body"].encode("utf-8")).hexdigest())
@@ -97,7 +98,7 @@ class Ch07SocialSafetyHealthRecheckTests(unittest.TestCase):
         self.assertGreaterEqual(report["publication_completed_entries"], evidence["counts_after"]["core_completed"])
         self.assertFalse(coverage["publication_ready"])
         self.assertFalse(report["publication_ready"])
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["scope"]["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["substantive_rechecks"], 124)
         self.assertEqual(evidence["counts_after"]["substantive_rechecks"], 128)

@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "6fc906b54a9f41d83fe44facaacb3c70219b485b"
+BASE = "843cc2091458cf6066818c1f0c31bd8237a41dff"
 DATE = "2026-11-21"
 DUE = "2027-02-21"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -46,7 +47,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    result = subprocess.run(["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True)
+    result = subprocess.run(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True)
     return result.stdout if result.returncode == 0 else None
 
 
@@ -70,7 +71,7 @@ class DietOilChiliTopicFidelityTests(unittest.TestCase):
         cls.register = read(REGISTER)
 
     def test_first_publication_preserves_prior_topics_and_recheck_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         baseline_manifest = {row["id"]: row for row in json.loads(git_bytes(BASE, "localization/manifest.json"))["entries"]}
         baseline_chapter = json.loads(git_bytes(BASE, CHAPTER))
         current_chapter = read(CHAPTER)

@@ -8,12 +8,13 @@ import copy
 from unittest.mock import patch
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime, validate_entry, publication_report
 from retroactive_audit import assert_preserved_or_rechecked, validate_recheck_history, documented_revision, validate_reader_copy_cleanup_history
 from recheck_history_assertions import assert_historical_recheck_edge
 
-BASE = '8c9685deee6efa0936178695582d4c908c1c5599'
-BATCH_REVISION = 'b680b7f820f9a3ca9bb52301eb7bd4c5fa180687'
+BASE = '53057ad1b4f4be5ea0d03e5f474a322ee1c291ee'
+BATCH_REVISION = '7bb71ae4a0eb2d0948707360abfac266edc9f85d'
 IDS = {f'TW-13-{n:03}' for n in (31, 38, 41, 48)}
 
 class PepFractureDentalWildlifeTests(unittest.TestCase):
@@ -42,7 +43,7 @@ class PepFractureDentalWildlifeTests(unittest.TestCase):
         for key in IDS:
             with self.subTest(key=key):
                 row = next(r for r in records if r['id'] == key and r['reviewed_at'] == '2026-10-20')
-                self.assertEqual(row['prior_revision'], BASE)
+                self.assertEqual(git_history.rewritten_revision(row['prior_revision']), BASE)
                 assert_historical_recheck_edge(self, ROOT, row, merged_revision=BATCH_REVISION)
                 self.assertTrue(validate_entry(manifest[key]))
                 review = json.loads((ROOT/f'localization/reviews/{key}.json').read_text())
@@ -83,22 +84,22 @@ class PepFractureDentalWildlifeTests(unittest.TestCase):
         current = next(i for i in current_rt['items'] if i['id']=='TW-13-048')
         old_rt = json.loads(subprocess.check_output(['git','show',BASE+':localization/tw-edition/runtime.json'],cwd=ROOT))
         old = next(i for i in old_rt['items'] if i['id']==current['id'])
-        reviewed_rt = json.loads(subprocess.check_output(['git','show',BATCH_REVISION+':localization/tw-edition/runtime.json'],cwd=ROOT))
+        reviewed_rt = json.loads(subprocess.check_output(['git','show',git_history.rewritten_git_object_spec(BATCH_REVISION+':localization/tw-edition/runtime.json')],cwd=ROOT))
         reviewed = next(i for i in reviewed_rt['items'] if i['id']==current['id'])
-        cleaned_rt = json.loads(subprocess.check_output(['git','show','9a5a971e2ee62d872bc15465837614b6059775fe:localization/tw-edition/runtime.json'],cwd=ROOT))
+        cleaned_rt = json.loads(subprocess.check_output(['git','show','5d88ec5b5c2fd3cb562fadba9af40407390625a2:localization/tw-edition/runtime.json'],cwd=ROOT))
         cleaned = next(i for i in cleaned_rt['items'] if i['id']==current['id'])
         rows = json.loads((ROOT/'localization/retroactive-review-register-20261019.json').read_text())
         record = next(r for r in rows['substantive_rechecks'] if r['id']==current['id'] and r['reviewed_at']=='2026-10-20')
         cleanup = next(r for r in rows['reader_copy_cleanups'] if r['id']==current['id'] and r['after_sha256']==hashlib.sha256(cleaned['body'].encode()).hexdigest())
         cleanup_review_path = f"localization/reviews/{current['id']}.json"
         cleanup_markdown = subprocess.check_output(
-            ['git','show',f"9a5a971e2ee62d872bc15465837614b6059775fe:{cleaned['target_path']}"],cwd=ROOT
+            ['git','show',f"5d88ec5b5c2fd3cb562fadba9af40407390625a2:{cleaned['target_path']}"],cwd=ROOT
         )
         cleanup_review = json.loads(subprocess.check_output(
-            ['git','show',f'9a5a971e2ee62d872bc15465837614b6059775fe:{cleanup_review_path}'],cwd=ROOT,text=True
+            ['git','show',f'5d88ec5b5c2fd3cb562fadba9af40407390625a2:{cleanup_review_path}'],cwd=ROOT,text=True
         ))
         cleanup_manifest = json.loads(subprocess.check_output(
-            ['git','show','9a5a971e2ee62d872bc15465837614b6059775fe:localization/manifest.json'],cwd=ROOT,text=True
+            ['git','show','5d88ec5b5c2fd3cb562fadba9af40407390625a2:localization/manifest.json'],cwd=ROOT,text=True
         ))
         original_load = retroactive_audit.load
         original_checked_markdown = retroactive_audit.checked_markdown

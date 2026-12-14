@@ -12,8 +12,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[2]
-BASE = '1271250f082732b50b1fda851453d4b4b8f1eefd'
-UPSTREAM = '3f59f98be11305902681a8f20ed073c4c4588eee'
+BASE = '4f4d1537f3be78b5de4ee20c410ce3662d8548ce'
+UPSTREAM = '100246ef40a27099a379a8b085a443639d2cab99'
 REPO = 'andytwmvp/HowToLiveBetter-TW'
 BRANCH = 'tw/zh-hant-ui-and-assets'
 SUFFIXES = {'.css', '.yml', '.html', '.xml', '.svg', '.md', '.js', '.txt', '.py', '.typ', '.json', '.mjs', '.yaml'}

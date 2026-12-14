@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT,validate_entry,validate_runtime,publication_report
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
-BASE='ca40db0a8744b2661c07f61931f21515f7a38db8'
+BASE='ff3a72684f3479180a0aff0e7553a58613d24526'
 NEW={f'TW-01-{n:03}' for n in range(25,29)}
 RECHECK={f'TW-13-{n:03}' for n in (3,7,20,24)}
 def read(p):return json.loads((ROOT/p).read_text())

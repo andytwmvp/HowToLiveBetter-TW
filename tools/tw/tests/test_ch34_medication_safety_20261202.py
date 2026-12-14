@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 import retroactive_audit as audit
 
-BASE = "ea0ef37ea4f1ddc5492e2230d2527cba2ffdf7a9"
+BASE = "19e67964d8ef9449be857b1d24f9e44b1445c8e1"
 DATE = "2026-12-02"
 DUE = "2027-03-02"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -58,12 +59,12 @@ def read(path):
 
 
 def git_json(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
 def git_bytes(revision, path):
-    result = subprocess.run(["git", "show", f"{revision}:{path}"], cwd=ROOT, capture_output=True)
+    result = subprocess.run(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, capture_output=True)
     return result.stdout if result.returncode == 0 else None
 
 
@@ -92,7 +93,7 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
         baseline_register = git_json(BASE, REGISTER)
         current_ids = [row["id"] for row in self.runtime["items"]]
         self.assertEqual([key for key in current_ids if key in set(baseline_runtime_ids)], baseline_runtime_ids)
-        self.assertEqual(self.stage["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.stage["baseline_main_sha"]), BASE)
         self.assertEqual(self.stage["article_ids"], list(ARTICLES))
         for key, spec in ARTICLES.items():
             with self.subTest(id=key):

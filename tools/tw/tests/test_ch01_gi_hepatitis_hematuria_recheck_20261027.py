@@ -7,13 +7,14 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from ci_language_policy import audit_drafts
 from content_validation import load_json
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
-BASE = "9d34ccae0ad8c478b9ea2d514ade441c2d33ceae"
+BASE = "2d34ed46336f0ea264117cb40f6a81953fd72069"
 EVIDENCE_PATH = "localization/ch01-gi-hepatitis-hematuria-recheck-20261027.json"
 ITEM_IDS = {"TW-01-023", "TW-01-027", "TW-01-045", "TW-01-047"}
 NEW_SOURCE_IDS = {
@@ -64,7 +65,7 @@ class Ch01GIHepatitisHematuriaRecheckTests(unittest.TestCase):
 
     def test_batch_progress_and_publication_boundary(self):
         coverage = read("localization/tw-edition/coverage.json")
-        self.assertEqual(self.evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence["base_main_sha"]), BASE)
         self.assertEqual(self.evidence["new_core_entries"], [])
         self.assertEqual({item["id"] for item in self.evidence["items"]}, ITEM_IDS)
         self.assertEqual(self.evidence["counts_before"]["core_completed"], 278)
@@ -112,14 +113,14 @@ class Ch01GIHepatitisHematuriaRecheckTests(unittest.TestCase):
                 self.assertEqual(record["before_sha256"], evidence_item["before_sha256"])
                 self.assertEqual(record["after_sha256"], evidence_item["after_sha256"])
                 self.assertEqual(record["prior_review_sha256"], evidence_item["prior_review_sha256"])
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["source_ids"], evidence_item["source_ids"])
                 self.assertEqual(record["reviewed_at"], "2026-10-27")
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(record["source_checks"], review["source_checks"])
                 self.assertEqual(record["limits"], review["limits"])
-                old_body = subprocess.check_output(["git", "show", evidence_item["prior_body_git_ref"]], cwd=ROOT)
-                old_review = subprocess.check_output(["git", "show", evidence_item["prior_review_git_ref"]], cwd=ROOT)
+                old_body = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(evidence_item["prior_body_git_ref"])], cwd=ROOT)
+                old_review = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(evidence_item["prior_review_git_ref"])], cwd=ROOT)
                 self.assertEqual(hashlib.sha256(old_body).hexdigest(), evidence_item["before_sha256"])
                 self.assertEqual(hashlib.sha256(old_review).hexdigest(), evidence_item["prior_review_sha256"])
                 prior_rows = [row for row in self.rows if row["id"] == item_id and row.get("reviewed_at") != "2026-10-27"]

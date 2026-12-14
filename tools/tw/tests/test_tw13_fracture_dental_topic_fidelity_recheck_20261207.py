@@ -9,11 +9,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from retroactive_audit import validate_recheck_history
 from review_contract import validate_runtime
 
-BASE = "f53f20c3f87287e93ee84ff43de4701b8186cffa"
+BASE = "03e131c64382d5e0896d4c7400b7da1492163bc9"
 DATE = "2026-12-07"
 DUE = "2027-03-07"
 IDS = ("TW-02-010", "TW-02-021", "TW-13-041", "TW-13-048")
@@ -36,7 +37,7 @@ def read_json(path):
 
 
 def git_json(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
@@ -62,7 +63,7 @@ class TopicFidelityRecheckTests(unittest.TestCase):
         cls.base_reviews = {key: git_json(BASE, f"localization/reviews/{key}.json") for key in IDS}
 
     def test_batch_and_review_history_are_hash_bound_and_append_only(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         self.assertFalse(self.batch["publication_ready"])
@@ -126,7 +127,7 @@ class TopicFidelityRecheckTests(unittest.TestCase):
                 validate_recheck_history(ROOT, row, item)
 
     def test_source_bundle_and_statistics_match_runtime_sources(self):
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(self.bundle["checked_at"], DATE)
         self.assertEqual({row[0] for row in self.bundle["sources"]}, NEW_SOURCE_IDS)
         for source_id, title, url, supports in self.bundle["sources"]:

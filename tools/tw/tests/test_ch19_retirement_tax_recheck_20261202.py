@@ -7,10 +7,11 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "1ad661719b1ed64ef7c8c50e656bb4da190d28e3"
+BASE = "7e6443c4a3fda289c48bf13bf3978a3e56130ac4"
 ITEM_ID = "TW-19-018"
 BODY_PATH = "locales/zh-TW/book/ch19/TW-19-018.md"
 REVIEW_PATH = "localization/reviews/TW-19-018.json"
@@ -135,7 +136,7 @@ class RetirementTaxRecheckTests(unittest.TestCase):
         rows = self.register["substantive_rechecks"]
         self.assertEqual(rows[:len(old_rows)], old_rows)
         self.assertEqual(sum(row == self.record for row in rows), 1)
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["prior_review_sha256"], digest(self.base_review_raw))
         old_item = next(e for e in self.base_runtime["items"] if e["id"] == ITEM_ID)
         self.assertEqual(self.record["before_sha256"], digest(old_item["body"].encode("utf-8")))

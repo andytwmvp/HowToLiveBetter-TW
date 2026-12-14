@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT,validate_runtime,publication_report
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
-BASE='989529392f44ab35bbc58852fc617f8b8c735d93';IDS={'TW-16-001','TW-16-007','TW-16-013','TW-24-013','TW-17-007'}
+BASE='0b47ab31f318d3161d45013f5193c8d946269c11';IDS={'TW-16-001','TW-16-007','TW-16-013','TW-24-013','TW-17-007'}
 def load(p):return json.loads((ROOT/p).read_text())
 class MedicationDiabetesLTCTests(unittest.TestCase):
  def test_real_git_body_review_and_source_contracts(self):

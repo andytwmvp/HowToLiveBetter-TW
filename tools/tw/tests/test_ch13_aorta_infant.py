@@ -10,7 +10,7 @@ from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT, validate_entry, validate_runtime, publication_report
 from body_renderer import body_blocks
 
-BASE = "fe54095e7de188479ecc4bf6507b5bb4639b0aec"
+BASE = "399a57d7a39854b7002265028ae365f85b921180"
 IDS = {"TW-13-008", "TW-13-043", "TW-13-044", "TW-13-045"}
 
 def load(p):

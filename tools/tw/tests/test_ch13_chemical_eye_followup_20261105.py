@@ -8,15 +8,16 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import documented_revision, _historical_recheck_edges
 import retroactive_audit as audit
 
 
-MAIN_BASE = "5b0235927b13f544aac9a46d9e618e4cae0ec120"
-FIRST_RECHECK_HEAD = "a1d9d0f32a8131b2740e0ee1b68554490fd9f7fc"
-FIRST_RECHECK_BASE = "1e2d6a4904123d09217c50c50107df76c7b3e80f"
-SKIN_FOLLOWUP_BASE = "e9afea2e6d896400900882e278edd91b0e93c1fd"
+MAIN_BASE = "548bdc6c76fbadee949062d6d69e85be35d1cd5c"
+FIRST_RECHECK_HEAD = "dc8abb8f40da37dfcd5376eefc65e34a88203511"
+FIRST_RECHECK_BASE = "8b4940d8cad3bb8208c92022f58c0c20bb25045c"
+SKIN_FOLLOWUP_BASE = "46007e5f9bc3f11457bd1bc1623d91a7bd713c55"
 FIRST_EVIDENCE_PATH = "localization/ch13-021-chemical-eye-followup-20261105.json"
 CORRECTION_EVIDENCE_PATH = "localization/ch13-021-chemical-eye-correction-20261105.json"
 CORRECTION_SOURCE_PATH = "localization/tw-edition/sources/ch13-021-chemical-eye-correction-20261105.json"
@@ -42,7 +43,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(data):
@@ -91,12 +92,12 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
         self.assertEqual(first, self.first_item)
         self.assertEqual(same_day[1], self.prior_correction)
         self.assertEqual(same_day[2], self.correction)
-        self.assertEqual(first["prior_revision"], FIRST_RECHECK_BASE)
-        self.assertEqual(self.prior_correction["prior_revision"], FIRST_RECHECK_HEAD)
-        self.assertEqual(self.correction["prior_revision"], SKIN_FOLLOWUP_BASE)
+        self.assertEqual(git_history.rewritten_revision(first["prior_revision"]), FIRST_RECHECK_BASE)
+        self.assertEqual(git_history.rewritten_revision(self.prior_correction["prior_revision"]), FIRST_RECHECK_HEAD)
+        self.assertEqual(git_history.rewritten_revision(self.correction["prior_revision"]), SKIN_FOLLOWUP_BASE)
         self.assertEqual(self.correction["reviewed_at"], "2026-11-05")
         self.assertEqual(self.correction["review_due_at"], "2027-02-05")
-        self.assertEqual(self.correction_evidence["baseline_main_sha"], MAIN_BASE)
+        self.assertEqual(git_history.rewritten_revision(self.correction_evidence["baseline_main_sha"]), MAIN_BASE)
 
         old_body = git_bytes(FIRST_RECHECK_BASE, ITEM_PATH)
         first_body = git_bytes(FIRST_RECHECK_HEAD, ITEM_PATH)
@@ -261,8 +262,8 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
         self.assertFalse(self.correction_evidence["professional_review"]["obtained"])
 
     def test_coverage_counts_include_correction_and_do_not_claim_publication_ready(self):
-        coverage = json.loads(git_bytes("8591a38edaabd67fde37186a6f259ea2b8998fda", "localization/tw-edition/coverage.json"))
-        runtime = json.loads(git_bytes("8591a38edaabd67fde37186a6f259ea2b8998fda", RUNTIME_PATH))
+        coverage = json.loads(git_bytes("d276559df4cdf62dd091951ad6242962f6049499", "localization/tw-edition/coverage.json"))
+        runtime = json.loads(git_bytes("d276559df4cdf62dd091951ad6242962f6049499", RUNTIME_PATH))
         counts = self.correction_evidence["counts_after"]
         self.assertEqual(coverage["json_files_checked"], counts["json_files"])
         self.assertEqual(coverage["registry_sources"], counts["registry_sources"])

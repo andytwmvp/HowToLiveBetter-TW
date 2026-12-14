@@ -8,10 +8,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, publication_report, validate_runtime
 
 
-BASE = "87f7fd4ccf85becffc8602906a8c1f1ab689bce6"
+BASE = "988d4bff44d0663cfd01e7616738f77b7d28bb84"
 ARTICLE_PATH = "locales/zh-TW/book/ch13/TW-13-046.md"
 REVIEW_PATH = "localization/reviews/TW-13-046.json"
 BATCH_PATH = "localization/ch13-alcohol-fatality-recheck-20261202.json"
@@ -145,7 +146,7 @@ class TaiwanAlcoholFatalityRecheckTests(unittest.TestCase):
         self.assertEqual(len(rows), len(old_rows) + 1)
         self.assertEqual(len(current_rows), 1)
         self.assertEqual(current_rows[0], self.batch_item)
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch_item["before_sha256"], digest(self.baseline_body))
         self.assertEqual(self.batch_item["previous_body"], self.baseline_body.decode("utf-8"))
         self.assertEqual(self.batch_item["prior_review_sha256"], digest(self.baseline_review))

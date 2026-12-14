@@ -7,12 +7,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from publication_growth_test_support import first_publication_ids
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "65300371b25acc9b3a6a5e27856d74fd6b6198e5"
+BASE_REVISION = "ffd63a2f8ec26e9d51b70366e1e00dcf411bc3dd"
 FIRST_PUBLICATION_IDS = first_publication_ids(Path(__file__).resolve().parents[3])
 
 ITEM_EDITS = {
@@ -91,7 +92,7 @@ def load_json(relative):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha256(value):
@@ -116,7 +117,7 @@ class ReaderLanguageCorrections20261207Tests(unittest.TestCase):
         records = {
             row["id"]: row
             for row in self.register["reader_copy_cleanups"]
-            if row.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION
             and row.get("transform") == "reader_copy_cleanup_v6"
             and row.get("id") in ITEM_EDITS
         }
@@ -167,9 +168,9 @@ class ReaderLanguageCorrections20261207Tests(unittest.TestCase):
         new_rows = self.register["reader_copy_cleanups"]
         self.assertEqual(new_rows[: len(old_rows)], old_rows)
         appended = new_rows[len(old_rows) :]
-        stage_rows = [row for row in appended if row.get("prior_revision") == BASE_REVISION]
+        stage_rows = [row for row in appended if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION]
         self.assertEqual([row["id"] for row in stage_rows], sorted(ITEM_EDITS))
-        self.assertTrue(all(row.get("prior_revision") == BASE_REVISION for row in stage_rows))
+        self.assertTrue(all(git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION for row in stage_rows))
 
     def test_readme_edits_are_exact_and_match_runtime_titles(self):
         title_ids = {

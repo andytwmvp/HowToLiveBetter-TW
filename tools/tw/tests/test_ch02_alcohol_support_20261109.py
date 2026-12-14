@@ -8,10 +8,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT
 
-BASE = "592f56f73d7b7cc440b53bb3e6c6c80d471783e0"
-SNAPSHOT = "81c995b923e804040a2a1f8842278a6dcbfb60e3"
+BASE = "b6ca1e3574af8a893ee321576cc3baba7df1f0e9"
+SNAPSHOT = "aba6470e93225902ad1a877469cd61d3bb548e71"
 DATE = "2026-11-09"
 DUE = "2027-02-09"
 ARTICLE_PATH = "locales/zh-TW/book/ch02/TW-02-021.md"
@@ -31,13 +32,13 @@ def read_json(path):
 
 def json_at(revision, path):
     raw = subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, text=True
     )
     return json.loads(raw)
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class ChapterTwoAlcoholSupportTests(unittest.TestCase):
@@ -61,7 +62,7 @@ class ChapterTwoAlcoholSupportTests(unittest.TestCase):
         entry = self.manifest["TW-02-021"]
         digest = hashlib.sha256(self.body.encode("utf-8")).hexdigest()
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         self.assertEqual(entry["status"], "verified")

@@ -8,9 +8,10 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 
-BASE = "c735834dde3fc678f018f2e4e5fb8e7d6319188c"
+BASE = "4d34de4b38914ccf5b8b83c278715e4480f6821b"
 DATE = "2026-11-07"
 DUE = "2027-02-07"
 SOURCE_REFRESH_DATE = "2026-11-08"
@@ -76,7 +77,7 @@ class ChapterTwoHealthPreventionTests(unittest.TestCase):
         cls.register = read_json("localization/retroactive-review-register-20261019.json")
 
     def test_first_publications_have_hash_source_and_manifest_parity(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))

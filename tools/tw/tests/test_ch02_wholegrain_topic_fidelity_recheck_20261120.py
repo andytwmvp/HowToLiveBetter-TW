@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 sys.path.insert(0, str(ROOT / "tools/tw/tests"))
 
 from ci_language_policy import audit_drafts
@@ -23,7 +24,7 @@ from recheck_history_assertions import (
 from review_contract import validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
-BASE = "ccee167567b76b6c217894d6cbc19cf467b39543"
+BASE = "29d0c72e704cd54863867f67cc8585858d84fb8b"
 DATE = "2026-11-20"
 DUE = "2027-02-20"
 ITEM_ID = "TW-02-024"
@@ -44,7 +45,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -92,7 +93,7 @@ class WholegrainTopicFidelityTests(unittest.TestCase):
         prior_revision = subprocess.check_output(
             ["git", "log", "-1", "--format=%H", BASE, "--", ARTICLE], cwd=ROOT, text=True
         ).strip()
-        self.assertEqual(record["prior_revision"], prior_revision)
+        self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), prior_revision)
         previous_records = [row for row in self.records if row.get("after_sha256")]
         if len(previous_records) > 1:
             assert_reviewed_body_chain(

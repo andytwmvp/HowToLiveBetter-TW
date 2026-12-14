@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from retroactive_audit import validate_recheck_history
 from review_contract import validate_runtime
 
-BASE = "7c41a725a69f6d4dbd7b5dac614dcb4aaaab5e9c"
-STAGE_SNAPSHOT = "c2d62828028a01322bb24aa77b74118a4502712f"
+BASE = "8325283d59f7e4778b980a96be32f9ad7dea482e"
+STAGE_SNAPSHOT = "a2a67de4ba40d345e239c7ca48656cb13a1986e5"
 BATCH = "localization/topic-fidelity-dechina-recheck-20261112.json"
 REGISTER = "localization/retroactive-review-register-20261019.json"
 
@@ -24,7 +25,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -55,7 +56,7 @@ class Chapter1TopicFidelityRecheckTests(unittest.TestCase):
                 )
                 item = self.items[item_id]
                 review = self.reviews[item_id]
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["before_sha256"], sha(prior_body))
                 self.assertEqual(record["previous_body"], prior_body.decode("utf-8"))
                 self.assertEqual(record["prior_review_sha256"], sha(prior_review))

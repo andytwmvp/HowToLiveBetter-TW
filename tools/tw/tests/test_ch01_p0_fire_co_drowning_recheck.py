@@ -7,13 +7,14 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_entry, validate_runtime
 
-BASE = "37756e57425903c75dfa54dd24ee201bf613b6c5"
-PREVIOUS_BATCH_BASE = "66b24c548bb3b3731579bd2421e37124d437d303"
+BASE = "63d3d77bf9d536164b10884ccb3cc3e5efd7f571"
+PREVIOUS_BATCH_BASE = "0056931975302000155c40e43d246bbb34c6adf0"
 IDS = ("TW-01-003", "TW-01-004", "TW-01-006", "TW-01-012")
 NEW_SOURCE_IDS = {
     "ch01_nfa_co_detector_3714", "ch01_wda_co_first_aid_2026",
@@ -75,7 +76,7 @@ class Chapter01P0FireCoDrowningRecheckTests(unittest.TestCase):
                             [
                                 "git",
                                 "show",
-                                f"{cleanup['prior_revision']}:localization/reviews/{key}.json",
+                                git_history.rewritten_git_object_spec(f"{cleanup['prior_revision']}:localization/reviews/{key}.json"),
                             ],
                             cwd=ROOT,
                         )
@@ -131,7 +132,7 @@ class Chapter01P0FireCoDrowningRecheckTests(unittest.TestCase):
         rows = {row["id"]: row for row in all_rows}
         previous_batch_rows = {
             key: next(row for row in all_rows
-                      if row["id"] == key and row["prior_revision"] == PREVIOUS_BATCH_BASE)
+                      if row["id"] == key and git_history.rewritten_revision(row["prior_revision"]) == PREVIOUS_BATCH_BASE)
             for key in IDS
         }
         self.assertEqual(len(previous_batch_rows["TW-01-004"]["retired_sources"]), 2)
@@ -150,7 +151,7 @@ class Chapter01P0FireCoDrowningRecheckTests(unittest.TestCase):
                                                    sort_keys=True).encode("utf-8")).hexdigest()
                 self.assertEqual(retired["prior_source_sha256"], digest)
         evidence = load("localization/ch01-p0-fire-co-evehicle-drowning-recheck-20261025.json")
-        self.assertEqual(evidence["base_main_sha"], PREVIOUS_BATCH_BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), PREVIOUS_BATCH_BASE)
         self.assertEqual(evidence["new_core_ids"], [])
         self.assertEqual(evidence["counts_before"]["core_reviewed_entries"], 278)
         self.assertEqual(evidence["counts_after"]["core_reviewed_entries"], 278)

@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT,validate_entry,validate_runtime,publication_report
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
-BASE='69da58f9df6e4f5046d71b9c7b9112efe7bc9f62'
+BASE='0fe0d3a1e451ec70f0056664f990669de0489da1'
 NEW={f'TW-01-{n:03}' for n in range(41,45)}
 RECHECK={f'TW-13-{n:03}' for n in (21,22,23,27)}
 CURRENT_RECHECK={'TW-01-035','TW-01-039','TW-01-040','TW-01-041'}

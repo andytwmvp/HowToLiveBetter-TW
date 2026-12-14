@@ -8,12 +8,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
 
-BASE = "5acb41d5e8abcc767c81689ca912558a801e4406"
+BASE = "65a8ea971cb94143369932c963b27d244f9d738b"
 DATE = "2026-12-09"
 DUE = "2026-12-17"
 ITEM_ID = "TW-17-011"
@@ -31,7 +32,7 @@ def read_json(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def digest(raw):
@@ -72,7 +73,7 @@ class ResidentialContractRecheckTests(unittest.TestCase):
         cls.coverage = read_json("localization/tw-edition/coverage.json")
 
     def test_hashes_sources_and_append_only_history_match(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(self.item["body"], self.article)
         body_sha = digest(self.article.encode("utf-8"))
@@ -168,7 +169,7 @@ class ResidentialContractRecheckTests(unittest.TestCase):
         bundle_sha = digest((ROOT / BUNDLE).read_bytes())
         self.assertEqual(bundle_sha, self.batch["source_bundle_sha256"])
         self.assertEqual(bundle_sha, self.review["source_bundle_sha256"])
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(self.bundle["checked_at"], DATE)
         self.assertEqual({row[0] for row in self.bundle["sources"]}, {NEW_SOURCE_ID})
         self.assertEqual(self.bundle["updated_sources"], [])

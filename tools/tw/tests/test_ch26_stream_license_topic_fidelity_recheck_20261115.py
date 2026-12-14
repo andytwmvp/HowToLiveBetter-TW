@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from retroactive_audit import (
     _historical_reader_copy_edges,
@@ -17,7 +18,7 @@ from retroactive_audit import (
 from review_contract import ROOT, validate_runtime
 
 
-BASELINE = "c8f2f077593b42e95fda65c9a1d8ff1326e54535"
+BASELINE = "7b86a75eb1e18398f7dc43018376b75728f7c6de"
 ITEM_ID = "TW-26-003"
 BATCH_PATH = "localization/topic-fidelity-stream-licensing-recheck-20261115.json"
 REGISTRY_PATH = "localization/tw-edition/sources/ch26-stream-licensing-recheck-20261115.json"
@@ -34,7 +35,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -80,8 +81,8 @@ class StreamLicenseTopicFidelityTests(unittest.TestCase):
             row for row in baseline_register["substantive_rechecks"] if row["id"] == ITEM_ID
         ]
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASELINE)
-        self.assertEqual(self.record["prior_revision"], "b0367db7a5f817462020670bfafdfef3dd020fab")
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASELINE)
+        self.assertEqual(self.record["prior_revision"], 'b0367db7a5f817462020670bfafdfef3dd020fab')
         self.assertEqual(self.record["previous_body"], prior_item["body"])
         self.assertEqual(self.record["before_sha256"], sha(prior_item["body"].encode("utf-8")))
         self.assertEqual(self.record["before_sha256"], sha(baseline_item["body"].encode("utf-8")))

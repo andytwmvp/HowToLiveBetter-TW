@@ -7,10 +7,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_entry, validate_runtime
 
-BASE = "4275074f15296ee625521834a6cad49d08bef796"
+BASE = "f0727d2923bb986bbe6ba1a7e87c73371b4ceafc"
 IDS = ("TW-01-009", "TW-01-010", "TW-01-011", "TW-01-013")
 NEW_SOURCE_IDS = {
     "ch01_moj_road_act_handheld_2026", "ch01_motc_distraction_a1_2026janapr",
@@ -43,7 +44,7 @@ class Chapter01DrivingChildFallRecheckTests(unittest.TestCase):
         rows = {row["id"]: row for row in register["substantive_rechecks"]}
         historical_rows = {
             key: next(row for row in register["substantive_rechecks"]
-                      if row["id"] == key and row["prior_revision"] == BASE)
+                      if row["id"] == key and git_history.rewritten_revision(row["prior_revision"]) == BASE)
             for key in IDS
         }
         evidence = load(EVIDENCE)
@@ -63,7 +64,7 @@ class Chapter01DrivingChildFallRecheckTests(unittest.TestCase):
                 self.assertEqual(review["review_due_at"], row["review_due_at"])
                 self.assertEqual(row["reviewed_at"], review["reviewed_at"])
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(historical["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(historical["prior_revision"]), BASE)
                 self.assertEqual(row["source_ids"], item["source_ids"])
                 self.assertEqual(row["source_checks"], review["source_checks"])
                 self.assertEqual({check["url"] for check in review["source_checks"]},
@@ -128,7 +129,7 @@ class Chapter01DrivingChildFallRecheckTests(unittest.TestCase):
     def test_counts_and_publication_state_are_dynamic(self):
         evidence = load(EVIDENCE)
         before, after = evidence["counts_before"], evidence["counts_after"]
-        self.assertEqual(evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["base_main_sha"]), BASE)
         self.assertEqual(evidence["scope"]["new_core_ids"], [])
         self.assertEqual(set(evidence["scope"]["substantive_recheck_ids"]), set(IDS))
         self.assertEqual(after["core_completed"], before["core_completed"])

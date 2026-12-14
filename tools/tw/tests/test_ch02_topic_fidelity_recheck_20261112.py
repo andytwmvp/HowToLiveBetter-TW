@@ -9,11 +9,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
 
-BASE = "fa47b5ad2a8c05a04d40c5e51b401f18baaeddfb"
+BASE = "7fdf35426b619cc1dcc7b21f72e0d6657ffb976b"
 BATCH = "localization/ch02-topic-fidelity-recheck-20261112.json"
 REGISTER = "localization/retroactive-review-register-20261019.json"
 
@@ -23,7 +24,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -53,7 +54,7 @@ class Chapter2TopicFidelityTests(unittest.TestCase):
                     x for x in self.register["substantive_rechecks"]
                     if x["id"] == item_id and x["reviewed_at"] == "2026-11-12"
                 )
-                self.assertEqual(record["prior_revision"], subprocess.check_output(
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), subprocess.check_output(
                     ["git", "log", "-1", "--format=%H", BASE, "--", path], cwd=ROOT, text=True
                 ).strip())
                 self.assertEqual(record["before_sha256"], sha(before))
@@ -154,15 +155,15 @@ class Chapter2TopicFidelityTests(unittest.TestCase):
         # snapshot to its recorded main baseline and let the live audit validate
         # today's aggregate state.
         baseline_runtime = json.loads(subprocess.check_output(
-            ["git", "show", f"{self.batch['baseline_main_sha']}:localization/tw-edition/runtime.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{self.batch['baseline_main_sha']}:localization/tw-edition/runtime.json")],
             cwd=ROOT, text=True,
         ))
         baseline_coverage = json.loads(subprocess.check_output(
-            ["git", "show", f"{self.batch['baseline_main_sha']}:localization/tw-edition/coverage.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{self.batch['baseline_main_sha']}:localization/tw-edition/coverage.json")],
             cwd=ROOT, text=True,
         ))
         baseline_register = json.loads(subprocess.check_output(
-            ["git", "show", f"{self.batch['baseline_main_sha']}:localization/retroactive-review-register-20261019.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{self.batch['baseline_main_sha']}:localization/retroactive-review-register-20261019.json")],
             cwd=ROOT, text=True,
         ))
         self.assertEqual(self.batch["counts_after"]["runtime_items"], len(baseline_runtime["items"]) + 1)

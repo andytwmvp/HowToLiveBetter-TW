@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from recheck_history_assertions import assert_append_only_rechecks, assert_reviewed_body_chain
 from review_contract import validate_runtime
 
-BASE = "0ec4aa20cf8272582f6625a9edeb755a4fc0d972"
+BASE = "b259e6e80df6d81bdbf095b7485c4414907d7cd8"
 ITEM_ID = "TW-02-013"
 TARGET = "locales/zh-TW/book/ch02/TW-02-013.md"
 BATCH_PATH = "localization/ch02-sleep-duration-topic-fidelity-recheck-20261118.json"
@@ -35,7 +36,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -83,7 +84,7 @@ class SleepDurationTopicFidelityTests(unittest.TestCase):
         base_body = git_bytes(BASE, TARGET)
         base_review = git_bytes(BASE, REVIEW_PATH)
         previous_review = json.loads(base_review)
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch_item["before_sha256"], sha(base_body))
         self.assertEqual(self.batch_item["previous_body"], base_body.decode("utf-8"))
         self.assertEqual(self.batch_item["prior_review_sha256"], sha(base_review))
@@ -96,7 +97,7 @@ class SleepDurationTopicFidelityTests(unittest.TestCase):
             row = self.recheck_row()
             prior_revision = row["prior_revision"]
         self.assertEqual(
-            prior_revision,
+            git_history.rewritten_revision(prior_revision),
             subprocess.check_output(["git", "log", "-1", "--format=%H", BASE, "--", TARGET], cwd=ROOT, text=True).strip(),
         )
         prior_body = git_bytes(prior_revision, TARGET)

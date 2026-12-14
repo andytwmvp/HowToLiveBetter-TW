@@ -38,7 +38,7 @@ class ScreeningInfluenzaTests(unittest.TestCase):
         self.assertEqual(next(x for x in validate_runtime()['items'] if x['id']=='TW-01-020')['review_due_at'],'2027-02-03')
 
     def test_all_prior_items_and_sources_unchanged(self):
-        old=json.loads(subprocess.check_output(['git','show','4d3080f84f778fa55d070cf66ea75de80c56f988:localization/tw-edition/runtime.json'],cwd=ROOT))
+        old=json.loads(subprocess.check_output(['git','show','a238225d7aa1e8887dc0e328a32e186552ec1a23:localization/tw-edition/runtime.json'],cwd=ROOT))
         rt=validate_runtime();items={x['id']:x for x in rt['items']};sources={x['id']:x for x in rt['sources']}
         for row in old['items']:assert_preserved_or_rechecked(self,row,items[row['id']])
         for row in old['sources']:self.assertEqual(row,sources[row['id']])

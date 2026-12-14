@@ -7,13 +7,14 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 from ci_language_policy import audit_drafts
 from content_validation import load_json
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
-BASE = "0ff546d81a1d3d42ec87ba4cd852761dc2e545ae"
+BASE = "108a14ea5257be97955927aea477c7c6dea0bf94"
 EVIDENCE = "localization/ch01-sex-health-radiation-tools-recheck-20261027.json"
 ITEM_IDS = {"TW-01-021", "TW-01-028", "TW-01-029", "TW-01-036", "TW-01-042"}
 NEW_SOURCE_IDS = {
@@ -74,7 +75,7 @@ class Ch01SexHealthRadiationToolsRecheckTests(unittest.TestCase):
     def test_batch_counts_and_publication_boundary(self):
         before, after = self.evidence["counts_before"], self.evidence["counts_after"]
         live = audit_drafts()
-        self.assertEqual(self.evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence["base_main_sha"]), BASE)
         self.assertEqual(set(self.evidence_items), ITEM_IDS)
         self.assertEqual(self.evidence["new_core_entries"], [])
         self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + len(ITEM_IDS))
@@ -124,15 +125,15 @@ class Ch01SexHealthRadiationToolsRecheckTests(unittest.TestCase):
                 self.assertEqual(record["before_sha256"], ev["before_sha256"])
                 self.assertEqual(record["after_sha256"], ev["after_sha256"])
                 self.assertEqual(record["prior_review_sha256"], ev["prior_review_sha256"])
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["review_path"], review_path)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(
                     {self.sources[sid]["url"] for sid in ev["source_ids"]},
                     {check["url"] for check in review["source_checks"]},
                 )
-                prior_body = subprocess.check_output(["git", "show", ev["prior_body_git_ref"]], cwd=ROOT)
-                prior_review = subprocess.check_output(["git", "show", ev["prior_review_git_ref"]], cwd=ROOT)
+                prior_body = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(ev["prior_body_git_ref"])], cwd=ROOT)
+                prior_review = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(ev["prior_review_git_ref"])], cwd=ROOT)
                 self.assertEqual(hashlib.sha256(prior_body).hexdigest(), ev["before_sha256"])
                 self.assertEqual(hashlib.sha256(prior_review).hexdigest(), ev["prior_review_sha256"])
                 validate_recheck_history(ROOT, record, item)

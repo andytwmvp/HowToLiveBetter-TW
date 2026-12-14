@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT,validate_runtime,publication_report
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
-BASE='22064b9b0c624fcce185ee5697569a2f74b38055';IDS={'TW-17-001','TW-17-003','TW-17-005','TW-17-006'}
+BASE='ae295d754e2391bca17251ddbf8236b53f90066f';IDS={'TW-17-001','TW-17-003','TW-17-005','TW-17-006'}
 def load(p):return json.loads((ROOT/p).read_text())
 class PropertyCareRecheckTests(unittest.TestCase):
  def test_history_body_review_and_sources(self):

@@ -7,13 +7,14 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from ci_language_policy import audit_drafts
 from content_validation import load_json
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_entry, validate_runtime
 
-BASE = "69f1bd947a32997f99837f7ed9fcdfdc84983079"
+BASE = "55ad74e676a3f325972ede0f6df8afc617514412"
 EVIDENCE = "localization/ch01-gambling-hiv-prep-recheck-20261027.json"
 IDS = {"TW-01-030", "TW-01-031", "TW-01-037", "TW-01-038"}
 NEW_SOURCE_IDS = {
@@ -50,7 +51,7 @@ class Ch01GamblingHivPrepRecheckTests(unittest.TestCase):
         before, after = self.evidence["counts_before"], self.evidence["counts_after"]
         coverage = read("localization/tw-edition/coverage.json")
         live = audit_drafts()
-        self.assertEqual(self.evidence["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence["base_main_sha"]), BASE)
         self.assertEqual(set(self.evidence_items), IDS)
         self.assertEqual(self.evidence["new_core_entries"], [])
         self.assertEqual(after["core_completed"], before["core_completed"])
@@ -102,7 +103,7 @@ class Ch01GamblingHivPrepRecheckTests(unittest.TestCase):
                 self.assertEqual(item["reviewed_at"], "2026-10-27")
                 self.assertEqual(item["review_status"], "source_checked")
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["before_sha256"], ev["before_sha256"])
                 # Later reader-copy cleanup has its own hash edge; the substantive
                 # recheck's after hash must remain the original reviewed revision.
@@ -115,8 +116,8 @@ class Ch01GamblingHivPrepRecheckTests(unittest.TestCase):
                     {check["url"] for check in review["source_checks"]},
                     {self.sources[source_id]["url"] for source_id in item["source_ids"]},
                 )
-                old_body = subprocess.check_output(["git", "show", ev["prior_body_git_ref"]], cwd=ROOT)
-                old_review = subprocess.check_output(["git", "show", ev["prior_review_git_ref"]], cwd=ROOT)
+                old_body = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(ev["prior_body_git_ref"])], cwd=ROOT)
+                old_review = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(ev["prior_review_git_ref"])], cwd=ROOT)
                 self.assertEqual(hashlib.sha256(old_body).hexdigest(), ev["before_sha256"])
                 self.assertEqual(hashlib.sha256(old_review).hexdigest(), ev["prior_review_sha256"])
                 validate_recheck_history(ROOT, record, item)

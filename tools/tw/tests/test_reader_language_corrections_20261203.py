@@ -7,14 +7,15 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "f3bbe103ada211c2e0f6381ef86439c6423ff37c"
+BASE_REVISION = "313379f208c550ba82092481da1941f5aa4b1c33"
 # The following phase's base pins the completed 2026-12-03 reader surfaces.
 # Later commits may change those files, so historical checks must use this ref.
-FOLLOWUP_REVISION = "6ffc1c56c06e0b91c8e37619e16f759fb75f3292"
+FOLLOWUP_REVISION = "4ceb78d35988a9034d21fbf60a4c621041ef0662"
 EXPECTED_EDITS = {
     "TW-05-006": [
         ("body", "案件件數", "案件數", 1),
@@ -246,7 +247,7 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
         cls.records = [
             record for record in cls.register["reader_copy_cleanups"]
             if record.get("transform") == "reader_copy_cleanup_v6"
-            and record.get("prior_revision") == BASE_REVISION
+            and git_history.rewritten_revision(record.get("prior_revision")) == BASE_REVISION
         ]
 
     def test_exact_field_edits_preserve_history_and_runtime_contracts(self):
@@ -254,7 +255,7 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
         self.assertEqual(len(self.records), len(EXPECTED_EDITS))
         for record in self.records:
             item_id = record["id"]
-            self.assertEqual(record["prior_revision"], BASE_REVISION)
+            self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE_REVISION)
             self.assertEqual(
                 record["edits"],
                 [
@@ -317,14 +318,14 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
     def test_legal_term_corrections_are_substantive_rechecks(self):
         records = [
             record for record in self.register["substantive_rechecks"]
-            if record.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(record.get("prior_revision")) == BASE_REVISION
             and record.get("id") in {"TW-14-008", "TW-25-011"}
         ]
         self.assertEqual({record["id"] for record in records}, {"TW-14-008", "TW-25-011"})
         cleanup_ids = {
             record["id"] for record in self.register["reader_copy_cleanups"]
             if record.get("transform") == "reader_copy_cleanup_v6"
-            and record.get("prior_revision") == BASE_REVISION
+            and git_history.rewritten_revision(record.get("prior_revision")) == BASE_REVISION
         }
         self.assertNotIn("TW-14-008", cleanup_ids)
         self.assertNotIn("TW-25-011", cleanup_ids)
@@ -408,11 +409,11 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
 
     def test_december_2026_ch24_title_remains_in_its_historical_snapshot(self):
         historical_readme = subprocess.check_output(
-            ["git", "show", f"{FOLLOWUP_REVISION}:locales/zh-TW/book/ch24/README.md"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{FOLLOWUP_REVISION}:locales/zh-TW/book/ch24/README.md")],
             cwd=ROOT, text=True,
         )
         historical_runtime = json.loads(subprocess.check_output(
-            ["git", "show", f"{FOLLOWUP_REVISION}:localization/tw-edition/runtime.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{FOLLOWUP_REVISION}:localization/tw-edition/runtime.json")],
             cwd=ROOT, text=True,
         ))
         historical_item = next(
@@ -427,7 +428,7 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
     def test_reader_surface_corrections_are_exact_and_versioned(self):
         evidence = load_json("localization/reader-surface-language-corrections-20261203.json")
         self.assertEqual(evidence["schema_version"], 1)
-        self.assertEqual(evidence["prior_revision"], BASE_REVISION)
+        self.assertEqual(git_history.rewritten_revision(evidence["prior_revision"]), BASE_REVISION)
         self.assertEqual(evidence["reviewed_at"], "2026-12-03")
         surfaces = {row["path"]: row for row in evidence["reader_surfaces"]}
         self.assertEqual(
@@ -449,10 +450,10 @@ class ReaderLanguageCorrectionTests(unittest.TestCase):
         )
         for path, row in surfaces.items():
             before = subprocess.check_output(
-                ["git", "show", f"{BASE_REVISION}:{path}"], cwd=ROOT
+                ["git", "show", git_history.rewritten_git_object_spec(f"{BASE_REVISION}:{path}")], cwd=ROOT
             )
             after = subprocess.check_output(
-                ["git", "show", f"{FOLLOWUP_REVISION}:{path}"], cwd=ROOT
+                ["git", "show", git_history.rewritten_git_object_spec(f"{FOLLOWUP_REVISION}:{path}")], cwd=ROOT
             )
             self.assertEqual(hashlib.sha256(before).hexdigest(), row["before_sha256"])
             self.assertEqual(hashlib.sha256(after).hexdigest(), row["after_sha256"])

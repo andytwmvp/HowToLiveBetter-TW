@@ -8,11 +8,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 import retroactive_audit as audit
 from review_contract import validate_runtime
 
-BASE = "dd3ba4f22b846d45a1ba76f7361155ac59913945"
+BASE = "0c2885aedb9b1bdec24edb456802b1586122d39b"
 DATE = "2026-12-08"
 DUE = "2027-03-08"
 IDS = ("TW-NAV-001", "TW-NAV-002")
@@ -32,7 +33,7 @@ def read_json(path):
 
 def git_json(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, text=True
     ))
 
 
@@ -60,14 +61,14 @@ class StrokeCardiacNavigationRecheckTests(unittest.TestCase):
         cls.base_sources = {row["id"]: row for row in cls.base_runtime["sources"]}
 
     def test_hashes_sources_and_append_only_review_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         self.assertFalse(self.batch["professional_review"]["obtained"])
         self.assertEqual(set(self.batch_items), set(IDS))
         self.assertEqual(set(self.batch["new_source_ids"]), NEW_SOURCE_IDS)
         self.assertEqual({row[0] for row in self.bundle["sources"]}, NEW_SOURCE_IDS)
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(self.bundle["checked_at"], DATE)
         self.assertEqual(
             self.batch["source_bundle_sha256"],

@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import (
     assert_body_version_matches_review_or_cleanup,
     assert_reader_limits_match_review_or_cleanup,
@@ -25,7 +26,7 @@ def read(path):
 
 def read_at(revision, path):
     raw = subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT
     )
     return json.loads(raw)
 
@@ -164,7 +165,9 @@ class PlatformLawRecheckTests(unittest.TestCase):
                     evidence["before_sha256"],
                 )
                 prior_review = subprocess.check_output(
-                    ["git", "show", f"{self.baseline}:localization/reviews/{item_id}.json"],
+                    ["git", "show", git_history.rewritten_git_object_spec(
+                        f"{self.baseline}:localization/reviews/{item_id}.json"
+                    )],
                     cwd=ROOT,
                 )
                 self.assertEqual(

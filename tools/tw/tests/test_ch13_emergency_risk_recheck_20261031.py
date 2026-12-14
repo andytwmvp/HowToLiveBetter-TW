@@ -10,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
@@ -17,8 +18,8 @@ from review_contract import publication_report, validate_runtime
 
 EVIDENCE_PATH = "localization/ch13-emergency-risk-recheck-20261031.json"
 ITEM_IDS = ("TW-13-022", "TW-13-024", "TW-13-025", "TW-13-026")
-BASELINE = "302fb655c443965511231f24ad18dac4cff66afe"
-HISTORICAL_HEAD = "79c0c7c51004763cb9f08ad867681cb8604b4499"
+BASELINE = "e371f7a2d88b683101cdff6c08adb791d3b26d27"
+HISTORICAL_HEAD = "98ffa0d63de10f9c63b402f1bb15e64a3286d21e"
 
 
 def read(path):
@@ -26,7 +27,7 @@ def read(path):
 
 
 def read_at(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
@@ -70,7 +71,7 @@ class EmergencyRiskRecheckTests(unittest.TestCase):
         cls.evidence_items = {item["id"]: item for item in cls.evidence["items"]}
 
     def test_historical_counts_remain_valid_while_live_coverage_grows(self):
-        self.assertEqual(self.evidence["baseline_main_sha"], BASELINE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence["baseline_main_sha"]), BASELINE)
         self.assertEqual(set(self.evidence_items), set(ITEM_IDS))
         before = self.evidence["counts_before"]
         after = self.evidence["counts_after"]
@@ -134,7 +135,7 @@ class EmergencyRiskRecheckTests(unittest.TestCase):
                 body_sha = sha256(body_bytes)
 
                 self.assertEqual(record, evidence)
-                self.assertEqual(record["prior_revision"], BASELINE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASELINE)
                 self.assertEqual(record["previous_body"], baseline_body_bytes.decode("utf-8"))
                 self.assertEqual(record["before_sha256"], sha256(baseline_body_bytes))
                 self.assertEqual(record["prior_review_sha256"], sha256(baseline_review_bytes))

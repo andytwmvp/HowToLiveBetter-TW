@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, publication_report, validate_runtime
 from retroactive_audit import (
     _historical_recheck_edges,
@@ -16,7 +17,7 @@ from retroactive_audit import (
 )
 
 
-BASE = '6369232c36a5f4c002ddacbc421b1ec4a96699ec'
+BASE = '9a6176be684bb9171cddce3fc4e8e8bbb5ab0383'
 DATE = '2026-11-01'
 DUE = '2027-01-31'
 IDS = {'TW-24-001', 'TW-16-001', 'TW-16-004', 'TW-24-008', 'TW-17-011'}
@@ -49,7 +50,7 @@ class MedicalLtcRecheckTests(unittest.TestCase):
                 row for row in cls.register['substantive_rechecks']
                 if row.get('id') == key
                 and row.get('reviewed_at') == DATE
-                and row.get('prior_revision') == BASE
+                and git_history.rewritten_revision(row.get('prior_revision')) == BASE
                 and row.get('after_sha256') == history['after_body_sha256']
             ]
             if len(candidates) != 1:
@@ -134,7 +135,7 @@ class MedicalLtcRecheckTests(unittest.TestCase):
             self.assertEqual(self.manifest[key]['verified_at'], item['reviewed_at'])
             self.assertEqual(review['reviewed_at'], item['reviewed_at'])
             self.assertEqual(review['review_due_at'], item['review_due_at'])
-            self.assertEqual(batch_row['prior_revision'], BASE)
+            self.assertEqual(git_history.rewritten_revision(batch_row['prior_revision']), BASE)
             self.assertEqual(batch_row['review_due_at'], DUE)
             self.assertEqual(batch_row['status'], 'ai_source_rechecked_professional_pending')
             for check in review['source_checks']:

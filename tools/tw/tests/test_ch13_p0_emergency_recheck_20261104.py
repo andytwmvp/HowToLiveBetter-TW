@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import _historical_recheck_edges
 
 
-BASE = "d5edd26bd6487ace6f1b94d8ee7a6bf6adc7831b"
+BASE = "ce3e5d8a26f246260b489b6596966675940e8d56"
 BATCH_PATH = "localization/ch13-p0-emergency-recheck-20261104.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch13-p0-emergency-recheck-20261104.json"
 ITEM_IDS = ("TW-13-004", "TW-13-005", "TW-13-008", "TW-13-010")
@@ -46,7 +47,7 @@ class Chapter13P0EmergencyRecheckTests(unittest.TestCase):
         cls.baseline_sources = {source["id"]: source for source in cls.baseline["sources"]}
 
     def test_batch_records_match_runtime_manifest_review_and_hash_edges(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-04")
         self.assertEqual(self.batch["review_due_at"], "2027-02-04")
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))

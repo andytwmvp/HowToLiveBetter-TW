@@ -9,13 +9,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 import retroactive_audit as audit
 from retroactive_audit import validate_recheck_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import validate_runtime
 
-BASE = "df9344795067a3fa3bcf83de205a576c88a5d08f"
+BASE = "2747a5c80c44d442778704d32bfb0f87f5fc567a"
 DATE = "2026-11-22"
 DUE = "2027-02-22"
 BATCH_PATH = "localization/ch13-drowning-suicide-recheck-20261122.json"
@@ -34,7 +35,7 @@ def read(path):
 
 
 def read_at(revision, path, *, json_value=True):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw) if json_value else raw
 
 
@@ -62,7 +63,7 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
         current_coverage = read("localization/tw-edition/coverage.json")
         rows = self.register["substantive_rechecks"]
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(self.batch["risk_order"], list(ITEMS))
         self.assertEqual(set(self.batch_items), set(ITEMS))
@@ -125,7 +126,7 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
                 prior_review = read_at(BASE, f"localization/reviews/{item_id}.json", json_value=False)
 
                 self.assertEqual(history, record)
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["previous_body"].encode("utf-8"), previous_body)
                 self.assertEqual(record["before_sha256"], sha256(previous_body))
                 self.assertEqual(record["before_sha256"], sha256(record["previous_body"].encode("utf-8")))

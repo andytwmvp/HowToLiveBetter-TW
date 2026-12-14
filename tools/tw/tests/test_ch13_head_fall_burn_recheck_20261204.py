@@ -10,13 +10,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 
 
-BASELINE = "e8d819e287a9e1bb91086b5d31257fd58e6677b2"
-MERGED_BASELINE = "ca2edffc1137a8d55ceaca92eb94ff945924606f"
+BASELINE = "61006a5767ef06e50caf5dc8e67ef987c79e736e"
+MERGED_BASELINE = "d84b331656cd4a22a7797bc94bafec42ebc99028"
 BATCH_PATH = "localization/ch13-head-fall-burn-recheck-20261204.json"
 SOURCE_BUNDLE_PATH = "localization/tw-edition/sources/ch13-head-fall-burn-recheck-20261204.json"
 ITEM_IDS = ("TW-13-010", "TW-13-002", "TW-13-014")
@@ -27,12 +28,12 @@ def read(path):
 
 
 def read_at(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
 def bytes_at(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha256(data):
@@ -69,7 +70,7 @@ class Ch13HeadFallBurnRecheckTests(unittest.TestCase):
         }
 
     def test_progress_and_coverage_reflect_current_repository_data(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASELINE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASELINE)
         before = self.batch["counts_before"]
         after = self.batch["counts_after"]
         self.assertEqual(before["core_completed"], self.baseline_coverage["publication_completed_entries"])
@@ -117,7 +118,7 @@ class Ch13HeadFallBurnRecheckTests(unittest.TestCase):
 
             with self.subTest(item=item_id):
                 self.assertEqual(record, item_record)
-                self.assertEqual(record["prior_revision"], BASELINE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASELINE)
                 self.assertEqual(record["before_sha256"], sha256(old_body))
                 self.assertEqual(record["previous_body"].encode("utf-8"), old_body)
                 self.assertEqual(record["prior_review_sha256"], sha256(baseline_review))
@@ -152,7 +153,7 @@ class Ch13HeadFallBurnRecheckTests(unittest.TestCase):
         new_source_ids = set(self.batch["new_source_ids"])
         self.assertEqual(new_source_ids, set(source_rows))
         self.assertEqual(self.batch["updated_source_ids"], [])
-        self.assertEqual(self.source_bundle["baseline_main_sha"], BASELINE)
+        self.assertEqual(git_history.rewritten_revision(self.source_bundle["baseline_main_sha"]), BASELINE)
         self.assertEqual(self.batch["source_bundle_sha256"], sha256((ROOT / SOURCE_BUNDLE_PATH).read_bytes()))
         for item_id in ITEM_IDS:
             runtime_item = self.items[item_id]

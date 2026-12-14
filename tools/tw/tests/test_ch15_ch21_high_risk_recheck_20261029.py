@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ci_language_policy import audit_drafts
 from retroactive_audit import normalize_reader_item, validate_recheck_history
@@ -15,8 +16,8 @@ from reader_copy_snapshots import historical_reader_copy_sha256
 from review_contract import ROOT, publication_report, validate_runtime
 
 
-BASE = "2090d5865c46c037afb82d09bbd9acfd09529725"
-REVIEW_REGISTER_BASE = "a853321583f76ef502ec88738af8d221b8d696d4"
+BASE = "d2d4ce4a6f681e731896bb937b9e6e8d310d81bb"
+REVIEW_REGISTER_BASE = "942985964cda01316479926fcd6cbbefbf31eb9a"
 IDS = ("TW-21-003", "TW-21-004", "TW-21-011", "TW-15-018")
 
 
@@ -40,7 +41,7 @@ class HighRiskRecheckTests(unittest.TestCase):
         ))
 
     def test_four_reader_articles_match_manifest_runtime_and_new_review_edges(self):
-        self.assertEqual(self.batch["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["base_main_sha"]), BASE)
         self.assertEqual(tuple(self.batch["scope"]["historical_ids"]), IDS)
         self.assertEqual(self.batch["scope"]["new_core_ids"], [])
         rows = {item["id"]: item for item in self.batch["items"]}
@@ -54,7 +55,7 @@ class HighRiskRecheckTests(unittest.TestCase):
                 evidence = rows[key]
                 matches = [record for record in self.register["substantive_rechecks"]
                            if record["id"] == key
-                           and record["prior_revision"] == BASE
+                           and git_history.rewritten_revision(record["prior_revision"]) == BASE
                            and record["after_sha256"] == digest]
                 self.assertEqual(len(matches), 1)
                 record = matches[0]
@@ -81,7 +82,7 @@ class HighRiskRecheckTests(unittest.TestCase):
 
     def test_statistics_preserve_units_periods_and_missing_denominators(self):
         records = {row["id"]: row for row in self.register["substantive_rechecks"]
-                   if row["prior_revision"] == BASE and row["reviewed_at"] == "2026-10-29"}
+                   if git_history.rewritten_revision(row["prior_revision"]) == BASE and row["reviewed_at"] == "2026-10-29"}
         self.assertEqual(set(records), set(IDS))
 
         emergency = records["TW-21-003"]["statistics_assessed"][0]
@@ -148,13 +149,13 @@ class HighRiskRecheckTests(unittest.TestCase):
         self.assertEqual(set(documents), {"README.md", "REPOSITORY_GUIDE.md", "locales/zh-TW/README.md"})
         self.assertEqual(set(cleanups), set(documents))
         self.assertTrue(set(documents).issubset(current_surfaces))
-        self.assertEqual(current_cleanup["prior_revision"], "b0367db7a5f817462020670bfafdfef3dd020fab")
+        self.assertEqual(current_cleanup["prior_revision"], 'b0367db7a5f817462020670bfafdfef3dd020fab')
         cleanup_record = read("localization/reader-language-cleanup-20261029.json")
-        self.assertEqual(cleanup_record["prior_revision"], "454c0b6a193b2503749a5f579c882311631edc41")
+        self.assertEqual(cleanup_record["prior_revision"], '454c0b6a193b2503749a5f579c882311631edc41')
         for path, evidence in documents.items():
             prior = subprocess.check_output(["git", "show", f"{BASE}:{path}"], cwd=ROOT)
             cleanup_prior = subprocess.check_output(
-                ["git", "show", f"{cleanup_record['prior_revision']}:{path}"], cwd=ROOT
+                ["git", "show", git_history.rewritten_git_object_spec(f"{cleanup_record['prior_revision']}:{path}")], cwd=ROOT
             )
             current = (ROOT / path).read_bytes()
             self.assertEqual(hashlib.sha256(prior).hexdigest(), evidence["before_sha256"])
@@ -164,7 +165,7 @@ class HighRiskRecheckTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(cleanup_prior).hexdigest(), cleanup["before_sha256"])
             self.assertEqual(evidence["after_sha256"], cleanup["before_sha256"])
             main_prior = subprocess.check_output(
-                ["git", "show", f"{current_cleanup['prior_revision']}:{path}"], cwd=ROOT
+                ["git", "show", git_history.rewritten_git_object_spec(f"{current_cleanup['prior_revision']}:{path}")], cwd=ROOT
             )
             self.assertEqual(hashlib.sha256(main_prior).hexdigest(), cleanup["after_sha256"])
             self.assertEqual(current_surfaces[path]["before_sha256"], cleanup["after_sha256"])

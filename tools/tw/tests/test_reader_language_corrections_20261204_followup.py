@@ -7,12 +7,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "fefae7a3ca64297587d905106c0929147d17f53d"
-FOLLOWUP_OUTPUT_REVISION = "f08d9bc0c3310628d56774555ae74a65cde2331a"
+BASE_REVISION = "4ef360ce64816a92626e7618e65438d7583a80b2"
+FOLLOWUP_OUTPUT_REVISION = "f9bca2b451d51ecde14451221255b64faac4b05c"
 
 EXPECTED_EDITS = {
     "TW-01-001": [
@@ -163,7 +164,7 @@ def load_json(relative):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
@@ -178,7 +179,7 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
         cls.followup_items = {item["id"]: item for item in followup_runtime["items"]}
         cls.records = [
             row for row in cls.register["reader_copy_cleanups"]
-            if row.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION
             and row.get("transform") == "reader_copy_cleanup_v6"
         ]
 
@@ -191,7 +192,7 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
         for item_id, expected in EXPECTED_EDITS.items():
             with self.subTest(item_id=item_id):
                 record = records[item_id]
-                self.assertEqual(record["prior_revision"], BASE_REVISION)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE_REVISION)
                 self.assertEqual(
                     record["edits"],
                     [

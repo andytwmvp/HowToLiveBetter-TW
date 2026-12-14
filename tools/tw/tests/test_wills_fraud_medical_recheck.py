@@ -17,10 +17,10 @@ from retroactive_audit import (
     validate_reader_copy_cleanup_history,
 )
 
-BASE = 'c5e5608bc3cd47da9693878b7e69684393f22312'
+BASE = 'd06b251f06881cf6d543f9d2f19bfc8aa56e6947'
 IDS = {'TW-17-002', 'TW-17-004', 'TW-16-006', 'TW-24-001'}
 BATCH = 'localization/legal-fraud-care-recheck-20261025.json'
-OLDER_REVIEW_BASE = '48433c16d9efedabf9f5775d33f06a0597b94750'
+OLDER_REVIEW_BASE = 'cadfe93edfc173f68a68bc8bcd64f122c0cd5d40'
 
 
 def load(path):

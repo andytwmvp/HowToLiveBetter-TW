@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT,validate_entry,validate_runtime,publication_report
-BASE="51c8b3c0148b31f833d5a79b7af16e5d94516fb7"
+BASE="27d56c74dfd71f26ed6f44dcb3345e8fd5c36f94"
 IDS={"TW-13-031","TW-13-036","TW-13-037","TW-13-039"}
 def load(p): return json.loads((ROOT/p).read_text(encoding="utf-8"))
 class Chapter13AnimalsPublicSafetyTests(unittest.TestCase):

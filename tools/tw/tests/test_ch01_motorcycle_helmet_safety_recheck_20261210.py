@@ -8,11 +8,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from review_contract import ROOT, validate_runtime
 
 
-BASE = "f36738251a8bab9adeefe9f3cee269b2bdce3c5b"
+BASE = "a68e8902f6cf10b6302b57371e602c76b274c10a"
 ITEM_ID = "TW-01-002"
 REVIEWED_AT = "2026-12-10"
 REVIEW_DUE_AT = "2027-03-10"
@@ -75,7 +76,7 @@ class Chapter01MotorcycleHelmetSafetyRecheckTests(unittest.TestCase):
         self.assertEqual(body_sha, self.review["source_reviewed_sha256"])
         self.assertEqual(body_sha, self.record["after_sha256"])
         self.assertEqual(self.review["before_sha256"], self.record["before_sha256"])
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["prior_review_sha256"], digest(self.baseline_review))
         self.assertEqual(self.manifest_entry["sources"], self.item["source_ids"])
         self.assertEqual(self.item["source_ids"], self.review["source_ids"])
@@ -92,7 +93,7 @@ class Chapter01MotorcycleHelmetSafetyRecheckTests(unittest.TestCase):
         self.assertEqual(self.review["source_bundle_path"], BUNDLE_PATH)
         self.assertEqual(self.review["source_bundle_sha256"], digest((ROOT / BUNDLE_PATH).read_bytes()))
         self.assertEqual(self.record["source_bundle_sha256"], self.review["source_bundle_sha256"])
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(self.bundle["checked_at"], REVIEWED_AT)
 
         old_rows = self.baseline_register["substantive_rechecks"]

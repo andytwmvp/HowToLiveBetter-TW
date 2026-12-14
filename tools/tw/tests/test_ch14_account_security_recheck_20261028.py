@@ -7,12 +7,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "2b79c8cf4248c18b8a20c33c7f2eb83ef79276a8"
+BASE = "430532ddbec28e41cdcafa341bd7335117630eb8"
 IDS = ("TW-14-001", "TW-14-002", "TW-14-003", "TW-14-006")
 NEW_SOURCE_IDS = {
     "ch14_nist_20261028",
@@ -50,7 +51,7 @@ class Chapter14AccountSecurityRecheckTests(unittest.TestCase):
 
     def test_dynamic_progress_and_publication_state(self):
         before, after = self.batch["counts_before"], self.batch["counts_after"]
-        self.assertEqual(self.batch["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["base_main_sha"]), BASE)
         self.assertEqual(before["substantive_rechecks"], 260)
         self.assertEqual(after["substantive_rechecks"], before["substantive_rechecks"] + len(IDS))
         self.assertEqual(before["runtime_sources"], 916)
@@ -87,7 +88,7 @@ class Chapter14AccountSecurityRecheckTests(unittest.TestCase):
                 assert_body_version_matches_review_or_cleanup(self, item_id, record["after_sha256"], body_sha)
                 self.assertEqual(evidence["after_sha256"], record["after_sha256"])
                 self.assertNotEqual(record["before_sha256"], body_sha)
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(record["prior_review_kind"], "review_file")
                 self.assertEqual(record["prior_review_sha256"], digest(git_bytes(f"localization/reviews/{item_id}.json")))
                 self.assertEqual(record["before_sha256"], digest(git_bytes(manifest["target_path"])))

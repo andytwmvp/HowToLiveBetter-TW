@@ -6,12 +6,13 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime, validate_entry, publication_report
 from retroactive_audit import assert_preserved_or_rechecked
 from recheck_history_assertions import assert_historical_recheck_edge
 
-BASE = 'c530f53fbf97b9c90ba6e90824e57b36cb2bafcb'
-BATCH_REVISION = 'a803e23ee57613c8e8356dd257b5f216e9801dab'
+BASE = 'b964f8522f4c62b461d39c6517d37363d6537bc9'
+BATCH_REVISION = '482fd9588dcb4fd09d5ec0f792f1470c56461b7e'
 IDS = {f'TW-13-{n:03}' for n in (30, 32, 33, 40)}
 
 class DisasterAltitudeTraumaTests(unittest.TestCase):
@@ -36,7 +37,7 @@ class DisasterAltitudeTraumaTests(unittest.TestCase):
         for key in IDS:
             with self.subTest(key=key):
                 row = next(r for r in records if r['id'] == key and r['reviewed_at'] == '2026-10-20')
-                self.assertEqual(row['prior_revision'], BASE)
+                self.assertEqual(git_history.rewritten_revision(row['prior_revision']), BASE)
                 assert_historical_recheck_edge(self, ROOT, row, merged_revision=BATCH_REVISION)
                 self.assertTrue(validate_entry(manifest[key]))
                 review = json.loads((ROOT/f'localization/reviews/{key}.json').read_text())

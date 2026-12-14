@@ -11,8 +11,8 @@ from reader_copy_test_support import assert_professional_review_pending
 from content_validation import load_json
 from review_contract import ROOT,validate_runtime,validate_entry
 from ci_language_policy import audit_drafts
-BASE='3d010bccdb5f86304c34b454977d65ecb990443a'
-INTEGRATED='5e15da7beee0f0da0dbde9ab370b156fe2f26d81'
+BASE='f0acc45e8c04deabf8047c08783b48b30622d504'
+INTEGRATED='0b4841deab2babbde7362033d6e0d3a238b6b90c'
 IDS={f'TW-25-{n:03}' for n in range(1,13)}
 def read(path):return load_json(ROOT/path)
 def at(ref,path):return json.loads(subprocess.check_output(['git','show',ref+':'+path],cwd=ROOT,text=True))

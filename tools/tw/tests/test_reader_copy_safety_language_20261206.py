@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "26ef3a15ae430b239dded1d1a91ea9064c0a8f76"
+BASE_REVISION = "c430819f7d0e7b4b3141215e7393a4f5532d474b"
 
 EDITORIAL_NOTES = {
     "TW-01-001": "以國道、計程車後座、接駁車、幼童乘坐和碰撞後求援為情境。",
@@ -46,7 +47,7 @@ def load_json(relative_path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha256(value):
@@ -96,7 +97,7 @@ class ReaderCopySafetyLanguage20261206Tests(unittest.TestCase):
         self.assertEqual(current_rows[:len(base_rows)], base_rows)
         new_rows = [
             row for row in current_rows
-            if row.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION
             and row.get("transform") == "reader_copy_cleanup_v6"
         ]
         expected = expected_edits()

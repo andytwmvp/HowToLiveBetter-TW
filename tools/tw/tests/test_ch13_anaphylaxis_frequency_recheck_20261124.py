@@ -9,12 +9,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from retroactive_audit import validate_recheck_history
 from review_contract import validate_runtime
 
 
-BASE = "209a2c2424b5bd2bdbd0ea1bb4e471ee39e096d1"
+BASE = "f5aec0b7859ba163620cd60f1bda55499f032708"
 DATE = "2026-11-24"
 DUE = "2027-02-24"
 ITEM_ID = "TW-13-015"
@@ -46,7 +47,7 @@ def digest(raw):
 
 
 def at_revision(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def batch_snapshot_revision(row):
@@ -137,7 +138,7 @@ class AnaphylaxisFrequencyRecheckTests(unittest.TestCase):
         body_sha = digest(self.body_bytes)
         row = self.batch_item
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(self.batch["counts_before"]["core_reviewed_entries"], 351)
         self.assertEqual(self.batch["counts_after"]["core_reviewed_entries"], 351)
@@ -276,7 +277,7 @@ class AnaphylaxisFrequencyRecheckTests(unittest.TestCase):
         self.assertEqual(tsem_source["published_at"], "2023-04-30")
         self.assertIn("抬高下肢", tsem_source["supports"])
         self.assertIn("效益有爭議", tsem_source["supports"])
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(
             [row[0] for row in self.bundle["sources"]],
             [NEW_SOURCE_ID, POSITION_SOURCE_ID, TSEM_SOURCE_ID],

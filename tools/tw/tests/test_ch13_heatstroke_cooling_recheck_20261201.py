@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "cf805fb87fce878420cca53c0428c33ffa011dfa"
+BASE = "723debd33ffa0f01b4e66a70df00c774aa7cc9e2"
 DATE = "2026-12-01"
 DUE = "2027-03-01"
 ITEM_ID = "TW-13-022"
@@ -34,7 +35,7 @@ def read_json(path):
 
 
 def git_json(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
@@ -94,7 +95,7 @@ class Chapter13HeatstrokeCoolingRecheckTests(unittest.TestCase):
         })
 
         bundle = read_json(BUNDLE_PATH)
-        self.assertEqual(bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(bundle["baseline_main_sha"]), BASE)
         self.assertEqual({row[0] for row in bundle["sources"]}, NEW_SOURCE_IDS)
         bundle_digest = sha256((ROOT / BUNDLE_PATH).read_bytes())
         self.assertEqual(self.batch["source_bundle_sha256"], bundle_digest)
@@ -138,7 +139,7 @@ class Chapter13HeatstrokeCoolingRecheckTests(unittest.TestCase):
         matching = [x for x in rows if x.get("id") == ITEM_ID and x.get("reviewed_at") == DATE]
         self.assertEqual(len(matching), 1)
         self.assertEqual(matching[0], self.batch_item)
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         self.assertEqual(self.batch["risk_order"], [ITEM_ID])

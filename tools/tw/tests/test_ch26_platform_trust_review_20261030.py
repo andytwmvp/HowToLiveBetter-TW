@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import (
     assert_body_version_matches_review_or_cleanup,
     assert_reader_limits_match_review_or_cleanup,
@@ -15,7 +16,7 @@ from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, validate_runtime
 
 
-BASELINE = "d7554a66c62caaae07e7dfd7c02beee24aac5e41"
+BASELINE = "0eaeb91039a1a88106a2a1587e6679b53df56e2a"
 EVIDENCE_PATH = "localization/ch26-platform-trust-review-20261030.json"
 REGISTRY_PATH = "localization/tw-edition/sources/ch26-platform-trust-review-20261030.json"
 ITEM_IDS = {"TW-26-003", "TW-26-006", "TW-26-007", "TW-26-009"}
@@ -26,7 +27,7 @@ def read(path):
 
 
 def read_at(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
@@ -51,7 +52,7 @@ class PlatformTrustReviewTests(unittest.TestCase):
         cls.evidence_items = {item["id"]: item for item in cls.evidence["items"]}
 
     def test_counts_reconcile_to_the_main_baseline_and_current_audit(self):
-        self.assertEqual(self.evidence["baseline_main_sha"], BASELINE)
+        self.assertEqual(git_history.rewritten_revision(self.evidence["baseline_main_sha"]), BASELINE)
         self.assertEqual(set(self.evidence_items), ITEM_IDS)
         self.assertIn("未新增核心條目", self.evidence["scope"])
         before_coverage = read_at(BASELINE, "localization/tw-edition/coverage.json")

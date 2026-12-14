@@ -9,11 +9,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 import retroactive_audit as audit
 from review_contract import validate_runtime
 
 
-BASE = "1105de184d339b60852e56c77d893cfa84ed91c0"
+BASE = "2b5d5252dde200aaf8d047c031987610a598f8db"
 ITEM_ID = "TW-13-015"
 DATE = "2026-12-14"
 DUE = "2027-03-14"
@@ -34,7 +35,7 @@ def read_json(path):
 
 
 def git_json(revision, path):
-    raw = subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    raw = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
     return json.loads(raw)
 
 
@@ -103,7 +104,7 @@ class AnaphylaxisAccessRecheckTests(unittest.TestCase):
         baseline_review = subprocess.check_output(
             ["git", "show", f"{BASE}:localization/reviews/{ITEM_ID}.json"], cwd=ROOT
         )
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["prior_review_sha256"], sha256(baseline_review))
         baseline_register = git_json(BASE, REGISTER)
         old_rows = baseline_register["substantive_rechecks"]
@@ -151,14 +152,14 @@ class AnaphylaxisAccessRecheckTests(unittest.TestCase):
             self.assertIn(phrase, body)
         self.assertNotIn("腎上腺素一律沒有健保給付", body.replace("不能因此說腎上腺素一律沒有健保給付", ""))
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         self.assertEqual(self.batch["review_due_at"], DUE)
         self.assertEqual(set(self.batch["new_source_ids"]), NEW_SOURCE_IDS)
         self.assertEqual(self.batch["article_ids"], [ITEM_ID])
         self.assertEqual(self.review["source_bundle_path"], BUNDLE)
         self.assertEqual(self.review["source_bundle_sha256"], sha256((ROOT / BUNDLE).read_bytes()))
-        self.assertEqual(self.bundle["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         bundle_ids = {row[0] for row in self.bundle["sources"]}
         self.assertEqual(bundle_ids, NEW_SOURCE_IDS)
         self.assertTrue(NEW_SOURCE_IDS.issubset(set(self.item["source_ids"])))

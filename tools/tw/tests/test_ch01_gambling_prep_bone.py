@@ -2,9 +2,10 @@
 import hashlib,json,subprocess,sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT,validate_entry,validate_runtime,publication_report
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
-BASE='58bdcaa0906c01e1a663c3dc41bf4e75fa911bc3'
+BASE='400dbbdcb60e3e32235c6251ab5cd12f613e9868'
 NEW={f'TW-01-{n:03}' for n in range(37,41)}
 RECHECK={f'TW-13-{n:03}' for n in (16,17,18,19)}
 def read(p):return json.loads((ROOT/p).read_text())
@@ -41,7 +42,7 @@ class GamblingPrepBoneTests(unittest.TestCase):
   register=read('localization/retroactive-review-register-20261019.json')
   current_sha=hashlib.sha256((ROOT/new['target_path']).read_bytes()).hexdigest()
   rec=next(x for x in register['substantive_rechecks'] if x['id']==new['id'] and x['after_sha256']==current_sha)
-  prior_runtime=json.loads(subprocess.check_output(['git','show',rec['prior_revision']+':localization/tw-edition/runtime.json'],cwd=ROOT))
+  prior_runtime=json.loads(subprocess.check_output(['git','show',git_history.rewritten_git_object_spec(rec['prior_revision']+':localization/tw-edition/runtime.json')],cwd=ROOT))
   old=next(x for x in prior_runtime['items'] if x['id']==new['id'])
   validate_recheck_history(ROOT,rec,new)
   self.assertTrue(documented_revision(old,new,rec))

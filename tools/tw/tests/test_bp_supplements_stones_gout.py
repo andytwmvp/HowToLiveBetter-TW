@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT,validate_runtime,publication_report
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
-BASE='752ada9447f99fb06f6c9343c43625e2f7ae844b';IDS={'TW-16-003','TW-16-004','TW-16-008','TW-16-009'}
+BASE='aa788ff15cd16fc15d8e95ab1357736c65233a66';IDS={'TW-16-003','TW-16-004','TW-16-008','TW-16-009'}
 def load(p):return json.loads((ROOT/p).read_text())
 class BPSupplementsStonesGoutTests(unittest.TestCase):
  def test_history_body_review_and_sources(self):

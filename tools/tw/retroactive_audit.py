@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import subprocess
 from review_contract import safe_path
+from git_history import rewritten_revision
 
 ROOT = Path(__file__).resolve().parents[2]
 ID = re.compile(r"TW-\d{2}-\d{3}\Z")
@@ -1538,7 +1539,7 @@ def validate_recheck_history(
             prior_review = _git_blob(root, revision, prior_path)
         elif (kind == "runtime_item" and key.startswith("TW-NAV-")
               and not old.get("target_path")
-              and subprocess.run(["git", "cat-file", "-e", revision + ":" + prior_path],
+              and subprocess.run(["git", "cat-file", "-e", rewritten_revision(revision) + ":" + prior_path],
                                  cwd=root, capture_output=True).returncode != 0):
             # 早期內嵌導航沒有獨立審閱檔；保全整個舊runtime物件，不能捏造歷史審閱。
             prior_review = json.dumps(old, ensure_ascii=False, sort_keys=True).encode("utf-8")
@@ -1733,6 +1734,7 @@ atexit.register(_close_all_git_batch_readers)
 
 def _git_blob(root: Path, revision: str, path: str) -> bytes:
     """Read exact immutable Git blobs through one reusable cat-file process per worktree."""
+    revision = rewritten_revision(revision)
     cache_key = (str(root.resolve()), revision, path)
     if cache_key not in _GIT_OBJECT_CACHE:
         root_key = cache_key[0]
@@ -1801,7 +1803,7 @@ def _historical_edge_is_valid(
             prior_review = _git_blob(root, prior_revision, prior_path)
         elif (record.get("prior_review_kind") == "runtime_item"
               and key.startswith("TW-NAV-") and not old.get("target_path")):
-            if subprocess.run(["git", "cat-file", "-e", prior_revision + ":" + prior_path],
+            if subprocess.run(["git", "cat-file", "-e", rewritten_revision(prior_revision) + ":" + prior_path],
                               cwd=root, capture_output=True).returncode == 0:
                 return False
             prior_review = json.dumps(old, ensure_ascii=False, sort_keys=True).encode("utf-8")
@@ -1904,7 +1906,7 @@ def _historical_recheck_edges(root: Path, key: str) -> list[tuple[dict, dict, di
         for revision in candidates:
             if revision in cleanup_revisions and revision != indexed_revision:
                 if subprocess.run(
-                    ["git", "merge-base", "--is-ancestor", revision, head],
+                    ["git", "merge-base", "--is-ancestor", rewritten_revision(revision), head],
                     cwd=root, capture_output=True,
                 ).returncode != 0:
                     continue

@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT,validate_runtime,publication_report
 from retroactive_audit import assert_preserved_or_rechecked,validate_recheck_history
-BASE='920ee4bd88e28e3b53f28a29413d45dc530f9a41';IDS={'TW-NAV-003','TW-NAV-011'}
+BASE='180de94ef44c987b5e3d5e2d4023f5f86b0a3ca7';IDS={'TW-NAV-003','TW-NAV-011'}
 def load(p):return json.loads((ROOT/p).read_text())
 class MentalOccupationalTests(unittest.TestCase):
  def test_real_historical_provenance_and_body_contracts(self):

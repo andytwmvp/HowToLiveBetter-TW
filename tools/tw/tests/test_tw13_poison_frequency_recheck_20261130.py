@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, publication_report, validate_runtime
 
 
-BASE = "3cbb04d96cb9c86b6a9a9abd02dc22529af93b21"
+BASE = "888271583291ebfc76c2f712537be13d7e7122d9"
 ARTICLE_PATH = "locales/zh-TW/book/ch13/TW-13-020.md"
 REVIEW_PATH = "localization/reviews/TW-13-020.json"
 BATCH_PATH = "localization/ch13-poison-frequency-recheck-20261130.json"
@@ -48,7 +49,7 @@ def assert_current_v6_cleanup(testcase, register, review, item, body_sha):
     testcase.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
 
     prior_register = json.loads(subprocess.check_output(
-        ["git", "show", f"{cleanup['prior_revision']}:{REGISTER_PATH}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{cleanup['prior_revision']}:{REGISTER_PATH}")], cwd=ROOT, text=True
     ))
     prior_cleanups = prior_register["reader_copy_cleanups"]
     testcase.assertEqual(register["reader_copy_cleanups"][:len(prior_cleanups)], prior_cleanups)
@@ -186,7 +187,7 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
         self.assertEqual(len(current_rows), len(prior_rows) + 1)
         self.assertEqual(len(current_recheck), 1)
         self.assertEqual(current_recheck[0], self.batch_item)
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch_item["before_sha256"], digest(self.baseline_body))
         self.assertEqual(self.batch_item["previous_body"], self.baseline_body.decode("utf-8"))
         self.assertEqual(self.batch_item["prior_review_sha256"], baseline_review_sha)

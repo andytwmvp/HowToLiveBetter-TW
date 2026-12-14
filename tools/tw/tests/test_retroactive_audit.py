@@ -321,7 +321,7 @@ class RetroactiveAuditTests(unittest.TestCase):
             "source_ids": ["ch17_ltc"],
         }
         new, _ = normalize(old)
-        record = audit.make_reader_copy_cleanup_record(old, new, "1011138aaf550b9376f3cb11ec2c3fc657daf850")
+        record = audit.make_reader_copy_cleanup_record(old, new, "36951e5b0a3d88550e4b28f6e3c67f99b510d8ac")
         self.assertTrue(validate(old, new, record))
         altered = dict(new, limits="changed")
         self.assertFalse(validate(old, altered, record))

@@ -10,13 +10,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import validate_runtime
 
 
-BASELINE = "1ca0a13d2988210d930afab9444e8589d36d4709"
-BATCH_REVISION = "f17c744aa6d3474e1f086eab4a2642614522954c"
+BASELINE = "a947cad34e3d05f13ddf22a90a2538bfefe636e6"
+BATCH_REVISION = "eb5a1f39cbeda14a55ffbc13bd7ad388803cfde1"
 DATE = "2026-11-23"
 DUE = "2027-02-23"
 IDS = ("TW-16-005", "TW-24-002", "TW-24-010", "TW-24-015")
@@ -37,7 +38,7 @@ def read_json(path):
 
 def git_bytes(revision, path):
     return subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT
     )
 
 
@@ -73,7 +74,7 @@ class MedicalRightsRecheckTests(unittest.TestCase):
         cls.live_coverage = audit_drafts()
 
     def test_each_review_preserves_prior_version_and_hash_chain(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASELINE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASELINE)
         self.assertEqual(self.batch["reviewed_at"], DATE)
         old_manifest = {
             row["id"]: row
@@ -107,7 +108,7 @@ class MedicalRightsRecheckTests(unittest.TestCase):
                 self.assertEqual(record["previous_body"], old_body.decode("utf-8"))
                 self.assertEqual(record["prior_review_sha256"], digest(old_review))
                 self.assertEqual(record["prior_reviewed_at"], old_review_data["reviewed_at"])
-                self.assertEqual(record["prior_revision"], BASELINE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASELINE)
                 self.assertEqual(record["review_sha256"], digest((ROOT / f"localization/reviews/{item_id}.json").read_bytes()))
                 self.assertEqual(review["prior_review_sha256"], digest(old_review))
                 self.assertEqual(review["before_sha256"], digest(old_body))
@@ -139,7 +140,7 @@ class MedicalRightsRecheckTests(unittest.TestCase):
         old_rows = old_register["substantive_rechecks"]
         self.assertEqual(self.rows[:len(old_rows)], old_rows)
         appended = self.rows[len(old_rows):]
-        this_batch = [row for row in appended if row["prior_revision"] == BASELINE]
+        this_batch = [row for row in appended if git_history.rewritten_revision(row["prior_revision"]) == BASELINE]
         self.assertEqual([row["id"] for row in this_batch], list(IDS))
         self.assertEqual(len(this_batch), len(IDS))
 

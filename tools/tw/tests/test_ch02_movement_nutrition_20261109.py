@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
@@ -19,7 +20,7 @@ from recheck_history_assertions import (
 from review_contract import ROOT, publication_report, validate_runtime
 
 
-BASE = "50479aa917c4fc2ac1910e87f8fdf84f1a9f4640"
+BASE = "c23f97bee9b72a476f2bdb09f7bcd66e2a6ccc4e"
 BATCH_PATH = "localization/ch02-movement-nutrition-20261109.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch02-movement-nutrition-20261109.json"
 ITEM_IDS = tuple(f"TW-02-{number:03}" for number in range(14, 19))
@@ -82,7 +83,7 @@ class Chapter2MovementNutritionTests(unittest.TestCase):
         )
 
     def test_items_match_reader_copy_sources_reviews_and_manifest(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-09")
         self.assertEqual(self.batch["review_due_at"], "2027-02-09")
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))

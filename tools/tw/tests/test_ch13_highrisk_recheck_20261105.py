@@ -8,16 +8,17 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, validate_runtime
 from recheck_history_assertions import assert_historical_recheck_edge
 
 
-BASE = "8591a38edaabd67fde37186a6f259ea2b8998fda"
+BASE = "d276559df4cdf62dd091951ad6242962f6049499"
 BATCH = "localization/ch13-highrisk-recheck-20261105.json"
 SOURCE_INDEX = "localization/tw-edition/sources/ch13-highrisk-recheck-20261105.json"
 # Use the squash snapshot reachable from main; the original topic-branch head
 # may be removed after merge while this historical state must remain testable.
-BATCH_REVISION = "e26a83540f6a6247d7d557e3a86d5d67c104fa9b"
+BATCH_REVISION = "e12f0f510308b628edea6fc36e26b4b274774584"
 IDS = ("TW-13-030", "TW-13-033", "TW-13-038", "TW-13-040", "TW-13-042", "TW-13-047")
 
 
@@ -30,16 +31,16 @@ class Chapter13HighRiskRecheckTests(unittest.TestCase):
     def setUpClass(cls):
         cls.runtime = validate_runtime()
         cls.batch_runtime = json.loads(subprocess.check_output(
-            ["git", "show", f"{BATCH_REVISION}:localization/tw-edition/runtime.json"], cwd=ROOT, text=True
+            ["git", "show", git_history.rewritten_git_object_spec(f"{BATCH_REVISION}:localization/tw-edition/runtime.json")], cwd=ROOT, text=True
         ))
         cls.items = {item["id"]: item for item in cls.batch_runtime["items"]}
         cls.sources = {source["id"]: source for source in cls.batch_runtime["sources"]}
         cls.manifest = json.loads(subprocess.check_output(
-            ["git", "show", f"{BATCH_REVISION}:localization/manifest.json"], cwd=ROOT, text=True
+            ["git", "show", git_history.rewritten_git_object_spec(f"{BATCH_REVISION}:localization/manifest.json")], cwd=ROOT, text=True
         ))
         cls.manifest = {item["id"]: item for item in cls.manifest["entries"]}
         cls.reviews = {key: json.loads(subprocess.check_output(
-            ["git", "show", f"{BATCH_REVISION}:localization/reviews/{key}.json"], cwd=ROOT, text=True
+            ["git", "show", git_history.rewritten_git_object_spec(f"{BATCH_REVISION}:localization/reviews/{key}.json")], cwd=ROOT, text=True
         )) for key in IDS}
         cls.register = read_json("localization/retroactive-review-register-20261019.json")
         cls.batch = read_json(BATCH)
@@ -49,7 +50,7 @@ class Chapter13HighRiskRecheckTests(unittest.TestCase):
         ))
 
     def test_six_rechecks_match_current_runtime_and_append_only_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-05")
         self.assertEqual(self.batch["review_due_at"], "2027-02-05")
         self.assertEqual(set(self.batch_items), set(IDS))
@@ -62,7 +63,7 @@ class Chapter13HighRiskRecheckTests(unittest.TestCase):
                 record = self.batch_items[key]
                 review = self.reviews[key]
                 body_bytes = subprocess.check_output(
-                    ["git", "show", f"{BATCH_REVISION}:{item['target_path']}"], cwd=ROOT
+                    ["git", "show", git_history.rewritten_git_object_spec(f"{BATCH_REVISION}:{item['target_path']}")], cwd=ROOT
                 )
                 body_sha = hashlib.sha256(body_bytes).hexdigest()
                 history = [row for row in self.register["substantive_rechecks"]
@@ -70,7 +71,7 @@ class Chapter13HighRiskRecheckTests(unittest.TestCase):
                 self.assertEqual(len(history), 1)
                 self.assertEqual(history[0], record)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(body_bytes.decode("utf-8"), item["body"])
                 self.assertEqual(body_sha, record["after_sha256"])
                 self.assertEqual(body_sha, review["target_sha256"])

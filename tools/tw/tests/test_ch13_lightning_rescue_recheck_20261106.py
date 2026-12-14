@@ -8,13 +8,14 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import assert_historical_recheck_edge
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history
 
 
-BASE = "fa333ad63581967bd12e234ff5b671dd297c60a8"
+BASE = "3aff95a6e97bc2659acce08183ebd3e7d20c50c4"
 BATCH_PATH = "localization/ch13-lightning-rescue-recheck-20261106.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch13-lightning-rescue-recheck-20261106.json"
 ITEM_IDS = ("TW-13-032", "TW-13-039")
@@ -28,7 +29,7 @@ NEW_SOURCE_IDS = {
 }
 # Use the commit that actually landed on main; the original branch merge commit
 # is not reachable from main and is not guaranteed to exist in CI checkouts.
-MERGED_REVISION = "f888451b95165a4bd6369b020eaa35ac531e3bc7"
+MERGED_REVISION = "9abeca3f91b2e731d0548391f0afa1e03e0dc2fe"
 
 
 def read_json(path):
@@ -70,7 +71,7 @@ class Chapter13LightningRescueRecheckTests(unittest.TestCase):
         }
 
     def test_batch_matches_runtime_manifest_review_and_append_only_history(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-06")
         self.assertEqual(self.batch["review_due_at"], "2027-02-06")
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))
@@ -101,7 +102,7 @@ class Chapter13LightningRescueRecheckTests(unittest.TestCase):
                 self.assertEqual(len(history), 1)
                 self.assertEqual(history[0], record)
                 self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
-                self.assertEqual(record["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
                 self.assertEqual(review["source_reviewed_sha256"], record["after_sha256"])
                 self.assertEqual(item["body"], body)
                 self.assertEqual(review["target_sha256"], body_sha)
@@ -173,7 +174,7 @@ class Chapter13LightningRescueRecheckTests(unittest.TestCase):
         lightning = self.items["TW-13-032"]["body"]
         historical_runtime = json.loads(
             subprocess.check_output(
-                ["git", "show", f"{MERGED_REVISION}:localization/tw-edition/runtime.json"],
+                ["git", "show", git_history.rewritten_git_object_spec(f"{MERGED_REVISION}:localization/tw-edition/runtime.json")],
                 cwd=ROOT,
                 text=True,
             )

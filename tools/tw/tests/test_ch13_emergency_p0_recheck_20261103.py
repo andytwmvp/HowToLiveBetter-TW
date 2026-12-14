@@ -8,10 +8,11 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, publication_report, validate_runtime
 
 
-BASE = "58bdcaa0906c01e1a663c3dc41bf4e75fa911bc3"
+BASE = "400dbbdcb60e3e32235c6251ab5cd12f613e9868"
 BATCH_PATH = "localization/ch13-p0-emergency-recheck-20261103.json"
 SOURCE_PATH = "localization/tw-edition/sources/ch13-p0-emergency-recheck-20261103.json"
 FOLLOWUP_PATH = "localization/ch13-seizure-postictal-review-20261104.json"
@@ -46,7 +47,7 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
         cls.clarification = read_json(CLARIFICATION_PATH)
         cls.clarification_item = cls.clarification["items"][0]
         batch_runtime = json.loads(subprocess.check_output(
-            ["git", "show", f"{cls.followup['prior_revision']}:localization/tw-edition/runtime.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{cls.followup['prior_revision']}:localization/tw-edition/runtime.json")],
             cwd=ROOT,
         ))
         cls.batch_runtime_items = {item["id"]: item for item in batch_runtime["items"]}
@@ -54,13 +55,13 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
         cls.batch_manifest_items = {
             entry["id"]: entry
             for entry in json.loads(subprocess.check_output(
-                ["git", "show", f"{cls.followup['prior_revision']}:localization/manifest.json"],
+                ["git", "show", git_history.rewritten_git_object_spec(f"{cls.followup['prior_revision']}:localization/manifest.json")],
                 cwd=ROOT,
             ))["entries"]
         }
 
     def test_batch_records_append_actual_body_and_review_hash_edges(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(self.batch["reviewed_at"], "2026-11-03")
         self.assertEqual(self.batch["review_due_at"], "2027-02-03")
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))
@@ -83,7 +84,7 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
                 # reviews do not make the old batch appear stale or mutable.
                 item = self.batch_runtime_items[item_id]
                 review = json.loads(subprocess.check_output(
-                    ["git", "show", f"{self.followup['prior_revision']}:localization/reviews/{item_id}.json"],
+                    ["git", "show", git_history.rewritten_git_object_spec(f"{self.followup['prior_revision']}:localization/reviews/{item_id}.json")],
                     cwd=ROOT,
                 ))
                 manifest_item = self.batch_manifest_items[item_id]
@@ -138,12 +139,12 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
         self.assertEqual(followup["prior_reviewed_at"], "2026-11-03")
         self.assertEqual(followup["prior_review_sha256"], hashlib.sha256(
             subprocess.check_output(
-                ["git", "show", f"{followup['prior_revision']}:localization/reviews/TW-13-016.json"],
+                ["git", "show", git_history.rewritten_git_object_spec(f"{followup['prior_revision']}:localization/reviews/TW-13-016.json")],
                 cwd=ROOT,
             )
         ).hexdigest())
         first_followup_runtime = json.loads(subprocess.check_output(
-            ["git", "show", f"{self.clarification['prior_revision']}:localization/tw-edition/runtime.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{self.clarification['prior_revision']}:localization/tw-edition/runtime.json")],
             cwd=ROOT,
         ))
         first_followup_item = next(
@@ -158,14 +159,14 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
         clarification_revision = subprocess.check_output(
             [
                 "git", "log", "--reverse", "--ancestry-path", "--format=%H",
-                f"{self.clarification['prior_revision']}..HEAD", "--",
+                f"{git_history.rewritten_revision(self.clarification['prior_revision'])}..HEAD", "--",
                 "locales/zh-TW/book/ch13/TW-13-016.md",
             ],
             cwd=ROOT,
             text=True,
         ).splitlines()[0]
         clarification_runtime = json.loads(subprocess.check_output(
-            ["git", "show", f"{clarification_revision}:localization/tw-edition/runtime.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{clarification_revision}:localization/tw-edition/runtime.json")],
             cwd=ROOT,
         ))
         clarified_item = next(
@@ -180,7 +181,7 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
             hashlib.sha256(subprocess.check_output(
                 [
                     "git", "show",
-                    f"{clarification['prior_revision']}:localization/reviews/TW-13-016.json",
+                    git_history.rewritten_git_object_spec(f"{clarification['prior_revision']}:localization/reviews/TW-13-016.json"),
                 ],
                 cwd=ROOT,
             )).hexdigest(),
@@ -245,7 +246,7 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
         item = self.batch_runtime_items["TW-13-015"]
         body = item["body"]
         review = json.loads(subprocess.check_output(
-            ["git", "show", f"{self.followup['prior_revision']}:localization/reviews/TW-13-015.json"],
+            ["git", "show", git_history.rewritten_git_object_spec(f"{self.followup['prior_revision']}:localization/reviews/TW-13-015.json")],
             cwd=ROOT,
         ))
         self.assertIn("艾筆腎上腺素注射筆0.3毫克／次", body)

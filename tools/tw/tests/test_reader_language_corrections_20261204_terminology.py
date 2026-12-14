@@ -7,12 +7,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
-BASE_REVISION = "f08d9bc0c3310628d56774555ae74a65cde2331a"
-AFTER_REVISION = "ca2edffc1137a8d55ceaca92eb94ff945924606f"
+BASE_REVISION = "f9bca2b451d51ecde14451221255b64faac4b05c"
+AFTER_REVISION = "d84b331656cd4a22a7797bc94bafec42ebc99028"
 
 EXPECTED_EDITS = {
     "TW-01-008": [
@@ -129,7 +130,7 @@ def load_json(relative_path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class ReaderLanguageTerminology20261204Tests(unittest.TestCase):
@@ -143,7 +144,7 @@ class ReaderLanguageTerminology20261204Tests(unittest.TestCase):
         records = {
             row["id"]: row
             for row in self.register["reader_copy_cleanups"]
-            if row.get("prior_revision") == BASE_REVISION
+            if git_history.rewritten_revision(row.get("prior_revision")) == BASE_REVISION
             and row.get("transform") == "reader_copy_cleanup_v6"
         }
         self.assertEqual(set(records), set(EXPECTED_EDITS))
@@ -167,7 +168,7 @@ class ReaderLanguageTerminology20261204Tests(unittest.TestCase):
                     "occurrences": 1,
                 })
                 self.assertEqual(record["edits"], expected_edits)
-                self.assertEqual(record["prior_revision"], BASE_REVISION)
+                self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE_REVISION)
                 self.assertTrue(audit.documented_reader_item_cleanup(prior, current, record))
                 self.assertEqual(current["title"], expected[0][2])
                 self.assertEqual(

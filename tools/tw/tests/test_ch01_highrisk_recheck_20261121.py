@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from recheck_history_assertions import assert_historical_recheck_edge
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "44b11fd28836d4fe109e207088c393629a4fa96c"
+BASE = "f2f96ecc2ee41f92885de9508a3f979f30d22c26"
 DATE = "2026-11-21"
 DUE = "2027-02-21"
 IDS = ("TW-01-012", "TW-01-025", "TW-01-033", "TW-01-046")
@@ -27,7 +28,7 @@ NEW_SOURCE_IDS = {
 BUNDLE = "localization/tw-edition/sources/ch01-highrisk-recheck-20261121.json"
 EVIDENCE = "localization/ch01-highrisk-recheck-20261121.json"
 REGISTER = "localization/retroactive-review-register-20261019.json"
-MERGED_REVISION = "0d27d112740dd9c237387a04f202ff7b4e8fa5d2"
+MERGED_REVISION = "d25325bb5b1c834a3db4a0c77e42f2b6f04f21a2"
 
 
 def read(path):
@@ -36,7 +37,7 @@ def read(path):
 
 def git_json(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT))
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT))
 
 
 def digest(value):
@@ -55,7 +56,7 @@ class Ch01HighriskRecheck20261121Tests(unittest.TestCase):
         cls.rows = cls.register["substantive_rechecks"]
         cls.batch_rows = {
             item_id: next(row for row in reversed(cls.rows)
-                          if row["id"] == item_id and row["prior_revision"] == BASE)
+                          if row["id"] == item_id and git_history.rewritten_revision(row["prior_revision"]) == BASE)
             for item_id in IDS
         }
         cls.coverage = read("localization/tw-edition/coverage.json")
@@ -157,7 +158,7 @@ class Ch01HighriskRecheck20261121Tests(unittest.TestCase):
                 self.assertEqual(review["limits"], row["limits"])
                 if cleanup and row.get("review_sha256"):
                     historical_review = subprocess.check_output(
-                        ["git", "show", f"{cleanup['prior_revision']}:{row['review_path']}"], cwd=ROOT
+                        ["git", "show", git_history.rewritten_git_object_spec(f"{cleanup['prior_revision']}:{row['review_path']}")], cwd=ROOT
                     )
                     self.assertEqual(row["review_sha256"], digest(historical_review))
                 elif row.get("review_sha256"):

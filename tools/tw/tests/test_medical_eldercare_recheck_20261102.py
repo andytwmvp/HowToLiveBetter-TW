@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from review_contract import ROOT, publication_report, validate_runtime
 from retroactive_audit import validate_recheck_history
 from ci_language_policy import audit_drafts
 
 
-BASE = '41fe7b26fc9643e4ed077d17f70909cc78a72f21'
+BASE = '575fa693cca4e884f152f360cbcabd4c06c601dc'
 DATE = '2026-11-02'
 DUE = '2027-02-02'
 IDS = {
@@ -98,7 +99,7 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
                 self.assertEqual(row['before_sha256'], history['before_body_sha256'])
                 if copy_cleanup is None:
                     self.assertEqual(row['after_sha256'], body_sha)
-                self.assertEqual(row['prior_revision'], BASE)
+                self.assertEqual(git_history.rewritten_revision(row['prior_revision']), BASE)
                 self.assertEqual(row['prior_review_sha256'], history['prior_review_sha256'])
             self.assertEqual(row['status'], 'ai_source_rechecked_professional_pending')
             self.assertEqual(self.manifest[item_id]['sources'], item['source_ids'])
@@ -162,7 +163,7 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
         self.assertEqual(self.batch['source_counts']['references_retired'], 8)
         for item_id, row in self.rows.items():
             prior_runtime = json.loads(subprocess.check_output(
-                ['git', 'show', f"{row['prior_revision']}:localization/tw-edition/runtime.json"], cwd=ROOT
+                ['git', 'show', git_history.rewritten_git_object_spec(f"{row['prior_revision']}:localization/tw-edition/runtime.json")], cwd=ROOT
             ))
             previous = next(item for item in prior_runtime['items'] if item['id'] == item_id)
             self.assertEqual(row['previous_source_ids'], previous['source_ids'])

@@ -7,11 +7,12 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "54b9b8a5dad61fdd5ea32accbeb56b6a885b4454"
-CURRENT_BASE = "c37ecb897b6f4eda094bfd9d634ce3605bc4e77b"
+BASE = "520a2e9c23718704d37a0cfea97ea5c3c824afef"
+CURRENT_BASE = "a67f11ecfc85a254d6b28cf3b740f1a899a6863f"
 IDS = {f"TW-NAV-{number:03d}" for number in range(4, 10)}
 
 
@@ -44,7 +45,7 @@ class CancerScreeningNavigationRecheckTests(unittest.TestCase):
             review = load(f"localization/reviews/{key}.json")
             row = max(rows_by_id[key], key=lambda candidate: candidate["reviewed_at"])
             prior = json.loads(subprocess.check_output(
-                ["git", "show", f"{row['prior_revision']}:localization/tw-edition/runtime.json"],
+                ["git", "show", git_history.rewritten_git_object_spec(f"{row['prior_revision']}:localization/tw-edition/runtime.json")],
                 cwd=ROOT, text=True))
             prior_item = next(candidate for candidate in prior["items"] if candidate["id"] == key)
             validate_recheck_history(ROOT, row, item)
@@ -124,14 +125,14 @@ class CancerScreeningNavigationRecheckTests(unittest.TestCase):
         baseline_batch_rows = [row for row in baseline_register["substantive_rechecks"]
                                if row.get("source_bundle_path") == bundle_path]
 
-        self.assertEqual(evidence["baseline_main_sha"], CURRENT_BASE)
+        self.assertEqual(git_history.rewritten_revision(evidence["baseline_main_sha"]), CURRENT_BASE)
         self.assertEqual(baseline_batch_rows, [])
         self.assertEqual({row["id"] for row in evidence["items"]},
                          {"TW-NAV-005", "TW-NAV-006", "TW-NAV-007"})
         self.assertEqual({row["id"] for row in new_rows},
                          {"TW-NAV-005", "TW-NAV-006", "TW-NAV-007"})
-        self.assertTrue(all(row["prior_revision"] == CURRENT_BASE for row in new_rows))
-        self.assertEqual(bundle["baseline_main_sha"], CURRENT_BASE)
+        self.assertTrue(all(git_history.rewritten_revision(row["prior_revision"]) == CURRENT_BASE for row in new_rows))
+        self.assertEqual(git_history.rewritten_revision(bundle["baseline_main_sha"]), CURRENT_BASE)
         self.assertEqual(bundle["checked_at"], "2026-12-01")
         bundle_source_ids = [source[0] for source in bundle["sources"]]
         self.assertEqual(bundle_source_ids, [

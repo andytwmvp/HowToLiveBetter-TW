@@ -7,12 +7,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "93966ca110b119220f3d5093c74f9f3f967b37f9"
+BASE = "14e12bd864737e39623936d93c2ea099e010b9f5"
 IDS = ("TW-14-007", "TW-14-008", "TW-14-009", "TW-14-010")
 NEW_SOURCE_IDS = {
     "ch14_pdpa_current_20261028",
@@ -29,7 +30,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class Chapter14PrivacyAIRecheckTests(unittest.TestCase):
@@ -43,7 +44,7 @@ class Chapter14PrivacyAIRecheckTests(unittest.TestCase):
         cls.sources = {s["id"]: s for s in cls.runtime["sources"]}
         cls.records = {
             r["id"]: r for r in cls.register["substantive_rechecks"]
-            if r["id"] in IDS and r.get("prior_revision") == BASE
+            if r["id"] in IDS and git_history.rewritten_revision(r.get("prior_revision")) == BASE
         }
         cls.latest_records = {
             item_id: next(
@@ -57,7 +58,7 @@ class Chapter14PrivacyAIRecheckTests(unittest.TestCase):
     def test_dynamic_progress_and_publication_state(self):
         before = self.batch["counts_before"]
         after = self.batch["counts_after"]
-        self.assertEqual(self.batch["base_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["base_main_sha"]), BASE)
         self.assertEqual(before["substantive_rechecks"], 256)
         self.assertEqual(after["substantive_rechecks"], 260)
         self.assertEqual(before["runtime_sources"], 910)

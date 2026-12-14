@@ -5,7 +5,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT,validate_entry,validate_runtime,publication_report
 from body_renderer import body_blocks
-BASE="a1b2e1953ab740c24d560d9cefb81586e9c04cf1"
+BASE="b40b2df027b91729e76a54d058a3abb1a9bfaddd"
 IDS={"TW-13-010","TW-13-011","TW-13-047","TW-13-048"}
 def load(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
 class Chapter13HeadVteDentalTests(unittest.TestCase):

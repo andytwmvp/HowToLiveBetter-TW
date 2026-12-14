@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
+import git_history
 
 from retroactive_audit import (
     _historical_recheck_edges,
@@ -17,11 +18,11 @@ from retroactive_audit import (
 )
 
 
-BASE = "f8793d7013577bc6c3a507681fbb3a0bf82ef3e4"
+BASE = "488f8bdb7fb690590f708858ab533b8f9e5dd8ac"
 # This historical contract describes the reader state after PR #215. Later
 # substantive rechecks may change the live article without adding a copy-edit
 # edge, so keep this batch test pinned to its actual post-cleanup snapshot.
-COPY_BASE = "ca2edffc1137a8d55ceaca92eb94ff945924606f"
+COPY_BASE = "d84b331656cd4a22a7797bc94bafec42ebc99028"
 ITEM_ID = "TW-13-027"
 BODY_PATH = "locales/zh-TW/book/ch13/TW-13-027.md"
 REVIEW_PATH = f"localization/reviews/{ITEM_ID}.json"
@@ -40,7 +41,7 @@ def read_at(revision, path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 def sha(data):
@@ -90,8 +91,8 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
         current_body = git_bytes(COPY_BASE, BODY_PATH)
         body_sha = sha(current_body)
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
-        self.assertEqual(self.record["prior_revision"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
+        self.assertEqual(git_history.rewritten_revision(self.record["prior_revision"]), BASE)
         self.assertEqual(self.record["before_sha256"], sha(prior_body))
         self.assertEqual(self.record["previous_body"], prior_body.decode("utf-8"))
         self.assertEqual(self.record["prior_review_sha256"], sha(prior_review))
@@ -185,7 +186,7 @@ class RemoteTravelTopicFidelityTests(unittest.TestCase):
             capture_output=True,
         ).returncode == 0
 
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual(before["manifest_entries"], len(baseline_manifest["entries"]))
         self.assertEqual(before["verified_core_entries"], baseline_coverage["core_reviewed_entries"])
         self.assertEqual(before["runtime_items"], len(baseline_runtime["items"]))

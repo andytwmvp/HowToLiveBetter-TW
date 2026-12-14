@@ -8,12 +8,13 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, publication_report, validate_runtime
 
-BASE = "349bbc8957a9ceff7d75dcec2327c6544af764ec"
+BASE = "7c2e1e73cc8e2eea2a70c80b1fac77137e97c790"
 IDS = ("TW-16-014", "TW-17-007", "TW-17-008", "TW-24-007")
 NEW_SOURCE_IDS = {
     "ch17_ltc_allowance_2026",
@@ -30,7 +31,7 @@ def read(path):
 
 
 def git_bytes(revision, path):
-    return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+    return subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT)
 
 
 class MedicalCareP1RecheckTests(unittest.TestCase):
@@ -62,7 +63,7 @@ class MedicalCareP1RecheckTests(unittest.TestCase):
                 digest = hashlib.sha256(body_bytes).hexdigest()
                 reviewed_item = audit._substantive_recheck_item(ROOT, row, item)
                 reviewed_digest = hashlib.sha256(reviewed_item["body"].encode()).hexdigest()
-                self.assertEqual(row["prior_revision"], BASE)
+                self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(prior_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_items[item_id]["body"].encode()).hexdigest())
                 self.assertEqual(row["after_sha256"], reviewed_digest)

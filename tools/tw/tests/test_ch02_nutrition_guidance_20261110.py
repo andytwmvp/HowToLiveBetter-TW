@@ -8,6 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import git_history
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
@@ -21,8 +22,8 @@ from review_contract import ROOT, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
 
-BASE = "ce2bc87f94ccad5421d7dc8a2b9d6dcf008dbff1"
-COMPLETED_HEAD = "a5482a74c68ef521a3f306bd758398053436b8b9"
+BASE = "45a850cf1ee87272fd7b81515b7f6fe40028abc3"
+COMPLETED_HEAD = "e5e868729a34fdbf273ef8bda3a628122b1997cd"
 DATE = "2026-11-10"
 DUE = "2027-02-10"
 ITEM_IDS = tuple(f"TW-02-{number:03}" for number in range(22, 28))
@@ -50,7 +51,7 @@ def base_json(path):
 
 def json_at(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True
+        ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT, text=True
     ))
 
 
@@ -95,7 +96,7 @@ class Chapter2NutritionGuidanceTests(unittest.TestCase):
                 later_batch = read_json(path.relative_to(ROOT).as_posix())
             except (json.JSONDecodeError, OSError):
                 continue
-            batch_base = later_batch.get("baseline_main_sha")
+            batch_base = git_history.rewritten_revision(later_batch.get("baseline_main_sha", ""))
             if batch_base not in cls.completed_or_later_main_shas:
                 continue
             later_items = list(later_batch.get("items", []))
@@ -108,7 +109,7 @@ class Chapter2NutritionGuidanceTests(unittest.TestCase):
             cls.later_first_publication_source_ids.update(later_batch.get("new_source_ids", []))
 
     def test_articles_runtime_manifest_review_and_sources_match(self):
-        self.assertEqual(self.batch["baseline_main_sha"], BASE)
+        self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
         self.assertEqual((self.batch["reviewed_at"], self.batch["review_due_at"]), (DATE, DUE))
         self.assertEqual(set(self.batch_items), set(ITEM_IDS))
         self.assertEqual(self.bundle["checked_at"], DATE)
