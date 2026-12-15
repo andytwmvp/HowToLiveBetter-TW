@@ -2,54 +2,52 @@
   "id": "TW-20-015",
   "reviewer": "ChatGPT（AI協助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-23",
-  "review_due_at": "2027-02-23",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch20/TW-20-015.md",
-  "target_sha256": "3efd0581473e64a9f7a1577218e153af81d065f55e2b603b04a914a10583cb09",
-  "source_reviewed_sha256": "3efd0581473e64a9f7a1577218e153af81d065f55e2b603b04a914a10583cb09",
-  "before_sha256": null,
-  "after_sha256": "3efd0581473e64a9f7a1577218e153af81d065f55e2b603b04a914a10583cb09",
-  "source_bundle_path": "localization/tw-edition/sources/ch20-infant-products-20261123.json",
-  "source_bundle_sha256": "198ac54a001c6183cee0e92dd12cbbf37b407cbfa622b8ab54b4718f4f45cedf",
+  "target_sha256": "95ee8a2969bb72be03dcaadb6462457fe593c70e528a47c51511c29634fe46d2",
+  "source_reviewed_sha256": "95ee8a2969bb72be03dcaadb6462457fe593c70e528a47c51511c29634fe46d2",
+  "before_sha256": "3efd0581473e64a9f7a1577218e153af81d065f55e2b603b04a914a10583cb09",
+  "after_sha256": "95ee8a2969bb72be03dcaadb6462457fe593c70e528a47c51511c29634fe46d2",
+  "source_bundle_path": "localization/tw-edition/sources/ch20-feeding-safety-recheck-20261216.json",
+  "source_bundle_sha256": "e89682988c290eec7ae48c44fc61ac85f47cdc56e2d54b983015e958ae634bc1",
   "source_checks": [
     {
-      "source_id": "tw20_hpa_infant_home_safety",
-      "title": "國民健康署孕產兒關懷網站：嬰幼兒意外事故防制與居家安全（頁面未標示發布日期）",
-      "url": "https://mammy.hpa.gov.tw/Home/NewsKBContent?id=1830&type=01",
-      "claim": "國健署提到國外有學步車造成傷亡案例並建議寶寶自行學走；另建議樓梯柵欄、浴室防滑、固定傢俱及避免兒童接近熱水。未提供台灣學步車事故率。",
-      "supporting_passage": "國健署提到國外有學步車造成傷亡案例並建議寶寶自行學走；另建議樓梯柵欄、浴室防滑、固定傢俱及避免兒童接近熱水。未提供台灣學步車事故率。",
-      "accessed_at": "2026-11-23",
-      "retrieval_method": "直接讀取國健署居家安全頁面；確認學步車部分明指國外事故，另核對樓梯、熱水等防護建議；頁面未標示發布日期。"
+      "source_id": "tw20_hpa_home_safety_canonical",
+      "title": "國健署：嬰幼兒意外事故防制與居家安全",
+      "url": "https://mammy.hpa.gov.tw/Articles/1020/1830",
+      "claim": "建議讓寶寶自行學走，並設置樓梯防護、收好熱水及電線；所述學步車傷亡為國外案例。",
+      "supporting_passage": "建議讓寶寶自行學走，並設置樓梯防護、收好熱水及電線；所述學步車傷亡為國外案例。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
     },
     {
-      "source_id": "tw20_bsmi_walker_rules_2025",
-      "title": "經濟部標準檢驗局：嬰幼兒學步車商品檢驗作業規定（2025-01-17修正發布並即日生效）",
-      "url": "https://www.bsmi.gov.tw/bsmiGIP/wSite/laws/review.jsp?lawId=40288082616f84a8016188956432021f",
-      "claim": "規定嬰幼兒學步車為應施檢驗商品，檢驗範圍含化學及可燃性、機械危害、穩定性、防止落下台階、中文標示及商品檢驗標識；2025-01-17修正並即日生效。",
-      "supporting_passage": "規定嬰幼兒學步車為應施檢驗商品，檢驗範圍含化學及可燃性、機械危害、穩定性、防止落下台階、中文標示及商品檢驗標識；2025-01-17修正並即日生效。",
-      "accessed_at": "2026-11-23",
-      "retrieval_method": "直接讀取標檢局現行法規頁，核對2025-01-17修正、生效日期、檢驗要求及穩定性／防跌階項目。"
+      "source_id": "tw20_bsmi_walker_rules_canonical",
+      "title": "標檢局：嬰幼兒學步車商品檢驗作業規定",
+      "url": "https://www.bsmi.gov.tw/wSite/laws/review.jsp?lawId=40288082616f84a8016188956432021f",
+      "claim": "2025年1月17日修正發布並即日生效，列有機械危害、穩定性、防止落下台階等檢驗項目。",
+      "supporting_passage": "2025年1月17日修正發布並即日生效，列有機械危害、穩定性、防止落下台階等檢驗項目。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
     }
   ],
-  "localization_changes": "首次正式發布；保留原作固定ID並依台灣官方資料與實際家庭情境獨立撰寫。未沿用中國制度、境外事故頻率或未支持的費用估算。",
-  "review_method": "逐篇核對manifest固定ID、原作版本與雜湊、原題需求、台灣正文及官方來源。逐主張檢查適用對象、居家／購物情境、可操作步驟、費用與限制、來源日期及支持內容。統計記錄期間、範圍、對象、事件定義、分子分母、資料型態和偏差；沒有合適台灣分母時不推估。AI來源核對不等同正式專業審閱；首次正式發布不計為歷史正文再審。",
+  "localization_changes": "核對帶輪學步車傷害預防及台灣商品檢驗範圍，更新正式法規與居家安全入口，補充柵欄固定方式。",
+  "review_method": "重讀原題、既有正文與審閱紀錄，逐項核對官方來源及適用範圍。",
   "limits": [
-    "國健署頁面提及的學步車傷亡案例是國外案例，不能當作台灣發生率。",
-    "台灣未找到以學步車使用人數或使用時數為分母的全國事故資料。",
-    "尚未取得兒科、兒童傷害預防或兒童用品安全專業人員獨立審閱。"
+    "國健署所述學步車傷亡為國外案例，未提供台灣使用人數或時數分母；商品檢驗規定不能作為事故率。",
+    "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "2e5bafe3c51e0de89a005e0b45abdb6e144befe80f14f8a883c3e5b5e6c5dd53",
   "source_ids": [
-    "tw20_hpa_infant_home_safety",
-    "tw20_bsmi_walker_rules_2025"
+    "tw20_hpa_home_safety_canonical",
+    "tw20_bsmi_walker_rules_canonical"
   ],
-  "frequency_assessment": "國健署頁面提到國外曾有學步車相關傷亡案例，但未提供台灣事件頻率；台灣沒有全國學步車事故資料及使用暴露分母，不推估個人機率。",
+  "frequency_assessment": "國健署所述學步車傷亡為國外案例，未提供台灣使用人數或時數分母；商品檢驗規定不能作為事故率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "沒有台灣全國學步車事故定義、使用人數或使用時數分母。",
-    "商品檢驗規範說明產品管理要求，不代表無事故風險或事故頻率。",
-    "尚未取得兒科、兒童傷害預防及兒童用品安全專業審閱。"
+    "尚待相關專業人員獨立審閱。",
+    "國健署所述學步車傷亡為國外案例，未提供台灣使用人數或時數分母；商品檢驗規定不能作為事故率。"
   ],
   "professional_review": {
     "required": true,
@@ -83,7 +81,7 @@
   },
   "cost_time_benefit_assessment": "在平坦且安全地面陪孩子活動通常不需購買新的學步用品；樓梯柵欄等費用依住宅格局和已有設備不同，不提供固定估價。",
   "legal_date_assessment": {
-    "checked_at": "2026-11-23",
+    "checked_at": "2026-12-16",
     "assessment": "《嬰幼兒學步車商品檢驗作業規定》於2025-01-17修正發布並自即日生效，涵蓋應施檢驗商品及安全要求；本文是風險降低建議，不將其描述為法律全面禁用。"
   }
 }

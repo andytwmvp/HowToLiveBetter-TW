@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "stage": "嬰兒餵養與居家用品安全再審",
+  "baseline_main_sha": "49797aabdac60ba30f28bb8a3507727f75753d82",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
+  "source_bundle_path": "localization/tw-edition/sources/ch20-feeding-safety-recheck-20261216.json",
+  "source_bundle_sha256": "e89682988c290eec7ae48c44fc61ac85f47cdc56e2d54b983015e958ae634bc1",
+  "new_source_ids": [
+    "tw20_hpa_newborn_feeding_canonical",
+    "tw20_hpa_complementary_canonical",
+    "tw20_hpa_formula_preparation_canonical",
+    "tw20_hpa_feeding_satiety",
+    "tw20_vghtpe_dehydration",
+    "tw20_hpa_home_safety_canonical",
+    "tw20_bsmi_walker_rules_canonical",
+    "tw20_hpa_burn_news_canonical",
+    "tw20_hpa_infant_bath_canonical"
+  ],
+  "items": [
+    {
+      "id": "TW-20-004",
+      "title": "母乳或配方奶依母嬰狀況安排，六個月左右開始副食品",
+      "before_sha256": "3bb2d18ca86cc4aba3e934e89221469a92f1a7c416f246335be0ca7f663b2b31",
+      "after_sha256": "80baf825633c976b4a9d6febe054623c546e147fe3fc2608b600f54653040fab",
+      "prior_revision": "49797aabdac60ba30f28bb8a3507727f75753d82",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d152be601294ad10c49b8147d079374377d2606215b5330475e4d1af62f9143e",
+      "prior_review_due_at": "2027-02-22",
+      "prior_source_reviewed_sha256": "3bb2d18ca86cc4aba3e934e89221469a92f1a7c416f246335be0ca7f663b2b31",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw20_hpa_feeding_position_20250828",
+        "tw20_hpa_newborn_feeding_canonical",
+        "tw20_hpa_complementary_canonical",
+        "tw20_hpa_formula_feeding_20261122",
+        "tw20_hpa_formula_preparation_canonical",
+        "tw20_hpa_feeding_satiety",
+        "tw20_vghtpe_dehydration"
+      ],
+      "previous_source_ids": [
+        "tw20_hpa_feeding_position_20250828",
+        "tw20_hpa_newborn_feeding",
+        "tw20_hpa_complementary_food_20261122",
+        "tw20_hpa_formula_feeding_20261122",
+        "tw20_hpa_formula_preparation"
+      ],
+      "new_source_ids": [
+        "tw20_hpa_newborn_feeding_canonical",
+        "tw20_hpa_complementary_canonical",
+        "tw20_hpa_formula_preparation_canonical",
+        "tw20_hpa_feeding_satiety",
+        "tw20_vghtpe_dehydration"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw20_hpa_newborn_feeding",
+          "reason": "原連結轉至一般頁或舊入口，改用核對過的官方文章或法規頁。",
+          "replacement_ids": [
+            "tw20_hpa_newborn_feeding_canonical"
+          ],
+          "prior_source_sha256": "e0ad6ac624d8714eeb6ee898c8df6f7dea4f6e8ab1b72855a831503ae9ff7f70"
+        },
+        {
+          "id": "tw20_hpa_complementary_food_20261122",
+          "reason": "原連結轉至一般頁或舊入口，改用核對過的官方文章或法規頁。",
+          "replacement_ids": [
+            "tw20_hpa_complementary_canonical"
+          ],
+          "prior_source_sha256": "7a4dd356605c5b5f9f3329365c196a34b5082c71e1488320ae9af823b2e4fd55"
+        },
+        {
+          "id": "tw20_hpa_formula_preparation",
+          "reason": "原連結轉至一般頁或舊入口，改用核對過的官方文章或法規頁。",
+          "replacement_ids": [
+            "tw20_hpa_formula_preparation_canonical"
+          ],
+          "prior_source_sha256": "146bf0327100e398c2c97105b0310c1eaf110b4deb6046e6e72932e5421f766d"
+        }
+      ],
+      "source_records_reused": [
+        "tw20_hpa_feeding_position_20250828",
+        "tw20_hpa_formula_feeding_20261122"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw20_hpa_feeding_position_20250828",
+          "title": "國民健康署：對嬰兒哺育立場說明",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19368",
+          "claim": "在母嬰健康允許時鼓勵哺餵母乳、提供母乳支持；母乳或配方奶只要符合母嬰狀況，都是好的選擇。",
+          "supporting_passage": "在母嬰健康允許時鼓勵哺餵母乳、提供母乳支持；母乳或配方奶只要符合母嬰狀況，都是好的選擇。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_hpa_newborn_feeding_canonical",
+          "title": "國健署：新生兒哺育計畫",
+          "url": "https://mammy.hpa.gov.tw/Articles/1031/2529",
+          "claim": "說明母乳支持及無法完全哺乳時可使用嬰兒配方奶。",
+          "supporting_passage": "說明母乳支持及無法完全哺乳時可使用嬰兒配方奶。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_hpa_complementary_canonical",
+          "title": "國健署：營養小常識－副食品添加原則",
+          "url": "https://mammy.hpa.gov.tw/Articles/30/3628",
+          "claim": "未滿四個月矯正年齡不建議添加副食品，提早添加須評估準備度及醫師建議。",
+          "supporting_passage": "未滿四個月矯正年齡不建議添加副食品，提早添加須評估準備度及醫師建議。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_hpa_formula_feeding_20261122",
+          "title": "國民健康署：嬰兒配方食品及奶瓶餵食指導",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=505&pid=17298&sid=18677",
+          "claim": "無法完全以母乳餵養時，可依母嬰狀況選擇合適嬰兒配方食品；該頁更新日期為2025-12-12。",
+          "supporting_passage": "無法完全以母乳餵養時，可依母嬰狀況選擇合適嬰兒配方食品；該頁更新日期為2025-12-12。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_hpa_formula_preparation_canonical",
+          "title": "國健署：如何沖調嬰兒配方奶粉",
+          "url": "https://mammy.hpa.gov.tw/Articles/30/1867",
+          "claim": "粉狀配方奶非無菌，說明清潔、依比例以不低於70°C的水沖調及保存方式。",
+          "supporting_passage": "粉狀配方奶非無菌，說明清潔、依比例以不低於70°C的水沖調及保存方式。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_hpa_feeding_satiety",
+          "title": "國健署：如何知道寶寶吃飽了",
+          "url": "https://mammy.hpa.gov.tw/Articles/1031/1901",
+          "claim": "觀察尿量、尿色與體重成長曲線，評估奶水攝取是否足夠。",
+          "supporting_passage": "觀察尿量、尿色與體重成長曲線，評估奶水攝取是否足夠。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_vghtpe_dehydration",
+          "title": "臺北榮總：嬰幼兒腸胃炎之照護",
+          "url": "https://ihealth.vghtpe.gov.tw/media/1043",
+          "claim": "腸胃炎可能出現尿量減少、嘴唇乾燥、嗜睡等脫水徵象，需就醫評估。",
+          "supporting_passage": "腸胃炎可能出現尿量減少、嘴唇乾燥、嗜睡等脫水徵象，需就醫評估。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        }
+      ],
+      "frequency_assessment": "未找到可按餵養方式、健康結果及適當母群分母比較的台灣全國資料；尿量是個別評估線索，不能換算個人風險。",
+      "statistics_assessed": [],
+      "limits": [
+        "未找到可按餵養方式、健康結果及適當母群分母比較的台灣全國資料；尿量是個別評估線索，不能換算個人風險。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒科",
+          "新生兒照護",
+          "母乳哺育與配方奶衛教",
+          "嬰幼兒營養"
+        ]
+      },
+      "review_path": "localization/reviews/TW-20-004.json",
+      "review_sha256": "b340e59673cf75f0854a29998a095660f31b656516fcacaa15486434f8c35a05",
+      "source_reviewed_sha256": "80baf825633c976b4a9d6febe054623c546e147fe3fc2608b600f54653040fab",
+      "taiwan_context": "核對哺餵及副食品準備度，補上攝取不足與緊急就醫分流，更新轉址後的國健署文章入口。",
+      "changes": "核對哺餵及副食品準備度，補上攝取不足與緊急就醫分流，更新轉址後的國健署文章入口。"
+    },
+    {
+      "id": "TW-20-011",
+      "title": "大型嬰兒用品先列需求，再借用或買二手；安全資料不明就別用",
+      "before_sha256": "4c1915cc14139e54f6ba5e3b363b6e3afeefcf2a54c743e6bf6f127b41ab4ba4",
+      "after_sha256": "a4f9935cd17739db07803611eba352ff4d14725d3b302690eab9b05bf6f71fc9",
+      "prior_revision": "49797aabdac60ba30f28bb8a3507727f75753d82",
+      "prior_reviewed_at": "2026-11-23",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ed7594595e11f75bb9005e246411cfec3db28d7c1012038cab88fd8e515b1a4d",
+      "prior_review_due_at": "2027-02-23",
+      "prior_source_reviewed_sha256": "4c1915cc14139e54f6ba5e3b363b6e3afeefcf2a54c743e6bf6f127b41ab4ba4",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw20_bsmi_infant_crib_selection_2025",
+        "tw20_bsmi_infant_crib_rules_2024",
+        "tw20_bsmi_child_seat_safety_2025",
+        "tw20_bsmi_child_product_recalls"
+      ],
+      "previous_source_ids": [
+        "tw20_bsmi_infant_crib_selection_2025",
+        "tw20_bsmi_infant_crib_rules_2024",
+        "tw20_bsmi_child_seat_safety_2025",
+        "tw20_bsmi_child_product_recalls"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw20_bsmi_infant_crib_selection_2025",
+        "tw20_bsmi_infant_crib_rules_2024",
+        "tw20_bsmi_child_seat_safety_2025",
+        "tw20_bsmi_child_product_recalls"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw20_bsmi_infant_crib_selection_2025",
+          "title": "經濟部標準檢驗局：嬰兒床選購及使用注意事項（2025-04-15）",
+          "url": "https://www.bsmi.gov.tw/SafetyGIP/wSite/ct?ctNode=8274&mp=65&xItem=120727",
+          "claim": "建議確認嬰兒床商品檢驗標識、床墊與床架尺寸相配、結構穩定並定期檢查；二手嬰兒床應符合當前安全標準且結構穩固。",
+          "supporting_passage": "建議確認嬰兒床商品檢驗標識、床墊與床架尺寸相配、結構穩定並定期檢查；二手嬰兒床應符合當前安全標準且結構穩固。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_bsmi_infant_crib_rules_2024",
+          "title": "經濟部標準檢驗局：家用嬰兒床及折疊嬰兒床商品檢驗作業規定（2024-02-01修正並即日生效）",
+          "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1707199584768.pdf",
+          "claim": "作業規定以CNS 11676為檢驗標準，涵蓋構造、鎖定系統、床墊尺寸、使用說明及商品檢驗標識等；113年2月1日修正並自即日生效。",
+          "supporting_passage": "作業規定以CNS 11676為檢驗標準，涵蓋構造、鎖定系統、床墊尺寸、使用說明及商品檢驗標識等；113年2月1日修正並自即日生效。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_bsmi_child_seat_safety_2025",
+          "title": "經濟部標準檢驗局新竹分局：汽車用兒童安全座椅選購及使用注意事項（2025-11-14）",
+          "url": "https://www.bsmi.gov.tw/wSite/ct?ctNode=9898&mp=1&xItem=123985",
+          "claim": "應依兒童身高體重、車型和說明書選擇及安裝；嚴重碰撞後即使座椅外觀看似無損仍應更換，並依製造商資訊確認使用期限。",
+          "supporting_passage": "應依兒童身高體重、車型和說明書選擇及安裝；嚴重碰撞後即使座椅外觀看似無損仍應更換，並依製造商資訊確認使用期限。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_bsmi_child_product_recalls",
+          "title": "經濟部標準檢驗局：商品召回訊息（含嬰幼兒／兒童用品分類查詢；頁面更新至2026-11-20）",
+          "url": "https://www.bsmi.gov.tw/SafetyGIP/wSite/lp?BaseDSD=7&CtUnit=2583&ctNode=8206&mp=65",
+          "claim": "標檢局召回資訊提供嬰幼兒／兒童用品分類與條件查詢，可用來查看公開召回訊息；不代表頁面列出所有可能的安全問題。",
+          "supporting_passage": "標檢局召回資訊提供嬰幼兒／兒童用品分類與條件查詢，可用來查看公開召回訊息；不代表頁面列出所有可能的安全問題。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        }
+      ],
+      "frequency_assessment": "未找到可比較借用、二手與新品事故的台灣全國暴露分母；商品檢驗與召回資料不能推算個人事故率。",
+      "statistics_assessed": [],
+      "limits": [
+        "未找到可比較借用、二手與新品事故的台灣全國暴露分母；商品檢驗與召回資料不能推算個人事故率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒童乘車安全",
+          "兒童商品安全",
+          "兒科"
+        ]
+      },
+      "review_path": "localization/reviews/TW-20-011.json",
+      "review_sha256": "3776009430c5bb3d43b1b0bcf55f1435f57dd082806a7f4d323cfe69d28b4109",
+      "source_reviewed_sha256": "a4f9935cd17739db07803611eba352ff4d14725d3b302690eab9b05bf6f71fc9",
+      "taiwan_context": "核對嬰兒床檢驗規定、二手結構及安全座椅碰撞後更換建議，補充召回查詢限制並刪除重複敘述。",
+      "changes": "核對嬰兒床檢驗規定、二手結構及安全座椅碰撞後更換建議，補充召回查詢限制並刪除重複敘述。"
+    },
+    {
+      "id": "TW-20-015",
+      "title": "不用帶輪學步車教嬰兒走路，改在安全地面活動並看顧",
+      "before_sha256": "3efd0581473e64a9f7a1577218e153af81d065f55e2b603b04a914a10583cb09",
+      "after_sha256": "95ee8a2969bb72be03dcaadb6462457fe593c70e528a47c51511c29634fe46d2",
+      "prior_revision": "49797aabdac60ba30f28bb8a3507727f75753d82",
+      "prior_reviewed_at": "2026-11-23",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7d3d7598c126f1150b618ee0031c682c57cf7adbd3547bbc23bae58ece68b067",
+      "prior_review_due_at": "2027-02-23",
+      "prior_source_reviewed_sha256": "3efd0581473e64a9f7a1577218e153af81d065f55e2b603b04a914a10583cb09",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw20_hpa_home_safety_canonical",
+        "tw20_bsmi_walker_rules_canonical"
+      ],
+      "previous_source_ids": [
+        "tw20_hpa_infant_home_safety",
+        "tw20_bsmi_walker_rules_2025"
+      ],
+      "new_source_ids": [
+        "tw20_hpa_home_safety_canonical",
+        "tw20_bsmi_walker_rules_canonical"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw20_hpa_infant_home_safety",
+          "reason": "原連結轉至一般頁或舊入口，改用核對過的官方文章或法規頁。",
+          "replacement_ids": [
+            "tw20_hpa_home_safety_canonical"
+          ],
+          "prior_source_sha256": "6c57de09ab390f665a842b316c5fb422f51369edfc54896f6530990a67f9ef5a"
+        },
+        {
+          "id": "tw20_bsmi_walker_rules_2025",
+          "reason": "原連結轉至一般頁或舊入口，改用核對過的官方文章或法規頁。",
+          "replacement_ids": [
+            "tw20_bsmi_walker_rules_canonical"
+          ],
+          "prior_source_sha256": "7f462550ff3e287b8cbab9b7f5bbc99a0aacee7e593dc31a08c6b32b51ffb9cd"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw20_hpa_home_safety_canonical",
+          "title": "國健署：嬰幼兒意外事故防制與居家安全",
+          "url": "https://mammy.hpa.gov.tw/Articles/1020/1830",
+          "claim": "建議讓寶寶自行學走，並設置樓梯防護、收好熱水及電線；所述學步車傷亡為國外案例。",
+          "supporting_passage": "建議讓寶寶自行學走，並設置樓梯防護、收好熱水及電線；所述學步車傷亡為國外案例。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_bsmi_walker_rules_canonical",
+          "title": "標檢局：嬰幼兒學步車商品檢驗作業規定",
+          "url": "https://www.bsmi.gov.tw/wSite/laws/review.jsp?lawId=40288082616f84a8016188956432021f",
+          "claim": "2025年1月17日修正發布並即日生效，列有機械危害、穩定性、防止落下台階等檢驗項目。",
+          "supporting_passage": "2025年1月17日修正發布並即日生效，列有機械危害、穩定性、防止落下台階等檢驗項目。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        }
+      ],
+      "frequency_assessment": "國健署所述學步車傷亡為國外案例，未提供台灣使用人數或時數分母；商品檢驗規定不能作為事故率。",
+      "statistics_assessed": [],
+      "limits": [
+        "國健署所述學步車傷亡為國外案例，未提供台灣使用人數或時數分母；商品檢驗規定不能作為事故率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒科",
+          "兒童傷害預防",
+          "兒童用品安全"
+        ]
+      },
+      "review_path": "localization/reviews/TW-20-015.json",
+      "review_sha256": "4aa0e39d9fdfbe5e6c6248b95f6588e631555b9cfb94c561ce8ebaa52f7d23c2",
+      "source_reviewed_sha256": "95ee8a2969bb72be03dcaadb6462457fe593c70e528a47c51511c29634fe46d2",
+      "taiwan_context": "核對帶輪學步車傷害預防及台灣商品檢驗範圍，更新正式法規與居家安全入口，補充柵欄固定方式。",
+      "changes": "核對帶輪學步車傷害預防及台灣商品檢驗範圍，更新正式法規與居家安全入口，補充柵欄固定方式。"
+    },
+    {
+      "id": "TW-20-017",
+      "title": "幫嬰兒洗澡先放冷水再加熱水，水溫不超過40°C並全程看護",
+      "before_sha256": "ee72e77066970b03166305688503846a64de487d18077ad3490cd9060bc9dfd7",
+      "after_sha256": "5cb4b2b3420036c06d3b82e0d2ba4addf20cb79256eb458f4f66ec2fd900ae5f",
+      "prior_revision": "49797aabdac60ba30f28bb8a3507727f75753d82",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "5fa8d8e600e6fdbddcb6efdce36625c5802ee5b5d41608b0b6f73878bce1f3a0",
+      "prior_review_due_at": "2027-02-22",
+      "prior_source_reviewed_sha256": "ee72e77066970b03166305688503846a64de487d18077ad3490cd9060bc9dfd7",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw20_hpa_burn_news_canonical",
+        "tw20_hpa_infant_bath_canonical"
+      ],
+      "previous_source_ids": [
+        "tw20_hpa_child_burn_prevention_2026",
+        "tw20_hpa_infant_bath_preparation"
+      ],
+      "new_source_ids": [
+        "tw20_hpa_burn_news_canonical",
+        "tw20_hpa_infant_bath_canonical"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw20_hpa_child_burn_prevention_2026",
+          "reason": "原連結轉至一般頁或舊入口，改用核對過的官方文章或法規頁。",
+          "replacement_ids": [
+            "tw20_hpa_burn_news_canonical"
+          ],
+          "prior_source_sha256": "5186664531e8f0528623163d9abcd371c7a9f2e5d219d434de91be6be8140ede"
+        },
+        {
+          "id": "tw20_hpa_infant_bath_preparation",
+          "reason": "原連結轉至一般頁或舊入口，改用核對過的官方文章或法規頁。",
+          "replacement_ids": [
+            "tw20_hpa_infant_bath_canonical"
+          ],
+          "prior_source_sha256": "1846ab62b4c0308fc28caf04056533a8a53fc17ee1b44e899926da3aa9b37d13"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw20_hpa_burn_news_canonical",
+          "title": "國健署：掌握兒童防燙五大原則",
+          "url": "https://mammy.hpa.gov.tw/News/3698",
+          "claim": "2026年11月5日網站發布的新聞稿建議先冷後熱、水溫不超過40°C，照顧者全程在旁。",
+          "supporting_passage": "2026年11月5日網站發布的新聞稿建議先冷後熱、水溫不超過40°C，照顧者全程在旁。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw20_hpa_infant_bath_canonical",
+          "title": "國健署：如何幫寶寶洗澡",
+          "url": "https://mammy.hpa.gov.tw/Articles/1020/1859",
+          "claim": "建議先備妥用品、先冷後熱，水溫37至38°C，淺水也不可讓嬰兒獨留澡盆。",
+          "supporting_passage": "建議先備妥用品、先冷後熱，水溫37至38°C，淺水也不可讓嬰兒獨留澡盆。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、公告或規定正文，核對對應主張與適用限制。"
+        }
+      ],
+      "frequency_assessment": "未找到以台灣嬰兒洗澡暴露為分母的全國燙傷資料；一般兒童燙傷件數不能當成嬰兒洗澡的個人機率。",
+      "statistics_assessed": [],
+      "limits": [
+        "未找到以台灣嬰兒洗澡暴露為分母的全國燙傷資料；一般兒童燙傷件數不能當成嬰兒洗澡的個人機率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒科護理",
+          "兒童傷害預防",
+          "燒燙傷照護"
+        ]
+      },
+      "review_path": "localization/reviews/TW-20-017.json",
+      "review_sha256": "d8e61854d7a14b2977153ea4d764281f12dc17d7ca38dacbf1a44f93b1e780d5",
+      "source_reviewed_sha256": "5cb4b2b3420036c06d3b82e0d2ba4addf20cb79256eb458f4f66ec2fd900ae5f",
+      "taiwan_context": "區分嬰兒洗澡建議水溫與兒童防燙上限，補充頭頸支撐及全程扶持，更新國健署文章入口。",
+      "changes": "區分嬰兒洗澡建議水溫與兒童防燙上限，補充頭頸支撐及全程扶持，更新國健署文章入口。"
+    }
+  ]
+}

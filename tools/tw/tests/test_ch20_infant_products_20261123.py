@@ -16,6 +16,8 @@ from recheck_history_assertions import assert_tracked_formal_items_follow_append
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "eb5a1f39cbeda14a55ffbc13bd7ad388803cfde1"
+# Snapshot before the December feeding and equipment recheck.
+PUBLICATION_SNAPSHOT = "49797aabdac60ba30f28bb8a3507727f75753d82"
 DATE = "2026-11-23"
 DUE = "2027-02-23"
 BUNDLE = "localization/tw-edition/sources/ch20-infant-products-20261123.json"
@@ -57,15 +59,16 @@ def sha(raw):
 class Chapter20InfantProductsPublicationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        validate_runtime()
+        cls.runtime = json.loads(git_bytes(PUBLICATION_SNAPSHOT, "localization/tw-edition/runtime.json"))
         cls.items = {row["id"]: row for row in cls.runtime["items"]}
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
-        cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
-        cls.reviews = {key: read(f"localization/reviews/{key}.json") for key in ARTICLES}
-        cls.bodies = {key: (ROOT / spec["path"]).read_text(encoding="utf-8") for key, spec in ARTICLES.items()}
+        cls.manifest = {row["id"]: row for row in json.loads(git_bytes(PUBLICATION_SNAPSHOT, "localization/manifest.json"))["entries"]}
+        cls.reviews = {key: json.loads(git_bytes(PUBLICATION_SNAPSHOT, f"localization/reviews/{key}.json")) for key in ARTICLES}
+        cls.bodies = {key: git_bytes(PUBLICATION_SNAPSHOT, spec["path"]).decode("utf-8") for key, spec in ARTICLES.items()}
         cls.bundle = read(BUNDLE)
         cls.stage = read(STAGE)
-        cls.register = read(REGISTER)
+        cls.register = json.loads(git_bytes(PUBLICATION_SNAPSHOT, REGISTER))
         cls.base_register = json.loads(git_bytes(BASE, REGISTER))
         cls.base_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))
         cls.base_coverage = json.loads(git_bytes(BASE, "localization/tw-edition/coverage.json"))
