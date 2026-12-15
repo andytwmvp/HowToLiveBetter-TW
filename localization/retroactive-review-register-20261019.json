@@ -66059,6 +66059,460 @@
       "source_reviewed_sha256": "12eb377c70ca494c546172e99df1fc7702c987a2428cf9a1242b20139eea7181",
       "taiwan_context": "未滿1歲避免餵蜂蜜；出現疑似神經或呼吸症狀需及時求醫。報告病例數不能當作蜂蜜暴露風險。",
       "changes": "調整疑似症狀分流，避免要求便秘與其他症狀同時出現才就醫。"
+    },
+    {
+      "id": "TW-20-007",
+      "title": "新生兒維生素K預防，和醫療團隊確認適合的給藥安排",
+      "before_sha256": "4beb3562e1bfac489d19006512288f23c692888edf420cadf6bd3ee0f18da37b",
+      "after_sha256": "b87288d5603b088afd647b1a3bb01dce727814bb0ff93c8cd6341e73d0bde9a0",
+      "prior_revision": "019d90089129b8cd20df78c7377c898966434961",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3317ae502cc2fc8577de5458c695bccf4083f91c6fcdce7e22a5e7f4b6c764e7",
+      "prior_review_due_at": "2027-02-22",
+      "prior_source_reviewed_sha256": "4beb3562e1bfac489d19006512288f23c692888edf420cadf6bd3ee0f18da37b",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw20_tsn_vitamin_k_2025",
+        "tw20_tfda_phytomenadione_label",
+        "tw20_mohw_phytomenadione_notice_2022"
+      ],
+      "previous_source_ids": [
+        "tw20_tsn_vitamin_k_2025",
+        "tw20_tfda_phytomenadione_label",
+        "tw20_mohw_phytomenadione_notice_2022"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw20_tsn_vitamin_k_2025",
+        "tw20_tfda_phytomenadione_label",
+        "tw20_mohw_phytomenadione_notice_2022"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw20_tsn_vitamin_k_2025",
+          "title": "台灣新生兒科醫學會：母乳中可能不足的營養素及其影響，第六節（2025）",
+          "url": "https://www.tsn-neonatology.com/retrieve/20251031142739.pdf",
+          "claim": "新生兒維生素K儲備低，缺乏可能引起維生素K缺乏性出血；醫學會章節建議新生兒接受預防性補充。",
+          "supporting_passage": "台灣新生兒科醫學會專章說明新生兒維生素K不足與VKDB，並寫明所有新生兒皆應接受維生素K預防性補充；其中治療方案引用歐洲專業指引。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_tfda_phytomenadione_label",
+          "title": "食藥署：含phytomenadione單方注射劑中文仿單修訂內容",
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637873468920621470",
+          "claim": "台灣藥品仿單列新生兒VKDB適應症，並警告肌肉或靜脈注射曾發生嚴重及致命過敏反應；未提供可轉成個人機率的分母。",
+          "supporting_passage": "仿單修訂內容列「預防或治療新生兒維生素K缺乏性出血」適應症，並載明曾有靜脈與肌肉注射期間或注射後發生嚴重且致命過敏反應，包括過敏性休克。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_mohw_phytomenadione_notice_2022",
+          "title": "衛福部：phytomenadione注射劑臨床效益與風險再評估公告（2022-05-09）",
+          "url": "https://www.mohw.gov.tw/cp-5268-69458-1.html",
+          "claim": "確認藥品風險再評估公告日和仿單變更期限。",
+          "supporting_passage": "衛福部公告於2022-05-09，要求相關許可證持有商於2022-12-31前完成中文仿單變更。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        }
+      ],
+      "frequency_assessment": "未找到具台灣出生人口分母及一致病例定義的現行VKDB發生率；仿單警語也無新生兒預防性給藥的可用過敏率。",
+      "statistics_assessed": [],
+      "limits": [
+        "未找到具台灣出生人口分母及一致病例定義的現行VKDB發生率；仿單警語也無新生兒預防性給藥的可用過敏率。",
+        "本次為AI輔助來源核對，尚未取得兒科或相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "新生兒醫學",
+          "臨床藥學",
+          "藥物安全與藥事監測"
+        ]
+      },
+      "review_path": "localization/reviews/TW-20-007.json",
+      "review_sha256": "292a0bcfe29f5d23d4426d63143ab43e8df83c2fd95223728c3ecf36ccdc34c3",
+      "source_reviewed_sha256": "b87288d5603b088afd647b1a3bb01dce727814bb0ff93c8cd6341e73d0bde9a0",
+      "taiwan_context": "補上學會引述的肌肉注射與口服方案差異，並交代台灣仿單對注射途徑的限制與臨床評估。",
+      "changes": "補上學會引述的肌肉注射與口服方案差異，並交代台灣仿單對注射途徑的限制與臨床評估。"
+    },
+    {
+      "id": "TW-20-012",
+      "title": "嬰兒開始吃花生前先看過敏風險，提供安全質地",
+      "before_sha256": "af90023dc05f538641697119ac950dceac8ab40db4df1168525b3012ef2f7917",
+      "after_sha256": "6bde3060c5d731661080531386cb1cfbdb65d232e51581c4dc0e7be1c5a6bda4",
+      "prior_revision": "019d90089129b8cd20df78c7377c898966434961",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "dbb959f791607511ef9b7b2c2cf93dd1963984bc290939b3c9d3bdf73b7d8283",
+      "prior_review_due_at": "2027-02-22",
+      "prior_source_reviewed_sha256": "af90023dc05f538641697119ac950dceac8ab40db4df1168525b3012ef2f7917",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw20_hpa_complementary_food_20261122",
+        "ch13_ana_taaaci_2024",
+        "tw20_cdc_choking_20260311",
+        "tw20_leap_pubmed_2015"
+      ],
+      "previous_source_ids": [
+        "tw20_hpa_complementary_food_20261122",
+        "tw20_leap_rct_2015",
+        "tw20_niaid_peanut_texture_2017",
+        "ch13_ana_taaaci_2024"
+      ],
+      "new_source_ids": [
+        "tw20_cdc_choking_20260311",
+        "tw20_leap_pubmed_2015"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw20_niaid_peanut_texture_2017",
+          "reason": "原連結無法正常取得；安全質地改以實讀的CDC噎食資料支持。",
+          "replacement_ids": [
+            "tw20_cdc_choking_20260311"
+          ],
+          "prior_source_sha256": "6575a1d7699400ec79f9857f3242e87c672a56c2ce4fc151843c60ba244a1d16"
+        },
+        {
+          "id": "tw20_leap_rct_2015",
+          "reason": "原期刊頁受存取限制，改連同一篇原始論文的PubMed摘要。",
+          "replacement_ids": [
+            "tw20_leap_pubmed_2015"
+          ],
+          "prior_source_sha256": "8fc17caf1def70c6c65b4a9b669f49fcb11779fdbb8d0fc126d8c05d849412b8"
+        }
+      ],
+      "source_records_reused": [
+        "tw20_hpa_complementary_food_20261122",
+        "ch13_ana_taaaci_2024"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw20_hpa_complementary_food_20261122",
+          "title": "國民健康署孕產兒關懷網站：副食品添加原則",
+          "url": "https://mammy.hpa.gov.tw/Home/NewsKBContent?id=3628&type=01",
+          "claim": "不建議未滿四個月（早產兒採矯正年齡）添加；多數約六個月開始，符合準備度且經專業評估者可考慮滿四個月後提早；高致敏食物諮詢條件與噎食風險。",
+          "supporting_passage": "不建議未滿四個月（早產兒採矯正年齡）添加；多數約六個月開始，符合準備度且經專業評估者可考慮滿四個月後提早；高致敏食物諮詢條件與噎食風險。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "ch13_ana_taaaci_2024",
+          "title": "台灣過敏氣喘暨臨床免疫醫學會：2024年食物過敏診療指引",
+          "url": "https://www.taaaci.org.tw/upfile/down/249231349372024%20%E9%A3%9F%E7%89%A9%E9%81%8E%E6%95%8F%E8%A8%BA%E7%99%82%E6%8C%87%E5%BC%95.pdf",
+          "claim": "2024年台灣食物過敏診療指引說明嚴重食物過敏及全身性反應可能危及生命，腎上腺素為第一線治療，高風險患者應由醫療人員評估自動注射器，使用後仍須儘速至急診。",
+          "supporting_passage": "2024年台灣食物過敏診療指引說明嚴重食物過敏及全身性反應可能危及生命，腎上腺素為第一線治療，高風險患者應由醫療人員評估自動注射器，使用後仍須儘速至急診。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_cdc_choking_20260311",
+          "title": "美國 CDC：嬰幼兒食物噎食風險",
+          "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/",
+          "claim": "避免整粒或碎粒堅果及一匙黏稠堅果醬，進食時坐穩並全程看顧。",
+          "supporting_passage": "避免整粒或碎粒堅果及一匙黏稠堅果醬，進食時坐穩並全程看顧。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_leap_pubmed_2015",
+          "title": "Du Toit 等：LEAP 隨機試驗原始論文摘要",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25705822/",
+          "claim": "英國高風險嬰兒試驗；基線皮膚點刺陰性的530名意向治療參與者，60月齡花生過敏比例為迴避組13.7%、攝取組1.9%。",
+          "supporting_passage": "英國高風險嬰兒試驗；基線皮膚點刺陰性的530名意向治療參與者，60月齡花生過敏比例為迴避組13.7%、攝取組1.9%。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        }
+      ],
+      "frequency_assessment": "LEAP為英國高風險嬰兒隨機試驗；皮膚點刺陰性的530名意向治療亞組在60月齡的過敏比例為13.7%與1.9%，不可套用台灣個人風險。",
+      "statistics_assessed": [
+        {
+          "applicability": "relevant_but_non_Taiwan_trial_not_population_estimate",
+          "indicator": "60月齡花生過敏比例（LEAP高風險試驗）",
+          "period": "2015年發表；研究介入期自4至未滿11個月起至60月齡",
+          "scope": "英國單一隨機試驗",
+          "population": "具嚴重濕疹及／或雞蛋過敏的嬰兒；基線花生皮膚點刺陰性亞組",
+          "numerator": null,
+          "denominator": 530,
+          "reported_values": {
+            "花生迴避組": 13.7,
+            "花生攝取組": 1.9
+          },
+          "unit": "各試驗組60月齡花生過敏比例（百分比）",
+          "data_type": "隨機對照試驗意向治療結果；不是行政通報或台灣盛行率",
+          "event_definition": "試驗程序判定60月齡時是否有花生過敏；摘要未提供各組事件計數和分母",
+          "limitations": [
+            "640名受試者中，542名基線皮膚點刺陰性，530名納入該亞組意向治療分析。",
+            "本次核對的原始論文摘要列出組別百分比但未列每組分母及事件計數，不反推人數。",
+            "英國特定高風險族群及研究介入流程不能換算台灣一般嬰兒的個人風險或通用引入時程。"
+          ],
+          "sources": [
+            "tw20_leap_pubmed_2015"
+          ],
+          "accessed_at": "2026-12-16"
+        }
+      ],
+      "limits": [
+        "LEAP為英國高風險嬰兒隨機試驗；皮膚點刺陰性的530名意向治療亞組在60月齡的過敏比例為13.7%與1.9%，不可套用台灣個人風險。",
+        "本次為AI輔助來源核對，尚未取得兒科或相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒童過敏免疫",
+          "兒科",
+          "嬰幼兒餵食與噎食安全"
+        ]
+      },
+      "review_path": "localization/reviews/TW-20-012.json",
+      "review_sha256": "2d1f70bc5cf8ba98d9305156bded488ba1eebc4503bed4977129447847ea8c59",
+      "source_reviewed_sha256": "6bde3060c5d731661080531386cb1cfbdb65d232e51581c4dc0e7be1c5a6bda4",
+      "taiwan_context": "補上高風險家庭及早諮詢的分流與無皮疹的嚴重反應警訊，更新可讀的原始研究入口及噎食來源。",
+      "changes": "補上高風險家庭及早諮詢的分流與無皮疹的嚴重反應警訊，更新可讀的原始研究入口及噎食來源。"
+    },
+    {
+      "id": "TW-20-014",
+      "title": "全素孕哺及嬰兒飲食先安排可靠的維生素B12來源",
+      "before_sha256": "edd4cc86dbbc8e667e4d6d359c379c94d115776632a4a15960c15928113f8dfd",
+      "after_sha256": "089b8515cf4f72a4a14a91b34b27241aa34f3db8e44b36bd7f121256f8211d1a",
+      "prior_revision": "019d90089129b8cd20df78c7377c898966434961",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2138d71686157dc8786dd6bfea11891efb3ba7364e7d1ce620f868a701b46e07",
+      "prior_review_due_at": "2027-02-22",
+      "prior_source_reviewed_sha256": "7b4ff708844ca0f153a6aecca787dc544fdd74ea2090c0cde1af21cee7b22ebc",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw20_hpa_infant_b12_20261122",
+        "tw20_hpa_maternal_b12_20261122",
+        "tw20_ods_b12_consumer_20261122",
+        "tw20_hpa_formula_feeding_20261122"
+      ],
+      "previous_source_ids": [
+        "tw20_hpa_infant_b12_20261122",
+        "tw20_hpa_maternal_b12_20261122",
+        "tw20_ods_b12_consumer_20261122",
+        "tw20_hpa_formula_feeding_20261122"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw20_hpa_infant_b12_20261122",
+        "tw20_hpa_maternal_b12_20261122",
+        "tw20_ods_b12_consumer_20261122",
+        "tw20_hpa_formula_feeding_20261122"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw20_hpa_infant_b12_20261122",
+          "title": "國民健康署孕產兒關懷網站：1歲前寶寶容易缺乏哪些營養素",
+          "url": "https://mammy.hpa.gov.tw/Home/NewsKBContent/3560?type=01",
+          "claim": "嬰兒B12主要來自動物性食物；飲食來源單一或父母為素食者時可能攝取不足，純素嬰兒應諮詢醫師。",
+          "supporting_passage": "嬰兒B12主要來自動物性食物；飲食來源單一或父母為素食者時可能攝取不足，純素嬰兒應諮詢醫師。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_hpa_maternal_b12_20261122",
+          "title": "國民健康署孕產兒關懷網站：孕期飲食與營養",
+          "url": "https://mammy.hpa.gov.tw/Home/NewsKBContent?id=3585&type=01",
+          "claim": "全素孕婦與哺乳者應留意維生素B12，並與醫師討論補充方式。",
+          "supporting_passage": "全素孕婦與哺乳者應留意維生素B12，並與醫師討論補充方式。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_ods_b12_consumer_20261122",
+          "title": "美國國家衛生研究院膳食補充品辦公室：維生素B12消費者資料表",
+          "url": "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/",
+          "claim": "一般植物性食物通常不含B12，除非經維生素B12強化；本篇只用於食物來源說明，不套用美國建議量。",
+          "supporting_passage": "一般植物性食物通常不含B12，除非經維生素B12強化；本篇只用於食物來源說明，不套用美國建議量。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_hpa_formula_feeding_20261122",
+          "title": "國民健康署：嬰兒配方食品及奶瓶餵食指導",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=505&pid=17298&sid=18677",
+          "claim": "無法完全以母乳餵養時，可依母嬰狀況選擇合適嬰兒配方食品；該頁更新日期為2025-12-12。",
+          "supporting_passage": "無法完全以母乳餵養時，可依母嬰狀況選擇合適嬰兒配方食品；該頁更新日期為2025-12-12。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        }
+      ],
+      "frequency_assessment": "沒有找到可代表台灣孕哺飲食型態與嬰兒診斷定義的全國B12缺乏率；病例資料不能換算個人機率。",
+      "statistics_assessed": [],
+      "limits": [
+        "沒有找到可代表台灣孕哺飲食型態與嬰兒診斷定義的全國B12缺乏率；病例資料不能換算個人機率。",
+        "本次為AI輔助來源核對，尚未取得兒科或相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "婦產科",
+          "兒科",
+          "嬰幼兒營養",
+          "營養師"
+        ]
+      },
+      "review_path": "localization/reviews/TW-20-014.json",
+      "review_sha256": "4ea134db1906f705f82d6e543f9763b7f46d11368894f0a7d4cb83fea86de0ae",
+      "source_reviewed_sha256": "089b8515cf4f72a4a14a91b34b27241aa34f3db8e44b36bd7f121256f8211d1a",
+      "taiwan_context": "補充母親症狀不明顯時嬰兒仍可能缺乏，以及生長與神經發展異常的就醫分流。",
+      "changes": "補充母親症狀不明顯時嬰兒仍可能缺乏，以及生長與神經發展異常的就醫分流。"
+    },
+    {
+      "id": "TW-20-016",
+      "title": "嬰兒維生素D依餵養方式評估補充，不自行加量",
+      "before_sha256": "2bdc2b4c655044fefa1a5ed07ac64b55640dcfc1ed243085c00e6f44f395a692",
+      "after_sha256": "73e9b6b5d4e09abb907b630bb673953bb09fcc241de75bd9283cdb85cba8fc35",
+      "prior_revision": "019d90089129b8cd20df78c7377c898966434961",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c2e82aecaa865a54112a6c396228f6eaff36922a214ee69bac6389087391f266",
+      "prior_review_due_at": "2027-02-22",
+      "prior_source_reviewed_sha256": "2bdc2b4c655044fefa1a5ed07ac64b55640dcfc1ed243085c00e6f44f395a692",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw20_hpa_dri_vitd8_20261122",
+        "tw20_hpa_infant_nutrition_20261122",
+        "tw20_taiwan_infant_vitd_2020",
+        "tw20_hpa_vitd_20211115",
+        "tw20_ntuh_hsinchu_vitd"
+      ],
+      "previous_source_ids": [
+        "tw20_hpa_dri_vitd8_20261122",
+        "tw20_tpa_vitd_education_20250924",
+        "tw20_hpa_infant_nutrition_20261122",
+        "tw20_taiwan_infant_vitd_2020"
+      ],
+      "new_source_ids": [
+        "tw20_hpa_vitd_20211115",
+        "tw20_ntuh_hsinchu_vitd"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw20_tpa_vitd_education_20250924",
+          "reason": "原教育投影片網址回傳404；改用國健署及公立醫院可取得的轉述資料。",
+          "replacement_ids": [
+            "tw20_hpa_vitd_20211115",
+            "tw20_ntuh_hsinchu_vitd"
+          ],
+          "prior_source_sha256": "a06cb4eb87b3f1f61a0ccedddf5318ed27b5be15058f6f32976b830c5b3de2c6"
+        }
+      ],
+      "source_records_reused": [
+        "tw20_hpa_dri_vitd8_20261122",
+        "tw20_hpa_infant_nutrition_20261122",
+        "tw20_taiwan_infant_vitd_2020"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw20_hpa_dri_vitd8_20261122",
+          "title": "國民健康署：國人膳食營養素參考攝取量第八版",
+          "url": "https://health99.hpa.gov.tw/storage/files/materials/22384.pdf",
+          "claim": "出生至12個月維生素D足夠攝取量AI為每日10微克（400 IU）；此為總攝取參考值，不等於每位嬰兒均須額外服用400 IU滴劑；文件另列血中缺乏參考值低於11 ng/mL。",
+          "supporting_passage": "出生至12個月維生素D足夠攝取量AI為每日10微克（400 IU）；此為總攝取參考值，不等於每位嬰兒均須額外服用400 IU滴劑；文件另列血中缺乏參考值低於11 ng/mL。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_hpa_infant_nutrition_20261122",
+          "title": "國民健康署孕產兒關懷網站：嬰幼兒每日膳食營養素",
+          "url": "https://mammy.hpa.gov.tw/Home/NewsKBContent?id=3629&type=01",
+          "claim": "嬰幼兒營養素與飲食參考資料；個別補充需求應由醫師評估。",
+          "supporting_passage": "嬰幼兒營養素與飲食參考資料；個別補充需求應由醫師評估。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_taiwan_infant_vitd_2020",
+          "title": "Chen 等：北臺灣嬰兒第一年維生素D營養狀態研究，Nutrients（2020）",
+          "url": "https://www.mdpi.com/2072-6643/12/2/404",
+          "claim": "2012-10至2014-01於北臺灣三家醫院健兒門診的橫斷研究；分析481名未滿一歲嬰兒，其中212名（44.1%）依研究採用的血中25(OH)D不高於20 ng/mL標準分類。不是全國代表性樣本，且門檻不同於臺灣DRI低於11 ng/mL。",
+          "supporting_passage": "2012-10至2014-01於北臺灣三家醫院健兒門診的橫斷研究；分析481名未滿一歲嬰兒，其中212名（44.1%）依研究採用的血中25(OH)D不高於20 ng/mL標準分類。不是全國代表性樣本，且門檻不同於臺灣DRI低於11 ng/mL。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_hpa_vitd_20211115",
+          "title": "國民健康署：純母乳哺育寶寶是否要補充鐵劑或維生素D",
+          "url": "https://mammy.hpa.gov.tw/Articles/1049/1992",
+          "claim": "轉述2016年台灣兒科醫學會建議，母乳哺育嬰兒每日可補充400 IU維生素D，特殊情況詢問兒科醫師。",
+          "supporting_passage": "轉述2016年台灣兒科醫學會建議，母乳哺育嬰兒每日可補充400 IU維生素D，特殊情況詢問兒科醫師。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        },
+        {
+          "source_id": "tw20_ntuh_hsinchu_vitd",
+          "title": "臺大醫院新竹臺大分院：新生兒維生素D補充",
+          "url": "https://www.hch.gov.tw/?aid=626&iid=339&page_name=detail&pid=55",
+          "claim": "轉述台灣兒科醫學會對母乳、部分母乳及每日配方奶少於1000毫升之嬰兒的補充建議。",
+          "supporting_passage": "轉述台灣兒科醫學會對母乳、部分母乳及每日配方奶少於1000毫升之嬰兒的補充建議。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次核對來源正文、正式附件或原始論文公開摘要，依所列範圍核對主張與限制。"
+        }
+      ],
+      "frequency_assessment": "2012至2014年北台灣三院481名受分析嬰兒中212名依研究門檻分類缺乏；非全國抽樣或個人機率。",
+      "statistics_assessed": [
+        {
+          "applicability": "Taiwan_regional_clinical_sample_not_national_prevalence",
+          "indicator": "依研究門檻分類的嬰兒維生素D缺乏比例",
+          "period": "2012-10至2014-01",
+          "scope": "北臺灣三家醫院健兒門診",
+          "population": "回診的未滿一歲嬰兒；納入分析481人",
+          "numerator": 212,
+          "denominator": 481,
+          "unit": "人；44.1%",
+          "data_type": "醫院門診橫斷面研究樣本，不是全國行政通報",
+          "event_definition": "血清25(OH)D不高於20 ng/mL，依研究採用的內分泌學會標準分類為缺乏",
+          "limitations": [
+            "樣本來自北臺灣三家醫院特定期間的健康嬰兒健兒門診，不能當作全台代表性盛行率。",
+            "臺灣DRI所列嬰兒缺乏參考值低於11 ng/mL；與研究採用的≤20 ng/mL門檻不同，不能混用。",
+            "研究年份較早，不能據此推估2026年全台現況或任何個別嬰兒診斷。"
+          ],
+          "sources": [
+            "tw20_taiwan_infant_vitd_2020",
+            "tw20_hpa_dri_vitd8_20261122"
+          ],
+          "accessed_at": "2026-12-16"
+        }
+      ],
+      "limits": [
+        "北台灣研究採不高於20 ng/mL，台灣DRI資料列低於11 ng/mL，不能據其44.1%直接推估台灣目前缺乏率。補充建議來自學會，早產或有特殊疾病的嬰兒需由醫療團隊個別評估。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒科",
+          "新生兒照護",
+          "嬰幼兒營養",
+          "營養師"
+        ]
+      },
+      "review_path": "localization/reviews/TW-20-016.json",
+      "review_sha256": "955fa53ee4c76cadc4e491b294f20e7882c99912b9b814617b5b2f2ca0283201",
+      "source_reviewed_sha256": "73e9b6b5d4e09abb907b630bb673953bb09fcc241de75bd9283cdb85cba8fc35",
+      "taiwan_context": "修正研究第一作者，補充樣本篩選限制，將失效的教育投影片入口換成國健署及公立醫院資料。",
+      "changes": "修正研究第一作者，補充樣本篩選限制，將失效的教育投影片入口換成國健署及公立醫院資料。"
     }
   ],
   "reader_copy_cleanups": [
