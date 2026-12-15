@@ -16,6 +16,9 @@ from recheck_history_assertions import assert_tracked_formal_items_follow_append
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "e4afa50a33f48cc7b41be05db993ca273d5f4566"
+# Last revision before the December 15 recheck. The publication contract below
+# describes this historical version; live rechecks have their own contracts.
+PUBLICATION_SNAPSHOT = "8b6c7a585b54e5af3f20743bb10cb5e0678e10a9"
 DATE = "2026-11-22"
 DUE = "2027-02-22"
 BUNDLE = "localization/tw-edition/sources/ch20-infant-prevention-20261122.json"
@@ -62,15 +65,16 @@ def sha(raw):
 class Chapter20InfantPreventionPublicationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        validate_runtime()
+        cls.runtime = json.loads(git_bytes(PUBLICATION_SNAPSHOT, "localization/tw-edition/runtime.json"))
         cls.items = {row["id"]: row for row in cls.runtime["items"]}
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
-        cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
-        cls.reviews = {key: read(f"localization/reviews/{key}.json") for key in ARTICLES}
-        cls.bodies = {key: (ROOT / spec["path"]).read_text(encoding="utf-8") for key, spec in ARTICLES.items()}
+        cls.manifest = {row["id"]: row for row in json.loads(git_bytes(PUBLICATION_SNAPSHOT, "localization/manifest.json"))["entries"]}
+        cls.reviews = {key: json.loads(git_bytes(PUBLICATION_SNAPSHOT, f"localization/reviews/{key}.json")) for key in ARTICLES}
+        cls.bodies = {key: git_bytes(PUBLICATION_SNAPSHOT, spec["path"]).decode("utf-8") for key, spec in ARTICLES.items()}
         cls.bundle = read(BUNDLE)
         cls.stage = read(STAGE)
-        cls.register = read(REGISTER)
+        cls.register = json.loads(git_bytes(PUBLICATION_SNAPSHOT, REGISTER))
         cls.base_register = json.loads(git_bytes(BASE, REGISTER))
         cls.base_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))
         cls.base_coverage = json.loads(git_bytes(BASE, "localization/tw-edition/coverage.json"))

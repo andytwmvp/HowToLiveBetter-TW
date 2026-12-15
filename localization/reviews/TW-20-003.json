@@ -1,76 +1,92 @@
 {
   "id": "TW-20-003",
-  "reviewer": "ChatGPT（AI協助查核；未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（2026-12-15 AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-22",
-  "review_due_at": "2027-02-22",
+  "reviewed_at": "2026-12-15",
+  "review_due_at": "2027-03-15",
   "target_path": "locales/zh-TW/book/ch20/TW-20-003.md",
-  "target_sha256": "07a735b048adfdd14a13f4527b338724719fa5985fea1fc7b588bfb0da5d36da",
-  "source_reviewed_sha256": "07a735b048adfdd14a13f4527b338724719fa5985fea1fc7b588bfb0da5d36da",
-  "before_sha256": null,
-  "after_sha256": "07a735b048adfdd14a13f4527b338724719fa5985fea1fc7b588bfb0da5d36da",
-  "source_bundle_path": "localization/tw-edition/sources/ch20-infant-prevention-20261122.json",
-  "source_bundle_sha256": "526328b1c19d7da7b511ff21b26597ad572ac8a13bf396b0f96894b52e608ea9",
+  "target_sha256": "2100fd02b55b9a60217426aeb227b62cd8ccd711e77631e9a5ec5981341c8503",
+  "source_reviewed_sha256": "2100fd02b55b9a60217426aeb227b62cd8ccd711e77631e9a5ec5981341c8503",
+  "before_sha256": "07a735b048adfdd14a13f4527b338724719fa5985fea1fc7b588bfb0da5d36da",
+  "after_sha256": "2100fd02b55b9a60217426aeb227b62cd8ccd711e77631e9a5ec5981341c8503",
+  "source_bundle_path": "localization/tw-edition/sources/ch20-infant-safety-recheck-20261215.json",
+  "source_bundle_sha256": "55b25281471474783d8629388388eb78295f648bc6675a81b3d8f497a28ad03c",
   "source_checks": [
-    {
-      "source_id": "tw20_cdc_schedule_11509",
-      "title": "疾管署：現行兒童預防接種時程表（115年9月版；2026-07-15更新）",
-      "url": "https://www.cdc.gov.tw/Category/Page/TxRW-x3WzvPhvEtxM628GA",
-      "claim": "現行兒童常規疫苗時程與當年度接種項目。",
-      "supporting_passage": "疾管署現行兒童預防接種時程頁列出115年9月版，頁面最後更新2026-07-15。",
-      "accessed_at": "2026-11-22",
-      "retrieval_method": "2026-11-22直接閱讀疾管署、食藥署、衛福部、國健署或台灣新生兒科醫學會公開頁面／文件文字，核對標題、適用日期、對應主張及限制；不以首頁代替具體內容。"
-    },
     {
       "source_id": "tw20_cdc_vaccine_catchup_guide",
       "title": "疾管署：接種指引（含學齡前漏打、延遲及狀況不明補種指引；2025-10-01更新）",
       "url": "https://www.cdc.gov.tw/Category/Page/SFVU5tngwkSvL8OBJOxhsw",
-      "claim": "疫苗補種依疫苗種類、最小年齡和最短間隔核對；疾管署提供漏打、延遲或狀況不明的補種指引。",
-      "supporting_passage": "接種指引頁列出「各項常規疫苗最小接種年齡與最短接種間隔」及「學齡前幼童疫苗漏打、延遲或接種狀況不明的補種方式」。",
-      "accessed_at": "2026-11-22",
-      "retrieval_method": "2026-11-22直接閱讀疾管署、食藥署、衛福部、國健署或台灣新生兒科醫學會公開頁面／文件文字，核對標題、適用日期、對應主張及限制；不以首頁代替具體內容。"
+      "claim": "疾管署指引頁列出各常規疫苗最小接種年齡、最短間隔及學齡前漏打、延遲或接種狀況不明的補種指引；個別劑次須依現行規範核對。",
+      "supporting_passage": "疾管署指引頁列出各常規疫苗最小接種年齡、最短間隔及學齡前漏打、延遲或接種狀況不明的補種指引；個別劑次須依現行規範核對。",
+      "accessed_at": "2026-12-15",
+      "retrieval_method": "2026-12-15直接查閱來源正文或正式附件，核對本篇適用範圍及限制。"
     },
     {
       "source_id": "tw20_cdc_vaccine_record_query",
       "title": "疾管署：個人預防接種資料查詢（2025-04-23更新）",
       "url": "https://www.cdc.gov.tw/Category/Page/9dz7czW1IrLl-Ce5i0XDFQ",
-      "claim": "NIIS資料可能不完整，家長可透過健康存摺、衛生所、兒童健康手冊或原接種院所查找。",
-      "supporting_passage": "疾管署說明NIIS於民國92年建立，因資訊化推動與院所上傳落差並非所有紀錄都能查到，並列健康存摺、衛生所與原接種醫院等查詢方式。",
-      "accessed_at": "2026-11-22",
-      "retrieval_method": "2026-11-22直接閱讀疾管署、食藥署、衛福部、國健署或台灣新生兒科醫學會公開頁面／文件文字，核對標題、適用日期、對應主張及限制；不以首頁代替具體內容。"
+      "claim": "NIIS於民國92年建立，但因建檔與醫療院所上傳落差並非所有紀錄都能查到；可用健康存摺、衛生所（臺北市健康服務中心）、手冊或原接種院所查找。",
+      "supporting_passage": "NIIS於民國92年建立，但因建檔與醫療院所上傳落差並非所有紀錄都能查到；可用健康存摺、衛生所（臺北市健康服務中心）、手冊或原接種院所查找。",
+      "accessed_at": "2026-12-15",
+      "retrieval_method": "2026-12-15直接查閱來源正文或正式附件，核對本篇適用範圍及限制。"
     },
     {
       "source_id": "tw20_cdc_selfpaid_vaccines_2025",
       "title": "疾管署：自費疫苗種類（2025-03-14更新）",
       "url": "https://www.cdc.gov.tw/Category/ListContent/gBkY59nmbUpY39iDzJging?uaid=M1mo3FhXx-sf5sp9CzqcXA",
-      "claim": "公費兒童常規疫苗與家長可評估自費的疫苗項目應分開確認。",
-      "supporting_passage": "疾管署自費疫苗頁將公費兒童常規疫苗與自費疫苗分列，並說明自費接種由醫師評估。",
-      "accessed_at": "2026-11-22",
-      "retrieval_method": "2026-11-22直接閱讀疾管署、食藥署、衛福部、國健署或台灣新生兒科醫學會公開頁面／文件文字，核對標題、適用日期、對應主張及限制；不以首頁代替具體內容。"
+      "claim": "疾管署區分公費兒童常規疫苗及可由家長評估的自費疫苗；實際公費項目與資格應按當年度公告確認。",
+      "supporting_passage": "疾管署區分公費兒童常規疫苗及可由家長評估的自費疫苗；實際公費項目與資格應按當年度公告確認。",
+      "accessed_at": "2026-12-15",
+      "retrieval_method": "2026-12-15直接查閱來源正文或正式附件，核對本篇適用範圍及限制。"
+    },
+    {
+      "source_id": "tw20_cdc_schedule_11601",
+      "title": "疾管署：兒童預防接種時程表116年1月版",
+      "url": "https://www.cdc.gov.tw/Uploads/b0ee6ca4-de2d-4e40-8ae9-f1ce415c5a74.pdf",
+      "claim": "116年1月版列B肝出生、滿1月及滿6月劑次；輪狀病毒公費自2027年1月1日起，適用2026年6月1日含以後出生幼兒，另依資格及時程評估。",
+      "supporting_passage": "116年1月版列B肝出生、滿1月及滿6月劑次；輪狀病毒公費自2027年1月1日起，適用2026年6月1日含以後出生幼兒，另依資格及時程評估。",
+      "accessed_at": "2026-12-15",
+      "retrieval_method": "2026-12-15直接查閱來源正文或正式附件，核對本篇適用範圍及限制。"
+    },
+    {
+      "source_id": "tw20_cdc_rotavirus_116",
+      "title": "疾管署：輪狀病毒疫苗（2027年1月1日起實施）",
+      "url": "https://www.cdc.gov.tw/Category/Page/Ij7iv7-su_Da_JmxbhggtA",
+      "claim": "口服2劑型於滿2、4月，3劑型於滿2、4、6月；最短間隔4週，最早滿6週、最大接種年齡8個月。列禁忌及混用例外。",
+      "supporting_passage": "口服2劑型於滿2、4月，3劑型於滿2、4、6月；最短間隔4週，最早滿6週、最大接種年齡8個月。列禁忌及混用例外。",
+      "accessed_at": "2026-12-15",
+      "retrieval_method": "2026-12-15直接查閱來源正文或正式附件，核對本篇適用範圍及限制。"
+    },
+    {
+      "source_id": "tw20_cdc_rotavirus_qa_116",
+      "title": "疾管署：輪狀病毒疫苗Q&A（2027年1月1日起實施）",
+      "url": "https://www.cdc.gov.tw/Category/QAPage/XRNsmjyRt6JVQJyVK4RRng",
+      "claim": "Q1、Q2、Q3、Q5至Q8、Q11至Q13列身分、已接種與不退費、紀錄、年齡、接種地點、禁忌及反應。",
+      "supporting_passage": "Q1、Q2、Q3、Q5至Q8、Q11至Q13列身分、已接種與不退費、紀錄、年齡、接種地點、禁忌及反應。",
+      "accessed_at": "2026-12-15",
+      "retrieval_method": "2026-12-15直接查閱來源正文或正式附件，核對本篇適用範圍及限制。"
     }
   ],
-  "localization_changes": "首次正式發布；保留原作固定ID及主題需要，依台灣主管機關與專業來源獨立撰寫；不套用中國制度、費用、發生率或操作規則。",
-  "review_method": "逐篇核對manifest中的原作固定ID、來源版本與SHA，閱讀原題和現有公開來源；直接檢視source_checks所列資料，逐項核對台灣適用情境、實際行動、警訊、費用／時間、頻率和制度日期。統計只按來源明確提供的事件定義、期間、地區、對象、分子與分母記錄；沒有適當台灣分母時明示資料不足。首次正式發布不計為歷史正文再審。",
+  "localization_changes": "補入2027年輪狀病毒公費政策、年齡上限與既往接種分流。",
+  "review_method": "重讀原題、正文與前次審閱，逐項核對現行官方資料、適用範圍、時程與限制；保留歷史版本。",
   "limits": [
-    "查不到NIIS紀錄不代表一定沒有接種；現行疾管署接種指引頁列有補種文件，但其連結文件的細部規則仍須由接種人員依當期公告核對。",
-    "沒有以同一病例定義、期間及兒童人口分母計算的台灣全國漏打／延遲率；不以接種涵蓋率換算個人機率。",
-    "掛號或耗材等費用可能因縣市、院所與接種項目而異，預約前確認。"
+    "各疫苗有不同補種年齡與間隔；輪狀病毒疫苗有年齡上限，公費資格依出生日期與身分判斷。",
+    "本次為AI輔助來源核對，尚未取得相關兒科或公共衛生專業人員獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "c7820744eeae094f40a5e5166927010a741ddbfb26f7348d7c093c69d5ec49ca",
   "source_ids": [
-    "tw20_cdc_schedule_11509",
     "tw20_cdc_vaccine_catchup_guide",
     "tw20_cdc_vaccine_record_query",
-    "tw20_cdc_selfpaid_vaccines_2025"
+    "tw20_cdc_selfpaid_vaccines_2025",
+    "tw20_cdc_schedule_11601",
+    "tw20_cdc_rotavirus_116",
+    "tw20_cdc_rotavirus_qa_116"
   ],
-  "frequency_assessment": "未找到以同一定義、期間和適當兒童人口分母計算的台灣全國漏打、延遲或接種狀況不明比率；疫苗涵蓋率不等於個人漏種機率。",
+  "frequency_assessment": "各疫苗有不同補種年齡與間隔；輪狀病毒疫苗有年齡上限，公費資格依出生日期與身分判斷。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "台灣未找到可直接比較的全國兒童疫苗漏打／延遲率及個人風險分母。",
-    "疾管署目前的接種指引頁最後更新為2025-10-01，但其補種附件的內容版本及各疫苗細節須持續依最新公告確認；本文不抄錄固定劑次方案。",
-    "掛號、耗材及自費項目費用依現行縣市與院所規則確認。",
-    "尚未取得獨立專業審閱（範圍：兒童感染科、疫苗接種實務、兒科護理）。"
+    "尚未取得兒科及相關專業獨立審閱；個別醫療決策須由醫療人員評估。"
   ],
   "professional_review": {
     "required": true,
@@ -106,5 +122,10 @@
   "legal_date_assessment": {
     "checked_at": "2026-11-22",
     "assessment": "本篇依疾管署115年9月版（2026-07-15更新）兒童時程及目前公費項目資料說明；沒有援用中國法規。疾管署補種指引頁標示2025-10-01更新，因連結文件的細部版本日期未能確認，本文不固定列出各疫苗補種劑次或間隔，建議由接種單位依當期公告辦理。"
-  }
+  },
+  "prior_revision": "8b6c7a585b54e5af3f20743bb10cb5e0678e10a9",
+  "prior_review_sha256": "9fb7cc6981885715cb95ce04a912510c2fed9e22b5bd4168163effc5c6f8a837",
+  "prior_reviewed_at": "2026-11-22",
+  "prior_review_due_at": "2027-02-22",
+  "prior_source_reviewed_sha256": "07a735b048adfdd14a13f4527b338724719fa5985fea1fc7b588bfb0da5d36da"
 }
