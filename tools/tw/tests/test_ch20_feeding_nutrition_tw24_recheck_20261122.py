@@ -19,6 +19,7 @@ from source_bundle_test_support import source_bundle_ids_added_since
 BASE = "a5ca6c379ce60e25273ea8f0a8dc2ba4c7273550"
 DATE = "2026-11-22"
 DUE = "2027-02-22"
+PUBLICATION_SNAPSHOT = "019d90089129b8cd20df78c7377c898966434961"
 REGISTER = "localization/retroactive-review-register-20261019.json"
 BUNDLE = "localization/tw-edition/sources/ch20-feeding-nutrition-tw24-prescription-recheck-20261122.json"
 STAGE = "localization/ch20-feeding-nutrition-tw24-prescription-recheck-20261122.json"
@@ -89,16 +90,17 @@ def digest(raw):
 class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        cls.live_items = {row["id"]: row for row in validate_runtime()["items"]}
+        cls.runtime = json.loads(git_bytes(PUBLICATION_SNAPSHOT, "localization/tw-edition/runtime.json"))
         cls.items = {row["id"]: row for row in cls.runtime["items"]}
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
-        cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
+        cls.manifest = {row["id"]: row for row in json.loads(git_bytes(PUBLICATION_SNAPSHOT, "localization/manifest.json"))["entries"]}
         cls.reviews = {
-            key: read(f"localization/reviews/{key}.json")
+            key: json.loads(git_bytes(PUBLICATION_SNAPSHOT, f"localization/reviews/{key}.json"))
             for key in (*NEW_IDS, RECHECK_ID)
         }
-        cls.bodies = {key: (ROOT / spec["path"]).read_text(encoding="utf-8") for key, spec in SPECS.items()}
-        cls.register = read(REGISTER)
+        cls.bodies = {key: git_bytes(PUBLICATION_SNAPSHOT, spec["path"]).decode("utf-8") for key, spec in SPECS.items()}
+        cls.register = json.loads(git_bytes(PUBLICATION_SNAPSHOT, REGISTER))
         cls.rows = cls.register["substantive_rechecks"]
         cls.batch_recheck = next(
             row for row in reversed(cls.rows)
@@ -153,9 +155,9 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
             self.assertEqual((item["reviewed_at"], item["review_due_at"]), (DATE, DUE))
             self.assertEqual(review["target_sha256"], body_sha)
             self.assertEqual(review["source_reviewed_sha256"], review["after_sha256"])
-            assert_body_version_matches_review_or_cleanup(
-                self, key, review["source_reviewed_sha256"], body_sha
-            )
+            current = self.live_items[key]
+            if current != item:
+                audit.assert_preserved_or_rechecked(self, item, current)
             self.assertIsNone(review["before_sha256"])
             self.assertEqual(review["source_bundle_path"], BUNDLE)
             self.assertEqual(review["source_bundle_sha256"], digest((ROOT / BUNDLE).read_bytes()))
