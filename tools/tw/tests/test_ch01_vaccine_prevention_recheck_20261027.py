@@ -80,10 +80,17 @@ class Ch01VaccinePreventionRecheckTests(unittest.TestCase):
     def test_body_review_manifest_runtime_and_append_only_register_are_synchronized(self):
         current_evidence = read('localization/ch01-flu-refresh-20261103.json')
         current_evidence_items = {item['id']: item for item in current_evidence['items']}
+        current_ipd_evidence = read('localization/ch01-ipd-surveillance-refresh-20261215.json')
+        current_ipd_items = {item['id']: item for item in current_ipd_evidence['items']}
         for item_id in ITEM_IDS:
             with self.subTest(item=item_id):
                 evidence_item = self.evidence_items[item_id]
-                current_item = current_evidence_items[item_id] if item_id == 'TW-01-020' else evidence_item
+                if item_id == 'TW-01-020':
+                    current_item = current_evidence_items[item_id]
+                elif item_id == 'TW-01-022':
+                    current_item = current_ipd_items[item_id]
+                else:
+                    current_item = evidence_item
                 runtime_item = self.items[item_id]
                 manifest_item = self.manifest[item_id]
                 review_path = f'localization/reviews/{item_id}.json'
@@ -125,7 +132,7 @@ class Ch01VaccinePreventionRecheckTests(unittest.TestCase):
                 prior_rows = [row for row in self.rows if row['id'] == item_id and row in self.base_rows]
                 expected_prior_rows = [row for row in self.base_rows if row['id'] == item_id]
                 self.assertEqual(prior_rows, expected_prior_rows)
-                if item_id != 'TW-01-020':
+                if item_id not in {'TW-01-020', 'TW-01-022'}:
                     validate_recheck_history(ROOT, record, runtime_item)
 
     def test_sources_are_additive_and_stale_article_citations_are_retired_with_history(self):
@@ -209,8 +216,8 @@ class Ch01VaccinePreventionRecheckTests(unittest.TestCase):
         self.assertIn('57例', bodies['TW-01-020'])
         self.assertNotIn('123,820人次', bodies['TW-01-020'])
         self.assertNotIn('307例', bodies['TW-01-020'])
-        self.assertIn('220例', bodies['TW-01-022'])
-        self.assertIn('死亡27例', bodies['TW-01-022'])
+        # 220/27 remain assertions about the 2026-10-27 historical evidence above;
+        # the current runtime snapshot is verified by its later dated refresh test.
         self.assertNotIn('347例', bodies['TW-01-022'])
 
 

@@ -118,7 +118,13 @@ class UrbanFloodSafetyNavigationTests(unittest.TestCase):
             row["id"]: row for row in baseline_items.values()
             if not row["id"].startswith("TW-NAV-")
         }
-        self.assertEqual(current_core, baseline_core)
+        self.assertEqual(current_core.keys(), baseline_core.keys())
+        for item_id, baseline_item in baseline_core.items():
+            with self.subTest(core_id=item_id):
+                if current_core[item_id] == baseline_item:
+                    continue
+                from retroactive_audit import assert_preserved_or_rechecked
+                assert_preserved_or_rechecked(self, baseline_item, current_core[item_id])
         self.assertEqual(len(current_core), len(baseline_core))
         manifest_ids = {row["id"] for row in read_json("localization/manifest.json")["entries"]}
         self.assertNotIn(ITEM_ID, manifest_ids)
