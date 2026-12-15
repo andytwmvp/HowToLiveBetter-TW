@@ -139,9 +139,17 @@ class Ch01IpdSurveillanceRefreshTests(unittest.TestCase):
         self.assertEqual(self.batch["counts_after"]["core_completed"], 358)
         self.assertEqual(self.batch["counts_after"]["core_total"], 765)
         self.assertEqual(self.batch["counts_after"]["substantive_rechecks"], 501)
-        self.assertEqual(self.batch["counts_after"]["runtime_sources"], len(self.runtime["sources"]))
-        self.assertEqual(self.batch["counts_after"]["source_registry"], live["registry_sources"])
-        self.assertEqual(self.batch["counts_after"]["json_files_checked"], live["json_files_checked"])
+        # Batch counts describe this historical change; later batches can add records.
+        base_coverage = json.loads(git_bytes(f"{BASE}:localization/tw-edition/coverage.json"))
+        after = self.batch["counts_after"]
+        self.assertEqual(after["runtime_sources"], len(base_sources) + 1)
+        self.assertEqual(after["source_registry"], base_coverage["registry_sources"] + 1)
+        self.assertEqual(after["json_files_checked"], base_coverage["json_files_checked"] + 2)
+        self.assertEqual(after["substantive_rechecks"], len(self.prior_register["substantive_rechecks"]) + 1)
+        self.assertGreaterEqual(len(self.runtime["sources"]), after["runtime_sources"])
+        self.assertGreaterEqual(live["registry_sources"], after["source_registry"])
+        self.assertGreaterEqual(live["json_files_checked"], after["json_files_checked"])
+        self.assertGreaterEqual(len(self.register["substantive_rechecks"]), after["substantive_rechecks"])
         self.assertFalse(coverage["publication_ready"])
         self.assertFalse(self.batch["counts_after"]["publication_ready"])
 
