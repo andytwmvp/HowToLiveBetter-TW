@@ -65367,6 +65367,133 @@
       "source_bundle_sha256": "76690b2e6a70f9f4b2074ca9a450e962cac1cdad4b117b7d2f702c6e0c4e81bd",
       "review_method": "重讀原作固定ID、台灣正文、2026-11-24前次review與既有來源。2026-12-14重新檢視台灣2024食物過敏指引、彰基與消防署台灣急救案例、ASCIA姿勢頁、台灣急診醫學會通訊及Yao健保研究；另查食藥署藥品許可ZIP與供應資訊頁、健保署2026-11-28藥品CSV、現行藥事法施行細則第3條，以及台大醫院會議摘要。逐一記錄原文可支持的主張；不以藥證或恢復供應公告推定現貨，不以特定產品未出現在健保清單推定腎上腺素所有劑型均未給付，不將單中心未說明分母的急診數值外推為全台發生率。急救姿勢和處置仍以立即求援119及個人醫療計畫為主；未取得具名專業審閱。",
       "review_sha256": "8b584eeea4bc3f1674cece11bb355c9dc0006c0a97721958e1d87159b57d75f1"
+    },
+    {
+      "id": "TW-01-022",
+      "title": "成人肺炎鏈球菌疫苗依2026年新制及接種史安排，不再套用舊的兩劑接種方式",
+      "before_sha256": "60be83704aa21c362114eb9d61a460ac46106265166c32e8e614c577eb006505",
+      "after_sha256": "998fdbfb224f179eaf4c5975f444090b0bb107450391360b851bdfe5eb5f0c1e",
+      "prior_revision": "7d0e709126129ab5cf277618c46850f65f6026ce",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "471cdbce138b9b2c0981af3c4c9a3fb8bc981e7271591a3ae7ce8885e2651750",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "7e7779b59b4458b36c911542809757a89dcac85ba0304fd146aae650a3ce47b6",
+      "reviewed_at": "2026-12-15",
+      "review_due_at": "2027-01-15",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_ipd_202608",
+        "ch01_ipd_qa_202608",
+        "ch01_cdc_ipd_nidss_20261215"
+      ],
+      "previous_source_ids": [
+        "ch01_ipd_202608",
+        "ch01_ipd_qa_202608",
+        "ch01_cdc_ipd_nidss_20261027"
+      ],
+      "new_source_ids": [
+        "ch01_cdc_ipd_nidss_20261215"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch01_cdc_ipd_nidss_20261027",
+          "replacement_ids": [
+            "ch01_cdc_ipd_nidss_20261215"
+          ],
+          "reason": "以NIDSS 2026-12-15最新可讀截點更新正文現況數；原2026-10-27來源物件保留在runtime作為歷史快照，不再支持現行統計。",
+          "prior_source_sha256": "f371263ae6e320cc4fc09bb72299d1a497607a2fe0495a3e8e67dcb5dc60250f"
+        }
+      ],
+      "source_records_reused": [
+        "ch01_ipd_202608",
+        "ch01_ipd_qa_202608"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_ipd_202608",
+          "url": "https://www.cdc.gov.tw/Category/ListContent/Hh094B49-DRwe2RR4eFfrQ?uaId=vwMq9VkXIaV7FHyJgpk-5w",
+          "claim": "2026-08-10起，成人公費提供一劑PCV20或PCV21；政策轉換取代原本以PCV13加PPV23作為所有成人預設的做法。",
+          "supporting_passage": "疾管署公告說明2026-01-15起提供PCV20，並自2026-08-10起增加PCV21供符合資格者選擇；這是政策生效日期，不代表所有人適用相同接種方案。",
+          "accessed_at": "2026-12-15",
+          "retrieval_method": "2026-12-15直接重讀疾管署政策公告，核對公告內容與2026-08-10生效日。"
+        },
+        {
+          "source_id": "ch01_ipd_qa_202608",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/CY4qDyIrTM1YPhfOHX-76g",
+          "claim": "公費對象、疫苗種類及接種史銜接依疾管署2026-08-10起適用的Q&A判斷；疫苗種類、間隔、8週例外與65歲前高風險者後續處理須分開核對。",
+          "supporting_passage": "Q1列明年齡及高風險資格，Q2列PCV20或PCV21，Q3/Q4列接種史與間隔分流，Q10說明已完成接種後的特定例外；Q&A頁最後更新日2026-08-07。",
+          "accessed_at": "2026-12-15",
+          "retrieval_method": "2026-12-15直接重讀疾管署Q&A，核對Q1至Q4及Q10；沒有把政策資格或疫苗劑次泛化為個別醫療建議。"
+        },
+        {
+          "source_id": "ch01_cdc_ipd_nidss_20261215",
+          "url": "https://nidss.cdc.gov.tw/nndss/disease?id=0412",
+          "claim": "NIDSS依發病日表列2026年全國本土及境外移入IPD確定病例260例、累計死亡36人；最近一例發病日為2026-12-10，頁面更新時間為2026-12-15 07:16。",
+          "supporting_passage": "NIDSS頁面表格標示「全國侵襲性肺炎鏈球菌感染症本土病例及境外移入病例統計表-依發病日」，列最近一例發病日2026/12/10、2026年累計260例及今年累計死亡36人；說明資料由系統自動產生、可能修正，累計數依選定日期種類統計。",
+          "accessed_at": "2026-12-15",
+          "retrieval_method": "2026-12-15直接讀取疾管署NIDSS頁面表格與方法說明，確認頁面更新時間和日期種類；不將病例數當個人風險或以死亡/病例比推算致死率。"
+        }
+      ],
+      "frequency_assessment": "疾管署NIDSS依發病日統計，全國本土及境外移入IPD確定病例；頁面於2026-12-15 07:16更新，列出2026年累計260例、累計死亡36人，最近一例發病日2026-12-10。這些是行政監測累計數，沒有一般人口或人時分母，且會因更新或修正變動；不換算個人發生率、不代表所有肺炎或所有肺鏈感染，也不以死亡數除病例數推算個案致死率。",
+      "statistics_assessed": [
+        {
+          "indicator": "2026年全國IPD依發病日累計確定病例",
+          "period": "2026年度；NIDSS頁面更新至2026-12-15 07:16，最近一例發病日2026-12-10",
+          "scope": "臺灣全國；本土及境外移入",
+          "population": "疾管署NIDSS表列侵襲性肺炎鏈球菌感染症確定病例",
+          "numerator": 260,
+          "denominator": null,
+          "denominator_description": "該監測表未提供一般人口、疫苗接種人口或人時分母。",
+          "unit": "例",
+          "event_definition": "NIDSS全國本土及境外移入侵襲性肺炎鏈球菌感染症確定病例表列數，依發病日查詢；不等於所有肺炎或所有肺炎鏈球菌感染。",
+          "data_type": "中央政府行政監測統計，系統自動產生",
+          "method": "選擇NIDSS發病日統計；依官方頁面標示的年度累計值，不自行加總年週數。",
+          "source_ids": [
+            "ch01_cdc_ipd_nidss_20261215"
+          ],
+          "source_accessed_at": "2026-12-15",
+          "limitations": "未提供可換算個人發生率所需的一般人口或人時分母；數值可能因系統更新或補正變動。"
+        },
+        {
+          "indicator": "2026年IPD頁面列示的年度累計死亡數",
+          "period": "2026年度；NIDSS頁面更新至2026-12-15 07:16",
+          "scope": "疾管署NIDSS侵襲性肺炎鏈球菌感染症全國統計頁",
+          "population": "NIDSS該疾病頁面所列年度累計死亡數",
+          "numerator": 36,
+          "denominator": null,
+          "denominator_description": "該頁未提供可用於死亡率或個案致死率計算的對應人口、人時或連結病例世代分母。",
+          "unit": "人",
+          "event_definition": "NIDSS疾病頁面列示的今年累計死亡數；依所選日期種類統計，與病例累計數分列，不以兩者直接相除。",
+          "data_type": "中央政府行政監測統計，系統自動產生",
+          "method": "直接讀取頁面年度累計死亡欄位及其統計方法說明。",
+          "source_ids": [
+            "ch01_cdc_ipd_nidss_20261215"
+          ],
+          "source_accessed_at": "2026-12-15",
+          "limitations": "死亡件數不是個人死亡風險；沒有定義清楚且連結的病例世代與追蹤時間，不由死亡數/病例數推算個案致死率。"
+        }
+      ],
+      "limits": [
+        "NIDSS累計數依所選日期種類統計，並可能因後續更新或修正而變動；這不是所有肺炎或所有肺炎鏈球菌感染的統計。",
+        "頁面所列病例與死亡數沒有一般人口或人時分母，不是個人發生率；死亡數與病例數也不能直接相除當作個案致死率。",
+        "疫苗資格、劑次銜接、特殊接種史及個人禁忌仍須依疾管署當期規定，由衛生所、合約院所或醫師確認。",
+        "本次為AI輔助官方來源核對，未取得感染科、疫苗或公共衛生統計專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "感染科或疫苗專業",
+          "公共衛生統計方法"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-022.json",
+      "review_sha256": "2e0ba0ab4eb8ea01ff844730320dcde0397b11e2ceaad1761fefaefdc4dedb4a",
+      "source_reviewed_sha256": "998fdbfb224f179eaf4c5975f444090b0bb107450391360b851bdfe5eb5f0c1e",
+      "taiwan_context": "臺灣成人公費肺鏈政策目前依年齡、原住民身分、指定IPD高風險資格及既往接種史分流；本次維持此在地接種指引，僅更新全國監測截點。監測為本土與境外移入確定病例數，不是所有肺炎或所有肺鏈感染。",
+      "changes": "將NIDSS統計從2026-10-27截點更新為2026-12-15 07:16頁面資料：2026年依發病日累計IPD確定病例260例、頁面列累計死亡36人，最近發病日2026-12-10；明確標示行政監測累計、無人口／人時分母、系統會修正且不可推算個人發生率或個案致死率。重新核對2026-08-10起適用的成人疫苗政策與Q&A，未發現需改動接種史分流。"
     }
   ],
   "reader_copy_cleanups": [

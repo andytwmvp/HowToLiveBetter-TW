@@ -110,7 +110,7 @@ class AnaphylaxisAccessRecheckTests(unittest.TestCase):
         old_rows = baseline_register["substantive_rechecks"]
         current_rows = self.register["substantive_rechecks"]
         self.assertEqual(current_rows[:len(old_rows)], old_rows)
-        self.assertEqual(current_rows[len(old_rows):], [self.record])
+        self.assertEqual(current_rows[len(old_rows):len(old_rows) + 1], [self.record])
         self.assertEqual(self.batch["items"], [self.record])
         audit.validate_recheck_history(ROOT, self.record, self.item)
 
