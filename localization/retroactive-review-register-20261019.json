@@ -66936,6 +66936,355 @@
       "source_reviewed_sha256": "5cb4b2b3420036c06d3b82e0d2ba4addf20cb79256eb458f4f66ec2fd900ae5f",
       "taiwan_context": "區分嬰兒洗澡建議水溫與兒童防燙上限，補充頭頸支撐及全程扶持，更新國健署文章入口。",
       "changes": "區分嬰兒洗澡建議水溫與兒童防燙上限，補充頭頸支撐及全程扶持，更新國健署文章入口。"
+    },
+    {
+      "id": "TW-34-001",
+      "title": "感冒藥、止痛藥併用前，先確認是否重複服用含乙醯胺酚的藥品",
+      "before_sha256": "9b96dd337cb591343f988bea4a5c75d7d6cdd145e5eea49f57d922a0385616e7",
+      "after_sha256": "0847ae704e7000eb5b40d5691d6265d0e6f5600d55949bc58bcdb53808e6f9c3",
+      "prior_revision": "5a78541bc2c4f8718fe617829913e10aa8930057",
+      "prior_reviewed_at": "2026-11-21",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b9dc0d1ee1cf55ff3a34275ab8c801224ee28c41d3df1ccc47f4a2b05a990edd",
+      "prior_review_due_at": "2027-02-21",
+      "prior_source_reviewed_sha256": "caf5b021c03c50f8a21984e524f4604fee49ed4d4053b6a6fe0ecb1b56bdbb9c",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw34_tfda_acetaminophen_2024",
+        "tw34_mohw_acetaminophen_label",
+        "ch01_vghtpe_poison_hotline_20261108",
+        "ch13_pcc_poison_20261103",
+        "tw34_tfda_shared_medicines_2026"
+      ],
+      "previous_source_ids": [
+        "tw34_tfda_acetaminophen_2024",
+        "tw34_mohw_acetaminophen_label",
+        "ch01_vghtpe_poison_hotline_20261108",
+        "ch13_pcc_poison_20261103"
+      ],
+      "new_source_ids": [
+        "tw34_tfda_shared_medicines_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw34_tfda_acetaminophen_2024",
+        "tw34_mohw_acetaminophen_label",
+        "ch01_vghtpe_poison_hotline_20261108",
+        "ch13_pcc_poison_20261103"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw34_tfda_acetaminophen_2024",
+          "title": "衛生福利部食品藥物管理署：聽說吃退燒藥會傷肝，這是真的嗎？（維護至2024-12-31）",
+          "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=22396",
+          "claim": "食藥署指出複方感冒、止痛及退燒藥可能含乙醯胺酚，使用前核對成分並避免自行併用；過量可能造成肝損傷，並提醒肝病或飲酒者使用前先諮詢醫療專業人員。",
+          "supporting_passage": "食藥署指出複方感冒、止痛及退燒藥可能含乙醯胺酚，使用前核對成分並避免自行併用；過量可能造成肝損傷，並提醒肝病或飲酒者使用前先諮詢醫療專業人員。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw34_mohw_acetaminophen_label",
+          "title": "衛生福利部：乙醯胺酚藥品用藥安全資訊（2014年官方說明）",
+          "url": "https://mohw.gov.tw/cp-2652-22349-1.html",
+          "claim": "衛福部說明核准乙醯胺酚藥品仿單載明不可同時服用其他含乙醯胺酚藥品、不可超過建議劑量；意外過量應立即聯絡醫師或毒物處理中心，即使尚無症狀仍須接受醫療照護。",
+          "supporting_passage": "衛福部說明核准乙醯胺酚藥品仿單載明不可同時服用其他含乙醯胺酚藥品、不可超過建議劑量；意外過量應立即聯絡醫師或毒物處理中心，即使尚無症狀仍須接受醫療照護。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "ch01_vghtpe_poison_hotline_20261108",
+          "title": "臺北榮總毒藥物防治諮詢中心：24小時聯絡方式",
+          "url": "https://www.pcc-vghtpe.tw/active-detail1259.htm",
+          "claim": "頁首列02-2871-7121及02-2875-7525分機85500為24小時諮詢聯絡方式；正文確認02-2871-7121為全年無休免費諮詢。",
+          "supporting_passage": "頁首列02-2871-7121及02-2875-7525分機85500為24小時諮詢聯絡方式；正文確認02-2871-7121為全年無休免費諮詢。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "ch13_pcc_poison_20261103",
+          "title": "臺北榮總毒藥物防治諮詢中心：中毒處置",
+          "url": "https://www.pcc-vghtpe.tw/active-detail1260.htm",
+          "claim": "頁面列出24小時諮詢電話02-2871-7121或02-2875-7525分機85500；昏迷、呼吸異常或抽搐應撥119，依接觸途徑處置，不催吐並記下暴露時間與症狀。",
+          "supporting_passage": "頁面列出24小時諮詢電話02-2871-7121或02-2875-7525分機85500；昏迷、呼吸異常或抽搐應撥119，依接觸途徑處置，不催吐並記下暴露時間與症狀。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw34_tfda_shared_medicines_2026",
+          "title": "食藥署：過年不舒服別亂吃藥！「好心分享」小心變健康地雷",
+          "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t624125",
+          "claim": "含乙醯胺酚的止痛藥與感冒熱飲或退燒藥可能重複用藥；用藥前應核對成分、病史與現用藥。",
+          "supporting_passage": "含乙醯胺酚的止痛藥與感冒熱飲或退燒藥可能重複用藥；用藥前應核對成分、病史與現用藥。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        }
+      ],
+      "frequency_assessment": "未找到可按此條所述用藥行為、年齡及病史計算個人風險的臺灣全國一致暴露分母；通報量、單院病例與仿單警語不能直接換算發生率。",
+      "statistics_assessed": [],
+      "limits": [
+        "未找到可按此條所述用藥行為、年齡及病史計算個人風險的臺灣全國一致暴露分母；通報量、單院病例與仿單警語不能直接換算發生率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床毒物",
+          "臨床藥學",
+          "肝膽醫學"
+        ]
+      },
+      "review_path": "localization/reviews/TW-34-001.json",
+      "review_sha256": "13b11e96da3bef57710ccc6f86708b411b69afa4b068794341806c52e36d97f3",
+      "source_reviewed_sha256": "0847ae704e7000eb5b40d5691d6265d0e6f5600d55949bc58bcdb53808e6f9c3",
+      "taiwan_context": "核對複方藥與感冒熱飲重複成分、疑似過量求助及毒物中心入口，補上容易忽略的熱飲劑型。",
+      "changes": "核對複方藥與感冒熱飲重複成分、疑似過量求助及毒物中心入口，補上容易忽略的熱飲劑型。"
+    },
+    {
+      "id": "TW-34-002",
+      "title": "孩子發燒時，依藥袋與產品標示給藥；液體藥使用專用量具",
+      "before_sha256": "3722fbb78163b30cdf412153cd677412d0e8c397fb04d7381b2259a554f678a2",
+      "after_sha256": "48dde158f20a3e211f145f620648a0f4c1865b7f7bd81d2fc35b9decb23da25e",
+      "prior_revision": "5a78541bc2c4f8718fe617829913e10aa8930057",
+      "prior_reviewed_at": "2026-11-21",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2cf6cedeab8743e31383b3dbfb0deffb3ece75232824e5b7b64ec582be39b2fc",
+      "prior_review_due_at": "2027-02-21",
+      "prior_source_reviewed_sha256": "46653d1ee680d292b5e56fb0dd4c1a9625f52e754b3bfd66a837f09b95313e79",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw34_nhri_pids_fever_2018",
+        "tw34_pids_fever_2019",
+        "tw34_tfda_child_med_2026"
+      ],
+      "previous_source_ids": [
+        "tw34_hpa_child_health_handbook_2025",
+        "tw34_pids_fever_2019",
+        "tw34_tfda_child_med_2026"
+      ],
+      "new_source_ids": [
+        "tw34_nhri_pids_fever_2018"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw34_hpa_child_health_handbook_2025",
+          "reason": "以直接支持兒童發燒處置主張的專業建議替換一般手冊入口。",
+          "replacement_ids": [
+            "tw34_nhri_pids_fever_2018"
+          ],
+          "prior_source_sha256": "6c033e7cac83eb9ee7f79ec912bf54b107988663e28a6341866ecd255a0400c0"
+        }
+      ],
+      "source_records_reused": [
+        "tw34_pids_fever_2019",
+        "tw34_tfda_child_med_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw34_nhri_pids_fever_2018",
+          "title": "國衛院與台灣兒童感染症醫學會：兒童發燒處置建議（2018年修訂）",
+          "url": "https://chrc.nhri.edu.tw/professionals/clinical_recommendation/2018/Rec10002.html",
+          "claim": "建議指出發燒不一定需要退燒藥，18歲以下不應以阿斯匹靈或其他水楊酸製劑退燒；脫水與持續嘔吐時使用非類固醇藥須注意。",
+          "supporting_passage": "建議指出發燒不一定需要退燒藥，18歲以下不應以阿斯匹靈或其他水楊酸製劑退燒；脫水與持續嘔吐時使用非類固醇藥須注意。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw34_pids_fever_2019",
+          "title": "台灣兒童感染症醫學會、國家衛生研究院兒童醫學及健康研究中心：兒童發燒衛教（2019）",
+          "url": "https://www.pids.org.tw/image/files/health/%E5%85%92%E7%AB%A5%E7%99%BC%E7%87%92%E8%A1%9B%E6%95%99-%E7%AC%AC%E4%B8%80%E7%89%8820190216.pdf",
+          "claim": "台灣兒童發燒衛教列明未滿三個月嬰兒發燒及多項意識、呼吸、痙攣、脫水等危險徵象須儘速由兒科專科醫師診治，並提醒18歲以下不可用阿斯匹靈或其他水楊酸製劑退燒。",
+          "supporting_passage": "台灣兒童發燒衛教列明未滿三個月嬰兒發燒及多項意識、呼吸、痙攣、脫水等危險徵象須儘速由兒科專科醫師診治，並提醒18歲以下不可用阿斯匹靈或其他水楊酸製劑退燒。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw34_tfda_child_med_2026",
+          "title": "衛生福利部食品藥物管理署：幼兒用藥指南：守護幼兒的用藥安全（維護2026-06-25）",
+          "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=51581&sid=13694",
+          "claim": "食藥署說明兒童用藥需考量年齡、體重與製劑，應依醫師或藥師建議使用兒童專用製劑，並以附帶量具或餵藥器精準量取；不可自行給兒童使用成人或他人剩餘藥品。",
+          "supporting_passage": "食藥署說明兒童用藥需考量年齡、體重與製劑，應依醫師或藥師建議使用兒童專用製劑，並以附帶量具或餵藥器精準量取；不可自行給兒童使用成人或他人剩餘藥品。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        }
+      ],
+      "frequency_assessment": "未找到可按此條所述用藥行為、年齡及病史計算個人風險的臺灣全國一致暴露分母；通報量、單院病例與仿單警語不能直接換算發生率。",
+      "statistics_assessed": [],
+      "limits": [
+        "未找到可按此條所述用藥行為、年齡及病史計算個人風險的臺灣全國一致暴露分母；通報量、單院病例與仿單警語不能直接換算發生率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒科",
+          "臨床藥學",
+          "急診毒物"
+        ]
+      },
+      "review_path": "localization/reviews/TW-34-002.json",
+      "review_sha256": "6c3f02adbeadf62494f8fcdd787427966371da9b9a17aee44966c85c851cd548",
+      "source_reviewed_sha256": "48dde158f20a3e211f145f620648a0f4c1865b7f7bd81d2fc35b9decb23da25e",
+      "taiwan_context": "核對兒童發燒、退燒藥與量具來源，更新兒科建議入口，明確區分立即就醫與危急時求援，補上吐藥後不可自行補服。",
+      "changes": "核對兒童發燒、退燒藥與量具來源，更新兒科建議入口，明確區分立即就醫與危急時求援，補上吐藥後不可自行補服。"
+    },
+    {
+      "id": "TW-34-003",
+      "title": "使用布洛芬等非類固醇抗發炎藥前，先確認胃腸、腎臟風險與其他用藥",
+      "before_sha256": "70e0d57005f18a971b574d5867132e768d15f6993c1588ea55635f234ae69a70",
+      "after_sha256": "ec2aedb0fd5462678ca02e7398838f31b85a48e2049dded5c771a0dde1777b5c",
+      "prior_revision": "5a78541bc2c4f8718fe617829913e10aa8930057",
+      "prior_reviewed_at": "2026-11-21",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "02b0c380ca59f22b5026b5523207d7faf26d9a099b49018791722dc57478780e",
+      "prior_review_due_at": "2027-02-21",
+      "prior_source_reviewed_sha256": "46b647cd8cd88f03465aa044991808376538e876c6753fa42725bd041ed4f948",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw34_tfda_nsaid_2024",
+        "tw34_tfda_diclofenac_label",
+        "tw34_hch_nsaid_kidney_2022"
+      ],
+      "previous_source_ids": [
+        "tw34_tfda_nsaid_2024",
+        "tw34_tfda_diclofenac_label"
+      ],
+      "new_source_ids": [
+        "tw34_hch_nsaid_kidney_2022"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw34_tfda_nsaid_2024",
+        "tw34_tfda_diclofenac_label"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw34_tfda_nsaid_2024",
+          "title": "衛生福利部食品藥物管理署：肌肉痠痛怎麼辦？食藥署教您緩解之道！（2024-09-20）",
+          "url": "https://www.fda.gov.tw/tc/PublishOtherEpaperContent.aspx?id=1527&r=251919800&tid=4891",
+          "claim": "食藥署提醒非類固醇抗發炎藥可能造成胃腸潰瘍或出血；有消化性潰瘍、使用抗凝血劑或併用造成胃部不適藥物者，使用前應由醫師診治，購買非處方止痛藥時應告知藥師其他用藥。",
+          "supporting_passage": "食藥署提醒非類固醇抗發炎藥可能造成胃腸潰瘍或出血；有消化性潰瘍、使用抗凝血劑或併用造成胃部不適藥物者，使用前應由醫師診治，購買非處方止痛藥時應告知藥師其他用藥。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw34_tfda_diclofenac_label",
+          "title": "衛生福利部食品藥物管理署：含diclofenac成分口服劑型藥品中文仿單修訂附件（公開標示資料）",
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f636694231200509957",
+          "claim": "食藥署公開的diclofenac仿單附件指出NSAID可能造成嚴重胃腸潰瘍、出血或穿孔，風險因子包含既往潰瘍或胃腸出血、合併口服類固醇或抗凝血劑、長期使用、年長及整體健康不佳；並列出黑便、吐血、少尿等不良反應及抗凝血、利尿劑等交互作用警語。",
+          "supporting_passage": "食藥署公開的diclofenac仿單附件指出NSAID可能造成嚴重胃腸潰瘍、出血或穿孔，風險因子包含既往潰瘍或胃腸出血、合併口服類固醇或抗凝血劑、長期使用、年長及整體健康不佳；並列出黑便、吐血、少尿等不良反應及抗凝血、利尿劑等交互作用警語。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw34_hch_nsaid_kidney_2022",
+          "title": "新竹臺大分院：談談止痛藥",
+          "url": "https://www.hch.gov.tw/?aid=626&iid=1309&page_name=detail&pid=81",
+          "claim": "嘔吐、腹瀉造成體液不足，以及有腎病、心衰竭或使用利尿劑等藥物者，使用NSAID前須注意腎損傷風險。",
+          "supporting_passage": "嘔吐、腹瀉造成體液不足，以及有腎病、心衰竭或使用利尿劑等藥物者，使用NSAID前須注意腎損傷風險。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        }
+      ],
+      "frequency_assessment": "未找到可按此條所述用藥行為、年齡及病史計算個人風險的臺灣全國一致暴露分母；通報量、單院病例與仿單警語不能直接換算發生率。",
+      "statistics_assessed": [],
+      "limits": [
+        "未找到可按此條所述用藥行為、年齡及病史計算個人風險的臺灣全國一致暴露分母；通報量、單院病例與仿單警語不能直接換算發生率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床藥學",
+          "腸胃醫學",
+          "腎臟醫學"
+        ]
+      },
+      "review_path": "localization/reviews/TW-34-003.json",
+      "review_sha256": "c9c9368b2dc6c5779acfb77c299c2236e3d6bbc5bec4c3646f46c6cd762bf852",
+      "source_reviewed_sha256": "ec2aedb0fd5462678ca02e7398838f31b85a48e2049dded5c771a0dde1777b5c",
+      "taiwan_context": "核對胃腸與腎臟警語、交互作用和個別藥品限制，補上脫水時先詢問醫藥人員。",
+      "changes": "核對胃腸與腎臟警語、交互作用和個別藥品限制，補上脫水時先詢問醫藥人員。"
+    },
+    {
+      "id": "TW-34-004",
+      "title": "幼兒感冒先由醫師評估，不自行選用綜合感冒藥",
+      "before_sha256": "39b30f421c36f21d2cdc14275305a658e1ff1266c67ab6008252912c1ac74ede",
+      "after_sha256": "e0dd330184fa741ded88fdc36605da9b55915d78a1d05b3c23fee7b5ed6a9612",
+      "prior_revision": "5a78541bc2c4f8718fe617829913e10aa8930057",
+      "prior_reviewed_at": "2026-11-21",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7af409df876735deb9177b7c0693223fb3537d0e3b1681356049cff789766d57",
+      "prior_review_due_at": "2027-02-21",
+      "prior_source_reviewed_sha256": "39b30f421c36f21d2cdc14275305a658e1ff1266c67ab6008252912c1ac74ede",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw34_tfda_combo_cold_2024",
+        "tw34_tfda_child_med_2026"
+      ],
+      "previous_source_ids": [
+        "tw34_tfda_combo_cold_2024",
+        "tw34_tfda_child_med_2026"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw34_tfda_combo_cold_2024",
+        "tw34_tfda_child_med_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw34_tfda_combo_cold_2024",
+          "title": "衛生福利部食品藥物管理署：綜合感冒藥百百種！如何正確挑選安全使用？（2024-10-04）",
+          "url": "https://www.fda.gov.tw/TC/PublishOtherEpaperContent.aspx?id=1529&r=274217129&tid=4909",
+          "claim": "食藥署指出綜合感冒藥用於緩解症狀而非治癒感染；六歲以下幼童應就醫治療；不同品牌劑量與頻率不同，須閱讀外盒及仿單，服用三天仍未改善應儘速就醫。",
+          "supporting_passage": "食藥署指出綜合感冒藥用於緩解症狀而非治癒感染；六歲以下幼童應就醫治療；不同品牌劑量與頻率不同，須閱讀外盒及仿單，服用三天仍未改善應儘速就醫。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        },
+        {
+          "source_id": "tw34_tfda_child_med_2026",
+          "title": "衛生福利部食品藥物管理署：幼兒用藥指南：守護幼兒的用藥安全（維護2026-06-25）",
+          "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=51581&sid=13694",
+          "claim": "食藥署說明兒童用藥需考量年齡、體重與製劑，應依醫師或藥師建議使用兒童專用製劑，並以附帶量具或餵藥器精準量取；不可自行給兒童使用成人或他人剩餘藥品。",
+          "supporting_passage": "食藥署說明兒童用藥需考量年齡、體重與製劑，應依醫師或藥師建議使用兒童專用製劑，並以附帶量具或餵藥器精準量取；不可自行給兒童使用成人或他人剩餘藥品。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "本次查閱官方文章、專業建議或仿單正文，核對對應主張與適用限制。"
+        }
+      ],
+      "frequency_assessment": "未找到可按此條所述用藥行為、年齡及病史計算個人風險的臺灣全國一致暴露分母；通報量、單院病例與仿單警語不能直接換算發生率。",
+      "statistics_assessed": [],
+      "limits": [
+        "未找到可按此條所述用藥行為、年齡及病史計算個人風險的臺灣全國一致暴露分母；通報量、單院病例與仿單警語不能直接換算發生率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒科",
+          "臨床藥學"
+        ]
+      },
+      "review_path": "localization/reviews/TW-34-004.json",
+      "review_sha256": "8cbbecf8918cc4a5b45c1e7d6d99e42f19c3446aafc31d7184b176217600257e",
+      "source_reviewed_sha256": "e0dd330184fa741ded88fdc36605da9b55915d78a1d05b3c23fee7b5ed6a9612",
+      "taiwan_context": "核對幼兒感冒用藥及食藥署三天建議的持續服藥條件，修正病因描述與警訊就醫分流。",
+      "changes": "核對幼兒感冒用藥及食藥署三天建議的持續服藥條件，修正病因描述與警訊就醫分流。"
     }
   ],
   "reader_copy_cleanups": [

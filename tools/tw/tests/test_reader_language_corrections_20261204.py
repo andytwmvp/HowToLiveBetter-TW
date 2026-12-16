@@ -173,23 +173,34 @@ class ReaderLanguageCorrections20261204Tests(unittest.TestCase):
                 body_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
                 review = load_json(f"localization/reviews/{item_id}.json")
                 self.assertEqual(review["target_sha256"], body_sha)
-                # The current review points to the latest cleanup edge for this
-                # item; this batch's earlier edge is independently replayed above.
                 latest_cleanup = next(
                     row
                     for row in reversed(self.register["reader_copy_cleanups"])
                     if row["id"] == item_id
                 )
-                self.assertEqual(
-                    review["reader_copy_cleanup"],
-                    {
-                        key: latest_cleanup[key]
-                        for key in (
-                            "transform", "before_sha256", "after_sha256",
-                            "before_reader_sha256", "after_reader_sha256",
-                        )
-                    },
-                )
+                expected_cleanup = {
+                    key: latest_cleanup[key]
+                    for key in (
+                        "transform", "before_sha256", "after_sha256",
+                        "before_reader_sha256", "after_reader_sha256",
+                    )
+                }
+                if review.get("reader_copy_cleanup") is not None:
+                    self.assertEqual(review["reader_copy_cleanup"], expected_cleanup)
+                else:
+                    # A later substantive review supersedes the copy-only
+                    # pointer. Its append-only record must preserve the exact
+                    # prior review hash, while this cleanup remains verifiable
+                    # from its immutable historical revision above.
+                    current_review_sha = hashlib.sha256(
+                        (ROOT / f"localization/reviews/{item_id}.json")
+                        .read_bytes()
+                    ).hexdigest()
+                    latest_recheck = next(
+                        row for row in reversed(self.register["substantive_rechecks"])
+                        if row["id"] == item_id and row.get("after_sha256") == body_sha
+                    )
+                    self.assertEqual(latest_recheck["review_sha256"], current_review_sha)
 
     def test_navigation_edits_match_the_recorded_base_and_current_files(self):
         self.assertEqual(
