@@ -590,7 +590,10 @@ class RetroactiveAuditTests(unittest.TestCase):
             items["TW-01-013"]["body"],
         )
         self.assertIn("不能視為臺灣目前盛行率", items["TW-01-029"]["body"])
-        self.assertIn("2021年結果", items["TW-01-044"]["body"])
+        # Preserve the statistical meaning through later substantive rechecks.
+        af_body = items["TW-01-044"]["body"]
+        for evidence in ("2021年", "32,817例", "169.06", "112.38", "10萬人年", "不能當成心悸者個人機率"):
+            self.assertIn(evidence, af_body)
         self.assertNotIn("罰則依物品、來源地、行為及現行法令判斷，罰則", items["TW-21-013"]["body"])
         self.assertNotIn("本篇另核對", items["TW-NAV-011"]["body"])
         self.assertNotIn("人民幣改標新臺幣", items["TW-07-009"]["body"])
