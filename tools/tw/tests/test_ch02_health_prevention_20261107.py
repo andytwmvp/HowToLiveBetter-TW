@@ -51,22 +51,28 @@ def read_json(path):
 
 
 def base_json(path):
+    return base_json_at(BASE, path)
+
+
+def base_json_at(revision, path):
     return json.loads(subprocess.check_output(
-        ["git", "show", f"{BASE}:{path}"], cwd=ROOT, text=True
+        ["git", "show", f"{revision}:{path}"], cwd=ROOT, text=True
     ))
 
 
 class ChapterTwoHealthPreventionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        # 此測試驗證首次發布及當時的來源，後續實質再審另由歷史鏈驗證。
+        cls.publication_snapshot = "355f2425ef139c092d012cdd2976a3f4e9fac8b3"
+        cls.runtime = cls.publication_json("localization/tw-edition/runtime.json")
         cls.items = {item["id"]: item for item in cls.runtime["items"]}
         cls.sources = {source["id"]: source for source in cls.runtime["sources"]}
         cls.manifest = {
-            item["id"]: item for item in read_json("localization/manifest.json")["entries"]
+            item["id"]: item for item in cls.publication_json("localization/manifest.json")["entries"]
         }
         cls.reviews = {
-            item_id: read_json(f"localization/reviews/{item_id}.json")
+            item_id: cls.publication_json(f"localization/reviews/{item_id}.json")
             for item_id in ITEM_IDS
         }
         cls.batch = read_json(BATCH_PATH)
@@ -75,6 +81,10 @@ class ChapterTwoHealthPreventionTests(unittest.TestCase):
         cls.coverage = read_json("localization/tw-edition/coverage.json")
         cls.readme = (ROOT / "locales/zh-TW/book/ch02/README.md").read_text(encoding="utf-8")
         cls.register = read_json("localization/retroactive-review-register-20261019.json")
+
+    @classmethod
+    def publication_json(cls, path):
+        return base_json_at(cls.publication_snapshot, path)
 
     def test_first_publications_have_hash_source_and_manifest_parity(self):
         self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
@@ -91,7 +101,7 @@ class ChapterTwoHealthPreventionTests(unittest.TestCase):
                 manifest = self.manifest[item_id]
                 batch = self.batch_items[item_id]
                 review = self.reviews[item_id]
-                raw = (ROOT / item["target_path"]).read_bytes()
+                raw = subprocess.check_output(["git", "show", f"{self.publication_snapshot}:{item['target_path']}"], cwd=ROOT)
                 body = raw.decode("utf-8")
                 digest = hashlib.sha256(raw).hexdigest()
 
@@ -176,9 +186,11 @@ class ChapterTwoHealthPreventionTests(unittest.TestCase):
         base_rechecks = base_register["substantive_rechecks"]
         current_rechecks = self.register["substantive_rechecks"]
         self.assertEqual(current_rechecks[:len(base_rechecks)], base_rechecks)
-        self.assertTrue(set(ITEM_IDS).isdisjoint(
-            row["id"] for row in current_rechecks
-        ))
+        snapshot_rechecks = self.publication_json(
+            "localization/retroactive-review-register-20261019.json"
+        )["substantive_rechecks"]
+        self.assertEqual(current_rechecks[:len(snapshot_rechecks)], snapshot_rechecks)
+        self.assertTrue(set(ITEM_IDS).isdisjoint(row["id"] for row in snapshot_rechecks))
 
     def test_betel_referral_source_refresh_is_append_only_and_hash_linked(self):
         item_id = "TW-02-008"
