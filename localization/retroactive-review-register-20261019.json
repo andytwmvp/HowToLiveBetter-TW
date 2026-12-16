@@ -67285,6 +67285,435 @@
       "source_reviewed_sha256": "e0dd330184fa741ded88fdc36605da9b55915d78a1d05b3c23fee7b5ed6a9612",
       "taiwan_context": "核對幼兒感冒用藥及食藥署三天建議的持續服藥條件，修正病因描述與警訊就醫分流。",
       "changes": "核對幼兒感冒用藥及食藥署三天建議的持續服藥條件，修正病因描述與警訊就醫分流。"
+    },
+    {
+      "id": "TW-01-010",
+      "title": "臺灣幼童搭車用對安全座椅：後向、增高墊與計程車法律差異",
+      "before_sha256": "5e26c8230ee6babe731fac4e140bcb458142f78c296d362bc2bc300d87506dc2",
+      "after_sha256": "e7fb9a6e9aa9f0b9591aee6eedb78291b07a3ef2ceec29ff661f85196bacc017",
+      "prior_revision": "b416141342587e5b5d0a4f361ece206b81b83529",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "812a33511bf17a6f9b39b348b198c3cfc227a1240a1cc27cc69a08659c0ffc02",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "5e26c8230ee6babe731fac4e140bcb458142f78c296d362bc2bc300d87506dc2",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_moj_child_restraint_2026",
+        "ch01_gazette_childseat_2020",
+        "ch01_moj_child_seatbelt_rule_2026",
+        "ch01_gazette_seatbelt_2022",
+        "ch01_aap_rear_facing_2020"
+      ],
+      "previous_source_ids": [
+        "ch01_moj_child_restraint_2026",
+        "ch01_gazette_childseat_2020",
+        "ch01_moj_child_seatbelt_rule_2026",
+        "ch01_gazette_seatbelt_2022"
+      ],
+      "new_source_ids": [
+        "ch01_aap_rear_facing_2020"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_moj_child_restraint_2026",
+        "ch01_gazette_childseat_2020",
+        "ch01_moj_child_seatbelt_rule_2026",
+        "ch01_gazette_seatbelt_2022"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_moj_child_restraint_2026",
+          "title": "全國法規資料庫：小型車附載幼童安全乘坐實施及宣導辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040038",
+          "claim": "現行辦法第2、4、5、14條：小型車範圍、2歲以下後向、2至4歲且18公斤以下安全椅、每椅一名與產品限制、4至12歲或18至36公斤兒童規則；營業小客車排除。",
+          "supporting_passage": "現行辦法第2、4、5、14條：小型車範圍、2歲以下後向、2至4歲且18公斤以下安全椅、每椅一名與產品限制、4至12歲或18至36公斤兒童規則；營業小客車排除。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_gazette_childseat_2020",
+          "title": "行政院公報：幼童安全乘坐辦法2020年修正與施行日期",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg026038/ch06/type1/gov50/num16/Eg.htm",
+          "claim": "第2、4、14條修正令發布日2020-03-02，該次條文自2020-09-01施行。",
+          "supporting_passage": "第2、4、14條修正令發布日2020-03-02，該次條文自2020-09-01施行。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_moj_child_seatbelt_rule_2026",
+          "title": "全國法規資料庫：汽車駕駛人及乘客繫安全帶實施及宣導辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040037",
+          "claim": "現行安全帶辦法第3、5、14條：較大兒童搭配合適座椅／增高墊和安全帶坐後座；對營業小客車後座特定兒童另有例外。",
+          "supporting_passage": "現行安全帶辦法第3、5、14條：較大兒童搭配合適座椅／增高墊和安全帶坐後座；對營業小客車後座特定兒童另有例外。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_gazette_seatbelt_2022",
+          "title": "行政院公報：安全帶辦法2022年修正與施行規定",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028144/ch06/type1/gov50/num22/Eg.htm",
+          "claim": "公報刊載交通部111年7月30日修正令；第14條規定自發布日施行。",
+          "supporting_passage": "公報刊載交通部111年7月30日修正令；第14條規定自發布日施行。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_aap_rear_facing_2020",
+          "title": "美國兒科學會 HealthyChildren：幼兒後向乘坐期限",
+          "url": "https://www.healthychildren.org/english/tips-tools/ask-the-pediatrician/pages/how-long-should-my-child-ride-rear-facing.aspx?form=HealthyChildren",
+          "claim": "美國兒科學會建議依座椅製造商後向身高或體重上限，儘可能維持後向；這是安全建議，並非臺灣法定年齡。",
+          "supporting_passage": "美國兒科學會建議依座椅製造商後向身高或體重上限，儘可能維持後向；這是安全建議，並非臺灣法定年齡。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        }
+      ],
+      "frequency_assessment": "沒有全國幼童乘車旅次、正確座椅使用與事故結果配對分母，不能估算個人風險或座椅效果百分比。",
+      "statistics_assessed": [],
+      "limits": [
+        "沒有全國幼童乘車旅次、正確座椅使用與事故結果配對分母，不能估算個人風險或座椅效果百分比。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒童乘車安全",
+          "交通法規"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-010.json",
+      "review_sha256": "9e61652376b75e14114f571121295587499b15d2a3e4d934e76d77b16269dbbe",
+      "source_reviewed_sha256": "e7fb9a6e9aa9f0b9591aee6eedb78291b07a3ef2ceec29ff661f85196bacc017",
+      "taiwan_context": "核對法規第4條的年齡邊界，將「未滿2歲」修正為「2歲以下」，補充依產品後向身高或體重上限維持後向的兒科建議，並區分臺灣法規與美國學會建議。",
+      "changes": "核對法規第4條的年齡邊界，將「未滿2歲」修正為「2歲以下」，補充依產品後向身高或體重上限維持後向的兒科建議，並區分臺灣法規與美國學會建議。"
+    },
+    {
+      "id": "TW-01-011",
+      "title": "紗窗不是兒童防墜網：臺灣公寓與租屋須兼顧防墜和逃生",
+      "before_sha256": "d3738ed3c2a944d8875cbe7d71d5fd6ed2082dac8fb825bd088ee023ab03fe2f",
+      "after_sha256": "4e2ddf60418bc9d2adc5ea42c4c0327ff7b94e6d35a95c6cfb80b9aa2aebe2f1",
+      "prior_revision": "b416141342587e5b5d0a4f361ece206b81b83529",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "fb23378559e9135d53cac3723f6688765d8c84569996e2775d2f355044295a2a",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "5537eac81556572c4a470881bcdf170f53cd204cbcca1f00ec2da65b8fbf10b9",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_nlma_condo_fall_protection",
+        "ch01_kl_health_child_fall_prevention",
+        "ch01_mnd_casualty_care_2026",
+        "ch01_moj_condo_art8_2026",
+        "ch01_gazette_condo_art8_2016"
+      ],
+      "previous_source_ids": [
+        "ch01_nlma_condo_fall_protection",
+        "ch01_kl_health_child_fall_prevention",
+        "ch01_mnd_casualty_care_2026"
+      ],
+      "new_source_ids": [
+        "ch01_moj_condo_art8_2026",
+        "ch01_gazette_condo_art8_2016"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_nlma_condo_fall_protection",
+        "ch01_kl_health_child_fall_prevention",
+        "ch01_mnd_casualty_care_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_nlma_condo_fall_protection",
+          "title": "內政部國土署：公寓大廈防墜設施設置原則",
+          "url": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1424",
+          "claim": "國土署2013-07-04公寓大廈設置原則依窗型列出10公分限位、格柵間距及緊急進口可拆卸要求；僅依適用建築法規與個案評估，不擴張為所有住宅一律適用。",
+          "supporting_passage": "國土署2013-07-04公寓大廈設置原則依窗型列出10公分限位、格柵間距及緊急進口可拆卸要求；僅依適用建築法規與個案評估，不擴張為所有住宅一律適用。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_kl_health_child_fall_prevention",
+          "title": "基隆市衛生局：兒童事故傷害防制",
+          "url": "https://www.klchb.klcg.gov.tw/tw/klchb/715-285130.html",
+          "claim": "地方衛教提醒幼兒勿攀爬窗戶，並移除窗旁床、椅、桌及矮櫃等可攀物；不是全國統計。",
+          "supporting_passage": "地方衛教提醒幼兒勿攀爬窗戶，並移除窗旁床、椅、桌及矮櫃等可攀物；不是全國統計。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_mnd_casualty_care_2026",
+          "title": "國防部全民防衛動員署：臺灣全民安全指引－傷患處理",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "非必要不要移動傷患；若現場有立即生命危險才考慮移動，傷者失去意識時請旁人撥119。",
+          "supporting_passage": "非必要不要移動傷患；若現場有立即生命危險才考慮移動，傷者失去意識時請旁人撥119。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_moj_condo_art8_2026",
+          "title": "全國法規資料庫：公寓大廈管理條例第8條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118",
+          "claim": "第8條第2項允許有12歲以下兒童或65歲以上老人之住戶於外牆開口部或陽臺設置不妨礙逃生、不突出外牆的防墜設施；原因消失且不再符合前項時應改善或回復。",
+          "supporting_passage": "第8條第2項允許有12歲以下兒童或65歲以上老人之住戶於外牆開口部或陽臺設置不妨礙逃生、不突出外牆的防墜設施；原因消失且不再符合前項時應改善或回復。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_gazette_condo_art8_2016",
+          "title": "行政院公報：公寓大廈管理條例第8條2016年修正",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022217/ch09/type10/gov80/num42/Eg.htm",
+          "claim": "2016年11月16日公布修正第8條，將65歲以上老人住戶納入；第63條規定本條例自公布日施行。",
+          "supporting_passage": "2016年11月16日公布修正第8條，將65歲以上老人住戶納入；第63條規定本條例自公布日施行。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16讀取行政院公報修正條文及全國法規資料庫第63條施行規定。"
+        }
+      ],
+      "frequency_assessment": "沒有可核對的全國窗戶或陽台墜落事故與居住暴露分母，不能估算個人發生率。地方衛教與設置原則不能代表所有住宅。",
+      "statistics_assessed": [],
+      "limits": [
+        "沒有可核對的全國窗戶或陽台墜落事故與居住暴露分母，不能估算個人發生率。地方衛教與設置原則不能代表所有住宅。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "建築管理",
+          "消防",
+          "兒童與長者安全"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-011.json",
+      "review_sha256": "20a7d46b690404bf85446841976c7ee5b9b4ebee00c6e883da5452fa02493e9c",
+      "source_reviewed_sha256": "4e2ddf60418bc9d2adc5ea42c4c0327ff7b94e6d35a95c6cfb80b9aa2aebe2f1",
+      "taiwan_context": "補入公寓大廈管理條例第8條第2項也涵蓋65歲以上老人住戶，說明設置條件及原因消失時的處理，並保留逃生與救援限制。",
+      "changes": "補入公寓大廈管理條例第8條第2項也涵蓋65歲以上老人住戶，說明設置條件及原因消失時的處理，並保留逃生與救援限制。"
+    },
+    {
+      "id": "TW-01-015",
+      "title": "鐵釘木刺與泥土汙染傷口：及早處理，讓醫師評估破傷風預防",
+      "before_sha256": "d53fba74fc85e43efa310dc5b2df9eb461b837d101f1790d43c2e0b74fdfbcb0",
+      "after_sha256": "a1621ce38f7053b96d32f8c1fbd63674a49b79b1e60f173bd68c09b8c6172797",
+      "prior_revision": "b416141342587e5b5d0a4f361ece206b81b83529",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b62d0228facb6899eef941327dae18cba985763abe7964985b46eadde74c1ea0",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "fa58139abf932ab59db71f70ddd42e42be960f892999cbaaea6be6d6f06187ea",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_nhi_puncture",
+        "ch01_cdc_tetanus_manual",
+        "ch01_cdc_tetanus_manual_2026",
+        "ch01_cdc_tetanus_counts_20261216"
+      ],
+      "previous_source_ids": [
+        "ch01_nhi_puncture",
+        "ch01_cdc_tetanus_manual",
+        "ch01_cdc_tetanus_manual_2026",
+        "ch01_cdc_tetanus_counts_20261027"
+      ],
+      "new_source_ids": [
+        "ch01_cdc_tetanus_counts_20261216"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch01_cdc_tetanus_counts_20261027",
+          "replacement_ids": [
+            "ch01_cdc_tetanus_counts_20261216"
+          ],
+          "disposition": "replaced",
+          "reason": "官方動態監測資料已更新，保留原查閱快照供歷史追溯。",
+          "prior_source_sha256": "fab287bc5077a82d41fc1c0f4c16aa1e4f086838e8800b2e40ffc5dbae13c14d"
+        }
+      ],
+      "source_records_reused": [
+        "ch01_nhi_puncture",
+        "ch01_cdc_tetanus_manual",
+        "ch01_cdc_tetanus_manual_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_nhi_puncture",
+          "title": "健保署：割傷、瘀血、穿刺傷",
+          "url": "https://www.nhi.gov.tw/ch/cp-2784-732cd-2951-1.html",
+          "claim": "穿刺傷外表可能小但傷及深部；汙染、異物殘留或無把握時應就醫。",
+          "supporting_passage": "穿刺傷外表可能小但傷及深部；汙染、異物殘留或無把握時應就醫。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_cdc_tetanus_manual",
+          "title": "疾管署：破傷風重要指引及教材",
+          "url": "https://www.cdc.gov.tw/Category/MPage/1pegI_Sg6BvXDSxrEEB7Ag",
+          "claim": "土壤、塵土及糞便汙染傷口可能使破傷風芽孢進入；成人追加疫苗於Td停產後改用Tdap。",
+          "supporting_passage": "土壤、塵土及糞便汙染傷口可能使破傷風芽孢進入；成人追加疫苗於Td停產後改用Tdap。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_cdc_tetanus_manual_2026",
+          "title": "疾管署：破傷風防治工作手冊（115年4月修訂）",
+          "url": "https://www.cdc.gov.tw/Uploads/fb6e1e1e-2ac2-4ee3-a8f8-13836b2fcdf7.pdf",
+          "claim": "2026年4月手冊載Td自2025年起停產、例行每十年改Tdap；同份手冊傷口表仍出現Td及Toxoid名稱。",
+          "supporting_passage": "2026年4月手冊載Td自2025年起停產、例行每十年改Tdap；同份手冊傷口表仍出現Td及Toxoid名稱。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_cdc_tetanus_counts_20261216",
+          "title": "疾管署：破傷風監測病例統計（2026-12-16查閱）",
+          "url": "https://nidss.cdc.gov.tw/nndss/disease?id=037",
+          "claim": "2026-12-16查閱疾管署監測頁，依發病日全國本土及境外移入病例列2025年3例、2026年累計5例，最近發病日2026-11-20；沒有傷口暴露分母，數字可能修訂。",
+          "supporting_passage": "2026-12-16查閱疾管署監測頁，依發病日全國本土及境外移入病例列2025年3例、2026年累計5例，最近發病日2026-11-20；沒有傷口暴露分母，數字可能修訂。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        }
+      ],
+      "frequency_assessment": "疾管署頁列2025年3例、2026年截至查閱日累計5例，依發病日合計本土及境外移入病例；沒有傷口暴露分母，不能換算個人感染率。",
+      "statistics_assessed": [
+        {
+          "assessment": "疾管署頁列2025年3例、2026年截至查閱日累計5例，依發病日合計本土及境外移入病例；沒有傷口暴露分母，不能換算個人感染率。"
+        }
+      ],
+      "limits": [
+        "疫苗產生主動免疫與免疫球蛋白提供暫時保護的用途不同，不能互相當作同一針。病癒亦非終身免疫。疾管署2026年4月修訂手冊明載Td自2025年起停產、成人每十年追加改用Tdap，但同一份手冊附載的傷口處置表仍出現Td與Toxoid等名稱；這項版本與供應資訊落差需由專業人員解讀。傷口處置交由醫師依汙染程度、接種紀錄及現行疫苗供應評估。監測病例數可能修訂，沒有傷口暴露分母，不能估算個人感染率。",
+        "本次為AI輔助來源核對，尚未取得感染科或急診醫療專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "感染科",
+          "急診醫學"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-015.json",
+      "review_sha256": "838d57ee33c0366f36e6ce9252da3f7c376bb7dedbf21393bc21e7a7ef6f600c",
+      "source_reviewed_sha256": "a1621ce38f7053b96d32f8c1fbd63674a49b79b1e60f173bd68c09b8c6172797",
+      "taiwan_context": "更新破傷風監測快照，明列期間、統計對象、最近發病日及資料可修訂的限制；傷口預防仍由醫師評估。",
+      "changes": "更新破傷風監測快照，明列期間、統計對象、最近發病日及資料可修訂的限制；傷口預防仍由醫師評估。"
+    },
+    {
+      "id": "TW-01-026",
+      "title": "居家消防器材按火災種類與維護需求準備，濃煙時優先撤離或關門求救",
+      "before_sha256": "6c5cb8c25ea067a8228ce6a61e3ee43b2db2b554e2f6df708e9f0411529d7374",
+      "after_sha256": "f3951a7f240daeb84cd4146f5f3c150c1975a1f6d0149ebba8c3becc7bfa126f",
+      "prior_revision": "b416141342587e5b5d0a4f361ece206b81b83529",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ddab7673317159518efc5df467df473623f1aa0e3a24d29aef1b951ffe564c1b",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "2bdf1e2b50400f82fec17251e4675870b9f00a7a01f59e1423116249ea1900a8",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_fire_escape_taipei2026",
+        "ch01_gobag_taipei2026",
+        "ch01_nfa_fire_2025",
+        "ch01_nfa_building_fires_2021_2025",
+        "ch01_tpe_fire_initial_response_202606",
+        "ch01_nfa_drypowder_extinguisher_qa"
+      ],
+      "previous_source_ids": [
+        "ch01_fire_escape_taipei2026",
+        "ch01_gobag_taipei2026",
+        "ch01_nfa_fire_2025",
+        "ch01_nfa_building_fires_2021_2025",
+        "ch01_tpe_fire_initial_response_202606",
+        "ch01_nfa_drypowder_extinguisher_qa"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_fire_escape_taipei2026",
+        "ch01_gobag_taipei2026",
+        "ch01_nfa_fire_2025",
+        "ch01_nfa_building_fires_2021_2025",
+        "ch01_tpe_fire_initial_response_202606",
+        "ch01_nfa_drypowder_extinguisher_qa"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_fire_escape_taipei2026",
+          "title": "防災臺北：2026火場逃生與家庭演練",
+          "url": "https://eoc.gov.taipei/News/Detail/624?MenuId=51",
+          "claim": "開門見煙或門把溫度高時關門、打119報確切位置並待救；門外無煙且門把正常、逃生路線可用才往外往下。",
+          "supporting_passage": "開門見煙或門把溫度高時關門、打119報確切位置並待救；門外無煙且門把正常、逃生路線可用才往外往下。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_gobag_taipei2026",
+          "title": "臺北市消防局：緊急避難包與更新",
+          "url": "https://www.119.gov.taipei/News_Content.aspx?n=6EEFD6ACA51B8E33&s=F43BEDAC6BC194D4&sms=87415A8B9CE81B16",
+          "claim": "避難包放在易取處，依家庭需要及可負重準備物品，至少每半年檢查更新。",
+          "supporting_passage": "避難包放在易取處，依家庭需要及可負重準備物品，至少每半年檢查更新。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_nfa_fire_2025",
+          "title": "內政部消防署消防防災館：110至114年全國建築物火災統計",
+          "url": "https://www.tfdp.com.tw/cht/index.php?article_id=147&code=list&flag=detail&ids=54",
+          "claim": "消防署表列2021至2025年建築物火災25,895次，住宅類合計18,521次、占建築物火災71.5%；2025年建築物火災4,514次，獨立與集合住宅分別1,688及1,483次，沒有住戶分母。",
+          "supporting_passage": "消防署表列2021至2025年建築物火災25,895次，住宅類合計18,521次、占建築物火災71.5%；2025年建築物火災4,514次，獨立與集合住宅分別1,688及1,483次，沒有住戶分母。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_tpe_fire_initial_response_202606",
+          "title": "臺北市消防局防災科學教育館：火場逃生與初期滅火",
+          "url": "https://fsm.119.gov.taipei/w/fsm119/News_26060811063531767",
+          "claim": "滅火只限尚能安全處理的初期火勢；火勢過大就放棄滅火、立即逃生；平時熟悉滅火器口訣並演練。",
+          "supporting_passage": "滅火只限尚能安全處理的初期火勢；火勢過大就放棄滅火、立即逃生；平時熟悉滅火器口訣並演練。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        },
+        {
+          "source_id": "ch01_nfa_drypowder_extinguisher_qa",
+          "title": "內政部消防署：乾粉滅火器性能檢查常見問答",
+          "url": "https://www.nfa.gov.tw/pro/index.php?code=list&ids=483",
+          "claim": "消防署FAQ指出乾粉滅火器現行規定每3年一次性能檢查，委託合格廠商；藥劑檢查正常時不用例行換藥。",
+          "supporting_passage": "消防署FAQ指出乾粉滅火器現行規定每3年一次性能檢查，委託合格廠商；藥劑檢查正常時不用例行換藥。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+        }
+      ],
+      "frequency_assessment": "2021至2025年全國建築物火災共25,895次，獨立住宅9,573次、集合住宅8,948次；分母為建築物火災事件，沒有家戶或居住暴露分母。",
+      "statistics_assessed": [
+        {
+          "assessment": "2021至2025年全國建築物火災共25,895次，獨立住宅9,573次、集合住宅8,948次；分母為建築物火災事件，沒有家戶或居住暴露分母。"
+        }
+      ],
+      "limits": [
+        "2021至2025年全國建築物火災共25,895次，獨立住宅9,573次、集合住宅8,948次；分母為建築物火災事件，沒有家戶或居住暴露分母。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "消防與災害防救"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-026.json",
+      "review_sha256": "ef6df62ea6394da34e17c9eca2cd0628cea07f94ccca6818f53d7bce53e422d2",
+      "source_reviewed_sha256": "f3951a7f240daeb84cd4146f5f3c150c1975a1f6d0149ebba8c3becc7bfa126f",
+      "taiwan_context": "依消防指引將家庭演練調整為先規劃兩條可行路線，只演練安全可通行路線；無安全出口時關門報位求救，並納入需要協助的家人。",
+      "changes": "依消防指引將家庭演練調整為先規劃兩條可行路線，只演練安全可通行路線；無安全出口時關門報位求救，並納入需要協助的家人。"
     }
   ],
   "reader_copy_cleanups": [

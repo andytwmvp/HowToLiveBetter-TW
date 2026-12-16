@@ -1,55 +1,94 @@
 {
   "id": "TW-01-015",
-  "reviewer": "ChatGPT（AI輔助臺灣原始來源再核對，非醫療或食品安全專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-27",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch01/TW-01-015.md",
-  "target_sha256": "d53fba74fc85e43efa310dc5b2df9eb461b837d101f1790d43c2e0b74fdfbcb0",
+  "target_sha256": "a1621ce38f7053b96d32f8c1fbd63674a49b79b1e60f173bd68c09b8c6172797",
+  "source_reviewed_sha256": "a1621ce38f7053b96d32f8c1fbd63674a49b79b1e60f173bd68c09b8c6172797",
+  "before_sha256": "d53fba74fc85e43efa310dc5b2df9eb461b837d101f1790d43c2e0b74fdfbcb0",
+  "after_sha256": "a1621ce38f7053b96d32f8c1fbd63674a49b79b1e60f173bd68c09b8c6172797",
+  "source_bundle_path": "localization/tw-edition/sources/ch01-child-home-safety-recheck-20261216.json",
+  "source_bundle_sha256": "f1df0f4a3e53044f7d0b3fb13ce622adc8f108fdfb82fd8008a13c939e3f832b",
   "source_checks": [
     {
+      "source_id": "ch01_nhi_puncture",
+      "title": "健保署：割傷、瘀血、穿刺傷",
       "url": "https://www.nhi.gov.tw/ch/cp-2784-732cd-2951-1.html",
       "claim": "穿刺傷外表可能小但傷及深部；汙染、異物殘留或無把握時應就醫。",
-      "supporting_passage": "重新讀取健保署民眾外傷頁，依其穿刺傷和需就醫說明保留深部傷及評估分流。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接開啟健保署中文官方HTML；只摘錄本篇使用的傷口行動建議。"
+      "supporting_passage": "穿刺傷外表可能小但傷及深部；汙染、異物殘留或無把握時應就醫。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
     },
     {
+      "source_id": "ch01_cdc_tetanus_manual",
+      "title": "疾管署：破傷風重要指引及教材",
       "url": "https://www.cdc.gov.tw/Category/MPage/1pegI_Sg6BvXDSxrEEB7Ag",
       "claim": "土壤、塵土及糞便汙染傷口可能使破傷風芽孢進入；成人追加疫苗於Td停產後改用Tdap。",
-      "supporting_passage": "疾管署指引頁及現行疫苗資料指出汙染傷口、免疫種類差異與2025年起Td停產改Tdap；傷口預防由醫師評估。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取疾管署官方指引頁及可見更新；不以一般成人追加建議替代個別傷口評估。"
+      "supporting_passage": "土壤、塵土及糞便汙染傷口可能使破傷風芽孢進入；成人追加疫苗於Td停產後改用Tdap。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
     },
     {
+      "source_id": "ch01_cdc_tetanus_manual_2026",
+      "title": "疾管署：破傷風防治工作手冊（115年4月修訂）",
       "url": "https://www.cdc.gov.tw/Uploads/fb6e1e1e-2ac2-4ee3-a8f8-13836b2fcdf7.pdf",
       "claim": "2026年4月手冊載Td自2025年起停產、例行每十年改Tdap；同份手冊傷口表仍出現Td及Toxoid名稱。",
-      "supporting_passage": "下載並讀取官方PDF文字；同一手冊疫苗段落與後附傷口表的用語不完全一致，本文不自行把表格轉成讀者決策規則。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "直接下載官方PDF，檢視5頁內容及傷口處置表；不宣稱已取得疾管署對表格不一致的正式釋疑。"
+      "supporting_passage": "2026年4月手冊載Td自2025年起停產、例行每十年改Tdap；同份手冊傷口表仍出現Td及Toxoid名稱。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
     },
     {
+      "source_id": "ch01_cdc_tetanus_counts_20261216",
+      "title": "疾管署：破傷風監測病例統計（2026-12-16查閱）",
       "url": "https://nidss.cdc.gov.tw/nndss/disease?id=037",
-      "claim": "全國依發病日統計的本土及境外移入病例：2025年3例，2026年第43週累計4例，最近發病日2026-05-30；無傷口暴露分母。",
-      "supporting_passage": "官方HTML摘要顯示年度數及最近發病日期；趨勢視窗涵蓋2025年第1週至2026年第43週，範圍上限2026-10-31晚於查閱日。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接取得官方HTML並讀取年度摘要表及趨勢日期；不把日期上限當作未來觀察，病例數可修訂。"
+      "claim": "2026-12-16查閱疾管署監測頁，依發病日全國本土及境外移入病例列2025年3例、2026年累計5例，最近發病日2026-11-20；沒有傷口暴露分母，數字可能修訂。",
+      "supporting_passage": "2026-12-16查閱疾管署監測頁，依發病日全國本土及境外移入病例列2025年3例、2026年累計5例，最近發病日2026-11-20；沒有傷口暴露分母，數字可能修訂。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
     }
   ],
-  "localization_changes": "更新疾管署統計頁查閱快照至2026-10-27，記錄2025全年3例、2026第43週累計4例、最近發病日與未來查詢上限；直接讀取2026年4月官方PDF，補明同份手冊的Td停產／Tdap更換與傷口附表舊名詞落差，停止提供可自行套用的傷口決策表。",
-  "review_method": "2026-10-27逐條閱讀臺灣中央／地方官方HTML、官方PDF、專業學會指引及公立醫院衛教；逐項記錄來源摘要、統計母體與分母、政策期間及擷取限制。出版者全文無法存取時只採摘要；未以機器關鍵字或數字出現取代實質內容判讀。",
+  "localization_changes": "更新破傷風監測快照，明列期間、統計對象、最近發病日及資料可修訂的限制；傷口預防仍由醫師評估。",
+  "review_method": "重讀原題、現行正文與歷史審閱，逐項核對來源及適用範圍。",
   "limits": [
-    "疫苗產生主動免疫與免疫球蛋白提供暫時保護的用途不同，不能互相當作同一針。病癒亦非終身免疫。疾管署2026年4月修訂手冊明載Td自2025年起停產、成人每十年追加改用Tdap，但同一份手冊附載的傷口處置表仍出現Td與Toxoid等名稱；這項版本與供應資訊落差需由專業人員解讀。本文不把表格改寫成民眾自用決策表，傷口處置交由醫師依汙染程度、接種紀錄及現行疫苗供應評估。統計頁面查詢區間上限晚於查閱日，只採目前表列累計數，不把未來日期視為已觀察。尚待感染科或急診醫療專業獨立審閱。",
-    "感染科或急診醫療專業尚未獨立審閱；疾管署手冊同時包含疫苗供應變更及沿用舊名詞的傷口表，本文不提供個案接種建議。"
+    "疫苗產生主動免疫與免疫球蛋白提供暫時保護的用途不同，不能互相當作同一針。病癒亦非終身免疫。疾管署2026年4月修訂手冊明載Td自2025年起停產、成人每十年追加改用Tdap，但同一份手冊附載的傷口處置表仍出現Td與Toxoid等名稱；這項版本與供應資訊落差需由專業人員解讀。傷口處置交由醫師依汙染程度、接種紀錄及現行疫苗供應評估。監測病例數可能修訂，沒有傷口暴露分母，不能估算個人感染率。",
+    "本次為AI輔助來源核對，尚未取得感染科或急診醫療專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "8b3d5f9526596ddd519b4b9725d7af62d0c70647fe93993a622cfc01b7b5475b",
-  "source_reviewed_sha256": "fa58139abf932ab59db71f70ddd42e42be960f892999cbaaea6be6d6f06187ea",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v3",
-    "before_sha256": "fa58139abf932ab59db71f70ddd42e42be960f892999cbaaea6be6d6f06187ea",
-    "after_sha256": "d53fba74fc85e43efa310dc5b2df9eb461b837d101f1790d43c2e0b74fdfbcb0",
-    "before_reader_sha256": "72fa6f401f49829df43c95508f2c024586ac8a4493c59e9dd6af89a60e1dfa63",
-    "after_reader_sha256": "08f597612ae8fd4e92cf022938947674728170a503bf6cda2655098871d0d885"
+  "source_ids": [
+    "ch01_nhi_puncture",
+    "ch01_cdc_tetanus_manual",
+    "ch01_cdc_tetanus_manual_2026",
+    "ch01_cdc_tetanus_counts_20261216"
+  ],
+  "frequency_assessment": "疾管署頁列2025年3例、2026年截至查閱日累計5例，依發病日合計本土及境外移入病例；沒有傷口暴露分母，不能換算個人感染率。",
+  "statistics_assessed": [
+    {
+      "assessment": "疾管署頁列2025年3例、2026年截至查閱日累計5例，依發病日合計本土及境外移入病例；沒有傷口暴露分母，不能換算個人感染率。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。",
+    "疾管署頁列2025年3例、2026年截至查閱日累計5例，依發病日合計本土及境外移入病例；沒有傷口暴露分母，不能換算個人感染率。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "感染科",
+      "急診醫學"
+    ]
+  },
+  "topic_fidelity_assessment": "更新破傷風監測快照，明列期間、統計對象、最近發病日及資料可修訂的限制；傷口預防仍由醫師評估。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "更新破傷風監測快照，明列期間、統計對象、最近發病日及資料可修訂的限制；傷口預防仍由醫師評估。"
+  },
+  "cost_time_benefit_assessment": "依正文所述實際情境、費用與服務供應者確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "適用法規依現行條文及正文所列施行資訊；專業建議與法定要求分別說明。"
   }
 }
