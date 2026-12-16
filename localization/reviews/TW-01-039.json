@@ -1,48 +1,90 @@
 {
   "id": "TW-01-039",
-  "reviewer": "ChatGPT（AI輔助臺灣官方來源逐項核對，非專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-27",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch01/TW-01-039.md",
-  "target_sha256": "8ff02643ff8ebccf4088188f4fb280ed7af1cf6fa13f0f304d8c161717f1bba2",
+  "target_sha256": "4ae64396cd7e93ef30420c77ddb23fbc39a72c09b8e0f25f0c007d0622dd36d6",
+  "source_reviewed_sha256": "4ae64396cd7e93ef30420c77ddb23fbc39a72c09b8e0f25f0c007d0622dd36d6",
+  "before_sha256": "8ff02643ff8ebccf4088188f4fb280ed7af1cf6fa13f0f304d8c161717f1bba2",
+  "after_sha256": "4ae64396cd7e93ef30420c77ddb23fbc39a72c09b8e0f25f0c007d0622dd36d6",
   "source_checks": [
     {
-      "url": "https://edu.pch.org.tw/share/pdfDownload?key=177630674930875&mediaId=22728",
-      "claim": "2025臺灣共識第15頁的骨鬆篩檢風險因子及65歲以上男女評估流程；第36至38頁用藥與療法銜接原則。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：2025臺灣共識第15頁的骨鬆篩檢風險因子及65歲以上男女評估流程；第36至38頁用藥與療法銜接原則。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取76頁PDF第15及36至38頁；未將共識內容當作本篇獨立專業簽證。"
+      "source_id": "ch01_bone_consensus_pdf_2025",
+      "title": "2025臺灣成人骨質疏鬆症防治共識及指引",
+      "url": "https://edu.pch.org.tw/share/pdfDownload?key=176994504415475&mediaId=22728",
+      "claim": "第15頁建議女性65歲以上、男性70歲以上及較年輕高風險者評估骨密度；第36至38頁說明停藥後骨量流失與療法銜接。",
+      "supporting_passage": "來源內容摘要：第15頁建議女性65歲以上、男性70歲以上及較年輕高風險者評估骨密度；第36至38頁說明停藥後骨量流失與療法銜接。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_bone_hpa_survey_20261027",
+      "title": "衛福部／國健署：2017至2020年骨鬆調查摘要",
       "url": "https://www.mohw.gov.tw/cp-5270-70579-1.html",
-      "claim": "2017-2020國民營養調查65歲以上至少一處骨質測量達骨鬆標準14.1%，女性17.4%、男性10.4%；不提供原始樣本細節。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：2017-2020國民營養調查65歲以上至少一處骨質測量達骨鬆標準14.1%，女性17.4%、男性10.4%；不提供原始樣本細節。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接讀取衛福部官方摘要；原始調查報告本輪未取得，因此保留分母、權重與量測細節缺口。"
+      "claim": "官方摘要報告65歲以上受調查民眾至少一處骨密度測量達骨鬆標準比例14.1%，女性17.4%、男性10.4%；此為盛行比例。",
+      "supporting_passage": "來源內容摘要：官方摘要報告65歲以上受調查民眾至少一處骨密度測量達骨鬆標準比例14.1%，女性17.4%、男性10.4%；此為盛行比例。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
-      "url": "https://www.nhi.gov.tw/ch/cp-20659-1211d-3255-1.html",
-      "claim": "2026-10-18健保署列DXA特定給付對象、至少2年檢查間隔及終生最多3次。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：2026-10-18健保署列DXA特定給付對象、至少2年檢查間隔及終生最多3次。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取健保署2026-10-18新聞稿檢查對象及次數段落；個案給付資格仍以就醫時現行規定為準。"
+      "source_id": "ch01_dxa_nhi_rule_202509",
+      "title": "健保署：33064B支付規範修正對照表",
+      "url": "https://www.nhi.gov.tw/ch/dl-89593-f27d35195dce4ff9b148f1fdc49d5c59-1.pdf",
+      "claim": "33064B列適應症，篩檢性檢查不給付；第1至5類再檢查間隔至少2年、以3次為限，成骨不全症另有規定。",
+      "supporting_passage": "來源內容摘要：33064B列適應症，篩檢性檢查不給付；第1至5類再檢查間隔至少2年、以3次為限，成骨不全症另有規定。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+    },
+    {
+      "source_id": "ch01_dxa_nhi_notice_202509",
+      "title": "健保署：醫療服務支付標準修正通知",
+      "url": "https://www.nhi.gov.tw/ch/cp-18890-e16c7-3258-1.html",
+      "claim": "2025-09-04發文，依2025-08-29衛部保字第1141260375號令，自2025-09-01生效。",
+      "supporting_passage": "來源內容摘要：2025-09-04發文，依2025-08-29衛部保字第1141260375號令，自2025-09-01生效。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     }
   ],
-  "localization_changes": "用2025臺灣成人共識修正男女65歲以上風險評估背景；更新健保署2026-10-18的DXA適用類別、間隔及終生次數，明確區分建議檢查、盛行比例及個人發生率，標示調查原始分母資料限制。",
-  "review_method": "逐項核對臺灣官方法規、健保規則、調查摘要及國家公園／消防署公開資料；另判斷原作生活情境在臺灣的適用性，保留低頻高損害警示或改用有臺灣證據支持的近似情境；對附件、原始樣本及專業審閱未取得處明確保留限制。",
+  "localization_changes": "依臺灣共識區分女性65歲與男性70歲的臨床評估年齡，並以33064B正式規範補正給付資格、篩檢排除及例外。",
+  "review_method": "重讀原題、正文及既有審閱，逐項核對來源與適用範圍。",
   "limits": [
-    "**臺灣頻率資料限制：**國健署公布的2017至2020年國民營養健康狀況變遷調查摘要顯示，65歲以上受調查民眾至少一處骨質測量達骨鬆標準的比例為14.1%（女性17.4%、男性10.4%）。這是特定期間的盛行比例，不是年度骨折發生率、全體成人盛行率或個人骨折機率；本輪未取得原始調查報告，樣本數、權重及各測量部位細節未確認，因此不反推人數，也不當作2026即時比例。",
-    "2025共識本身由多個臺灣醫學團體參與編修，但未取得獨立臨床專業者對本篇的獨立審閱。"
+    "2017至2020年國民營養調查65歲以上至少一處骨密度達骨鬆標準比例14.1%，女性17.4%、男性10.4%；原始樣本權重未取得，不是骨折發生率。",
+    "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "fc6aa0b6c95ee2d7b362aa71768998f577ac8f22459e0c26ea6710f3aa5ae54e",
-  "source_reviewed_sha256": "eb0a90429afc0332579f2a095066a85882e80a727da6cc8284097054558f5479",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "eb0a90429afc0332579f2a095066a85882e80a727da6cc8284097054558f5479",
-    "after_sha256": "8ff02643ff8ebccf4088188f4fb280ed7af1cf6fa13f0f304d8c161717f1bba2",
-    "before_reader_sha256": "d2743949a7eecfd6f928e698f370c986a44710601b2ae8af4dfcac0da508d1bc",
-    "after_reader_sha256": "0438c263af26d23e7390ab06c33cb9228e9c123a4cbb04caf399013b06f93c3a"
-  }
+  "source_ids": [
+    "ch01_bone_consensus_pdf_2025",
+    "ch01_bone_hpa_survey_20261027",
+    "ch01_dxa_nhi_rule_202509",
+    "ch01_dxa_nhi_notice_202509"
+  ],
+  "frequency_assessment": "2017至2020年國民營養調查65歲以上至少一處骨密度達骨鬆標準比例14.1%，女性17.4%、男性10.4%；原始樣本權重未取得，不是骨折發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。",
+    "2017至2020年國民營養調查65歲以上至少一處骨密度達骨鬆標準比例14.1%，女性17.4%、男性10.4%；原始樣本權重未取得，不是骨折發生率。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "骨質疏鬆臨床",
+      "健保支付"
+    ]
+  },
+  "topic_fidelity_assessment": "依臺灣共識區分女性65歲與男性70歲的臨床評估年齡，並以33064B正式規範補正給付資格、篩檢排除及例外。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "依臺灣共識區分女性65歲與男性70歲的臨床評估年齡，並以33064B正式規範補正給付資格、篩檢排除及例外。"
+  },
+  "cost_time_benefit_assessment": "依正文所述情境與院所個別確認費用、時間及效益。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "適用規範之公告及施行日期依正文與來源所列；個別給付由院所確認。"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch01-prep-bone-gastric-recheck-20261216.json",
+  "source_bundle_sha256": "72c00aef1d4e4543a76ee097592b59589a8867de630cb3a490ae4801f0e561f7"
 }

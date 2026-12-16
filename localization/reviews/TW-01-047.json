@@ -1,74 +1,93 @@
 {
   "id": "TW-01-047",
-  "reviewer": "ChatGPT（AI輔助臺灣官方來源核對，非醫療專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-27",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch01/TW-01-047.md",
-  "target_sha256": "52a9978fa676d3e7869ab7b5817f6867b67e3a8e2c99920a70f8d9f2f80cf441",
+  "target_sha256": "ad81f84b8e3f5e4f0b169d906d3c4680306c461bb05555e30bb53a6794bbfbe9",
+  "source_reviewed_sha256": "ad81f84b8e3f5e4f0b169d906d3c4680306c461bb05555e30bb53a6794bbfbe9",
+  "before_sha256": "52a9978fa676d3e7869ab7b5817f6867b67e3a8e2c99920a70f8d9f2f80cf441",
+  "after_sha256": "ad81f84b8e3f5e4f0b169d906d3c4680306c461bb05555e30bb53a6794bbfbe9",
   "source_checks": [
     {
-      "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
-      "claim": "2023年全國胃癌新發4,518例、年齡標準化率9.8/10萬；排除GIST為3,551例、7.6/10萬；登記不含原位癌，採2000年世界標準人口。",
-      "supporting_passage": "編者摘要：衛福部官方PDF第1頁胃癌列為4,518（3,551）例及標準化發生率9.8（7.6）/10萬；註腳說明不含原位癌、採2000年世界標準人口且GIST成因不同。（非逐字引文）",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接開啟並核讀衛福部官方癌登PDF第1頁表格與註腳；未重算原始微資料或用標準化率估算個人風險。"
-    },
-    {
+      "source_id": "ch01_gastric_mohw",
+      "title": "衛福部：幽門螺旋桿菌與胃鏡風險評估",
       "url": "https://www.mohw.gov.tw/cp-16-80244-1.html",
-      "claim": "國健署說有上消化道症狀或胃癌高風險族群須由醫師評估侵入性胃鏡；非侵入HP檢測與胃鏡不同。",
-      "supporting_passage": "編者摘要：衛福部2024-10-15公告列症狀及一等親、年齡／地區風險評估與侵入式胃鏡區別；其中歷史數據不作2026個人機率。（非逐字引文）",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接閱讀衛福部官方HTML正文，確認其公告日期及胃鏡臨床評估段落；不採頁面未附原始母數的舊歸因比例作個人風險。"
+      "claim": "上消化道症狀、家族史等高風險者由醫師評估胃鏡，非侵入HP篩檢與胃鏡不同。",
+      "supporting_passage": "來源內容摘要：上消化道症狀、家族史等高風險者由醫師評估胃鏡，非侵入HP篩檢與胃鏡不同。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_gastric_hp2026",
+      "title": "衛福部：2026年公費HP糞便抗原檢測",
       "url": "https://mohw.gov.tw/cp-16-85392-1.html",
-      "claim": "自2026-01-01起45至74歲終身一次公費HP糞便抗原檢測，陽性應攜報告回診；不是胃鏡公費普篩。",
-      "supporting_passage": "編者摘要：衛福部2026-02-16公告列政策日期、對象、檢測方式及陽性回診安排；未將檢測補助誤寫成胃鏡、鎮靜或切片費用。（非逐字引文）",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接閱讀衛福部官方公告第2至3段及更新日期，對照其2026年公費篩檢說明。"
+      "claim": "2026-01-01起45至74歲終生一次公費HP糞便抗原，陽性回診除菌或進一步評估，不等於胃鏡公費普篩。",
+      "supporting_passage": "來源內容摘要：2026-01-01起45至74歲終生一次公費HP糞便抗原，陽性回診除菌或進一步評估，不等於胃鏡公費普篩。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
-      "url": "https://health.gov.taipei/cp.aspx?n=A006B1E45D7C538B&s=15E2B510BCB6A9E8",
-      "claim": "臺北市公告45至74歲終身一次，未曾參與國健署113、114年糞便抗原試辦；攜健保卡到特約院所。",
-      "supporting_passage": "編者摘要：官方頁面列45至74歲、終身一次及未參與113／114糞便抗原試辦，並提示攜帶健保卡；頁面更新2025-10-30、檢視2026-08-17。（非逐字引文）",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接閱讀臺北市衛生局官方頁面之資格及注意事項，核對頁面更新／檢視日期；不把地方公告單獨視為全國資格系統。"
-    },
-    {
-      "url": "https://www.klchb.klcg.gov.tw/tw/klchbklal/1683-312893.html",
-      "claim": "基隆市地方公告45至74歲終身一次，另列原住民地區碳13尿素吹氣及113、114年糞便抗原試辦既往參與者排除。",
-      "supporting_passage": "編者摘要：基隆市公告明列兩類舊試辦及年齡、終身一次；此為地方範例，不能代表其他縣市公告及院所查核流程。（非逐字引文）",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接閱讀基隆市政府公告正文和日期欄；保留公告所示發布與頁尾更新日期差異，不推斷政策全國生效日。"
-    },
-    {
+      "source_id": "ch01_gastric_ntuh_endo",
+      "title": "臺大醫院：胃鏡檢查前常見問題",
       "url": "https://www.ntuh.gov.tw/DIDT/Fpage.action?fid=6631&muid=6138",
-      "claim": "臺大醫院說明胃鏡可能造成喉嚨噁心或異物感，切片後出血增加、腹痛加劇、黑便或發燒須就醫。",
-      "supporting_passage": "編者摘要：臺大醫院內視鏡FAQ列胃鏡喉部不適與切片後警訊。（非逐字引文）",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接閱讀臺大醫院官方檢查前常見問題HTML，不把大腸鏡清腸準備套用到胃鏡。"
+      "claim": "胃鏡可造成咽喉不適，切片後若出血加劇、腹痛或黑便需就醫。",
+      "supporting_passage": "來源內容摘要：胃鏡可造成咽喉不適，切片後若出血加劇、腹痛或黑便需就醫。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_gastric_ntuh_sedation",
+      "title": "臺大醫院：無痛鏡檢與麻醉安全",
       "url": "https://www.ntuh.gov.tw/Ane/Fpage.action?fid=9499&muid=",
-      "claim": "臺大醫院麻醉衛教要求鎮靜檢查前評估用藥及禁食、安排陪同，檢查當日不開車或操作機械。",
-      "supporting_passage": "編者摘要：臺大醫院麻醉衛教列鎮靜前評估、返家陪同與當日交通／機械限制。（非逐字引文）",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接閱讀臺大醫院麻醉科官方資訊；不把固定禁食小時或恢復時間套用到所有病人。"
+      "claim": "鎮靜須麻醉評估，確認用藥與禁食、安排陪同，當天不開車、不操作機械。",
+      "supporting_passage": "來源內容摘要：鎮靜須麻醉評估，確認用藥與禁食、安排陪同，當天不開車、不操作機械。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_gastric_ntuh_consent",
+      "title": "臺大醫院：上、下消化道內視鏡說明暨同意書",
       "url": "https://www.ntuh.gov.tw/OPD/checkDoc/inst126.pdf",
-      "claim": "臺大醫院內視鏡同意書列出胃鏡可能出血、穿孔及呼吸相關併發症，需說明個別風險。",
-      "supporting_passage": "編者摘要：官方上、下消化道內視鏡說明暨同意書列胃鏡／切片的出血、穿孔及鎮靜呼吸風險。（非逐字引文）",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接讀取臺大醫院官方PDF前兩頁之胃鏡同意內容；不採舊小樣本百分比推定所有病人風險。"
+      "claim": "上消化道內視鏡可能出血、穿孔及呼吸相關併發症，切片治療與個別風險需說明。",
+      "supporting_passage": "來源內容摘要：上消化道內視鏡可能出血、穿孔及呼吸相關併發症，切片治療與個別風險需說明。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+    },
+    {
+      "source_id": "ch01_stomach_cancer_registry_2023",
+      "title": "衛福部／國健署：2023年癌症登記胃癌個案與標準化發生率",
+      "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
+      "claim": "2023年胃癌新發4,518例、年齡標準化發生率每10萬人9.8；排除成因不同的GIST為3,551例及每10萬人7.6。癌症登記不含原位癌，標準化採2000年世界標準人口；不代表幽門螺旋桿菌感染率或個人風險。",
+      "supporting_passage": "來源內容摘要：2023年胃癌新發4,518例、年齡標準化發生率每10萬人9.8；排除成因不同的GIST為3,551例及每10萬人7.6。癌症登記不含原位癌，標準化採2000年世界標準人口；不代表幽門螺旋桿菌感染率或個人風險。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+    },
+    {
+      "source_id": "ch01_hp_nhi_appendix_2026",
+      "title": "健保署：公費胃幽門螺旋桿菌檢測附表八之二、八之三",
+      "url": "https://www.nhi.gov.tw/ch/dl-94327-c9bd3937ad3f4925bbe2089abaa37c88-1.pdf",
+      "claim": "45至74歲終身一次，按就醫年減出生年檢核，未曾接受服務；公費服務不得另收檢驗、報告及寄送相關費用，特定檢體失效可再檢一次。",
+      "supporting_passage": "來源內容摘要：45至74歲終身一次，按就醫年減出生年檢核，未曾接受服務；公費服務不得另收檢驗、報告及寄送相關費用，特定檢體失效可再檢一次。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+    },
+    {
+      "source_id": "ch01_hp_screen_guide_2022",
+      "title": "國健署與健保署：胃幽門螺旋桿菌篩檢指引",
+      "url": "https://edu.pch.org.tw/share/pdfDownload?key=177329548623337&mediaId=22041",
+      "claim": "第4至6頁區分呼氣、糞便抗原及血清檢驗，建議治療後確認除菌效果；用藥可能影響檢驗。",
+      "supporting_passage": "來源內容摘要：第4至6頁區分呼氣、糞便抗原及血清檢驗，建議治療後確認除菌效果；用藥可能影響檢驗。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     }
   ],
-  "localization_changes": "更新公費HP糞便抗原資格及地方舊試辦查核步驟；新增2023年胃癌癌登病例、年齡標準化率與GIST排除值，清楚區分全人口統計和個人風險／胃鏡效益，保留鎮靜、交通與程序風險。",
-  "review_method": "直接逐項閱讀官方HTML、官方轉載問答PDF、健保署現行給付附件及癌登表格；對所有數字記錄年份、地理範圍、統計對象、分子／分母及方法限制。AI來源核對不等於臨床專家簽證。",
+  "localization_changes": "核對全國公費HP糞便抗原檢測查核與收費規範，補充陽性回診及除菌後確認，保留有症狀者胃鏡評估與急症分流。",
+  "review_method": "重讀原題、正文及既有審閱，逐項核對來源與適用範圍。",
   "limits": [
-    "胃癌登記數與標準化率不是有症狀或HP陽性者個人機率，亦不能證明胃鏡篩檢淨效益；費用與鎮靜風險須依個人病況及院所核實；尚未取得胃腸科／麻醉／公衛專家獨立審閱。",
-    "AI來源核對不等於胃腸科、麻醉或公共衛生專家審閱；癌登原始微資料未重算，個人檢查淨效益仍需臨床判斷。"
+    "2023年癌症登記為全國新發胃癌4,518例、年齡標準化率每10萬人9.8例，非個人風險；HP感染約30%之公告未提供完整抽樣分母。",
+    "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "8884b6fd87bd5e2c241041efd5a62faad419bc139de77dcfa88b010e4f9b0dcf",
@@ -79,15 +98,33 @@
     "ch01_gastric_ntuh_sedation",
     "ch01_gastric_ntuh_consent",
     "ch01_stomach_cancer_registry_2023",
-    "ch01_hp_taipei_eligibility",
-    "ch01_hp_klchb_20261006"
+    "ch01_hp_nhi_appendix_2026",
+    "ch01_hp_screen_guide_2022"
   ],
-  "source_reviewed_sha256": "81f364658c6e7b14724266d5361a6f262c955532292cd8bcda70b3d9b2d2cf15",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "81f364658c6e7b14724266d5361a6f262c955532292cd8bcda70b3d9b2d2cf15",
-    "after_sha256": "52a9978fa676d3e7869ab7b5817f6867b67e3a8e2c99920a70f8d9f2f80cf441",
-    "before_reader_sha256": "5fc178502d99a6a29d37d8bf05341db08d387607ebfe44accfa8f7d87007acb1",
-    "after_reader_sha256": "5ab39efca4cd31f6e08eef087a250482b2dd796cd8369fefc9d53bfcf5c69715"
-  }
+  "frequency_assessment": "2023年癌症登記為全國新發胃癌4,518例、年齡標準化率每10萬人9.8例，非個人風險；HP感染約30%之公告未提供完整抽樣分母。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。",
+    "2023年癌症登記為全國新發胃癌4,518例、年齡標準化率每10萬人9.8例，非個人風險；HP感染約30%之公告未提供完整抽樣分母。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "消化醫學",
+      "癌症篩檢"
+    ]
+  },
+  "topic_fidelity_assessment": "核對全國公費HP糞便抗原檢測查核與收費規範，補充陽性回診及除菌後確認，保留有症狀者胃鏡評估與急症分流。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "核對全國公費HP糞便抗原檢測查核與收費規範，補充陽性回診及除菌後確認，保留有症狀者胃鏡評估與急症分流。"
+  },
+  "cost_time_benefit_assessment": "依正文所述情境與院所個別確認費用、時間及效益。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "適用規範之公告及施行日期依正文與來源所列；個別給付由院所確認。"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch01-prep-bone-gastric-recheck-20261216.json",
+  "source_bundle_sha256": "72c00aef1d4e4543a76ee097592b59589a8867de630cb3a490ae4801f0e561f7"
 }

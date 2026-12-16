@@ -67714,6 +67714,584 @@
       "source_reviewed_sha256": "f3951a7f240daeb84cd4146f5f3c150c1975a1f6d0149ebba8c3becc7bfa126f",
       "taiwan_context": "依消防指引將家庭演練調整為先規劃兩條可行路線，只演練安全可通行路線；無安全出口時關門報位求救，並納入需要協助的家人。",
       "changes": "依消防指引將家庭演練調整為先規劃兩條可行路線，只演練安全可通行路線；無安全出口時關門報位求救，並納入需要協助的家人。"
+    },
+    {
+      "id": "TW-01-038",
+      "title": "PrEP須先評估與定期檢查，補助資格和醫療適用分開確認",
+      "before_sha256": "4238b7b002cedd38a0082be361aa6796abd8dae7980198cc66c6bca65f2fd03a",
+      "after_sha256": "d3da9a03115262edac88c19978d6d112f8e71740ca09970d44513e616c2b4b87",
+      "prior_revision": "0f38aeac565533c189afc31deee79e8997e7d5dd",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a0fdbdb4b5caab864d6aa8ec06893d01e4414c513cd15c465a2e1735cd8d7103",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "a680b9c5c75f4f9b1287c3ecc57c3a98dc0bf239f2eafea05bae45f9ebfafa2b",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_prep_cdc_resources",
+        "ch01_prep_cdc_eligibility",
+        "ch01_prep_guideline_2025",
+        "ch01_prep_public_20261120",
+        "hiv_pep_cdc_2026",
+        "ch01_prep_selfpay_20261126"
+      ],
+      "previous_source_ids": [
+        "ch01_prep_cdc_resources",
+        "ch01_prep_cdc_eligibility",
+        "ch01_prep_guideline_2025",
+        "ch01_prep_public_20260902",
+        "hiv_pep_cdc_2026",
+        "ch01_prep_selfpay_20261008",
+        "ch01_hiv_nidss_20261027"
+      ],
+      "new_source_ids": [
+        "ch01_prep_public_20261120",
+        "ch01_prep_selfpay_20261126"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch01_prep_public_20260902",
+          "replacement_ids": [
+            "ch01_prep_public_20261120"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "91d8a6e592083298fb3bc1fbbf95938718dc7f6ae2e90dc30a36a9d9dd5b47ba"
+        },
+        {
+          "id": "ch01_prep_selfpay_20261008",
+          "replacement_ids": [
+            "ch01_prep_selfpay_20261126"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "d067d88fcdce18990738a4774f304e28dc546798f5ee924dd968b4eea2197e4c"
+        },
+        {
+          "id": "ch01_hiv_nidss_20261027",
+          "replacement_ids": [],
+          "disposition": "claim_removed_from_scope",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "55243b29f5c55fe638cc5cb63b6cc8be1fc3e1599afc7cbfb0726ff75ed652f1"
+        }
+      ],
+      "source_records_reused": [
+        "ch01_prep_cdc_resources",
+        "ch01_prep_cdc_eligibility",
+        "ch01_prep_guideline_2025",
+        "hiv_pep_cdc_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_prep_cdc_resources",
+          "title": "疾管署：PrEP資源與服務院所",
+          "url": "https://www.cdc.gov.tw/Category/MPage/tXBKgpeVZ9l9929TEdZGJw",
+          "claim": "PrEP先確認無HIV感染並經醫師評估；非百分之百保護且不能取代保險套；公費及自費名單分列。",
+          "supporting_passage": "來源內容摘要：PrEP先確認無HIV感染並經醫師評估；非百分之百保護且不能取代保險套；公費及自費名單分列。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_prep_cdc_eligibility",
+          "title": "疾管署：PrEP補助資格問答",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/pzjkJa4dgVjdk6emQjM-3g",
+          "claim": "HIV陰性經高風險評估之本國籍35歲含以下、感染者相異配偶／伴侶與特定例外，受名額限制；不符者可評估自費。",
+          "supporting_passage": "來源內容摘要：HIV陰性經高風險評估之本國籍35歲含以下、感染者相異配偶／伴侶與特定例外，受名額限制；不符者可評估自費。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_prep_guideline_2025",
+          "title": "台灣愛滋病學會：第三版PrEP使用指引（疾管署提供）",
+          "url": "https://www.cdc.gov.tw/Uploads/4d8e6888-b89e-4596-a78e-9a49b9a5bda5.pdf",
+          "claim": "使用前評估HIV、腎功能、肝炎、用藥與懷孕；口服用藥定期HIV檢查；不同藥物及使用方式適用族群不同，B肝須注意停藥追蹤。",
+          "supporting_passage": "來源內容摘要：使用前評估HIV、腎功能、肝炎、用藥與懷孕；口服用藥定期HIV檢查；不同藥物及使用方式適用族群不同，B肝須注意停藥追蹤。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_prep_public_20261120",
+          "title": "疾管署：公費PrEP合作機構名冊",
+          "url": "https://www.cdc.gov.tw/Uploads/7026df8a-f27d-4246-88f8-8e9b37a77353.pdf",
+          "claim": "1151120名冊僅供參考，服務時間依各機構公告。",
+          "supporting_passage": "來源內容摘要：1151120名冊僅供參考，服務時間依各機構公告。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "hiv_pep_cdc_2026",
+          "title": "衛生福利部疾管署：暴露愛滋病毒「後」預防性投藥",
+          "url": "https://www.cdc.gov.tw/Category/MPage/uo89XT3izngK6IY0wv8BNg",
+          "claim": "非職業體液暴露先由醫師評估風險，PEP應於72小時內且24小時內最佳，療程一般28天，服務院所名單於115年8月27日更新。",
+          "supporting_passage": "來源內容摘要：非職業體液暴露先由醫師評估風險，PEP應於72小時內且24小時內最佳，療程一般28天，服務院所名單於115年8月27日更新。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_prep_selfpay_20261126",
+          "title": "疾管署：自費PrEP服務醫院名冊",
+          "url": "https://www.cdc.gov.tw/Uploads/b058b4d1-3b54-4028-8ba8-b7849a8ea509.pdf",
+          "claim": "1151126自費名冊提供服務院所，時段依機構公告，未列即時名額或價格。",
+          "supporting_passage": "來源內容摘要：1151126自費名冊提供服務院所，時段依機構公告，未列即時名額或價格。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        }
+      ],
+      "frequency_assessment": "HIV行政診斷數沒有個人暴露及PrEP使用分母，無法估計個人暴露風險或臺灣使用者保護率。",
+      "statistics_assessed": [],
+      "limits": [
+        "HIV行政診斷數沒有個人暴露及PrEP使用分母，無法估計個人暴露風險或臺灣使用者保護率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "感染醫學",
+          "性健康"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-038.json",
+      "review_sha256": "d4d804b9ebc84a0c6c9ccccede8615731b433d9c4fceadc50fbdea2e72afd8cf",
+      "source_reviewed_sha256": "d3da9a03115262edac88c19978d6d112f8e71740ca09970d44513e616c2b4b87",
+      "taiwan_context": "核對疾管署公費及自費名冊最新版本與資格，保留PEP緊急就醫分流，移除易被誤解為個人風險的診斷數快照。",
+      "changes": "核對疾管署公費及自費名冊最新版本與資格，保留PEP緊急就醫分流，移除易被誤解為個人風險的診斷數快照。"
+    },
+    {
+      "id": "TW-01-039",
+      "title": "依臺灣骨鬆共識評估DXA，檢查建議與健保給付分開確認",
+      "before_sha256": "8ff02643ff8ebccf4088188f4fb280ed7af1cf6fa13f0f304d8c161717f1bba2",
+      "after_sha256": "4ae64396cd7e93ef30420c77ddb23fbc39a72c09b8e0f25f0c007d0622dd36d6",
+      "prior_revision": "0f38aeac565533c189afc31deee79e8997e7d5dd",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "4709ec60eccd31564d447a60bb2fe9045d1380dab1704b40b73f90e44c8c6501",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "eb0a90429afc0332579f2a095066a85882e80a727da6cc8284097054558f5479",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_bone_consensus_pdf_2025",
+        "ch01_bone_hpa_survey_20261027",
+        "ch01_dxa_nhi_rule_202509",
+        "ch01_dxa_nhi_notice_202509"
+      ],
+      "previous_source_ids": [
+        "ch01_bone_tos_consensus_2025_20261027",
+        "ch01_bone_hpa_survey_20261027",
+        "ch01_bone_nhi_dxa_20261027"
+      ],
+      "new_source_ids": [
+        "ch01_bone_consensus_pdf_2025",
+        "ch01_dxa_nhi_rule_202509",
+        "ch01_dxa_nhi_notice_202509"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch01_bone_tos_consensus_2025_20261027",
+          "replacement_ids": [
+            "ch01_bone_consensus_pdf_2025"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "70d90a5529512ea2db00dc40ab0c503dc22590bcd7cf0bdd57ba8b8d16e7bfd1"
+        },
+        {
+          "id": "ch01_bone_nhi_dxa_20261027",
+          "replacement_ids": [
+            "ch01_dxa_nhi_rule_202509",
+            "ch01_dxa_nhi_notice_202509"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "8546a6154ef386f948fa3f930e8143ab3298047c5f1a7425dae9c9c81e66916f"
+        }
+      ],
+      "source_records_reused": [
+        "ch01_bone_hpa_survey_20261027"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_bone_consensus_pdf_2025",
+          "title": "2025臺灣成人骨質疏鬆症防治共識及指引",
+          "url": "https://edu.pch.org.tw/share/pdfDownload?key=176994504415475&mediaId=22728",
+          "claim": "第15頁建議女性65歲以上、男性70歲以上及較年輕高風險者評估骨密度；第36至38頁說明停藥後骨量流失與療法銜接。",
+          "supporting_passage": "來源內容摘要：第15頁建議女性65歲以上、男性70歲以上及較年輕高風險者評估骨密度；第36至38頁說明停藥後骨量流失與療法銜接。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_bone_hpa_survey_20261027",
+          "title": "衛福部／國健署：2017至2020年骨鬆調查摘要",
+          "url": "https://www.mohw.gov.tw/cp-5270-70579-1.html",
+          "claim": "官方摘要報告65歲以上受調查民眾至少一處骨密度測量達骨鬆標準比例14.1%，女性17.4%、男性10.4%；此為盛行比例。",
+          "supporting_passage": "來源內容摘要：官方摘要報告65歲以上受調查民眾至少一處骨密度測量達骨鬆標準比例14.1%，女性17.4%、男性10.4%；此為盛行比例。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_dxa_nhi_rule_202509",
+          "title": "健保署：33064B支付規範修正對照表",
+          "url": "https://www.nhi.gov.tw/ch/dl-89593-f27d35195dce4ff9b148f1fdc49d5c59-1.pdf",
+          "claim": "33064B列適應症，篩檢性檢查不給付；第1至5類再檢查間隔至少2年、以3次為限，成骨不全症另有規定。",
+          "supporting_passage": "來源內容摘要：33064B列適應症，篩檢性檢查不給付；第1至5類再檢查間隔至少2年、以3次為限，成骨不全症另有規定。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_dxa_nhi_notice_202509",
+          "title": "健保署：醫療服務支付標準修正通知",
+          "url": "https://www.nhi.gov.tw/ch/cp-18890-e16c7-3258-1.html",
+          "claim": "2025-09-04發文，依2025-08-29衛部保字第1141260375號令，自2025-09-01生效。",
+          "supporting_passage": "來源內容摘要：2025-09-04發文，依2025-08-29衛部保字第1141260375號令，自2025-09-01生效。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        }
+      ],
+      "frequency_assessment": "2017至2020年國民營養調查65歲以上至少一處骨密度達骨鬆標準比例14.1%，女性17.4%、男性10.4%；原始樣本權重未取得，不是骨折發生率。",
+      "statistics_assessed": [],
+      "limits": [
+        "2017至2020年國民營養調查65歲以上至少一處骨密度達骨鬆標準比例14.1%，女性17.4%、男性10.4%；原始樣本權重未取得，不是骨折發生率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "骨質疏鬆臨床",
+          "健保支付"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-039.json",
+      "review_sha256": "63af29fc2a9dff816dfd090ccf999a154c9d078a562d1fb371874e39ec27daa3",
+      "source_reviewed_sha256": "4ae64396cd7e93ef30420c77ddb23fbc39a72c09b8e0f25f0c007d0622dd36d6",
+      "taiwan_context": "依臺灣共識區分女性65歲與男性70歲的臨床評估年齡，並以33064B正式規範補正給付資格、篩檢排除及例外。",
+      "changes": "依臺灣共識區分女性65歲與男性70歲的臨床評估年齡，並以33064B正式規範補正給付資格、篩檢排除及例外。"
+    },
+    {
+      "id": "TW-01-040",
+      "title": "骨鬆或低創傷骨折後由醫師評估藥物，補鈣不能取代處方",
+      "before_sha256": "0ebd69a71af2bb2e774d42ea3bddae9c038b159fdca6ad7149c377b02c09f230",
+      "after_sha256": "e951a58146e8fa71ce84ec2d70b2cf3ca005cdf0cd2373e5d8d095f831f0f81f",
+      "prior_revision": "0f38aeac565533c189afc31deee79e8997e7d5dd",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e76fa7e211e3cba444cf85b0d1292962ede1a81e1418ed2ed1d997dce67ca5fc",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "0ae1f99bc7cbcc18acb24276a42d9298131dc1524a34c726130621a4a656c592",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_bone_consensus_pdf_2025",
+        "ch01_bone_nhi_refracture_release_20261027",
+        "ch01_bone_nhi_rules_20261123",
+        "ch01_bone_nhi_anti_notice_20261027",
+        "ch01_bone_nhi_anti_attachment_20261027",
+        "ch01_bone_nhi_romo_notice_20261027",
+        "ch01_bone_nhi_romo_attachment_20261027",
+        "ch01_denosa_hch_202606"
+      ],
+      "previous_source_ids": [
+        "ch01_bone_tos_consensus_2025_20261027",
+        "ch01_bone_nhi_refracture_release_20261027",
+        "ch01_bone_nhi_latest_rules_20261027",
+        "ch01_bone_nhi_anti_notice_20261027",
+        "ch01_bone_nhi_anti_attachment_20261027",
+        "ch01_bone_nhi_romo_notice_20261027",
+        "ch01_bone_nhi_romo_attachment_20261027"
+      ],
+      "new_source_ids": [
+        "ch01_bone_consensus_pdf_2025",
+        "ch01_bone_nhi_rules_20261123",
+        "ch01_denosa_hch_202606"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch01_bone_tos_consensus_2025_20261027",
+          "replacement_ids": [
+            "ch01_bone_consensus_pdf_2025"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "70d90a5529512ea2db00dc40ab0c503dc22590bcd7cf0bdd57ba8b8d16e7bfd1"
+        },
+        {
+          "id": "ch01_bone_nhi_latest_rules_20261027",
+          "replacement_ids": [
+            "ch01_bone_nhi_rules_20261123"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "ff5bc115afffee10752d9cd706a02f4685c956c7de848847470fa99b19473f6c"
+        }
+      ],
+      "source_records_reused": [
+        "ch01_bone_nhi_refracture_release_20261027",
+        "ch01_bone_nhi_anti_notice_20261027",
+        "ch01_bone_nhi_anti_attachment_20261027",
+        "ch01_bone_nhi_romo_notice_20261027",
+        "ch01_bone_nhi_romo_attachment_20261027"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_bone_consensus_pdf_2025",
+          "title": "2025臺灣成人骨質疏鬆症防治共識及指引",
+          "url": "https://edu.pch.org.tw/share/pdfDownload?key=176994504415475&mediaId=22728",
+          "claim": "第15頁建議女性65歲以上、男性70歲以上及較年輕高風險者評估骨密度；第36至38頁說明停藥後骨量流失與療法銜接。",
+          "supporting_passage": "來源內容摘要：第15頁建議女性65歲以上、男性70歲以上及較年輕高風險者評估骨密度；第36至38頁說明停藥後骨量流失與療法銜接。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_bone_nhi_refracture_release_20261027",
+          "title": "健保署：骨鬆宣導新聞稿中的再次骨折率說法",
+          "url": "https://www.nhi.gov.tw/ch/cp-20659-1211d-3255-1.html",
+          "claim": "健保署新聞稿轉述學會稱再次骨折率可達50%，但該段未交代研究期間、研究對象、病例定義及分母；本篇僅記錄該說法及其不可換算個人風險的限制。",
+          "supporting_passage": "來源內容摘要：健保署新聞稿轉述學會稱再次骨折率可達50%，但該段未交代研究期間、研究對象、病例定義及分母；本篇僅記錄該說法及其不可換算個人風險的限制。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_bone_nhi_rules_20261123",
+          "title": "健保署：2026-11-23藥品給付規定",
+          "url": "https://www.nhi.gov.tw/ch/dl-100717-e456d68a6e9d4085b4ab7a2c7e37296a-1.pdf",
+          "claim": "第5.6.1及5.6.3節列抗骨質再吸收劑及romosozumab給付條件，相關修訂自2026-08-01生效。",
+          "supporting_passage": "來源內容摘要：第5.6.1及5.6.3節列抗骨質再吸收劑及romosozumab給付條件，相關修訂自2026-08-01生效。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_bone_nhi_anti_notice_20261027",
+          "title": "健保署：5.6.1抗骨質再吸收劑給付修訂公告",
+          "url": "https://www.nhi.gov.tw/ch/cp-20268-ebde6-3258-1.html",
+          "claim": "健保署2026-07-15公告修訂5.6.1抗骨質再吸收劑給付規定；公告本身連結修訂對照表。",
+          "supporting_passage": "來源內容摘要：健保署2026-07-15公告修訂5.6.1抗骨質再吸收劑給付規定；公告本身連結修訂對照表。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_bone_nhi_anti_attachment_20261027",
+          "title": "健保署：5.6.1抗骨質再吸收劑修訂對照附件",
+          "url": "https://www.nhi.gov.tw/ch/dl-100477-6c03207371494c4ab4e1dfe13ed38265-1.pdf",
+          "claim": "附件明列5.6.1修訂內容自2026-08-01生效，並列特定藥品、骨折、DXA及高風險條件；不是所有骨鬆患者均符合。",
+          "supporting_passage": "來源內容摘要：附件明列5.6.1修訂內容自2026-08-01生效，並列特定藥品、骨折、DXA及高風險條件；不是所有骨鬆患者均符合。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_bone_nhi_romo_notice_20261027",
+          "title": "健保署：romosozumab給付修訂公告",
+          "url": "https://www.nhi.gov.tw/ch/cp-20270-cdbd9-3258-1.html",
+          "claim": "健保署2026-07-15公告修訂5.6.3含romosozumab成分藥品給付規定，並提供修訂對照附件。",
+          "supporting_passage": "來源內容摘要：健保署2026-07-15公告修訂5.6.3含romosozumab成分藥品給付規定，並提供修訂對照附件。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_bone_nhi_romo_attachment_20261027",
+          "title": "健保署：romosozumab修訂對照附件",
+          "url": "https://www.nhi.gov.tw/ch/dl-100507-4c553f9b0bcb41a585eeed4fec06b534-1.pdf",
+          "claim": "附件明列5.6.3自2026-08-01生效，限停經後骨質疏鬆婦女並有指定DXA、骨折及既往治療條件；不等於所有骨鬆或所有高風險者均符合。",
+          "supporting_passage": "來源內容摘要：附件明列5.6.3自2026-08-01生效，限停經後骨質疏鬆婦女並有指定DXA、骨折及既往治療條件；不等於所有骨鬆或所有高風險者均符合。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_denosa_hch_202606",
+          "title": "中國醫藥大學新竹附設醫院：保骼麗使用注意事項",
+          "url": "https://www.cmu-hch.cmu.edu.tw/NewsInfo/NewsArticle?no=5445",
+          "claim": "骨鬆用denosumab每6個月注射；錯過預定注射應儘速聯絡主治醫師。",
+          "supporting_passage": "來源內容摘要：骨鬆用denosumab每6個月注射；錯過預定注射應儘速聯絡主治醫師。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        }
+      ],
+      "frequency_assessment": "健保署宣導轉述再骨折可達50%，未列期間及分母，不能當成個人風險；不同藥物不良反應亦無可直接比較的臺灣全國分母。",
+      "statistics_assessed": [],
+      "limits": [
+        "健保署宣導轉述再骨折可達50%，未列期間及分母，不能當成個人風險；不同藥物不良反應亦無可直接比較的臺灣全國分母。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "骨質疏鬆治療",
+          "藥物安全"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-040.json",
+      "review_sha256": "796902ee8b9babc1d65f73eea9fd5c1ffab6b05405480710d99ec9c7577c0cfb",
+      "source_reviewed_sha256": "e951a58146e8fa71ce84ec2d70b2cf3ca005cdf0cd2373e5d8d095f831f0f81f",
+      "taiwan_context": "依臺灣共識與院方衛教補充denosumab延遲注射及停藥銜接，核對健保藥品給付版本與公告施行日。",
+      "changes": "依臺灣共識與院方衛教補充denosumab延遲注射及停藥銜接，核對健保藥品給付版本與公告施行日。"
+    },
+    {
+      "id": "TW-01-047",
+      "title": "公費幽門螺旋桿菌（HP）檢測不是胃鏡；胃鏡依症狀與個人風險評估",
+      "before_sha256": "52a9978fa676d3e7869ab7b5817f6867b67e3a8e2c99920a70f8d9f2f80cf441",
+      "after_sha256": "ad81f84b8e3f5e4f0b169d906d3c4680306c461bb05555e30bb53a6794bbfbe9",
+      "prior_revision": "0f38aeac565533c189afc31deee79e8997e7d5dd",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ec55c491317733929684128a1a7f22a268eacf1f8d21306bb188ada64021f92f",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "81f364658c6e7b14724266d5361a6f262c955532292cd8bcda70b3d9b2d2cf15",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_gastric_mohw",
+        "ch01_gastric_hp2026",
+        "ch01_gastric_ntuh_endo",
+        "ch01_gastric_ntuh_sedation",
+        "ch01_gastric_ntuh_consent",
+        "ch01_stomach_cancer_registry_2023",
+        "ch01_hp_nhi_appendix_2026",
+        "ch01_hp_screen_guide_2022"
+      ],
+      "previous_source_ids": [
+        "ch01_gastric_mohw",
+        "ch01_gastric_hp2026",
+        "ch01_gastric_ntuh_endo",
+        "ch01_gastric_ntuh_sedation",
+        "ch01_gastric_ntuh_consent",
+        "ch01_stomach_cancer_registry_2023",
+        "ch01_hp_taipei_eligibility",
+        "ch01_hp_klchb_20261006"
+      ],
+      "new_source_ids": [
+        "ch01_hp_nhi_appendix_2026",
+        "ch01_hp_screen_guide_2022"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch01_hp_taipei_eligibility",
+          "replacement_ids": [
+            "ch01_hp_nhi_appendix_2026",
+            "ch01_hp_screen_guide_2022"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "c0b3b509d1f4ff8220a950ca5cefddab0f531e8c1eb5f7821bb82ec44bb836ec"
+        },
+        {
+          "id": "ch01_hp_klchb_20261006",
+          "replacement_ids": [],
+          "disposition": "claim_removed_from_scope",
+          "reason": "以現行全國規範或名冊取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "4014dba0360ba65f22bd89aa4c9332c706ec7ffcacbf4fafc1af5010a1ee810d"
+        }
+      ],
+      "source_records_reused": [
+        "ch01_gastric_mohw",
+        "ch01_gastric_hp2026",
+        "ch01_gastric_ntuh_endo",
+        "ch01_gastric_ntuh_sedation",
+        "ch01_gastric_ntuh_consent",
+        "ch01_stomach_cancer_registry_2023"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_gastric_mohw",
+          "title": "衛福部：幽門螺旋桿菌與胃鏡風險評估",
+          "url": "https://www.mohw.gov.tw/cp-16-80244-1.html",
+          "claim": "上消化道症狀、家族史等高風險者由醫師評估胃鏡，非侵入HP篩檢與胃鏡不同。",
+          "supporting_passage": "來源內容摘要：上消化道症狀、家族史等高風險者由醫師評估胃鏡，非侵入HP篩檢與胃鏡不同。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_gastric_hp2026",
+          "title": "衛福部：2026年公費HP糞便抗原檢測",
+          "url": "https://mohw.gov.tw/cp-16-85392-1.html",
+          "claim": "2026-01-01起45至74歲終生一次公費HP糞便抗原，陽性回診除菌或進一步評估，不等於胃鏡公費普篩。",
+          "supporting_passage": "來源內容摘要：2026-01-01起45至74歲終生一次公費HP糞便抗原，陽性回診除菌或進一步評估，不等於胃鏡公費普篩。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_gastric_ntuh_endo",
+          "title": "臺大醫院：胃鏡檢查前常見問題",
+          "url": "https://www.ntuh.gov.tw/DIDT/Fpage.action?fid=6631&muid=6138",
+          "claim": "胃鏡可造成咽喉不適，切片後若出血加劇、腹痛或黑便需就醫。",
+          "supporting_passage": "來源內容摘要：胃鏡可造成咽喉不適，切片後若出血加劇、腹痛或黑便需就醫。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_gastric_ntuh_sedation",
+          "title": "臺大醫院：無痛鏡檢與麻醉安全",
+          "url": "https://www.ntuh.gov.tw/Ane/Fpage.action?fid=9499&muid=",
+          "claim": "鎮靜須麻醉評估，確認用藥與禁食、安排陪同，當天不開車、不操作機械。",
+          "supporting_passage": "來源內容摘要：鎮靜須麻醉評估，確認用藥與禁食、安排陪同，當天不開車、不操作機械。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_gastric_ntuh_consent",
+          "title": "臺大醫院：上、下消化道內視鏡說明暨同意書",
+          "url": "https://www.ntuh.gov.tw/OPD/checkDoc/inst126.pdf",
+          "claim": "上消化道內視鏡可能出血、穿孔及呼吸相關併發症，切片治療與個別風險需說明。",
+          "supporting_passage": "來源內容摘要：上消化道內視鏡可能出血、穿孔及呼吸相關併發症，切片治療與個別風險需說明。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_stomach_cancer_registry_2023",
+          "title": "衛福部／國健署：2023年癌症登記胃癌個案與標準化發生率",
+          "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
+          "claim": "2023年胃癌新發4,518例、年齡標準化發生率每10萬人9.8；排除成因不同的GIST為3,551例及每10萬人7.6。癌症登記不含原位癌，標準化採2000年世界標準人口；不代表幽門螺旋桿菌感染率或個人風險。",
+          "supporting_passage": "來源內容摘要：2023年胃癌新發4,518例、年齡標準化發生率每10萬人9.8；排除成因不同的GIST為3,551例及每10萬人7.6。癌症登記不含原位癌，標準化採2000年世界標準人口；不代表幽門螺旋桿菌感染率或個人風險。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_hp_nhi_appendix_2026",
+          "title": "健保署：公費胃幽門螺旋桿菌檢測附表八之二、八之三",
+          "url": "https://www.nhi.gov.tw/ch/dl-94327-c9bd3937ad3f4925bbe2089abaa37c88-1.pdf",
+          "claim": "45至74歲終身一次，按就醫年減出生年檢核，未曾接受服務；公費服務不得另收檢驗、報告及寄送相關費用，特定檢體失效可再檢一次。",
+          "supporting_passage": "來源內容摘要：45至74歲終身一次，按就醫年減出生年檢核，未曾接受服務；公費服務不得另收檢驗、報告及寄送相關費用，特定檢體失效可再檢一次。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_hp_screen_guide_2022",
+          "title": "國健署與健保署：胃幽門螺旋桿菌篩檢指引",
+          "url": "https://edu.pch.org.tw/share/pdfDownload?key=177329548623337&mediaId=22041",
+          "claim": "第4至6頁區分呼氣、糞便抗原及血清檢驗，建議治療後確認除菌效果；用藥可能影響檢驗。",
+          "supporting_passage": "來源內容摘要：第4至6頁區分呼氣、糞便抗原及血清檢驗，建議治療後確認除菌效果；用藥可能影響檢驗。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        }
+      ],
+      "frequency_assessment": "2023年癌症登記為全國新發胃癌4,518例、年齡標準化率每10萬人9.8例，非個人風險；HP感染約30%之公告未提供完整抽樣分母。",
+      "statistics_assessed": [],
+      "limits": [
+        "2023年癌症登記為全國新發胃癌4,518例、年齡標準化率每10萬人9.8例，非個人風險；HP感染約30%之公告未提供完整抽樣分母。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "消化醫學",
+          "癌症篩檢"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-047.json",
+      "review_sha256": "55504456d7346beb71af459c5bf3ff641eb48fd8186666ae862cb8addebd1e85",
+      "source_reviewed_sha256": "ad81f84b8e3f5e4f0b169d906d3c4680306c461bb05555e30bb53a6794bbfbe9",
+      "taiwan_context": "核對全國公費HP糞便抗原檢測查核與收費規範，補充陽性回診及除菌後確認，保留有症狀者胃鏡評估與急症分流。",
+      "changes": "核對全國公費HP糞便抗原檢測查核與收費規範，補充陽性回診及除菌後確認，保留有症狀者胃鏡評估與急症分流。"
     }
   ],
   "reader_copy_cleanups": [

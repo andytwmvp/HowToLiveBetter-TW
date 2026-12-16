@@ -48,6 +48,46 @@ def assert_manifest_preserved_or_reader_title_cleanup(
         body_sha,
         audit._reader_fields_sha256(runtime_item),
     )
+    records = [
+        record for _old, _new, record in _historical_recheck_edges(root, runtime_item["id"])
+        if record.get("after_sha256") == body_sha
+    ]
+    if records:
+        # A substantive recheck can also replace the reader title. Verify the
+        # exact prior manifest and runtime named by its committed review.
+        testcase.assertEqual(len(records), 1, runtime_item["id"])
+        record = records[0]
+        revision = git_history.rewritten_revision(record["prior_revision"])
+        prior_manifest = _json_at(root, revision, "localization/manifest.json")
+        prior_entry = next(e for e in prior_manifest["entries"] if e["id"] == runtime_item["id"])
+        for key in set(prior_entry) | set(baseline_entry):
+            if key not in {"title", "sources", "verified_at"}:
+                testcase.assertEqual(prior_entry.get(key), baseline_entry.get(key), key)
+        testcase.assertEqual(current_entry.get("title"), runtime_item.get("title"))
+        testcase.assertEqual(current_entry.get("verified_at"), record["reviewed_at"])
+        testcase.assertEqual(runtime_item["source_ids"], record["source_ids"])
+        prior_runtime = _json_at(root, revision, "localization/tw-edition/runtime.json")
+        prior_item = next(e for e in prior_runtime["items"] if e["id"] == runtime_item["id"])
+        if prior_entry.get("title") != baseline_entry.get("title"):
+            prior_sha = hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest()
+            prior_cleanup = audit._reader_copy_cleanup_for(
+                root, runtime_item["id"], prior_sha, audit._reader_fields_sha256(prior_item)
+            )
+            testcase.assertIsNotNone(prior_cleanup, runtime_item["id"])
+            before_copy = audit.validate_reader_copy_cleanup_history(
+                root, prior_cleanup, prior_item, snapshot_revision=revision
+            )
+            if baseline_entry.get("title") is not None:
+                testcase.assertEqual(before_copy.get("title"), baseline_entry["title"])
+            testcase.assertEqual(prior_entry.get("title"), prior_item["title"])
+        testcase.assertEqual(prior_entry["verified_at"], prior_item["reviewed_at"])
+        testcase.assertEqual(prior_entry["sources"], prior_item["source_ids"])
+        testcase.assertEqual(
+            hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest(),
+            record["before_sha256"],
+        )
+        assert_preserved_or_rechecked(testcase, prior_item, runtime_item)
+        return
     testcase.assertIsNotNone(cleanup, runtime_item["id"])
     title_edits = [edit for edit in cleanup.get("edits", []) if edit.get("field") == "title"]
     testcase.assertEqual(len(title_edits), 1, runtime_item["id"])

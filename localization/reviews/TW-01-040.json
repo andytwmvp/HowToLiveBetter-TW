@@ -1,76 +1,130 @@
 {
   "id": "TW-01-040",
-  "reviewer": "ChatGPT（AI輔助臺灣官方來源逐項核對，非專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-27",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch01/TW-01-040.md",
-  "target_sha256": "0ebd69a71af2bb2e774d42ea3bddae9c038b159fdca6ad7149c377b02c09f230",
+  "target_sha256": "e951a58146e8fa71ce84ec2d70b2cf3ca005cdf0cd2373e5d8d095f831f0f81f",
+  "source_reviewed_sha256": "e951a58146e8fa71ce84ec2d70b2cf3ca005cdf0cd2373e5d8d095f831f0f81f",
+  "before_sha256": "0ebd69a71af2bb2e774d42ea3bddae9c038b159fdca6ad7149c377b02c09f230",
+  "after_sha256": "e951a58146e8fa71ce84ec2d70b2cf3ca005cdf0cd2373e5d8d095f831f0f81f",
   "source_checks": [
     {
-      "url": "https://edu.pch.org.tw/share/pdfDownload?key=177630674930875&mediaId=22728",
-      "claim": "2025臺灣共識第15頁的骨鬆篩檢風險因子及65歲以上男女評估流程；第36至38頁用藥與療法銜接原則。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：2025臺灣共識第15頁的骨鬆篩檢風險因子及65歲以上男女評估流程；第36至38頁用藥與療法銜接原則。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取76頁PDF第15及36至38頁；未將共識內容當作本篇獨立專業簽證。"
+      "source_id": "ch01_bone_consensus_pdf_2025",
+      "title": "2025臺灣成人骨質疏鬆症防治共識及指引",
+      "url": "https://edu.pch.org.tw/share/pdfDownload?key=176994504415475&mediaId=22728",
+      "claim": "第15頁建議女性65歲以上、男性70歲以上及較年輕高風險者評估骨密度；第36至38頁說明停藥後骨量流失與療法銜接。",
+      "supporting_passage": "來源內容摘要：第15頁建議女性65歲以上、男性70歲以上及較年輕高風險者評估骨密度；第36至38頁說明停藥後骨量流失與療法銜接。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_bone_nhi_refracture_release_20261027",
+      "title": "健保署：骨鬆宣導新聞稿中的再次骨折率說法",
       "url": "https://www.nhi.gov.tw/ch/cp-20659-1211d-3255-1.html",
-      "claim": "健保署轉述學會再次骨折率可達50%，未提供期間、病例定義或分母，不能推算個人風險。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：健保署轉述學會再次骨折率可達50%，未提供期間、病例定義或分母，不能推算個人風險。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取健保署2026-10-18新聞稿；未追得原始研究及分母，故不把50%轉為個人機率。"
+      "claim": "健保署新聞稿轉述學會稱再次骨折率可達50%，但該段未交代研究期間、研究對象、病例定義及分母；本篇僅記錄該說法及其不可換算個人風險的限制。",
+      "supporting_passage": "來源內容摘要：健保署新聞稿轉述學會稱再次骨折率可達50%，但該段未交代研究期間、研究對象、病例定義及分母；本篇僅記錄該說法及其不可換算個人風險的限制。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
-      "url": "https://www.nhi.gov.tw/ch/cp-13108-67ddf-2508-1.html",
-      "claim": "健保署最新版藥品給付規定總表更新日期為2026-10-22，供識別現行規則版本。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：健保署最新版藥品給付規定總表更新日期為2026-10-22，供識別現行規則版本。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取官方索引頁及附件更新日；以此確定查閱版本日期，詳細5.6條款另讀專項修訂附件。"
+      "source_id": "ch01_bone_nhi_rules_20261123",
+      "title": "健保署：2026-11-23藥品給付規定",
+      "url": "https://www.nhi.gov.tw/ch/dl-100717-e456d68a6e9d4085b4ab7a2c7e37296a-1.pdf",
+      "claim": "第5.6.1及5.6.3節列抗骨質再吸收劑及romosozumab給付條件，相關修訂自2026-08-01生效。",
+      "supporting_passage": "來源內容摘要：第5.6.1及5.6.3節列抗骨質再吸收劑及romosozumab給付條件，相關修訂自2026-08-01生效。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_bone_nhi_anti_notice_20261027",
+      "title": "健保署：5.6.1抗骨質再吸收劑給付修訂公告",
       "url": "https://www.nhi.gov.tw/ch/cp-20268-ebde6-3258-1.html",
-      "claim": "2026-07-15健保署公告修訂5.6.1抗骨質再吸收劑給付規定。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：2026-07-15健保署公告修訂5.6.1抗骨質再吸收劑給付規定。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接讀取公告主旨、文號、日期和附件連結；不混淆公告日與生效日。"
+      "claim": "健保署2026-07-15公告修訂5.6.1抗骨質再吸收劑給付規定；公告本身連結修訂對照表。",
+      "supporting_passage": "來源內容摘要：健保署2026-07-15公告修訂5.6.1抗骨質再吸收劑給付規定；公告本身連結修訂對照表。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_bone_nhi_anti_attachment_20261027",
+      "title": "健保署：5.6.1抗骨質再吸收劑修訂對照附件",
       "url": "https://www.nhi.gov.tw/ch/dl-100477-6c03207371494c4ab4e1dfe13ed38265-1.pdf",
-      "claim": "5.6.1附件列明自2026-08-01生效及依藥品、DXA、骨折與病歷條件給付。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：5.6.1附件列明自2026-08-01生效及依藥品、DXA、骨折與病歷條件給付。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取PDF兩頁修訂後欄與施行日；下載顯示標題與PDF內容不一致，依PDF實際條文判讀。"
+      "claim": "附件明列5.6.1修訂內容自2026-08-01生效，並列特定藥品、骨折、DXA及高風險條件；不是所有骨鬆患者均符合。",
+      "supporting_passage": "來源內容摘要：附件明列5.6.1修訂內容自2026-08-01生效，並列特定藥品、骨折、DXA及高風險條件；不是所有骨鬆患者均符合。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_bone_nhi_romo_notice_20261027",
+      "title": "健保署：romosozumab給付修訂公告",
       "url": "https://www.nhi.gov.tw/ch/cp-20270-cdbd9-3258-1.html",
-      "claim": "2026-07-15健保署公告修訂romosozumab（5.6.3）給付規定。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：2026-07-15健保署公告修訂romosozumab（5.6.3）給付規定。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接讀取公告主旨、文號、日期及附件連結；不混淆公告日與生效日。"
+      "claim": "健保署2026-07-15公告修訂5.6.3含romosozumab成分藥品給付規定，並提供修訂對照附件。",
+      "supporting_passage": "來源內容摘要：健保署2026-07-15公告修訂5.6.3含romosozumab成分藥品給付規定，並提供修訂對照附件。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_bone_nhi_romo_attachment_20261027",
+      "title": "健保署：romosozumab修訂對照附件",
       "url": "https://www.nhi.gov.tw/ch/dl-100507-4c553f9b0bcb41a585eeed4fec06b534-1.pdf",
-      "claim": "5.6.3附件列明自2026-08-01生效，限停經後女性並須符合特定DXA、骨折與治療條件。",
-      "supporting_passage": "直接閱讀可見段落後的獨立語意摘要，非逐字引文：5.6.3附件列明自2026-08-01生效，限停經後女性並須符合特定DXA、骨折與治療條件。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27讀取PDF修訂後條文及生效日；下載標題與PDF內容不一致，依PDF實際條文判讀。"
+      "claim": "附件明列5.6.3自2026-08-01生效，限停經後骨質疏鬆婦女並有指定DXA、骨折及既往治療條件；不等於所有骨鬆或所有高風險者均符合。",
+      "supporting_passage": "來源內容摘要：附件明列5.6.3自2026-08-01生效，限停經後骨質疏鬆婦女並有指定DXA、骨折及既往治療條件；不等於所有骨鬆或所有高風險者均符合。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+    },
+    {
+      "source_id": "ch01_denosa_hch_202606",
+      "title": "中國醫藥大學新竹附設醫院：保骼麗使用注意事項",
+      "url": "https://www.cmu-hch.cmu.edu.tw/NewsInfo/NewsArticle?no=5445",
+      "claim": "骨鬆用denosumab每6個月注射；錯過預定注射應儘速聯絡主治醫師。",
+      "supporting_passage": "來源內容摘要：骨鬆用denosumab每6個月注射；錯過預定注射應儘速聯絡主治醫師。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     }
   ],
-  "localization_changes": "依2025臺灣共識補足風險導向治療及停止後銜接提醒；更新健保署2026-10-22版本並核對5.6.1、5.6.3於2026-08-01生效的附件；將再次骨折50%說法標為無分母的官方二手摘要，避免當個人風險。",
-  "review_method": "逐項核對臺灣官方法規、健保規則、調查摘要及國家公園／消防署公開資料；另判斷原作生活情境在臺灣的適用性，保留低頻高損害警示或改用有臺灣證據支持的近似情境；對附件、原始樣本及專業審閱未取得處明確保留限制。",
+  "localization_changes": "依臺灣共識與院方衛教補充denosumab延遲注射及停藥銜接，核對健保藥品給付版本與公告施行日。",
+  "review_method": "重讀原題、正文及既有審閱，逐項核對來源與適用範圍。",
   "limits": [
-    "**臺灣頻率與統計限制：**健保署2026-10-18新聞稿轉述學會資料，稱骨折後再次骨折率可達50%，但該段未提供研究期間、研究對象、病例定義及分母，不能當作每位臺灣患者的個人預測。骨鬆盛行率也不能換算個人再骨折或藥物副作用機率。本篇不估算台灣個別藥物的不良反應率；腎病、低血鈣、心血管病史與牙科風險須由醫療團隊依個人狀況權衡。",
-    "未取得骨科／骨鬆、藥師及牙科專業者對本篇的獨立審閱；健保條件仍應以就醫時官方現行版本為準。"
+    "健保署宣導轉述再骨折可達50%，未列期間及分母，不能當成個人風險；不同藥物不良反應亦無可直接比較的臺灣全國分母。",
+    "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "7380cac7ba93289c7c28ae6d6d2f222ed3cc3cd4c39c96ee4f3f083ed6062968",
-  "source_reviewed_sha256": "0ae1f99bc7cbcc18acb24276a42d9298131dc1524a34c726130621a4a656c592",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "0ae1f99bc7cbcc18acb24276a42d9298131dc1524a34c726130621a4a656c592",
-    "after_sha256": "0ebd69a71af2bb2e774d42ea3bddae9c038b159fdca6ad7149c377b02c09f230",
-    "before_reader_sha256": "f43fccb0b46811e48f59a0ae002ea0e50a317ea7bda6d624ea74818cd04faeca",
-    "after_reader_sha256": "60d0dd28c5d23a7ea5590d4ee555e7ff75dcf4710e1da6f7d2d8bab4ae1f3778"
-  }
+  "source_ids": [
+    "ch01_bone_consensus_pdf_2025",
+    "ch01_bone_nhi_refracture_release_20261027",
+    "ch01_bone_nhi_rules_20261123",
+    "ch01_bone_nhi_anti_notice_20261027",
+    "ch01_bone_nhi_anti_attachment_20261027",
+    "ch01_bone_nhi_romo_notice_20261027",
+    "ch01_bone_nhi_romo_attachment_20261027",
+    "ch01_denosa_hch_202606"
+  ],
+  "frequency_assessment": "健保署宣導轉述再骨折可達50%，未列期間及分母，不能當成個人風險；不同藥物不良反應亦無可直接比較的臺灣全國分母。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。",
+    "健保署宣導轉述再骨折可達50%，未列期間及分母，不能當成個人風險；不同藥物不良反應亦無可直接比較的臺灣全國分母。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "骨質疏鬆治療",
+      "藥物安全"
+    ]
+  },
+  "topic_fidelity_assessment": "依臺灣共識與院方衛教補充denosumab延遲注射及停藥銜接，核對健保藥品給付版本與公告施行日。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "依臺灣共識與院方衛教補充denosumab延遲注射及停藥銜接，核對健保藥品給付版本與公告施行日。"
+  },
+  "cost_time_benefit_assessment": "依正文所述情境與院所個別確認費用、時間及效益。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "適用規範之公告及施行日期依正文與來源所列；個別給付由院所確認。"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch01-prep-bone-gastric-recheck-20261216.json",
+  "source_bundle_sha256": "72c00aef1d4e4543a76ee097592b59589a8867de630cb3a490ae4801f0e561f7"
 }
