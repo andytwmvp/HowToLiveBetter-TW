@@ -15,6 +15,7 @@ from review_contract import publication_report, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 import retroactive_audit as audit
 
+
 BASE = "19e67964d8ef9449be857b1d24f9e44b1445c8e1"
 DATE = "2026-12-02"
 DUE = "2027-03-02"
@@ -79,8 +80,19 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
         cls.items = {row["id"]: row for row in cls.runtime["items"]}
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
         cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
-        cls.reviews = {key: read(f"localization/reviews/{key}.json") for key in ARTICLES}
-        cls.bodies = {key: (ROOT / spec["path"]).read_bytes() for key, spec in ARTICLES.items()}
+        cls.live_items = cls.items.copy()
+        cls.live_bodies = {key: (ROOT / spec["path"]).read_bytes() for key, spec in ARTICLES.items()}
+        # First-publication evidence is immutable even when a later substantive
+        # review replaces the live article. Verify the prior snapshot and its
+        # registered path to the current version.
+        later = read("localization/ch34-medication-safety-recheck-20261216.json")
+        revision = later["baseline_main_sha"]
+        prior = git_json(revision, "localization/tw-edition/runtime.json")
+        prior_items = {row["id"]: row for row in prior["items"]}
+        cls.items = {**cls.items, **{key: prior_items[key] for key in ARTICLES}}
+        cls.manifest = {row["id"]: row for row in git_json(revision, "localization/manifest.json")["entries"]}
+        cls.reviews = {key: git_json(revision, f"localization/reviews/{key}.json") for key in ARTICLES}
+        cls.bodies = {key: git_bytes(revision, spec["path"]) for key, spec in ARTICLES.items()}
         cls.bundle = read(BUNDLE)
         cls.stage = read(STAGE)
         cls.coverage = read("localization/tw-edition/coverage.json")
@@ -132,6 +144,8 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
                 item = self.items[key]
                 review = self.reviews[key]
                 batch = next(row for row in self.stage["items"] if row["id"] == key)
+                audit.assert_preserved_or_rechecked(self, item, self.live_items[key])
+                self.assertEqual(self.live_bodies[key].decode("utf-8"), self.live_items[key]["body"])
                 self.assertIn(f"<!-- TW-ID: {key} -->", body)
                 self.assertEqual(re.search(r"^# (.+)$", body, re.MULTILINE).group(1), spec["title"])
                 self.assertEqual(item["title"], spec["title"])
@@ -148,7 +162,8 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
                     ROOT, key, digest(raw), audit._reader_fields_sha256(item)
                 )
                 if cleanup:
-                    previous = audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                    revision = read("localization/ch34-medication-safety-recheck-20261216.json")["baseline_main_sha"]
+                    previous = audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item, snapshot_revision=revision)
                     self.assertEqual(cleanup["before_sha256"], batch["after_sha256"])
                     self.assertEqual(cleanup["after_sha256"], digest(raw))
                     self.assertEqual(review["reader_copy_cleanup"]["after_sha256"], digest(raw))
@@ -173,7 +188,7 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
     def test_taiwan_topic_accuracy_and_frequency_limits(self):
         pregnancy = (ROOT / ARTICLES["TW-34-005"]["path"]).read_text(encoding="utf-8")
         self.assertIn("滿20週", pregnancy)
-        self.assertIn("滿30週後請勿使用", pregnancy)
+        self.assertIn("滿30週起請勿使用", pregnancy)
         self.assertIn("低劑量阿斯匹靈", pregnancy)
         self.assertIn("不要自行開始、加量或停藥", pregnancy)
         self.assertIn("不推估臺灣個人發生機率", pregnancy)
@@ -184,16 +199,18 @@ class Chapter34MedicationSafetyPublication20261202Tests(unittest.TestCase):
         self.assertIn("嬰兒腹瀉超過24小時", diarrhea)
         antihistamine = (ROOT / ARTICLES["TW-34-012"]["path"]).read_text(encoding="utf-8")
         self.assertIn("40名", antihistamine)
-        self.assertIn("不是把服用任何抗組織胺一概列為違法", antihistamine)
+        self.assertIn("並未將所有抗組織胺一律列為禁藥", antihistamine)
         self.assertIn("不能用來估算臺灣道路事故機率", antihistamine)
-        legal_dates = self.reviews["TW-34-012"]["legal_date_assessment"]
+        revision = read("localization/ch34-medication-safety-recheck-20261216.json")["baseline_main_sha"]
+        historical_reviews = {key: git_json(revision, f"localization/reviews/{key}.json") for key in ARTICLES}
+        legal_dates = historical_reviews["TW-34-012"]["legal_date_assessment"]
         self.assertIsNone(legal_dates["promulgated_at"])
         self.assertIsNone(legal_dates["effective_at"])
         self.assertEqual(legal_dates["latest_amendment"]["amended_provisions"], ["第52-1條", "第61-1條"])
         self.assertIn("未列第114條", legal_dates["assessment"])
-        self.assertEqual(len(self.reviews["TW-34-005"]["statistics_assessed"]), 0)
-        self.assertEqual(len(self.reviews["TW-34-008"]["statistics_assessed"]), 0)
-        stats = self.reviews["TW-34-012"]["statistics_assessed"]
+        self.assertEqual(len(historical_reviews["TW-34-005"]["statistics_assessed"]), 0)
+        self.assertEqual(len(historical_reviews["TW-34-008"]["statistics_assessed"]), 0)
+        stats = historical_reviews["TW-34-012"]["statistics_assessed"]
         self.assertEqual(stats[0]["denominator"], {"value": 40, "unit": "名參與者"})
         self.assertIn("非道路事故", stats[0]["event_definition"])
         self.assertIn("不能推估", stats[0]["limitations"])
