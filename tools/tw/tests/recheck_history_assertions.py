@@ -68,14 +68,20 @@ def assert_manifest_preserved_or_reader_title_cleanup(
         testcase.assertEqual(runtime_item["source_ids"], record["source_ids"])
         prior_runtime = _json_at(root, revision, "localization/tw-edition/runtime.json")
         prior_item = next(e for e in prior_runtime["items"] if e["id"] == runtime_item["id"])
-        prior_expected = dict(prior_entry)
-        if "title" in baseline_entry:
-            prior_expected["title"] = baseline_entry["title"]
-        else:
-            prior_expected.pop("title", None)
-        assert_manifest_preserved_or_reader_title_cleanup(
-            testcase, prior_expected, prior_entry, prior_item, root=root
-        )
+        if prior_entry.get("title") != baseline_entry.get("title"):
+            prior_sha = hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest()
+            prior_cleanup = audit._reader_copy_cleanup_for(
+                root, runtime_item["id"], prior_sha, audit._reader_fields_sha256(prior_item)
+            )
+            testcase.assertIsNotNone(prior_cleanup, runtime_item["id"])
+            before_copy = audit.validate_reader_copy_cleanup_history(
+                root, prior_cleanup, prior_item, snapshot_revision=revision
+            )
+            if baseline_entry.get("title") is not None:
+                testcase.assertEqual(before_copy.get("title"), baseline_entry["title"])
+            testcase.assertEqual(prior_entry.get("title"), prior_item["title"])
+        testcase.assertEqual(prior_entry["verified_at"], prior_item["reviewed_at"])
+        testcase.assertEqual(prior_entry["sources"], prior_item["source_ids"])
         testcase.assertEqual(
             hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest(),
             record["before_sha256"],
