@@ -196,7 +196,7 @@ class Ch01GIHepatitisHematuriaRecheckTests(unittest.TestCase):
 
     def test_article_wording_preserves_emergency_first_and_taiwan_policy_boundaries(self):
         bodies = {item_id: self.items[item_id]["body"] for item_id in ITEM_IDS}
-        self.assertIn("基隆市公告另列", bodies["TW-01-023"])
+        self.assertIn("就醫年減出生年介於45至75", bodies["TW-01-023"])
         self.assertIn("4,518例", bodies["TW-01-023"])
         self.assertIn("民眾可領450元", bodies["TW-01-023"])
         self.assertIn("缺原始", bodies["TW-01-023"])

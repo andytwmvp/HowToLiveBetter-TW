@@ -1,49 +1,90 @@
 {
   "id": "TW-01-014",
-  "reviewer": "ChatGPT（AI輔助臺灣官方公開資料逐項核對，非醫師或公共衛生專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-27",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch01/TW-01-014.md",
-  "target_sha256": "529637ff390584f9522fc4f614a2ea35ede986f110e4be6329e7aeb5ea3405e6",
+  "target_sha256": "cb74b59e7f4fad56cda32d7b3d56dacd7c6581328a2eba662e2e05d3c93f18be",
+  "source_reviewed_sha256": "cb74b59e7f4fad56cda32d7b3d56dacd7c6581328a2eba662e2e05d3c93f18be",
+  "before_sha256": "529637ff390584f9522fc4f614a2ea35ede986f110e4be6329e7aeb5ea3405e6",
+  "after_sha256": "cb74b59e7f4fad56cda32d7b3d56dacd7c6581328a2eba662e2e05d3c93f18be",
   "source_checks": [
     {
+      "source_id": "ch01_cdc_hbv_vaccine",
+      "title": "疾管署：B型肝炎自費疫苗",
       "url": "https://www.cdc.gov.tw/Category/Page/_c-wFWniWQTe9yoxeBXs_g",
-      "claim": "未接種且無表面抗體、未帶原者可依0-1-6月接種；完成接種後抗體陰性須依暴露風險分流，非高風險者不需全面追加。頁面最後更新2019-02-21，特殊族群由醫療人員確認。",
-      "supporting_passage": "本次逐項核對之獨立語意摘要（非逐字引文）：未接種且無表面抗體、未帶原者可依0-1-6月接種；完成接種後抗體陰性須依暴露風險分流，非高風險者不需全面追加。頁面最後更新2019-02-21，特殊族群由醫療人員確認。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "直接閱讀疾管署公開HTML；記錄其2019-02-21更新日期，未把舊頁面冒稱為2026新臨床指引。"
+      "claim": "未接種且無抗體、未帶原者0-1-6月；已完整接種抗體陰性者，非高危險群不需全面追加，高風險者另評估。頁面最後更新2019-02-21，特殊族群需醫師核對。",
+      "supporting_passage": "來源內容摘要：未接種且無抗體、未帶原者0-1-6月；已完整接種抗體陰性者，非高危險群不需全面追加，高風險者另評估。頁面最後更新2019-02-21，特殊族群需醫師核對。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_mohw_hepatitis_screening",
+      "title": "衛福部：擴大B、C型肝炎篩檢",
       "url": "https://www.mohw.gov.tw/cp-2704-84593-1.html",
-      "claim": "2025-08-01起民國75年（含）以前出生且79歲以下民眾終身一次公費B、C肝篩檢；出生年與當期資格由特約院所核對。",
-      "supporting_passage": "本次逐項核對之獨立語意摘要（非逐字引文）：2025-08-01起民國75年（含）以前出生且79歲以下民眾終身一次公費B、C肝篩檢；出生年與當期資格由特約院所核對。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "直接核對衛福部公開公告所載政策日期及出生年／年齡條件；未把舊公告服務量當現況感染數。"
+      "claim": "2025-11-20公告：2025-08-01起民國75年含以前出生至79歲終身一次；累計逾750萬名45至79歲受檢者是服務量，非感染數。",
+      "supporting_passage": "來源內容摘要：2025-11-20公告：2025-08-01起民國75年含以前出生至79歲終身一次；累計逾750萬名45至79歲受檢者是服務量，非感染數。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     },
     {
+      "source_id": "ch01_mohw_hepatitis_prevention_20260728",
+      "title": "衛福部／國健署：2026世界肝炎日篩檢與陽性率",
       "url": "https://www.mohw.gov.tw/cp-7401-87266-1.html",
-      "claim": "2026-07-28衛福部報告40至79歲成人預防保健服務資料中的B肝陽性率：2011年15.6%、2026年8.5%；另稱累計超過788萬名民眾完成肝炎檢查。新聞稿未列陽性率分子、分母、抽樣加權與檢測定義；服務人數不是感染數。",
-      "supporting_passage": "本次逐項核對之獨立語意摘要（非逐字引文）：2026-07-28衛福部報告40至79歲成人預防保健服務資料中的B肝陽性率：2011年15.6%、2026年8.5%；另稱累計超過788萬名民眾完成肝炎檢查。新聞稿未列陽性率分子、分母、抽樣加權與檢測定義；服務人數不是感染數。",
-      "accessed_at": "2026-10-27",
-      "retrieval_method": "2026-10-27直接讀取官方新聞稿公開HTML。逐項核對年齡範圍、資料來源、年份與人數用詞；缺少分母處明記未提供，不自行估算。"
+      "claim": "依成人預防保健服務資料報告40至79歲B肝陽性率由民國100年（2011）15.6%降至民國115年（2026）8.5%；截至2026-07-28超過788萬名民眾完成肝炎檢查。公告未列陽性率分子、分母、抽樣加權或檢驗定義；檢查服務量不是感染數。",
+      "supporting_passage": "來源內容摘要：依成人預防保健服務資料報告40至79歲B肝陽性率由民國100年（2011）15.6%降至民國115年（2026）8.5%；截至2026-07-28超過788萬名民眾完成肝炎檢查。公告未列陽性率分子、分母、抽樣加權或檢驗定義；檢查服務量不是感染數。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+    },
+    {
+      "source_id": "ch01_hep_screen_20261127",
+      "title": "國健署：B、C肝篩檢服務資格與累計量",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20518",
+      "claim": "截至2026年10月底累計篩檢823萬人；民國75年含以前出生、未滿80歲且未曾篩檢者可終身一次免費篩檢。",
+      "supporting_passage": "來源內容摘要：截至2026年10月底累計篩檢823萬人；民國75年含以前出生、未滿80歲且未曾篩檢者可終身一次免費篩檢。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
     }
   ],
-  "localization_changes": "更新至2026-07-28官方篩檢服務量及陽性率報告；明確列出成人預防保健服務資料口徑，因分子、分母、抽樣及定義未揭露而不當作一般人口盛行率；保留2019疫苗建議頁的更新日期與醫療確認限制。",
-  "review_method": "逐條比對臺灣官方政策、服務資格、監測期間、事件定義與資料分母；正文標明資料查閱日期、統計限制、實際行動入口及未完成專業審閱，不以機器關鍵字或統計數字存在與否替代人工語意判讀。",
+  "localization_changes": "核對國健署最新篩檢公告及資格，保留抗體陰性與高風險接種分流；更新行政服務量，不推估感染率。",
+  "review_method": "重讀原題、正文及既有審閱，逐項核對來源與適用範圍。",
   "limits": [
-    "官方新聞稿未列B肝陽性率的分子、分母、抽樣與加權方式或檢測判定定義；不把8.5%稱一般人口盛行率或個人感染率。",
-    "疾管署自費接種頁最後更新2019-02-21，特殊族群接種策略須請醫療人員確認最新臨床指引。",
-    "AI輔助官方資料核對，尚未取得肝膽、感染或公共衛生專業獨立審閱。"
+    "截至2026年10月底B、C肝累計篩檢823萬人為服務量，不能當感染數；陽性比例公告未列可重算分母及抽樣方法。",
+    "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "49fe6e0da5a73a46cdd7477d3309e42a666e171792d1bb13354cb286c714003f",
-  "source_reviewed_sha256": "e5355e9e72c3923547042da2b1eedd7f59a467e0d010a975014e0225b9a01893",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v5",
-    "before_sha256": "e5355e9e72c3923547042da2b1eedd7f59a467e0d010a975014e0225b9a01893",
-    "after_sha256": "529637ff390584f9522fc4f614a2ea35ede986f110e4be6329e7aeb5ea3405e6",
-    "before_reader_sha256": "96a726bee72c32e4e2addaabec9c217064a59767081f79568d4d0f2d03ef0980",
-    "after_reader_sha256": "1015bd978cca62962aad5f52f267f338c1c539d49947b32681c7eefcc69ba375"
-  }
+  "source_ids": [
+    "ch01_cdc_hbv_vaccine",
+    "ch01_mohw_hepatitis_screening",
+    "ch01_mohw_hepatitis_prevention_20260728",
+    "ch01_hep_screen_20261127"
+  ],
+  "frequency_assessment": "截至2026年10月底B、C肝累計篩檢823萬人為服務量，不能當感染數；陽性比例公告未列可重算分母及抽樣方法。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。",
+    "截至2026年10月底B、C肝累計篩檢823萬人為服務量，不能當感染數；陽性比例公告未列可重算分母及抽樣方法。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "肝炎",
+      "預防保健"
+    ]
+  },
+  "topic_fidelity_assessment": "核對國健署最新篩檢公告及資格，保留抗體陰性與高風險接種分流；更新行政服務量，不推估感染率。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "核對國健署最新篩檢公告及資格，保留抗體陰性與高風險接種分流；更新行政服務量，不推估感染率。"
+  },
+  "cost_time_benefit_assessment": "依正文所述情境與院所個別確認費用、時間及效益。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "適用規範之公告及施行日期依正文與來源所列；個別給付由院所確認。"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch01-hepatitis-influenza-af-recheck-20261216.json",
+  "source_bundle_sha256": "0569c41db7d936e70144e225be985f5b3fad36d64d2f59bbe9dcbd27fd1c9f94"
 }
