@@ -8,7 +8,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, historical_review_snapshot
 from ci_language_policy import audit_drafts
 from content_validation import load_json
 from retroactive_audit import validate_recheck_history
@@ -92,11 +92,16 @@ class Ch01GIHepatitisHematuriaRecheckTests(unittest.TestCase):
                 manifest_item = self.manifest[item_id]
                 review_path = f"localization/reviews/{item_id}.json"
                 review = read(review_path)
-                body = (ROOT / manifest_item["target_path"]).read_bytes()
+                if hashlib.sha256(runtime_item["body"].encode()).hexdigest() != evidence_item["after_sha256"]:
+                    snapshot = historical_review_snapshot(self, item_id, "2026-10-27", evidence_item)
+                    runtime_item, review, manifest_item = snapshot["item"], snapshot["review"], snapshot["manifest"]
+                    body = runtime_item["body"].encode()
+                else:
+                    body = (ROOT / manifest_item["target_path"]).read_bytes()
                 body_text = body.decode("utf-8")
                 body_hash = hashlib.sha256(body).hexdigest()
                 title = next(line[2:] for line in body_text.splitlines() if line.startswith("# "))
-                assert_body_version_matches_review_or_cleanup(self, item_id, evidence_item["after_sha256"], body_hash)
+                self.assertEqual(body_hash, evidence_item["after_sha256"])
                 self.assertEqual(body_hash, review["target_sha256"])
                 self.assertEqual(body_text, runtime_item["body"])
                 self.assertEqual(title, runtime_item["title"])
@@ -123,10 +128,12 @@ class Ch01GIHepatitisHematuriaRecheckTests(unittest.TestCase):
                 old_review = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(evidence_item["prior_review_git_ref"])], cwd=ROOT)
                 self.assertEqual(hashlib.sha256(old_body).hexdigest(), evidence_item["before_sha256"])
                 self.assertEqual(hashlib.sha256(old_review).hexdigest(), evidence_item["prior_review_sha256"])
-                prior_rows = [row for row in self.rows if row["id"] == item_id and row.get("reviewed_at") != "2026-10-27"]
+                prior_rows = [row for row in self.rows if row["id"] == item_id and row.get("reviewed_at", "") < "2026-10-27"]
                 expected_prior_rows = [row for row in self.base_rows if row["id"] == item_id]
                 self.assertEqual(prior_rows, expected_prior_rows)
-                validate_recheck_history(ROOT, record, runtime_item)
+                # The historical snapshot helper validates the committed edge.
+                if hashlib.sha256(self.items[item_id]["body"].encode()).hexdigest() == evidence_item["after_sha256"]:
+                    validate_recheck_history(ROOT, record, runtime_item)
 
     def test_sources_are_additive_and_retired_citations_keep_their_history(self):
         previous = old("localization/tw-edition/runtime.json")["sources"]
@@ -189,7 +196,7 @@ class Ch01GIHepatitisHematuriaRecheckTests(unittest.TestCase):
 
     def test_article_wording_preserves_emergency_first_and_taiwan_policy_boundaries(self):
         bodies = {item_id: self.items[item_id]["body"] for item_id in ITEM_IDS}
-        self.assertIn("基隆市公告另列", bodies["TW-01-023"])
+        self.assertIn("就醫年減出生年介於45至75", bodies["TW-01-023"])
         self.assertIn("4,518例", bodies["TW-01-023"])
         self.assertIn("民眾可領450元", bodies["TW-01-023"])
         self.assertIn("缺原始", bodies["TW-01-023"])

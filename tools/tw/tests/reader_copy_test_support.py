@@ -108,3 +108,47 @@ def assert_reader_limits_match_review_or_cleanup(testcase, item_id: str, reviewe
     previous = _validated_cleanup_prior_item(item_id, current_sha256)
     normalized, _removed = normalize_reader_item(previous)
     testcase.assertEqual(item["limits"], normalized["limits"], f"{item_id} reader limits")
+
+
+def assert_substantive_snapshot(testcase, item_id: str, reviewed_at: str, evidence: dict) -> dict:
+    """Verify a dated historical review through its committed evidence chain."""
+    items, _ = _current_reader_state()
+    edges = [
+        (reviewed, record)
+        for _old, reviewed, record in audit._historical_recheck_edges(ROOT, item_id)
+        if record.get("reviewed_at") == reviewed_at
+        and record.get("after_sha256") == evidence["after_sha256"]
+    ]
+    testcase.assertEqual(len(edges), 1, item_id)
+    reviewed, record = edges[0]
+    testcase.assertEqual(record["source_ids"], evidence["source_ids"])
+    testcase.assertEqual(record["before_sha256"], evidence["before_sha256"])
+    testcase.assertEqual(hashlib.sha256(reviewed["body"].encode()).hexdigest(), evidence["after_sha256"])
+    testcase.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
+    audit.assert_preserved_or_rechecked(testcase, reviewed, items[item_id])
+    return record
+
+
+def historical_review_snapshot(testcase, item_id: str, reviewed_at: str, evidence: dict) -> dict:
+    """Read the exact committed review, with its matching manifest and reader row."""
+    import json
+    import subprocess
+    items, _ = _current_reader_state()
+    edges = [(reviewed, record)
+             for _old, reviewed, record in audit._historical_recheck_edges(ROOT, item_id)
+             if record.get("reviewed_at") == reviewed_at
+             and record.get("after_sha256") == evidence["after_sha256"]]
+    testcase.assertEqual(len(edges), 1, item_id)
+    reviewed, record = edges[0]
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+    revision = audit._history_register_revision_index(ROOT, head)[
+        audit._register_record_signature("substantive_rechecks", record)]
+    def at_revision(path):
+        return json.loads(subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT))
+    review = at_revision(f"localization/reviews/{item_id}.json")
+    manifest = next(e for e in at_revision("localization/manifest.json")["entries"] if e["id"] == item_id)
+    testcase.assertEqual(review["target_sha256"], evidence["after_sha256"])
+    testcase.assertEqual(reviewed["source_ids"], evidence["source_ids"])
+    testcase.assertEqual(record["before_sha256"], evidence["before_sha256"])
+    audit.assert_preserved_or_rechecked(testcase, reviewed, items[item_id])
+    return {"item": reviewed, "review": review, "manifest": manifest, "record": record}

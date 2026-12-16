@@ -32,10 +32,10 @@ class ScreeningInfluenzaTests(unittest.TestCase):
             self.assertIn('2000',b[f'TW-01-{n:03}']);self.assertIn('不含原位癌',b[f'TW-01-{n:03}'])
         self.assertIn('第二階段已於11月2日開放',b['TW-01-020']);self.assertIn('不是確診流感人數',b['TW-01-020'])
         self.assertNotIn('預定11月2日',b['TW-01-020'])
-        self.assertIn('101,746人次',b['TW-01-020'])
-        self.assertIn('391例流感併發重症及57例死亡',b['TW-01-020'])
+        self.assertIn('88,122人次',b['TW-01-020'])
+        self.assertIn('990例流感併發重症及246例死亡',b['TW-01-020'])
         self.assertIn('不能換算成個人感染機率',b['TW-01-020'])
-        self.assertEqual(next(x for x in validate_runtime()['items'] if x['id']=='TW-01-020')['review_due_at'],'2027-02-03')
+        self.assertEqual(next(x for x in validate_runtime()['items'] if x['id']=='TW-01-020')['review_due_at'],'2027-03-16')
 
     def test_all_prior_items_and_sources_unchanged(self):
         old=json.loads(subprocess.check_output(['git','show','a238225d7aa1e8887dc0e328a32e186552ec1a23:localization/tw-edition/runtime.json'],cwd=ROOT))

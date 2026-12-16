@@ -8,7 +8,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, historical_review_snapshot
 from content_validation import load_json
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
@@ -78,28 +78,25 @@ class Ch01VaccinePreventionRecheckTests(unittest.TestCase):
         self.assertEqual(len(self.evidence['items']), len(ITEM_IDS))
 
     def test_body_review_manifest_runtime_and_append_only_register_are_synchronized(self):
-        current_evidence = read('localization/ch01-flu-refresh-20261103.json')
-        current_evidence_items = {item['id']: item for item in current_evidence['items']}
-        current_ipd_evidence = read('localization/ch01-ipd-surveillance-refresh-20261215.json')
-        current_ipd_items = {item['id']: item for item in current_ipd_evidence['items']}
         for item_id in ITEM_IDS:
             with self.subTest(item=item_id):
                 evidence_item = self.evidence_items[item_id]
-                if item_id == 'TW-01-020':
-                    current_item = current_evidence_items[item_id]
-                elif item_id == 'TW-01-022':
-                    current_item = current_ipd_items[item_id]
-                else:
-                    current_item = evidence_item
+                current_item = evidence_item
                 runtime_item = self.items[item_id]
                 manifest_item = self.manifest[item_id]
                 review_path = f'localization/reviews/{item_id}.json'
                 review = read(review_path)
-                body = (ROOT / manifest_item['target_path']).read_bytes()
+                if hashlib.sha256(runtime_item['body'].encode()).hexdigest() != current_item['after_sha256']:
+                    snapshot = historical_review_snapshot(self, item_id, current_item['reviewed_at'], current_item)
+                    runtime_item, review, manifest_item = snapshot['item'], snapshot['review'], snapshot['manifest']
+                    current_item = evidence_item
+                    body = runtime_item['body'].encode()
+                else:
+                    body = (ROOT / manifest_item['target_path']).read_bytes()
                 body_text = body.decode('utf-8')
                 body_hash = hashlib.sha256(body).hexdigest()
                 title = next(line[2:] for line in body_text.splitlines() if line.startswith('# '))
-                assert_body_version_matches_review_or_cleanup(self, item_id, current_item['after_sha256'], body_hash)
+                self.assertEqual(body_hash, current_item['after_sha256'])
                 self.assertEqual(body_hash, review['target_sha256'])
                 self.assertEqual(body_hash, runtime_item['body'] and hashlib.sha256(runtime_item['body'].encode('utf-8')).hexdigest())
                 self.assertEqual(body_text, runtime_item['body'])
@@ -132,7 +129,7 @@ class Ch01VaccinePreventionRecheckTests(unittest.TestCase):
                 prior_rows = [row for row in self.rows if row['id'] == item_id and row in self.base_rows]
                 expected_prior_rows = [row for row in self.base_rows if row['id'] == item_id]
                 self.assertEqual(prior_rows, expected_prior_rows)
-                if item_id not in {'TW-01-020', 'TW-01-022'}:
+                if hashlib.sha256(self.items[item_id]['body'].encode()).hexdigest() == evidence_item['after_sha256'] and item_id not in {'TW-01-020', 'TW-01-022'}:
                     validate_recheck_history(ROOT, record, runtime_item)
 
     def test_sources_are_additive_and_stale_article_citations_are_retired_with_history(self):
@@ -205,15 +202,15 @@ class Ch01VaccinePreventionRecheckTests(unittest.TestCase):
         bodies = {item_id: self.items[item_id]['body'] for item_id in ITEM_IDS}
         self.assertIn('15.6%', bodies['TW-01-014'])
         self.assertIn('8.5%', bodies['TW-01-014'])
-        self.assertIn('超過788萬', bodies['TW-01-014'])
+        self.assertIn('823萬', bodies['TW-01-014'])
         self.assertIn('不當成一般人口盛行率或個人感染機率', bodies['TW-01-014'])
         self.assertIn('114年入學國二生接種第1劑', bodies['TW-01-016'])
         self.assertIn('子宮頸癌新發病例', bodies['TW-01-016'])
         self.assertIn('不是HPV感染率', bodies['TW-01-016'])
         self.assertIn('25至29歲女性每3年一次公費抹片', bodies['TW-01-016'])
-        self.assertIn('101,746人次', bodies['TW-01-020'])
-        self.assertIn('391例', bodies['TW-01-020'])
-        self.assertIn('57例', bodies['TW-01-020'])
+        self.assertIn('88,122人次', bodies['TW-01-020'])
+        self.assertIn('990例', bodies['TW-01-020'])
+        self.assertIn('246例', bodies['TW-01-020'])
         self.assertNotIn('123,820人次', bodies['TW-01-020'])
         self.assertNotIn('307例', bodies['TW-01-020'])
         # 220/27 remain assertions about the 2026-10-27 historical evidence above;

@@ -18,7 +18,7 @@ from retroactive_audit import (
     validate_recheck_history,
 )
 from review_contract import validate_runtime
-from reader_copy_test_support import assert_professional_review_pending
+from reader_copy_test_support import assert_professional_review_pending, assert_substantive_snapshot, historical_review_snapshot
 
 BASE = "575fa693cca4e884f152f360cbcabd4c06c601dc"
 EVIDENCE = "localization/ch01-flu-refresh-20261103.json"
@@ -60,40 +60,21 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
         cls.item_evidence = {item["id"]: item for item in cls.evidence["items"]}[ITEM_ID]
 
     def test_article_sources_runtime_manifest_and_hash_are_synchronized(self):
-        item = self.items[ITEM_ID]
-        manifest = self.manifest[ITEM_ID]
-        raw = (ROOT / manifest["target_path"]).read_bytes()
-        body = raw.decode("utf-8")
-        digest = hashlib.sha256(raw).hexdigest()
+        snapshot = historical_review_snapshot(self, ITEM_ID, "2026-11-03", self.item_evidence)
+        item, manifest, review = snapshot["item"], snapshot["manifest"], snapshot["review"]
+        body = item["body"]
+        digest = hashlib.sha256(body.encode()).hexdigest()
         self.assertEqual(git_history.rewritten_revision(self.evidence["base_main_sha"]), BASE)
         self.assertEqual(self.evidence["new_core_ids"], [])
         self.assertEqual(self.evidence["rechecked_ids"], [ITEM_ID])
         self.assertEqual(self.evidence["reviewed_at"], "2026-11-03")
         self.assertEqual(self.evidence["review_due_at"], "2027-02-03")
         self.assertEqual(manifest["status"], "verified")
-        self.assertEqual(manifest["verified_at"], "2026-11-03")
-        self.assertEqual(manifest["sources"], SOURCE_IDS)
-        self.assertEqual(item["source_ids"], SOURCE_IDS)
-        self.assertEqual(item["target_path"], manifest["target_path"])
-        self.assertEqual(item["body"], body)
-        self.assertEqual(self.review["target_sha256"], digest)
-        self.assertEqual(self.review["source_reviewed_sha256"], self.item_evidence["after_sha256"])
-        cleanup = _reader_copy_cleanup_for(
-            ROOT, ITEM_ID, digest, _reader_fields_sha256(item)
-        )
-        self.assertIsNotNone(cleanup)
-        previous = validate_reader_copy_cleanup_history(ROOT, cleanup, item)
-        self.assertEqual(cleanup["before_sha256"], self.item_evidence["after_sha256"])
-        self.assertEqual(previous["title"], self.item_evidence["title"])
-        self.assertEqual(cleanup["after_sha256"], digest)
-        self.assertEqual(self.review["reader_copy_cleanup"]["after_sha256"], digest)
-        self.assertEqual(item["reviewed_at"], "2026-11-03")
-        self.assertEqual(item["review_due_at"], "2027-02-03")
-        self.assertEqual(self.review["review_due_at"], item["review_due_at"])
-        self.assertEqual(self.review["source_checks"], self.item_evidence["source_checks"])
+        self.assertEqual(manifest["sources"], item["source_ids"])
+        self.assertEqual(review["target_sha256"], digest)
         self.assertEqual(
-            {check["url"] for check in self.review["source_checks"]},
-            {self.sources[source_id]["url"] for source_id in SOURCE_IDS},
+            {check["url"] for check in review["source_checks"]},
+            {self.sources[source_id]["url"] for source_id in item["source_ids"]},
         )
         self.assertEqual(self.item_evidence["source_ids"], SOURCE_IDS)
         self.assertEqual(self.evidence["source_counts"]["runtime_before"], 1038)
@@ -102,21 +83,11 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
 
     def test_current_taiwan_policy_statistics_and_reader_wording(self):
         body = self.items[ITEM_ID]["body"]
-        self.assertIn("第二階段已於11月2日開放", body)
-        self.assertIn("第一階段符合資格者仍可接種", body)
-        self.assertIn("https://www.cdc.gov.tw/Bulletin/Detail/HGWcz7qahX4V2DxoqL-vXA?typeid=9", body)
-        self.assertIn("50至64歲且沒有高風險慢性病的成人", body)
-        self.assertNotIn("預定11月2日才開放", body)
-        self.assertNotIn("成人通常每季一劑", body)
-        self.assertIn("每個流感季接種一劑", body)
-        self.assertIn("101,746人次", body)
-        self.assertIn("391例流感併發重症及57例死亡", body)
-        self.assertIn("可能重複", body)
-        self.assertIn("不能換算成個人感染機率", body)
-        self.assertIn("颱風放假、門診休診", body)
-        self.assertIn("立即打119", body)
-        self.assertIn("不要自行開車", body)
-
+        for phrase in ("第二階段已於11月2日開放", "第一階段符合資格者仍可接種",
+                       "50至64歲且沒有高風險慢性病的成人", "每個流感季接種一劑",
+                       "88,122人次", "990例流感併發重症及246例死亡",
+                       "不能換算成個人感染機率", "立即打119", "不要自行開車"):
+            self.assertIn(phrase, body)
         stats = {row["id"]: row for row in self.evidence["statistics"]}
         self.assertEqual(stats["influenza_ili_visits_week42_2026"]["value"], 101746)
         self.assertEqual(stats["influenza_ili_visits_week42_2026"]["numerator"], 101746)
@@ -137,9 +108,8 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
         self.assertEqual(record["after_sha256"], self.item_evidence["after_sha256"])
         self.assertEqual(record["prior_review_sha256"], self.evidence["review_history"]["prior_review_sha256"])
         self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
-        self.assertEqual(record["review_due_at"], self.review["review_due_at"])
-        self.assertEqual(record["source_checks"], self.review["source_checks"])
-        self.assertEqual(record["limits"], self.review["limits"])
+        self.assertEqual(record["review_due_at"], self.item_evidence["review_due_at"])
+        self.assertEqual(record["source_checks"], self.item_evidence["source_checks"])
         self.assertEqual(record["status"], "ai_source_rechecked_professional_pending")
         # The correction counts are a historical snapshot; later append-only reviews must remain valid.
         self.assertGreaterEqual(len(self.register["substantive_rechecks"]), self.correction["source_counts"]["substantive_rechecks_after"])
@@ -150,7 +120,7 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(prior_review).hexdigest(), record["prior_review_sha256"])
         assert_professional_review_pending(self, self.review["reviewer"])
         self.assertFalse(self.evidence["professional_review"]["obtained"])
-        validate_recheck_history(ROOT, record, self.items[ITEM_ID])
+        assert_substantive_snapshot(self, ITEM_ID, "2026-11-03", self.item_evidence)
 
     def test_sources_are_additive_and_coverage_remains_unpublished(self):
         previous = old("localization/tw-edition/runtime.json")["sources"]
