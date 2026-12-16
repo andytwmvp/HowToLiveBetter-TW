@@ -1,0 +1,503 @@
+{
+  "schema_version": 1,
+  "stage": "肝炎、流感與心房顫動照護再審",
+  "baseline_main_sha": "ffd4945c7bddecc61f71be3be2f847d23aa56f87",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
+  "source_bundle_path": "localization/tw-edition/sources/ch01-hepatitis-influenza-af-recheck-20261216.json",
+  "source_bundle_sha256": "0569c41db7d936e70144e225be985f5b3fad36d64d2f59bbe9dcbd27fd1c9f94",
+  "new_source_ids": [
+    "ch01_hep_screen_20261127",
+    "ch01_flu_enhanced_20261215",
+    "ch01_flu_antiv_20261201",
+    "ch01_hp_hpa_20260930"
+  ],
+  "items": [
+    {
+      "id": "TW-01-014",
+      "title": "B型肝炎先釐清感染與接種史，抗體陰性不代表人人都要補打",
+      "before_sha256": "529637ff390584f9522fc4f614a2ea35ede986f110e4be6329e7aeb5ea3405e6",
+      "after_sha256": "cb74b59e7f4fad56cda32d7b3d56dacd7c6581328a2eba662e2e05d3c93f18be",
+      "prior_revision": "ffd4945c7bddecc61f71be3be2f847d23aa56f87",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3695277b27a6d0b4c38b78f9655bc852f15d2cd391c620cf608e44cea488bfe5",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "e5355e9e72c3923547042da2b1eedd7f59a467e0d010a975014e0225b9a01893",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_cdc_hbv_vaccine",
+        "ch01_mohw_hepatitis_screening",
+        "ch01_mohw_hepatitis_prevention_20260728",
+        "ch01_hep_screen_20261127"
+      ],
+      "previous_source_ids": [
+        "ch01_cdc_hbv_vaccine",
+        "ch01_mohw_hepatitis_screening",
+        "ch01_mohw_hepatitis_prevention_20260728"
+      ],
+      "new_source_ids": [
+        "ch01_hep_screen_20261127"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_cdc_hbv_vaccine",
+        "ch01_mohw_hepatitis_screening",
+        "ch01_mohw_hepatitis_prevention_20260728"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_cdc_hbv_vaccine",
+          "title": "疾管署：B型肝炎自費疫苗",
+          "url": "https://www.cdc.gov.tw/Category/Page/_c-wFWniWQTe9yoxeBXs_g",
+          "claim": "未接種且無抗體、未帶原者0-1-6月；已完整接種抗體陰性者，非高危險群不需全面追加，高風險者另評估。頁面最後更新2019-02-21，特殊族群需醫師核對。",
+          "supporting_passage": "來源內容摘要：未接種且無抗體、未帶原者0-1-6月；已完整接種抗體陰性者，非高危險群不需全面追加，高風險者另評估。頁面最後更新2019-02-21，特殊族群需醫師核對。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_mohw_hepatitis_screening",
+          "title": "衛福部：擴大B、C型肝炎篩檢",
+          "url": "https://www.mohw.gov.tw/cp-2704-84593-1.html",
+          "claim": "2025-11-20公告：2025-08-01起民國75年含以前出生至79歲終身一次；累計逾750萬名45至79歲受檢者是服務量，非感染數。",
+          "supporting_passage": "來源內容摘要：2025-11-20公告：2025-08-01起民國75年含以前出生至79歲終身一次；累計逾750萬名45至79歲受檢者是服務量，非感染數。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_mohw_hepatitis_prevention_20260728",
+          "title": "衛福部／國健署：2026世界肝炎日篩檢與陽性率",
+          "url": "https://www.mohw.gov.tw/cp-7401-87266-1.html",
+          "claim": "依成人預防保健服務資料報告40至79歲B肝陽性率由民國100年（2011）15.6%降至民國115年（2026）8.5%；截至2026-07-28超過788萬名民眾完成肝炎檢查。公告未列陽性率分子、分母、抽樣加權或檢驗定義；檢查服務量不是感染數。",
+          "supporting_passage": "來源內容摘要：依成人預防保健服務資料報告40至79歲B肝陽性率由民國100年（2011）15.6%降至民國115年（2026）8.5%；截至2026-07-28超過788萬名民眾完成肝炎檢查。公告未列陽性率分子、分母、抽樣加權或檢驗定義；檢查服務量不是感染數。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_hep_screen_20261127",
+          "title": "國健署：B、C肝篩檢服務資格與累計量",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20518",
+          "claim": "截至2026年10月底累計篩檢823萬人；民國75年含以前出生、未滿80歲且未曾篩檢者可終身一次免費篩檢。",
+          "supporting_passage": "來源內容摘要：截至2026年10月底累計篩檢823萬人；民國75年含以前出生、未滿80歲且未曾篩檢者可終身一次免費篩檢。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        }
+      ],
+      "frequency_assessment": "截至2026年10月底B、C肝累計篩檢823萬人為服務量，不能當感染數；陽性比例公告未列可重算分母及抽樣方法。",
+      "statistics_assessed": [],
+      "limits": [
+        "截至2026年10月底B、C肝累計篩檢823萬人為服務量，不能當感染數；陽性比例公告未列可重算分母及抽樣方法。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "肝炎",
+          "預防保健"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-014.json",
+      "review_sha256": "262e91c31cef31dfa7e24bd87a9cf0dd1baaa164f9b65565c7b98fc99c11c448",
+      "source_reviewed_sha256": "cb74b59e7f4fad56cda32d7b3d56dacd7c6581328a2eba662e2e05d3c93f18be",
+      "taiwan_context": "核對國健署最新篩檢公告及資格，保留抗體陰性與高風險接種分流；更新行政服務量，不推估感染率。",
+      "changes": "核對國健署最新篩檢公告及資格，保留抗體陰性與高風險接種分流；更新行政服務量，不推估感染率。"
+    },
+    {
+      "id": "TW-01-020",
+      "title": "流感疫苗依當季資格安排，長者與慢性病患者先確認",
+      "before_sha256": "263de76c91f02937f2c78f5d01a82fa741ef9c7592303a98753b55a58b8e2582",
+      "after_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
+      "prior_revision": "ffd4945c7bddecc61f71be3be2f847d23aa56f87",
+      "prior_reviewed_at": "2026-11-03",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "348957b382904d3e363c2e6f709e63de29021e58805057486ae47db04df4dff3",
+      "prior_review_due_at": "2027-02-03",
+      "prior_source_reviewed_sha256": "63a3226d48cb6162ede51336cf7a718cce3bf731b8ea80e8f7995b15902bec4f",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102",
+        "ch01_flu_enhanced_20261215",
+        "ch01_flu_antiv_20261201"
+      ],
+      "previous_source_ids": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102",
+        "ch01_cdc_flu_surveillance_20261027"
+      ],
+      "new_source_ids": [
+        "ch01_flu_enhanced_20261215",
+        "ch01_flu_antiv_20261201"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch01_cdc_flu_surveillance_20261027",
+          "replacement_ids": [
+            "ch01_flu_enhanced_20261215",
+            "ch01_flu_antiv_20261201"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或較新公告取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "dcf6456b039f10f550de67f4e9bdc44a53231d66ac35f41764435d7d206e5204"
+        }
+      ],
+      "source_records_reused": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_flu_plan_20260929",
+          "title": "衛福部／疾管署：2026流感公費階段及監測",
+          "url": "https://mohw.gov.tw/cp-16-88084-1.html",
+          "claim": "10月1日第一階段、11月2日50至64歲無高風險慢病第二階段；第38週類流感138,654人次，當時114-115季重症1,673例及死亡334例，非全感染率。",
+          "supporting_passage": "來源內容摘要：10月1日第一階段、11月2日50至64歲無高風險慢病第二階段；第38週類流感138,654人次，當時114-115季重症1,673例及死亡334例，非全感染率。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_vaccine_2026",
+          "title": "疾管署：流感疫苗與2026劑次",
+          "url": "https://www.cdc.gov.tw/Category/Page/LnrbufSY9uTyIprhOZ15NA",
+          "claim": "滿6個月以上年度建議、9歲以上每季1劑；2026幼兒按年齡與累計接種史分流，不能套成人。",
+          "supporting_passage": "來源內容摘要：滿6個月以上年度建議、9歲以上每季1劑；2026幼兒按年齡與累計接種史分流，不能套成人。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_effect_safety",
+          "title": "疾管署：流感疫苗有效性及安全性",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/ZtgdkdK4_XGPN-OlS2s7sg",
+          "claim": "約兩週建立保護、每年評估、仍可能感染，效力隨年齡健康及病毒不同；不把國外平均效力換作臺灣個人效果。",
+          "supporting_passage": "來源內容摘要：約兩週建立保護、每年評估、仍可能感染，效力隨年齡健康及病毒不同；不把國外平均效力換作臺灣個人效果。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "hpa_emergency",
+          "title": "國民健康署：本週2波冷氣團接力，春日護心3招抗溫差",
+          "url": "https://www.mohw.gov.tw/cp-2704-85748-1.html",
+          "claim": "疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
+          "supporting_passage": "來源內容摘要：疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_phase2_open_20261102",
+          "title": "疾管署：115年度公費流感及新冠疫苗第二階段已開放",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/HGWcz7qahX4V2DxoqL-vXA?typeid=9",
+          "claim": "115年度公費流感及新冠疫苗第二階段於2026-11-02開放，第一階段符合資格者仍可接種，第二階段增加50至64歲無高風險慢性病成人；民眾可透過地方衛生局、疾管署疫苗地圖、疾管家或1922查詢接種點並提前電話預約。",
+          "supporting_passage": "來源內容摘要：115年度公費流感及新冠疫苗第二階段於2026-11-02開放，第一階段符合資格者仍可接種，第二階段增加50至64歲無高風險慢性病成人；民眾可透過地方衛生局、疾管署疫苗地圖、疾管家或1922查詢接種點並提前電話預約。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_flu_enhanced_20261215",
+          "title": "疾管署：2027年加強型流感疫苗擴大公告",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/7t54VluuhAlJqFJ-da9PUQ?typeId=9",
+          "claim": "2026-12-15公告，2027-01-05起擴大全國65歲以上且尚未接種本季流感疫苗者；現階段優先安養及長照機構長者。第49週類流感門急診88,122人次，本季截至公告累計重症990例、死亡246例。",
+          "supporting_passage": "來源內容摘要：2026-12-15公告，2027-01-05起擴大全國65歲以上且尚未接種本季流感疫苗者；現階段優先安養及長照機構長者。第49週類流感門急診88,122人次，本季截至公告累計重症990例、死亡246例。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_flu_antiv_20261201",
+          "title": "疾管署：公費流感抗病毒藥劑適用對象",
+          "url": "https://www.cdc.gov.tw/Category/Page/fHHHNV-HWyYD00tnKeXsLA",
+          "claim": "2026-12-01起恢復重症及高風險群等條件，醫師評估符合者可開立，無須快篩。",
+          "supporting_passage": "來源內容摘要：2026-12-01起恢復重症及高風險群等條件，醫師評估符合者可開立，無須快篩。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        }
+      ],
+      "frequency_assessment": "第49週88,122類流感門急診人次可能重複；季累計990重症及246死亡無所有感染者分母，不可作個人發病或致死機率。",
+      "statistics_assessed": [],
+      "limits": [
+        "第49週88,122類流感門急診人次可能重複；季累計990重症及246死亡無所有感染者分母，不可作個人發病或致死機率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "感染醫學",
+          "疫苗政策"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-020.json",
+      "review_sha256": "6d21c1400f1565d1ddc59adb738661c378a0115cc3cfdb2792a6d511f606885a",
+      "source_reviewed_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
+      "taiwan_context": "更新流感監測期間、加強型疫苗已公告未施行資格及12月公費抗病毒藥劑條件。",
+      "changes": "更新流感監測期間、加強型疫苗已公告未施行資格及12月公費抗病毒藥劑條件。"
+    },
+    {
+      "id": "TW-01-023",
+      "title": "幽門螺旋桿菌陽性回診完整除菌並確認療效，公費篩檢不是自行買抗生素",
+      "before_sha256": "d5d5bd76fe1aadc77fdfd3cc558e67303dc4e2f819ed63a22f071e227b54cf2e",
+      "after_sha256": "1fab22d363c91c2b34728f58709cb44934a5388ff82fa973b52d98924242933f",
+      "prior_revision": "ffd4945c7bddecc61f71be3be2f847d23aa56f87",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a15ee758514b299c6e81e81eb9427f553a507014aeef4ca1c37abb0f3fc23c4b",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "298a82f3be82d87edd6f926f5ea6599af1f2949193d3e31e1fb2fa13d34e1914",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_hp_program_2026",
+        "ch01_hp_hpa_20260930",
+        "ch01_hp_nhi_appendix_2026",
+        "ch01_hp_screen_guide_2022",
+        "ch01_hp_ntuh_202508",
+        "ch01_hp_ntuh_202605",
+        "ch01_stomach_cancer_registry_2023"
+      ],
+      "previous_source_ids": [
+        "ch01_hp_program_2026",
+        "ch01_hp_taipei_eligibility",
+        "ch01_hp_ntuh_202508",
+        "ch01_hp_ntuh_202605",
+        "ch01_hp_klchb_20261006",
+        "ch01_stomach_cancer_registry_2023"
+      ],
+      "new_source_ids": [
+        "ch01_hp_hpa_20260930",
+        "ch01_hp_nhi_appendix_2026",
+        "ch01_hp_screen_guide_2022"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch01_hp_taipei_eligibility",
+          "replacement_ids": [
+            "ch01_hp_hpa_20260930",
+            "ch01_hp_nhi_appendix_2026",
+            "ch01_hp_screen_guide_2022"
+          ],
+          "disposition": "replaced",
+          "reason": "以現行全國規範或較新公告取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "c0b3b509d1f4ff8220a950ca5cefddab0f531e8c1eb5f7821bb82ec44bb836ec"
+        },
+        {
+          "id": "ch01_hp_klchb_20261006",
+          "replacement_ids": [],
+          "disposition": "claim_removed_from_scope",
+          "reason": "以現行全國規範或較新公告取代舊版本與不適用的歷史主張。",
+          "prior_source_sha256": "4014dba0360ba65f22bd89aa4c9332c706ec7ffcacbf4fafc1af5010a1ee810d"
+        }
+      ],
+      "source_records_reused": [
+        "ch01_hp_program_2026",
+        "ch01_hp_ntuh_202508",
+        "ch01_hp_ntuh_202605",
+        "ch01_stomach_cancer_registry_2023"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_hp_program_2026",
+          "title": "衛福部：2026全面公費胃幽門螺旋桿菌檢測",
+          "url": "https://www.mohw.gov.tw/cp-7395-85266-1.html",
+          "claim": "2026-01-01起45至74歲終身一次糞便抗原篩檢，陽性帶報告回診除菌／進一步檢查；450元是院所補助，不是民眾領款。30%盛行率缺原始期間母數，本篇不當2026發生率。",
+          "supporting_passage": "來源內容摘要：2026-01-01起45至74歲終身一次糞便抗原篩檢，陽性帶報告回診除菌／進一步檢查；450元是院所補助，不是民眾領款。30%盛行率缺原始期間母數，本篇不當2026發生率。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_hp_hpa_20260930",
+          "title": "國健署：公費幽門螺旋桿菌篩檢",
+          "url": "https://www.hpa.gov.tw/5020/19802/n",
+          "claim": "自2026-01-01提供45至74歲民眾終身一次公費糞便抗原檢測，陽性依醫囑處置。",
+          "supporting_passage": "來源內容摘要：自2026-01-01提供45至74歲民眾終身一次公費糞便抗原檢測，陽性依醫囑處置。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_hp_nhi_appendix_2026",
+          "title": "健保署：公費胃幽門螺旋桿菌檢測附表八之二、八之三",
+          "url": "https://www.nhi.gov.tw/ch/dl-94327-c9bd3937ad3f4925bbe2089abaa37c88-1.pdf",
+          "claim": "45至74歲終身一次，按就醫年減出生年檢核，未曾接受服務；公費服務不得另收檢驗、報告及寄送相關費用，特定檢體失效可再檢一次。",
+          "supporting_passage": "來源內容摘要：45至74歲終身一次，按就醫年減出生年檢核，未曾接受服務；公費服務不得另收檢驗、報告及寄送相關費用，特定檢體失效可再檢一次。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_hp_screen_guide_2022",
+          "title": "國健署與健保署：胃幽門螺旋桿菌篩檢指引",
+          "url": "https://edu.pch.org.tw/share/pdfDownload?key=177329548623337&mediaId=22041",
+          "claim": "第4至6頁區分呼氣、糞便抗原及血清檢驗，建議治療後確認除菌效果；用藥可能影響檢驗。",
+          "supporting_passage": "來源內容摘要：第4至6頁區分呼氣、糞便抗原及血清檢驗，建議治療後確認除菌效果；用藥可能影響檢驗。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_hp_ntuh_202508",
+          "title": "臺大醫院藥劑部：幽門螺旋桿菌治療與追蹤",
+          "url": "https://epaper.ntuh.gov.tw/health/202508/project_3.html",
+          "claim": "完整療程、治療前告知所有藥物及保健品、交互作用；服藥結束4週後回診確認除菌，不抄處方。",
+          "supporting_passage": "來源內容摘要：完整療程、治療前告知所有藥物及保健品、交互作用；服藥結束4週後回診確認除菌，不抄處方。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_hp_ntuh_202605",
+          "title": "臺大醫院藥劑部：2026幽門螺旋桿菌用藥Q&A",
+          "url": "https://epaper.ntuh.gov.tw/health/202605/health_4.html",
+          "claim": "依處方完整治療，一般療程10至14天；明顯不適回診，結束後呼氣或糞便抗原確認療效，失敗再評估。",
+          "supporting_passage": "來源內容摘要：依處方完整治療，一般療程10至14天；明顯不適回診，結束後呼氣或糞便抗原確認療效，失敗再評估。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_stomach_cancer_registry_2023",
+          "title": "衛福部／國健署：2023年癌症登記胃癌個案與標準化發生率",
+          "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
+          "claim": "2023年胃癌新發4,518例、年齡標準化發生率每10萬人9.8；排除成因不同的GIST為3,551例及每10萬人7.6。癌症登記不含原位癌，標準化採2000年世界標準人口；不代表幽門螺旋桿菌感染率或個人風險。",
+          "supporting_passage": "來源內容摘要：2023年胃癌新發4,518例、年齡標準化發生率每10萬人9.8；排除成因不同的GIST為3,551例及每10萬人7.6。癌症登記不含原位癌，標準化採2000年世界標準人口；不代表幽門螺旋桿菌感染率或個人風險。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        }
+      ],
+      "frequency_assessment": "公告轉述20歲以上感染盛行率約30%，未列原調查期、分母與抽樣方法；不能當年度發生率。",
+      "statistics_assessed": [],
+      "limits": [
+        "公告轉述20歲以上感染盛行率約30%，未列原調查期、分母與抽樣方法；不能當年度發生率。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "消化醫學",
+          "癌症篩檢"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-023.json",
+      "review_sha256": "dc2ca2ad301dda09d1cdeb440d55fe0ee4d75d1edff2753aa72ada801d574a90",
+      "source_reviewed_sha256": "1fab22d363c91c2b34728f58709cb44934a5388ff82fa973b52d98924242933f",
+      "taiwan_context": "與TW-01-047核對一致的公費資格及陽性後追蹤，改採全國附表，保留治療與複驗說明。",
+      "changes": "與TW-01-047核對一致的公費資格及陽性後追蹤，改採全國附表，保留治療與複驗說明。"
+    },
+    {
+      "id": "TW-01-044",
+      "title": "疑似心房顫動先確認診斷，抗凝血預防中風須個別評估，勿自行吃阿斯匹靈",
+      "before_sha256": "f863a17bf12aaf2d652cdee77d5d53157ac96767535dfca8d78c40977a205f90",
+      "after_sha256": "c577c359f2ce9a3b4a8aa588bbb1d46506c52e44e76ce09d6b76cd41d3257b73",
+      "prior_revision": "ffd4945c7bddecc61f71be3be2f847d23aa56f87",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ce8c72dba998c5615226b301113eb432a8acab51f3476179ed44db24a7a78883",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "1d6c9fa626e8ea933b150cd781c105a6f49cac8466c3cc07e09f1348be36249c",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch01_af_vgh",
+        "ch01_af_aspirin_vghtc",
+        "ch01_af_ntuh_ecg",
+        "ch01_af_stroke_guideline_2024",
+        "ch01_af_incidence_2021"
+      ],
+      "previous_source_ids": [
+        "ch01_af_vgh",
+        "ch01_af_aspirin_vghtc",
+        "ch01_af_ntuh_ecg",
+        "ch01_af_stroke_guideline_2024",
+        "ch01_af_incidence_2021"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_af_vgh",
+        "ch01_af_aspirin_vghtc",
+        "ch01_af_ntuh_ecg",
+        "ch01_af_stroke_guideline_2024",
+        "ch01_af_incidence_2021"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_af_vgh",
+          "title": "臺北榮總：心房纖維顫動之照護",
+          "url": "https://ihealth.vghtpe.gov.tw/media/432",
+          "claim": "心房顫動可增加血栓與中風風險，症狀、心率控制與預防中風須分開評估，不自行停藥。",
+          "supporting_passage": "來源內容摘要：心房顫動可增加血栓與中風風險，症狀、心率控制與預防中風須分開評估，不自行停藥。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_af_aspirin_vghtc",
+          "title": "臺中榮總：可以兩天吃一次阿司匹靈嗎",
+          "url": "https://ihealth.vghtc.gov.tw/media/1694",
+          "claim": "阿斯匹靈為抗血小板藥，心房顫動等心因性中風可能需抗凝血劑，不能自行改劑量頻率。",
+          "supporting_passage": "來源內容摘要：阿斯匹靈為抗血小板藥，心房顫動等心因性中風可能需抗凝血劑，不能自行改劑量頻率。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_af_ntuh_ecg",
+          "title": "臺大醫院：常見心電圖問與答",
+          "url": "https://www.ntuh.gov.tw/telehealth/Fpage.action?fid=1549",
+          "claim": "心房顫動與中風風險相關，應由醫師進一步檢查與治療，可依需要安排心電圖與長時間紀錄。",
+          "supporting_passage": "來源內容摘要：心房顫動與中風風險相關，應由醫師進一步檢查與治療，可依需要安排心電圖與長時間紀錄。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_af_stroke_guideline_2024",
+          "title": "台灣腦中風學會：2024年心房顫動腦中風預防治療指引",
+          "url": "https://www.stroke.org.tw/files/guideline/2024_2.V6%281%29-1-65.pdf",
+          "claim": "2024年台灣指引要求臨床整體評估中風風險、可調整因子、心房顫動負荷、出血風險及病人偏好；抗凝血處方與劑量屬臨床決策，本文不作民眾自行選藥表。",
+          "supporting_passage": "來源內容摘要：2024年台灣指引要求臨床整體評估中風風險、可調整因子、心房顫動負荷、出血風險及病人偏好；抗凝血處方與劑量屬臨床決策，本文不作民眾自行選藥表。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_af_incidence_2021",
+          "title": "Lien等：臺灣心房顫動發生率趨勢研究（Heart Rhythm 2025）",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1547527125023057",
+          "claim": "以臺灣健保資料研究新診斷心房顫動；摘要列2021年32,817例、整體IR 169.06／10萬人年及按2000年世界人口標準化SIR 112.38／10萬人年。題名稱2001-2021、摘要方法及結果提到2000，本文只報告摘要明列2021數值。",
+          "supporting_passage": "來源內容摘要：以臺灣健保資料研究新診斷心房顫動；摘要列2021年32,817例、整體IR 169.06／10萬人年及按2000年世界人口標準化SIR 112.38／10萬人年。題名稱2001-2021、摘要方法及結果提到2000，本文只報告摘要明列2021數值。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        }
+      ],
+      "frequency_assessment": "2021年健保研究記錄32,817例新診斷，粗率169.06、以2000年世界人口標準化112.38／10萬人年；未就醫者不計，不能推算個人風險。",
+      "statistics_assessed": [],
+      "limits": [
+        "2021年健保研究記錄32,817例新診斷，粗率169.06、以2000年世界人口標準化112.38／10萬人年；未就醫者不計，不能推算個人風險。",
+        "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "心臟醫學",
+          "腦中風預防"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-044.json",
+      "review_sha256": "599ad126830138e0bac52a74e99f159c075643c8c5c6af92f0122903e6119f85",
+      "source_reviewed_sha256": "c577c359f2ce9a3b4a8aa588bbb1d46506c52e44e76ce09d6b76cd41d3257b73",
+      "taiwan_context": "重核全國健保心房顫動研究之期間、粗率與標準化率，修正原先對摘要期間的誤解，維持急症與抗凝血分流。",
+      "changes": "重核全國健保心房顫動研究之期間、粗率與標準化率，修正原先對摘要期間的誤解，維持急症與抗凝血分流。"
+    }
+  ]
+}
