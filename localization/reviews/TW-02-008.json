@@ -1,73 +1,75 @@
 {
   "id": "TW-02-008",
-  "reviewer": "ChatGPT（AI協助逐項核對台灣官方資料及原始研究；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-08",
-  "review_due_at": "2027-02-08",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch02/TW-02-008.md",
-  "target_sha256": "627d169d53b233a6dc8085e09df978a3eaabd77bbac292528630a87025319c87",
+  "target_sha256": "7571dbf233675b5dbaf17bfb43ac97a19226a72071c3556d6ac0e67fcd28206d",
+  "source_reviewed_sha256": "7571dbf233675b5dbaf17bfb43ac97a19226a72071c3556d6ac0e67fcd28206d",
+  "before_sha256": "627d169d53b233a6dc8085e09df978a3eaabd77bbac292528630a87025319c87",
+  "after_sha256": "7571dbf233675b5dbaf17bfb43ac97a19226a72071c3556d6ac0e67fcd28206d",
   "source_checks": [
     {
       "source_id": "tw02_hpa_betel_hazard_20261107",
       "title": "國民健康署：檳榔沒有加紅白灰，就不會致癌？",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=12329",
       "claim": "國健署說明檳榔子本身具致癌性，不論是否添加紅灰、白灰，不能把未加料檳榔視為安全。",
-      "supporting_passage": "國健署說明檳榔子本身具致癌性，不論是否添加紅灰、白灰，不能把未加料檳榔視為安全。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱國健署檳榔健康危害衛教頁，核對檳榔子本身及加料的說明；不採用沒有合適分母的風險倍數。"
+      "supporting_passage": "來源內容摘要：國健署說明檳榔子本身具致癌性，不論是否添加紅灰、白灰，不能把未加料檳榔視為安全。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
     },
     {
       "source_id": "tw02_mohw_oral_screen_20261107",
       "title": "衛福部口腔健康司：口腔癌篩檢及院所查詢",
       "url": "https://dep.mohw.gov.tw/DOOH/fp-7148-80480-124.html",
       "claim": "公費口腔黏膜檢查每2年1次：30歲以上曾嚼檳榔（含已戒）或吸菸者，以及18歲至未滿30歲曾嚼檳榔（含已戒）的原住民；提供健保特約院所與衛生局所查詢，並提醒檢查並非百分之百準確。頁面最後更新115-11-04，篩檢資訊內容更新115-09-24。",
-      "supporting_passage": "公費口腔黏膜檢查每2年1次：30歲以上曾嚼檳榔（含已戒）或吸菸者，以及18歲至未滿30歲曾嚼檳榔（含已戒）的原住民；提供健保特約院所與衛生局所查詢，並提醒檢查並非百分之百準確。頁面最後更新115-11-04，篩檢資訊內容更新115-09-24。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱口腔健康司官方頁，核對對象、間隔、健保卡及院所查詢、檢查限制與異常後就醫流程。"
+      "supporting_passage": "來源內容摘要：公費口腔黏膜檢查每2年1次：30歲以上曾嚼檳榔（含已戒）或吸菸者，以及18歲至未滿30歲曾嚼檳榔（含已戒）的原住民；提供健保特約院所與衛生局所查詢，並提醒檢查並非百分之百準確。頁面最後更新115-11-04，篩檢資訊內容更新115-09-24。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
     },
     {
       "source_id": "tw02_mohw_betel_cessation_20261107",
       "title": "衛福部口腔健康司：戒檳諮詢服務醫療機構查詢",
       "url": "https://dep.mohw.gov.tw/DOOH/cp-7148-87465-124.html",
       "claim": "口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；目前官方名冊頁標示115年8月19日更新。",
-      "supporting_passage": "口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；目前官方名冊頁標示115年8月19日更新。",
-      "accessed_at": "2026-11-08",
-      "retrieval_method": "2026-11-08直接複核衛福部口腔健康司名冊頁，確認較新的115-08-19更新版仍提供戒檳諮詢機構查詢及地方衛生局轉介入口；不固定院所數量或電話。"
-    },
-    {
-      "source_id": "tw02_hpa_oral_warning_20261107",
-      "title": "國民健康署：口腔癌防治照護流程與警訊",
-      "url": "https://health99.hpa.gov.tw/storage/pdf/materials/22360-4.pdf",
-      "claim": "國健署照護流程列口腔破損或潰瘍超過2週、紅白斑、變硬或腫塊、張口困難及舌頭活動受限等需就醫評估的警訊；這些情況不是癌症診斷。",
-      "supporting_passage": "國健署照護流程列口腔破損或潰瘍超過2週、紅白斑、變硬或腫塊、張口困難及舌頭活動受限等需就醫評估的警訊；這些情況不是癌症診斷。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "查閱國健署照護流程PDF中口腔自我檢查與就醫段落，僅把症狀寫成就醫警訊，不當作診斷條件。"
+      "supporting_passage": "來源內容摘要：口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；目前官方名冊頁標示115年8月19日更新。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
     },
     {
       "source_id": "tw02_mohw_cancer_registry_2023_20261107",
       "title": "衛福部：112年癌症登記報告資料表",
       "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
       "claim": "2023年癌症登記表列口腔、口咽及下咽合計8,522例新登記癌症，年齡標準化發生率每10萬人口21.2例，採2000年世界標準人口；分類不是檳榔可歸因病例數。",
-      "supporting_passage": "2023年癌症登記表列口腔、口咽及下咽合計8,522例新登記癌症，年齡標準化發生率每10萬人口21.2例，採2000年世界標準人口；分類不是檳榔可歸因病例數。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱衛福部癌症登記資料表與表註，核對發生人數、涵蓋部位及2000年世界標準人口標準化說明。"
+      "supporting_passage": "來源內容摘要：2023年癌症登記表列口腔、口咽及下咽合計8,522例新登記癌症，年齡標準化發生率每10萬人口21.2例，採2000年世界標準人口；分類不是檳榔可歸因病例數。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+    },
+    {
+      "source_id": "tw02_hpa_betel_warning_20261121",
+      "title": "國健署：檳榔危害與口腔癌警訊",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4576&pid=14926&sid=16247",
+      "claim": "國健署列出同部位破皮超過兩週未癒、紅白斑等口腔癌警訊。",
+      "supporting_passage": "來源內容摘要：國健署列出同部位破皮超過兩週未癒、紅白斑等口腔癌警訊。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
     }
   ],
-  "localization_changes": "將原作單純「不嚼檳榔」的生活要求改為說明檳榔子本身致癌、不因加料或不加料而安全，並提供台灣戒檳諮詢名冊、公費口腔黏膜篩檢資格、異常警訊與實際就醫科別；癌登資料清楚限定在口腔、口咽及下咽，不作檳榔歸因或個人風險。",
-  "review_method": "逐條核對原作固定ID及主題、既有台灣稿件或結構化草稿、台灣生活情境、可實際採取的步驟、費用與服務入口、統計期間及來源支持。統計區分盛行率、平均值、癌症登記病例與試驗人年率；不將台灣的族群平均換成個人機率，也不把中國試驗外推到台灣家庭。沒有取得獨立醫療、統計或相關專業審閱。",
+  "localization_changes": "核對台灣戒檳轉介、口腔黏膜公費資格及異常後確診流程，保留不加配料仍致癌的警示。",
+  "review_method": "重讀原題、現行正文、歷史審閱及來源，核對台灣適用範圍與統計限制。",
   "limits": [
-    "2023年癌症登記數字包括口腔、口咽及下咽，不能解讀為檳榔可歸因病例或個人風險；口腔黏膜檢查也不能百分之百排除病變。戒檳名冊及公費篩檢資訊以主管機關最新頁面為準。",
-    "本次為AI協助來源查核，尚未取得獨立相關專業人員審閱；個人診斷、治療、飲食或戒癮安排應由適當醫療人員依個案判斷。"
+    "2023年癌症登記數字涵蓋口腔、口咽及下咽，不能解讀為檳榔可歸因病例或個人風險。篩檢正常仍須就持續症狀就醫，公費資格以主管機關公告為準。",
+    "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
   ],
-  "source_reviewed_sha256": "e6b6cab8ff2cba2c30ec1327ec5278fc12f22006c2840b5e5bfdd3a04dd5a33a",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "fde48a35a1e02ba23ff666ca7901358ad3688aadbc8cbc5694aaf50d67d8ecd6",
   "source_ids": [
     "tw02_hpa_betel_hazard_20261107",
     "tw02_mohw_oral_screen_20261107",
     "tw02_mohw_betel_cessation_20261107",
-    "tw02_hpa_oral_warning_20261107",
-    "tw02_mohw_cancer_registry_2023_20261107"
+    "tw02_mohw_cancer_registry_2023_20261107",
+    "tw02_hpa_betel_warning_20261121"
   ],
   "statistics_assessed": [
     {
@@ -89,66 +91,31 @@
   ],
   "frequency_assessment": "未找到可直接配對台灣嚼檳族群、個人追蹤時間及口腔癌事件的同口徑近期全國發生率。2023年癌登合併口腔、口咽及下咽共8,522例新登記癌症，年齡標準化發生率每10萬人口21.2例；它涵蓋不同解剖部位及各種病因，不能估算嚼檳者個人風險或檳榔可歸因病例。",
   "unresolved_questions": [
-    "需要相關醫療、臨床營養、成癮治療或公共衛生專業人員獨立複核後，才能完成專業審閱。",
-    "動態補助、院所及公費服務入口可能更新；讀者使用時依主管機關最新公告確認。"
+    "尚待相關專業人員獨立審閱。",
+    "2023年癌症登記數字涵蓋口腔、口咽及下咽，不能解讀為檳榔可歸因病例或個人風險。篩檢正常仍須就持續症狀就醫，公費資格以主管機關公告為準。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "牙醫及口腔顎面外科",
-      "耳鼻喉頭頸外科",
-      "公共衛生與癌症流行病學"
-    ]
+      "相關臨床與公共衛生專業"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
   },
-  "prior_structured_draft_sha256": "a02deb0cc89c8c3ad41d5653a64c24e29e779fe559258d7543c4bc2eb6a6e400",
-  "prior_structured_draft_review": {
-    "sha256": "a02deb0cc89c8c3ad41d5653a64c24e29e779fe559258d7543c4bc2eb6a6e400",
-    "reviewed_at": "2026-10-31",
-    "review_due_at": "2027-04-30",
-    "prior_revision": "171783959adfc988ad6cd2cff04cfcdf21a745f6",
-    "review_status": "本條為未發布草稿；起始版本無正式來源核對或專業審閱紀錄。"
+  "topic_fidelity_assessment": "核對台灣戒檳轉介、口腔黏膜公費資格及異常後確診流程，保留不加配料仍致癌的警示。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "核對台灣戒檳轉介、口腔黏膜公費資格及異常後確診流程，保留不加配料仍致癌的警示。"
   },
-  "source_revision_history": [
-    {
-      "updated_at": "2026-11-08",
-      "source_id": "tw02_mohw_betel_cessation_20261107",
-      "reason": "即時複核發現相同主管機關名冊已有較新更新頁面；以115-08-19版本取代115-07-31連結。正文實質建議未變，只更新來源連結與來源日期。",
-      "prior_source": {
-        "title": "衛福部口腔健康司：戒檳諮詢服務醫療機構查詢",
-        "url": "https://dep.mohw.gov.tw/DOOH/fp-7148-83616-124.html",
-        "accessed_at": "2026-11-07",
-        "supports": "口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；名冊標示115年7月31日更新。",
-        "claim": "口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；名冊標示115年7月31日更新。",
-        "reviewed_at": "2026-11-07",
-        "review_due_at": "2027-02-07",
-        "target_sha256": "eca27742544338688bc381c0572b5ae1edf42e6acfe792621e7e38b60276829a"
-      },
-      "current_source": {
-        "title": "衛福部口腔健康司：戒檳諮詢服務醫療機構查詢",
-        "url": "https://dep.mohw.gov.tw/DOOH/cp-7148-87465-124.html",
-        "accessed_at": "2026-11-08",
-        "supports": "口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；目前官方名冊頁標示115年8月19日更新。",
-        "reviewed_at": "2026-11-08",
-        "review_due_at": "2027-02-08",
-        "target_sha256": "e6b6cab8ff2cba2c30ec1327ec5278fc12f22006c2840b5e5bfdd3a04dd5a33a"
-      },
-      "current_check": {
-        "source_id": "tw02_mohw_betel_cessation_20261107",
-        "title": "衛福部口腔健康司：戒檳諮詢服務醫療機構查詢",
-        "url": "https://dep.mohw.gov.tw/DOOH/cp-7148-87465-124.html",
-        "claim": "口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；目前官方名冊頁標示115年8月19日更新。",
-        "supporting_passage": "口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；目前官方名冊頁標示115年8月19日更新。",
-        "accessed_at": "2026-11-08",
-        "retrieval_method": "2026-11-08直接複核衛福部口腔健康司名冊頁，確認較新的115-08-19更新版仍提供戒檳諮詢機構查詢及地方衛生局轉介入口；不固定院所數量或電話。"
-      }
-    }
-  ],
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "e6b6cab8ff2cba2c30ec1327ec5278fc12f22006c2840b5e5bfdd3a04dd5a33a",
-    "after_sha256": "627d169d53b233a6dc8085e09df978a3eaabd77bbac292528630a87025319c87",
-    "before_reader_sha256": "d7273a22df701f4d003628b5016c9b4308b7b26e71339a172f1a7f395cdcee86",
-    "after_reader_sha256": "88c5e686f09ac35252d1ea0b5a70dfd7adcbdda56d38742c3e87e3be34e17b52"
-  }
+  "cost_time_benefit_assessment": "服務費用與時間依個人情況及院所確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "口腔預防保健服務注意事項於2026-11-02公告修正，2027-01-01生效，涉及機構登錄與疑似異常轉介核付。正文依查閱日服務頁說明，屆時須再查。",
+    "promulgated_at": "2026-11-02",
+    "effective_at": "2027-01-01",
+    "url": "https://dep.mohw.gov.tw/DOOH/fp-6543-88347-124.html"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch02-prevention-followup-20261216.json",
+  "source_bundle_sha256": "6db3a3d50da1b41d685ac468b776cd293fea102a4a2ada732a6efe486a81e085"
 }

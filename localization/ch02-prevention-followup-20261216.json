@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "stage": "第2章口腔癌、低鈉鹽、飲酒與糖尿病前期再審",
+  "baseline_main_sha": "355f2425ef139c092d012cdd2976a3f4e9fac8b3",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
+  "source_bundle_path": "localization/tw-edition/sources/ch02-prevention-followup-20261216.json",
+  "source_bundle_sha256": "6db3a3d50da1b41d685ac468b776cd293fea102a4a2ada732a6efe486a81e085",
+  "new_source_ids": [
+    "tw02_who_salt_guideline_summary_2025",
+    "tw02_mohw_alcohol_survey_pdf_2021_recheck",
+    "tw02_mohw_alcohol_subsidy_2026",
+    "tw02_hpa_betel_warning_20261121",
+    "tw02_hpa_diabetes_handbook_19852",
+    "tw02_hpa_gdm_postpartum_1945"
+  ],
+  "items": [
+    {
+      "id": "TW-02-008",
+      "title": "檳榔不因加料而安全：停止嚼檳榔並安排口腔檢查",
+      "before_sha256": "627d169d53b233a6dc8085e09df978a3eaabd77bbac292528630a87025319c87",
+      "after_sha256": "7571dbf233675b5dbaf17bfb43ac97a19226a72071c3556d6ac0e67fcd28206d",
+      "prior_revision": "355f2425ef139c092d012cdd2976a3f4e9fac8b3",
+      "prior_reviewed_at": "2026-11-08",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9c481b887635c68bceac9c9b902e935c0d9a25c882f387b1089f5e8fc28764ad",
+      "prior_review_due_at": "2027-02-08",
+      "prior_source_reviewed_sha256": "e6b6cab8ff2cba2c30ec1327ec5278fc12f22006c2840b5e5bfdd3a04dd5a33a",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_betel_hazard_20261107",
+        "tw02_mohw_oral_screen_20261107",
+        "tw02_mohw_betel_cessation_20261107",
+        "tw02_mohw_cancer_registry_2023_20261107",
+        "tw02_hpa_betel_warning_20261121"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_betel_hazard_20261107",
+        "tw02_mohw_oral_screen_20261107",
+        "tw02_mohw_betel_cessation_20261107",
+        "tw02_hpa_oral_warning_20261107",
+        "tw02_mohw_cancer_registry_2023_20261107"
+      ],
+      "new_source_ids": [
+        "tw02_hpa_betel_warning_20261121"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_hpa_oral_warning_20261107",
+          "reason": "原連結回傳找不到頁面，改用可讀取的官方原始資料。",
+          "replacement_ids": [
+            "tw02_hpa_betel_warning_20261121"
+          ],
+          "prior_source_sha256": "39f69e555f9876e17fb9e91a22a887c47ca3c7585cd6871b651cc0c757391bcd"
+        }
+      ],
+      "source_records_reused": [
+        "tw02_hpa_betel_hazard_20261107",
+        "tw02_mohw_oral_screen_20261107",
+        "tw02_mohw_betel_cessation_20261107",
+        "tw02_mohw_cancer_registry_2023_20261107"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_betel_hazard_20261107",
+          "title": "國民健康署：檳榔沒有加紅白灰，就不會致癌？",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=12329",
+          "claim": "國健署說明檳榔子本身具致癌性，不論是否添加紅灰、白灰，不能把未加料檳榔視為安全。",
+          "supporting_passage": "來源內容摘要：國健署說明檳榔子本身具致癌性，不論是否添加紅灰、白灰，不能把未加料檳榔視為安全。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_oral_screen_20261107",
+          "title": "衛福部口腔健康司：口腔癌篩檢及院所查詢",
+          "url": "https://dep.mohw.gov.tw/DOOH/fp-7148-80480-124.html",
+          "claim": "公費口腔黏膜檢查每2年1次：30歲以上曾嚼檳榔（含已戒）或吸菸者，以及18歲至未滿30歲曾嚼檳榔（含已戒）的原住民；提供健保特約院所與衛生局所查詢，並提醒檢查並非百分之百準確。頁面最後更新115-11-04，篩檢資訊內容更新115-09-24。",
+          "supporting_passage": "來源內容摘要：公費口腔黏膜檢查每2年1次：30歲以上曾嚼檳榔（含已戒）或吸菸者，以及18歲至未滿30歲曾嚼檳榔（含已戒）的原住民；提供健保特約院所與衛生局所查詢，並提醒檢查並非百分之百準確。頁面最後更新115-11-04，篩檢資訊內容更新115-09-24。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_betel_cessation_20261107",
+          "title": "衛福部口腔健康司：戒檳諮詢服務醫療機構查詢",
+          "url": "https://dep.mohw.gov.tw/DOOH/cp-7148-87465-124.html",
+          "claim": "口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；目前官方名冊頁標示115年8月19日更新。",
+          "supporting_passage": "來源內容摘要：口腔健康司提供戒檳諮詢服務醫療機構名冊，民眾可就近洽詢或請地方政府衛生局協助轉介；目前官方名冊頁標示115年8月19日更新。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_cancer_registry_2023_20261107",
+          "title": "衛福部：112年癌症登記報告資料表",
+          "url": "https://www.mohw.gov.tw/dl-98499-cd0fe70e-8e08-42cc-be15-3860b40d7f4d.html",
+          "claim": "2023年癌症登記表列口腔、口咽及下咽合計8,522例新登記癌症，年齡標準化發生率每10萬人口21.2例，採2000年世界標準人口；分類不是檳榔可歸因病例數。",
+          "supporting_passage": "來源內容摘要：2023年癌症登記表列口腔、口咽及下咽合計8,522例新登記癌症，年齡標準化發生率每10萬人口21.2例，採2000年世界標準人口；分類不是檳榔可歸因病例數。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_betel_warning_20261121",
+          "title": "國健署：檳榔危害與口腔癌警訊",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4576&pid=14926&sid=16247",
+          "claim": "國健署列出同部位破皮超過兩週未癒、紅白斑等口腔癌警訊。",
+          "supporting_passage": "來源內容摘要：國健署列出同部位破皮超過兩週未癒、紅白斑等口腔癌警訊。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "未找到可直接配對台灣嚼檳族群、個人追蹤時間及口腔癌事件的同口徑近期全國發生率。2023年癌登合併口腔、口咽及下咽共8,522例新登記癌症，年齡標準化發生率每10萬人口21.2例；它涵蓋不同解剖部位及各種病因，不能估算嚼檳者個人風險或檳榔可歸因病例。",
+      "statistics_assessed": [
+        {
+          "topic": "2023年台灣口腔、口咽及下咽癌登",
+          "value": "8,522例新登記癌症；年齡標準化發生率每10萬人口21.2例",
+          "unit": "新登記病例數；每10萬人口年齡標準化發生率",
+          "period": "2023年（民國112年）",
+          "geographic_scope": "台灣全國癌症登記",
+          "population": "癌症登記所涵蓋的新發口腔、口咽及下咽惡性腫瘤；分類合計，不等同嚼檳人口",
+          "numerator": "8,522例新登記病例",
+          "denominator": "表格未列與粗發生率配對的原始人口分母；21.2/10萬為以2000年世界標準人口計算的年齡標準化率",
+          "event_definition": "癌症登記中口腔、口咽及下咽新登記惡性腫瘤（不含原位癌）",
+          "data_type": "全國癌症登記行政資料及人口標準化統計",
+          "limitations": "合併分類不全是口腔癌，也未依檳榔使用分層或病因歸因；無法換算嚼檳者個人發生機率。",
+          "source_ids": [
+            "tw02_mohw_cancer_registry_2023_20261107"
+          ]
+        }
+      ],
+      "limits": [
+        "2023年癌症登記數字涵蓋口腔、口咽及下咽，不能解讀為檳榔可歸因病例或個人風險。篩檢正常仍須就持續症狀就醫，公費資格以主管機關公告為準。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-008.json",
+      "review_sha256": "e3522e3b5d3f31e1568381e6f60c496bd156484b761a0c9d4ece3ed63c286b51",
+      "source_reviewed_sha256": "7571dbf233675b5dbaf17bfb43ac97a19226a72071c3556d6ac0e67fcd28206d",
+      "taiwan_context": "核對台灣戒檳轉介、口腔黏膜公費資格及異常後確診流程，保留不加配料仍致癌的警示。",
+      "changes": "核對台灣戒檳轉介、口腔黏膜公費資格及異常後確診流程，保留不加配料仍致癌的警示。"
+    },
+    {
+      "id": "TW-02-009",
+      "title": "低鈉鹽不是人人適用：先減少總鈉，使用鉀鹽前先詢問",
+      "before_sha256": "de0e3233bc5db1bdfaa57d80d3268870486e544255bef80e23622caabc631cf5",
+      "after_sha256": "4fb61bad095f7de72a4b48dfef02fd11bf8f7148516ddb2397fd34683a7b27bb",
+      "prior_revision": "355f2425ef139c092d012cdd2976a3f4e9fac8b3",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "8dc21d453d95f65a190e5036591bb9505a1f42a108a6b723f36025c876bd7f2a",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "de0e3233bc5db1bdfaa57d80d3268870486e544255bef80e23622caabc631cf5",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_sodium_intake_20261107",
+        "tw02_hpa_ckd_diet_20261107",
+        "tw02_ntuh_hyperkalemia_diet_20261107",
+        "tw02_neal_salt_substitute_trial_2021",
+        "tw02_who_salt_guideline_summary_2025"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_sodium_intake_20261107",
+        "tw02_hpa_ckd_diet_20261107",
+        "tw02_ntuh_hyperkalemia_diet_20261107",
+        "tw02_neal_salt_substitute_trial_2021"
+      ],
+      "new_source_ids": [
+        "tw02_who_salt_guideline_summary_2025"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_hpa_sodium_intake_20261107",
+        "tw02_hpa_ckd_diet_20261107",
+        "tw02_ntuh_hyperkalemia_diet_20261107",
+        "tw02_neal_salt_substitute_trial_2021"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_sodium_intake_20261107",
+          "title": "國民健康署：全國社區營養調查與鈉攝取資料",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20236",
+          "claim": "國健署2026-08-07公告引用2017至2020年國民營養健康調查，19歲以上成人每日平均鈉攝取量超過3,000毫克；這是調查平均值，公開公告未列該估計的原始分子及統計指標未加權分母。",
+          "supporting_passage": "來源內容摘要：國健署2026-08-07公告引用2017至2020年國民營養健康調查，19歲以上成人每日平均鈉攝取量超過3,000毫克；這是調查平均值，公開公告未列該估計的原始分子及統計指標未加權分母。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_ckd_diet_20261107",
+          "title": "國民健康署：慢性腎臟病患者飲食與低鈉鹽提醒",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14504",
+          "claim": "國健署頁面於2026-10-05更新；腎功能下降可能減弱排鉀能力，晚期腎臟病及洗腎者須注意高血鉀並減少低鈉鹽等含鉀調味料，應由醫師或營養師依病況評估。",
+          "supporting_passage": "來源內容摘要：國健署頁面於2026-10-05更新；腎功能下降可能減弱排鉀能力，晚期腎臟病及洗腎者須注意高血鉀並減少低鈉鹽等含鉀調味料，應由醫師或營養師依病況評估。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_ntuh_hyperkalemia_diet_20261107",
+          "title": "臺大醫院藥劑部：血鉀偏高時的飲食與低鈉鹽注意事項",
+          "url": "https://www.ntuh.gov.tw/phr/Faq.action?agroup=a&fid=2379&q_type=A02",
+          "claim": "臺大醫院藥劑部提醒血鉀偏高且排鉀困難者避免氯化鉀低鈉鹽，飲食限制由營養師個別評估。",
+          "supporting_passage": "來源內容摘要：臺大醫院藥劑部提醒血鉀偏高且排鉀困難者避免氯化鉀低鈉鹽，飲食限制由營養師個別評估。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_neal_salt_substitute_trial_2021",
+          "title": "Neal等：代鹽對心血管事件與死亡的影響（SSaSS隨機試驗）",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2105675",
+          "claim": "中國農村600個村的群集隨機試驗納入20,995人，參與者曾中風或年滿60歲且血壓控制不佳；使用75%氯化鈉、25%氯化鉀代鹽，平均追蹤4.74年。中風、重大心血管事件及死亡率較低；嚴重臨床高血鉀事件率未顯著增加，但未對所有人定期抽血監測血鉀。",
+          "supporting_passage": "來源內容摘要：中國農村600個村的群集隨機試驗納入20,995人，參與者曾中風或年滿60歲且血壓控制不佳；使用75%氯化鈉、25%氯化鉀代鹽，平均追蹤4.74年。中風、重大心血管事件及死亡率較低；嚴重臨床高血鉀事件率未顯著增加，但未對所有人定期抽血監測血鉀。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_who_salt_guideline_summary_2025",
+          "title": "世界衛生組織：低鈉代鹽指引摘要（2025）",
+          "url": "https://www.who.int/publications/i/item/9789240108363",
+          "claim": "WHO對一般成人自行添加的含鉀代鹽提出有條件建議，排除排鉀受損者、孕婦及兒童；不涵蓋加工食品與醬料。",
+          "supporting_passage": "來源內容摘要：WHO對一般成人自行添加的含鉀代鹽提出有條件建議，排除排鉀受損者、孕婦及兒童；不涵蓋加工食品與醬料。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "國健署引用2017至2020年調查稱19歲以上成人每日平均鈉攝取量超過3,000毫克；公開公告未列此平均值的原始分子或統計指標樣本分母。這是群體平均，不代表每個人的攝取量。台灣沒有全國性資料可計算一般民眾使用含鉀代鹽後高血鉀發生率。中國SSaSS研究不是台灣全國事件頻率，也不是台灣一般家庭的個人機率。",
+      "statistics_assessed": [
+        {
+          "topic": "台灣成年人平均鈉攝取量",
+          "value": "每日平均超過3,000毫克",
+          "unit": "毫克／人日的調查平均值",
+          "period": "2017至2020年國民營養健康調查；國健署於2026-08-07引用",
+          "geographic_scope": "台灣全國",
+          "population": "調查中的19歲以上成人；國健署公開新聞摘要未列此估計的原始統計樣本數",
+          "numerator": "平均攝取量的加總／估計過程及個人原始分佈未見於該公告，不自行反推",
+          "denominator": "公告未列該平均值的指標有效樣本分母；調查平均值非事件率",
+          "event_definition": "每日膳食鈉攝取量的群體平均，不是疾病發生或盛行率",
+          "data_type": "全國國民營養健康調查摘要；公告未提供完整計算方法",
+          "limitations": "期間為2017至2020，不能視為2026現況；平均值不代表每個人攝取量；無法從新聞摘要核實原始分佈或個人超標比例。",
+          "source_ids": [
+            "tw02_hpa_sodium_intake_20261107"
+          ]
+        },
+        {
+          "topic": "SSaSS含氯化鉀代鹽隨機試驗",
+          "value": "20,995人、600個中國農村村落、平均追蹤4.74年；代鹽對照組中風率29.14與33.65/1,000人年（率比0.86），重大心血管事件49.09與56.29/1,000人年（率比0.87），全死因死亡39.28與44.61/1,000人年（率比0.88）；嚴重臨床高血鉀事件率3.35與3.30/1,000人年（率比1.04，差異不顯著）",
+          "unit": "試驗樣本數、人年率及率比",
+          "period": "平均追蹤4.74年；論文2021年發表",
+          "geographic_scope": "中國農村600個村落",
+          "population": "曾中風者，或年滿60歲且血壓控制不佳者；平均年齡65.4歲",
+          "numerator": "論文摘要報告各組每1,000人年事件率及率比；本批未用摘要反推事件人數",
+          "denominator": "隨機分派20,995人，事件率以各組人年為分母；摘要未在本文整理時提供各組精確人年總數",
+          "event_definition": "中風、重大不良心血管事件、全死因死亡；安全結果為臨床嚴重高血鉀事件",
+          "data_type": "600村開放標籤群集隨機對照試驗",
+          "limitations": "中國特定高風險族群及飲食環境，不代表台灣一般家戶；臨床高血鉀沒有顯著組間差異不等同排除風險，且非所有參與者均有定期血鉀檢測。",
+          "source_ids": [
+            "tw02_neal_salt_substitute_trial_2021"
+          ]
+        }
+      ],
+      "limits": [
+        "台灣缺乏一般民眾使用含鉀代鹽後高血鉀發生率的全國資料。中國試驗排除部分高風險者，未定期抽血監測所有人。WHO建議有條件且限一般成人自行添加的鹽。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-009.json",
+      "review_sha256": "72a3e3b78507452935380ed8ecf1a5dda8cfa7619ccd8a67945c54c4565b943b",
+      "source_reviewed_sha256": "4fb61bad095f7de72a4b48dfef02fd11bf8f7148516ddb2397fd34683a7b27bb",
+      "taiwan_context": "區分台灣外食鈉來源、家庭代鹽與高血鉀風險，核對WHO建議的適用範圍。",
+      "changes": "區分台灣外食鈉來源、家庭代鹽與高血鉀風險，核對WHO建議的適用範圍。"
+    },
+    {
+      "id": "TW-02-019",
+      "title": "少喝或不喝酒：不為健康開始喝，也不在有戒斷風險時自行停酒",
+      "before_sha256": "27a7a54410801d3d1ed63e8786d44eb8eb7e649087241eb3f68df7d46f8f2fde",
+      "after_sha256": "ac251d4a9d90806fa7ad5bf314788edb039a538327b646fe1ee8cb2a4e559e60",
+      "prior_revision": "355f2425ef139c092d012cdd2976a3f4e9fac8b3",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "53344963c500a0daccea2ef6108241ebd75162fbd8b30fdc565bb9c0bf0de71e",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "27a7a54410801d3d1ed63e8786d44eb8eb7e649087241eb3f68df7d46f8f2fde",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_who_alcohol_cancer_2025",
+        "tw02_mohw_alcohol_pressure_20261107",
+        "tw02_mohw_alcohol_hotline_20261107",
+        "tw02_mohw_alcohol_treatment_20261107",
+        "tw02_mohw_alcohol_survey_pdf_2021_recheck",
+        "tw02_mohw_alcohol_subsidy_2026"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_alcohol_survey_2021",
+        "tw02_who_alcohol_cancer_2025",
+        "tw02_mohw_alcohol_pressure_20261107",
+        "tw02_mohw_alcohol_hotline_20261107",
+        "tw02_mohw_alcohol_treatment_20261107"
+      ],
+      "new_source_ids": [
+        "tw02_mohw_alcohol_survey_pdf_2021_recheck",
+        "tw02_mohw_alcohol_subsidy_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_hpa_alcohol_survey_2021",
+          "reason": "原連結回傳找不到頁面，改用可讀取的官方原始資料。",
+          "replacement_ids": [
+            "tw02_mohw_alcohol_survey_pdf_2021_recheck"
+          ],
+          "prior_source_sha256": "0ebd65fbdd16c0b7f2abc56d1c4a640256263ce5b44fe2a74cf70c614165e256"
+        }
+      ],
+      "source_records_reused": [
+        "tw02_who_alcohol_cancer_2025",
+        "tw02_mohw_alcohol_pressure_20261107",
+        "tw02_mohw_alcohol_hotline_20261107",
+        "tw02_mohw_alcohol_treatment_20261107"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_who_alcohol_cancer_2025",
+          "title": "世界衛生組織歐洲區：酒精與癌症",
+          "url": "https://www.who.int/europe/news-room/fact-sheets/item/alcohol-and-cancer",
+          "claim": "WHO歐洲區2025-11-26資料說明酒精與癌症關聯，包括乙醇及代謝產物乙醛的致癌性；就癌症風險而言沒有確認為安全的飲酒量。這是全球致癌證據摘要，不把歐洲區疾病數字當台灣統計。",
+          "supporting_passage": "來源內容摘要：WHO歐洲區2025-11-26資料說明酒精與癌症關聯，包括乙醇及代謝產物乙醛的致癌性；就癌症風險而言沒有確認為安全的飲酒量。這是全球致癌證據摘要，不把歐洲區疾病數字當台灣統計。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_alcohol_pressure_20261107",
+          "title": "衛生福利部：拒絕勸酒文化，無酒更健康",
+          "url": "https://www.mohw.gov.tw/cp-16-69441-1.html",
+          "claim": "衛福部說明台灣朋友聚會可能遇到勸酒，並建議沒有飲酒習慣者不必因勸酒而飲酒；頁面引用的學生調查不作為本文成人飲酒率。",
+          "supporting_passage": "來源內容摘要：衛福部說明台灣朋友聚會可能遇到勸酒，並建議沒有飲酒習慣者不必因勸酒而飲酒；頁面引用的學生調查不作為本文成人飲酒率。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_alcohol_hotline_20261107",
+          "title": "衛福部心理健康司：各縣市衛生局酒癮治療諮詢專線",
+          "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4382-51624-107.html",
+          "claim": "依所在地查詢衛生局酒癮治療諮詢電話，取得轉介與在地服務資訊；頁面為動態縣市名冊，使用前應核對最新內容。",
+          "supporting_passage": "來源內容摘要：依所在地查詢衛生局酒癮治療諮詢電話，取得轉介與在地服務資訊；頁面為動態縣市名冊，使用前應核對最新內容。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_alcohol_treatment_20261107",
+          "title": "衛福部心理健康司：酒癮治療補助方案與公告機構",
+          "url": "https://dep.mohw.gov.tw/DOMHAOH/lp-4100-107.html",
+          "claim": "衛福部心理健康司提供各年度酒癮治療補助方案及公告機構；補助資格、名額與院所資訊以最新公告和治療院所確認。",
+          "supporting_passage": "來源內容摘要：衛福部心理健康司提供各年度酒癮治療補助方案及公告機構；補助資格、名額與院所資訊以最新公告和治療院所確認。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_alcohol_survey_pdf_2021_recheck",
+          "title": "衛福部：2021年國民健康訪問調查飲酒統計表",
+          "url": "https://www.mohw.gov.tw/dl-88771-6a42a121-002c-4bd9-9565-adc0d8538ea5.html",
+          "claim": "18歲以上全國完訪20,488人，4,596人自述過去一個月飲酒，加權估計24.4%。",
+          "supporting_passage": "來源內容摘要：18歲以上全國完訪20,488人，4,596人自述過去一個月飲酒，加權估計24.4%。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_mohw_alcohol_subsidy_2026",
+          "title": "衛福部心理健康司：115年度酒癮治療費用補助方案",
+          "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4100-84400-107.html",
+          "claim": "115年度補助方案頁提供修訂說明書；補助條件與合作機構須依當年度公告及院所確認。",
+          "supporting_passage": "來源內容摘要：115年度補助方案頁提供修訂說明書；補助條件與合作機構須依當年度公告及院所確認。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "2021年國民健康訪問調查中，18歲以上成人完訪樣本20,488人，4,596人自陳過去一個月飲酒；加權飲酒盛行率24.4%，不是飲酒量、酒癮或個人傷害機率。未找到較新且事件定義可直接比較的台灣全國成人過去一個月飲酒率，不用學生調查或酒害通報數代替。",
+      "statistics_assessed": [
+        {
+          "topic": "18歲以上過去一個月飲酒盛行率",
+          "value": "加權估計24.4%；原始完訪樣本20,488人中4,596人自陳過去一個月飲酒",
+          "unit": "過去一個月飲酒盛行率",
+          "period": "2021年（民國110年）國民健康訪問調查",
+          "geographic_scope": "台灣全國",
+          "population": "18歲以上成人；完訪樣本20,488人，加權樣本數20,595人",
+          "numerator": "4,596位完訪受訪者自陳過去一個月有飲酒",
+          "denominator": "20,488位成人完訪樣本；統計估計使用加權樣本數20,595人及調查權重，逐題有效分母在摘要表未另列",
+          "event_definition": "受訪者自陳過去一個月曾飲酒；期間盛行率",
+          "data_type": "全國國民健康訪問調查自陳資料及加權估計",
+          "limitations": "自陳可能有回憶或社會期許偏差；2021年資料非2026現況；24.4%為加權估計，不等於4,596/20,488的未加權比例，不表示飲酒量、酒癮或個人風險。",
+          "source_ids": [
+            "tw02_mohw_alcohol_survey_pdf_2021_recheck"
+          ]
+        }
+      ],
+      "limits": [
+        "2021年飲酒率來自自陳調查，不能當成現今飲酒率、酒癮比例或個人健康損害機率。酒癮補助及院所依年度公告確認，戒斷風險須由醫療人員評估。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-019.json",
+      "review_sha256": "62e156518c0e15ba6adb07fb6d88600710ed4d2955c647daad76ed84d9805827",
+      "source_reviewed_sha256": "ac251d4a9d90806fa7ad5bf314788edb039a538327b646fe1ee8cb2a4e559e60",
+      "taiwan_context": "核對台灣勸酒情境、衛生局轉介及115年度治療補助，區分飲酒盛行率與酒癮。",
+      "changes": "核對台灣勸酒情境、衛生局轉介及115年度治療補助，區分飲酒盛行率與酒癮。"
+    },
+    {
+      "id": "TW-02-045",
+      "title": "糖尿病前期先確認檢查，再和醫療人員安排追蹤",
+      "before_sha256": "c8c4b7532eb9e37965fcd9decfb9aa5d532fa2ada4c6e825b3b01867def2d13b",
+      "after_sha256": "646b4e860481a4cfc56823ad2c2535ae32190f9765410b85d48217449dc74238",
+      "prior_revision": "355f2425ef139c092d012cdd2976a3f4e9fac8b3",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "4639ce57fda9f0a3e1b413d94f6a424dcbb3fdf8e51c6ce7cfd19fc5d3a4955a",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "c8c4b7532eb9e37965fcd9decfb9aa5d532fa2ada4c6e825b3b01867def2d13b",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_prediabetes_survey_2017_2020",
+        "tw02_hpa_prediabetes_guidance_20261107",
+        "tw02_hpa_adult_preventive_20261107",
+        "tw02_hpa_diabetes_prevalence_20261103",
+        "tw02_hpa_diabetes_handbook_19852",
+        "tw02_hpa_gdm_postpartum_1945"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_prediabetes_survey_2017_2020",
+        "tw02_hpa_prediabetes_guidance_20261107",
+        "tw02_hpa_adult_preventive_20261107",
+        "tw02_hpa_diabetes_prevalence_20261103"
+      ],
+      "new_source_ids": [
+        "tw02_hpa_diabetes_handbook_19852",
+        "tw02_hpa_gdm_postpartum_1945"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_hpa_prediabetes_survey_2017_2020",
+        "tw02_hpa_prediabetes_guidance_20261107",
+        "tw02_hpa_adult_preventive_20261107",
+        "tw02_hpa_diabetes_prevalence_20261103"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_prediabetes_survey_2017_2020",
+          "title": "國民健康署：2017至2020年糖尿病前期盛行率",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4306&pid=14702",
+          "claim": "國健署引用2017至2020年國民營養健康狀況變遷調查，18歲以上成人以空腹血糖100至125 mg/dL界定的糖尿病前期盛行率約25%；公開摘要未列估計的原始分子、未加權樣本分母或信賴區間。",
+          "supporting_passage": "來源內容摘要：國健署引用2017至2020年國民營養健康狀況變遷調查，18歲以上成人以空腹血糖100至125 mg/dL界定的糖尿病前期盛行率約25%；公開摘要未列估計的原始分子、未加權樣本分母或信賴區間。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_prediabetes_guidance_20261107",
+          "title": "國民健康署：糖尿病前期參考值與生活調整",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19042",
+          "claim": "國健署一般衛教列空腹血糖100至125 mg/dL或HbA1c 5.7%至6.4%為糖尿病前期參考範圍，並建議一般成人每週累積150分鐘身體活動；須由醫療人員依個人情形判讀與調整。",
+          "supporting_passage": "來源內容摘要：國健署一般衛教列空腹血糖100至125 mg/dL或HbA1c 5.7%至6.4%為糖尿病前期參考範圍，並建議一般成人每週累積150分鐘身體活動；須由醫療人員依個人情形判讀與調整。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_adult_preventive_20261107",
+          "title": "國民健康署：成人預防保健服務",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=189",
+          "claim": "截至2026-11-07之成人預防保健服務資格：30至未滿40歲每5年1次、40至未滿65歲每3年1次、55歲以上原住民及35歲以上小兒麻痺者與65歲以上每年1次；這是公費例行篩檢週期，不是異常血糖的個別追蹤處方。",
+          "supporting_passage": "來源內容摘要：截至2026-11-07之成人預防保健服務資格：30至未滿40歲每5年1次、40至未滿65歲每3年1次、55歲以上原住民及35歲以上小兒麻痺者與65歲以上每年1次；這是公費例行篩檢週期，不是異常血糖的個別追蹤處方。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_diabetes_prevalence_20261103",
+          "title": "國民健康署：2020至2024年20歲以上糖尿病盛行率",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20454",
+          "claim": "國健署2026-11-03公布2020至2024年20歲以上糖尿病盛行率13.1%；此為糖尿病而非糖尿病前期，公開公告未提供糖尿病前期對應率或同口徑分子、分母。",
+          "supporting_passage": "來源內容摘要：國健署2026-11-03公布2020至2024年20歲以上糖尿病盛行率13.1%；此為糖尿病而非糖尿病前期，公開公告未提供糖尿病前期對應率或同口徑分子、分母。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_diabetes_handbook_19852",
+          "title": "國健署：糖尿病與我，糖尿病前期診斷標準",
+          "url": "https://www.hpa.gov.tw/PageFile/Attach/16152/File_19852.pdf",
+          "claim": "手冊定義空腹為至少8小時未攝取熱量，並建議接近診斷標準時重複測試確認。",
+          "supporting_passage": "來源內容摘要：手冊定義空腹為至少8小時未攝取熱量，並建議接近診斷標準時重複測試確認。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_gdm_postpartum_1945",
+          "title": "國健署：妊娠糖尿病產後追蹤",
+          "url": "https://mammy.hpa.gov.tw/Articles/14/1945",
+          "claim": "國健署建議妊娠糖尿病產婦於產後4至12週安排口服葡萄糖試驗，確認是否有糖尿病。",
+          "supporting_passage": "來源內容摘要：國健署建議妊娠糖尿病產婦於產後4至12週安排口服葡萄糖試驗，確認是否有糖尿病。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊所載摘要與研究結果，核對該主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "國健署引用2017至2020年全國國民營養健康調查，18歲以上成人以空腹血糖100至125 mg/dL界定的糖尿病前期盛行率約25%。摘要未提供原始分子、未加權分母或信賴區間，因此不換算為年發生率或個人進展機率。國健署2026-11-03公布的2020至2024年20歲以上糖尿病盛行率13.1%是不同疾病狀態，不能取代前期統計。",
+      "statistics_assessed": [
+        {
+          "topic": "台灣成人糖尿病前期盛行率",
+          "value": "約25%",
+          "unit": "盛行率",
+          "period": "2017至2020年國民營養健康狀況變遷調查",
+          "geographic_scope": "台灣全國",
+          "population": "18歲以上成人，以空腹血糖100至125 mg/dL定義",
+          "numerator": "國健署公開摘要未列原始分子",
+          "denominator": "國健署公開摘要未列未加權樣本分母或信賴區間",
+          "event_definition": "調查時符合空腹血糖100至125 mg/dL之糖尿病前期盛行率",
+          "data_type": "全國國民營養健康狀況變遷調查之盛行率估計",
+          "limitations": "不是年發生率或個人日後罹患糖尿病機率；公開摘要未列原始分子、未加權分母及信賴區間。",
+          "source_ids": [
+            "tw02_hpa_prediabetes_survey_2017_2020"
+          ]
+        },
+        {
+          "topic": "20歲以上糖尿病盛行率（與糖尿病前期不同）",
+          "value": "13.1%",
+          "unit": "盛行率",
+          "period": "2020至2024年調查，國健署公告日2026-11-03",
+          "geographic_scope": "台灣全國",
+          "population": "20歲以上民眾",
+          "numerator": "國健署公告未列原始分子",
+          "denominator": "公告未列未加權樣本分母或信賴區間",
+          "event_definition": "糖尿病盛行率，非糖尿病前期",
+          "data_type": "國民營養健康調查之群體盛行率摘要",
+          "limitations": "受疾病定義不同及年齡下限不同影響，不能替代18歲以上糖尿病前期指標或個人風險。",
+          "source_ids": [
+            "tw02_hpa_diabetes_prevalence_20261103"
+          ]
+        }
+      ],
+      "limits": [
+        "約25%為2017至2020年以空腹血糖界定的全國調查盛行率，公開摘要未列原始分子、未加權分母及信賴區間。13.1%為另一期間及年齡範圍的糖尿病盛行率。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-045.json",
+      "review_sha256": "0e3181b5557ee87263e1a4d6125e8db15a1ea828a4d280f47d27d9a8ac2a8a85",
+      "source_reviewed_sha256": "646b4e860481a4cfc56823ad2c2535ae32190f9765410b85d48217449dc74238",
+      "taiwan_context": "核對成人公費健檢週期、空腹條件及異常後個別追蹤，避免將不同族群的盛行率混用。",
+      "changes": "核對成人公費健檢週期、空腹條件及異常後個別追蹤，避免將不同族群的盛行率混用。"
+    }
+  ]
+}

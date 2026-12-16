@@ -12,6 +12,7 @@ import retroactive_audit as audit
 
 
 ROOT = Path(__file__).resolve().parents[3]
+SNAPSHOT_REVISION = "355f2425ef139c092d012cdd2976a3f4e9fac8b3"
 BASE_REVISION = "50140778453dbf0ca694d8d540a1a7abc9ac0561"
 
 EXPECTED_EDITS = {
@@ -73,6 +74,9 @@ class ReaderLanguageCorrectionsBatch2Tests(unittest.TestCase):
     def setUpClass(cls):
         cls.runtime = load_json("localization/tw-edition/runtime.json")
         cls.items = {item["id"]: item for item in cls.runtime["items"]}
+        cls.snapshot_items = {item["id"]: item for item in json.loads(git_bytes(
+            SNAPSHOT_REVISION, "localization/tw-edition/runtime.json"
+        ))["items"]}
         cls.base_runtime = json.loads(git_bytes(BASE_REVISION, "localization/tw-edition/runtime.json"))
         cls.base_items = {item["id"]: item for item in cls.base_runtime["items"]}
         cls.register = load_json("localization/retroactive-review-register-20261019.json")
@@ -97,16 +101,16 @@ class ReaderLanguageCorrectionsBatch2Tests(unittest.TestCase):
                     ],
                 )
                 before = self.base_items[item_id]
-                current = self.items[item_id]
+                current = self.snapshot_items[item_id]
                 self.assertTrue(audit.documented_reader_item_cleanup(before, current, record))
-                audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+                audit.validate_reader_copy_cleanup_history(ROOT, record, current, snapshot_revision=SNAPSHOT_REVISION)
                 self.assertEqual(before["source_ids"], current["source_ids"])
                 self.assertEqual(
-                    (ROOT / current["target_path"]).read_text(encoding="utf-8"),
+                    git_bytes(SNAPSHOT_REVISION, current["target_path"]).decode(),
                     current["body"],
                 )
                 body_digest = sha256(current["body"].encode("utf-8"))
-                review = load_json(f"localization/reviews/{item_id}.json")
+                review = json.loads(git_bytes(SNAPSHOT_REVISION, f"localization/reviews/{item_id}.json"))
                 self.assertEqual(record["prior_review_sha256"], sha256(git_bytes(
                     BASE_REVISION, f"localization/reviews/{item_id}.json"
                 )))
@@ -144,7 +148,7 @@ class ReaderLanguageCorrectionsBatch2Tests(unittest.TestCase):
                 self.assertIn(f"[{item['title']}]({item_id}.md)", readme)
 
     def test_wording_changes_do_not_change_review_or_publication_status(self):
-        manifest = load_json("localization/manifest.json")
+        manifest = json.loads(git_bytes(SNAPSHOT_REVISION, "localization/manifest.json"))
         base_manifest = json.loads(git_bytes(BASE_REVISION, "localization/manifest.json"))
         entries = {entry["id"]: entry for entry in manifest["entries"]}
         base_entries = {entry["id"]: entry for entry in base_manifest["entries"]}
