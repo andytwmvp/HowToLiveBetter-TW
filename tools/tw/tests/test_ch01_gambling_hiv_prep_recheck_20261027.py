@@ -174,7 +174,7 @@ class Ch01GamblingHivPrepRecheckTests(unittest.TestCase):
         self.assertIn("不能取代119、急診或賭博成癮治療", bodies["TW-01-037"])
         self.assertIn("目前沒有具全國代表性", bodies["TW-01-037"])
         self.assertIn("412-8518轉2", bodies["TW-01-037"])
-        self.assertIn("自費院所名冊2026-10-08", bodies["TW-01-038"])
+        self.assertIn("自費院所名冊2026-11-26", bodies["TW-01-038"])
         self.assertIn("35歲（含）以下", bodies["TW-01-038"])
         self.assertNotIn("約七成", bodies["TW-01-038"])
         self.assertTrue(all("專業獨立審閱" in read(f"localization/reviews/{key}.json")["limits"][-1] for key in IDS))
