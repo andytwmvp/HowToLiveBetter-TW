@@ -36,7 +36,7 @@ class PreventionBatchTests(unittest.TestCase):
         self.assertIn('身體前傾',items['TW-13-026'])
         self.assertNotIn('未受訓者不要胡亂按壓胸腹',items['TW-13-026'])
         self.assertIn('非高危險群尚無須全面追加',items['TW-01-014'])
-        self.assertIn('2026年當年累計4例',items['TW-01-015'])
+        self.assertIn('2026年當年累計5例',items['TW-01-015'])
         self.assertIn('不是全臺釘刺傷人數',items['TW-01-015'])
         self.assertIn('目前依學校通知核對本人名冊、接種日及補接種期限',items['TW-01-016'])
         frequency_limits={

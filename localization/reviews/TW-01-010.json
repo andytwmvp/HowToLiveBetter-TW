@@ -1,52 +1,100 @@
 {
   "id": "TW-01-010",
-  "reviewer": "ChatGPT（AI輔助臺灣官方來源逐項核對，專業獨立審閱尚待取得）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-26",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch01/TW-01-010.md",
-  "target_sha256": "5e26c8230ee6babe731fac4e140bcb458142f78c296d362bc2bc300d87506dc2",
+  "target_sha256": "c57d9dc441f5c8f502d4a4dd91e899308de687f36ef4a78970d5e2c89c1b63e2",
+  "source_reviewed_sha256": "c57d9dc441f5c8f502d4a4dd91e899308de687f36ef4a78970d5e2c89c1b63e2",
+  "before_sha256": "5e26c8230ee6babe731fac4e140bcb458142f78c296d362bc2bc300d87506dc2",
+  "after_sha256": "c57d9dc441f5c8f502d4a4dd91e899308de687f36ef4a78970d5e2c89c1b63e2",
+  "source_bundle_path": "localization/tw-edition/sources/ch01-child-home-safety-recheck-20261216.json",
+  "source_bundle_sha256": "401fbc5360699d67e6a36d7a50048d288cc522f2ff8e7ff8a7f7cc5d47a82f22",
   "source_checks": [
     {
+      "source_id": "ch01_moj_child_restraint_2026",
+      "title": "全國法規資料庫：小型車附載幼童安全乘坐實施及宣導辦法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040038",
       "claim": "現行辦法第2、4、5、14條：小型車範圍、2歲以下後向、2至4歲且18公斤以下安全椅、每椅一名與產品限制、4至12歲或18至36公斤兒童規則；營業小客車排除。",
-      "supporting_passage": "2026-10-26官方頁面相關內容之獨立語意摘要（非逐字引文）：現行辦法第2、4、5、14條：小型車範圍、2歲以下後向、2至4歲且18公斤以下安全椅、每椅一名與產品限制、4至12歲或18至36公斤兒童規則；營業小客車排除。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取全國法規資料庫現行全文；本文依條文分開兒童座椅適用範圍與例外。"
+      "supporting_passage": "現行辦法第2、4、5、14條：小型車範圍、2歲以下後向、2至4歲且18公斤以下安全椅、每椅一名與產品限制、4至12歲或18至36公斤兒童規則；營業小客車排除。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
     },
     {
+      "source_id": "ch01_gazette_childseat_2020",
+      "title": "行政院公報：幼童安全乘坐辦法2020年修正與施行日期",
       "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg026038/ch06/type1/gov50/num16/Eg.htm",
       "claim": "第2、4、14條修正令發布日2020-03-02，該次條文自2020-09-01施行。",
-      "supporting_passage": "2026-10-26官方頁面相關內容之獨立語意摘要（非逐字引文）：第2、4、14條修正令發布日2020-03-02，該次條文自2020-09-01施行。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取行政院公報2020-03-02交通部修正令及第14條。"
+      "supporting_passage": "第2、4、14條修正令發布日2020-03-02，該次條文自2020-09-01施行。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
     },
     {
+      "source_id": "ch01_moj_child_seatbelt_rule_2026",
+      "title": "全國法規資料庫：汽車駕駛人及乘客繫安全帶實施及宣導辦法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040037",
       "claim": "現行安全帶辦法第3、5、14條：較大兒童搭配合適座椅／增高墊和安全帶坐後座；對營業小客車後座特定兒童另有例外。",
-      "supporting_passage": "2026-10-26官方頁面相關內容之獨立語意摘要（非逐字引文）：現行安全帶辦法第3、5、14條：較大兒童搭配合適座椅／增高墊和安全帶坐後座；對營業小客車後座特定兒童另有例外。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取全國法規資料庫現行全文及2022-07-30修正日期。"
+      "supporting_passage": "現行安全帶辦法第3、5、14條：較大兒童搭配合適座椅／增高墊和安全帶坐後座；對營業小客車後座特定兒童另有例外。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
     },
     {
+      "source_id": "ch01_gazette_seatbelt_2022",
+      "title": "行政院公報：安全帶辦法2022年修正與施行規定",
       "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028144/ch06/type1/gov50/num22/Eg.htm",
       "claim": "公報刊載交通部111年7月30日修正令；第14條規定自發布日施行。",
-      "supporting_passage": "2026-10-26官方頁面相關內容之獨立語意摘要（非逐字引文）：公報刊載交通部111年7月30日修正令；第14條規定自發布日施行。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取行政院公報第028卷第144期修正令與第14條；公報期次為2022-08-02。"
+      "supporting_passage": "公報刊載交通部111年7月30日修正令；第14條規定自發布日施行。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
+    },
+    {
+      "source_id": "ch01_aap_rear_facing_2020",
+      "title": "美國兒科學會 HealthyChildren：幼兒後向乘坐期限",
+      "url": "https://www.healthychildren.org/english/tips-tools/ask-the-pediatrician/pages/how-long-should-my-child-ride-rear-facing.aspx?form=HealthyChildren",
+      "claim": "美國兒科學會建議依座椅製造商後向身高或體重上限，儘可能維持後向；這是安全建議，並非臺灣法定年齡。",
+      "supporting_passage": "美國兒科學會建議依座椅製造商後向身高或體重上限，儘可能維持後向；這是安全建議，並非臺灣法定年齡。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "依本次查閱的來源正文與既有主張核對適用範圍；統計以查閱時頁面為準。"
     }
   ],
-  "localization_changes": "按現行法規精確區分自用／租賃小客車、營業小客車及計程車例外，補正2歲、4歲、18公斤與36公斤條件；加入幼童辦法與安全帶辦法實際修正及施行日期；移除全道路死亡總數和未讀手冊目錄。",
-  "review_method": "逐項核對全國法規現行全文、行政院公報發布／施行日期、車種定義、兒童年齡與重量條件及計程車例外；沒有以一般道路死亡總數代替幼童座椅風險。",
+  "localization_changes": "核對法規第4條的年齡邊界，將「未滿2歲」修正為「2歲以下」，補充依產品後向身高或體重上限維持後向的兒科建議，並區分臺灣法規與美國學會建議。",
+  "review_method": "重讀原題、現行正文與歷史審閱，逐項核對來源及適用範圍。",
   "limits": [
-    "沒有幼童乘車旅次、正確座椅使用率及事故結果配對母數，不能估算幼童個人風險或座椅效果百分比。；計程車屬營業小客車時適用不同條文；叫車平台媒合車種須逐車確認，法規例外不是安全建議。；產品適配、安裝品質及事故後是否更換依產品說明、車輛手冊及專業建議處理；未取得兒童乘車安全專家簽證。"
+    "沒有全國幼童乘車旅次、正確座椅使用與事故結果配對分母，不能估算個人風險或座椅效果百分比。",
+    "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
   ],
-  "source_reviewed_sha256": "5e26c8230ee6babe731fac4e140bcb458142f78c296d362bc2bc300d87506dc2",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "5e26c8230ee6babe731fac4e140bcb458142f78c296d362bc2bc300d87506dc2",
-    "after_sha256": "5e26c8230ee6babe731fac4e140bcb458142f78c296d362bc2bc300d87506dc2",
-    "before_reader_sha256": "0fd8cb2a63f203d7d6fa8b708298cf6d89898125413c4c7317424f8b243c516f",
-    "after_reader_sha256": "5d1761fe405432ae7a44dd5f83dc378defbd95242ea1a239b81091b055c57161"
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "057ba8ce1ece36c8ba4bf7dd621b1b8b595ab272b6a525a87b144b693ed855ef",
+  "source_ids": [
+    "ch01_moj_child_restraint_2026",
+    "ch01_gazette_childseat_2020",
+    "ch01_moj_child_seatbelt_rule_2026",
+    "ch01_gazette_seatbelt_2022",
+    "ch01_aap_rear_facing_2020"
+  ],
+  "frequency_assessment": "沒有全國幼童乘車旅次、正確座椅使用與事故結果配對分母，不能估算個人風險或座椅效果百分比。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。",
+    "沒有全國幼童乘車旅次、正確座椅使用與事故結果配對分母，不能估算個人風險或座椅效果百分比。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒童乘車安全",
+      "交通法規"
+    ]
+  },
+  "topic_fidelity_assessment": "核對法規第4條的年齡邊界，將「未滿2歲」修正為「2歲以下」，補充依產品後向身高或體重上限維持後向的兒科建議，並區分臺灣法規與美國學會建議。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "核對法規第4條的年齡邊界，將「未滿2歲」修正為「2歲以下」，補充依產品後向身高或體重上限維持後向的兒科建議，並區分臺灣法規與美國學會建議。"
+  },
+  "cost_time_benefit_assessment": "依正文所述實際情境、費用與服務供應者確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "適用法規依現行條文及正文所列施行資訊；專業建議與法定要求分別說明。"
   }
 }
