@@ -16,6 +16,7 @@ from source_bundle_test_support import source_bundle_ids_added_since
 import retroactive_audit as audit
 
 BASE = "d25325bb5b1c834a3db4a0c77e42f2b6f04f21a2"
+REVIEW_SNAPSHOT = "02b288215bf20cb70e44b4fc9663c2b941394085"
 DATE = "2026-11-21"
 DUE = "2027-02-21"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -76,12 +77,14 @@ def sha(raw):
 class Chapter34MedicationSafetyPublicationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        validate_runtime()
+        # Publication assertions describe the version before later substantive rechecks.
+        cls.runtime = json.loads(git_bytes(REVIEW_SNAPSHOT, "localization/tw-edition/runtime.json"))
         cls.items = {row["id"]: row for row in cls.runtime["items"]}
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
-        cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
-        cls.reviews = {key: read(f"localization/reviews/{key}.json") for key in ARTICLES}
-        cls.articles = {key: (ROOT / spec["path"]).read_bytes() for key, spec in ARTICLES.items()}
+        cls.manifest = {row["id"]: row for row in json.loads(git_bytes(REVIEW_SNAPSHOT, "localization/manifest.json"))["entries"]}
+        cls.reviews = {key: json.loads(git_bytes(REVIEW_SNAPSHOT, f"localization/reviews/{key}.json")) for key in ARTICLES}
+        cls.articles = {key: git_bytes(REVIEW_SNAPSHOT, spec["path"]) for key, spec in ARTICLES.items()}
         cls.bodies = {key: raw.decode("utf-8") for key, raw in cls.articles.items()}
         cls.bundle = read(SOURCE_BUNDLE)
         cls.stage = read(STAGE)
@@ -116,12 +119,11 @@ class Chapter34MedicationSafetyPublicationTests(unittest.TestCase):
         inventory = {row["id"] for row in self.register["unpublished_core_inventory"]}
         self.assertTrue(set(ARTICLES).issubset(inventory))
         baseline_rechecks = baseline_register["substantive_rechecks"]
-        current_rechecks = self.register["substantive_rechecks"]
+        current_rechecks = json.loads(git_bytes(REVIEW_SNAPSHOT, REGISTER))["substantive_rechecks"]
         self.assertEqual(current_rechecks[:len(baseline_rechecks)], baseline_rechecks)
-        self.assertFalse(any(row["id"] in ARTICLES
-                            for row in current_rechecks[len(baseline_rechecks):]))
-        self.assertEqual(self.stage["counts_before"]["review_rechecks"], len(baseline_register["substantive_rechecks"]))
-        self.assertEqual(self.stage["counts_after"]["review_rechecks"], len(baseline_register["substantive_rechecks"]))
+        self.assertFalse(any(row["id"] in ARTICLES for row in current_rechecks[len(baseline_rechecks):]))
+        self.assertEqual(self.stage["counts_before"]["review_rechecks"], len(baseline_rechecks))
+        self.assertEqual(self.stage["counts_after"]["review_rechecks"], len(baseline_rechecks))
         baseline_ids = [row["id"] for row in baseline_runtime["items"]]
         baseline_id_set = set(baseline_ids)
         current_ids = [row["id"] for row in self.runtime["items"]]
@@ -169,7 +171,7 @@ class Chapter34MedicationSafetyPublicationTests(unittest.TestCase):
                     ROOT, key, digest, audit._reader_fields_sha256(item)
                 )
                 if cleanup:
-                    audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+                    audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item, snapshot_revision=REVIEW_SNAPSHOT)
                     self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
                     self.assertEqual(cleanup["after_sha256"], digest)
                     self.assertEqual(review["reader_copy_cleanup"]["after_sha256"], digest)
