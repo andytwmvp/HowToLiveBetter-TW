@@ -215,7 +215,13 @@ class Ch01CriticalMedicalFoodRecheckTests(unittest.TestCase):
         for source in retired:
             self.assertTrue(source['current_source_object_unchanged'])
             self.assertEqual(self.sources[source['id']], previous_sources[source['id']])
-            recorded = self.records[source['article_id']]['retired_sources']
+            # The retirement belongs to this historical batch, even after a later
+            # recheck replaces the same article's source again.
+            matching = [row for row in self.register['substantive_rechecks']
+                        if row['id'] == source['article_id']
+                        and row['after_sha256'] == self.evidence_items[source['article_id']]['after_sha256']]
+            self.assertEqual(len(matching), 1)
+            recorded = matching[0]['retired_sources']
             self.assertIn(source['id'], {entry['id'] for entry in recorded})
 
     def test_frequency_evidence_preserves_measure_and_denominator_limits(self):
@@ -266,7 +272,11 @@ class Ch01CriticalMedicalFoodRecheckTests(unittest.TestCase):
         self.assertIn('不能換算成汙染盛行率或個人中毒機率', bodies['TW-01-048'])
         for item_id in ITEM_IDS:
             review = read(f'localization/reviews/{item_id}.json')
-            self.assertIn('非醫療', review['reviewer'])
+            self.assertEqual(self.records[item_id]['status'], 'ai_source_rechecked_professional_pending')
+            if 'professional_review' in self.records[item_id]:
+                self.assertFalse(self.records[item_id]['professional_review']['obtained'])
+                self.assertTrue(self.records[item_id]['professional_review']['required'])
+            self.assertTrue('非醫療' in review['reviewer'] or '尚未取得獨立專業審閱' in review['reviewer'])
             self.assertEqual(self.records[item_id]['status'], 'ai_source_rechecked_professional_pending')
 
 
