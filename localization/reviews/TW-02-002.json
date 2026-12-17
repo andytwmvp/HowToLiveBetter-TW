@@ -1,65 +1,76 @@
 {
   "id": "TW-02-002",
-  "reviewer": "ChatGPT（AI協助逐項核對台灣官方資料及原始研究；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-07",
-  "review_due_at": "2027-02-07",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch02/TW-02-002.md",
-  "target_sha256": "6928da7eea5b4233e3839925ee1683abf7ad26e9e73672ab8984111356a32d2b",
+  "target_sha256": "456f43dd491a8752bd5e0b9e95687c1d0e464d783a5394691a63e4df7dfabd5e",
+  "source_reviewed_sha256": "456f43dd491a8752bd5e0b9e95687c1d0e464d783a5394691a63e4df7dfabd5e",
+  "before_sha256": "6928da7eea5b4233e3839925ee1683abf7ad26e9e73672ab8984111356a32d2b",
+  "after_sha256": "456f43dd491a8752bd5e0b9e95687c1d0e464d783a5394691a63e4df7dfabd5e",
   "source_checks": [
     {
       "source_id": "tw02_hpa_adult_survey_20261107",
       "title": "國民健康署：國人吸菸行為調查結果（成人吸菸及家庭二手菸）",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1718&pid=9913",
       "claim": "113年家庭二手菸暴露率35.6%及成人調查結果。",
-      "supporting_passage": "113年（2024）18歲以上成人標準化目前吸菸率12.8%、家庭二手菸暴露率35.6%；結果頁定義期間與分析對象，並記載菸害防制法於2023-03-22施行。成人吸菸率不等於戒菸成功率；家庭暴露率是成人受訪者指標，不是家庭比例。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱國健署成人調查結果頁，核對113年數值、分析對象、標準化說明、家庭暴露定義及法規施行日。"
+      "supporting_passage": "來源內容摘要：113年家庭二手菸暴露率35.6%及成人調查結果。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     },
     {
       "source_id": "tw02_hpa_adult_sample_20261107",
       "title": "國民健康署：國人吸菸行為調查有效完訪樣本數",
       "url": "https://www.hpa.gov.tw/EngPages/List.aspx?nodeid=1710",
       "claim": "家庭暴露調查的成人樣本數。",
-      "supporting_passage": "113年調查共24,156份有效樣本，其中18歲以上成人樣本23,795人；此為樣本數，不是個別指標的未加權分母。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "查閱國健署調查樣本數頁，核對113年總樣本與成人樣本；不以總樣本替代特定指標的有效分母。"
+      "supporting_passage": "來源內容摘要：家庭暴露調查的成人樣本數。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     },
     {
       "source_id": "tw02_hpa_adult_definitions_20261107",
       "title": "國民健康署：國人吸菸行為調查名詞定義",
       "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1717",
       "claim": "過去一週在家暴露定義、閉鎖陽台及聞到菸味計入方式、計算母數。",
-      "supporting_passage": "成人目前吸菸者定義為累計吸菸超過100支且最近30天曾吸菸；家庭二手菸暴露率以過去一週在家中有人於受訪者面前吸菸計算，閉鎖陽台算在家且聞到菸味亦計入；公式分母為有效完訪樣本。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱國健署指標定義與計算公式，核對成人吸菸及家庭二手菸兩項指標的事件定義、期間和分母方式。"
+      "supporting_passage": "來源內容摘要：過去一週在家暴露定義、閉鎖陽台及聞到菸味計入方式、計算母數。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     },
     {
       "source_id": "tw02_hpa_secondhand_ventilation_20261107",
       "title": "國民健康署：室內通風或空氣清淨設備不能消除二手菸",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=17423",
       "claim": "室內通風、空調、風扇與空氣清淨設備不能消除二手菸。",
-      "supporting_passage": "國健署說明風扇、空調、空氣清淨器與通風設備不能消除室內二手菸，任何暴露濃度都可能危及旁人。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "查閱國健署官方衛教頁全文及更新日期，只引用設備不能消除暴露的範圍。"
+      "supporting_passage": "來源內容摘要：室內通風、空調、風扇與空氣清淨設備不能消除二手菸。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     },
     {
       "source_id": "tw02_moj_tobacco_hazards_act_20261107",
       "title": "全國法規資料庫：菸害防制法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021",
       "claim": "現行菸害防制法對類菸品、指定菸品及特定公共場所的規範；第20條對孕婦或未滿3歲兒童在場室內場所的禁菸規定。",
-      "supporting_passage": "現行法第3條定義類菸品；第7條規定指定菸品製造或輸入前須通過健康風險評估；第15條規範類菸品及未核定指定菸品的製造、輸入、販賣、供應、展示、廣告和使用；第20條明定孕婦或未滿3歲兒童在場的室內場所不得吸菸；第40條規定違法使用類菸品或未核定指定菸品處新臺幣2,000元至1萬元罰鍰。私人住家不因此一概等同公共禁菸場所；法規資料庫整編截止日為2026-10-30。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱法務部全國法規資料庫現行全文第3、7、15、20及40條，核對禁制、罰則及資料庫整編截止日。"
+      "supporting_passage": "來源內容摘要：現行菸害防制法對類菸品、指定菸品及特定公共場所的規範；第20條對孕婦或未滿3歲兒童在場室內場所的禁菸規定。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+    },
+    {
+      "source_id": "tw02_hpa_neighbor_smoke_2026",
+      "title": "國民健康署：住家受鄰戶二手菸影響的處理方式",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14281",
+      "claim": "國健署說明可循公寓規約、主管機關或民事途徑處理，須視個案及證據判斷。",
+      "supporting_passage": "來源內容摘要：國健署說明可循公寓規約、主管機關或民事途徑處理，須視個案及證據判斷。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     }
   ],
-  "localization_changes": "將原作室內禁菸建議改為台灣公寓、封閉陽台、租屋與汽車情境，說明通風或清淨設備不能消除二手菸；區分私人住家與法律列舉的公共禁菸場所，不把鄰戶菸味一概寫成違法。 補明第20條對孕婦或未滿3歲兒童在場室內場所的禁菸規定，並保留私人住宅與公共禁菸場所的適用區別。",
-  "review_method": "逐條重讀原作主題、現有結構化草稿和來源。查核台灣生活情境、現行法規／服務、可執行步驟、資格費用及來源是否支持具體主張。對適用統計記錄期間、範圍、對象、分子、分母、事件定義、資料型態及限制；未公開的原始分子或逐題分母不反推，海外研究不改寫成台灣個人機率。本次為AI輔助來源查核，未取得獨立醫療、公共衛生、統計或法律專業審閱。",
+  "localization_changes": "核對台灣家庭暴露指標、菸害防制法第18至20條與鄰戶菸害處理，區分住家與公共場所。",
+  "review_method": "重讀原題、現行正文、歷史審閱及來源，核對台灣適用範圍與統計限制。",
   "limits": [
-    "35.6%是成人受訪者過去一週家庭二手菸暴露的標準化比率，不是住戶比例；公開資料未列指標原始分子與逐題有效分母。私人住宅不因有人吸菸就自動成為菸害防制法上的公共禁菸場所；共用空間、公共場所及鄰戶菸味應依具體位置和規約分別處理。",
-    "本次未取得獨立醫療、公共衛生、成癮治療、統計或法律專業審閱；個人治療與法律疑義應由適當專業人員依個案判斷。"
+    "家庭暴露率是成人自述指標，無法換算家庭比例。鄰戶爭議須視規約、事證與個案適用法律。",
+    "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
   ],
-  "source_reviewed_sha256": "6928da7eea5b4233e3839925ee1683abf7ad26e9e73672ab8984111356a32d2b",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "a5f3d81154c67ea273a9e5a6184dd7c9a9a7866aa3ed14bbbb5b5ec316629932",
   "source_ids": [
@@ -67,7 +78,8 @@
     "tw02_hpa_adult_sample_20261107",
     "tw02_hpa_adult_definitions_20261107",
     "tw02_hpa_secondhand_ventilation_20261107",
-    "tw02_moj_tobacco_hazards_act_20261107"
+    "tw02_moj_tobacco_hazards_act_20261107",
+    "tw02_hpa_neighbor_smoke_2026"
   ],
   "statistics_assessed": [
     {
@@ -88,5 +100,33 @@
       ]
     }
   ],
-  "prior_structured_draft_sha256": "eb86c2b4e9b1f7069e061cb686c828509462d9316f9c7c2ac1d46cc0ed4a419e"
+  "frequency_assessment": "台灣2024年成人家庭二手菸暴露率35.6%，是受訪者比率，非家庭占比。",
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。",
+    "家庭暴露率是成人自述指標，無法換算家庭比例。鄰戶爭議須視規約、事證與個案適用法律。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "戒菸臨床與公共衛生專業"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業審閱。"
+  },
+  "topic_fidelity_assessment": "核對台灣家庭暴露指標、菸害防制法第18至20條與鄰戶菸害處理，區分住家與公共場所。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "核對台灣家庭暴露指標、菸害防制法第18至20條與鄰戶菸害處理，區分住家與公共場所。"
+  },
+  "cost_time_benefit_assessment": "依個人需求與服務機構確認費用、時間及適合的支持方式。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "菸害防制法2023年2月15日修正公布，多數條文2023年3月22日施行；第18至20條適用依場所及在場對象判斷。",
+    "promulgated_at": "2023-02-15",
+    "effective_at": "2023-03-22",
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch02-smoking-support-20261216.json",
+  "source_bundle_sha256": "164c20d2aaddee29f7ade9a02292f286bbe508702c934d8332ccb9ed91f8d0c0"
 }

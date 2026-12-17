@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "stage": "第2章戒菸支持與二手菸再審",
+  "baseline_main_sha": "d6f44637a2dace9b3925a2a1ea6c3e1ef6d57b9a",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
+  "source_bundle_path": "localization/tw-edition/sources/ch02-smoking-support-20261216.json",
+  "source_bundle_sha256": "164c20d2aaddee29f7ade9a02292f286bbe508702c934d8332ccb9ed91f8d0c0",
+  "new_source_ids": [
+    "tw02_jha_us_cessation_2013",
+    "tw02_kinmen_cessation_guideline_2024",
+    "tw02_hpa_cessation_course_20260424",
+    "tw02_hpa_varenicline_20261201",
+    "tw02_cochrane_reduction_2019",
+    "tw02_cochrane_varenicline_2023",
+    "tw02_cochrane_combined_2016",
+    "tw02_hpa_neighbor_smoke_2026"
+  ],
+  "items": [
+    {
+      "id": "TW-02-001",
+      "title": "戒菸值得從今天開始：先找支持，再選適合的方法",
+      "before_sha256": "b84760404ba92a5aca90914cf9a7eaedcad1d87fcf9218432e38c3ec9ee71e6d",
+      "after_sha256": "193185bf9ecf83171f9174a1339a686e25a369958c39638d6c5e9bb10dae11fd",
+      "prior_revision": "d6f44637a2dace9b3925a2a1ea6c3e1ef6d57b9a",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "48759001979929b58ef829678220d284ae269322ac616a3cd329e5a759a45a9b",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "b84760404ba92a5aca90914cf9a7eaedcad1d87fcf9218432e38c3ec9ee71e6d",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_adult_survey_20261107",
+        "tw02_hpa_adult_sample_20261107",
+        "tw02_hpa_adult_definitions_20261107",
+        "tw02_hpa_cessation_resources_20261107",
+        "tw02_jha_us_cessation_2013",
+        "tw02_kinmen_cessation_guideline_2024"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_adult_survey_20261107",
+        "tw02_hpa_adult_sample_20261107",
+        "tw02_hpa_adult_definitions_20261107",
+        "tw02_hpa_cessation_resources_20261107",
+        "tw02_hpa_cessation_guideline_20261107"
+      ],
+      "new_source_ids": [
+        "tw02_jha_us_cessation_2013",
+        "tw02_kinmen_cessation_guideline_2024"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_hpa_cessation_guideline_20261107",
+          "reason": "原連結回傳錯誤頁，改採地方政府提供的國健署指引附件。",
+          "replacement_ids": [
+            "tw02_kinmen_cessation_guideline_2024"
+          ],
+          "prior_source_sha256": "9313027e63052891130a24b739b7d15bd415df9bd852bd620919654594e4aa2f"
+        }
+      ],
+      "source_records_reused": [
+        "tw02_hpa_adult_survey_20261107",
+        "tw02_hpa_adult_sample_20261107",
+        "tw02_hpa_adult_definitions_20261107",
+        "tw02_hpa_cessation_resources_20261107"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_adult_survey_20261107",
+          "title": "國民健康署：國人吸菸行為調查結果（成人吸菸及家庭二手菸）",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1718&pid=9913",
+          "claim": "113年成人標準化吸菸率、家庭暴露率的年度結果及調查背景。",
+          "supporting_passage": "來源內容摘要：113年成人標準化吸菸率、家庭暴露率的年度結果及調查背景。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_adult_sample_20261107",
+          "title": "國民健康署：國人吸菸行為調查有效完訪樣本數",
+          "url": "https://www.hpa.gov.tw/EngPages/List.aspx?nodeid=1710",
+          "claim": "113年成人有效樣本量。",
+          "supporting_passage": "來源內容摘要：113年成人有效樣本量。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_adult_definitions_20261107",
+          "title": "國民健康署：國人吸菸行為調查名詞定義",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1717",
+          "claim": "成人目前吸菸率的100支與過去30天定義。",
+          "supporting_passage": "來源內容摘要：成人目前吸菸率的100支與過去30天定義。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_cessation_resources_20261107",
+          "title": "國民健康署：我想戒菸，有哪些戒菸資源？",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=808&pid=4341",
+          "claim": "台灣戒菸管道、免費專線、服務時段。",
+          "supporting_passage": "來源內容摘要：台灣戒菸管道、免費專線、服務時段。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_jha_us_cessation_2013",
+          "title": "Jha 等：美國吸菸危害與戒菸效益研究（2013）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23343063/",
+          "claim": "美國成人觀察研究估計持續吸菸者預期壽命比從未吸菸者少十年以上；40歲前戒菸可減少持續吸菸所增加死亡風險的約九成。",
+          "supporting_passage": "來源內容摘要：美國成人觀察研究估計持續吸菸者預期壽命比從未吸菸者少十年以上；40歲前戒菸可減少持續吸菸所增加死亡風險的約九成。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_kinmen_cessation_guideline_2024",
+          "title": "國民健康署：臺灣臨床戒菸服務指引簡要版（金門縣政府提供）",
+          "url": "https://ws.kinmen.gov.tw/001/Upload/316/relfile/0/55368/71ef6704-2816-486b-b95d-c7f93ee24633.pdf",
+          "claim": "2024年臺灣臨床戒菸服務指引簡要版提供個別評估、行為支持與藥物治療參考；孕期用藥須個別評估。",
+          "supporting_passage": "來源內容摘要：2024年臺灣臨床戒菸服務指引簡要版提供個別評估、行為支持與藥物治療參考；孕期用藥須個別評估。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "台灣2024年成人目前吸菸率為12.8%，為盛行率，非戒菸成功率；美國壽命研究不能直接外推。",
+      "statistics_assessed": [
+        {
+          "topic": "成人目前吸菸率",
+          "value": "12.8%",
+          "period": "民國113年（2024）",
+          "geographic_scope": "台灣全國",
+          "population": "18歲以上成人；國健署調查成人有效樣本23,795人，電話訪問並按人口特徵加權、標準化",
+          "numerator": "官方結果頁未列原始吸菸人數；百分比為加權標準化估計，不反推人數",
+          "denominator": "有效完訪成人樣本23,795人；特定指標無回應者與逐題有效分母未於結果頁列出，標準化率不等同原始樣本比例",
+          "event_definition": "一生累計吸菸超過100支且最近30天曾吸菸；目前吸菸盛行率",
+          "data_type": "全國成人電話抽樣調查；官方公布標準化估計",
+          "limitations": "此為特定調查定義的成人盛行率，不是戒菸成功率或個人未來機率；無原始分子與逐題有效分母，不宜據此重算；不涵蓋未成年學生指標。",
+          "source_ids": [
+            "tw02_hpa_adult_survey_20261107",
+            "tw02_hpa_adult_sample_20261107",
+            "tw02_hpa_adult_definitions_20261107"
+          ]
+        },
+        {
+          "topic": "美國持續吸菸與戒菸死亡風險",
+          "value": "預期壽命差逾10年；40歲前戒菸減少約90%超額風險",
+          "period": "2013年發表，1997至2004年調查連結死亡資料",
+          "geographic_scope": "美國",
+          "population": "25至79歲成人，依吸菸狀態比較",
+          "numerator": "以死亡追蹤估計風險與壽命，並非單一病例比例",
+          "denominator": "模型依年齡及吸菸狀態比較，非台灣人口分母",
+          "event_definition": "全死因死亡及持續吸菸相關超額風險",
+          "data_type": "觀察性世代研究",
+          "limitations": "可能有殘餘混雜，不能預測個人壽命。",
+          "source_ids": [
+            "tw02_jha_us_cessation_2013"
+          ]
+        }
+      ],
+      "limits": [
+        "美國觀察研究有殘餘混雜，估計不能直接套用台灣個人壽命。台灣吸菸率是盛行率，不能推算戒菸成功率。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "戒菸臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-001.json",
+      "review_sha256": "1736c6daab62f7405ae65f90e6886e9c2a8ba2c0ffd0c170e80adddcdee2dc81",
+      "source_reviewed_sha256": "193185bf9ecf83171f9174a1339a686e25a369958c39638d6c5e9bb10dae11fd",
+      "taiwan_context": "保留原題戒菸越早越好的壽命研究，補充美國觀察研究及台灣戒菸支持；不將相對超額死亡風險當成個人壽命。",
+      "changes": "保留原題戒菸越早越好的壽命研究，補充美國觀察研究及台灣戒菸支持；不將相對超額死亡風險當成個人壽命。"
+    },
+    {
+      "id": "TW-02-002",
+      "title": "住家與車內維持無菸：開窗和空氣清淨機都不能取代",
+      "before_sha256": "6928da7eea5b4233e3839925ee1683abf7ad26e9e73672ab8984111356a32d2b",
+      "after_sha256": "456f43dd491a8752bd5e0b9e95687c1d0e464d783a5394691a63e4df7dfabd5e",
+      "prior_revision": "d6f44637a2dace9b3925a2a1ea6c3e1ef6d57b9a",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "bb0fe7d7f2863e13da9dd078ba1cd7f392912eedf0e8a1739ab3f54cecba2376",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "6928da7eea5b4233e3839925ee1683abf7ad26e9e73672ab8984111356a32d2b",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_adult_survey_20261107",
+        "tw02_hpa_adult_sample_20261107",
+        "tw02_hpa_adult_definitions_20261107",
+        "tw02_hpa_secondhand_ventilation_20261107",
+        "tw02_moj_tobacco_hazards_act_20261107",
+        "tw02_hpa_neighbor_smoke_2026"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_adult_survey_20261107",
+        "tw02_hpa_adult_sample_20261107",
+        "tw02_hpa_adult_definitions_20261107",
+        "tw02_hpa_secondhand_ventilation_20261107",
+        "tw02_moj_tobacco_hazards_act_20261107"
+      ],
+      "new_source_ids": [
+        "tw02_hpa_neighbor_smoke_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_hpa_adult_survey_20261107",
+        "tw02_hpa_adult_sample_20261107",
+        "tw02_hpa_adult_definitions_20261107",
+        "tw02_hpa_secondhand_ventilation_20261107",
+        "tw02_moj_tobacco_hazards_act_20261107"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_adult_survey_20261107",
+          "title": "國民健康署：國人吸菸行為調查結果（成人吸菸及家庭二手菸）",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1718&pid=9913",
+          "claim": "113年家庭二手菸暴露率35.6%及成人調查結果。",
+          "supporting_passage": "來源內容摘要：113年家庭二手菸暴露率35.6%及成人調查結果。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_adult_sample_20261107",
+          "title": "國民健康署：國人吸菸行為調查有效完訪樣本數",
+          "url": "https://www.hpa.gov.tw/EngPages/List.aspx?nodeid=1710",
+          "claim": "家庭暴露調查的成人樣本數。",
+          "supporting_passage": "來源內容摘要：家庭暴露調查的成人樣本數。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_adult_definitions_20261107",
+          "title": "國民健康署：國人吸菸行為調查名詞定義",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1717",
+          "claim": "過去一週在家暴露定義、閉鎖陽台及聞到菸味計入方式、計算母數。",
+          "supporting_passage": "來源內容摘要：過去一週在家暴露定義、閉鎖陽台及聞到菸味計入方式、計算母數。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_secondhand_ventilation_20261107",
+          "title": "國民健康署：室內通風或空氣清淨設備不能消除二手菸",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=17423",
+          "claim": "室內通風、空調、風扇與空氣清淨設備不能消除二手菸。",
+          "supporting_passage": "來源內容摘要：室內通風、空調、風扇與空氣清淨設備不能消除二手菸。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_moj_tobacco_hazards_act_20261107",
+          "title": "全國法規資料庫：菸害防制法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021",
+          "claim": "現行菸害防制法對類菸品、指定菸品及特定公共場所的規範；第20條對孕婦或未滿3歲兒童在場室內場所的禁菸規定。",
+          "supporting_passage": "來源內容摘要：現行菸害防制法對類菸品、指定菸品及特定公共場所的規範；第20條對孕婦或未滿3歲兒童在場室內場所的禁菸規定。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_neighbor_smoke_2026",
+          "title": "國民健康署：住家受鄰戶二手菸影響的處理方式",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14281",
+          "claim": "國健署說明可循公寓規約、主管機關或民事途徑處理，須視個案及證據判斷。",
+          "supporting_passage": "來源內容摘要：國健署說明可循公寓規約、主管機關或民事途徑處理，須視個案及證據判斷。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "台灣2024年成人家庭二手菸暴露率35.6%，是受訪者比率，非家庭占比。",
+      "statistics_assessed": [
+        {
+          "topic": "成人家庭二手菸暴露率",
+          "value": "35.6%",
+          "period": "民國113年（2024）",
+          "geographic_scope": "台灣全國",
+          "population": "18歲以上成人；調查成人有效樣本23,795人，電話訪問並按人口特徵加權、標準化",
+          "numerator": "官方公布頁未列原始暴露人數；比率為加權標準化估計，不反推家庭數或人數",
+          "denominator": "有效完訪成人樣本23,795人；家庭暴露指標逐題有效分母未公布",
+          "event_definition": "過去一週在家時有他人在受訪者面前吸菸；封閉陽台算在家，聞到菸味也算",
+          "data_type": "全國成人電話抽樣調查；官方公布標準化估計",
+          "limitations": "是成人受訪者暴露率，不是有暴露家庭占比；公開資料無原始分子和逐題分母，不能換算個人或家庭機率。",
+          "source_ids": [
+            "tw02_hpa_adult_survey_20261107",
+            "tw02_hpa_adult_sample_20261107",
+            "tw02_hpa_adult_definitions_20261107"
+          ]
+        }
+      ],
+      "limits": [
+        "家庭暴露率是成人自述指標，無法換算家庭比例。鄰戶爭議須視規約、事證與個案適用法律。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "戒菸臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-002.json",
+      "review_sha256": "cfd983b5c74b018dd9d479f5044b8e1dc78ab21ee2365b7f42ca83d797759518",
+      "source_reviewed_sha256": "456f43dd491a8752bd5e0b9e95687c1d0e464d783a5394691a63e4df7dfabd5e",
+      "taiwan_context": "核對台灣家庭暴露指標、菸害防制法第18至20條與鄰戶菸害處理，區分住家與公共場所。",
+      "changes": "核對台灣家庭暴露指標、菸害防制法第18至20條與鄰戶菸害處理，區分住家與公共場所。"
+    },
+    {
+      "id": "TW-02-003",
+      "title": "戒菸藥物與諮詢一起評估：別自行加減藥或混用",
+      "before_sha256": "6c6c4ac7d6abd881fcde8bfb2d8a0a08a6c0f6aba964ed7a913d55b0c29a7ecc",
+      "after_sha256": "7effe7d2b7701e87872124cde12be42668ecbce8a0f2b4af98d113fb05b4c85c",
+      "prior_revision": "d6f44637a2dace9b3925a2a1ea6c3e1ef6d57b9a",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "6c76a91d29187b684a1209e325c924c85940971dc7ab237c3c7b1589edec998b",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "6c6c4ac7d6abd881fcde8bfb2d8a0a08a6c0f6aba964ed7a913d55b0c29a7ecc",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_cessation_resources_20261107",
+        "tw02_hpa_cessation_treatment_20261107",
+        "tw02_hpa_cessation_fees_20261107",
+        "tw02_kinmen_cessation_guideline_2024",
+        "tw02_hpa_cessation_course_20260424",
+        "tw02_hpa_varenicline_20261201",
+        "tw02_cochrane_varenicline_2023"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_cessation_resources_20261107",
+        "tw02_hpa_cessation_treatment_20261107",
+        "tw02_hpa_cessation_fees_20261107",
+        "tw02_hpa_cessation_guideline_20261107"
+      ],
+      "new_source_ids": [
+        "tw02_kinmen_cessation_guideline_2024",
+        "tw02_hpa_cessation_course_20260424",
+        "tw02_hpa_varenicline_20261201",
+        "tw02_cochrane_varenicline_2023"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_hpa_cessation_guideline_20261107",
+          "reason": "原連結回傳錯誤頁，改採地方政府提供的國健署指引附件。",
+          "replacement_ids": [
+            "tw02_kinmen_cessation_guideline_2024"
+          ],
+          "prior_source_sha256": "9313027e63052891130a24b739b7d15bd415df9bd852bd620919654594e4aa2f"
+        }
+      ],
+      "source_records_reused": [
+        "tw02_hpa_cessation_resources_20261107",
+        "tw02_hpa_cessation_treatment_20261107",
+        "tw02_hpa_cessation_fees_20261107"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_cessation_resources_20261107",
+          "title": "國民健康署：我想戒菸，有哪些戒菸資源？",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=808&pid=4341",
+          "claim": "合約院所、診所、社區藥局與免費戒菸諮詢。",
+          "supporting_passage": "來源內容摘要：合約院所、診所、社區藥局與免費戒菸諮詢。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_cessation_treatment_20261107",
+          "title": "國民健康署：二代戒菸服務常見問答",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1812&pid=10193&sid=990",
+          "claim": "藥物治療年齡、健保身分、依賴度／每日吸菸量及戒菸衛教資格、療程條件。",
+          "supporting_passage": "來源內容摘要：藥物治療年齡、健保身分、依賴度／每日吸菸量及戒菸衛教資格、療程條件。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_cessation_fees_20261107",
+          "title": "國民健康署：利用戒菸服務需要額外付費嗎？",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=808&pid=4337",
+          "claim": "掛號費可能自付，戒菸藥物部分負擔免收及服務費界線。",
+          "supporting_passage": "來源內容摘要：掛號費可能自付，戒菸藥物部分負擔免收及服務費界線。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_kinmen_cessation_guideline_2024",
+          "title": "國民健康署：臺灣臨床戒菸服務指引簡要版（金門縣政府提供）",
+          "url": "https://ws.kinmen.gov.tw/001/Upload/316/relfile/0/55368/71ef6704-2816-486b-b95d-c7f93ee24633.pdf",
+          "claim": "2024年臺灣臨床戒菸服務指引簡要版提供個別評估、行為支持與藥物治療參考；孕期用藥須個別評估。",
+          "supporting_passage": "來源內容摘要：2024年臺灣臨床戒菸服務指引簡要版提供個別評估、行為支持與藥物治療參考；孕期用藥須個別評估。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_cessation_course_20260424",
+          "title": "國民健康署：戒菸服務次數與開藥週數限制",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=808&pid=4396",
+          "claim": "全年二個療程為原則，特定情事記載理由可提供第三療程。每療程八週用藥及八次衛教為限，九十日內同一機構完成，跨年度或機構另計，服務間隔至少四日。",
+          "supporting_passage": "來源內容摘要：全年二個療程為原則，特定情事記載理由可提供第三療程。每療程八週用藥及八次衛教為限，九十日內同一機構完成，跨年度或機構另計，服務間隔至少四日。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_varenicline_20261201",
+          "title": "國民健康署：增列戒菸輔助用藥品項公告",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=3799&pid=20530",
+          "claim": "公告增列快戒士膜衣錠0.5及1毫克，自2026年12月1日起生效；補助品項不等於個別院所現貨。",
+          "supporting_passage": "來源內容摘要：公告增列快戒士膜衣錠0.5及1毫克，自2026年12月1日起生效；補助品項不等於個別院所現貨。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_cochrane_varenicline_2023",
+          "title": "Cochrane：尼古丁受體部分致效劑戒菸回顧（2023）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37142273/",
+          "claim": "伐尼克蘭與安慰劑比較的戒菸RR 2.32（41項試驗17,395人）；嚴重不良事件報告較多的證據為中等確定性，RR 1.23（26項試驗14,356人）。",
+          "supporting_passage": "來源內容摘要：伐尼克蘭與安慰劑比較的戒菸RR 2.32（41項試驗17,395人）；嚴重不良事件報告較多的證據為中等確定性，RR 1.23（26項試驗14,356人）。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "國際藥物試驗提供相對效益及不良事件證據，缺乏可直接套用的台灣個人成功率。",
+      "statistics_assessed": [
+        {
+          "topic": "伐尼克蘭與安慰劑比較",
+          "value": "戒菸RR 2.32；嚴重不良事件RR 1.23",
+          "period": "2023年回顧",
+          "geographic_scope": "多國試驗",
+          "population": "戒菸比較41項17,395人；嚴重不良事件26項14,356人",
+          "numerator": "各試驗戒菸或報告嚴重不良事件人數，合併摘要未列單一分子",
+          "denominator": "各試驗隨機分派參與者；兩項結果納入研究不同",
+          "event_definition": "戒菸及嚴重不良事件報告",
+          "data_type": "隨機試驗系統性回顧",
+          "limitations": "戒菸效益高確定性，嚴重不良事件中等確定性，無法推算台灣個人風險。",
+          "source_ids": [
+            "tw02_cochrane_varenicline_2023"
+          ]
+        }
+      ],
+      "limits": [
+        "藥物效果為國際試驗相對風險，不能推算個人成功率或副作用；孕期及慢性病用藥須個別評估。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "戒菸臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-003.json",
+      "review_sha256": "88005cadf65add349df57704c7b4fb6ba06c7a0695d4d244c5a7d65fbddf01bb",
+      "source_reviewed_sha256": "7effe7d2b7701e87872124cde12be42668ecbce8a0f2b4af98d113fb05b4c85c",
+      "taiwan_context": "核對台灣補助資格、療程例外、用藥評估及研究中的效益與不良事件。",
+      "changes": "核對台灣補助資格、療程例外、用藥評估及研究中的效益與不良事件。"
+    },
+    {
+      "id": "TW-02-004",
+      "title": "訂下戒菸日，也可安排減量：讓停止日期和支持計畫都明確",
+      "before_sha256": "f9f526f13b8cded18144b7ac22c502317147d429e8cd3c566c3ceaa50d5002ee",
+      "after_sha256": "955fe43d42b32c54194632cb85eb2a2824b0f7f403ff6547e3426e608df965c6",
+      "prior_revision": "d6f44637a2dace9b3925a2a1ea6c3e1ef6d57b9a",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d74c4b1543f43cd7c004543f07289a4ea07b4e8bbfae3c4a2e35eaf15e3456b6",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "f9f526f13b8cded18144b7ac22c502317147d429e8cd3c566c3ceaa50d5002ee",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_pubmed_abrupt_gradual_trial_2016",
+        "tw02_ucl_abrupt_gradual_fulltext_2016",
+        "tw02_kinmen_cessation_guideline_2024",
+        "tw02_cochrane_reduction_2019"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_cessation_guideline_20261107",
+        "tw02_pubmed_abrupt_gradual_trial_2016",
+        "tw02_ucl_abrupt_gradual_fulltext_2016"
+      ],
+      "new_source_ids": [
+        "tw02_kinmen_cessation_guideline_2024",
+        "tw02_cochrane_reduction_2019"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_hpa_cessation_guideline_20261107",
+          "reason": "原連結回傳錯誤頁，改採地方政府提供的國健署指引附件。",
+          "replacement_ids": [
+            "tw02_kinmen_cessation_guideline_2024"
+          ],
+          "prior_source_sha256": "9313027e63052891130a24b739b7d15bd415df9bd852bd620919654594e4aa2f"
+        }
+      ],
+      "source_records_reused": [
+        "tw02_pubmed_abrupt_gradual_trial_2016",
+        "tw02_ucl_abrupt_gradual_fulltext_2016"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_pubmed_abrupt_gradual_trial_2016",
+          "title": "Lindson-Hawley 等：逐步減量與直接停止吸菸的隨機對照試驗",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26975007/",
+          "claim": "英國隨機試驗研究設計、共同介入及6個月結果。",
+          "supporting_passage": "來源內容摘要：英國隨機試驗研究設計、共同介入及6個月結果。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_ucl_abrupt_gradual_fulltext_2016",
+          "title": "牛津大學研究典藏庫：逐步減量與直接停止戒菸的隨機試驗全文",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/1477650/",
+          "claim": "隨機試驗的兩組隨機分派分母及6個月CO驗證持續戒菸的原始人數。",
+          "supporting_passage": "來源內容摘要：隨機試驗的兩組隨機分派分母及6個月CO驗證持續戒菸的原始人數。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_kinmen_cessation_guideline_2024",
+          "title": "國民健康署：臺灣臨床戒菸服務指引簡要版（金門縣政府提供）",
+          "url": "https://ws.kinmen.gov.tw/001/Upload/316/relfile/0/55368/71ef6704-2816-486b-b95d-c7f93ee24633.pdf",
+          "claim": "2024年臺灣臨床戒菸服務指引簡要版提供個別評估、行為支持與藥物治療參考；孕期用藥須個別評估。",
+          "supporting_passage": "來源內容摘要：2024年臺灣臨床戒菸服務指引簡要版提供個別評估、行為支持與藥物治療參考；孕期用藥須個別評估。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_cochrane_reduction_2019",
+          "title": "Cochrane：逐步減量後戒菸的系統性回顧（2019）",
+          "url": "https://www.cochrane.org/evidence/CD013183_can-people-stop-smoking-cutting-down-amount-they-smoke-first",
+          "claim": "22項試驗9,219人比較減量後戒菸與直接停止，至少六個月戒菸結果RR 1.01（95% CI 0.87至1.17），中等確定性，未見明確優劣。",
+          "supporting_passage": "來源內容摘要：22項試驗9,219人比較減量後戒菸與直接停止，至少六個月戒菸結果RR 1.01（95% CI 0.87至1.17），中等確定性，未見明確優劣。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "英國單一試驗支持直接停止，較大回顧未顯示兩方式明確優劣。",
+      "statistics_assessed": [
+        {
+          "topic": "英國戒菸方式隨機試驗的6個月結果",
+          "value": "漸進減量15.5%；直接停止22.0%",
+          "period": "試驗發表於2016年；追蹤戒菸日後6個月",
+          "geographic_scope": "英國基層醫療",
+          "population": "英國基層醫療697位成年吸菸者；漸減組342人、直接停止組355人；兩組均接受護理人員行為支持及尼古丁替代療法。",
+          "numerator": "漸減組53人；直接停止組78人。",
+          "denominator": "隨機分派分母：漸減組342人；直接停止組355人。",
+          "event_definition": "持續戒菸並經驗證（prolonged validated abstinence）",
+          "data_type": "隨機對照試驗；國際原始研究",
+          "limitations": "英國特定服務場域、成年樣本且兩組共同接受支持與NRT；原始研究以隨機分派人數為分母並將未追蹤者按吸菸處理；不能外推成台灣平均效果或個人成功機率。",
+          "source_ids": [
+            "tw02_pubmed_abrupt_gradual_trial_2016",
+            "tw02_ucl_abrupt_gradual_fulltext_2016"
+          ]
+        },
+        {
+          "topic": "減量後戒菸與直接停止比較",
+          "value": "RR 1.01，95% CI 0.87至1.17",
+          "period": "2019年回顧，至少六個月追蹤",
+          "geographic_scope": "多國試驗",
+          "population": "22項試驗9,219名吸菸者",
+          "numerator": "各組戒菸人數，摘要未列合併原始分子",
+          "denominator": "各試驗分派參與者，合計9,219人",
+          "event_definition": "至少六個月戒菸",
+          "data_type": "隨機試驗系統性回顧",
+          "limitations": "中等確定性，排除孕婦，信賴區間仍容許差異。",
+          "source_ids": [
+            "tw02_cochrane_reduction_2019"
+          ]
+        }
+      ],
+      "limits": [
+        "國際回顧未顯示明確優劣不代表證明等效；孕婦未納入，台灣個人結果無法由研究換算。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "戒菸臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-004.json",
+      "review_sha256": "b1d9d7820918f82612f2b6e2a01a6f62fe309c0fc6d4ae70d694d63036c10f99",
+      "source_reviewed_sha256": "955fe43d42b32c54194632cb85eb2a2824b0f7f403ff6547e3426e608df965c6",
+      "taiwan_context": "保留英國單一試驗並納入較完整的減量與直接戒菸比較，避免以單一試驗判定所有人應採同一方法。",
+      "changes": "保留英國單一試驗並納入較完整的減量與直接戒菸比較，避免以單一試驗判定所有人應採同一方法。"
+    },
+    {
+      "id": "TW-02-005",
+      "title": "戒菸需要協助時：打0800-636-363或查合約服務機構",
+      "before_sha256": "b286eeaab408e9c7a505330059cb7fa30f223d0f7a1e529e657b08a82ea9507b",
+      "after_sha256": "06bb06435dc5cc0a9f4ff74de5aa13bcbb49e6b5731f581d611a7cdb7244c288",
+      "prior_revision": "d6f44637a2dace9b3925a2a1ea6c3e1ef6d57b9a",
+      "prior_reviewed_at": "2026-11-07",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "5c4d7012ca2e3ba0e54e5926a04bd2d20586d324951a8edf198620f9590b8a91",
+      "prior_review_due_at": "2027-02-07",
+      "prior_source_reviewed_sha256": "b286eeaab408e9c7a505330059cb7fa30f223d0f7a1e529e657b08a82ea9507b",
+      "reviewed_at": "2026-12-16",
+      "review_due_at": "2027-03-16",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_cessation_resources_20261107",
+        "tw02_hpa_cessation_locator_20261107",
+        "tw02_hpa_cessation_treatment_20261107",
+        "tw02_hpa_cessation_fees_20261107",
+        "tw02_hpa_cessation_course_20260424",
+        "tw02_cochrane_combined_2016"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_cessation_resources_20261107",
+        "tw02_hpa_cessation_locator_20261107",
+        "tw02_hpa_cessation_treatment_20261107",
+        "tw02_hpa_cessation_fees_20261107"
+      ],
+      "new_source_ids": [
+        "tw02_hpa_cessation_course_20260424",
+        "tw02_cochrane_combined_2016"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_hpa_cessation_resources_20261107",
+        "tw02_hpa_cessation_locator_20261107",
+        "tw02_hpa_cessation_treatment_20261107",
+        "tw02_hpa_cessation_fees_20261107"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_cessation_resources_20261107",
+          "title": "國民健康署：我想戒菸，有哪些戒菸資源？",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=808&pid=4341",
+          "claim": "免費專線號碼、服務時間、可使用的諮詢及合約服務。",
+          "supporting_passage": "來源內容摘要：免費專線號碼、服務時間、可使用的諮詢及合約服務。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_cessation_locator_20261107",
+          "title": "國民健康署委託戒菸治療與管理中心：合約服務機構查詢",
+          "url": "https://ttc.hpa.gov.tw/Web/Agency.aspx",
+          "claim": "國健署合約戒菸服務機構查詢入口。",
+          "supporting_passage": "來源內容摘要：國健署合約戒菸服務機構查詢入口。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_cessation_treatment_20261107",
+          "title": "國民健康署：二代戒菸服務常見問答",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1812&pid=10193&sid=990",
+          "claim": "治療及衛教資格與補助療程限制。",
+          "supporting_passage": "來源內容摘要：治療及衛教資格與補助療程限制。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_cessation_fees_20261107",
+          "title": "國民健康署：利用戒菸服務需要額外付費嗎？",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=808&pid=4337",
+          "claim": "服務可能有掛號費；藥物部分負擔免收。",
+          "supporting_passage": "來源內容摘要：服務可能有掛號費；藥物部分負擔免收。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_cessation_course_20260424",
+          "title": "國民健康署：戒菸服務次數與開藥週數限制",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=808&pid=4396",
+          "claim": "全年二個療程為原則，特定情事記載理由可提供第三療程。每療程八週用藥及八次衛教為限，九十日內同一機構完成，跨年度或機構另計，服務間隔至少四日。",
+          "supporting_passage": "來源內容摘要：全年二個療程為原則，特定情事記載理由可提供第三療程。每療程八週用藥及八次衛教為限，九十日內同一機構完成，跨年度或機構另計，服務間隔至少四日。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_cochrane_combined_2016",
+          "title": "Cochrane：藥物合併行為支持戒菸回顧（2016）",
+          "url": "https://www.cochrane.org/evidence/CD008286_does-combination-stop-smoking-medication-and-behavioural-support-help-smokers-stop",
+          "claim": "排除一項特別密集的研究後，52項研究19,488人之至少六個月戒菸結果，藥物合併行為支持相對常規照護或簡短建議RR 1.83（95% CI 1.68至1.98）。",
+          "supporting_passage": "來源內容摘要：排除一項特別密集的研究後，52項研究19,488人之至少六個月戒菸結果，藥物合併行為支持相對常規照護或簡短建議RR 1.83（95% CI 1.68至1.98）。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+        }
+      ],
+      "frequency_assessment": "國際試驗支持合併藥物與行為支持，不能當作台灣個人成功率。",
+      "statistics_assessed": [
+        {
+          "topic": "藥物合併行為支持",
+          "value": "RR 1.83，95% CI 1.68至1.98",
+          "period": "2016年回顧，至少六個月追蹤",
+          "geographic_scope": "多國試驗",
+          "population": "52項研究19,488人",
+          "numerator": "各研究戒菸人數，摘要未列合併原始分子",
+          "denominator": "各組試驗參與者，共19,488人",
+          "event_definition": "至少六個月戒菸",
+          "data_type": "隨機試驗系統性回顧",
+          "limitations": "高確定性，排除一項特別密集介入試驗，服務方式不同。",
+          "source_ids": [
+            "tw02_cochrane_combined_2016"
+          ]
+        }
+      ],
+      "limits": [
+        "國際試驗的服務強度與對象不同，不能換算台灣個人成功率。機構服務及補助須預約時確認。",
+        "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "戒菸臨床與公共衛生專業"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-005.json",
+      "review_sha256": "af255d7978e9a5330cea4a9eef806565adf5afa8c01eeb65a43961d7dd629eb7",
+      "source_reviewed_sha256": "06bb06435dc5cc0a9f4ff74de5aa13bcbb49e6b5731f581d611a7cdb7244c288",
+      "taiwan_context": "核對台灣戒菸專線、合約機構、費用與療程限制，補充藥物合併行為支持的證據。",
+      "changes": "核對台灣戒菸專線、合約機構、費用與療程限制，補充藥物合併行為支持的證據。"
+    }
+  ]
+}

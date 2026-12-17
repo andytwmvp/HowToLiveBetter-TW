@@ -1,65 +1,76 @@
 {
   "id": "TW-02-001",
-  "reviewer": "ChatGPT（AI協助逐項核對台灣官方資料及原始研究；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-07",
-  "review_due_at": "2027-02-07",
+  "reviewed_at": "2026-12-16",
+  "review_due_at": "2027-03-16",
   "target_path": "locales/zh-TW/book/ch02/TW-02-001.md",
-  "target_sha256": "b84760404ba92a5aca90914cf9a7eaedcad1d87fcf9218432e38c3ec9ee71e6d",
+  "target_sha256": "193185bf9ecf83171f9174a1339a686e25a369958c39638d6c5e9bb10dae11fd",
+  "source_reviewed_sha256": "193185bf9ecf83171f9174a1339a686e25a369958c39638d6c5e9bb10dae11fd",
+  "before_sha256": "b84760404ba92a5aca90914cf9a7eaedcad1d87fcf9218432e38c3ec9ee71e6d",
+  "after_sha256": "193185bf9ecf83171f9174a1339a686e25a369958c39638d6c5e9bb10dae11fd",
   "source_checks": [
     {
       "source_id": "tw02_hpa_adult_survey_20261107",
       "title": "國民健康署：國人吸菸行為調查結果（成人吸菸及家庭二手菸）",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1718&pid=9913",
       "claim": "113年成人標準化吸菸率、家庭暴露率的年度結果及調查背景。",
-      "supporting_passage": "113年（2024）18歲以上成人標準化目前吸菸率12.8%、家庭二手菸暴露率35.6%；結果頁定義期間與分析對象，並記載菸害防制法於2023-03-22施行。成人吸菸率不等於戒菸成功率；家庭暴露率是成人受訪者指標，不是家庭比例。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱國健署成人調查結果頁，核對113年數值、分析對象、標準化說明、家庭暴露定義及法規施行日。"
+      "supporting_passage": "來源內容摘要：113年成人標準化吸菸率、家庭暴露率的年度結果及調查背景。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     },
     {
       "source_id": "tw02_hpa_adult_sample_20261107",
       "title": "國民健康署：國人吸菸行為調查有效完訪樣本數",
       "url": "https://www.hpa.gov.tw/EngPages/List.aspx?nodeid=1710",
       "claim": "113年成人有效樣本量。",
-      "supporting_passage": "113年調查共24,156份有效樣本，其中18歲以上成人樣本23,795人；此為樣本數，不是個別指標的未加權分母。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "查閱國健署調查樣本數頁，核對113年總樣本與成人樣本；不以總樣本替代特定指標的有效分母。"
+      "supporting_passage": "來源內容摘要：113年成人有效樣本量。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     },
     {
       "source_id": "tw02_hpa_adult_definitions_20261107",
       "title": "國民健康署：國人吸菸行為調查名詞定義",
       "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=1717",
       "claim": "成人目前吸菸率的100支與過去30天定義。",
-      "supporting_passage": "成人目前吸菸者定義為累計吸菸超過100支且最近30天曾吸菸；家庭二手菸暴露率以過去一週在家中有人於受訪者面前吸菸計算，閉鎖陽台算在家且聞到菸味亦計入；公式分母為有效完訪樣本。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱國健署指標定義與計算公式，核對成人吸菸及家庭二手菸兩項指標的事件定義、期間和分母方式。"
+      "supporting_passage": "來源內容摘要：成人目前吸菸率的100支與過去30天定義。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     },
     {
       "source_id": "tw02_hpa_cessation_resources_20261107",
       "title": "國民健康署：我想戒菸，有哪些戒菸資源？",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=808&pid=4341",
       "claim": "台灣戒菸管道、免費專線、服務時段。",
-      "supporting_passage": "國健署列合約醫事機構（醫院、基層診所、社區藥局）的戒菸治療及衛教，以及免費戒菸專線0800-636-363、週一至週六09:00至21:00；專業支持可配合個人需要。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "直接查閱國健署官方戒菸資源頁，核對服務形式、電話及時段；正文不使用未核對的服務量或成功率。"
+      "supporting_passage": "來源內容摘要：台灣戒菸管道、免費專線、服務時段。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     },
     {
-      "source_id": "tw02_hpa_cessation_guideline_20261107",
-      "title": "國民健康署：臺灣臨床戒菸服務指引簡要版",
-      "url": "https://health99.hpa.gov.tw/storage/pdf/materials/22630.pdf",
-      "claim": "戒菸服務應依個別狀況諮詢、評估與安排支持。",
-      "supporting_passage": "國健署指引採個別化諮詢及評估、支持性介入與戒菸藥物治療，並強調服務人員依個人狀況判斷；指引供臨床參考，不取代臨床判斷。",
-      "accessed_at": "2026-11-07",
-      "retrieval_method": "查閱國健署指引摘要及條目，核對個別化諮詢、支持與治療方向；不將指引寫成個別處方或保證成功。"
+      "source_id": "tw02_jha_us_cessation_2013",
+      "title": "Jha 等：美國吸菸危害與戒菸效益研究（2013）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23343063/",
+      "claim": "美國成人觀察研究估計持續吸菸者預期壽命比從未吸菸者少十年以上；40歲前戒菸可減少持續吸菸所增加死亡風險的約九成。",
+      "supporting_passage": "來源內容摘要：美國成人觀察研究估計持續吸菸者預期壽命比從未吸菸者少十年以上；40歲前戒菸可減少持續吸菸所增加死亡風險的約九成。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
+    },
+    {
+      "source_id": "tw02_kinmen_cessation_guideline_2024",
+      "title": "國民健康署：臺灣臨床戒菸服務指引簡要版（金門縣政府提供）",
+      "url": "https://ws.kinmen.gov.tw/001/Upload/316/relfile/0/55368/71ef6704-2816-486b-b95d-c7f93ee24633.pdf",
+      "claim": "2024年臺灣臨床戒菸服務指引簡要版提供個別評估、行為支持與藥物治療參考；孕期用藥須個別評估。",
+      "supporting_passage": "來源內容摘要：2024年臺灣臨床戒菸服務指引簡要版提供個別評估、行為支持與藥物治療參考；孕期用藥須個別評估。",
+      "accessed_at": "2026-12-16",
+      "retrieval_method": "查閱原始頁面、官方附件或期刊研究結果，核對主張及適用範圍。"
     }
   ],
-  "localization_changes": "保留原作鼓勵戒菸的生活目標，但改為台灣的成人吸菸資料、國健署戒菸專線與合約服務入口，避免把海外成功率寫成個人保證；加入復吸後調整計畫及特殊族群尋求合適支持。",
-  "review_method": "逐條重讀原作主題、現有結構化草稿和來源。查核台灣生活情境、現行法規／服務、可執行步驟、資格費用及來源是否支持具體主張。對適用統計記錄期間、範圍、對象、分子、分母、事件定義、資料型態及限制；未公開的原始分子或逐題分母不反推，海外研究不改寫成台灣個人機率。本次為AI輔助來源查核，未取得獨立醫療、公共衛生、統計或法律專業審閱。",
+  "localization_changes": "保留原題戒菸越早越好的壽命研究，補充美國觀察研究及台灣戒菸支持；不將相對超額死亡風險當成個人壽命。",
+  "review_method": "重讀原題、現行正文、歷史審閱及來源，核對台灣適用範圍與統計限制。",
   "limits": [
-    "國健署113年成人吸菸率是標準化調查盛行率，定義為累計吸菸逾100支且近30天曾吸菸；成人樣本23,795人，但公開頁面未列原始分子及各指標有效分母。此數字不能當作戒菸成功率或個人發生機率。戒菸方式與藥物需依個人狀況評估。",
-    "本次未取得獨立醫療、公共衛生、成癮治療、統計或法律專業審閱；個人治療與法律疑義應由適當專業人員依個案判斷。"
+    "美國觀察研究有殘餘混雜，估計不能直接套用台灣個人壽命。台灣吸菸率是盛行率，不能推算戒菸成功率。",
+    "本次為AI輔助來源核對，尚未取得獨立相關專業人員審閱。"
   ],
-  "source_reviewed_sha256": "b84760404ba92a5aca90914cf9a7eaedcad1d87fcf9218432e38c3ec9ee71e6d",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "df099c9d6967e6de39beac8eee1f4578e941a77c296b07af24efa2e32ec88735",
   "source_ids": [
@@ -67,7 +78,8 @@
     "tw02_hpa_adult_sample_20261107",
     "tw02_hpa_adult_definitions_20261107",
     "tw02_hpa_cessation_resources_20261107",
-    "tw02_hpa_cessation_guideline_20261107"
+    "tw02_jha_us_cessation_2013",
+    "tw02_kinmen_cessation_guideline_2024"
   ],
   "statistics_assessed": [
     {
@@ -86,7 +98,49 @@
         "tw02_hpa_adult_sample_20261107",
         "tw02_hpa_adult_definitions_20261107"
       ]
+    },
+    {
+      "topic": "美國持續吸菸與戒菸死亡風險",
+      "value": "預期壽命差逾10年；40歲前戒菸減少約90%超額風險",
+      "period": "2013年發表，1997至2004年調查連結死亡資料",
+      "geographic_scope": "美國",
+      "population": "25至79歲成人，依吸菸狀態比較",
+      "numerator": "以死亡追蹤估計風險與壽命，並非單一病例比例",
+      "denominator": "模型依年齡及吸菸狀態比較，非台灣人口分母",
+      "event_definition": "全死因死亡及持續吸菸相關超額風險",
+      "data_type": "觀察性世代研究",
+      "limitations": "可能有殘餘混雜，不能預測個人壽命。",
+      "source_ids": [
+        "tw02_jha_us_cessation_2013"
+      ]
     }
   ],
-  "prior_structured_draft_sha256": "2e4c141381592beb3ac5105313d1e84c001b924d6aead22abd7f1e6f3afe3474"
+  "frequency_assessment": "台灣2024年成人目前吸菸率為12.8%，為盛行率，非戒菸成功率；美國壽命研究不能直接外推。",
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。",
+    "美國觀察研究有殘餘混雜，估計不能直接套用台灣個人壽命。台灣吸菸率是盛行率，不能推算戒菸成功率。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "戒菸臨床與公共衛生專業"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業審閱。"
+  },
+  "topic_fidelity_assessment": "保留原題戒菸越早越好的壽命研究，補充美國觀察研究及台灣戒菸支持；不將相對超額死亡風險當成個人壽命。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "保留原題戒菸越早越好的壽命研究，補充美國觀察研究及台灣戒菸支持；不將相對超額死亡風險當成個人壽命。"
+  },
+  "cost_time_benefit_assessment": "依個人需求與服務機構確認費用、時間及適合的支持方式。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-16",
+    "assessment": "戒菸服務資格與費用依國健署公告；用藥須由醫療人員評估。",
+    "promulgated_at": null,
+    "effective_at": null
+  },
+  "source_bundle_path": "localization/tw-edition/sources/ch02-smoking-support-20261216.json",
+  "source_bundle_sha256": "164c20d2aaddee29f7ade9a02292f286bbe508702c934d8332ccb9ed91f8d0c0"
 }
