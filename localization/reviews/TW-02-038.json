@@ -1,12 +1,12 @@
 {
   "id": "TW-02-038",
-  "reviewer": "ChatGPT（AI協助查核台灣官方資料與原始研究；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-18",
-  "review_due_at": "2027-02-18",
+  "reviewed_at": "2026-12-17",
+  "review_due_at": "2027-03-17",
   "target_path": "locales/zh-TW/book/ch02/TW-02-038.md",
-  "target_sha256": "151faeba232ab4ffc77683d493df7a38470247a9bb54d2ea9598bb61933105b5",
-  "source_reviewed_sha256": "151faeba232ab4ffc77683d493df7a38470247a9bb54d2ea9598bb61933105b5",
+  "target_sha256": "6a825f7fbc2071ab4a74725361c74f6f9634989eedc03631f38ff2ee58f6a7f2",
+  "source_reviewed_sha256": "6a825f7fbc2071ab4a74725361c74f6f9634989eedc03631f38ff2ee58f6a7f2",
   "source_bundle_path": "localization/tw-edition/sources/ch02-sleep-food-20261118.json",
   "source_bundle_sha256": "de409c20b196be0f34f9c2f5391644891ec7a4ec19d396b7e3b7b713be0a467d",
   "source_checks": [
@@ -27,10 +27,37 @@
       "supporting_passage": "UCL典藏作者接受稿的方法、Figure 1至3、Table 1與Table 2：加速度計資料蒐集2013-06-01至2015-12-23；死亡分析73,513人、2,776例死亡，心血管分析70,518人、Figure 1與Figure 3列9,092件事件，平均追蹤8.0年（SD 0.9）。Table 1的描述性樣本為73,513人，另列心血管事件12,108件，分組計數為6,182、3,514、1,756、656；此表格計數與主要心血管分析母數不同，不可互換。≥2小時組死亡HR 1.17（0.97–1.41），心血管HR 1.05（0.94–1.18）。",
       "accessed_at": "2026-11-18",
       "retrieval_method": "直接查閱UCL典藏作者接受稿方法、流程圖、Figure 1至3及Table 1至2，核對研究地區、睡眠暴露定義、資料蒐集期、各結局分析樣本和事件計數；注意Table 1描述性樣本與主要心血管分析的母數不同。"
+    },
+    {
+      "source_id": "tw02_motc_fatigue_driving_2020",
+      "title": "交通部：疲勞駕駛如何避免",
+      "url": "https://168.motc.gov.tw/theme/safety/post/2003031156838",
+      "claim": "交通部提醒駕車前睡足，行駛高速公路時適時到服務區休息。",
+      "supporting_passage": "交通部提醒駕車前睡足，行駛高速公路時適時到服務區休息。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱原始研究摘要、資料庫電子報或主管機關及醫學會文件，核對適用範圍與限制。"
+    },
+    {
+      "source_id": "tw02_twb_sleep_news_202604",
+      "title": "臺灣人體生物資料庫：睡眠狀況大調查（2026年4月）",
+      "url": "https://www.twbiobank.org.tw/img/files/TWB%E9%9B%BB%E5%AD%90%E5%A0%B1_Vol_4_202604.pdf",
+      "claim": "資料庫電子報列73,993名參與者的平日與假日平均睡眠時數；不代表全台人口。",
+      "supporting_passage": "資料庫電子報列73,993名參與者的平日與假日平均睡眠時數；不代表全台人口。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱原始研究摘要、資料庫電子報或主管機關及醫學會文件，核對適用範圍與限制。"
+    },
+    {
+      "source_id": "tw02_ntuh_sleep_center_2026",
+      "title": "臺大醫院：成人睡眠困擾就醫與睡眠日誌",
+      "url": "https://www.ntuh.gov.tw/SLP/Fpage.action?fid=5902",
+      "claim": "臺大醫院建議有睡眠困擾者記錄兩週睡眠日誌，列出嗜睡與打鼾可評估科別。",
+      "supporting_passage": "臺大醫院建議有睡眠困擾者記錄兩週睡眠日誌，列出嗜睡與打鼾可評估科別。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱原始研究摘要、資料庫電子報或主管機關及醫學會文件，核對適用範圍與限制。"
     }
   ],
-  "localization_changes": "保留少睡後恢復及隔夜／週末補眠的核心問題；分列2026年急性睡眠回補和2024年週末補眠兩項英國研究的族群、定義與結局，避免將不同設計合併、推導因果或宣稱週末補眠已證實有害。 移除未由本篇研究來源支持、且超出本文研究主題的酒精及助眠藥提醒。",
-  "review_method": "重讀原作固定ID、目前章節結構化草稿與原作文字雜湊，檢查最新manifest、目標正文與既有同主題閱讀內容；逐項查核官方指引或原始研究，核對來源對應主張、研究族群、期間、暴露／結局定義、分子分母、資料型態及限制。用台灣情境撰寫實際行動；沒有同口徑台灣統計時明示資料不足，不把觀察研究換算成個人機率。AI查核不是獨立營養、醫療或流行病學專家審閱。",
+  "localization_changes": "補入臺灣人體生物資料庫平假日睡眠資料及選樣限制，補強疲勞通勤安全與睡眠日誌。",
+  "review_method": "重讀原題、正文及既有審閱，核對台灣來源、研究分母、適用限制與就醫安全。",
   "limits": [
     "急性回補與週末補眠研究來自英國不同世代，睡眠定義和比較組不同；未顯著不代表證實無害或有效，也沒有台灣個人機率或固定補眠時程。",
     "英國週末補眠研究不同章節的心血管事件數屬不同分析樣本：主要分析70,518人／9,092件，Table 1描述性樣本73,513人／12,108件；不可混用或將計數解讀為個人發生率。"
@@ -39,9 +66,12 @@
   "upstream_text_sha256": "ebe07013fb7c25a4cdcd543b4261b7c3da54454f271fe0e88aadf0e0729afda4",
   "source_ids": [
     "tw02_acute_sleep_rebound_mortality_2026",
-    "tw02_weekend_catchup_sleep_2024"
+    "tw02_weekend_catchup_sleep_2024",
+    "tw02_motc_fatigue_driving_2020",
+    "tw02_twb_sleep_news_202604",
+    "tw02_ntuh_sleep_center_2026"
   ],
-  "frequency_assessment": "未找到台灣成人週末補眠與全因死亡或新發心血管疾病的同口徑全國統計。英國研究分別報告死亡分析73,513人、2,776例死亡，以及主要心血管分析70,518人、9,092件事件；Table 1另以73,513人的描述性樣本列12,108件心血管事件，不能混用分析母數或轉成台灣個人機率。",
+  "frequency_assessment": "未找到台灣成人週末補眠與全因死亡或新發心血管疾病的同口徑全國統計。英國研究分別報告死亡分析73,513人、2,776例死亡，以及主要心血管分析70,518人、9,092件事件；Table 1另以73,513人的描述性樣本列12,108件心血管事件，不能混用分析母數或轉成台灣個人機率。；另核對臺灣人體生物資料庫描述統計，樣本不能代表全台。",
   "statistics_assessed": [
     {
       "topic": "英國UK Biobank睡眠限制、限制後回補與全因死亡",
@@ -156,6 +186,29 @@
         "tw02_weekend_catchup_sleep_2024"
       ],
       "accessed_at": "2026-11-18"
+    },
+    {
+      "topic": "臺灣人體生物資料庫平日與假日睡眠描述",
+      "value": {
+        "participants": 73993,
+        "weekday_under_7h_percent": 50.45,
+        "weekday_at_least_9h_percent": 2.62,
+        "holiday_at_least_9h_percent": 10.99
+      },
+      "unit": "參與者睡眠時數類別比例",
+      "period": "電子報2026年4月；圖示為過去一個月平日與假日平均睡眠時間",
+      "geographic_scope": "臺灣人體生物資料庫參與者",
+      "population": "73,993名資料庫參與者，男性26,961人、女性47,032人",
+      "numerator": "電子報僅提供各時數類別百分比，未列各類原始人數",
+      "denominator": "圖列73,993名參與者",
+      "denominator_definition": "資料庫參與者，不是全台居民機率抽樣",
+      "event_definition": "自述平日與假日平均睡眠時數，分別比較不足7小時與至少9小時類別",
+      "data_type": "資料庫電子報描述性統計",
+      "limitations": "參與者選樣、自述與未列抽樣權重限制代表性；不能推論補眠對死亡或心血管疾病的因果效果。",
+      "source_ids": [
+        "tw02_twb_sleep_news_202604"
+      ],
+      "accessed_at": "2026-12-17"
     }
   ],
   "unresolved_questions": [
@@ -169,7 +222,9 @@
       "睡眠醫學",
       "職業醫學",
       "睡眠流行病學"
-    ]
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "b7cf3879953957ab706cf05a453059dae9088313802af90a9b794ca0193dcf4e",
@@ -191,12 +246,5 @@
         "reason": "兩研究都不是隨機干預，且比較對象、睡眠定義和樣本不同，未直接證明因果或完全抵銷。"
       }
     ]
-  },
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "151faeba232ab4ffc77683d493df7a38470247a9bb54d2ea9598bb61933105b5",
-    "after_sha256": "151faeba232ab4ffc77683d493df7a38470247a9bb54d2ea9598bb61933105b5",
-    "before_reader_sha256": "7d13a67cfcd30658aef6707f1360506e5e15ec43f57772a1b4ae8b1f3415bd8b",
-    "after_reader_sha256": "cb8835930aed774010a4bb59fa9185d9dd3fc54e5df2b9a73eacc83f61c94727"
   }
 }

@@ -69,6 +69,15 @@ class ChapterTwoSleepFoodPublicationTests(unittest.TestCase):
         cls.register = read_json(REGISTER_PATH)
         cls.chapter = read_json("localization/tw-edition/chapters/02.json")
         cls.readme = (ROOT / "locales/zh-TW/book/ch02/README.md").read_text(encoding="utf-8")
+        # 本批首次發布契約以再審前的已提交版本核對，現行版本由回溯契約另行驗證。
+        revision = "d51ed38fd4f3fae3551455473f46532efdcad6db"
+        snapshot = read_json_from_git(revision, "localization/tw-edition/runtime.json")
+        snapshot_manifest = read_json_from_git(revision, "localization/manifest.json")
+        for key in ("TW-02-037", "TW-02-038"):
+            cls.items[key] = next(i for i in snapshot["items"] if i["id"] == key)
+            cls.manifest[key] = next(i for i in snapshot_manifest["entries"] if i["id"] == key)
+            cls.reviews[key] = read_json_from_git(revision, f"localization/reviews/{key}.json")
+
 
     def test_first_publication_baseline_and_structured_draft_history(self):
         base_manifest = read_json_from_git(BASE, "localization/manifest.json")
@@ -108,7 +117,8 @@ class ChapterTwoSleepFoodPublicationTests(unittest.TestCase):
                 entry = self.manifest[item_id]
                 review = self.reviews[item_id]
                 batch = self.batch_items[item_id]
-                raw = (ROOT / item["target_path"]).read_bytes()
+                raw = (git_bytes("d51ed38fd4f3fae3551455473f46532efdcad6db", item["target_path"])
+                       if item_id in {"TW-02-037", "TW-02-038"} else (ROOT / item["target_path"]).read_bytes())
                 body = raw.decode("utf-8")
                 sha = digest(raw)
 
