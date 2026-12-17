@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 from review_contract import ROOT, validate_runtime
+from publication_growth_test_support import first_publication_ids
 
 
 BASE = "1e2b1fd84967bd6cb158e509d0ada4045266fb37"
@@ -125,14 +126,23 @@ class UrbanFloodSafetyNavigationTests(unittest.TestCase):
             row["id"]: row for row in baseline_items.values()
             if not row["id"].startswith("TW-NAV-")
         }
-        self.assertEqual(current_core.keys(), baseline_core.keys())
+        self.assertTrue(baseline_core.keys() <= current_core.keys())
+        additions = current_core.keys() - baseline_core.keys()
+        self.assertTrue(additions <= first_publication_ids(ROOT))
+        manifest = {row["id"]: row for row in read_json("localization/manifest.json")["entries"]}
+        for item_id in additions:
+            item = current_core[item_id]
+            self.assertEqual(manifest[item_id]["status"], "verified")
+            self.assertEqual(manifest[item_id]["target_path"], item["target_path"])
+            self.assertTrue(item["source_ids"])
+            self.assertEqual((ROOT / item["target_path"]).read_text(encoding="utf-8"), item["body"])
         for item_id, baseline_item in baseline_core.items():
             with self.subTest(core_id=item_id):
                 if current_core[item_id] == baseline_item:
                     continue
                 from retroactive_audit import assert_preserved_or_rechecked
                 assert_preserved_or_rechecked(self, baseline_item, current_core[item_id])
-        self.assertEqual(len(current_core), len(baseline_core))
+        self.assertEqual(len(current_core), len(baseline_core) + len(additions))
         manifest_ids = {row["id"] for row in read_json("localization/manifest.json")["entries"]}
         self.assertNotIn(ITEM_ID, manifest_ids)
         self.assertNotIn("doggy8088/HowToLiveBetter", self.body)
