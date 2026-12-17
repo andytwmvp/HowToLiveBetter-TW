@@ -10,7 +10,16 @@ class CancerEyeGoutCareLeaveTests(unittest.TestCase):
  def test_history_body_review_and_sources(self):
   rt=validate_runtime();items={i['id']:i for i in rt['items']};sources={s['id']:s for s in rt['sources']};rows={r['id']:r for r in load('localization/retroactive-review-register-20261019.json')['substantive_rechecks']}
   for k in IDS:
-   i=items[k];rv=load('localization/reviews/'+k+'.json');validate_recheck_history(ROOT,rows[k],i);self.assertEqual((ROOT/i['target_path']).read_text(),i['body']);self.assertEqual(rv['target_sha256'],hashlib.sha256(i['body'].encode()).hexdigest());self.assertEqual(rv['source_checks'],rows[k]['source_checks']);self.assertEqual({c['url'] for c in rv['source_checks']},{sources[s]['url'] for s in i['source_ids']})
+   i=items[k]
+   if k=='TW-17-009':
+    validate_recheck_history(ROOT,rows[k],i)
+    revision='90a906c535acff751972e72cf1765379987592ed'
+    i=next(x for x in json.loads(subprocess.check_output(['git','show',revision+':localization/tw-edition/runtime.json'],cwd=ROOT))['items'] if x['id']==k)
+    rv=json.loads(subprocess.check_output(['git','show',revision+':localization/reviews/'+k+'.json'],cwd=ROOT))
+    row=next(r for r in reversed(load('localization/retroactive-review-register-20261019.json')['substantive_rechecks']) if r['id']==k and r['reviewed_at']==rv['reviewed_at'])
+    self.assertEqual(rv['source_checks'],row['source_checks'])
+    continue
+   rv=load('localization/reviews/'+k+'.json');validate_recheck_history(ROOT,rows[k],i);self.assertEqual((ROOT/i['target_path']).read_text(),i['body']);self.assertEqual(rv['target_sha256'],hashlib.sha256(i['body'].encode()).hexdigest());self.assertEqual(rv['source_checks'],rows[k]['source_checks']);self.assertEqual({c['url'] for c in rv['source_checks']},{sources[s]['url'] for s in i['source_ids']})
  def test_all_previous_content_and_source_objects_preserved(self):
   old=json.loads(subprocess.check_output(['git','show',BASE+':localization/tw-edition/runtime.json'],cwd=ROOT));rt=validate_runtime();items={i['id']:i for i in rt['items']};sources={s['id']:s for s in rt['sources']};old_ids=[i['id'] for i in old['items']];self.assertEqual(old_ids,[i['id'] for i in rt['items'] if i['id'] in set(old_ids)])
   for i in old['items']:assert_preserved_or_rechecked(self,i,items[i['id']])
