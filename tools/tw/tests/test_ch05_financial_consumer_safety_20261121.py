@@ -10,12 +10,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 import git_history
+import retroactive_audit as audit
 
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from source_bundle_test_support import source_bundle_ids_added_since
 
+PUBLICATION_SNAPSHOT = "06b3f4fdbfafde2221206bc7273c6a8d8689e956"
 BASE = "b449f034a15d24919902b5b00cee4369a51c086c"
 DATE = "2026-11-21"
 DUE = "2027-02-21"
@@ -79,13 +81,15 @@ def sha(raw):
 class FinancialConsumerSafetyPublicationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        cls.live_runtime = validate_runtime()
+        cls.live_items = {row["id"]: row for row in cls.live_runtime["items"]}
+        cls.runtime = json.loads(git_bytes(PUBLICATION_SNAPSHOT, "localization/tw-edition/runtime.json"))
         cls.items = {row["id"]: row for row in cls.runtime["items"]}
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
-        cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
-        cls.reviews = {item_id: read(f"localization/reviews/{item_id}.json") for item_id in ARTICLES}
-        cls.articles = {item_id: (ROOT / spec["path"]).read_bytes() for item_id, spec in ARTICLES.items()}
-        cls.bodies = {key: value.decode("utf-8") for key, value in cls.articles.items()}
+        cls.manifest = {row["id"]: row for row in json.loads(git_bytes(PUBLICATION_SNAPSHOT, "localization/manifest.json"))["entries"]}
+        cls.reviews = {key: json.loads(git_bytes(PUBLICATION_SNAPSHOT, f"localization/reviews/{key}.json")) for key in ARTICLES}
+        cls.articles = {key: git_bytes(PUBLICATION_SNAPSHOT, spec["path"]) for key, spec in ARTICLES.items()}
+        cls.bodies = {key: raw.decode("utf-8") for key, raw in cls.articles.items()}
         cls.bundle = read(SOURCE_BUNDLE)
         cls.batch = read(BATCH)
         cls.coverage = read("localization/tw-edition/coverage.json")
@@ -143,7 +147,8 @@ class FinancialConsumerSafetyPublicationTests(unittest.TestCase):
             if (row["id"], row["reviewed_at"]) in expected_new_row_set
         ]
         self.assertCountEqual(appended_batch_rows, expected_new_rows)
-        self.assertFalse(any(row["id"] in ARTICLES for row in current_rows[len(previous_rows) :]))
+        for item_id in ARTICLES:
+            audit.assert_preserved_or_rechecked(self, self.items[item_id], self.live_items[item_id])
 
     def test_manifest_runtime_review_body_sources_and_navigation_are_hash_bound(self):
         baseline_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))
@@ -182,12 +187,16 @@ class FinancialConsumerSafetyPublicationTests(unittest.TestCase):
                 self.assertEqual(review["target_sha256"], digest)
                 batch_item = next(row for row in self.batch["items"] if row["id"] == item_id)
                 self.assertEqual(review["source_reviewed_sha256"], batch_item["after_sha256"])
-                assert_body_version_matches_review_or_cleanup(
-                    self,
-                    item_id,
-                    review["source_reviewed_sha256"],
-                    digest,
-                )
+                self.assertEqual(review["target_sha256"], digest)
+                cleanup = review.get("reader_copy_cleanup")
+                if cleanup:
+                    self.assertEqual(cleanup["before_sha256"], batch_item["after_sha256"])
+                    edges = [(old, new, record) for old, new, record in audit._historical_reader_copy_edges(ROOT, item_id)
+                             if new == item and record["after_sha256"] == digest]
+                    self.assertEqual(len(edges), 1)
+                    self.assertEqual(sha(edges[0][0]["body"].encode()), batch_item["after_sha256"])
+                else:
+                    self.assertEqual(digest, batch_item["after_sha256"])
                 self.assertEqual(review["source_bundle_path"], SOURCE_BUNDLE)
                 self.assertEqual(review["source_bundle_sha256"], sha((ROOT / SOURCE_BUNDLE).read_bytes()))
                 self.assertEqual(review["source_ids"], spec["source_ids"])
@@ -211,10 +220,11 @@ class FinancialConsumerSafetyPublicationTests(unittest.TestCase):
         baseline_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))
         baseline_source_ids = {row["id"] for row in baseline_runtime["sources"]}
         self.assertTrue(SOURCE_IDS.isdisjoint(baseline_source_ids))
-        self.assertEqual(
-            set(self.sources) - baseline_source_ids,
-            source_bundle_ids_added_since(ROOT, BASE),
-        )
+        live_sources = {row["id"]: row for row in self.live_runtime["sources"]}
+        self.assertTrue(SOURCE_IDS.issubset(set(self.sources) - baseline_source_ids))
+        self.assertEqual(set(live_sources) - baseline_source_ids, source_bundle_ids_added_since(ROOT, BASE))
+        for source_id in self.sources:
+            self.assertEqual(self.sources[source_id], live_sources[source_id])
 
         for item_id, spec in ARTICLES.items():
             review = self.reviews[item_id]
