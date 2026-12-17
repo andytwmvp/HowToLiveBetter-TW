@@ -1,52 +1,110 @@
 {
   "id": "TW-21-004",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-29",
-  "review_due_at": "2026-12-31",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch21/TW-21-004.md",
-  "target_sha256": "828b8054f53aedca6377b0480d443c8fff2ef360028827b8c1f3f888d51f79d5",
+  "target_sha256": "c797d00d076f008c0534bc001491028dcb128fac108318da6227d5f222ca0e17",
   "source_checks": [
     {
       "url": "https://wwwnc.cdc.gov/travel/page/insurance",
       "claim": "旅行取消、旅遊醫療及醫療後送保障類型不同，須依契約分別核對；不據此判讀台灣保單。",
       "supporting_passage": "編者摘要（非逐字引文）：旅行取消、旅遊醫療及醫療後送保障類型不同，須依契約分別核對；不據此判讀台灣保單。",
       "accessed_at": "2026-10-29",
-      "retrieval_method": "2026-10-29直接讀取官方頁面、現行條文或附件，核對本篇所述主張；編者摘要非逐字引文。"
+      "retrieval_method": "2026-10-29直接讀取官方頁面、現行條文或附件，核對本篇所述主張；編者摘要非逐字引文。",
+      "source_id": "ch21_insurance"
     },
     {
       "url": "https://www.nhi.gov.tw/ch/cp-5938-d33aa-2740-1.html",
       "claim": "保險對象因境外不可預期緊急傷病或緊急分娩就醫，須於門急診治療當日或出院日起6個月內申請；需收據、費用明細、診斷書等文件，核退按國內給付規定並受每季上限限制。",
       "supporting_passage": "編者摘要（非逐字引文）：保險對象因境外不可預期緊急傷病或緊急分娩就醫，須於門急診治療當日或出院日起6個月內申請；需收據、費用明細、診斷書等文件，核退按國內給付規定並受每季上限限制。",
       "accessed_at": "2026-10-29",
-      "retrieval_method": "2026-10-29直接讀取健保署境外核退申請頁，核對條件、期限、文件與受理單位。"
+      "retrieval_method": "2026-10-29直接讀取健保署境外核退申請頁，核對條件、期限、文件與受理單位。",
+      "source_id": "ch21_nhi_claim_process_20261029"
     },
     {
-      "url": "https://www.nhi.gov.tw/ch/cp-5183-4df08-2740-1.html",
-      "claim": "2026-10-01至12-31境外自墊醫療費核退上限：門診每次新臺幣1,191元、急診每次4,024元、住院每日7,217元；健保署按季公告。",
-      "supporting_passage": "編者摘要（非逐字引文）：2026-10-01至12-31境外自墊醫療費核退上限：門診每次新臺幣1,191元、急診每次4,024元、住院每日7,217元；健保署按季公告。",
-      "accessed_at": "2026-10-29",
-      "retrieval_method": "2026-10-29直接讀取健保署2026年季度上限表，核對115年10至12月欄位及單位。"
+      "source_id": "ch21_nhi_q4_2026_notice",
+      "title": "健保署：2026年第四季境外核退公告",
+      "url": "https://www.nhi.gov.tw/ch/cp-20671-7c173-3258-1.html",
+      "claim": "健保署2026-10-20公告第四季核退上限，附件列門診1,191元、急診4,024元、住院每日7,217元。",
+      "supporting_passage": "直接閱讀公告及第一份PDF附件，確認2026年10至12月、金額與單位。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀公告及第一份PDF附件，確認2026年10至12月、金額與單位。"
+    },
+    {
+      "source_id": "ch21_nhi_q4_2026_table",
+      "title": "健保署：2026年第四季境外核退上限表",
+      "url": "https://www.nhi.gov.tw/ch/dl-103553-a701fee7f02c4d12946e9e6067e23185-1.pdf",
+      "claim": "2026年10至12月上限為門診每次1,191元、急診每次4,024元、住院每日7,217元；透析與論病例計酬依實際服務項目上限。",
+      "supporting_passage": "直接閱讀官方PDF表格及註記。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀官方PDF表格及註記。"
+    },
+    {
+      "source_id": "ch21_nhi_reimbursement_law",
+      "title": "全民健康保險自墊醫療費用核退辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=L0060005",
+      "claim": "第6條依健保支付及給付規定審查，境外費用按就醫或出院日前一季基準設上限並每季公告；第8條原則受理後三個月內核定，補件及調閱病歷期間不計。",
+      "supporting_passage": "直接閱讀第4、5、6、8、9條及修正日期。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀第4、5、6、8、9條及修正日期。"
+    },
+    {
+      "source_id": "ch21_nhi_law_55_56",
+      "title": "全民健康保險法第55、56條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0060001",
+      "claim": "第55條列境外特殊傷病、不可預期緊急傷病或緊急分娩且須立即就醫；第56條規定六個月申請期限及例外。",
+      "supporting_passage": "直接閱讀全國法規資料庫第55、56條，區分特定傷病及船員期限例外。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀全國法規資料庫第55、56條，區分特定傷病及船員期限例外。"
     }
   ],
-  "localization_changes": "以健保署現行申請頁及2026年第4季上限更新來源；補上期限起算、申請文件、受理單位、實際額度與境外醫療發生率資料缺口。CDC僅作通用保障分類，不代表台灣法規或個別保單。",
+  "localization_changes": "核對健保署第四季公告與附件，修復舊上限頁連結，補充公告適用單位、法定條件、受理及審查時程。",
   "legal_scope": "健保署現行頁面限定保險對象、不可預期緊急傷病或緊急分娩、6個月期限及核退審查；每季上限會更新。",
-  "review_method": "逐篇核對舊正文及本輪保留的每一個正式引用；直接讀取台灣主管機關現行頁面、統計表及法條，分開記錄行政服務量、抽查分母、個人發生率資料缺口和法定權利。支援文字均為編者摘要而非逐字引文；未取得獨立專業審閱。",
-  "source_reviewed_sha256": "828b8054f53aedca6377b0480d443c8fff2ef360028827b8c1f3f888d51f79d5",
+  "review_method": "重讀正文、前次審閱及官方法規與公告，核對適用條件和日期。",
+  "source_reviewed_sha256": "c797d00d076f008c0534bc001491028dcb128fac108318da6227d5f222ca0e17",
   "limits": [
-    "健保核退限於符合資格的不可預期緊急傷病或緊急分娩；期限、文件及每季上限依健保署公告，不能當成海外醫療費全額保障。未找到可配對旅客暴露分母的台灣境外醫療發生率。",
-    "本次為AI輔助逐項來源核對，未取得獨立醫療、保險或健保專業審閱；不代替個案核退或承保判斷。"
+    "2026年第四季金額只適用該季，後續按健保署公告確認。",
+    "核退須審查，未找到可配對台灣旅客出境旅次的境外急難醫療全國發生率。",
+    "AI輔助來源核對，醫療、健保與保險專業審閱尚待取得。"
   ],
   "frequency_assessment": "未找到可與台灣旅客出境旅次配對的境外急難醫療全國事件率資料；核退申請及金額上限不能代替發生率。",
   "statistics_assessed": [
     "ch21_nhi_claim_process_20261029"
   ],
-  "taiwan_context": "台灣健保保險對象在境外因不可預期緊急傷病或緊急分娩，符合條件可申請自墊核退；申請走健保署分區業務組，額度按季公告。商業旅平險與醫療後送依台灣保單契約確認。",
+  "taiwan_context": "臺灣旅客境外緊急就醫須先治療，保存文件向投保單位所屬健保署分區業務組申請；商業保險依保單分開確認。",
   "reviewer_limit": "本次為AI輔助逐項來源核對，未取得獨立醫療、保險或健保專業審閱；不代替個案核退或承保判斷。",
   "taiwan_context_assessment": {
     "context": "台灣健保保險對象在境外因不可預期緊急傷病或緊急分娩，符合條件可申請自墊核退；申請走健保署分區業務組，額度按季公告。商業旅平險與醫療後送依台灣保單契約確認。",
     "frequency": "未找到可與台灣旅客出境旅次配對的境外急難醫療全國事件率資料；核退申請及金額上限不能代替發生率。",
     "legal_status": "健保署現行頁面限定保險對象、不可預期緊急傷病或緊急分娩、6個月期限及核退審查；每季上限會更新。",
     "independent_of_frequency": true
+  },
+  "prior_review_sha256": "437a09c6a5680afe50cf06c71b6cff7d382693207bd98f50217ed37824e2bbb6",
+  "prior_source_reviewed_sha256": "828b8054f53aedca6377b0480d443c8fff2ef360028827b8c1f3f888d51f79d5",
+  "prior_reviewed_at": "2026-10-29",
+  "prior_review_due_at": "2026-12-31",
+  "before_sha256": "828b8054f53aedca6377b0480d443c8fff2ef360028827b8c1f3f888d51f79d5",
+  "after_sha256": "c797d00d076f008c0534bc001491028dcb128fac108318da6227d5f222ca0e17",
+  "source_ids": [
+    "ch21_insurance",
+    "ch21_nhi_claim_process_20261029",
+    "ch21_nhi_q4_2026_notice",
+    "ch21_nhi_q4_2026_table",
+    "ch21_nhi_reimbursement_law",
+    "ch21_nhi_law_55_56"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/overseas-reimbursement-recheck-20261218.json",
+  "source_bundle_sha256": "98b17215b016af89d896867190f7b782a0cf28574ad3139f409a75d51e472e79",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律",
+      "醫療保險"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
   }
 }
