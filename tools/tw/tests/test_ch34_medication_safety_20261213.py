@@ -150,8 +150,14 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
             row["id"] for row in self.runtime["items"]
             if row["id"].startswith("TW-NAV-")
         ]
-        self.assertEqual(current_core_ids[:-len(ARTICLES)], baseline_core_ids)
-        self.assertEqual(current_core_ids[-len(ARTICLES):], list(ARTICLES))
+        self.assertEqual(current_core_ids[:len(baseline_core_ids)], baseline_core_ids)
+        start = len(baseline_core_ids)
+        self.assertEqual(current_core_ids[start:start + len(ARTICLES)], list(ARTICLES))
+        # Later publications append to this historical snapshot.
+        for item_id in current_core_ids[start + len(ARTICLES):]:
+            entry = self.manifest[item_id]
+            self.assertEqual(entry["status"], "verified")
+            self.assertTrue(entry["target_path"] and entry["sources"])
         self.assertEqual(current_nav_ids[:len(baseline_nav_ids)], baseline_nav_ids)
         self.assertEqual(current_nav_ids, baseline_nav_ids)
         self.assertEqual(git_history.rewritten_revision(self.stage["baseline_main_sha"]), BASE)

@@ -1,5 +1,6 @@
 """Shared checks for additive first-publication batches in historical tests."""
 import json
+import subprocess
 from pathlib import Path
 
 
@@ -18,7 +19,22 @@ COVERAGE_DELTAS_PER_FIRST_PUBLICATION = {
 
 def first_publication_ids(root: Path) -> set[str]:
     stage = json.loads((root / STAGE_PATH).read_text(encoding="utf-8"))
-    return set(stage["article_ids"])
+    # Compare with the stage's pre-publication manifest so later first
+    # publications are accounted for without maintaining another ID list.
+    import git_history
+    baseline = git_history.rewritten_revision(stage["baseline_main_sha"])
+    old = json.loads(subprocess.check_output(
+        ["git", "show", f"{baseline}:localization/manifest.json"], cwd=root, text=True
+    ))
+    previous = {row["id"]: row for row in old["entries"]}
+    current = json.loads((root / "localization/manifest.json").read_text(encoding="utf-8"))
+    additions = set()
+    for row in current["entries"]:
+        if previous[row["id"]]["status"] != "verified" and row["status"] == "verified":
+            if not row.get("target_path") or not row.get("sources"):
+                raise AssertionError(f"{row['id']} lacks first-publication evidence")
+            additions.add(row["id"])
+    return additions
 
 
 def assert_coverage_matches_first_publications(testcase, current, baseline, root: Path) -> None:
