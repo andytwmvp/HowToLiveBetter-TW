@@ -1,0 +1,87 @@
+{
+  "id": "TW-33-021",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-021.md",
+  "target_sha256": "7e42341cb59a563faf18162366ce02b5c9ab3827dd052ec829a9af5615cb1433",
+  "source_reviewed_sha256": "7e42341cb59a563faf18162366ce02b5c9ab3827dd052ec829a9af5615cb1433",
+  "before_sha256": null,
+  "after_sha256": "7e42341cb59a563faf18162366ce02b5c9ab3827dd052ec829a9af5615cb1433",
+  "source_bundle_path": "localization/tw-edition/sources/spinal-care-safety-20261218.json",
+  "source_bundle_sha256": "eb2690823a560229c2469d5330cc7559f6fbdca4105c0f6a7772ee4b6bcdb6d1",
+  "source_checks": [
+    {
+      "source_id": "tw_spinal_vgh_bladder",
+      "title": "臺北榮總：神經性膀胱訓練",
+      "url": "https://ihealth.vghtpe.gov.tw/media/1115",
+      "claim": "說明個別排尿計畫、腎功能追蹤及感染警訊。",
+      "supporting_passage": "編者摘要：說明個別排尿計畫、腎功能追蹤及感染警訊。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw33_vghtpe_ad_1174",
+      "title": "臺北榮總護理部：自主神經異常反射照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/1174",
+      "claim": "高位脊髓損傷者可能因膀胱、腸道或皮膚刺激出現頭痛冒汗及血壓上升，應坐起、鬆衣並監測。",
+      "supporting_passage": "編者摘要：高位脊髓損傷者可能因膀胱、腸道或皮膚刺激出現頭痛冒汗及血壓上升，應坐起、鬆衣並監測。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_spinal_eau_neurourology",
+      "title": "歐洲泌尿科醫學會：神經泌尿照護指引",
+      "url": "https://uroweb.org/guidelines/neuro-urology/chapter/the-guideline",
+      "claim": "依風險與個別治療計畫安排長期追蹤及選擇排尿方式。",
+      "supporting_passage": "編者摘要：依風險與個別治療計畫安排長期追蹤及選擇排尿方式。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣身心障礙照護、心理支持與就醫服務獨立撰寫。",
+  "review_method": "重讀原題，核對醫療衛教、服務入口及原始研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "排尿方式與追蹤間隔須依個人風險評估，無法以單一研究估計臺灣個人併發症機率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a9d8b05b684182f206426aa9c6f77cd97b750700d6be1afc8a4bb0ad5f04f940",
+  "source_ids": [
+    "tw_spinal_vgh_bladder",
+    "tw33_vghtpe_ad_1174",
+    "tw_spinal_eau_neurourology"
+  ],
+  "frequency_assessment": "排尿方式與追蹤間隔須依個人風險評估，無法以單一研究估計臺灣個人併發症機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關臨床專科與護理專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "復健、泌尿、心理健康或社會照護專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "脊髓損傷後尿不出來的，排尿方式和醫生一起定，別長期插著尿管不管，終身定期查腎和膀胱",
+    "reader_content_decision": "脊髓損傷後排尿困難，與醫療團隊安排膀胱及腎臟追蹤",
+    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
+    "reason": "依臺灣實際服務與臨床風險調整。"
+  },
+  "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
