@@ -146,7 +146,7 @@ class Chapter2LifestyleRiskGuidanceTests(unittest.TestCase):
                 self.assertIsNone(review["prior_structured_draft_review"])
                 self.assertEqual(review["source_ids"], item["source_ids"])
                 if latest_recheck:
-                    self.assertEqual(latest_recheck["previous_source_ids"], batch_item["source_ids"])
+                    self.assertEqual(later_rechecks[0]["previous_source_ids"], batch_item["source_ids"])
                     self.assertEqual(review["source_checks"], latest_recheck["source_checks"])
                     self.assertEqual(review["statistics_assessed"], latest_recheck["statistics_assessed"])
                 else:

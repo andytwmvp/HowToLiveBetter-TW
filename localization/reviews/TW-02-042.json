@@ -1,11 +1,11 @@
 {
   "id": "TW-02-042",
-  "reviewer": "ChatGPT（AI協助核對台灣官方資料與原始研究；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-11",
-  "review_due_at": "2027-02-11",
+  "reviewed_at": "2026-12-17",
+  "review_due_at": "2027-03-17",
   "target_path": "locales/zh-TW/book/ch02/TW-02-042.md",
-  "target_sha256": "83bb08b892a451dba54f9580b3f7d40fb50a41283d55f90541a90d338b1484c6",
+  "target_sha256": "891fa82d9e2ac8a3802847927c0023bc83b9e7c711b78181b834926da6f93f67",
   "source_checks": [
     {
       "source_id": "tw02_moenv_indoor_air_sources_2026",
@@ -33,22 +33,42 @@
       "supporting_passage": "2025-04-15發表之Journal of Building Engineering研究摘要說明以驗證過的CFD模型模擬台式廚房情境；模型中前後門皆開時10分鐘移除超過95%殘留汙染物，抽油煙機延長運轉不必然改善移除效果，結果依開口與氣候條件改變。",
       "accessed_at": "2026-11-11",
       "retrieval_method": "直接查閱臺灣大學學術典藏原始研究頁與摘要、期刊卷期、發表日期及DOI；將CFD模擬結果限定於研究條件，不外推全台家庭效果。"
+    },
+    {
+      "source_id": "tw02_nfa_gas_leak_2026",
+      "title": "消防署：液化石油氣事故統計分析及探討",
+      "url": "https://mag.nfa.gov.tw/article.php?id=3654",
+      "claim": "瓦斯外洩禁止開關電器或插拔插頭、點火；無法處理或大量洩漏時立即離開並打119。",
+      "supporting_passage": "瓦斯外洩禁止開關電器或插拔插頭、點火；無法處理或大量洩漏時立即離開並打119。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱消防或衛生主管機關頁面，核對處置順序、限制及求援入口。"
+    },
+    {
+      "source_id": "tw02_klcg_gas_co_20261216",
+      "title": "基隆市消防局：一氧化碳預防日與用氣安全",
+      "url": "https://www.klcg.gov.tw/tw/klcg1/3168-325701.html",
+      "claim": "疑似一氧化碳中毒應移至戶外撥119且不返回；聞到瓦斯味時不開關電器、不點火，安全可行才關閉開關及開窗，離開後打119並通知瓦斯行。",
+      "supporting_passage": "疑似一氧化碳中毒應移至戶外撥119且不返回；聞到瓦斯味時不開關電器、不點火，安全可行才關閉開關及開窗，離開後打119並通知瓦斯行。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱消防或衛生主管機關頁面，核對處置順序、限制及求援入口。"
     }
   ],
-  "localization_changes": "將原作單一「從開火一直開到做完」指令改為依排氣設備、室外空氣與台灣住屋格局換氣；加入瓦斯燃燒通風、維護及漏氣求援；使用台灣典型廚房研究作為有邊界的模擬例子，不把模型結果外推每個家庭。",
-  "review_method": "依固定原作ID、上游commit及原始主題重讀現有Markdown草稿、結構化草稿列與最新manifest；直接查閱本次來源清單中的台灣主管機關法規、服務入口、官方調查、原始研究與國際分類資料，逐項核對正文主張、適用族群、台灣生活情境、統計期間與分母、施行日期、費用、流程和來源限制。來源不足時明確記錄，不把AI輔助來源查核當成專業審閱。",
+  "localization_changes": "修正聞到瓦斯味時的撤離與通報順序，限制關閥開窗於安全可行時，並區分一氧化碳警訊。",
+  "review_method": "重讀原作主題、現行正文與歷史審閱，核對本次急救及消防官方資料、適用界線與既有研究限制。",
   "limits": [
     "環境部室內汙染源頁同時描述燃燒汙染物與設備名稱；正文只將相關燃燒汙染物主張用於瓦斯等燃燒設備，不推論電熱設備會燃燒產生CO。",
     "2025年研究以特定台式廚房CFD模型模擬，不是一般住戶實測，也不能保證每戶達到相同去除率。",
     "抽油煙機型式、排氣管線、共用管道、室外空氣、住屋安全和安裝費用因屋況而異；改裝前應詢問管理單位及合格人員。"
   ],
-  "source_reviewed_sha256": "f580c3665878f5431903265243f045a6a3e73046abe2c8121374833d830e6247",
+  "source_reviewed_sha256": "891fa82d9e2ac8a3802847927c0023bc83b9e7c711b78181b834926da6f93f67",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "15ed12b72ad548f52320f8d465327d27ba8e7e7af747ec0fa74541796be65d9c",
   "source_ids": [
     "tw02_moenv_indoor_air_sources_2026",
     "tw02_nfa_gas_stove_safety_2023",
-    "tw02_ntu_kitchen_ventilation_cfd_2025"
+    "tw02_ntu_kitchen_ventilation_cfd_2025",
+    "tw02_nfa_gas_leak_2026",
+    "tw02_klcg_gas_co_20261216"
   ],
   "frequency_assessment": "本次未找到可代表台灣家庭烹調油煙暴露、抽油煙機使用或相關健康事件的全國統計，也沒有可配對家庭數、烹調暴露與疾病分子的同口徑資料；不推估個人發生率。2025年台式廚房研究是特定模型的CFD模擬，不是全國家庭抽樣調查或臨床發生率。",
   "statistics_assessed": [],
@@ -60,20 +80,13 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "室內空氣品質",
-      "通風與建築設備",
-      "燃氣與消防安全",
-      "環境健康"
-    ]
+      "消防與燃氣安全",
+      "急診與環境醫學"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
   },
   "prior_chapter_draft_sha256": "ba87799b4f088222ba1141a6fb3492d166b2df2a6e2306ac2b028d7f0bfdf58a",
   "prior_structured_draft_sha256": "753ef26d44d39ea22b01fc556db7d08d5af0e630eac8fd8713db909e1b6056aa",
-  "prior_structured_draft_review": null,
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "f580c3665878f5431903265243f045a6a3e73046abe2c8121374833d830e6247",
-    "after_sha256": "83bb08b892a451dba54f9580b3f7d40fb50a41283d55f90541a90d338b1484c6",
-    "before_reader_sha256": "73b36a51e6497624ae9f3887d2cc8eea0b5208c3c2a34724eb1d710307faf199",
-    "after_reader_sha256": "4856f74b3a99623b83661363c975da45f3f51b3c46a91d350575b7c78776aaea"
-  }
+  "prior_structured_draft_review": null
 }

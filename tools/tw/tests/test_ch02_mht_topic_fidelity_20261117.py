@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "tools/tw"))
 import git_history
 sys.path.insert(0, str(ROOT / "tools/tw/tests"))
 
+import retroactive_audit as audit
 from body_structure_test_support import body_structure_issues
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
@@ -93,10 +94,14 @@ class MenopauseTopicFidelityTests(unittest.TestCase):
             row for row in current_rechecks[len(base_rechecks):]
             if row["id"] == "TW-02-029" and row["reviewed_at"] == "2026-11-17"
         )
-        self.assertEqual(
-            co_recheck["after_sha256"],
-            hashlib.sha256(self.items["TW-02-029"]["body"].encode("utf-8")).hexdigest(),
-        )
+        later = [row for row in current_rechecks if row["id"] == "TW-02-029"
+                 and row["reviewed_at"] > co_recheck["reviewed_at"]]
+        if later:
+            self.assertEqual(co_recheck["after_sha256"], later[0]["before_sha256"])
+            audit.validate_recheck_history(ROOT, later[-1], self.items["TW-02-029"])
+        else:
+            self.assertEqual(co_recheck["after_sha256"],
+                             hashlib.sha256(self.items["TW-02-029"]["body"].encode("utf-8")).hexdigest())
         self.assertFalse(any(
             row["id"] == ITEM_ID and row["reviewed_at"] == DATE
             for row in self.register["substantive_rechecks"]

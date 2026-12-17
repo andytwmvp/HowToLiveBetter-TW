@@ -1,11 +1,11 @@
 {
   "id": "TW-02-030",
-  "reviewer": "ChatGPT（AI協助核對台灣官方資料與原始研究；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-20",
-  "review_due_at": "2027-02-20",
+  "reviewed_at": "2026-12-17",
+  "review_due_at": "2027-03-17",
   "target_path": "locales/zh-TW/book/ch02/TW-02-030.md",
-  "target_sha256": "c985046b14c89300e36cf894b888baabf89ae2b2d7336d1d09e12ace9610a955",
+  "target_sha256": "f85f478b7a0cd0e0ad32ac901742d9b594d842d067d0f9ab9a4ec5558f201c40",
   "source_checks": [
     {
       "source_id": "tw02_iarc_hot_drinks_2016",
@@ -87,17 +87,26 @@
       "supporting_passage": "消防署119、112報案資訊頁說明火災及緊急救護可撥119；本文只在緊急狀況提供119入口。",
       "accessed_at": "2026-11-20",
       "retrieval_method": "重新查閱消防署官方119／112報案資訊，確認台灣緊急救護電話入口。"
+    },
+    {
+      "source_id": "tw02_hpa_child_burn_20261104",
+      "title": "國健署：兒童防燙與燒燙傷急救",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20457",
+      "claim": "兒童燒燙傷先移離熱源、沖冷水15至30分鐘，輕柔移除未黏住衣物、乾淨覆蓋並儘速送醫。",
+      "supporting_passage": "兒童燒燙傷先移離熱源、沖冷水15至30分鐘，輕柔移除未黏住衣物、乾淨覆蓋並儘速送醫。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱消防或衛生主管機關頁面，核對處置順序、限制及求援入口。"
     }
   ],
-  "localization_changes": "保留原題熱飲與食道癌研究問題，補回伊朗病例對照、2026年英國兩世代及中國聯合暴露結果，並補入台灣男性病例對照研究的適用限制。以IARC原始分類界定非常燙飲料，不把攝氏65度當個人安全切線；以國健署、衛福部、臺北榮總及消防署資料提供台灣症狀就醫、幼兒防燙、燙傷處置與119入口。",
-  "review_method": "依固定原作ID、上游commit與原始主題，重讀原作條目、台灣現行正文、2026-11-11前次review、結構化草稿與來源歷史。直接查閱IARC、伊朗／英國／中國／台灣原始研究、國健署及衛福部官方頁、臺北榮總護理部燒燙傷指引與消防署119資訊；逐項核對研究地區、暴露定義、病例／對照或隊列分母、事件數、追蹤期間及限制。沒有全台熱飲溫度統計時明確標示不足；AI輔助查核不等於專業審閱。",
+  "localization_changes": "將燙傷急救移至研究之前，補充大面積、深度或呼吸道受傷的求援與保暖，並避免為沖水延誤送醫。",
+  "review_method": "重讀原作主題、現行正文與歷史審閱，核對本次急救及消防官方資料、適用界線與既有研究限制。",
   "limits": [
     "IARC的攝氏65度是非常燙飲料研究分類界線，不是個人安全切線；IARC尚不能估算可歸因食道癌病例比例。",
     "伊朗、英國及中國研究的研究地區、族群、暴露量測和設計各異；勝算比、相對估計及聯合暴露HR不能當作台灣發生率、個人機率或因果效果。",
     "台灣男性病例對照研究詢問熱食不適，沒有直接測量飲料溫度；目前缺乏全台具代表性、可呈現熱飲溫度暴露或食道癌可歸因病例比例的統計。",
     "燒燙傷降溫與送醫條件依臺北榮總及衛福部／國健署衛教；此處不能判斷個別傷勢深度或取代醫療評估。"
   ],
-  "source_reviewed_sha256": "c985046b14c89300e36cf894b888baabf89ae2b2d7336d1d09e12ace9610a955",
+  "source_reviewed_sha256": "f85f478b7a0cd0e0ad32ac901742d9b594d842d067d0f9ab9a4ec5558f201c40",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "c82ed1798d22d67527389a0e9cc7e49128a6eff437d2d1aeb1c2ae2c0779d534",
   "source_ids": [
@@ -109,7 +118,8 @@
     "tw02_hpa_esophageal_prevention_2022",
     "tw02_mohw_child_burn_prevention_firstaid_2026",
     "tw02_vghtpe_burn_care_2026",
-    "tw02_nfa_emergency_119"
+    "tw02_nfa_emergency_119",
+    "tw02_hpa_child_burn_20261104"
   ],
   "frequency_assessment": "目前未找到具全台代表性且定義清楚的熱飲溫度、飲用高於攝氏65度飲料比例，或食道癌可歸因於此暴露比例統計。台灣2009年病例對照研究限於男性且詢問吃熱食不適，不能作為全國熱飲盛行率。伊朗病例對照、英國世代與中國聯合暴露世代結果只描述其研究族群；不將OR、RR或HR換算為台灣發生率或個人機率。少見或分母不足不影響明顯燙口飲料造成即時燙傷的處置；先放涼、燙傷先沖冷水，再依傷勢求醫。",
   "statistics_assessed": [
@@ -190,10 +200,11 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "腫瘤流行病學",
-      "食道癌臨床照護",
-      "急診醫學與燒燙傷照護"
-    ]
+      "急診與燒燙傷照護",
+      "腫瘤流行病學"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
   },
   "prior_chapter_draft_sha256": "50b52af5f08e460feda157c3b2703b85587bf7e2a42d08cde5ead06dd18f20be",
   "prior_structured_draft_sha256": "15a7a0ad1d53e3fbea5d4513773e104f9d957b4012b389a1e015cbd84d7163aa",
