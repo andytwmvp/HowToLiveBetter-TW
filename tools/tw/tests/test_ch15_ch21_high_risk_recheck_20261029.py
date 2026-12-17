@@ -11,7 +11,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ci_language_policy import audit_drafts
-from retroactive_audit import normalize_reader_item, validate_recheck_history
+from retroactive_audit import (
+    assert_preserved_or_rechecked, normalize_reader_item, validate_recheck_history,
+)
 from reader_copy_snapshots import historical_reader_copy_sha256
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -46,11 +48,26 @@ class HighRiskRecheckTests(unittest.TestCase):
         self.assertEqual(self.batch["scope"]["new_core_ids"], [])
         rows = {item["id"]: item for item in self.batch["items"]}
         self.assertEqual(set(rows), set(IDS))
+        # Verify this historical batch against its committed snapshot. Later
+        # reviews must independently prove the chain to today's reader content.
+        revision = "b9a8ee15d98a111dce4d526a2d9cbc26634d5928"
+        def at(path):
+            return json.loads(subprocess.check_output(
+                ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")],
+                cwd=ROOT,
+            ))
+        historical = at("localization/tw-edition/runtime.json")
+        items = {item["id"]: item for item in historical["items"]}
+        sources = {source["id"]: source for source in historical["sources"]}
+        manifest = {item["id"]: item for item in at("localization/manifest.json")["entries"]}
         for key in IDS:
             with self.subTest(id=key):
-                item = self.items[key]
-                review = read(f"localization/reviews/{key}.json")
-                body = (ROOT / item["target_path"]).read_bytes()
+                item = items[key]
+                assert_preserved_or_rechecked(self, item, self.items[key])
+                review = at(f"localization/reviews/{key}.json")
+                body = subprocess.check_output(
+                    ["git", "show", git_history.rewritten_git_object_spec(
+                        f"{revision}:{item['target_path']}")], cwd=ROOT)
                 digest = hashlib.sha256(body).hexdigest()
                 evidence = rows[key]
                 matches = [record for record in self.register["substantive_rechecks"]
@@ -67,18 +84,29 @@ class HighRiskRecheckTests(unittest.TestCase):
                 self.assertEqual(digest, evidence["body_sha256_after"])
                 self.assertEqual(record["before_sha256"], evidence["body_sha256_before"])
                 self.assertEqual(review["target_sha256"], digest)
-                self.assertEqual(self.manifest[key]["verified_at"], "2026-10-29")
+                self.assertEqual(manifest[key]["verified_at"], "2026-10-29")
                 self.assertEqual(review["reviewed_at"], item["reviewed_at"])
                 self.assertEqual(review["review_due_at"], item["review_due_at"])
                 self.assertEqual(review["source_checks"], record["source_checks"])
                 self.assertEqual(item["source_ids"], evidence["source_ids"])
                 self.assertEqual(
-                    self.manifest[key]["sources"],
-                    [self.sources[source_id]["url"] for source_id in item["source_ids"]],
+                    manifest[key]["sources"],
+                    [sources[source_id]["url"] for source_id in item["source_ids"]],
                 )
                 for source_id in item["source_ids"]:
-                    self.assertIn(self.sources[source_id]["url"], item["body"])
-                validate_recheck_history(ROOT, record, item)
+                    self.assertIn(sources[source_id]["url"], item["body"])
+                if item == self.items[key]:
+                    validate_recheck_history(ROOT, record, item)
+                else:
+                    prior_review = subprocess.check_output(
+                        ["git", "show", git_history.rewritten_git_object_spec(
+                            f"{BASE}:localization/reviews/{key}.json")], cwd=ROOT)
+                    self.assertEqual(hashlib.sha256(prior_review).hexdigest(),
+                                     record["prior_review_sha256"])
+                    self.assertEqual(
+                        {check["url"] for check in record["source_checks"]},
+                        {sources[sid]["url"] for sid in item["source_ids"]},
+                    )
 
     def test_statistics_preserve_units_periods_and_missing_denominators(self):
         records = {row["id"]: row for row in self.register["substantive_rechecks"]

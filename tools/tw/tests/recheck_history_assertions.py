@@ -31,13 +31,23 @@ def assert_manifest_preserved_or_reader_title_cleanup(
     testcase, baseline_entry, current_entry, runtime_item, *, root=ROOT
 ):
     """Allow a manifest title only when the active copy-cleanup records it exactly."""
+    # Older manifests stored URLs. A recheck may store the corresponding
+    # registered IDs. Compare their exact URLs before checking other fields.
+    old_sources = baseline_entry.get("sources", [])
+    new_sources = current_entry.get("sources", [])
+    if (old_sources and old_sources[0].startswith("http") and new_sources
+            and not new_sources[0].startswith("http")):
+        testcase.assertIsNotNone(runtime_item)
+        testcase.assertEqual(new_sources, runtime_item["source_ids"])
+        registry = audit.load(root, "localization/tw-edition/runtime.json")["sources"]
+        urls = {source["id"]: source["url"] for source in registry}
+        current_entry = dict(current_entry, sources=[urls[key] for key in new_sources])
     changed = {
         key for key in set(baseline_entry) | set(current_entry)
         if baseline_entry.get(key) != current_entry.get(key)
     }
     if not changed:
         return
-    testcase.assertEqual(changed, {"title"})
     testcase.assertIsNotNone(runtime_item)
     testcase.assertEqual(current_entry.get("title"), runtime_item.get("title"))
 
@@ -53,6 +63,7 @@ def assert_manifest_preserved_or_reader_title_cleanup(
         if record.get("after_sha256") == body_sha
     ]
     if records:
+        testcase.assertTrue(changed <= {"title", "sources"}, changed)
         # A substantive recheck can also replace the reader title. Verify the
         # exact prior manifest and runtime named by its committed review.
         testcase.assertEqual(len(records), 1, runtime_item["id"])
@@ -81,13 +92,17 @@ def assert_manifest_preserved_or_reader_title_cleanup(
                 testcase.assertEqual(before_copy.get("title"), baseline_entry["title"])
             testcase.assertEqual(prior_entry.get("title"), prior_item["title"])
         testcase.assertEqual(prior_entry["verified_at"], prior_item["reviewed_at"])
-        testcase.assertEqual(prior_entry["sources"], prior_item["source_ids"])
+        prior_sources = {s["id"]: s["url"] for s in prior_runtime["sources"]}
+        testcase.assertIn(prior_entry["sources"], (
+            prior_item["source_ids"], [prior_sources[s] for s in prior_item["source_ids"]],
+        ))
         testcase.assertEqual(
             hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest(),
             record["before_sha256"],
         )
         assert_preserved_or_rechecked(testcase, prior_item, runtime_item)
         return
+    testcase.assertEqual(changed, {"title"})
     testcase.assertIsNotNone(cleanup, runtime_item["id"])
     title_edits = [edit for edit in cleanup.get("edits", []) if edit.get("field") == "title"]
     testcase.assertEqual(len(title_edits), 1, runtime_item["id"])
