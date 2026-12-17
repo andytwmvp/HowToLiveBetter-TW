@@ -1,16 +1,16 @@
 {
   "id": "TW-20-010",
-  "reviewer": "ChatGPT（AI協助來源核對；未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-23",
-  "review_due_at": "2027-02-23",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch20/TW-20-010.md",
-  "target_sha256": "37e3acb7ae3e24bb25910357501eb56d173f1959c02c372b1c18a83fffe4a227",
-  "source_reviewed_sha256": "37e3acb7ae3e24bb25910357501eb56d173f1959c02c372b1c18a83fffe4a227",
-  "before_sha256": null,
-  "after_sha256": "37e3acb7ae3e24bb25910357501eb56d173f1959c02c372b1c18a83fffe4a227",
-  "source_bundle_path": "localization/tw-edition/sources/ch20-infant-products-20261123.json",
-  "source_bundle_sha256": "198ac54a001c6183cee0e92dd12cbbf37b407cbfa622b8ab54b4718f4f45cedf",
+  "target_sha256": "55392f0f81d99d07b2970363218b2f400a82ec71a4fcfae9db1be03e0490398d",
+  "source_reviewed_sha256": "55392f0f81d99d07b2970363218b2f400a82ec71a4fcfae9db1be03e0490398d",
+  "before_sha256": "37e3acb7ae3e24bb25910357501eb56d173f1959c02c372b1c18a83fffe4a227",
+  "after_sha256": "55392f0f81d99d07b2970363218b2f400a82ec71a4fcfae9db1be03e0490398d",
+  "source_bundle_path": "localization/tw-edition/sources/diaper-rash-alerts-recheck-20261218.json",
+  "source_bundle_sha256": "944fcb238302be47d69fc39d4e737560d499c9fa637ae0a28883ca2058b540c9",
   "source_checks": [
     {
       "source_id": "tw20_bsmi_diaper_sample_2026",
@@ -38,23 +38,32 @@
       "supporting_passage": "建議依寶寶體型選擇合身、吸濕及透氣尿布；尿濕或排便後儘快更換，清潔後輕壓拭乾；疹子三天未改善或出現水泡、膿泡等情況應就醫。",
       "accessed_at": "2026-11-23",
       "retrieval_method": "直接讀取臺北榮總護理部頁面，核對選購、換尿布、清潔及就醫條件；頁面顯示列印日期2026-11-20。"
+    },
+    {
+      "source_id": "hch_diaper_rash_20261218",
+      "title": "新竹臺大分院：小朋友的紅屁股，關於尿布疹的問題",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=1399&page_name=detail&pid=81",
+      "claim": "皮膚有膿液、嚴重破皮或明顯紅腫熱痛時，可能有感染，應就醫。",
+      "supporting_passage": "編者摘要（非逐字引文）：直接閱讀2023年4月衛教問答；疑似感染須由醫師判斷。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀2023年4月衛教問答；疑似感染須由醫師判斷。"
     }
   ],
-  "localization_changes": "首次正式發布；保留原作固定ID並依台灣官方資料與實際家庭情境獨立撰寫。未沿用中國制度、境外事故頻率或未支持的費用估算。",
-  "review_method": "逐篇核對manifest固定ID、原作版本與雜湊、原題需求、台灣正文及官方來源。逐主張檢查適用對象、居家／購物情境、可操作步驟、費用與限制、來源日期及支持內容。統計記錄期間、範圍、對象、事件定義、分子分母、資料型態和偏差；沒有合適台灣分母時不推估。AI來源核對不等同正式專業審閱；首次正式發布不計為歷史正文再審。",
+  "localization_changes": "補上尿布疹可能感染或嚴重破皮時儘速就醫的警訊，避免等滿三天。",
+  "review_method": "重讀正文與歷史審閱，核對台灣醫療衛教、危險警訊與統計適用界線。",
   "limits": [
-    "台灣目前公開資料未提供以一致診斷定義計算的全國尿布疹盛行率或發生率。",
-    "標檢局2026年市購20款產品的抽測結果僅描述該次樣本；公告未提供可代表所有通路、品牌及批次的市場母體抽樣框。",
-    "尚未取得兒科、皮膚科或新生兒照護專業人員獨立審閱。"
+    "商品抽測結果不代表尿布疹發生率；皮疹原因需由醫療人員評估。",
+    "尚待兒科及護理專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "3e86af708f28ffd1b99658a85bcb68ac779b790877ab2361ab13950cc277b37b",
   "source_ids": [
     "tw20_bsmi_diaper_sample_2026",
     "tw20_hpa_diaper_bowel_care",
-    "tw20_vghtpe_diaper_care_2026"
+    "tw20_vghtpe_diaper_care_2026",
+    "hch_diaper_rash_20261218"
   ],
-  "frequency_assessment": "台灣目前可取得的公開資料沒有提供以全台嬰幼兒為對象、採一致診斷定義的尿布疹盛行率或發生率。標檢局20款商品抽測是產品檢驗，不是疾病病例統計或個人風險。",
+  "frequency_assessment": "未取得定義、期間及暴露分母一致的全台個人發生率；申報或通報量不能換算個人風險。",
   "statistics_assessed": [
     {
       "topic": "標檢局市購20款嬰幼兒紙尿褲樣品的8項品質檢測符合情形",
@@ -112,10 +121,10 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "兒科",
-      "皮膚科",
-      "新生兒照護"
-    ]
+      "兒科照護"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -142,5 +151,10 @@
   "legal_date_assessment": {
     "checked_at": "2026-11-23",
     "assessment": "沒有資格或申請程序。標檢局2026-08-17公告明示嬰幼兒紙尿褲非其公告應施檢驗品目；此為商品管理分類，不是安全保證或品質排名。"
-  }
+  },
+  "prior_review_sha256": "1e815993961c87b0c47ebb661bcdf8448a114ee9079d5355802c81ecb670afd5",
+  "prior_source_reviewed_sha256": "37e3acb7ae3e24bb25910357501eb56d173f1959c02c372b1c18a83fffe4a227",
+  "prior_reviewed_at": "2026-11-23",
+  "prior_review_due_at": "2027-02-23",
+  "taiwan_context": "照顧者可先清潔乾燥並觀察；有感染警訊時安排兒科或皮膚科就醫。"
 }

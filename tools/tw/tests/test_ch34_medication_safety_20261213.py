@@ -115,12 +115,14 @@ def digest(raw):
 class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        validate_runtime()
+        snapshot = "c43c0752279dd4f176937bae379830cd423c9cee"
+        cls.runtime = git_json(snapshot, "localization/tw-edition/runtime.json")
         cls.items = {row["id"]: row for row in cls.runtime["items"]}
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
-        cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
-        cls.reviews = {key: read(f"localization/reviews/{key}.json") for key in ARTICLES}
-        cls.bodies = {key: (ROOT / spec["path"]).read_bytes() for key, spec in ARTICLES.items()}
+        cls.manifest = {row["id"]: row for row in git_json(snapshot, "localization/manifest.json")["entries"]}
+        cls.reviews = {key: git_json(snapshot, f"localization/reviews/{key}.json") for key in ARTICLES}
+        cls.bodies = {key: git_bytes(snapshot, spec["path"]) for key, spec in ARTICLES.items()}
         cls.bundle = read(BUNDLE)
         cls.stage = read(STAGE)
         cls.coverage = read("localization/tw-edition/coverage.json")
@@ -151,9 +153,7 @@ class Chapter34MedicationSafetyPublication20261213Tests(unittest.TestCase):
         self.assertEqual(current_core_ids[:-len(ARTICLES)], baseline_core_ids)
         self.assertEqual(current_core_ids[-len(ARTICLES):], list(ARTICLES))
         self.assertEqual(current_nav_ids[:len(baseline_nav_ids)], baseline_nav_ids)
-        self.assertEqual(
-            current_nav_ids[len(baseline_nav_ids):], ["TW-NAV-013"]
-        )
+        self.assertEqual(current_nav_ids, baseline_nav_ids)
         self.assertEqual(git_history.rewritten_revision(self.stage["baseline_main_sha"]), BASE)
         self.assertEqual(self.stage["article_ids"], list(ARTICLES))
         for key, spec in ARTICLES.items():

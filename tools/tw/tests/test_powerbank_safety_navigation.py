@@ -137,7 +137,13 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
                     self.assertEqual(review["after_sha256"], digest)
                     self.assertEqual(review["target_sha256"], digest)
                     self.assertEqual(review["source_reviewed_sha256"], digest)
-                    self.assertNotIn(item_id, rechecks_by_id)
+                    # First publication may be followed by a substantive review.
+                    # Verify the original publication snapshot above and the
+                    # complete recorded chain to the current runtime separately.
+                    if item_id in rechecks_by_id:
+                        audit.assert_preserved_or_rechecked(self, first, runtime_item)
+                        self.assertTrue(any(r["after_sha256"] == hashlib.sha256(body).hexdigest()
+                                            for r in rechecks_by_id[item_id]))
                 continue
             changed_entry_ids.add(item_id)
             with self.subTest(rechecked_item=item_id):
