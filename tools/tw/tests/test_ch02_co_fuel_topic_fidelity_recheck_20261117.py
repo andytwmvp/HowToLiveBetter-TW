@@ -63,17 +63,26 @@ class CoFuelTopicFidelityTests(unittest.TestCase):
                 return git_bytes(cls.batch_revision, path)
             return (ROOT / path).read_bytes()
 
-        cls.article_bytes = (ROOT / ARTICLE).read_bytes()
-        cls.article = cls.article_bytes.decode("utf-8")
         cls.review_bytes = at_batch(REVIEW)
         cls.review = json.loads(cls.review_bytes)
-        cls.current_review = read_json(REVIEW)
+        later = next((row for row in cls.current_register["substantive_rechecks"]
+                      if row["id"] == ITEM_ID and row["reviewed_at"] > DATE), None)
+
+        cls.cleanup_snapshot_revision = later["prior_revision"] if later else None
+
+        def current_version(path):
+            return git_bytes(later["prior_revision"], path) if later else (ROOT / path).read_bytes()
+
+        cls.current_review = json.loads(current_version(REVIEW))
+        cls.article_bytes = current_version(ARTICLE)
+        cls.article = cls.article_bytes.decode("utf-8")
         cls.batch_bytes = at_batch(BATCH)
         cls.batch = json.loads(cls.batch_bytes)
         cls.bundle_bytes = at_batch(BUNDLE)
         cls.bundle = json.loads(cls.bundle_bytes)
         cls.runtime = validate_runtime()
-        cls.current_item = next(x for x in cls.runtime["items"] if x["id"] == ITEM_ID)
+        version_runtime = json.loads(current_version("localization/tw-edition/runtime.json"))
+        cls.current_item = next(x for x in version_runtime["items"] if x["id"] == ITEM_ID)
         cls.current_sources = {x["id"]: x for x in cls.runtime["sources"]}
         cls.snapshot_runtime = json.loads(at_batch("localization/tw-edition/runtime.json"))
         cls.snapshot_manifest = json.loads(at_batch("localization/manifest.json"))
@@ -137,7 +146,7 @@ class CoFuelTopicFidelityTests(unittest.TestCase):
         self.assertEqual(cleanup["prior_revision"], self.batch_revision)
         self.assertEqual(cleanup["before_sha256"], cleanup["after_sha256"])
         previous = audit.validate_reader_copy_cleanup_history(
-            ROOT, cleanup, self.current_item
+            ROOT, cleanup, self.current_item, snapshot_revision=self.cleanup_snapshot_revision
         )
         self.assertEqual(previous, self.snapshot_item)
         expected_review = dict(self.review)

@@ -147,6 +147,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_internal_link_navigation_browser(page, url))
             from check_navigation import check_navigation
             result['checks'].extend(check_navigation(page,context,url,review))
+            from check_burns_gas_safety_browser import check_burns_gas_safety_browser
+            result['checks'].extend(check_burns_gas_safety_browser(page,context,url,review))
             from check_lipid_exercise_safety_browser import check_lipid_exercise_safety_browser
             result['checks'].extend(check_lipid_exercise_safety_browser(page,context,url,review))
             from check_prevention_rechecks_browser import check_prevention_rechecks_browser

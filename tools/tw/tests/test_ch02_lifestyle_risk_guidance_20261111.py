@@ -146,7 +146,7 @@ class Chapter2LifestyleRiskGuidanceTests(unittest.TestCase):
                 self.assertIsNone(review["prior_structured_draft_review"])
                 self.assertEqual(review["source_ids"], item["source_ids"])
                 if latest_recheck:
-                    self.assertEqual(latest_recheck["previous_source_ids"], batch_item["source_ids"])
+                    self.assertEqual(later_rechecks[0]["previous_source_ids"], batch_item["source_ids"])
                     self.assertEqual(review["source_checks"], latest_recheck["source_checks"])
                     self.assertEqual(review["statistics_assessed"], latest_recheck["statistics_assessed"])
                 else:
@@ -288,7 +288,13 @@ class Chapter2LifestyleRiskGuidanceTests(unittest.TestCase):
                 ).encode("utf-8")
                 self.assertEqual(hashlib.sha256(baseline_compact).hexdigest(), expected)
                 self.assertEqual(rows[number][1], self.items[item_id]["title"])
-                self.assertEqual(rows[number][5].split(), self.items[item_id]["source_ids"])
+                later = [r for r in self.register["substantive_rechecks"]
+                         if r["id"] == item_id and r["reviewed_at"] > "2026-11-20"]
+                snapshot = self.items[item_id]
+                if later:
+                    prior_runtime = json_at(later[0]["prior_revision"], "localization/tw-edition/runtime.json")
+                    snapshot = next(i for i in prior_runtime["items"] if i["id"] == item_id)
+                self.assertEqual(rows[number][5].split(), snapshot["source_ids"])
                 continue
             compact = json.dumps(
                 rows[number], ensure_ascii=False, separators=(",", ":")

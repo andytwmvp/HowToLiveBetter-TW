@@ -62,18 +62,24 @@ def sha(data):
 class HotDrinkCancerTopicFidelityTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
-        cls.items = {row["id"]: row for row in cls.runtime["items"]}
-        cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
-        cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
-        cls.review = read(REVIEW)
         cls.register = read(REGISTER)
-        cls.batch = read(BATCH)
-        cls.bundle = read(BUNDLE)
-        cls.body_bytes = (ROOT / ARTICLE).read_bytes()
-        cls.body = cls.body_bytes.decode("utf-8")
         cls.records = [row for row in cls.register["substantive_rechecks"] if row["id"] == ITEM_ID]
         cls.record = next(row for row in cls.records if row["reviewed_at"] == DATE)
+        later = next((row for row in cls.records if row["reviewed_at"] > DATE), None)
+        # Test this review against its own version when a later review exists.
+        def version(path):
+            return git_bytes(later["prior_revision"], path) if later else (ROOT / path).read_bytes()
+
+        runtime = json.loads(version("localization/tw-edition/runtime.json"))
+        cls.items = {row["id"]: row for row in runtime["items"]}
+        cls.sources = {row["id"]: row for row in validate_runtime()["sources"]}
+        cls.manifest = {row["id"]: row for row in json.loads(version("localization/manifest.json"))["entries"]}
+        cls.review_bytes = version(REVIEW)
+        cls.review = json.loads(cls.review_bytes)
+        cls.batch = read(BATCH)
+        cls.bundle = read(BUNDLE)
+        cls.body_bytes = version(ARTICLE)
+        cls.body = cls.body_bytes.decode("utf-8")
         cls.batch_item = next(row for row in cls.batch["items"] if row["id"] == ITEM_ID)
 
     def test_historical_text_and_review_are_hash_bound_and_append_only(self):
@@ -96,7 +102,7 @@ class HotDrinkCancerTopicFidelityTests(unittest.TestCase):
             "tw02_iarc_hot_drinks_2016", "tw02_nfa_emergency_119"
         ])
         self.assertEqual(self.record["after_sha256"], sha(self.body_bytes))
-        self.assertEqual(self.record["review_sha256"], sha((ROOT / REVIEW).read_bytes()))
+        self.assertEqual(self.record["review_sha256"], sha(self.review_bytes))
         self.assertEqual(self.record["source_bundle_sha256"], sha((ROOT / BUNDLE).read_bytes()))
         self.assertEqual(self.record["review_due_at"], DUE)
         self.assertEqual(self.review["review_due_at"], DUE)
@@ -145,7 +151,8 @@ class HotDrinkCancerTopicFidelityTests(unittest.TestCase):
             r"(批次摘要|AI協助|本次.{0,12}(?:審查|再審|核對)|CI\s*(?:成功|通過)|PR\s*#\d+|待專業審閱|專業審閱仍待|fork管理)",
         )
 
-        chapter = read("localization/tw-edition/chapters/02.json")
+        later = next((r for r in self.records if r["reviewed_at"] > DATE), None)
+        chapter = json.loads(git_bytes(later["prior_revision"], "localization/tw-edition/chapters/02.json")) if later else read("localization/tw-edition/chapters/02.json")
         row = next(row for row in chapter["entries"] if row[0] == 30)
         self.assertEqual(row[1], item["title"])
         self.assertEqual(row[5].split(), item["source_ids"])
