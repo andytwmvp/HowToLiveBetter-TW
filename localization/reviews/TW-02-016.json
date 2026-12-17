@@ -1,11 +1,11 @@
 {
   "id": "TW-02-016",
-  "reviewer": "ChatGPT（AI協助核對台灣官方資料與原始研究；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-09",
-  "review_due_at": "2027-02-09",
+  "reviewed_at": "2026-12-17",
+  "review_due_at": "2027-03-17",
   "target_path": "locales/zh-TW/book/ch02/TW-02-016.md",
-  "target_sha256": "13fdaacfbd581aa657c71c6ced9c1116dd83c226c16a909b86c9109b00efb7e2",
+  "target_sha256": "5fd3803d2f2f6f3a4a2c0a5e1426a9f659a29f2091a4892f7a9b349f774b2def",
   "source_checks": [
     {
       "source_id": "tw02_hpa_activity_guideline_20261109",
@@ -33,21 +33,31 @@
       "supporting_passage": "原文Results報告全因死亡兩組分析7項研究、42,133例／263,058人，RR 0.85，I²=83%；補充GRADE表將全因死亡確定性列為very low。劑量分析全因死亡最低RR約在40分鐘／週，心血管疾病約60分鐘／週，總癌症約30分鐘／週；作者概述的最大風險下降區間約30至60分鐘／週。",
       "accessed_at": "2026-11-09",
       "retrieval_method": "直接閱讀British Journal of Sports Medicine原始論文與補充GRADE表；核對檢索截止日、納入世代數、結果樣本與病例數、異質性、非線性劑量曲線及證據確定性。"
+    },
+    {
+      "source_id": "tw02_hpa_heart_emergency",
+      "title": "國健署：心血管疾病發作時的緊急處理",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
+      "claim": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+      "supporting_passage": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
     }
   ],
-  "localization_changes": "改以每週規律肌力活動及漸進負荷提供做法；將原作30至60分鐘的低確定性觀察劑量關聯說明為非個人處方、非上限。 移除「原作提到」的編輯比較文字，改以讀者可理解的研究背景說明；統計數值、限制與來源不變。",
-  "review_method": "重讀原作固定ID與原作來源、台灣結構化草稿及本篇來源，逐項核對主張、研究族群、期間、統計口徑、台灣生活情境、可執行步驟、成本與安全界線。只採用可直接支持本篇主張的官方頁面或研究；沒有可信台灣頻率分母時明示資料不足，不自行推估。AI查核不等於正式專業審閱。",
+  "localization_changes": "將運動時疑似心血管急症的籠統就醫提醒改為停止活動、立即打119及避免自行駕車，保留原研究的族群與限制。",
+  "review_method": "重讀原題、現行正文與歷史審閱，核對原始來源、台灣情境及急症分流。統計沿用原定義與限制，未取得獨立專業審閱。",
   "limits": [
     "全因死亡兩組比較為263,058人、42,133例，異質性I²=83%，GRADE確定性極低；相對風險不等於個人絕對風險。",
     "每週約30至60分鐘的觀察性劑量曲線不是普遍最佳量、上限或傷害門檻；個人訓練方式須依健康和功能調整。"
   ],
-  "source_reviewed_sha256": "13fdaacfbd581aa657c71c6ced9c1116dd83c226c16a909b86c9109b00efb7e2",
+  "source_reviewed_sha256": "5fd3803d2f2f6f3a4a2c0a5e1426a9f659a29f2091a4892f7a9b349f774b2def",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "0ae613f530ce8fa580ccdc8183f9cba740c082e901a8d68ac9d0ce68f0c4588e",
   "source_ids": [
     "tw02_hpa_activity_guideline_20261109",
     "tw02_who_activity_guideline_2020",
-    "tw02_bjsm_strength_meta_2022"
+    "tw02_bjsm_strength_meta_2022",
+    "tw02_hpa_heart_emergency"
   ],
   "frequency_assessment": "未找到能代表台灣居民、依相同肌力活動暴露定義估算死亡或疾病風險的全國資料。國際世代統合分析呈現觀察性劑量關聯，不能換算為台灣個人風險或可直接套用的最佳訓練量。",
   "statistics_assessed": [
@@ -85,18 +95,32 @@
     }
   ],
   "unresolved_questions": [
-    "未取得運動醫學、復健或老年醫學專業人員獨立審閱。"
+    "尚待相關臨床或公共衛生專業人員獨立審閱。",
+    "醫療處置與個人風險須由醫療人員評估；給付規定及服務資訊可能更新。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
+      "心臟內科",
       "運動醫學",
-      "復健醫學",
-      "老年醫學"
-    ]
+      "公共衛生"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
   },
   "prior_chapter_draft_sha256": "419731b11d56425cfe1907c2b7a262b398a9a97648111a38d07596495100dddd",
   "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null
+  "prior_structured_draft_review": null,
+  "before_sha256": "13fdaacfbd581aa657c71c6ced9c1116dd83c226c16a909b86c9109b00efb7e2",
+  "after_sha256": "5fd3803d2f2f6f3a4a2c0a5e1426a9f659a29f2091a4892f7a9b349f774b2def",
+  "source_bundle_path": "localization/tw-edition/sources/ch02-lipid-exercise-safety-20261217.json",
+  "source_bundle_sha256": "b78598fb68f2003f4cf999d9a50d32adb450097f30ece93909b0e64629cc2d93",
+  "topic_fidelity_assessment": "保留原題的研究或生活需求，補充台灣可採取的安全行動。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "將運動時疑似心血管急症的籠統就醫提醒改為停止活動、立即打119及避免自行駕車，保留原研究的族群與限制。"
+  },
+  "cost_time_benefit_assessment": "急症優先求援；一般門診及檢查費用依院所與健保資格而異。",
+  "legal_date_assessment": "本篇未新增法規或給付資格主張。"
 }
