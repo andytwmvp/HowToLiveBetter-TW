@@ -79,19 +79,23 @@ class ResidentialContractRecheckTests(unittest.TestCase):
         body_sha = digest(self.article.encode("utf-8"))
         self.assertEqual(body_sha, self.review["target_sha256"])
         self.assertEqual(body_sha, self.review["source_reviewed_sha256"])
-        self.assertEqual(body_sha, self.history_record["after_sha256"])
-        self.assertEqual(body_sha, self.record["after_sha256"])
+        self.assertEqual(self.history_record["after_sha256"], self.record["after_sha256"])
+        latest = [row for row in self.history if row["id"] == ITEM_ID][-1]
+        self.assertEqual(latest["before_sha256"], self.record["after_sha256"])
+        self.assertEqual(body_sha, latest["after_sha256"])
         self.assertEqual(self.history_record["before_sha256"], digest(self.base_item["body"].encode("utf-8")))
         self.assertEqual(self.history_record["before_sha256"], self.record["before_sha256"])
         self.assertEqual(self.history_record["previous_body"], self.base_item["body"])
         self.assertEqual(self.history_record["prior_review_sha256"], digest(self.base_review))
-        self.assertEqual(self.review["prior_review_sha256"], digest(self.base_review))
-        self.assertEqual(self.history_record["source_ids"], self.item["source_ids"])
+        self.assertEqual(self.review["prior_review_sha256"], latest["prior_review_sha256"])
+        self.assertEqual(latest["previous_source_ids"], self.history_record["source_ids"])
         self.assertEqual(self.item["source_ids"], self.manifest_item["sources"])
         self.assertEqual(self.item["source_ids"], self.review["source_ids"])
-        self.assertEqual(self.item["reviewed_at"], DATE)
-        self.assertEqual(self.item["review_due_at"], DUE)
-        self.assertEqual(self.manifest_item["verified_at"], DATE)
+        self.assertEqual(self.record["reviewed_at"], DATE)
+        self.assertEqual(self.record["review_due_at"], DUE)
+        self.assertEqual(self.item["reviewed_at"], latest["reviewed_at"])
+        self.assertEqual(self.item["review_due_at"], latest["review_due_at"])
+        self.assertEqual(self.manifest_item["verified_at"], self.item["reviewed_at"])
         self.assertEqual(self.manifest_item["status"], "verified")
         self.assertEqual(self.history_record, self.record)
 
@@ -103,11 +107,15 @@ class ResidentialContractRecheckTests(unittest.TestCase):
         # must not make this historical batch expect an exact live suffix.
         self.assertEqual([row["id"] for row in appended[:2]], ["TW-20-005", ITEM_ID])
         self.assertIn(self.history_record, appended)
-        audit.validate_recheck_history(ROOT, self.history_record, self.item)
+        audit.validate_recheck_history(ROOT, latest, self.item)
 
         self.assertEqual(
             {check["url"] for check in self.review["source_checks"]},
             {self.sources[key]["url"] for key in self.item["source_ids"]},
+        )
+        self.assertEqual(
+            {check["url"] for check in self.record["source_checks"]},
+            {self.sources[key]["url"] for key in self.record["source_ids"]},
         )
 
     def test_2026_subsidy_deadline_and_contract_scope_are_explicit(self):
@@ -168,7 +176,7 @@ class ResidentialContractRecheckTests(unittest.TestCase):
         self.assertEqual(self.batch["source_bundle_path"], BUNDLE)
         bundle_sha = digest((ROOT / BUNDLE).read_bytes())
         self.assertEqual(bundle_sha, self.batch["source_bundle_sha256"])
-        self.assertEqual(bundle_sha, self.review["source_bundle_sha256"])
+        self.assertEqual(bundle_sha, self.record["source_bundle_sha256"])
         self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
         self.assertEqual(self.bundle["checked_at"], DATE)
         self.assertEqual({row[0] for row in self.bundle["sources"]}, {NEW_SOURCE_ID})
