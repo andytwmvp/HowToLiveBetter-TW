@@ -5,7 +5,7 @@ from body_renderer import body_blocks, reader_visible_text
 
 def check_wills_fraud_medical_recheck_browser(page, context, url, review):
     runtime = validate_runtime()
-    ids = {'TW-17-002', 'TW-17-004', 'TW-16-006', 'TW-24-001'}
+    ids = {'TW-17-002', 'TW-17-004', 'TW-16-006', 'TW-24-001', 'TW-21-004'}
     items = {item['id']: item for item in runtime['items']}
     sources = {source['id']: source for source in runtime['sources']}
     for width, height in ((1440, 1000), (390, 844)):
@@ -32,6 +32,7 @@ def check_wills_fraud_medical_recheck_browser(page, context, url, review):
         assert button.get_attribute('aria-pressed') == 'true'
         for key, needle in (
             ('TW-17-002', '2027-02-17起施行'),
+            ('TW-21-004', '7,217元'),
             ('TW-17-004', '先掛斷並用獨立管道查證'),
             ('TW-16-006', '2026-07-01'),
             ('TW-24-001', '立即撥119'),
