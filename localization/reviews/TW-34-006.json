@@ -1,16 +1,16 @@
 {
   "id": "TW-34-006",
-  "reviewer": "ChatGPT（AI協助查核臺灣主管機關、法規、產品標示及原始研究；未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-13",
-  "review_due_at": "2027-03-13",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch34/TW-34-006.md",
-  "target_sha256": "cd4f17118a47922178ecf71fe07895327265a3bf28fa431993a7a8b571e8dcb9",
-  "source_reviewed_sha256": "cd4f17118a47922178ecf71fe07895327265a3bf28fa431993a7a8b571e8dcb9",
-  "before_sha256": null,
-  "after_sha256": "cd4f17118a47922178ecf71fe07895327265a3bf28fa431993a7a8b571e8dcb9",
-  "source_bundle_path": "localization/tw-edition/sources/ch34-medication-safety-20261213.json",
-  "source_bundle_sha256": "be404fbc0356f1cd181518a68b8b1242eef8c12770be50792a485b1dc332464a",
+  "target_sha256": "f2ced7b0e574bd898395379dfca15f1b66285e615e6179a6b9971a0023e07e2d",
+  "source_reviewed_sha256": "f2ced7b0e574bd898395379dfca15f1b66285e615e6179a6b9971a0023e07e2d",
+  "before_sha256": "cd4f17118a47922178ecf71fe07895327265a3bf28fa431993a7a8b571e8dcb9",
+  "after_sha256": "f2ced7b0e574bd898395379dfca15f1b66285e615e6179a6b9971a0023e07e2d",
+  "source_bundle_path": "localization/tw-edition/sources/heartburn-emergency-recheck-20261218.json",
+  "source_bundle_sha256": "724afca10547871fc1427e47c134a5740b3331156e83a40cb2ddb01929aa086d",
   "source_checks": [
     {
       "source_id": "tw34_tfda_omeprazole_otc_060479",
@@ -65,13 +65,31 @@
       "supporting_passage": "樣本121,583人中16,664人自述胃食道逆流（13.7%）；研究對象與自述定義限制其全國代表性。",
       "accessed_at": "2026-12-13",
       "retrieval_method": "直接閱讀研究全文／摘要與方法、樣本和結果表，核對收案期間、年齡與排除條件、分子分母及自述定義；不把資料庫樣本當作全臺抽樣。"
+    },
+    {
+      "source_id": "tw02_hpa_heart_emergency",
+      "title": "國民健康署：心血管疾病發作時應大聲咳嗽才能救命？",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
+      "claim": "胸悶、喘不過氣、冒冷汗等疑似心肌梗塞症狀立即撥119，不以用力咳嗽自救。",
+      "supporting_passage": "編者摘要（非逐字引文）：直接核對國健署2020年發布的心肌梗塞求援說明。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接核對國健署2020年發布的心肌梗塞求援說明。"
+    },
+    {
+      "source_id": "vghtpe_acs_616_20261218",
+      "title": "臺北榮總：急性冠狀動脈症候群之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/616",
+      "claim": "急性冠狀動脈症候群可能有上腹部疼痛、噁心、冒冷汗、呼吸困難或暈厥，部分人胸痛不明顯。",
+      "supporting_passage": "編者摘要（非逐字引文）：閱讀衛教症狀段落；不以症狀自行確診或等待特定分鐘數。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "閱讀衛教症狀段落；不以症狀自行確診或等待特定分鐘數。"
     }
   ],
-  "localization_changes": "臺灣奧美拉唑產品分為指示藥與處方藥；只把衛部藥製字第060479號特定指示藥產品的18歲以上、早餐前20毫克及最多14天標示用於短期自我照護，不推及其他同成分藥品。 原作固定ID及來源版本保留；正文以臺灣產品、健保、急救或頭痛醫療情境獨立撰寫。",
-  "review_method": "首次正式發布。逐條核對原作固定ID、原始標題與正文、manifest原作版本及本批前未完成狀態；直接查讀臺灣官方法規、主管機關規定、產品許可／仿單及原始研究，記錄來源支持主張、資料日期、適用對象與限制。分開統計分母、行政規範及臨床診斷界線，檢查讀者在臺灣可實際採取的行動；沒有可信代表性發生率時不推估。本批是新稿首次發布，不計入歷史條目再審數。",
+  "localization_changes": "補強火燒心可能與心臟急症混淆的求援警訊，保留產品限定用法與研究母數。",
+  "review_method": "重讀正文與歷史審閱，核對台灣醫療衛教、危險警訊與統計適用界線。",
   "limits": [
-    "臺灣沒有可代表全國的奧美拉唑自我用藥暴露分母。胃食道逆流數據來自特定臺灣人體生物資料庫樣本的自述，不是全臺盛行率或用藥比例；產品標示只對該許可證適用。",
-    "本次為AI輔助來源查核與獨立撰寫，沒有取得具名專業審閱。"
+    "心臟急症可能沒有典型胸痛；症狀無法自行排除。",
+    "尚待胃腸及急診醫療專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "c87d3dbd7d54fb8e382be944fdb6321b526aca14e40c1e22750b8eaffdd7ae29",
@@ -81,9 +99,11 @@
     "tw34_tfda_medicine_classification_20250115",
     "tw34_nhi_er_triage_20231225",
     "ch01_nfa_ambulance_use_guide_2018",
-    "tw34_twb_gerd_study_2024"
+    "tw34_twb_gerd_study_2024",
+    "tw02_hpa_heart_emergency",
+    "vghtpe_acs_616_20261218"
   ],
-  "frequency_assessment": "未找到能估算臺灣民眾自行使用奧美拉唑比例的全國資料。臺灣人體生物資料庫研究為30至70歲、無癌症病史的特定參與者自述胃食道逆流盛行比例，不能代表全臺人口、年度新發病例或自我用藥頻率。",
+  "frequency_assessment": "未取得定義、期間及暴露分母一致的全台個人發生率；申報或通報量不能換算個人風險。",
   "statistics_assessed": [
     {
       "indicator": "臺灣人體生物資料庫參與者自述曾有胃食道逆流",
@@ -117,12 +137,11 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "消化醫學",
-      "臨床藥學",
-      "藥事"
+      "胃腸醫療",
+      "急診醫療"
     ],
     "status": "pending",
-    "reason": "本次為AI輔助來源核對與獨立撰寫，尚未取得具名且具資格的相關醫療／藥事專業人員審閱。"
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -144,5 +163,10 @@
     "effective_at": null,
     "note": "使用者應核對手上產品的當期許可證與仿單；未推定不同同成分產品版次相同。",
     "effective_date_note": "使用者應核對手上產品的當期許可證與仿單；未推定不同同成分產品版次相同。"
-  }
+  },
+  "prior_review_sha256": "b49a88051c41bd074983f3b333777d92629f0cb1cafcba382407bb36b471551f",
+  "prior_source_reviewed_sha256": "cd4f17118a47922178ecf71fe07895327265a3bf28fa431993a7a8b571e8dcb9",
+  "prior_reviewed_at": "2026-12-13",
+  "prior_review_due_at": "2027-03-13",
+  "taiwan_context": "自行購買胃藥前，若上腹或胸部不適伴冒冷汗、喘或暈厥，應立即求援。"
 }
