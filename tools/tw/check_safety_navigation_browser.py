@@ -5,7 +5,7 @@ from body_renderer import body_blocks, reader_visible_text
 
 def check_safety_navigation_browser(page, context, url, review):
     runtime = validate_runtime()
-    ids = {'TW-NAV-001','TW-NAV-002','TW-NAV-010','TW-NAV-012','TW-NAV-013'}
+    ids = {'TW-NAV-001','TW-NAV-002','TW-NAV-010','TW-NAV-012','TW-NAV-013','TW-16-012','TW-17-013'}
     items = {e['id']: e for e in runtime['items']}
     sources = {s['id']: s for s in runtime['sources']}
     for width, height in ((1440, 1000), (390, 844)):
