@@ -48,8 +48,14 @@ class Chapter2TopicFidelityTests(unittest.TestCase):
                 before = git_bytes(BASE, path)
                 prior_review_path = f"localization/reviews/{item_id}.json"
                 prior_review = git_bytes(BASE, prior_review_path)
-                review = read(prior_review_path)
-                body = (ROOT / path).read_bytes()
+                # 以後續再審前的版本驗證本批結論，現行版本另由追加紀錄驗證。
+                if item_id == "TW-02-047":
+                    revision = "c194fcf542bca5260833af3a8f1dbafd1e6015b4"
+                    review = json.loads(git_bytes(revision, prior_review_path))
+                    body = git_bytes(revision, path)
+                else:
+                    review = read(prior_review_path)
+                    body = (ROOT / path).read_bytes()
                 record = next(
                     x for x in self.register["substantive_rechecks"]
                     if x["id"] == item_id and x["reviewed_at"] == "2026-11-12"

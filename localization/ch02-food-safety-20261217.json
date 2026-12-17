@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "stage": "第2章食品保存與疑似中毒再審",
+  "baseline_main_sha": "c194fcf542bca5260833af3a8f1dbafd1e6015b4",
+  "reviewed_at": "2026-12-17",
+  "review_due_at": "2027-03-17",
+  "source_bundle_path": "localization/tw-edition/sources/ch02-food-safety-20261217.json",
+  "source_bundle_sha256": "c44cb2b9f72ee371de903d0176586192934e519430387488c34cb435c92770b6",
+  "new_source_ids": [
+    "tw02_taipei_coffee_mycotoxin_20261207",
+    "tw02_chshb_mycotoxin_bitter",
+    "tw02_vghtc_diarrhea_warning_20260521"
+  ],
+  "items": [
+    {
+      "id": "TW-02-046",
+      "title": "花生、堅果、米與穀物受潮發黴：整份丟棄，不挑掉黴點再吃",
+      "before_sha256": "5c7b10f7d47d2f4693c445fad4f748d7acff3c6a6389e4ac1a50ee44021d9030",
+      "after_sha256": "9f2a03688800840cefd4d94bbd680d57ae875c5a05ada579f5c5d49bc30c526c",
+      "prior_revision": "c194fcf542bca5260833af3a8f1dbafd1e6015b4",
+      "prior_reviewed_at": "2026-11-06",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ff4bf89d5d9f16bb96f7f64b8334be6ed4a0602bd0b1c0ed832fe60324a6c308",
+      "prior_review_due_at": "2027-02-06",
+      "prior_source_reviewed_sha256": "5c7b10f7d47d2f4693c445fad4f748d7acff3c6a6389e4ac1a50ee44021d9030",
+      "reviewed_at": "2026-12-17",
+      "review_due_at": "2027-03-17",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_tfda_mycotoxin_sample_2026",
+        "tw02_tfda_mycotoxin_guidance",
+        "tw02_taipei_coffee_mycotoxin_20261207",
+        "tw02_chshb_mycotoxin_bitter"
+      ],
+      "previous_source_ids": [
+        "tw02_tfda_mycotoxin_sample_2026",
+        "tw02_tfda_mycotoxin_guidance"
+      ],
+      "new_source_ids": [
+        "tw02_taipei_coffee_mycotoxin_20261207",
+        "tw02_chshb_mycotoxin_bitter"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_tfda_mycotoxin_sample_2026",
+        "tw02_tfda_mycotoxin_guidance"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=t634554&mid=267",
+          "claim": "食藥署刊載南投縣115年度市售食品真菌毒素抽驗結果。",
+          "supporting_passage": "南投縣衛生局於2026-07-30發布民國115年度市售堅果、花生、紅麴及澱粉製品38件均符合相關標準；資料只代表該縣市和抽驗品項。",
+          "accessed_at": "2026-11-06",
+          "retrieval_method": "直接讀取食藥署刊載的南投縣衛生局公告正文及發布日期，不當作全國隨機抽樣。"
+        },
+        {
+          "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=51094&sid=13694",
+          "claim": "食藥署說明高溫潮濕下真菌毒素風險及發黴食品處理方式。",
+          "supporting_passage": "食品發黴不可只丟棄可見黴點，應整份丟棄；黃麴毒素耐高溫，一般水煮、火炒或炊煮不易去除；開封食品以乾燥密封方式保存。",
+          "accessed_at": "2026-11-06",
+          "retrieval_method": "直接讀取食藥署食品衛教正文中風險、保存及處置段落。"
+        },
+        {
+          "source_id": "tw02_taipei_coffee_mycotoxin_20261207",
+          "title": "臺北市衛生局：115年度咖啡產品真菌毒素監測",
+          "url": "https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=t634801&mid=267",
+          "claim": "臺北市2026年抽驗25件咖啡產品均符合規定；公告說明防潮、異常丟棄及烘焙沖泡難完全去除毒素。",
+          "supporting_passage": "臺北市2026年抽驗25件咖啡產品均符合規定；公告說明防潮、異常丟棄及烘焙沖泡難完全去除毒素。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "直接查閱主管機關及公立醫院衛教頁面，核對適用情境及限制。"
+        },
+        {
+          "source_id": "tw02_chshb_mycotoxin_bitter",
+          "title": "彰化縣衛生局：認識食品中的黃麴毒素",
+          "url": "https://www.chshb.gov.tw/node/190922568",
+          "claim": "衛生局提醒發黴、蟲咬或有苦味的食物不要食用；苦味不能用來診斷毒素。",
+          "supporting_passage": "衛生局提醒發黴、蟲咬或有苦味的食物不要食用；苦味不能用來診斷毒素。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "直接查閱主管機關及公立醫院衛教頁面，核對適用情境及限制。"
+        }
+      ],
+      "frequency_assessment": "南投38件及臺北25件為不同地區、品項的行政抽驗，不可推估全臺或個人風險。",
+      "statistics_assessed": [
+        {
+          "topic": "南投縣市售食品真菌毒素抽驗",
+          "value": "38件均符合規定",
+          "unit": "件",
+          "period": "2026年",
+          "geographic_scope": "南投縣",
+          "population": "市售堅果、花生、紅麴及澱粉製品等",
+          "numerator": "38件符合規定",
+          "denominator": "38件抽驗產品",
+          "denominator_definition": "地方抽驗樣品",
+          "event_definition": "檢驗結果符合規定",
+          "data_type": "地方行政抽驗",
+          "limitations": "非全臺隨機抽樣，無個人暴露分母。",
+          "source_ids": [
+            "tw02_tfda_mycotoxin_sample_2026"
+          ],
+          "accessed_at": "2026-12-17"
+        },
+        {
+          "topic": "臺北市咖啡產品真菌毒素抽驗",
+          "value": "25件均符合規定",
+          "unit": "件",
+          "period": "2026年公布",
+          "geographic_scope": "臺北市",
+          "population": "市售咖啡產品",
+          "numerator": "25件符合規定",
+          "denominator": "25件抽驗產品",
+          "denominator_definition": "臺北市衛生局抽驗的咖啡產品",
+          "event_definition": "檢驗結果符合規定",
+          "data_type": "地方行政抽驗",
+          "limitations": "非全臺隨機抽樣，不能推估個人暴露或其他批次安全。",
+          "source_ids": [
+            "tw02_taipei_coffee_mycotoxin_20261207",
+            "tw02_chshb_mycotoxin_bitter"
+          ],
+          "accessed_at": "2026-12-17"
+        }
+      ],
+      "limits": [
+        "南投縣民國115年度38件市售商品抽驗只代表該縣、該年度及抽驗品項，不是全臺市場普查或家庭暴露分母；目前查閱的官方資料不足以估算一般家庭黃麴毒素暴露率。",
+        "本次為AI輔助逐項來源核對，未取得獨立食品安全、毒理或醫療專業審閱；不適症狀由醫療人員依個別暴露評估。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "食品安全",
+          "感染症",
+          "醫療"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-046.json",
+      "review_sha256": "ea5bb658cbf2b0c7adfbded801c953c0d380e912acc2400007380e9073baf1e0",
+      "source_reviewed_sha256": "9f2a03688800840cefd4d94bbd680d57ae875c5a05ada579f5c5d49bc30c526c",
+      "taiwan_context": "台灣潮濕環境的乾貨保存、咖啡保存與外食後疑似中毒的求援。",
+      "changes": "補入臺北市咖啡抽驗與保存提醒，說明苦味或異常時停止食用、不以試吃辨識，並保留地方抽驗限制。",
+      "previous_body": "<!-- TW-ID: TW-02-046 -->\n\n# 花生、堅果、米與穀物受潮發黴：整份丟棄，不挑掉黴點再吃\n\n## 適用情境與第一步\n\n臺灣天氣高溫潮濕，廚房、儲藏櫃或颱風後受潮的食品，可能出現黴斑、變色、異味或結塊。花生、玉米、米、穀物和堅果若已發黴，不要只挑掉看得見的部分、洗一洗或加熱後繼續吃；真菌毒素可能無法靠一般烹調去除。\n\n## 臺灣實作與下一步\n\n1. 購買時選擇來源清楚、包裝完整、製造日期較近的產品，依家中食用速度分量購買，避免長期囤放。開封後依產品標示保存，使用乾燥、清潔、密封的容器並放在陰涼乾燥處。\n2. 定期檢查米、花生、堅果、玉米、雜糧與乾貨；若看見黴斑、發現變色、異味、受潮或結塊，不要試吃確認，將受影響的整包丟棄，不挑除表面黴點。\n3. 檢查附近的乾貨、櫥櫃和密封容器，移除受潮來源並清潔、晾乾收納空間。若是完整包裝的市售食品，保留包裝、批號與購買資訊，先向販售業者或所在地衛生局反映，不再食用同批異常產品。\n4. 若有人吃下後不舒服，停止食用並就醫，帶上包裝或拍下品名、批號與保存狀況，協助醫療人員瞭解可能的暴露來源。\n\n## 成本與可期待的效益\n\n少量採買、標示開封日期及使用乾燥密封容器，通常不需購買特殊食品檢測器材。保存良好能減少受潮變質，但不能保證所有食品都不受汙染；已經發黴或有異味的食品，繼續挑選食用所省下的費用不值得承擔健康風險。\n\n## 限制與常見誤解\n\n南投縣衛生局於2026年（民國115年度）抽驗38件市售堅果、花生、紅麴及澱粉製品，結果均符合規定。這是南投縣的市售抽驗，只涵蓋單一縣市及特定品項，不是全臺市場普查或家庭食用量調查；也沒有個人暴露分母，不能據此估算個人風險或認為其他批次一定安全。目前沒有全國資料足以推估一般家庭攝取黃麴毒素的個人風險。\n\n有些真菌毒素耐高溫；烘烤、煮沸、沖洗或只去除可見黴斑，不能可靠去除汙染。外觀正常也不能保證所有部分都安全。若食品業者或主管機關發布特定批號回收，依公告停止食用並查詢所在地衛生局或食品藥物管理署資訊。\n\n## 參考資料\n\n[衛生福利部食品藥物管理署：115年度市售食品真菌毒素抽驗](https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=t634554&mid=267)\n\n[衛生福利部食品藥物管理署：黃麴毒素與食品選購、保存方式](https://www.fda.gov.tw/TC/siteListContent.aspx?id=51094&sid=13694)\n"
+    },
+    {
+      "id": "TW-02-047",
+      "title": "食安基本步驟與生淡水魚的中華肝吸蟲風險",
+      "before_sha256": "62c586410fb43adf97d5af5c169708d454fc19791e5589cdf6c9eb163d2552cf",
+      "after_sha256": "f5e84ff8cbcfe6f9d2e3fc9b930dfb83dbe5b091137c5e86853f16c1daf9d422",
+      "prior_revision": "c194fcf542bca5260833af3a8f1dbafd1e6015b4",
+      "prior_reviewed_at": "2026-11-12",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "268ebb4dc34934f09392e89b85eeac336fa92c9e922034ade233eaf69b954b62",
+      "prior_review_due_at": "2027-02-12",
+      "prior_source_reviewed_sha256": "62c586410fb43adf97d5af5c169708d454fc19791e5589cdf6c9eb163d2552cf",
+      "reviewed_at": "2026-12-17",
+      "review_due_at": "2027-03-17",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_tfda_food_poisoning_stats_2025",
+        "tw02_cdc_clonorchis_2019",
+        "tw02_tfda_food_safety_faq_20261106",
+        "tw02_vghtc_diarrhea_warning_20260521"
+      ],
+      "previous_source_ids": [
+        "tw02_tfda_food_poisoning_stats_2025",
+        "tw02_cdc_clonorchis_2019",
+        "tw02_tfda_food_safety_faq_20261106"
+      ],
+      "new_source_ids": [
+        "tw02_vghtc_diarrhea_warning_20260521"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_tfda_food_poisoning_stats_2025",
+        "tw02_cdc_clonorchis_2019",
+        "tw02_tfda_food_safety_faq_20261106"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639117646086696727&type=4",
+          "claim": "食藥署114年全國食品中毒月別及病因統計表列報案件數、患者數與死亡數。",
+          "supporting_passage": "官方4頁PDF第1頁表一標示民國114年、單位為案與人；總計通報案件1,212件、患者5,650人、死亡0人，未提供人口、餐次或個人暴露分母。",
+          "accessed_at": "2026-11-12",
+          "retrieval_method": "直接讀取食藥署統計PDF第1頁及表頭單位，區分通報案件、患者及死亡數。",
+          "source_id": "tw02_tfda_food_poisoning_stats_2025"
+        },
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/cB2H8oo48NseIM4O_5FZRA",
+          "claim": "疾管署疾病介紹頁說明中華肝吸蟲特定淡水魚傳播途徑並區分海水魚。",
+          "supporting_passage": "頁面指出食入生或未熟、含囊狀幼蟲的淡水魚可能感染；海水魚生魚片不會感染中華肝吸蟲；頁面未提供可估算目前全國病例頻率的統計。",
+          "accessed_at": "2026-11-12",
+          "retrieval_method": "直接讀取疾管署中華肝吸蟲疾病介紹內容，只採用傳播途徑資訊，不引用舊流行率或推算個人機率。",
+          "source_id": "tw02_cdc_clonorchis_2019"
+        },
+        {
+          "url": "https://www.fda.gov.tw/tc/siteContent.aspx?sid=2572",
+          "claim": "食藥署食品中毒常見問答提供疑似食品中毒定義與通報方式，以及危險溫度帶、加熱與冷藏條件、室溫放置時間及耐熱毒素限制。",
+          "supporting_passage": "問答說明同一餐點後有兩人以上出現相似症狀可疑似食品中毒；第7題說明7至60℃為危險溫度帶、食品加熱溫度需超過70℃、易腐食品建議5℃以下冷藏、調製後室溫不超過2小時，室溫超過32℃不超過1小時；第6題說明部分細菌毒素耐熱；第10題建議疑似案件就醫、保留剩餘食品並聯絡所在地衛生局。",
+          "accessed_at": "2026-11-12",
+          "retrieval_method": "直接讀取食藥署現行食品中毒常見問答第1、6、7及10題，核對疑似案件定義、保存與通報建議、溫度與時間限制。",
+          "source_id": "tw02_tfda_food_safety_faq_20261106"
+        },
+        {
+          "source_id": "tw02_vghtc_diarrhea_warning_20260521",
+          "title": "臺中榮總：認識腹瀉與就醫警訊",
+          "url": "https://ihealth.vghtc.gov.tw/media/1209",
+          "claim": "腹瀉不止、血便、發燒、劇烈腹痛、反覆嘔吐或脫水徵兆應儘速就醫。",
+          "supporting_passage": "腹瀉不止、血便、發燒、劇烈腹痛、反覆嘔吐或脫水徵兆應儘速就醫。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "直接查閱主管機關及公立醫院衛教頁面，核對適用情境及限制。"
+        }
+      ],
+      "frequency_assessment": "2025年食品中毒行政通報1,212件、患者5,650人，沒有餐次或個人暴露分母；中華肝吸蟲現行全臺感染頻率資料不足。",
+      "statistics_assessed": [
+        {
+          "topic": "台灣食品中毒行政通報",
+          "value": "1,212件、5,650名患者、0死亡",
+          "unit": "案件、患者、死亡人數",
+          "period": "2025年",
+          "geographic_scope": "台灣全國",
+          "population": "食品中毒行政通報案件及列計患者",
+          "numerator": "通報1,212件、列計患者5,650人、死亡0人",
+          "denominator": "無人口、餐次或個人暴露分母",
+          "event_definition": "食品中毒行政通報；病因未明不等於確認特定病原",
+          "data_type": "食藥署年度行政統計",
+          "source_ids": [
+            "tw02_tfda_food_poisoning_stats_2025"
+          ],
+          "accessed_at": "2026-11-06",
+          "limitations": "無暴露分母，不能換算個人發生率。"
+        },
+        {
+          "topic": "目前台灣中華肝吸蟲感染頻率",
+          "value": "沒有可用於估算目前全台頻率的資料",
+          "unit": "發生率／盛行率未能計算",
+          "period": "截至2026-11-12核對",
+          "geographic_scope": "台灣全國",
+          "population": "沒有可核對的近期全國同口徑調查",
+          "numerator": "沒有目前全國同定義病例數",
+          "denominator": "沒有適當人口或暴露分母",
+          "event_definition": "中華肝吸蟲感染",
+          "data_type": "疾管署疾病介紹頁；提供傳播途徑、不提供現行頻率",
+          "source_ids": [
+            "tw02_cdc_clonorchis_2019"
+          ],
+          "accessed_at": "2026-11-12",
+          "limitations": "不以歷史零星資料推估目前台灣個人風險。"
+        }
+      ],
+      "limits": [
+        "2025年通報案件、患者及死亡數沒有餐次或個人暴露分母，不能換算個人發生率。",
+        "疾管署疾病頁最後更新於2019年，只支持特定傳播途徑，沒有目前台灣全國病例頻率。",
+        "原作所稱經常食用即安排篩檢及服用指定藥物，不作為台灣通用建議；由醫師依暴露史與症狀評估。",
+        "2025年食品中毒通報案件及患者數沒有個人暴露分母；疾管署疾病頁只支持特定淡水魚傳播途徑且更新於2019年，不能估算目前全台感染頻率。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "食品安全",
+          "感染症",
+          "醫療"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-047.json",
+      "review_sha256": "d6d3186580d2609fef176753334c9d0fd1f6620cdf5d8f5c726585c9ec3b15d1",
+      "source_reviewed_sha256": "f5e84ff8cbcfe6f9d2e3fc9b930dfb83dbe5b091137c5e86853f16c1daf9d422",
+      "taiwan_context": "台灣潮濕環境的乾貨保存、咖啡保存與外食後疑似中毒的求援。",
+      "changes": "釐清食品中毒通報定義與就醫時機，單人有警訊也應就醫；區分淡水魚蝦暴露、海水魚與交叉汙染，補充緊急分流。",
+      "previous_body": "<!-- TW-ID: TW-02-047 -->\n\n# 食安基本步驟與生淡水魚的中華肝吸蟲風險\n\n## 適用情境與第一步\n\n便當、自助餐、外送餐點、家庭聚餐和自備餐食都可能因手部衛生、交叉汙染或保存溫度不當而造成食品中毒。準備餐點前後洗手，生食和熟食分開處理，食物充分加熱並盡快冷藏；若兩人以上吃過相同餐點後出現相似腸胃症狀，先就醫並聯絡發生地衛生局。\n\n## 臺灣實作與下一步\n\n1. 買菜、備餐及用餐前後以肥皂洗手；處理生肉、魚蝦和蛋之後，再處理熟食或即食食品前重新洗手。刀具、砧板、餐具和容器分開使用，生食汁液不要滴到熟食上。\n2. 生鮮食材保持冷藏，熟食趁新鮮食用；食物調製後不要在室溫放超過2小時。室溫超過32℃時，不要放超過1小時。熟食及易腐食品冷藏以5℃以下為宜；外帶或外送餐點如果不能儘快吃完，及早冷藏，不要長時間放在機車置物箱、車內或餐桌上。\n3. 料理時充分加熱；食藥署建議食品加熱溫度超過70℃。剩菜分裝後儘快冷藏，並依食品種類、包裝標示和冰箱實際溫度安排食用時間；冰箱不能取代清潔，生熟食仍要分開存放。\n4. 若兩人以上吃過相同餐點後出現相似嘔吐、腹瀉或腹痛，應就醫並聯絡發生地衛生局；保留剩餘食物（密封冷藏、不要冷凍）、包裝或收據，並提供用餐時間與同行者症狀，供衛生單位追查。若有人意識不清、嚴重虛弱或呼吸異常，撥119。\n\n## 成本與可期待的效益\n\n洗手、分開生熟食、留意保存溫度和及時冷藏，通常只需調整備餐流程與安排冰箱空間。外出用餐時選擇保存與衛生狀況良好的店家；不需要為每次用餐購買消毒產品或自行安排寄生蟲檢查。\n\n## 生淡水魚與中華肝吸蟲：特定暴露，不是所有生魚片\n\n疾管署指出，生食、未煮熟或保存不當的淡水魚、蝦，以及處理後未洗淨的刀具、砧板或餐具，都可能傳播中華肝吸蟲；其疾病介紹頁明確說明，列舉的海水魚生魚片不是這種寄生蟲的感染途徑。這不表示所有生魚片都沒有其他食品安全風險。該疾病頁最後更新於2019年，只能支持傳播方式，沒有提供足以估算目前台灣病例頻率的資料。曾吃過生淡水魚蝦或有持續腹痛、黃疸等狀況，向醫師說明飲食及旅遊史，由醫師評估是否需要檢查；不要自行服用驅蟲藥，也不因曾吃過一次就自行認定感染。\n\n## 發生情況與常見誤解\n\n食藥署114年（2025）食品中毒案件統計表列全臺通報1,212件、患者5,650人、死亡0人；這些是通報案件與患者人數，不是確診感染發生率或個人風險，資料也沒有吃過的餐次、人口或暴露分母。病因未明的通報案件不等於已確認特定病原。有些細菌產生的毒素耐熱；食物若已長時間放在不適當溫度，不能只靠重新加熱就認定安全。\n\n## 參考資料\n\n[衛生福利部食品藥物管理署：114年食品中毒案件統計表](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639117646086696727&type=4)\n\n[衛生福利部食品藥物管理署：食品中毒常見問答（危險溫度帶與保存方式）](https://www.fda.gov.tw/tc/siteContent.aspx?sid=2572)\n\n[衛生福利部疾病管制署：中華肝吸蟲感染症](https://www.cdc.gov.tw/Category/Page/cB2H8oo48NseIM4O_5FZRA)\n"
+    }
+  ]
+}

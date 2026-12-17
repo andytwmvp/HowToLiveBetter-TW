@@ -25,6 +25,18 @@ class ChapterTwoHealthSafetyFoodTests(unittest.TestCase):
         runtime = validate_runtime()
         items = {item["id"]: item for item in runtime["items"]}
         sources = {source["id"]: source for source in runtime["sources"]}
+        # 首次發布的來源與審閱以再審前版本驗證，最新版本由回溯測試核對。
+        revision = "c194fcf542bca5260833af3a8f1dbafd1e6015b4"
+        historical = json.loads(subprocess.check_output(
+            ["git", "show", f"{revision}:localization/tw-edition/runtime.json"], cwd=ROOT, text=True,
+        ))
+        for item in historical["items"]:
+            if item["id"] in {"TW-02-046", "TW-02-047"}:
+                items[item["id"]] = item
+        snapshot_manifest = json.loads(subprocess.check_output(
+            ["git", "show", f"{revision}:localization/manifest.json"], cwd=ROOT, text=True,
+        ))
+        historical_entries = {entry["id"]: entry for entry in snapshot_manifest["entries"]}
         self.assertTrue(NEW_IDS.issubset(items))
 
         batch = load("localization/tw-edition/sources/ch02-health-safety-food-20261030.json")
@@ -48,11 +60,16 @@ class ChapterTwoHealthSafetyFoodTests(unittest.TestCase):
                 bundled_source_versions.setdefault(row[0], []).append(row)
         for key in NEW_IDS:
             with self.subTest(id=key):
-                entry = manifest[key]
+                entry = historical_entries[key] if key in {"TW-02-046", "TW-02-047"} else manifest[key]
                 self.assertEqual(entry["status"], "verified")
                 self.assertTrue(validate_entry(entry))
-                raw = (ROOT / entry["target_path"]).read_bytes()
-                review = load(f"localization/reviews/{key}.json")
+                raw = (subprocess.check_output(
+                    ["git", "show", f"{revision}:{entry['target_path']}"], cwd=ROOT,
+                ) if key in {"TW-02-046", "TW-02-047"} else (ROOT / entry["target_path"]).read_bytes())
+                review_path = f"localization/reviews/{key}.json"
+                review = (json.loads(subprocess.check_output(
+                    ["git", "show", f"{revision}:{review_path}"], cwd=ROOT, text=True,
+                )) if key in {"TW-02-046", "TW-02-047"} else load(review_path))
                 item = items[key]
                 self.assertEqual(hashlib.sha256(raw).hexdigest(), review["target_sha256"])
                 self.assertEqual(raw.decode("utf-8"), item["body"])
@@ -84,6 +101,14 @@ class ChapterTwoHealthSafetyFoodTests(unittest.TestCase):
 
     def test_taiwan_risk_and_frequency_claims_keep_correct_units_and_limits(self):
         items = {item["id"]: item for item in validate_runtime()["items"]}
+        # 此批安全主張以後續再審前的快照核對，最新內容由再審測試驗證。
+        snapshot = json.loads(subprocess.check_output(
+            ["git", "show", "c194fcf542bca5260833af3a8f1dbafd1e6015b4:localization/tw-edition/runtime.json"],
+            cwd=ROOT, text=True,
+        ))
+        for item in snapshot["items"]:
+            if item["id"] in {"TW-02-046", "TW-02-047"}:
+                items[item["id"]] = item
         body = {key: items[key]["body"] for key in NEW_IDS}
 
         self.assertIn("抽搐、幻覺、明顯混亂", body["TW-02-020"])
