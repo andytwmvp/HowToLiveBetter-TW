@@ -1,16 +1,16 @@
 {
   "id": "TW-34-009",
-  "reviewer": "ChatGPT（AI協助查核臺灣主管機關、法規、產品標示及原始研究；未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-13",
-  "review_due_at": "2027-03-13",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch34/TW-34-009.md",
-  "target_sha256": "bc12788f508394692effb79f7b6f7b673b7cfc85a9e2f680fee29da0091282ec",
-  "source_reviewed_sha256": "bc12788f508394692effb79f7b6f7b673b7cfc85a9e2f680fee29da0091282ec",
-  "before_sha256": null,
-  "after_sha256": "bc12788f508394692effb79f7b6f7b673b7cfc85a9e2f680fee29da0091282ec",
-  "source_bundle_path": "localization/tw-edition/sources/ch34-medication-safety-20261213.json",
-  "source_bundle_sha256": "be404fbc0356f1cd181518a68b8b1242eef8c12770be50792a485b1dc332464a",
+  "target_sha256": "ed3edb1b9e877ac7a9852218f7472b720fb0b7934b6651c13d870ad8cb490a70",
+  "source_reviewed_sha256": "ed3edb1b9e877ac7a9852218f7472b720fb0b7934b6651c13d870ad8cb490a70",
+  "before_sha256": "bc12788f508394692effb79f7b6f7b673b7cfc85a9e2f680fee29da0091282ec",
+  "after_sha256": "ed3edb1b9e877ac7a9852218f7472b720fb0b7934b6651c13d870ad8cb490a70",
+  "source_bundle_path": "localization/tw-edition/sources/headache-emergency-recheck-20261218.json",
+  "source_bundle_sha256": "0285b9c9fda13ad199da2601d16f1a8f8f3ba9060bb7dab23a50d14bd11530a8",
   "source_checks": [
     {
       "source_id": "tw34_ichd3_moh_2018",
@@ -119,13 +119,22 @@
       "supporting_passage": "回顧表列成人3,377名樣本、108名慢性每日頭痛與37名舊標準過度使用；青少年24名舊標準個案中，較嚴格標準為6名。",
       "accessed_at": "2026-12-13",
       "retrieval_method": "核對期刊公開摘要與研究回顧可讀欄位，對照其中所列原始樣本、舊ICHD-2與Silberstein–Lipton分類差異；不視為現行全國調查。"
+    },
+    {
+      "source_id": "csh_headache_imaging_202404",
+      "title": "中山醫學大學附設醫院：頭痛一定要做電腦斷層或核磁共振檢查嗎？",
+      "url": "https://web.csh.org.tw/web/cshnews/?p=183",
+      "claim": "突然達到高峰的劇烈頭痛、神經學症狀及頭痛型態改變需要儘速就醫評估。",
+      "supporting_passage": "編者摘要（非逐字引文）：直接閱讀2024年醫院衛教，核對雷擊頭痛及其他需評估的警訊。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀2024年醫院衛教，核對雷擊頭痛及其他需評估的警訊。"
     }
   ],
-  "localization_changes": "區分ICHD-3診斷分類門檻與一般用藥安全建議；成人急性偏頭痛的臺灣2026指引不宜超過每週兩天急性治療，但不外推至所有疼痛、藥物或年齡。 原作固定ID及來源版本保留；正文以臺灣產品、健保、急救或頭痛醫療情境獨立撰寫。",
-  "review_method": "首次正式發布。逐條核對原作固定ID、原始標題與正文、manifest原作版本及本批前未完成狀態；直接查讀臺灣官方法規、主管機關規定、產品許可／仿單及原始研究，記錄來源支持主張、資料日期、適用對象與限制。分開統計分母、行政規範及臨床診斷界線，檢查讀者在臺灣可實際採取的行動；沒有可信代表性發生率時不推估。本批是新稿首次發布，不計入歷史條目再審數。",
+  "localization_changes": "將突發且前所未有的劇烈頭痛列為立即119求援，區分其他需儘速就醫的頭痛型態變化。",
+  "review_method": "重讀正文與歷史審閱，核對台灣醫療衛教、危險警訊與統計適用界線。",
   "limits": [
-    "臺灣現有頭痛及藥物過度使用資料為1997–2000年的區域或學校樣本，採舊診斷標準，不能代表目前全臺盛行率或個人風險。2026每週兩日建議限成人急性偏頭痛治療，不等同ICHD-3診斷門檻。",
-    "本次為AI輔助來源查核與獨立撰寫，沒有取得具名專業審閱。"
+    "舊區域調查不能代表目前全臺盛行率；無法從頭痛程度自行判斷病因。",
+    "尚待神經內科及急診醫療專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "0e902bc115ac44fc6a623ade2405fb14f805f3970242543c8685609c0a41297b",
@@ -141,9 +150,10 @@
     "ch01_nfa_ambulance_use_guide_2018",
     "tw34_taipei_community_headache_2001",
     "tw34_taiwan_adolescent_headache_2006",
-    "tw34_taiwan_moh_review_2008"
+    "tw34_taiwan_moh_review_2008",
+    "csh_headache_imaging_202404"
   ],
-  "frequency_assessment": "臺灣舊社區／學校調查可描述當時特定樣本與舊分類，無法代表目前全臺。尚未找到採ICHD-3且具全國代表性的臺灣盛行率資料；不得用舊樣本推算個人發生率。",
+  "frequency_assessment": "未取得定義、期間及暴露分母一致的全台個人發生率；申報或通報量不能換算個人風險。",
   "statistics_assessed": [
     {
       "indicator": "大臺北成人社區慢性每日頭痛與藥物過度使用頭痛（舊Silberstein–Lipton分類）",
@@ -201,12 +211,11 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "神經內科／頭痛醫學",
-      "臨床藥學",
-      "藥事"
+      "胃腸醫療",
+      "急診醫療"
     ],
     "status": "pending",
-    "reason": "本次為AI輔助來源核對與獨立撰寫，尚未取得具名且具資格的相關醫療／藥事專業人員審閱。"
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -228,5 +237,10 @@
     "effective_at": null,
     "note": "2026指引的發表日期為2026-09-11（期刊卷期2026-11）；未稱為法規或法律施行日。",
     "effective_date_note": "2026指引的發表日期為2026-09-11（期刊卷期2026-11）；未稱為法規或法律施行日。"
-  }
+  },
+  "prior_review_sha256": "6c55f48f7790d4da2ff5e826413b846a9baa0aa86644a451753934705692ad05",
+  "prior_source_reviewed_sha256": "bc12788f508394692effb79f7b6f7b673b7cfc85a9e2f680fee29da0091282ec",
+  "prior_reviewed_at": "2026-12-13",
+  "prior_review_due_at": "2027-03-13",
+  "taiwan_context": "突然前所未有的劇烈頭痛可能需要緊急救護，勿自行騎車或開車。"
 }
