@@ -1,47 +1,87 @@
 {
   "id": "TW-26-011",
-  "reviewer": "ChatGPT（AI輔助來源核對；非獨立法律、支付、稅務、個資或資安專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-17",
-  "review_due_at": "2026-12-31",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch26/TW-26-011.md",
-  "target_sha256": "07243e5e1aea7423b1e55dbbdc64cd7a726b0d2a8d68abf2f2836f231b4d918a",
+  "target_sha256": "269a8bc4bc0a31088cabcd99f8da8b0a813d186db89e2a712a0e669cbdc3db6c",
   "source_checks": [
     {
-      "url": "https://www.nics.nat.gov.tw/cybersecurity_resources/reference_guide/Common_Standards/",
-      "claim": "TW-26-011：提供系統安全、備援、事件應變與營運持續等實務參考；不等於所有民間小站都有相同法定標準，也不保證付贖金可恢復。",
-      "supporting_passage": "編者摘要（非逐字引文）：提供系統安全、備援、事件應變與營運持續等實務參考；不等於所有民間小站都有相同法定標準，也不保證付贖金可恢復。",
-      "accessed_at": "2026-10-17",
-      "retrieval_method": "官方指定條文、說明或指引；沿用既有來源者核對本章適用範圍，未讀附件不作依據。"
+      "source_id": "tw26_sme_cyber_202603",
+      "title": "資通安全署：中小企業基本資安防護指引",
+      "url": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/1rpP5Mb1iyZwZUF",
+      "claim": "指引建議帳號管理、資料備份及還原演練；可作為中小企業自檢參考。",
+      "supporting_passage": "指引建議帳號管理、資料備份及還原演練；可作為中小企業自檢參考。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接核對公開條文、指引或問答。"
     },
     {
-      "url": "https://www.sme.gov.tw/article-tw-2391-11626",
-      "claim": "TW-26-011：本批核對公開指引對機密、個資、判斷責任及機關作業限制；適用對象不能擴張成所有私人的法定禁令。",
-      "supporting_passage": "編者摘要（非逐字引文）：本批核對公開指引對機密、個資、判斷責任及機關作業限制；適用對象不能擴張成所有私人的法定禁令。",
-      "accessed_at": "2026-10-17",
-      "retrieval_method": "官方指定條文、說明或指引；沿用既有來源者核對本章適用範圍，未讀附件不作依據。"
+      "source_id": "tw26_cyber_act",
+      "title": "資通安全管理法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+      "claim": "第3條定義公務機關及特定非公務機關，適用義務須依機關與業務判斷。",
+      "supporting_passage": "第3條定義公務機關及特定非公務機關，適用義務須依機關與業務判斷。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接核對公開條文、指引或問答。"
     },
     {
+      "source_id": "tw26_cloud_faq",
+      "title": "資通安全署：雲端服務適用範圍問答",
+      "url": "https://moda.gov.tw/ACS/laws/faq/28/744",
+      "claim": "問答說明政府機關使用雲端服務的限制與指引適用範圍。",
+      "supporting_passage": "問答說明政府機關使用雲端服務的限制與指引適用範圍。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接核對公開條文、指引或問答。"
+    },
+    {
+      "source_id": "pdpa",
+      "title": "個人資料保護法：權利、必要性、告知及非公務機關蒐用",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
-      "claim": "TW-26-011：本批核對第2、3、5、8、10、11、13、14、19、20條；不把全部最新修正當成已施行。",
-      "supporting_passage": "編者摘要（非逐字引文）：本批核對第2、3、5、8、10、11、13、14、19、20條；不把全部最新修正當成已施行。",
-      "accessed_at": "2026-10-17",
-      "retrieval_method": "官方指定條文、說明或指引；沿用既有來源者核對本章適用範圍，未讀附件不作依據。"
+      "claim": "個資法2025年11月11日部分修正施行日期由行政院定之；現行蒐集、告知及安全維護義務須查有效條文。",
+      "supporting_passage": "個資法2025年11月11日部分修正施行日期由行政院定之；現行蒐集、告知及安全維護義務須查有效條文。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "核對法規生效狀態及現行第8、19、27條，修正條文施行日期另定。"
     }
   ],
-  "localization_changes": "按臺灣支付、稅籍、消保、著作權、兒少、個資及資安情境重寫；草案與法定義務分開。",
-  "review_method": "AI輔助逐條對讀官方來源與適用範圍，非獨立專業簽證。",
+  "localization_changes": "補充網站類型、備份隔離與還原演練、費用及資料交接，改採可直接核對的中小企業指引，區分公私部門法律適用。",
+  "review_method": "重讀正文及歷史紀錄，核對官方指引、法規適用與資料復原步驟。",
   "limits": [
-    "個資法2025年部分修正尚待施行，不能把新第12條通報機制當現行全部業者共同時限。",
-    "第三方支付能量登錄與電子支付許可、消保7日解除與數位內容例外均須個別判斷。",
-    "2026自動續約預告及政府資安參考指引不得冒稱現行所有民間業者強製法規。"
+    "不同業務與資料類型的法定義務須個別確認。",
+    "尚待資安及個資法律專業審閱。"
   ],
-  "source_reviewed_sha256": "80d78c97057eb102368b345bb27d84cc6b68df217214a5722163c667b1aec914",
+  "source_reviewed_sha256": "269a8bc4bc0a31088cabcd99f8da8b0a813d186db89e2a712a0e669cbdc3db6c",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v6",
     "before_sha256": "80d78c97057eb102368b345bb27d84cc6b68df217214a5722163c667b1aec914",
     "after_sha256": "07243e5e1aea7423b1e55dbbdc64cd7a726b0d2a8d68abf2f2836f231b4d918a",
     "before_reader_sha256": "64bb5905db8fcdf9f5702f0bc7a08a6853045c4ce52cf41008fbcc9489e0f67e",
     "after_reader_sha256": "cd7dc199a2143534c51c441d170865f5319652d63e7fbd1606a4ab36b60fdc01"
-  }
+  },
+  "prior_review_sha256": "8d7f777f53ea3242dc60b87c0941de51a4c507d3d5b9864be3c7899e175f2771",
+  "prior_source_reviewed_sha256": "07243e5e1aea7423b1e55dbbdc64cd7a726b0d2a8d68abf2f2836f231b4d918a",
+  "prior_reviewed_at": "2026-10-17",
+  "prior_review_due_at": "2026-12-31",
+  "before_sha256": "07243e5e1aea7423b1e55dbbdc64cd7a726b0d2a8d68abf2f2836f231b4d918a",
+  "after_sha256": "269a8bc4bc0a31088cabcd99f8da8b0a813d186db89e2a712a0e669cbdc3db6c",
+  "source_ids": [
+    "pdpa",
+    "tw26_sme_cyber_202603",
+    "tw26_cyber_act",
+    "tw26_cloud_faq"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/web-hosting-recheck-20261218.json",
+  "source_bundle_sha256": "126b8906ce9d58173653bebd1c5cb1d6b31610236558fe57a68348c5465d4646",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "資安",
+      "個資法律"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
+  },
+  "frequency_assessment": "本篇為選擇與復原規劃，沒有可比較各種主機方案的全國停機機率分母；不得以資安通報數推算單一網站風險。",
+  "taiwan_context": "台灣小店及個人網站可能採靜態代管或會員服務，應依資料類型、停機容忍度及委外責任選擇。"
 }
