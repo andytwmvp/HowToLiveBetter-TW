@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "stage": "住宿式服務補助跨年度銜接再審",
+  "baseline_main_sha": "3b6a87f371c60123e14d63eb28c66bf3701f06d5",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "source_bundle_path": "localization/tw-edition/sources/tw17-residential-continuity-20261218.json",
+  "source_bundle_sha256": "228bfe7769c13bfbaa5b433bf5e116c2fc6e0ec82ac90538bf18b09a36397257",
+  "new_source_ids": [
+    "care_taipei_residential_subsidy_2026",
+    "care_residential_subsidy_approved_20260828"
+  ],
+  "items": [
+    {
+      "id": "TW-17-011",
+      "title": "入住長照機構先查立案、服務與書面契約，押金按類型核對",
+      "before_sha256": "1523ddeb81fbd0195e634c50c9c9fc5b8840408dce76a43a12404d822fc20de5",
+      "after_sha256": "cb00c4c2c6f1bcab5bc3d94b748d0176305235eae9f917fca495e74a527d061d",
+      "prior_revision": "3b6a87f371c60123e14d63eb28c66bf3701f06d5",
+      "prior_reviewed_at": "2026-12-09",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "52c86f82a036587927f686afe9c128c6abe96384acad3acf3a0000aabc05fc39",
+      "prior_review_due_at": "2026-12-17",
+      "prior_source_reviewed_sha256": "1523ddeb81fbd0195e634c50c9c9fc5b8840408dce76a43a12404d822fc20de5",
+      "reviewed_at": "2026-12-18",
+      "review_due_at": "2027-03-18",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch17_facilitycontract",
+        "ch17_contractrefund",
+        "ch17_institution",
+        "care_residential_contract",
+        "ch17_ltc_law_contract_rights",
+        "ch17_ltc_gis_map",
+        "care_ltc_residential_subsidy_2026",
+        "care_ltc_residential_subsidy_faq_20261019",
+        "care_taipei_residential_subsidy_2026",
+        "care_residential_subsidy_approved_20260828"
+      ],
+      "previous_source_ids": [
+        "ch17_facilitycontract",
+        "ch17_contractrefund",
+        "ch17_institution",
+        "care_residential_contract",
+        "ch17_ltc_law_contract_rights",
+        "ch17_ltc_gis_map",
+        "care_ltc_residential_subsidy_2026",
+        "care_ltc_residential_subsidy_faq_20261019"
+      ],
+      "new_source_ids": [
+        "care_taipei_residential_subsidy_2026",
+        "care_residential_subsidy_approved_20260828"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch17_facilitycontract",
+        "ch17_contractrefund",
+        "ch17_institution",
+        "care_residential_contract",
+        "ch17_ltc_law_contract_rights",
+        "ch17_ltc_gis_map",
+        "care_ltc_residential_subsidy_2026",
+        "care_ltc_residential_subsidy_faq_20261019"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch17_facilitycontract",
+          "url": "https://1966.gov.tw/LTC/cp-6440-78036-207.html",
+          "claim": "長照機構依長期照顧服務法第42條與使用者、家屬或支付費用者簽訂書面契約；住宿、居家和社區服務的契約規範分開。",
+          "supporting_passage": "衛福部1966長照專區契約頁於2025-06-05更新，列出住宿、居家與社區契約範本及2024-03-15正式公告附件。",
+          "accessed_at": "2026-12-09",
+          "retrieval_method": "2026-12-09直接閱讀衛福部1966長照契約專頁，確認更新日期、長照服務法第42條依據及不同服務類型的附件。"
+        },
+        {
+          "source_id": "ch17_contractrefund",
+          "url": "https://www.moj.gov.tw/2204/2473/2492/209014/post",
+          "claim": "法務部長照契約說明頁作為補充查詢入口；本次未取得可核對的正文內容，押金、終止與退費細節不以此頁作為依據。",
+          "supporting_passage": "2026-12-09瀏覽器擷取僅顯示導覽區，未取得可核對的正文；本次不以該頁支持具體法律主張。住宿式長照契約細節另以行政院所載衛福部正式公告PDF核對。",
+          "accessed_at": "2026-12-09",
+          "retrieval_method": "嘗試直接讀取法務部說明頁，但頁面擷取未提供正文；未把無法取得內容記為已讀。具體押金及退費主張改由行政院正式公告附件支持。"
+        },
+        {
+          "source_id": "ch17_institution",
+          "url": "https://www.mohw.gov.tw/CLU/cp-6620-75709-1.html",
+          "claim": "衛福部提供老人福利機構查詢、評鑑與輔導查核入口；查詢結果不能保證即時床位或個別機構目前品質。",
+          "supporting_passage": "衛福部福利專頁提供全國老人福利機構查詢、老人福利機構評鑑與輔導查核表入口；用途是辨識和查詢，不取代所在地主管機關確認立案與當下服務狀態。",
+          "accessed_at": "2026-12-09",
+          "retrieval_method": "2026-12-09直接閱讀衛福部福利專頁及其查詢／評鑑連結清單，未將查詢頁解讀為即時床位或品質保證。"
+        },
+        {
+          "source_id": "care_residential_contract",
+          "url": "https://www.ey.gov.tw/File/9EF94BA07ED95416?A=C",
+          "claim": "住宿式長照自費方案二保證金為1至2個月長期照顧費、存入機構名義金融機構專戶；契約原則至少3日審閱；特定安全或健康危害可直接終止，費用與保證金依規定於7個工作日內退還。",
+          "supporting_passage": "衛福部2024-03-15公告並同日生效的正式PDF載明方案二保證金最少1個月、最高2個月並由機構名義專戶保管；至少3日審閱原則；居住或生活處所危害安全或健康時得直接終止；契約終止後7個工作日內按規定退費及返還保證金。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "2026-12-18重新閱讀行政院所載正式公告PDF第2、4、6頁，核對適用方案、審閱、保證金、終止及退費。"
+        },
+        {
+          "source_id": "ch17_ltc_law_contract_rights",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070040",
+          "claim": "長期照顧服務法第3、35、39、42、45條分別支持長照定義、機構收費核定、主管機關監督評鑑、書面契約及陳情申訴調處主張。",
+          "supporting_passage": "現行法規資料庫：第3條定義長照；第35條規定收費項目及金額應報所在地主管機關核定；第39條規定主管機關輔導、監督、考核、檢查及評鑑；第42條規定書面契約；第45條規定陳情、申訴及調處。法規頁標示最近修正日期2021-06-09。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "2026-12-18重新閱讀全國法規資料庫現行全文第3、35、39、42、45條及修正日期。",
+          "title": "長期照顧服務法第3、35、39、42、45條"
+        },
+        {
+          "source_id": "ch17_ltc_gis_map",
+          "url": "https://ltcpgis.mohw.gov.tw/",
+          "claim": "衛福部長照地圖是依地區尋找附近長照資源的入口，不保證即時床位、入住資格、品質或機構立案狀態。",
+          "supporting_passage": "衛福部1966專頁目前仍連結長照地理資訊地圖；本次瀏覽工具無法直接開啟地圖，因此不對即時功能或查詢結果作新主張，並保留地圖資料不等於即時床位或許可保證的限制。",
+          "accessed_at": "2026-12-09",
+          "retrieval_method": "由2026-12-09可讀取的衛福部1966專頁確認官方地圖連結；嘗試直接開啟地圖未成功，本次不宣稱已驗證地圖內部功能。"
+        },
+        {
+          "source_id": "care_ltc_residential_subsidy_2026",
+          "url": "https://1966.gov.tw/LTC/cp-6457-69925-207.html",
+          "claim": "衛福部2026年度住宿式服務使用者補助自2026年起按月認列，符合方案資格者最高每月新臺幣15,000元、全年最高180,000元。",
+          "supporting_passage": "衛福部1966頁更新時間為2026-11-02，說明自115年度起最高每月15,000元、每年180,000元，並採按月認列及分兩期撥付；詳細資格依方案及民眾版FAQ。",
+          "accessed_at": "2026-12-09",
+          "retrieval_method": "2026-12-09直接讀取衛福部1966方案頁，核對更新日期、年度補助金額、按月認列與兩期撥付說明。"
+        },
+        {
+          "source_id": "care_ltc_residential_subsidy_faq_20261019",
+          "url": "https://www.mohw.gov.tw/dl-102600-e2676cd5-c570-41fd-8f29-0e1921ca8efe.html",
+          "claim": "2026年度期限及2027年以後持續入住、轉住、新申請起算及逐案申請規則依衛福部問答集。",
+          "supporting_passage": "Q18至Q22說明實際入住後申請、申請書日期、轉住須重申請及受理機關；Q28為2026年度第二階段期限；Q30至Q32說明按月認列、住院限制、續住免重申請條件及機構協助送件。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "2026-12-18直接閱讀衛福部2026-10-19民眾版問答集Q1、Q4、Q18至Q22、Q26至Q32，區分年度期限與後續年度續住規則。"
+        },
+        {
+          "source_id": "care_taipei_residential_subsidy_2026",
+          "title": "臺北市社會局：住宿式服務機構使用者補助申請說明",
+          "url": "https://dosw.gov.taipei/cp.aspx?n=e043bcdd5fd99a44&s=C23A6DEA783EC9C8",
+          "claim": "臺北市說明按月認列、住院日數限制、補助金額與同性質補助限制。",
+          "supporting_passage": "臺北市頁面列實際入住達當月日曆天數半數、住院達半數不認列，並列各資格金額及同性質補助限制；不同縣市仍須向所在地政府確認。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "2026-12-18直接閱讀臺北市社會局申請說明；地方窗口及適用範圍須依實際機構所在地確認。"
+        },
+        {
+          "source_id": "care_residential_subsidy_approved_20260828",
+          "title": "衛福部：住宿式服務機構使用者補助方案核定本",
+          "url": "https://www.mohw.gov.tw/dl-102464-0fdda332-2964-4525-a998-cb55761c255c.html",
+          "claim": "2026年8月28日核定本列方案期程至2028年底，適用機構、資格、按月認列、住院限制、2026年過渡保障及每年第二次檢核受理期限12月16日。",
+          "supporting_passage": "核定本第4至6頁列期程及資格，第10至11頁規定每年分兩次檢核，第二次受理期限至當年度12月16日。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "直接閱讀2026-08-28核定本第4至7頁，核對期程、資格及按月認列。"
+        }
+      ],
+      "frequency_assessment": "截至2026-12-18，檢視衛福部長照統計入口及前次年報查核紀錄，未找到可同時辨識機構法律類型、特定事件及住民暴露人年之全國照護傷害或不當收費發生率；不以申訴或裁罰件數估計個人風險。",
+      "statistics_assessed": [
+        {
+          "kind": "frequency_not_estimated",
+          "topic": "台灣住宿式長照機構住民遭遇照護傷害或不當收費的個人風險",
+          "value": null,
+          "unit": null,
+          "period": "截至2026-12-09查核",
+          "geographic_scope": "台灣全國",
+          "population": "住宿式長照機構及其住民；不含未能同時分類之其他機構法律類型",
+          "numerator": null,
+          "denominator": null,
+          "denominator_definition": "未找到能依機構法律類型、住民人數或住民人年，以及同一特定事件定義連結計算的全國分母。",
+          "event_definition": "照護傷害與不當收費各自缺乏可與全國住民暴露資料連結且一致的事件定義；申訴或裁罰件數不等同全部事件。",
+          "data_type": "資料不足；官方機構供給或服務量統計不是受害事件發生率資料。",
+          "source_ids": [
+            "ch17_institution",
+            "care_ltc_residential_subsidy_2026"
+          ],
+          "accessed_at": "2026-12-09",
+          "limitations": "沒有適當分子及分母，不計算發生率、盛行率或個人機率；各機構法律類型、服務量及通報方式不同。"
+        }
+      ],
+      "limits": [
+        "2026年度第二階段期限已過。核定本列每年12月16日為第二次檢核受理期限，後續仍須查當年度公告。續住須符合原機構、資格未變及前年度12月資格條件；新入住與轉住須確認申請。",
+        "押金、契約審閱、終止與退費規則只依住宿式長照正式契約適用範圍說明，不能直接套用至護理之家、老人福利機構或所有補助服務。",
+        "未找到可將一致事件定義、機構法類型與住民暴露期間連結的全國照護傷害或不當收費發生率；申訴、裁罰及機構數不能換算個人風險。",
+        "長照地圖、機構清冊和評鑑資訊不是即時床位、許可狀態或個別照護品質保證。",
+        "尚未取得長照政策、社工、機構照護或法律專業人士獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "長照政策與補助實務",
+          "老人社會工作",
+          "住宿機構照護與安全",
+          "消費者契約法律"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-17-011.json",
+      "review_sha256": "51beb0f47691695de11d19f364e140a6d177ceb201a4adfd898aafd29b7d59ce",
+      "source_reviewed_sha256": "cb00c4c2c6f1bcab5bc3d94b748d0176305235eae9f917fca495e74a527d061d",
+      "taiwan_context": "台灣住宿式照護家庭跨年度續住、轉住與補助申請，依機構所在地及個案資格核定。",
+      "changes": "核對2026年期限後的續住與轉住條件，補入按月認列、住院限制及申請資料；保留契約適用範圍與專業審閱限制。",
+      "source_bundle_path": "localization/tw-edition/sources/tw17-residential-continuity-20261218.json",
+      "source_bundle_sha256": "228bfe7769c13bfbaa5b433bf5e116c2fc6e0ec82ac90538bf18b09a36397257"
+    }
+  ]
+}

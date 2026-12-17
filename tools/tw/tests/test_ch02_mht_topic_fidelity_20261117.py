@@ -68,8 +68,15 @@ class MenopauseTopicFidelityTests(unittest.TestCase):
         cls.coverage = read("localization/tw-edition/coverage.json")
         cls.register = read(REGISTER_PATH)
         cls.article_bytes = (ROOT / ARTICLE).read_bytes()
+        # 首次發布檢查固定在後續再審前的已提交版本。
+        revision = "d51ed38fd4f3fae3551455473f46532efdcad6db"
+        snapshot = json.loads(git_show(revision, "localization/tw-edition/runtime.json"))
+        manifest = json.loads(git_show(revision, "localization/manifest.json"))
+        cls.item = next(i for i in snapshot["items"] if i["id"] == ITEM_ID)
+        cls.manifest[ITEM_ID] = next(i for i in manifest["entries"] if i["id"] == ITEM_ID)
+        cls.review = json.loads(git_show(revision, REVIEW_PATH))
+        cls.article_bytes = git_show(revision, ARTICLE)
         cls.body = cls.article_bytes.decode("utf-8")
-        cls.item = cls.items[ITEM_ID]
 
     def test_baseline_first_publication_and_prior_draft_are_traceable(self):
         base_manifest = json.loads(git_show(BASE, "localization/manifest.json"))

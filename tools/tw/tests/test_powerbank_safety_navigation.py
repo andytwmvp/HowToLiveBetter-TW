@@ -51,6 +51,7 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
         cls.item = cls.items[ITEM_ID]
         cls.review = read_json("localization/reviews/TW-NAV-012.json")
         cls.bundle = read_json(SOURCE_BUNDLE)
+        cls.prior_review = read_at("e81d7af79dad3b9e6000b3b94a6cf9574ecd370e", "localization/reviews/TW-NAV-012.json")
         cls.markdown_path = ROOT / cls.item["target_path"]
         cls.markdown_bytes = cls.markdown_path.read_bytes()
         cls.markdown = cls.markdown_bytes.decode("utf-8")
@@ -59,26 +60,31 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
         digest = hashlib.sha256(self.markdown_bytes).hexdigest()
         self.assertEqual(self.markdown, self.item["body"])
         self.assertEqual(self.item["review_status"], "source_checked")
-        self.assertEqual(self.item["reviewed_at"], "2026-12-07")
-        self.assertEqual(self.item["review_due_at"], "2027-03-07")
+        self.assertEqual(self.item["reviewed_at"], self.review["reviewed_at"])
+        self.assertEqual(self.prior_review["reviewed_at"], "2026-12-07")
+        self.assertEqual(self.item["review_due_at"], self.review["review_due_at"])
+        self.assertEqual(self.prior_review["review_due_at"], "2027-03-07")
         self.assertEqual(self.review["target_sha256"], digest)
         self.assertEqual(self.review["source_reviewed_sha256"], digest)
         self.assertEqual(self.review["source_ids"], self.item["source_ids"])
-        self.assertEqual(set(self.item["source_ids"]), SOURCE_IDS)
-        self.assertEqual(self.review["source_bundle_path"], SOURCE_BUNDLE)
+        self.assertEqual(set(self.prior_review["source_ids"]), SOURCE_IDS)
+        self.assertTrue(SOURCE_IDS.issubset(self.item["source_ids"]))
+        self.assertEqual(self.prior_review["source_bundle_path"], SOURCE_BUNDLE)
+        current_bundle = self.review["source_bundle_path"]
         self.assertEqual(
             self.review["source_bundle_sha256"],
-            hashlib.sha256((ROOT / SOURCE_BUNDLE).read_bytes()).hexdigest(),
+            hashlib.sha256((ROOT / current_bundle).read_bytes()).hexdigest(),
         )
-        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
+        prior_bundle = read_at("e81d7af79dad3b9e6000b3b94a6cf9574ecd370e", SOURCE_BUNDLE)
+        self.assertEqual(git_history.rewritten_revision(prior_bundle["baseline_main_sha"]), BASE)
 
         review_urls = {row["url"] for row in self.review["source_checks"]}
-        runtime_urls = {self.sources[source_id]["url"] for source_id in SOURCE_IDS}
+        runtime_urls = {self.sources[source_id]["url"] for source_id in self.item["source_ids"]}
         body_urls = set(re.findall(r"\]\((https?://[^)]+)\)", self.markdown))
         self.assertEqual(review_urls, runtime_urls)
         self.assertEqual(body_urls, runtime_urls)
         self.assertEqual(
-            {row["source_id"] for row in self.review["source_checks"]}, SOURCE_IDS
+            {row["source_id"] for row in self.review["source_checks"]}, set(self.item["source_ids"])
         )
 
     def test_supplemental_guide_is_linked_and_other_changes_are_accounted_for(self):

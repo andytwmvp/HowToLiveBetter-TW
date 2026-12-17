@@ -50,6 +50,7 @@ class UrbanFloodSafetyNavigationTests(unittest.TestCase):
         cls.item = cls.items[ITEM_ID]
         cls.review = read_json("localization/reviews/TW-NAV-013.json")
         cls.bundle = read_json(BUNDLE)
+        cls.prior_review = read_at("e81d7af79dad3b9e6000b3b94a6cf9574ecd370e", "localization/reviews/TW-NAV-013.json")
         cls.path = ROOT / ARTICLE
         cls.raw = cls.path.read_bytes()
         cls.body = cls.raw.decode("utf-8")
@@ -59,28 +60,34 @@ class UrbanFloodSafetyNavigationTests(unittest.TestCase):
         self.assertEqual(self.item["target_path"], ARTICLE)
         self.assertEqual(self.item["body"], self.body)
         self.assertEqual(self.item["review_status"], "source_checked")
-        self.assertEqual(self.item["reviewed_at"], "2026-12-14")
-        self.assertEqual(self.item["review_due_at"], "2027-03-14")
+        self.assertEqual(self.item["reviewed_at"], self.review["reviewed_at"])
+        self.assertEqual(self.prior_review["reviewed_at"], "2026-12-14")
+        self.assertEqual(self.item["review_due_at"], self.review["review_due_at"])
+        self.assertEqual(self.prior_review["review_due_at"], "2027-03-14")
         self.assertEqual(self.review["target_sha256"], digest)
         self.assertEqual(self.review["source_reviewed_sha256"], digest)
         self.assertEqual(self.review["source_ids"], self.item["source_ids"])
-        self.assertEqual(set(self.item["source_ids"]), SOURCE_IDS)
-        self.assertEqual(self.review["source_bundle_path"], BUNDLE)
+        self.assertEqual(set(self.prior_review["source_ids"]), SOURCE_IDS)
+        self.assertTrue(SOURCE_IDS.issubset(self.item["source_ids"]))
+        self.assertEqual(self.prior_review["source_bundle_path"], BUNDLE)
+        current_bundle = self.review["source_bundle_path"]
         self.assertEqual(
             self.review["source_bundle_sha256"],
-            hashlib.sha256((ROOT / BUNDLE).read_bytes()).hexdigest(),
+            hashlib.sha256((ROOT / current_bundle).read_bytes()).hexdigest(),
         )
-        self.assertEqual(git_history.rewritten_revision(self.bundle["baseline_main_sha"]), BASE)
+        prior_bundle = read_at("e81d7af79dad3b9e6000b3b94a6cf9574ecd370e", BUNDLE)
+        self.assertEqual(git_history.rewritten_revision(prior_bundle["baseline_main_sha"]), BASE)
 
         reviewed_urls = {row["url"] for row in self.review["source_checks"]}
-        runtime_urls = {self.sources[source_id]["url"] for source_id in SOURCE_IDS}
+        runtime_urls = {self.sources[source_id]["url"] for source_id in self.item["source_ids"]}
         body_urls = set(re.findall(r"\]\((https?://[^)]+)\)", self.body))
         bundle_urls = {row[2] for row in self.bundle["sources"]}
         self.assertEqual(reviewed_urls, runtime_urls)
         self.assertEqual(body_urls, runtime_urls)
-        self.assertEqual(bundle_urls, runtime_urls)
+        self.assertTrue(bundle_urls.issubset(runtime_urls))
+        self.assertTrue({self.sources[s]["url"] for s in SOURCE_IDS}.issubset(runtime_urls))
         self.assertEqual(
-            {row["source_id"] for row in self.review["source_checks"]}, SOURCE_IDS
+            {row["source_id"] for row in self.review["source_checks"]}, set(self.item["source_ids"])
         )
 
     def test_actions_precede_frequency_context_and_preserve_data_limits(self):

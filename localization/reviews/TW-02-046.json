@@ -1,11 +1,11 @@
 {
   "id": "TW-02-046",
-  "reviewer": "ChatGPT（AI輔助逐項核對臺灣官方與公立醫療資料；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-06",
-  "review_due_at": "2027-02-06",
+  "reviewed_at": "2026-12-17",
+  "review_due_at": "2027-03-17",
   "target_path": "locales/zh-TW/book/ch02/TW-02-046.md",
-  "target_sha256": "5c7b10f7d47d2f4693c445fad4f748d7acff3c6a6389e4ac1a50ee44021d9030",
+  "target_sha256": "9f2a03688800840cefd4d94bbd680d57ae875c5a05ada579f5c5d49bc30c526c",
   "source_checks": [
     {
       "url": "https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=t634554&mid=267",
@@ -20,20 +20,90 @@
       "supporting_passage": "食品發黴不可只丟棄可見黴點，應整份丟棄；黃麴毒素耐高溫，一般水煮、火炒或炊煮不易去除；開封食品以乾燥密封方式保存。",
       "accessed_at": "2026-11-06",
       "retrieval_method": "直接讀取食藥署食品衛教正文中風險、保存及處置段落。"
+    },
+    {
+      "source_id": "tw02_taipei_coffee_mycotoxin_20261207",
+      "title": "臺北市衛生局：115年度咖啡產品真菌毒素監測",
+      "url": "https://www.fda.gov.tw/tc/csmnewsContent.aspx?id=t634801&mid=267",
+      "claim": "臺北市2026年抽驗25件咖啡產品均符合規定；公告說明防潮、異常丟棄及烘焙沖泡難完全去除毒素。",
+      "supporting_passage": "臺北市2026年抽驗25件咖啡產品均符合規定；公告說明防潮、異常丟棄及烘焙沖泡難完全去除毒素。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱主管機關及公立醫院衛教頁面，核對適用情境及限制。"
+    },
+    {
+      "source_id": "tw02_chshb_mycotoxin_bitter",
+      "title": "彰化縣衛生局：認識食品中的黃麴毒素",
+      "url": "https://www.chshb.gov.tw/node/190922568",
+      "claim": "衛生局提醒發黴、蟲咬或有苦味的食物不要食用；苦味不能用來診斷毒素。",
+      "supporting_passage": "衛生局提醒發黴、蟲咬或有苦味的食物不要食用；苦味不能用來診斷毒素。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱主管機關及公立醫院衛教頁面，核對適用情境及限制。"
     }
   ],
-  "localization_changes": "將「不尋常苦味」改成不試吃確認，降低讀者為辨識變質而試吃的風險；把南投縣115年度38件抽驗限制寫清楚為地方市售抽驗，不代表全國市場或家庭暴露。",
-  "review_method": "逐篇重讀原作主題、現行正文、先前審閱與來源；直接核對臺灣情境、可執行步驟、來源日期與具體支持主張。對統計逐項記錄期間、地區、對象、分子、分母、事件定義與限制；沒有可信全國頻率時標示資料不足。AI輔助來源核對不等於醫療、消防、食品安全或統計專業審閱。",
+  "localization_changes": "補入臺北市咖啡抽驗與保存提醒，說明苦味或異常時停止食用、不以試吃辨識，並保留地方抽驗限制。",
+  "review_method": "重讀原題、正文與既有審閱，核對食品安全來源、統計口徑及就醫分流。",
   "limits": [
     "南投縣民國115年度38件市售商品抽驗只代表該縣、該年度及抽驗品項，不是全臺市場普查或家庭暴露分母；目前查閱的官方資料不足以估算一般家庭黃麴毒素暴露率。",
     "本次為AI輔助逐項來源核對，未取得獨立食品安全、毒理或醫療專業審閱；不適症狀由醫療人員依個別暴露評估。"
   ],
-  "source_reviewed_sha256": "5c7b10f7d47d2f4693c445fad4f748d7acff3c6a6389e4ac1a50ee44021d9030",
+  "source_reviewed_sha256": "9f2a03688800840cefd4d94bbd680d57ae875c5a05ada579f5c5d49bc30c526c",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "f4f2e04c38ee52d5778c45b66be5dcbcaacc93034e4bab865bae62404377d304",
   "source_ids": [
     "tw02_tfda_mycotoxin_sample_2026",
-    "tw02_tfda_mycotoxin_guidance"
+    "tw02_tfda_mycotoxin_guidance",
+    "tw02_taipei_coffee_mycotoxin_20261207",
+    "tw02_chshb_mycotoxin_bitter"
   ],
-  "reader_copy_cleanup": null
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "食品安全",
+      "感染症",
+      "醫療"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+  },
+  "frequency_assessment": "南投38件及臺北25件為不同地區、品項的行政抽驗，不可推估全臺或個人風險。",
+  "statistics_assessed": [
+    {
+      "topic": "南投縣市售食品真菌毒素抽驗",
+      "value": "38件均符合規定",
+      "unit": "件",
+      "period": "2026年",
+      "geographic_scope": "南投縣",
+      "population": "市售堅果、花生、紅麴及澱粉製品等",
+      "numerator": "38件符合規定",
+      "denominator": "38件抽驗產品",
+      "denominator_definition": "地方抽驗樣品",
+      "event_definition": "檢驗結果符合規定",
+      "data_type": "地方行政抽驗",
+      "limitations": "非全臺隨機抽樣，無個人暴露分母。",
+      "source_ids": [
+        "tw02_tfda_mycotoxin_sample_2026"
+      ],
+      "accessed_at": "2026-12-17"
+    },
+    {
+      "topic": "臺北市咖啡產品真菌毒素抽驗",
+      "value": "25件均符合規定",
+      "unit": "件",
+      "period": "2026年公布",
+      "geographic_scope": "臺北市",
+      "population": "市售咖啡產品",
+      "numerator": "25件符合規定",
+      "denominator": "25件抽驗產品",
+      "denominator_definition": "臺北市衛生局抽驗的咖啡產品",
+      "event_definition": "檢驗結果符合規定",
+      "data_type": "地方行政抽驗",
+      "limitations": "非全臺隨機抽樣，不能推估個人暴露或其他批次安全。",
+      "source_ids": [
+        "tw02_taipei_coffee_mycotoxin_20261207",
+        "tw02_chshb_mycotoxin_bitter"
+      ],
+      "accessed_at": "2026-12-17"
+    }
+  ]
 }

@@ -1,20 +1,22 @@
 {
   "id": "TW-NAV-012",
-  "reviewer": "ChatGPT（2026-12-07 AI輔助逐主張核對臺灣消防、商品檢驗與回收官方資料；非獨立專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-07",
-  "review_due_at": "2027-03-07",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/guides/行動電源安全.md",
-  "target_sha256": "780b82bff0c87ddf1e3343a8827cafd98f61d1902747bd10e7c4e19535b6e60f",
-  "source_reviewed_sha256": "780b82bff0c87ddf1e3343a8827cafd98f61d1902747bd10e7c4e19535b6e60f",
-  "prior_review_sha256": null,
+  "target_sha256": "e83dc5bdd7651fb30d8500098d0735d35a3dcab8fdc46c45085ecfff4723cd60",
+  "source_reviewed_sha256": "e83dc5bdd7651fb30d8500098d0735d35a3dcab8fdc46c45085ecfff4723cd60",
+  "prior_review_sha256": "0f8ddd48021d65025d7760b5896993b51de65604991f7733516a5a96e8250fca",
   "source_ids": [
     "nav12_tpe_powerbank_fire_stats_20261120",
     "nav12_bsmi_powerbank_sample_20251021",
     "nav12_bsmi_powerbank_lookup_20261204",
     "nav12_bsmi_powerbank_recalls_20261204",
     "nav12_moenv_battery_recycling_20261110",
-    "nav12_bsmi_powerbank_inspection_rule_20261117"
+    "nav12_bsmi_powerbank_inspection_rule_20261117",
+    "nav12_motc_transit_powerbank_20260121",
+    "nav12_nfa_mrt_fire_20260812"
   ],
   "source_checks": [
     {
@@ -70,6 +72,24 @@
       "supporting_passage": "公告主旨標示發文日期2026-11-17及修正規定自即日生效；頁面刊登資訊記載2026/11/19。",
       "accessed_at": "2026-12-07",
       "retrieval_method": "2026-12-07直接閱讀標檢局公告頁及附件入口，分開核對公告日期、網站刊登日期及即日生效文字。"
+    },
+    {
+      "source_id": "nav12_motc_transit_powerbank_20260121",
+      "title": "交通部公共運輸旅客攜帶行動電源注意事項",
+      "url": "https://www.erv-nsa.gov.tw/file/2002/",
+      "claim": "2026-01-21注意事項適用公共運輸行動電源，不含航空及單獨託運貨物；各運具依規定容量，異常品勿攜帶，個別包裝、通風使用，異常通知服務人員。",
+      "supporting_passage": "直接閱讀一頁官方PDF第1至6點，確認適用範圍、攜帶、使用與異常通報。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀一頁官方PDF第1至6點，確認適用範圍、攜帶、使用與異常通報。"
+    },
+    {
+      "source_id": "nav12_nfa_mrt_fire_20260812",
+      "title": "消防署：臺北捷運行動電源火災紀錄",
+      "url": "https://www.nfa.gov.tw/pro/index.php?article_id=21748&code=list&flag=detail&ids=114",
+      "claim": "臺北捷運臺北車站板南線月台行動電源冒煙起火，1名乘客手掌燒燙傷送醫。",
+      "supporting_passage": "直接閱讀消防署事故頁，最後更新2026-08-12；單一事故無暴露分母。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀消防署事故頁，最後更新2026-08-12；單一事故無暴露分母。"
     }
   ],
   "statistics_assessed": [
@@ -167,34 +187,33 @@
       ]
     }
   ],
-  "taiwan_context": "行動電源會被帶上通勤交通工具並在住家、辦公室及公共場所充電；臺北市消防事故資料呈現地方火災事件，台灣消費者可利用標檢局型號與召回查詢，廢棄產品依環境部及所在地清潔隊回收方式處理。",
+  "taiwan_context": "台灣通勤常搭捷運、火車、客運及船舶；參照交通部注意事項及消防署捷運事故紀錄。",
   "frequency_assessment": "臺北市2021-01至2026-10底的258起鋰電池火災是地方行政案件數；29.1%是行動電源火災占這258起案件的事故組成比例，來源未另列行動電源火災件數。兩者都沒有全臺持有人數、使用人次或使用時數等個人暴露分母，不能推算個人風險。未充電時事故比例涵蓋不同鋰電池產品，不用作行動電源單獨頻率。標檢局10款抽樣不是市售市場母數，也不是火災頻率。",
-  "localization_changes": "新增獨立行動電源安全補充指南，不改寫TW-01-006電動二輪車充電主題。先呈現冒煙、異常發燙或起火時的退避、場域通報及119求援，再提供選購、充電、外觀檢查、召回查詢與分類回收步驟；明確區分地方事故占比、商品抽樣與個人發生機率。",
-  "review_method": "2026-12-07直接閱讀臺北市消防局2026-11-20新聞稿全文，核對事故期間、地區、分子、占比定義及產品安全建議；直接閱讀標檢局2025-10-21抽樣檢測公告、現行行動電源型號查詢頁、行動電源召回查詢結果及2026-11-17檢驗規定修正公告；直接閱讀環境部2026-11-10鋰電池分類與回收指引。分開記錄公告發文日、網站刊登日及生效日；未把地方事故件數、召回清單或10款商品樣本轉換成全臺個人機率。",
+  "localization_changes": "補上公共運輸攜帶、充電及異常通報；區分航空規範與各運具業者規則。先前正文未說明異常品不應攜帶上車船。",
+  "review_method": "重讀現行正文及先前來源核對紀錄，直接閱讀本次新增官方資料，核對新增行動步驟；既有統計與來源保留原查閱日期及適用限制。",
   "limits": [
-    "臺北市火災資料包含多種鋰電池產品且沒有持有人數、使用人次或使用時數分母，不能換算全臺或個人風險。",
-    "標檢局抽樣僅10款，標示查核不符不代表品質項目不合格或已發生火災。",
-    "回收管道的收受方式可能因縣市、產品狀態與回收點而異；膨脹、破損或泡水產品應先向所在地回收窗口告知狀況。",
-    "檢驗標識、型號查詢或一般安全建議不能取代特定商品召回公告、原廠說明或現場消防人員指示。"
+    "公共運輸注意事項不適用航空；各業者容量及攜帶規定可能不同。",
+    "單一捷運事故與臺北市火災統計均無使用人次分母，不能推算個人起火機率。"
   ],
   "unresolved_questions": [
-    "未找到具全臺行動電源持有量或使用時數分母的官方事故資料，無法估算個人發生機率。",
-    "尚未取得消防安全、電池／商品檢驗及資源回收相關具名專業人員的獨立審閱。"
+    "消防及災防專業人員尚未獨立審閱，現場依救災人員指示。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "消防安全",
-      "消費性鋰電池與商品檢驗",
-      "資源回收"
+      "消防救援",
+      "災防"
     ],
     "status": "pending",
-    "reason": "本篇為AI輔助官方來源與讀者操作步驟核對，尚未取得具名且具資格的獨立專業審閱。"
+    "reason": "AI輔助來源核對，尚未取得獨立專業人員審閱。"
   },
-  "prior_reviewed_at": null,
-  "prior_review_due_at": null,
-  "source_bundle_path": "localization/tw-edition/sources/powerbank-safety-20261207.json",
+  "prior_reviewed_at": "2026-12-07",
+  "prior_review_due_at": "2027-03-07",
+  "source_bundle_path": "localization/tw-edition/sources/powerbank-transit-recheck-20261218.json",
   "target_kind": "markdown",
-  "source_bundle_sha256": "6240890cfdab083a3da7b37023d8baaf2120ec28f104d814fc0deee27bf940f2"
+  "source_bundle_sha256": "e750e5f9925600cf66435405e8b4b0ac6c875e1d670410c33a24d33b13eef922",
+  "prior_source_reviewed_sha256": "780b82bff0c87ddf1e3343a8827cafd98f61d1902747bd10e7c4e19535b6e60f",
+  "before_sha256": "780b82bff0c87ddf1e3343a8827cafd98f61d1902747bd10e7c4e19535b6e60f",
+  "after_sha256": "e83dc5bdd7651fb30d8500098d0735d35a3dcab8fdc46c45085ecfff4723cd60"
 }

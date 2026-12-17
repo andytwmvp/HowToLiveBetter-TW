@@ -1,13 +1,13 @@
 {
   "id": "TW-NAV-013",
-  "reviewer": "ChatGPT（AI輔助臺灣官方來源逐項核對；災防、救援及無障礙專業審閱尚待取得）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-14",
-  "review_due_at": "2027-03-14",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/guides/市區淹水與地下空間安全.md",
-  "target_sha256": "018a9acd88b91247e138c17f8330d2016a5f75bb52e5374d0bbf49950c8879d5",
-  "source_reviewed_sha256": "018a9acd88b91247e138c17f8330d2016a5f75bb52e5374d0bbf49950c8879d5",
-  "prior_review_sha256": null,
+  "target_sha256": "685ca39abdc48d290bcc7bdfee02703fd460b18090633f896dfa0b01fb8cf78d",
+  "source_reviewed_sha256": "685ca39abdc48d290bcc7bdfee02703fd460b18090633f896dfa0b01fb8cf78d",
+  "prior_review_sha256": "2545a658989c693323ad667d3d92d47e0a8db40ca34f6f6524d8424a7c1ec408",
   "source_ids": [
     "nav13_nfa_flood_guidance",
     "nav13_wra_flood_evacuation_sop_20240606",
@@ -19,7 +19,8 @@
     "nav13_nfa_vehicle_water_dispatch",
     "nav13_ncdr_suao_flood_cases_2010_2025",
     "nav13_changhua_underpass_closure_20260831",
-    "nav13_nfa_119_reporting"
+    "nav13_nfa_119_reporting",
+    "nav13_taichung_vehicle_escape_20150521"
   ],
   "source_checks": [
     {
@@ -120,6 +121,15 @@
       "accessed_at": "2026-12-14",
       "retrieval_method": "2026-12-14 直接閱讀消防署官方119報案要領，核對行動電話報案順序及派遣員引導方式。",
       "source_id": "nav13_nfa_119_reporting"
+    },
+    {
+      "source_id": "nav13_taichung_vehicle_escape_20150521",
+      "title": "臺中市消防局：地下道淹水人車搶救演練",
+      "url": "https://www.taichung.gov.tw/961989/post",
+      "claim": "臺中市消防局提醒車輛淹水受困時解開安全帶、打開車窗迅速逃出，避免開車門；屬地方消防宣導。",
+      "supporting_passage": "直接讀取2015-05-21市府新聞正文，確認消防局宣導；與現場指示及車況併用。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接讀取2015-05-21市府新聞正文，確認消防局宣導；與現場指示及車況併用。"
     }
   ],
   "statistics_assessed": [
@@ -164,34 +174,33 @@
     }
   ],
   "legal_temporal_checks": [],
-  "taiwan_context": "臺灣常見的短延時強降雨、低窪道路、車行／人行地下道、公寓地下停車場、地下商場、颱風及道路管制情境；針對地下室住戶、長者、輪椅使用者與其他需要協助撤離者設計較早準備與求援步驟。",
+  "taiwan_context": "臺灣車行地下道積水可造成車輛受困；參照臺中市消防局的地方宣導並保留無法自行離開時的求援分流。",
   "frequency_assessment": "臺灣官方資料提供淹水潛勢情境與局部災害事件紀錄；本次查核未找到具有全國一致事件定義且附道路／地下道通行人車暴露分母的資料，故不估算個人淹水受困機率。蘇澳兩場颱風的最大深度及彰化一次地下道封閉事件只說明特定地點與時間的危害，不能外推全臺或作年度發生率。",
-  "localization_changes": "新增獨立的臺灣市區淹水與地下空間安全指引，先說明積水路段／地下道禁入、提早撤離、低窪住戶和行動不便者協助、車輛受困求援及119報案，再提供官方潛勢圖、水情與撤離資源。保留原題對洪水及車輛受困的知識需求，不複製原文或外地程序。",
-  "review_method": "逐項閱讀消防署全民防災e點通淹水避難資訊、水利署2024-06-06修正的水災疏散程序及防災工具、淹水潛勢圖與開放資料、災防中心圖台及蘇澳事件彙整、彰化地方政府公告、消防署水災避難方式、119報案要領及值勤常用語例；對動態頁面的實際擷取限制另行註記，並區分情境模擬、個案深度、地方封路公告與個人發生率。未取得具名專業審閱。",
+  "localization_changes": "補上車內進水時在可開窗情況下的立即脫困步驟，避免讓撥119的敘述延誤逃生；保留現場指示與不涉水限制。",
+  "review_method": "重讀現行正文及先前來源核對紀錄，直接閱讀本次新增官方資料，核對新增行動步驟；既有統計與來源保留原查閱日期及適用限制。",
   "limits": [
-    "淹水潛勢圖依設計降雨情境模擬，不能預測單一事件的實際積水，也不取代現場觀察、警戒或道路封閉。",
-    "蘇澳兩次颱風事件及彰化兩處地下道的一次封閉公告沒有全國暴露分母，不能推算個人機率或年度發生率。",
-    "車輛進水及地下空間受困的民眾應變內容未經實地演練或消防、水域救援專業人員簽證；遇即時危險依119派遣和現場指示。",
-    "地區警戒、避難處所、道路狀況和無障礙協助會變動，應查所在地最新公告。"
+    "車窗能否開啟及安全出口依車型、水流與現場狀況而異，無法自行離開時立即呼救。",
+    "地方演練宣導與個案不是全國車輛受困發生率；缺乏通行暴露分母。"
   ],
   "unresolved_questions": [
-    "未找到全臺一致的地下道積水受困件數與行人／車輛通行暴露分母，無法估算個人發生機率。",
-    "尚待具名災害防救、消防／水域救援和無障礙撤離專業人員獨立審閱。"
+    "消防及災防專業人員尚未獨立審閱，現場依救災人員指示。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "災害防救與水災應變",
-      "消防與水域救援",
-      "無障礙撤離"
+      "消防救援",
+      "災防"
     ],
     "status": "pending",
-    "reason": "本篇由AI依臺灣官方資料編寫與核對，尚未取得具名且具資格的獨立專業審閱。"
+    "reason": "AI輔助來源核對，尚未取得獨立專業人員審閱。"
   },
-  "prior_reviewed_at": null,
-  "prior_review_due_at": null,
-  "source_bundle_path": "localization/tw-edition/sources/urban-flood-safety-20261214.json",
+  "prior_reviewed_at": "2026-12-14",
+  "prior_review_due_at": "2027-03-14",
+  "source_bundle_path": "localization/tw-edition/sources/urban-flood-escape-recheck-20261218.json",
   "target_kind": "markdown",
-  "source_bundle_sha256": "b47f008a74037a07cade95b8b48231e5faab5823ee0a1f602621f55b1a634311"
+  "source_bundle_sha256": "e29f42e757ed017073e7fddfd55176c8b1e9ad7ac3e478eeab669ed71b2ed0ec",
+  "prior_source_reviewed_sha256": "018a9acd88b91247e138c17f8330d2016a5f75bb52e5374d0bbf49950c8879d5",
+  "before_sha256": "018a9acd88b91247e138c17f8330d2016a5f75bb52e5374d0bbf49950c8879d5",
+  "after_sha256": "685ca39abdc48d290bcc7bdfee02703fd460b18090633f896dfa0b01fb8cf78d"
 }

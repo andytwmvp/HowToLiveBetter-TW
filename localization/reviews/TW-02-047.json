@@ -1,11 +1,11 @@
 {
   "id": "TW-02-047",
-  "reviewer": "ChatGPT（AI輔助逐項核對臺灣官方與公立醫療資料；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-12",
-  "review_due_at": "2027-02-12",
+  "reviewed_at": "2026-12-17",
+  "review_due_at": "2027-03-17",
   "target_path": "locales/zh-TW/book/ch02/TW-02-047.md",
-  "target_sha256": "62c586410fb43adf97d5af5c169708d454fc19791e5589cdf6c9eb163d2552cf",
+  "target_sha256": "f5e84ff8cbcfe6f9d2e3fc9b930dfb83dbe5b091137c5e86853f16c1daf9d422",
   "source_checks": [
     {
       "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639117646086696727&type=4",
@@ -30,26 +30,35 @@
       "accessed_at": "2026-11-12",
       "retrieval_method": "直接讀取食藥署現行食品中毒常見問答第1、6、7及10題，核對疑似案件定義、保存與通報建議、溫度與時間限制。",
       "source_id": "tw02_tfda_food_safety_faq_20261106"
+    },
+    {
+      "source_id": "tw02_vghtc_diarrhea_warning_20260521",
+      "title": "臺中榮總：認識腹瀉與就醫警訊",
+      "url": "https://ihealth.vghtc.gov.tw/media/1209",
+      "claim": "腹瀉不止、血便、發燒、劇烈腹痛、反覆嘔吐或脫水徵兆應儘速就醫。",
+      "supporting_passage": "腹瀉不止、血便、發燒、劇烈腹痛、反覆嘔吐或脫水徵兆應儘速就醫。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "直接查閱主管機關及公立醫院衛教頁面，核對適用情境及限制。"
     }
   ],
-  "localization_changes": "重新依原作固定ID確認主題除一般食安外，明確聚焦生淡水魚蝦與中華肝吸蟲。先前正文已有傳播途徑說明，但標題未呈現且主題位於一般限制段落；本次將其提升為獨立醒目小節、修正正式標題與章節目錄，保留台灣疾管署傳播資訊及2019頁面時效限制，不恢復原作未經現行依據支持的普遍篩檢或自行服藥建議。",
-  "review_method": "重新比對原作固定ID及主題、現行正文、2026-11-06 review和疾管署支持段落；確認主題並非已完全刪除，但可發現性不足。重新核對食藥署食品中毒統計與現行食安問答，並確認疾管署2019疾病頁只能支持特定淡水魚傳播方式、沒有現行全國頻率。AI來源查核不等於食品安全或感染症專業審閱。",
+  "localization_changes": "釐清食品中毒通報定義與就醫時機，單人有警訊也應就醫；區分淡水魚蝦暴露、海水魚與交叉汙染，補充緊急分流。",
+  "review_method": "重讀原題、正文與既有審閱，核對食品安全來源、統計口徑及就醫分流。",
   "limits": [
     "2025年通報案件、患者及死亡數沒有餐次或個人暴露分母，不能換算個人發生率。",
     "疾管署疾病頁最後更新於2019年，只支持特定傳播途徑，沒有目前台灣全國病例頻率。",
     "原作所稱經常食用即安排篩檢及服用指定藥物，不作為台灣通用建議；由醫師依暴露史與症狀評估。",
     "2025年食品中毒通報案件及患者數沒有個人暴露分母；疾管署疾病頁只支持特定淡水魚傳播途徑且更新於2019年，不能估算目前全台感染頻率。"
   ],
-  "source_reviewed_sha256": "62c586410fb43adf97d5af5c169708d454fc19791e5589cdf6c9eb163d2552cf",
+  "source_reviewed_sha256": "f5e84ff8cbcfe6f9d2e3fc9b930dfb83dbe5b091137c5e86853f16c1daf9d422",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "14cd28e5e302f047cf934b8b7af2159d9f2223b2552b95e9854522cbf3ab86de",
   "source_ids": [
     "tw02_tfda_food_poisoning_stats_2025",
     "tw02_cdc_clonorchis_2019",
-    "tw02_tfda_food_safety_faq_20261106"
+    "tw02_tfda_food_safety_faq_20261106",
+    "tw02_vghtc_diarrhea_warning_20260521"
   ],
-  "reader_copy_cleanup": null,
-  "frequency_assessment": "2025年食藥署全台食品中毒行政通報1,212件、列計患者5,650人、死亡0人；沒有餐次、人口或個人暴露分母，且未明病因不等於確診特定病原。疾管署2019年疾病頁只支持中華肝吸蟲的淡水魚及交叉汙染傳播途徑，不提供可估算目前全台感染頻率的資料。標題可發現性修正不改變此頻率判斷。",
+  "frequency_assessment": "2025年食品中毒行政通報1,212件、患者5,650人，沒有餐次或個人暴露分母；中華肝吸蟲現行全臺感染頻率資料不足。",
   "unresolved_questions": [
     "尚未取得食品安全或感染症專業人員獨立審閱。",
     "疾管署頁面未更新目前中華肝吸蟲全國頻率，仍無法量化個人風險。"
@@ -96,7 +105,9 @@
     "scope": [
       "食品安全",
       "感染症",
-      "流行病學"
-    ]
+      "醫療"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
   }
 }
