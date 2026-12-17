@@ -134,8 +134,34 @@ def assert_reviewed_body_chain(testcase, item_id, start_sha, end_sha, *, root=RO
     ]
     starts = [row for row in item_rechecks if row.get("after_sha256") == start_sha]
     ends = [row for row in item_rechecks if row.get("before_sha256") == end_sha]
-    testcase.assertEqual(len(starts), 1, f"{item_id} 起始實質再審紀錄須唯一")
     testcase.assertEqual(len(ends), 1, f"{item_id} 結束實質再審紀錄須唯一")
+    if not starts:
+        # A first publication can have a committed copy-only edit before its
+        # first substantive recheck. Prove that exact chain at the recheck's
+        # immutable base, including the full reader objects and ancestry.
+        end_base = git_history.rewritten_revision(ends[0]["prior_revision"])
+        base_runtime = _json_at(root, end_base, "localization/tw-edition/runtime.json")
+        base_item = next(item for item in base_runtime["items"] if item["id"] == item_id)
+        copy_edges = _historical_reader_copy_edges(root, item_id)
+        current = base_item
+        visited = set()
+        while hashlib.sha256(current["body"].encode()).hexdigest() != start_sha:
+            digest = hashlib.sha256(current["body"].encode()).hexdigest()
+            testcase.assertNotIn(digest, visited, f"{item_id} 文字校正歷史循環")
+            visited.add(digest)
+            matches = [(old, new, row) for old, new, row in copy_edges if new == current]
+            testcase.assertEqual(len(matches), 1, f"{item_id} 中間文字校正須有唯一已驗證快照")
+            old, _new, row = matches[0]
+            testcase.assertEqual(
+                subprocess.run(["git", "merge-base", "--is-ancestor",
+                                git_history.rewritten_revision(row["prior_revision"]), end_base],
+                               cwd=root).returncode,
+                0, f"{item_id} 文字校正須為再審基線的祖先",
+            )
+            current = old
+        testcase.assertTrue(visited, f"{item_id} 須有實際文字校正紀錄")
+        return
+    testcase.assertEqual(len(starts), 1, f"{item_id} 起始實質再審紀錄須唯一")
     start_record, end_record = starts[0], ends[0]
     testcase.assertLess(
         item_rechecks.index(start_record), item_rechecks.index(end_record),

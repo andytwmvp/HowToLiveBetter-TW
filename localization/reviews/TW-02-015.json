@@ -1,11 +1,11 @@
 {
   "id": "TW-02-015",
-  "reviewer": "ChatGPT（AI協助核對台灣官方資料與原始研究；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-09",
-  "review_due_at": "2027-02-09",
+  "reviewed_at": "2026-12-17",
+  "review_due_at": "2027-03-17",
   "target_path": "locales/zh-TW/book/ch02/TW-02-015.md",
-  "target_sha256": "a31fff58e8eed60eef173496c4d96aedd7e02a9f46439652499c0cd30f9b1ed8",
+  "target_sha256": "b83d5e5bcaa186b2e4a2ba97f1c64ae47bc16e48f9f98427e1dbb11b54c991c1",
   "source_checks": [
     {
       "source_id": "tw02_hpa_activity_guideline_20261109",
@@ -51,15 +51,24 @@
       "supporting_passage": "25,241名基線不運動者，平均追蹤6.9年、852人死亡；約4至5分鐘每日活動量的統計關聯不能證明介入效果。",
       "accessed_at": "2026-11-09",
       "retrieval_method": "查閱Nature Medicine原始論文及摘要；核對英國生物資料庫樣本、追蹤年數、全因死亡數和中位活動時間，並確認為觀察性研究。"
+    },
+    {
+      "source_id": "tw02_hpa_heart_emergency",
+      "title": "國健署：心血管疾病發作時的緊急處理",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
+      "claim": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+      "supporting_passage": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+      "accessed_at": "2026-12-17",
+      "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
     }
   ],
-  "localization_changes": "把原作四至五分鐘的研究數字轉為安全的日常短段活動建議；比較WHO任何時長原則與國健署仍列10分鐘單次口徑，明確禁止以追車或衝樓梯作處方。",
-  "review_method": "重讀原作固定ID與原作來源、台灣結構化草稿及本篇來源，逐項核對主張、研究族群、期間、統計口徑、台灣生活情境、可執行步驟、成本與安全界線。只採用可直接支持本篇主張的官方頁面或研究；沒有可信台灣頻率分母時明示資料不足，不自行推估。AI查核不等於正式專業審閱。",
+  "localization_changes": "將運動時疑似心血管急症的籠統就醫提醒改為停止活動、立即打119及避免自行駕車，保留原研究的族群與限制。",
+  "review_method": "重讀原題、現行正文與歷史審閱，核對原始來源、台灣情境及急症分流。統計沿用原定義與限制，未取得獨立專業審閱。",
   "limits": [
     "國健署2026年通勤問答仍寫每次至少10分鐘；WHO 2020指南採任何時長活動均可計入的口徑。正文已並列說明，不將短促活動的英國觀察關聯寫成普遍處方。",
     "英國生物資料庫研究是觀察性研究，受試者與台灣居民及日常環境不同，不能換算個人風險。"
   ],
-  "source_reviewed_sha256": "81103aeaf2697f14c11be13c776757f6448ac5a488cc4f0193a70dcbb6c19922",
+  "source_reviewed_sha256": "b83d5e5bcaa186b2e4a2ba97f1c64ae47bc16e48f9f98427e1dbb11b54c991c1",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "3497e037bcf49cda7013e57edcad76c5a7371c4e67c5f9bf0dc356989f363db4",
   "source_ids": [
@@ -67,7 +76,8 @@
     "tw02_hpa_commute_activity_20261109",
     "tw02_who_physical_activity_2026",
     "tw02_who_activity_guideline_2020",
-    "tw02_stamatakis_vilpa_2022"
+    "tw02_stamatakis_vilpa_2022",
+    "tw02_hpa_heart_emergency"
   ],
   "frequency_assessment": "未找到可代表台灣且能回答本主題發生頻率的可信全國資料；不以國外觀察研究換算台灣個人機率，也不自行推估。",
   "statistics_assessed": [
@@ -89,26 +99,32 @@
     }
   ],
   "unresolved_questions": [
-    "需定期複查國健署單次活動時間口徑與WHO指引是否更新。",
-    "未取得運動醫學及職業安全專業人員獨立審閱。"
+    "尚待相關臨床或公共衛生專業人員獨立審閱。",
+    "醫療處置與個人風險須由醫療人員評估；給付規定及服務資訊可能更新。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
+      "心臟內科",
       "運動醫學",
-      "公共衛生與流行病學",
-      "職業安全"
-    ]
+      "公共衛生"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
   },
   "prior_chapter_draft_sha256": "15a3b8e25420f43eb5bfb0b00c2746501b7bc58ef279f831a276ce058fcea8f6",
   "prior_structured_draft_sha256": null,
   "prior_structured_draft_review": null,
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "81103aeaf2697f14c11be13c776757f6448ac5a488cc4f0193a70dcbb6c19922",
-    "after_sha256": "a31fff58e8eed60eef173496c4d96aedd7e02a9f46439652499c0cd30f9b1ed8",
-    "before_reader_sha256": "cd86b6a67bea53dbb719dd697adfcb30a5227bbab4db012eab03e8b1716e66f3",
-    "after_reader_sha256": "696d2466db05d1ecb521f7d4340a7d26d3c42dbe375be2a1b8da9a2ac85ba67f"
-  }
+  "before_sha256": "a31fff58e8eed60eef173496c4d96aedd7e02a9f46439652499c0cd30f9b1ed8",
+  "after_sha256": "b83d5e5bcaa186b2e4a2ba97f1c64ae47bc16e48f9f98427e1dbb11b54c991c1",
+  "source_bundle_path": "localization/tw-edition/sources/ch02-lipid-exercise-safety-20261217.json",
+  "source_bundle_sha256": "b78598fb68f2003f4cf999d9a50d32adb450097f30ece93909b0e64629cc2d93",
+  "topic_fidelity_assessment": "保留原題的研究或生活需求，補充台灣可採取的安全行動。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_refine_original_safety_topic",
+    "reader_content_decision": "將運動時疑似心血管急症的籠統就醫提醒改為停止活動、立即打119及避免自行駕車，保留原研究的族群與限制。"
+  },
+  "cost_time_benefit_assessment": "急症優先求援；一般門診及檢查費用依院所與健保資格而異。",
+  "legal_date_assessment": "本篇未新增法規或給付資格主張。"
 }

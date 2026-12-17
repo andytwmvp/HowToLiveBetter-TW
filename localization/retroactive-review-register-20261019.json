@@ -70354,6 +70354,566 @@
       "source_reviewed_sha256": "06bb06435dc5cc0a9f4ff74de5aa13bcbb49e6b5731f581d611a7cdb7244c288",
       "taiwan_context": "核對台灣戒菸專線、合約機構、費用與療程限制，補充藥物合併行為支持的證據。",
       "changes": "核對台灣戒菸專線、合約機構、費用與療程限制，補充藥物合併行為支持的證據。"
+    },
+    {
+      "id": "TW-02-012",
+      "title": "血脂篩檢和異常追蹤分開安排：不要自行停藥",
+      "before_sha256": "402291101f32a8961d2b192a1cc1d9c1e5be1535669b4b3c34fcdc089a128975",
+      "after_sha256": "2440813617b96628302854460ac5ae0ae6546d9e89a14d4e5245d412feae4eb1",
+      "prior_revision": "94d0c7d5278798b07c09fffc4e655d1c0ce8301b",
+      "prior_reviewed_at": "2026-11-09",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d0947f012e2e76ca36df80cb4e7d3453bd934fd5372ed97cee843dcb6e4f4b98",
+      "prior_review_due_at": "2027-02-09",
+      "prior_source_reviewed_sha256": "402291101f32a8961d2b192a1cc1d9c1e5be1535669b4b3c34fcdc089a128975",
+      "reviewed_at": "2026-12-17",
+      "review_due_at": "2027-03-17",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_adult_checkup_20261109",
+        "tw02_hpa_lipid_checkup_stats_20261109",
+        "tw02_taiwan_lipid_consensus_2025",
+        "tw02_mohw_lipid_coverage_20260901",
+        "tw02_nhi_lipid_20261029",
+        "tw02_nhi_lipid_rules_20261201",
+        "tw02_show_statin_20261209",
+        "tw02_tsla_statin_tolerance_2026"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_adult_checkup_20261109",
+        "tw02_hpa_lipid_checkup_stats_20261109",
+        "tw02_taiwan_lipid_consensus_2025",
+        "tw02_mohw_lipid_coverage_20260901"
+      ],
+      "new_source_ids": [
+        "tw02_nhi_lipid_20261029",
+        "tw02_nhi_lipid_rules_20261201",
+        "tw02_show_statin_20261209",
+        "tw02_tsla_statin_tolerance_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_hpa_adult_checkup_20261109",
+        "tw02_hpa_lipid_checkup_stats_20261109",
+        "tw02_taiwan_lipid_consensus_2025",
+        "tw02_mohw_lipid_coverage_20260901"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_adult_checkup_20261109",
+          "title": "國健署：成人預防保健服務資格與檢查內容",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=189",
+          "claim": "服務間隔依年齡及特定族群：30至未滿40歲每5年一次、40至未滿65歲每3年一次、65歲以上每年一次；例行篩檢不能替代異常後追蹤。",
+          "supporting_passage": "服務間隔依年齡及特定族群：30至未滿40歲每5年一次、40至未滿65歲每3年一次、65歲以上每年一次；例行篩檢不能替代異常後追蹤。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接查閱來源頁面或原始文件，核對其適用範圍和本篇使用的具體主張；未公開的分子、分母或施行狀態不自行推定。"
+        },
+        {
+          "source_id": "tw02_hpa_lipid_checkup_stats_20261109",
+          "title": "國健署：2025年成人預防保健參與者血脂資料",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20399",
+          "claim": "2025年約35.5萬名30至39歲成人預防保健服務使用者中近2成檢查出血脂異常；此為服務參與者資料，未列精確異常人數。",
+          "supporting_passage": "2025年約35.5萬名30至39歲成人預防保健服務使用者中近2成檢查出血脂異常；此為服務參與者資料，未列精確異常人數。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接查閱來源頁面或原始文件，核對其適用範圍和本篇使用的具體主張；未公開的分子、分母或施行狀態不自行推定。"
+        },
+        {
+          "source_id": "tw02_taiwan_lipid_consensus_2025",
+          "title": "台灣血脂與動脈粥樣硬化學會等：2025年血脂異常照護指引",
+          "url": "https://www.tsim.org.tw/ehc-tsim/s/viewFile?documentId=cfbd43c6ce2945d3bbab029c1607ddbd",
+          "claim": "2025年台灣臨床指引依心血管風險訂定LDL-C目標；開始statin後約6至8週檢查，劑量調整後依個案約1至3個月複驗。",
+          "supporting_passage": "2025年台灣臨床指引依心血管風險訂定LDL-C目標；開始statin後約6至8週檢查，劑量調整後依個案約1至3個月複驗。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接查閱來源頁面或原始文件，核對其適用範圍和本篇使用的具體主張；未公開的分子、分母或施行狀態不自行推定。"
+        },
+        {
+          "source_id": "tw02_mohw_lipid_coverage_20260901",
+          "title": "衛福部：2026年降血脂藥物健保給付調整",
+          "url": "https://mohw.gov.tw/cp-7402-87716-1.html",
+          "claim": "部分statin、ezetimibe及複方降血脂藥物健保給付條件自2026年9月1日起調整，依當時規定和臨床風險辦理。",
+          "supporting_passage": "部分statin、ezetimibe及複方降血脂藥物健保給付條件自2026年9月1日起調整，依當時規定和臨床風險辦理。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接查閱來源頁面或原始文件，核對其適用範圍和本篇使用的具體主張；未公開的分子、分母或施行狀態不自行推定。"
+        },
+        {
+          "source_id": "tw02_nhi_lipid_20261029",
+          "title": "健保署：2026年12月降血脂藥品給付修訂公告",
+          "url": "https://www.nhi.gov.tw/ch/cp-20681-3808b-3258-1.html",
+          "claim": "2026年10月29日公告修訂降血脂藥品給付規定第2.6.1及2.6.3節，詳見附件。",
+          "supporting_passage": "2026年10月29日公告修訂降血脂藥品給付規定第2.6.1及2.6.3節，詳見附件。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
+        },
+        {
+          "source_id": "tw02_nhi_lipid_rules_20261201",
+          "title": "健保署：降血脂藥品給付修訂對照表",
+          "url": "https://www.nhi.gov.tw/ch/dl-103688-cb3cda4e3dad4851a3c186dfa11bf113-1.pdf",
+          "claim": "附件自2026年12月1日生效；第2.6.3節部分ezetimibe與statin複方於單一治療6至8週未達標可使用，表列品項仍須單一治療3個月未達標。",
+          "supporting_passage": "附件自2026年12月1日生效；第2.6.3節部分ezetimibe與statin複方於單一治療6至8週未達標可使用，表列品項仍須單一治療3個月未達標。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
+        },
+        {
+          "source_id": "tw02_show_statin_20261209",
+          "title": "秀傳體系：Statin使用須知",
+          "url": "https://www.show.org.tw/PharmaCare/EduOverview/ArticleDetail/12258982-c4c4-4046-8c69-a1e623a11ef5",
+          "claim": "衛教指出肌肉劇烈疼痛或無力、深色尿、黃疸、持續嘔吐或極度疲倦須立即就醫；持續肌肉疼痛應告知醫師或藥師。",
+          "supporting_passage": "衛教指出肌肉劇烈疼痛或無力、深色尿、黃疸、持續嘔吐或極度疲倦須立即就醫；持續肌肉疼痛應告知醫師或藥師。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
+        },
+        {
+          "source_id": "tw02_tsla_statin_tolerance_2026",
+          "title": "台灣血脂與動脈粥樣硬化學會：Statin耐受性共識（2026）",
+          "url": "https://doi.org/10.1016/j.jfma.2026.04.111",
+          "claim": "共識說明應評估症狀、其他可能原因及耐受性，由醫療團隊調整治療以維持降血脂效果。",
+          "supporting_passage": "共識說明應評估症狀、其他可能原因及耐受性，由醫療團隊調整治療以維持降血脂效果。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
+        }
+      ],
+      "frequency_assessment": "國健署2025年成人預防保健行政資料中，約35.5萬名30至39歲服務使用者近2成血脂檢查異常；公告未提供精確病例數或異常切點，不能當成同齡全人口盛行率或個人心血管事件機率。",
+      "statistics_assessed": [
+        {
+          "topic": "30至39歲成人預防保健服務參與者血脂異常",
+          "value": "近2成",
+          "unit": "檢查參與者中的公告近似比例",
+          "period": "2025年",
+          "geographic_scope": "台灣全國成人預防保健服務行政資料",
+          "population": "約35.5萬名30至39歲成健服務使用者",
+          "numerator": "公告未提供精確血脂異常人數",
+          "denominator": "約35.5萬名服務使用者，該指標精確有效分母未公布",
+          "event_definition": "成人預防保健檢查結果被歸類為血脂異常",
+          "data_type": "公費成人預防保健服務行政資料摘要",
+          "limitations": "服務使用者不是同齡全人口；公告未列精確病例數、異常切點或信賴區間。",
+          "source_ids": [
+            "tw02_hpa_lipid_checkup_stats_20261109"
+          ]
+        }
+      ],
+      "limits": [
+        "近兩成為2025年約35.5萬名30至39歲成人預防保健使用者的異常比例；公告未列精確分子及切點，不能當成全人口盛行率。",
+        "給付條件依品項及個案判定；不良症狀也可能有其他原因，需醫療評估。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "心臟內科",
+          "家庭醫學",
+          "臨床藥學"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-012.json",
+      "review_sha256": "8db1ff54e84e3834fb46615ef2879dd1ac2156b43920641e261c504d441fc6d8",
+      "source_reviewed_sha256": "2440813617b96628302854460ac5ae0ae6546d9e89a14d4e5245d412feae4eb1",
+      "taiwan_context": "台灣成人預防保健與健保降血脂治療分流，藥袋可協助急診辨識用藥。",
+      "changes": "將肌肉劇痛、明顯無力、茶色尿或黃疸改為立即就醫，區分持續輕微症狀的諮詢及處方調整；補上10月公告、12月生效的特定複方給付條件。"
+    },
+    {
+      "id": "TW-02-014",
+      "title": "球拍運動與長期健康：如何解讀英國研究",
+      "before_sha256": "59a8dffbc827e7ba9f6d183d7f57aa1d67d0c550cb2b27ffbdf2b8be798c01fa",
+      "after_sha256": "f7526b5586325bd93db95cb99df906c35b717bda9f75f8088bb9c5d76b70fbd1",
+      "prior_revision": "94d0c7d5278798b07c09fffc4e655d1c0ce8301b",
+      "prior_reviewed_at": "2026-11-17",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2e03fa2696fb9a5205e78f86bcbb64ddeb0e80f4d26f286a9549b4355b7ca88d",
+      "prior_review_due_at": "2027-02-17",
+      "prior_source_reviewed_sha256": "59a8dffbc827e7ba9f6d183d7f57aa1d67d0c550cb2b27ffbdf2b8be798c01fa",
+      "reviewed_at": "2026-12-17",
+      "review_due_at": "2027-03-17",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_who_activity_guideline_2020",
+        "tw02_bjsm_racquet_cohort_2016",
+        "tw02_hpa_heart_emergency"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_who_activity_guideline_2020",
+        "tw02_bjsm_racquet_cohort_2016"
+      ],
+      "new_source_ids": [
+        "tw02_hpa_heart_emergency"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_who_activity_guideline_2020",
+        "tw02_bjsm_racquet_cohort_2016"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_activity_guideline_20261109",
+          "title": "國健署：全民身體活動指引",
+          "url": "https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=1411",
+          "claim": "國健署指引將身體活動作為不同年齡及健康狀況民眾可依體能選擇的方式，支持本文以活動選擇而非單一球種排名提供建議。",
+          "supporting_passage": "國健署指引說明成人、長者、慢性病、身心障礙、孕期及產後活動建議；需按個別狀況選擇。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接查閱國健署「全民身體活動指引」官方介紹頁及原始PDF（民國106年11月版）；核對成人、老年人、慢性病、身心障礙、孕期與產後章節及安全注意事項。"
+        },
+        {
+          "source_id": "tw02_bjsm_racquet_cohort_2016",
+          "title": "Oja等：蘇格蘭與英格蘭球拍運動人口世代研究",
+          "url": "https://doi.org/10.1136/bjsports-2016-096822",
+          "claim": "蘇格蘭與英格蘭30歲以上成人健康調查合併世代中，羽球、網球及壁球合併為球拍運動；其全因與心血管死亡關聯為觀察性估計，事件數及分析分母須一併說明。",
+          "supporting_passage": "PubMed摘要列80,306名成人（54%女性、平均52±14歲）及球拍運動全因死亡HR 0.53（95% CI 0.40–0.69）、心血管死亡HR 0.44（0.24–0.83）。作者機構典藏全文列健康調查年份、30–98歲樣本、前4週自陳活動；Table 2列球拍組54/2,917全因死亡，Table 3在排除基線CVD者後列球拍組9/2,883 CVD死亡，總分析N=75,014。研究分類含羽球、網球及壁球，未把桌球列入。",
+          "accessed_at": "2026-11-17",
+          "retrieval_method": "2026-11-17查閱PubMed摘要及University of Edinburgh作者機構典藏全文；以摘要核對整體世代和HR，以全文方法、Table 2及Table 3核對球種分類、研究期間、暴露回溯期、分層事件數與分母。"
+        },
+        {
+          "source_id": "tw02_who_activity_guideline_2020",
+          "title": "WHO：身體活動與久坐行為指南（2020）",
+          "url": "https://www.who.int/publications/i/item/9789240015128",
+          "claim": "WHO 2020指南涵蓋長者、孕產婦、慢性病及身心障礙者，並採不要求每次至少10分鐘的成人活動計量原則。",
+          "supporting_passage": "WHO正式指南摘要說明包含一般成人、長者、孕產婦、慢性病及身心障礙族群；成人活動不以至少10分鐘為必要門檻。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "查閱WHO 2020正式指南出版頁及指南內容，核對成人活動量、肌力活動、久坐與特殊族群建議。"
+        },
+        {
+          "source_id": "tw02_hpa_heart_emergency",
+          "title": "國健署：心血管疾病發作時的緊急處理",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
+          "claim": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+          "supporting_passage": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
+        }
+      ],
+      "frequency_assessment": "英國世代研究統計的是其受訪成人在前4週自陳的運動參與及後續死亡，不是台灣球拍運動受傷或死亡發生率。台灣沒有以相同球種分類、暴露時間和追蹤方法估計死亡風險的全國資料；不換算個人機率。",
+      "statistics_assessed": [
+        {
+          "topic": "英格蘭與蘇格蘭球拍運動參與及全因／心血管死亡",
+          "value": {
+            "overall_participants": 80306,
+            "overall_all_cause_deaths": 8790,
+            "racquet_participants": 2917,
+            "racquet_all_cause_deaths": 54,
+            "all_cause_hr": 0.53,
+            "all_cause_ci_95": [
+              0.4,
+              0.69
+            ],
+            "baseline_cvd_excluded_participants": 75014,
+            "cvd_analysis_deaths": 1909,
+            "racquet_cvd_analysis_participants": 2883,
+            "racquet_cvd_deaths": 9,
+            "cvd_hr": 0.44,
+            "cvd_ci_95": [
+              0.24,
+              0.83
+            ]
+          },
+          "unit": "研究人數、死亡事件數、校正後危險比與95%信賴區間",
+          "period": "Health Survey for England 1994、1997–1999、2003–2004、2006、2008；Scottish Health Survey 1995、1998、2003；追蹤至2009年12月（蘇格蘭）或2011年2月（英格蘭）",
+          "geographic_scope": "英格蘭與蘇格蘭人口調查樣本",
+          "population": "30至98歲成人；總樣本80,306人；平均年齡約52歲、54%女性；運動暴露為訪問前4週自陳",
+          "numerator": "全體8,790件全因死亡；球拍參與者54件全因死亡；基線無CVD之75,014人中1,909件CVD死亡，球拍參與者9件",
+          "denominator": "全因球拍組2,917人；CVD分析球拍組2,883人；整體全因樣本80,306人；CVD分析分母排除基線已有CVD者",
+          "denominator_definition": "球拍運動指羽球、網球及壁球合併；比較組為未回報該類活動，不代表完全沒有其他運動",
+          "event_definition": "追蹤期間全因死亡及依ICD定義的心血管死亡；非事故發生率",
+          "data_type": "10個一般人口健康調查世代合併之觀察性世代研究，Cox比例風險模型",
+          "limitations": "自陳前4週運動不代表長期參與；殘餘混雜與暴露誤分類可能存在。CVD球拍組僅9例死亡；HR不是個人絕對風險，不能證明運動造成差異。PubMed摘要支持整體樣本及HR，事件分層與暴露分類依作者機構典藏全文核對。",
+          "source_ids": [
+            "tw02_bjsm_racquet_cohort_2016"
+          ],
+          "accessed_at": "2026-11-17"
+        }
+      ],
+      "limits": [
+        "研究來自英格蘭與蘇格蘭人口調查；暴露是受訪者回報前4週活動，不是長期隨機分派。",
+        "研究中的球拍類別只包括羽球、網球和壁球，沒有估計桌球的獨立關聯；球拍參與與死亡的結果不能證明因果或排列運動優劣。",
+        "全因死亡球拍組為54/2,917；心血管死亡分析排除基線已有心血管病者，球拍組為9/2,883。小事件數的估計不精確，不能換成台灣居民個人機率。",
+        "台灣各縣市場館費用、時段及交通不同；胸痛、昏厥或異常喘促等症狀應停止活動並視嚴重程度就醫或求救。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "心臟內科",
+          "運動醫學",
+          "公共衛生"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-014.json",
+      "review_sha256": "6dd9e7c7c5cf4674ce3500552f167d132656a0266a93dbecf2835ac69f302496",
+      "source_reviewed_sha256": "f7526b5586325bd93db95cb99df906c35b717bda9f75f8088bb9c5d76b70fbd1",
+      "taiwan_context": "在台灣通勤、球場或健身場所活動時出現胸部不適，應立即停止並請旁人協助聯絡119。",
+      "changes": "將運動時疑似心血管急症的籠統就醫提醒改為停止活動、立即打119及避免自行駕車，保留原研究的族群與限制。"
+    },
+    {
+      "id": "TW-02-015",
+      "title": "把短時間活動放進日常：安全步行，不為趕車或爬樓梯冒險",
+      "before_sha256": "a31fff58e8eed60eef173496c4d96aedd7e02a9f46439652499c0cd30f9b1ed8",
+      "after_sha256": "b83d5e5bcaa186b2e4a2ba97f1c64ae47bc16e48f9f98427e1dbb11b54c991c1",
+      "prior_revision": "94d0c7d5278798b07c09fffc4e655d1c0ce8301b",
+      "prior_reviewed_at": "2026-11-09",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "541c632d307a2830e4997768f048965d266ae8ab5c91dcc91b18f71ed2443643",
+      "prior_review_due_at": "2027-02-09",
+      "prior_source_reviewed_sha256": "81103aeaf2697f14c11be13c776757f6448ac5a488cc4f0193a70dcbb6c19922",
+      "reviewed_at": "2026-12-17",
+      "review_due_at": "2027-03-17",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_hpa_commute_activity_20261109",
+        "tw02_who_physical_activity_2026",
+        "tw02_who_activity_guideline_2020",
+        "tw02_stamatakis_vilpa_2022",
+        "tw02_hpa_heart_emergency"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_hpa_commute_activity_20261109",
+        "tw02_who_physical_activity_2026",
+        "tw02_who_activity_guideline_2020",
+        "tw02_stamatakis_vilpa_2022"
+      ],
+      "new_source_ids": [
+        "tw02_hpa_heart_emergency"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_hpa_commute_activity_20261109",
+        "tw02_who_physical_activity_2026",
+        "tw02_who_activity_guideline_2020",
+        "tw02_stamatakis_vilpa_2022"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_activity_guideline_20261109",
+          "title": "國健署：全民身體活動指引",
+          "url": "https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=1411",
+          "claim": "國健署指引提供成年人每週活動建議及不同族群調整方向。",
+          "supporting_passage": "成人、長者、慢性病、身心障礙、孕期及產後族群均有活動建議。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接查閱國健署「全民身體活動指引」官方介紹頁及原始PDF（民國106年11月版）；核對成人、老年人、慢性病、身心障礙、孕期與產後章節及安全注意事項。"
+        },
+        {
+          "source_id": "tw02_hpa_commute_activity_20261109",
+          "title": "國健署：通勤走路是否足以取代額外運動",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=19968",
+          "claim": "國健署2026年通勤問答建議每週至少150分鐘中度活動、以能說話不能唱歌辨別強度，且仍寫每次至少10分鐘；本文公開說明與WHO口徑差異。",
+          "supporting_passage": "頁面更新2026年5月1日，寫每週150分鐘中度活動、談話但無法唱歌，並稱每次活動至少10分鐘。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接查閱國健署2026-05-01更新的通勤問答，核對每週活動建議、中等強度口訣及每次至少10分鐘的原文口徑。"
+        },
+        {
+          "source_id": "tw02_who_physical_activity_2026",
+          "title": "WHO：Physical activity（2026年11月更新）",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity/",
+          "claim": "WHO 2026年11月更新資料將工作、交通、家務及休閒的活動都納入，並指出任何活動量都比完全不動好。",
+          "supporting_passage": "WHO 2026年11月4日頁面指出所有活動時間長短皆有益，活動可來自通勤、工作、家務及休閒。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "查閱WHO於2026-11-04更新的官方身體活動說明，核對活動來源、任何活動量皆有益及成人每週建議。"
+        },
+        {
+          "source_id": "tw02_who_activity_guideline_2020",
+          "title": "WHO：身體活動與久坐行為指南（2020）",
+          "url": "https://www.who.int/publications/i/item/9789240015128",
+          "claim": "WHO 2020指南說明活動不以單次至少10分鐘為必要門檻，並給出成人活動目標。",
+          "supporting_passage": "WHO指南提供成人及長者的有氧活動、肌力及久坐建議，著重活動總量與各族群調整。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "查閱WHO 2020正式指南出版頁及指南內容，核對成人活動量、肌力活動、久坐與特殊族群建議。"
+        },
+        {
+          "source_id": "tw02_stamatakis_vilpa_2022",
+          "title": "Stamatakis等：日常短促劇烈活動與死亡率之英國生物資料庫研究",
+          "url": "https://doi.org/10.1038/s41591-022-02100-x",
+          "claim": "英國生物資料庫研究為穿戴裝置觀察性研究；其短促劇烈活動與死亡率的關聯不能改寫成每個人的衝刺處方。",
+          "supporting_passage": "25,241名基線不運動者，平均追蹤6.9年、852人死亡；約4至5分鐘每日活動量的統計關聯不能證明介入效果。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "查閱Nature Medicine原始論文及摘要；核對英國生物資料庫樣本、追蹤年數、全因死亡數和中位活動時間，並確認為觀察性研究。"
+        },
+        {
+          "source_id": "tw02_hpa_heart_emergency",
+          "title": "國健署：心血管疾病發作時的緊急處理",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
+          "claim": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+          "supporting_passage": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
+        }
+      ],
+      "frequency_assessment": "未找到可代表台灣且能回答本主題發生頻率的可信全國資料；不以國外觀察研究換算台灣個人機率，也不自行推估。",
+      "statistics_assessed": [
+        {
+          "topic": "英國非運動者短促劇烈日常活動與死亡率之關聯",
+          "value": "樣本每日VILPA中位數4.4分鐘；與全因及癌症死亡率相對低26–30%、心血管死亡率相對低32–34%相關",
+          "unit": "研究樣本中位暴露分鐘／日及觀察性相對風險差異；非介入效果或台灣發生率",
+          "period": "平均追蹤6.9年；論文發表2022-12-08，非運動狀態較加速度計基線早約5.5年回報",
+          "geographic_scope": "英國UK Biobank",
+          "population": "非運動者全因死亡分析25,241人，平均年齡61.8歲；與台灣一般成人不同",
+          "numerator": "追蹤期間852例全因死亡；死因分項及其他分析另有不同人數",
+          "denominator": "全因死亡分析25,241名非運動者；平均追蹤6.9年",
+          "event_definition": "全因死亡；另分心血管及癌症死亡，本文不把關聯轉為個人機率",
+          "data_type": "穿戴式加速度計與自陳活動史連結的前瞻性觀察世代研究",
+          "limitations": "未隨機分派活動量，健康狀況與生活型態可能混雜；中位4.4分鐘是研究樣本暴露，不是安全介入試驗或普遍運動處方；不能換算台灣個人風險。",
+          "source_ids": [
+            "tw02_stamatakis_vilpa_2022"
+          ]
+        }
+      ],
+      "limits": [
+        "國健署2026年通勤問答仍寫每次至少10分鐘；WHO 2020指南採任何時長活動均可計入的口徑。正文已並列說明，不將短促活動的英國觀察關聯寫成普遍處方。",
+        "英國生物資料庫研究是觀察性研究，受試者與台灣居民及日常環境不同，不能換算個人風險。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "心臟內科",
+          "運動醫學",
+          "公共衛生"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-015.json",
+      "review_sha256": "685340074bf3a092388942a7b20e59d571edc0ea277917cc4e83a631400e9213",
+      "source_reviewed_sha256": "b83d5e5bcaa186b2e4a2ba97f1c64ae47bc16e48f9f98427e1dbb11b54c991c1",
+      "taiwan_context": "在台灣通勤、球場或健身場所活動時出現胸部不適，應立即停止並請旁人協助聯絡119。",
+      "changes": "將運動時疑似心血管急症的籠統就醫提醒改為停止活動、立即打119及避免自行駕車，保留原研究的族群與限制。"
+    },
+    {
+      "id": "TW-02-016",
+      "title": "肌力訓練從能穩定完成的動作開始，逐步增加",
+      "before_sha256": "13fdaacfbd581aa657c71c6ced9c1116dd83c226c16a909b86c9109b00efb7e2",
+      "after_sha256": "5fd3803d2f2f6f3a4a2c0a5e1426a9f659a29f2091a4892f7a9b349f774b2def",
+      "prior_revision": "94d0c7d5278798b07c09fffc4e655d1c0ce8301b",
+      "prior_reviewed_at": "2026-11-09",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3a61f1f5a68965f877c51d7c61961994faba75d42df24e7f2e84f2ea62a7a95d",
+      "prior_review_due_at": "2027-02-09",
+      "prior_source_reviewed_sha256": "13fdaacfbd581aa657c71c6ced9c1116dd83c226c16a909b86c9109b00efb7e2",
+      "reviewed_at": "2026-12-17",
+      "review_due_at": "2027-03-17",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_who_activity_guideline_2020",
+        "tw02_bjsm_strength_meta_2022",
+        "tw02_hpa_heart_emergency"
+      ],
+      "previous_source_ids": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_who_activity_guideline_2020",
+        "tw02_bjsm_strength_meta_2022"
+      ],
+      "new_source_ids": [
+        "tw02_hpa_heart_emergency"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_hpa_activity_guideline_20261109",
+        "tw02_who_activity_guideline_2020",
+        "tw02_bjsm_strength_meta_2022"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_hpa_activity_guideline_20261109",
+          "title": "國健署：全民身體活動指引",
+          "url": "https://www.hpa.gov.tw/Pages/EBook.aspx?nodeid=1411",
+          "claim": "國健署指引依成人與有慢性病、年長或身心障礙族群提供活動建議及安全考量。",
+          "supporting_passage": "指引列有成年人、老年人、慢性病、身心障礙及孕產婦活動建議與安全注意事項。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接查閱國健署「全民身體活動指引」官方介紹頁及原始PDF（民國106年11月版）；核對成人、老年人、慢性病、身心障礙、孕期與產後章節及安全注意事項。"
+        },
+        {
+          "source_id": "tw02_who_activity_guideline_2020",
+          "title": "WHO：身體活動與久坐行為指南（2020）",
+          "url": "https://www.who.int/publications/i/item/9789240015128",
+          "claim": "WHO 2020指南建議成人每週至少兩天涵蓋主要肌群的肌力活動，並提供長者及慢性病族群建議。",
+          "supporting_passage": "WHO指南包含成人肌力活動建議及長者、慢性病、身心障礙和孕產期族群調整。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "查閱WHO 2020正式指南出版頁及指南內容，核對成人活動量、肌力活動、久坐與特殊族群建議。"
+        },
+        {
+          "source_id": "tw02_bjsm_strength_meta_2022",
+          "title": "Momma等：肌力活動與非傳染性疾病及死亡風險之世代研究統合分析",
+          "url": "https://doi.org/10.1136/bjsports-2021-105061",
+          "claim": "16項前瞻性世代研究統合分析；全因死亡兩組比較7項研究、263,058人與42,133例死亡，RR 0.85，95% CI 0.79–0.93，I²=83%，GRADE極低；劑量曲線的30至60分鐘是群體觀察關聯而非個人處方。",
+          "supporting_passage": "原文Results報告全因死亡兩組分析7項研究、42,133例／263,058人，RR 0.85，I²=83%；補充GRADE表將全因死亡確定性列為very low。劑量分析全因死亡最低RR約在40分鐘／週，心血管疾病約60分鐘／週，總癌症約30分鐘／週；作者概述的最大風險下降區間約30至60分鐘／週。",
+          "accessed_at": "2026-11-09",
+          "retrieval_method": "直接閱讀British Journal of Sports Medicine原始論文與補充GRADE表；核對檢索截止日、納入世代數、結果樣本與病例數、異質性、非線性劑量曲線及證據確定性。"
+        },
+        {
+          "source_id": "tw02_hpa_heart_emergency",
+          "title": "國健署：心血管疾病發作時的緊急處理",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
+          "claim": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+          "supporting_passage": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+          "accessed_at": "2026-12-17",
+          "retrieval_method": "查閱原始公告、附件、衛教或期刊內容，核對本篇主張與適用範圍。"
+        }
+      ],
+      "frequency_assessment": "未找到能代表台灣居民、依相同肌力活動暴露定義估算死亡或疾病風險的全國資料。國際世代統合分析呈現觀察性劑量關聯，不能換算為台灣個人風險或可直接套用的最佳訓練量。",
+      "statistics_assessed": [
+        {
+          "topic": "肌力活動與全因死亡之關聯（有無肌力活動兩組比較）",
+          "value": "RR 0.85（95% CI 0.79–0.93）；42,133例死亡／263,058名參與者；I²=83%；GRADE極低",
+          "unit": "前瞻性世代研究統合分析之相對風險，不是絕對風險或台灣發生率",
+          "period": "系統性檢索至2021-06；論文電子出版2022-02-28",
+          "geographic_scope": "國際研究，多數來自美國，另有英格蘭、蘇格蘭、澳洲及日本研究；非台灣全國估計",
+          "population": "7項前瞻性世代研究之成人（至少18歲；基線排除嚴重健康狀況）",
+          "numerator": "42,133例全因死亡",
+          "denominator": "263,058名參與者",
+          "event_definition": "研究追蹤期間全因死亡；比較有與無肌力活動",
+          "data_type": "觀察性世代研究的隨機效應統合分析；相對風險估計",
+          "limitations": "研究間異質性高（I²=83%）；GRADE證據確定性極低，可能有殘餘混雜與活動自陳誤差；RR不代表個人絕對風險或因果效果。",
+          "source_ids": [
+            "tw02_bjsm_strength_meta_2022"
+          ]
+        },
+        {
+          "topic": "肌力活動時間與全因死亡、心血管疾病及總癌症劑量曲線",
+          "value": "作者概述約每週30至60分鐘有最大相對風險下降；曲線最低點估計分別約為全因死亡40分鐘、心血管疾病60分鐘、總癌症30分鐘",
+          "unit": "劑量反應模型中的相對風險曲線位置；不是處方、個人最佳量或安全上限",
+          "period": "系統性檢索至2021-06；論文電子出版2022-02-28",
+          "geographic_scope": "國際成人前瞻性世代研究；主要來自西方國家，並非台灣族群估計",
+          "population": "劑量曲線分別納入全因死亡6項、心血管疾病5項、總癌症4項世代研究；嚴重健康狀況者於基線排除",
+          "numerator": "劑量曲線分析未報告可對應各曲線點的單一合併病例數；全因死亡兩組比較病例數另見前項",
+          "denominator": "劑量曲線分析未提供可對應各曲線點的單一合併參與者分母；研究數如族群欄所列",
+          "event_definition": "全因死亡、心血管疾病及總癌症結果；依每週肌力活動分鐘數建立非線性關聯曲線",
+          "data_type": "觀察性世代研究劑量反應統合分析，採限制立方樣條模型",
+          "limitations": "曲線來自有限項觀察性研究且暴露測量存在差異；證據確定性低至極低，不能證明訓練劑量造成結果，亦不能視為人人適用的最佳劑量。",
+          "source_ids": [
+            "tw02_bjsm_strength_meta_2022"
+          ]
+        }
+      ],
+      "limits": [
+        "全因死亡兩組比較為263,058人、42,133例，異質性I²=83%，GRADE確定性極低；相對風險不等於個人絕對風險。",
+        "每週約30至60分鐘的觀察性劑量曲線不是普遍最佳量、上限或傷害門檻；個人訓練方式須依健康和功能調整。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "心臟內科",
+          "運動醫學",
+          "公共衛生"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得獨立專業人員審閱。"
+      },
+      "review_path": "localization/reviews/TW-02-016.json",
+      "review_sha256": "45f6ee5b5dbdfd01c0e72fc8e0fc85f995c80e5d6ae5b7fd7da5fdfe10a8c1ab",
+      "source_reviewed_sha256": "5fd3803d2f2f6f3a4a2c0a5e1426a9f659a29f2091a4892f7a9b349f774b2def",
+      "taiwan_context": "在台灣通勤、球場或健身場所活動時出現胸部不適，應立即停止並請旁人協助聯絡119。",
+      "changes": "將運動時疑似心血管急症的籠統就醫提醒改為停止活動、立即打119及避免自行駕車，保留原研究的族群與限制。"
     }
   ],
   "reader_copy_cleanups": [
