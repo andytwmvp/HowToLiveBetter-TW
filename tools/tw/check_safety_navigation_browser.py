@@ -5,7 +5,7 @@ from body_renderer import body_blocks, reader_visible_text
 
 def check_safety_navigation_browser(page, context, url, review):
     runtime = validate_runtime()
-    ids = {'TW-NAV-001','TW-NAV-002','TW-NAV-010'}
+    ids = {'TW-NAV-001','TW-NAV-002','TW-NAV-010','TW-NAV-012','TW-NAV-013'}
     items = {e['id']: e for e in runtime['items']}
     sources = {s['id']: s for s in runtime['sources']}
     for width, height in ((1440, 1000), (390, 844)):
@@ -34,5 +34,9 @@ def check_safety_navigation_browser(page, context, url, review):
         page.locator('#q').fill('不要等待警報')
         assert page.locator('#TW-NAV-010').count() == 1
         page.screenshot(path=str(review / f'safety-navigation-{width}.png'), animations='disabled')
+        for term, key in (('個別包裝', 'TW-NAV-012'), ('不要等待拖吊', 'TW-NAV-013')):
+            page.locator('#q').fill(term)
+            assert page.locator('#' + key).count() == 1, (term, key)
+            page.screenshot(path=str(review / f'{key}-{width}.png'), animations='disabled')
     page.set_viewport_size({'width': 1440, 'height': 1000})
-    return ['三則高風險導航於1440／390、閱讀／自查／離線逐段全文與來源一致；最後正常及海嘯避難搜尋、自查按鈕、無水平溢出通過。非醫療或災防專業驗收。']
+    return ['五則高風險導航於1440／390、閱讀／自查／離線逐段全文與來源一致；最後正常及海嘯避難搜尋、自查按鈕、無水平溢出通過。非醫療或災防專業驗收。']
