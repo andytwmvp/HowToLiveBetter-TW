@@ -249,7 +249,11 @@ class Chapter20InfantSafetyPublicationTests(unittest.TestCase):
         live_coverage = read("localization/tw-edition/coverage.json")
         self.assertEqual(live_coverage, audit_drafts())
         self.assertFalse(self.coverage["publication_ready"])
-        self.assertEqual(self.coverage["publication_completed_entries"], publication_report()["publication_completed_entries"])
+        self.assertEqual(self.coverage["publication_completed_entries"], sum(
+            row["status"] in ("verified", "not_applicable") for row in self.manifest.values()
+        ))
+        live_report = publication_report()
+        self.assertEqual(live_coverage["publication_completed_entries"], live_report["publication_completed_entries"])
         self.assertTrue(set(ARTICLES).isdisjoint({row.split(":")[0] for row in self.coverage["publication_blockers"]}))
         before, after = self.stage["counts_before"], self.stage["counts_after"]
         self.assertEqual(after["manifest_entries"], before["manifest_entries"])

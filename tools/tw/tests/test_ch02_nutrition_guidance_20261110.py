@@ -20,6 +20,7 @@ from recheck_history_assertions import (
 )
 from review_contract import ROOT, validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
+from publication_growth_test_support import first_publication_ids
 
 
 BASE = "45a850cf1ee87272fd7b81515b7f6fe40028abc3"
@@ -275,8 +276,9 @@ class Chapter2NutritionGuidanceTests(unittest.TestCase):
 
         base_manifest = {row["id"]: row for row in self.base_manifest["entries"]}
         later_recheck_ids = {row["id"] for row in self.later_rechecks}
+        later_publications = self.later_first_publication_ids | first_publication_ids(ROOT)
         for item_id, old in base_manifest.items():
-            if item_id not in set(ITEM_IDS) | self.later_first_publication_ids:
+            if item_id not in set(ITEM_IDS) | later_publications:
                 if self.manifest[item_id] != old:
                     if item_id in later_recheck_ids:
                         continue
