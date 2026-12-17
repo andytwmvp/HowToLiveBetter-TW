@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 import git_history
+import retroactive_audit as audit
 
 from ci_language_policy import audit_drafts
 from retroactive_audit import _historical_reader_copy_edges, documented_reader_item_cleanup
@@ -17,6 +18,7 @@ from review_contract import validate_runtime
 from source_bundle_test_support import source_bundle_ids_added_since
 
 
+PUBLICATION_SNAPSHOT = "06b3f4fdbfafde2221206bc7273c6a8d8689e956"
 BASE = "8a9fea8f2b7b2c50d118d103195b0b6f6d8d24af"
 DATE = "2026-11-15"
 DUE = "2027-02-15"
@@ -44,21 +46,22 @@ def sha256(data):
 class AlcoholBathingSafetyTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime()
+        cls.live_runtime = validate_runtime()
+        cls.live_item = next(row for row in cls.live_runtime["items"] if row["id"] == ITEM_ID)
+        cls.runtime = git_json(PUBLICATION_SNAPSHOT, "localization/tw-edition/runtime.json")
         cls.items = {row["id"]: row for row in cls.runtime["items"]}
         cls.sources = {row["id"]: row for row in cls.runtime["sources"]}
-        cls.manifest = {
-            row["id"]: row for row in read_json("localization/manifest.json")["entries"]
-        }
-        cls.review = read_json(REVIEW)
+        cls.manifest = {row["id"]: row for row in git_json(PUBLICATION_SNAPSHOT, "localization/manifest.json")["entries"]}
+        cls.review = git_json(PUBLICATION_SNAPSHOT, REVIEW)
         cls.bundle = read_json(SOURCE_BUNDLE)
         cls.batch = read_json(EVIDENCE)
         cls.coverage = read_json("localization/tw-edition/coverage.json")
-        cls.article_bytes = (ROOT / ARTICLE).read_bytes()
+        cls.article_bytes = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(f"{PUBLICATION_SNAPSHOT}:{ARTICLE}")], cwd=ROOT)
         cls.body = cls.article_bytes.decode("utf-8")
         cls.digest = sha256(cls.article_bytes)
         cls.item = cls.items[ITEM_ID]
         cls.register = read_json(REGISTER)
+
 
     def test_first_publication_hash_and_manifest_contract(self):
         old_manifest = git_json(BASE, "localization/manifest.json")
@@ -181,8 +184,12 @@ class AlcoholBathingSafetyTests(unittest.TestCase):
 
         old_runtime = git_json(BASE, "localization/tw-edition/runtime.json")
         old_source_ids = {row["id"] for row in old_runtime["sources"]}
-        added_source_ids = set(self.sources) - old_source_ids
+        live_sources = {row["id"]: row for row in self.live_runtime["sources"]}
+        added_source_ids = set(live_sources) - old_source_ids
         self.assertEqual(added_source_ids, source_bundle_ids_added_since(ROOT, BASE))
+        self.assertTrue(set(self.sources).issubset(live_sources))
+        for source_id in self.sources:
+            self.assertEqual(self.sources[source_id], live_sources[source_id])
         expected_added = set(self.batch["new_source_ids"])
         bundle_source_ids = {row[0] for row in self.bundle["sources"]}
         self.assertEqual(bundle_source_ids, expected_added)
@@ -207,7 +214,7 @@ class AlcoholBathingSafetyTests(unittest.TestCase):
         appended_rechecks = self.register["substantive_rechecks"][
             len(baseline_register["substantive_rechecks"]):
         ]
-        self.assertFalse(any(row["id"] == ITEM_ID for row in appended_rechecks))
+        audit.assert_preserved_or_rechecked(self, self.item, self.live_item)
         self.assertEqual(self.batch["counts_before"]["runtime_items"], len(git_json(
             BASE, "localization/tw-edition/runtime.json")["items"]
         ))
