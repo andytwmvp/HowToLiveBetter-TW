@@ -9,7 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 from review_contract import ROOT, validate_runtime
 from ci_language_policy import audit_drafts
-from retroactive_audit import _reader_fields_sha256, validate_reader_copy_cleanup_history
+from retroactive_audit import _reader_fields_sha256, validate_reader_copy_cleanup_history, validate_recheck_history
 
 
 BASE = "4bcdb45e9b688caab256bc8d4c8849c68fbd0789"
@@ -121,7 +121,12 @@ class MedicalPepResidentialSubsidyRecheckTests(unittest.TestCase):
                 self.assertTrue(item_history)
                 latest_record = item_history[-1]
                 if latest_record != record:
-                    self.assertEqual(latest_record["before_sha256"], record["after_sha256"])
+                    # Each appended review must connect to its actual Git baseline.
+                    # There may be several edges after this historical batch.
+                    start = item_history.index(record)
+                    for previous, following in zip(item_history[start:], item_history[start + 1:]):
+                        self.assertEqual(following["before_sha256"], previous["after_sha256"])
+                    validate_recheck_history(ROOT, latest_record, item)
                 self.assertEqual(body.decode("utf-8"), item["body"])
                 self.assertEqual(body_sha, latest_record["after_sha256"])
                 self.assertEqual(body_sha, review["target_sha256"])
