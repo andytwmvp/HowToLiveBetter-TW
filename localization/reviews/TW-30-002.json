@@ -1,0 +1,105 @@
+{
+  "id": "TW-30-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-002.md",
+  "target_sha256": "3be4badc474440cc0a65e60b5c2c4bf9c7d4c2c9a8476286147eb00e4f4014ea",
+  "source_reviewed_sha256": "3be4badc474440cc0a65e60b5c2c4bf9c7d4c2c9a8476286147eb00e4f4014ea",
+  "before_sha256": null,
+  "after_sha256": "3be4badc474440cc0a65e60b5c2c4bf9c7d4c2c9a8476286147eb00e4f4014ea",
+  "source_bundle_path": "localization/tw-edition/sources/child-pregnancy-safety-20261218.json",
+  "source_bundle_sha256": "7204d62f68c55d21d4d32f4eea18542c5f298a3e328a42e9ebdf699dc3389867",
+  "source_checks": [
+    {
+      "source_id": "tw_child_hch_ortho",
+      "title": "新竹臺大分院：兒童骨科衛教",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=223&page_name=detail&pid=26",
+      "claim": "說明兒童側彎在快速成長期可能進展，需依角度及追蹤情況選擇治療。",
+      "supporting_passage": "編者摘要：說明兒童側彎在快速成長期可能進展，需依角度及追蹤情況選擇治療。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_child_mmh_scoliosis",
+      "title": "馬偕紀念醫院：脊柱側彎",
+      "url": "https://www.hc.mmh.org.tw/know_health_view.php?docid=411",
+      "claim": "說明背架目的是減緩側彎進展，治療需考量角度及進展。",
+      "supporting_passage": "編者摘要：說明背架目的是減緩側彎進展，治療需考量角度及進展。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_child_braist_2013",
+      "title": "Weinstein 等：青少年原發性脊椎側彎背架試驗",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1307337",
+      "claim": "報告BRAIST隨機分組背架與觀察組達骨骼成熟時未進展至50度的比例。",
+      "supporting_passage": "編者摘要：報告BRAIST隨機分組背架與觀察組達骨骼成熟時未進展至50度的比例。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣孕期與兒童照護、醫療轉介方式獨立撰寫。",
+  "review_method": "重讀原題，核對主管機關與醫療衛教及相關試驗，尚未取得獨立專業審閱。",
+  "limits": [
+    "背架試驗為特定高風險青少年治療結果，不代表臺灣側彎發生率或所有病童的療效。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "be95911937f39ba4841ae1582c36a1270318b209cba46b5d1a952c164660a84f",
+  "source_ids": [
+    "tw_child_hch_ortho",
+    "tw_child_mmh_scoliosis",
+    "tw_child_braist_2013"
+  ],
+  "frequency_assessment": "背架試驗為特定高風險青少年治療結果，不代表臺灣側彎發生率或所有病童的療效。",
+  "statistics_assessed": [
+    {
+      "topic": "BRAIST 背架試驗",
+      "value": "隨機組成功比例75%與42%，成功定義為骨骼成熟時未達50度",
+      "unit": "受試者比例",
+      "period": "2013年發表；追蹤至骨骼成熟或達終點",
+      "geographic_scope": "美國及加拿大多中心研究，非臺灣樣本",
+      "population": "242名符合背架條件且有進展風險的10至15歲青少年，其中116名隨機分組、126名依偏好分組",
+      "numerator": "隨機分組中達治療成功者；比例為原論文報告值",
+      "denominator": "隨機分組共116名，各組分別計算",
+      "event_definition": "達骨骼成熟時側彎未達50度",
+      "data_type": "隨機試驗及偏好世代研究；正文比例僅使用隨機分組",
+      "source_ids": [
+        "tw_child_braist_2013"
+      ],
+      "accessed_at": "2026-12-18",
+      "limitations": "研究提前停止；對象有特定納入條件，不能推算臺灣個人療效。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關臨床專科與護理專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產科、兒科或骨科專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "該做的治療別為了「等考完」往後拖，有些窗口跟著骨齡走，不跟著考試安排走",
+    "reader_content_decision": "孩子的治療時間先問醫師，留意骨骼成長與追蹤安排",
+    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
+    "reason": "依臺灣實際服務與臨床風險調整。"
+  },
+  "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

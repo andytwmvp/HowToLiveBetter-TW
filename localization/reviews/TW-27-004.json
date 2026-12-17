@@ -1,0 +1,97 @@
+{
+  "id": "TW-27-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-004.md",
+  "target_sha256": "6d037e1ca057d8aeef5fc4d21626cb50129297944c44d97067373aeedae32f1c",
+  "source_reviewed_sha256": "6d037e1ca057d8aeef5fc4d21626cb50129297944c44d97067373aeedae32f1c",
+  "before_sha256": null,
+  "after_sha256": "6d037e1ca057d8aeef5fc4d21626cb50129297944c44d97067373aeedae32f1c",
+  "source_bundle_path": "localization/tw-edition/sources/child-pregnancy-safety-20261218.json",
+  "source_bundle_sha256": "7204d62f68c55d21d4d32f4eea18542c5f298a3e328a42e9ebdf699dc3389867",
+  "source_checks": [
+    {
+      "source_id": "tw_child_hpa_quit",
+      "title": "國民健康署：孕期戒菸、戒酒",
+      "url": "https://mammy.hpa.gov.tw/Articles/17/2503",
+      "claim": "說明孕期避免菸酒、二手菸及戒菸協助。",
+      "supporting_passage": "編者摘要：說明孕期避免菸酒、二手菸及戒菸協助。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_child_hpa_lines",
+      "title": "國民健康署：服務專線",
+      "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=94",
+      "claim": "列出戒菸專線0800-636-363。",
+      "supporting_passage": "編者摘要：列出戒菸專線0800-636-363。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_child_cdc_alcohol",
+      "title": "美國疾病管制與預防中心：孕期飲酒",
+      "url": "https://www.cdc.gov/alcohol-pregnancy/about/",
+      "claim": "說明孕期沒有已知安全飲酒量或時段。",
+      "supporting_passage": "編者摘要：說明孕期沒有已知安全飲酒量或時段。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_child_tph_withdraw",
+      "title": "衛福部臺北醫院：酗酒護理指導",
+      "url": "https://www.tph.mohw.gov.tw/?aid=801&iid=1132&page_name=detail&pid=26",
+      "claim": "說明突然減少酒量可能引起嚴重戒斷，應接受醫療協助。",
+      "supporting_passage": "編者摘要：說明突然減少酒量可能引起嚴重戒斷，應接受醫療協助。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣孕期與兒童照護、醫療轉介方式獨立撰寫。",
+  "review_method": "重讀原題，核對主管機關與醫療衛教及相關試驗，尚未取得獨立專業審閱。",
+  "limits": [
+    "個人胎兒風險受暴露量、時間及其他因素影響，不能由單次暴露估算。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "72854bd0e6a9093e6bc6d493fb762d65259f14aa40adb36a4e0037d7ccb00b97",
+  "source_ids": [
+    "tw_child_hpa_quit",
+    "tw_child_hpa_lines",
+    "tw_child_cdc_alcohol",
+    "tw_child_tph_withdraw"
+  ],
+  "frequency_assessment": "個人胎兒風險受暴露量、時間及其他因素影響，不能由單次暴露估算。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關臨床專科與護理專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產科、兒科或骨科專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "整個孕期一支菸一口酒都不要，家裡人也別在屋裡抽",
+    "reader_content_decision": "孕期避免菸酒，請同住家人維持無菸環境",
+    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
+    "reason": "依臺灣實際服務與臨床風險調整。"
+  },
+  "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

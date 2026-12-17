@@ -143,6 +143,7 @@ def run(render: bool,browser_test: bool) -> None:
                 assert card.locator('a').filter(has_text=title).count()==1,'臺灣閱讀頁未顯示讀者用來源標題：'+path
                 assert card.locator('a').filter(has_text='本批核對').count()==0,'臺灣閱讀頁仍顯示內部批次文字：'+path
             result['checks'].append('網站、自我檢視與離線HTML的小標順序均與正式runtime一致；全部runtime文章可見，第2章每篇都可搜尋，且來源與站內連結正常。')
+            from check_child_pregnancy_safety_browser import check_child_pregnancy_safety_browser
             from check_internal_link_navigation_browser import check_internal_link_navigation_browser
             result['checks'].extend(check_internal_link_navigation_browser(page, url))
             from check_navigation import check_navigation
@@ -187,6 +188,7 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_pep_fracture_dental_wildlife_browser(page,context,url,review))
             result['checks'].extend(check_conflict_rescue_rights_browser(page,context,url,review))
             result['checks'].extend(check_wills_fraud_medical_recheck_browser(page,context,url,review))
+            result['checks'].extend(check_child_pregnancy_safety_browser(page,context,url,review))
             result['checks'].extend(check_safety_navigation_browser(page,context,url,review))
             result['checks'].extend(check_mental_occupational_browser(page,context,url,review))
             result['checks'].extend(check_medical_care_browser(page,context,url,review))
