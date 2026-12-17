@@ -1,11 +1,11 @@
 {
   "id": "TW-22-011",
-  "reviewer": "ChatGPT（AI協助查核臺灣主管機關資料及原始研究；未取得獨立醫療或公共衛生專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-15",
-  "review_due_at": "2027-02-15",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch22/TW-22-011.md",
-  "target_sha256": "d06f337fccd0f0df4578a928eb65ffd4a9060d0322bd53e38aea11be39296e31",
+  "target_sha256": "b2b725c33f47cd95d832466ae2f88a137d6ff14a646836197e07413b592f1a5e",
   "source_checks": [
     {
       "source_id": "tw22_hpa_lowtemp_bathing_2026",
@@ -67,14 +67,17 @@
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19850",
       "claim": "國健署2026年低溫泡湯資訊建議飲酒後至少間隔2小時再泡湯，並提醒水溫、浸泡時間及緩慢起身。",
       "supporting_passage": "國健署公告於2026-02-13發布，頁面標示2026-11-13更新；其「安全泡湯」建議避免飯後或飲酒後立即泡湯，至少間隔2小時、水溫不超過40度、浸泡不超過15分鐘，泡湯後緩慢起身。",
-      "accessed_at": "2026-11-15",
-      "retrieval_method": "直接查閱國民健康署公告頁，核對發布日、更新日及酒後間隔、水溫、浸泡時間與起身建議。"
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接讀取國健署衛教頁，核對飲酒後間隔2小時、水溫與時間限制；不推論酒精已完全代謝。"
     }
   ],
-  "localization_changes": "保留酒後泡湯、泡浴缸與三溫暖安全主題，採國健署2026年至少2小時的較新泡湯建議及國健署低溫保健資料；保留衛福部2024年水溫、浸泡、同行與起身提醒；限縮芬蘭和東京法醫資料為死亡／解剖案例，不轉成個人發生率；移除中國駐日使館與陝西衛生機關的操作指引，並連結既有臺灣泡澡研究及酒醉急救文章。",
-  "review_method": "初次建立臺灣正式正文。重讀固定ID、原作條目、最新manifest與臺灣正文出口；逐項查核國健署2026年更新的低溫泡湯建議、國健署低溫保健、日本消費者廳三溫暖建議、芬蘭與東京原始法醫研究、119來源及統計分母。國健署泡湯公告於2026-02-13發布、頁面更新日為2026-11-13。本次為AI輔助來源核對，不是正式專業審查。",
-  "limits": "芬蘭與日本研究是外國死亡或法醫案例，沒有泡湯、三溫暖或泡澡人次分母；不能估算臺灣居民個人風險。臺灣尚無能依飲酒狀態計算全國酒後入浴事故發生率的資料。國健署2026年建議至少間隔2小時再泡湯，仍是一般衛教建議，不是酒精代謝或個人安全保證。",
-  "source_reviewed_sha256": "f31ac2290e0f8b6f11c5047f31ba5d025ae78c9021654be6f01330098d68219b",
+  "localization_changes": "核對臺灣泡湯衛教與日本三溫暖及法醫研究，保留不同情境的適用限制並強化求援順序。",
+  "review_method": "重讀正文、歷史審閱及來源，核對主管機關資料、適用界線、統計與行動步驟。",
+  "limits": [
+    "芬蘭人口死亡率與東京解剖案例不代表臺灣每次入浴風險。",
+    "尚待醫療及公共衛生專業獨立審閱。"
+  ],
+  "source_reviewed_sha256": "b2b725c33f47cd95d832466ae2f88a137d6ff14a646836197e07413b592f1a5e",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "744882cb3dc5bca07750d20837cc2799903f54b3413895b2465a4fbee1ec4e72",
   "source_ids": [
@@ -141,9 +144,12 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "急診醫學或公共衛生與流行病學",
-      "浴場／桑拿安全"
-    ]
+      "急診醫療",
+      "心血管醫療",
+      "公共衛生"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
   },
   "topic_fidelity_assessment": "原作主題與臺灣生活仍相關；保留酒後不泡湯、泡澡或三溫暖的問題，並以國健署2026年最新泡湯等待建議、臺灣低溫保健及衛福部一般泡湯注意事項取代外國制度性建議。",
   "topic_fidelity_review": {
@@ -192,5 +198,14 @@
     "after_sha256": "d06f337fccd0f0df4578a928eb65ffd4a9060d0322bd53e38aea11be39296e31",
     "before_reader_sha256": "34bdeb6e8c2958879f42bdbcb7b9bf6a2d1a6d5487b7543500f864b410e2f143",
     "after_reader_sha256": "460d425cb22fa33c087ada4d3843ae301b31caca5416842b9d979cfe7145e72d"
-  }
+  },
+  "prior_review_sha256": "507873c87983335ca3e1b7aa138bc595fe77e837bad065443a33850f211b9b72",
+  "prior_source_reviewed_sha256": "d06f337fccd0f0df4578a928eb65ffd4a9060d0322bd53e38aea11be39296e31",
+  "prior_reviewed_at": "2026-11-15",
+  "prior_review_due_at": "2027-02-15",
+  "before_sha256": "d06f337fccd0f0df4578a928eb65ffd4a9060d0322bd53e38aea11be39296e31",
+  "after_sha256": "b2b725c33f47cd95d832466ae2f88a137d6ff14a646836197e07413b592f1a5e",
+  "source_bundle_path": "localization/tw-edition/sources/alcohol-bathing-recheck-20261218.json",
+  "source_bundle_sha256": "3acd130f64a15bc0d965c9aa9c570214e49d696a8acee46e248413afcc95ebf9",
+  "taiwan_context": "溫泉、家用浴缸及三溫暖均可能在酒後造成無法及時自救的危險。"
 }

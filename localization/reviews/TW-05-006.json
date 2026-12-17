@@ -1,14 +1,14 @@
 {
   "id": "TW-05-006",
-  "reviewer": "ChatGPT（AI 協助查核台灣官方資料與現行法規；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-21",
-  "review_due_at": "2027-02-21",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch05/TW-05-006.md",
-  "target_sha256": "ea7933c09f7b0f631e9ab166480089e00b6b9c121f8097d04c27181889f561b4",
-  "source_reviewed_sha256": "bf063a832ea40a12f45bd3b1952cbee9c4ab34cc471682b8d434cd889bc356ca",
-  "source_bundle_path": "localization/tw-edition/sources/ch05-fraud-prepaid-deposit-20261121.json",
-  "source_bundle_sha256": "0660b958a88d09d239e388873b805b5156578ca512d80bf9bb3aa9d3f224c01b",
+  "target_sha256": "c5fe9e22ae6acbc3651f7d902a78f5ef67b3b05190cbc4d32be6a50c15fead95",
+  "source_reviewed_sha256": "c5fe9e22ae6acbc3651f7d902a78f5ef67b3b05190cbc4d32be6a50c15fead95",
+  "source_bundle_path": "localization/tw-edition/sources/investment-fraud-recheck-20261218.json",
+  "source_bundle_sha256": "51f142181aee07b87673273b129629a5b081ed028b006665953ca8344cd6b1bc",
   "source_checks": [
     {
       "source_id": "tw05_npa_fraud_stats_2025",
@@ -45,14 +45,22 @@
       "supporting_passage": "警政署提醒假冒警方、銀行、律師或聲稱能追回款項者可能再要求費用或個資；遭遇疑似二次詐騙應停止付款並利用110或165官方管道求助。",
       "accessed_at": "2026-11-21",
       "retrieval_method": "直接閱讀警政署防詐提醒，核對二次詐騙情境和官方求助管道。"
+    },
+    {
+      "source_id": "tw05_fsc_anti_fraud_20260720",
+      "title": "金管會：防制詐欺犯罪危害應遵循事項辦法修正令（2026-07-20）",
+      "url": "https://law.banking.gov.tw/Chi/NewsContent.aspx?msgid=2924",
+      "claim": "2026年7月20日修正令與附件；第28條擴充跨業通報範圍。",
+      "supporting_passage": "核對銀行局修正令與第28條，區分臨櫃程序及跨業通報。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "核對銀行局修正令與第28條，區分臨櫃程序及跨業通報。"
     }
   ],
-  "localization_changes": "首次正式發布。保留原作固定ID所承載的讀者問題，依台灣真實消費／金融情境、現行制度和官方求助入口獨立撰寫；把批次及AI查核流程留在本紀錄，不放入讀者正文。另移除未由本篇來源清單支持的165通話費敘述，避免沿用未逐項核實的費率資訊。",
-  "review_method": "首次正式刊載，不是歷史正文的回溯再審。重讀原作固定ID、上游來源版本、manifest及本章既有結構化草稿；逐項查閱台灣警政統計、主管機關現行法規、消保與存保服務及金融評議程序。逐主張比對正文與來源支持範圍，記錄年份、地區、對象、分子／分母、事件定義、行政統計或個案性質及限制。沒有可信全國暴露分母時不推估個人機率；未取得專業審閱不冒稱完成。",
+  "localization_changes": "核對2026年7月修正後第28條，補充分別聯繫付款機構、臨櫃通報及跨業通報的界線。",
+  "review_method": "重讀正文、歷史審閱及來源，核對主管機關資料、適用界線、統計與行動步驟。",
   "limits": [
-    "2025年警政統計是行政案件件數及案件占比，不含投資人或廣告接觸母數，不能推算個人風險；官方指出2024年9月案件數認定原則改變。",
-    "警方依法到金融機構受理報案不代表款項已圈存、攔阻或追回；任何人都不能保證追回。",
-    "高報酬與保本字眼是風險警訊，文章沒有把所有投資邀約概括認定為詐騙，也沒有把金融機構登記視為商品或報酬保證。"
+    "警政案件數不等於投資人受害機率。",
+    "未取得金融法律專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "757608c9200b2545c987781efcb03018dba13d7b1279616ad8cbdd9fe6d835ca",
@@ -60,7 +68,8 @@
     "tw05_npa_fraud_stats_2025",
     "tw05_cib_fake_investment",
     "tw05_anti_fraud_article28",
-    "tw05_npa_recovery_scam_2026"
+    "tw05_npa_recovery_scam_2026",
+    "tw05_fsc_anti_fraud_20260720"
   ],
   "frequency_assessment": "警政署2025年詐欺案件數及投資詐欺占比可描述案件組成；目前沒有可將警方投資詐欺案件配對到台灣投資人數、廣告接觸人數或投資人年分母的資料，不能換算個人受害機率。案件數認定自2024年9月改變，官方通報不直接比較2025全年與2024全年。",
   "statistics_assessed": [
@@ -96,9 +105,11 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "金融消費者保護／證券投資服務（商品與業務資格辨識）",
-      "警政反詐與金融機構通報流程"
-    ]
+      "金融消費",
+      "法律"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "fc78901912cb30f7b085c304825d6d39a1e61f3d1d93e686cb3ca7485a5d4f55",
@@ -123,7 +134,7 @@
   },
   "cost_time_benefit_assessment": "暫停付款、閱讀契約及自行核對官方登記不需購買代辦服務；應避免追回款、解凍費或保證金等二次付款。",
   "legal_date_assessment": {
-    "checked_at": "2026-11-21",
+    "checked_at": "2026-12-18",
     "rules": [
       {
         "title": "金融機構及提供虛擬資產服務之事業或人員防制詐欺犯罪危害應遵循事項辦法第28條",
@@ -141,5 +152,12 @@
     "after_sha256": "ea7933c09f7b0f631e9ab166480089e00b6b9c121f8097d04c27181889f561b4",
     "before_reader_sha256": "98228f1a4f6e6a9c2b9e7c2ec5bcc724967873e96f69325ed0405e3de4bd464b",
     "after_reader_sha256": "ad2e9fb46da6ef5827175484494dbffd72acf51de2cdbf056036468dda9b4306"
-  }
+  },
+  "prior_review_sha256": "34e73955e2e486a2ca837c1685ffb67917c43d1efeccff92bcfdbfdfc12da75c",
+  "prior_source_reviewed_sha256": "ea7933c09f7b0f631e9ab166480089e00b6b9c121f8097d04c27181889f561b4",
+  "prior_reviewed_at": "2026-11-21",
+  "prior_review_due_at": "2027-02-21",
+  "before_sha256": "ea7933c09f7b0f631e9ab166480089e00b6b9c121f8097d04c27181889f561b4",
+  "after_sha256": "c5fe9e22ae6acbc3651f7d902a78f5ef67b3b05190cbc4d32be6a50c15fead95",
+  "taiwan_context": "假投資受害者可能透過銀行、電子支付或虛擬資產服務付款，應按實際付款方式聯繫。"
 }
