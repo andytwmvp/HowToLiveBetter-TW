@@ -64,24 +64,27 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
             item = self.items[item_id]
             review = load(f'localization/reviews/{item_id}.json')
             row = self.rows[item_id]
-            if item_id in {'TW-16-012', 'TW-17-013'}:
+            if item_id in {'TW-16-012', 'TW-17-013', 'TW-17-009', 'TW-24-003', 'TW-16-002'}:
                 from retroactive_audit import assert_preserved_or_rechecked
+                revision = ('b2fe6843da9d253095eb1d63fb0acf628d0e20ed'
+                            if item_id in {'TW-16-012', 'TW-17-013'}
+                            else '90a906c535acff751972e72cf1765379987592ed')
                 snapshot = json.loads(subprocess.check_output(
-                    ['git', 'show', 'b2fe6843da9d253095eb1d63fb0acf628d0e20ed:localization/tw-edition/runtime.json'], cwd=ROOT))
+                    ['git', 'show', revision + ':localization/tw-edition/runtime.json'], cwd=ROOT))
                 old_item = next(x for x in snapshot['items'] if x['id'] == item_id)
                 assert_preserved_or_rechecked(self, old_item, item)
                 item = old_item
                 review = json.loads(subprocess.check_output(
-                    ['git', 'show', f'b2fe6843da9d253095eb1d63fb0acf628d0e20ed:localization/reviews/{item_id}.json'], cwd=ROOT))
+                    ['git', 'show', f'{revision}:localization/reviews/{item_id}.json'], cwd=ROOT))
                 row = next(r for r in reversed(self.register['substantive_rechecks'])
                            if r['id'] == item_id and r['reviewed_at'] == review['reviewed_at'])
 
             history = self.batch['review_history'][item_id]
             body_path = ROOT / item['target_path']
             body_sha = digest(item['body'])
-            if item_id in {'TW-16-012', 'TW-17-013'}:
+            if item_id in {'TW-16-012', 'TW-17-013', 'TW-17-009', 'TW-24-003', 'TW-16-002'}:
                 original_body = subprocess.check_output(
-                    ['git', 'show', f'b2fe6843da9d253095eb1d63fb0acf628d0e20ed:{item["target_path"]}'], cwd=ROOT, text=True)
+                    ['git', 'show', f'{revision}:{item["target_path"]}'], cwd=ROOT, text=True)
                 self.assertEqual(original_body, item['body'])
             else:
                 self.assertEqual(body_path.read_text(encoding='utf-8'), item['body'])
@@ -119,7 +122,7 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
                 self.assertEqual(git_history.rewritten_revision(row['prior_revision']), BASE)
                 self.assertEqual(row['prior_review_sha256'], history['prior_review_sha256'])
             self.assertEqual(row['status'], 'ai_source_rechecked_professional_pending')
-            if item_id not in {'TW-16-012', 'TW-17-013'}:
+            if item_id not in {'TW-16-012', 'TW-17-013', 'TW-17-009', 'TW-24-003', 'TW-16-002'}:
                 self.assertEqual(self.manifest[item_id]['sources'], item['source_ids'])
                 self.assertEqual(self.manifest[item_id]['verified_at'], review['reviewed_at'])
             self.assertEqual(review['source_checks'], row['source_checks'])
@@ -132,7 +135,7 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
                 self.assertGreaterEqual(len(check['supporting_passage']), 50)
                 self.assertIn('非逐字', check['supporting_passage'])
                 self.assertLessEqual(check['accessed_at'], review['reviewed_at'])
-            if item_id in {'TW-16-012', 'TW-17-013'}:
+            if item_id in {'TW-16-012', 'TW-17-013', 'TW-17-009', 'TW-24-003', 'TW-16-002'}:
                 current_item = self.items[item_id]
                 current_row = next(r for r in reversed(self.register['substantive_rechecks']) if r['id'] == item_id)
                 validate_recheck_history(ROOT, current_row, current_item)
@@ -207,15 +210,17 @@ class MedicalEldercareRecheckTests(unittest.TestCase):
             review = load(f'localization/reviews/{item_id}.json')
             body_path = ROOT / item['target_path']
             body_sha = hashlib.sha256(body_path.read_bytes()).hexdigest()
-            if item_id == 'TW-17-013':
+            if item_id in {'TW-17-013', 'TW-16-002'}:
+                revision = ('b2fe6843da9d253095eb1d63fb0acf628d0e20ed'
+                            if item_id == 'TW-17-013' else '90a906c535acff751972e72cf1765379987592ed')
                 snapshot = json.loads(subprocess.check_output(
-                    ['git', 'show', 'b2fe6843da9d253095eb1d63fb0acf628d0e20ed:localization/tw-edition/runtime.json'], cwd=ROOT))
+                    ['git', 'show', revision + ':localization/tw-edition/runtime.json'], cwd=ROOT))
                 old_item = next(x for x in snapshot['items'] if x['id'] == item_id)
                 from retroactive_audit import assert_preserved_or_rechecked
                 assert_preserved_or_rechecked(self, old_item, item)
                 body_sha = digest(old_item['body'])
                 review = json.loads(subprocess.check_output(
-                    ['git', 'show', f'b2fe6843da9d253095eb1d63fb0acf628d0e20ed:localization/reviews/{item_id}.json'], cwd=ROOT))
+                    ['git', 'show', f'{revision}:localization/reviews/{item_id}.json'], cwd=ROOT))
             self.assertEqual(correction['source_accessed_at'], '2026-11-03')
             if item_id in self.current_batch_items:
                 current_record = self.current_batch_items[item_id]
