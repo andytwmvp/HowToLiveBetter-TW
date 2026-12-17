@@ -62,7 +62,7 @@ class ChapterTwoHealthSafetyFoodTests(unittest.TestCase):
             with self.subTest(id=key):
                 entry = historical_entries[key] if key in {"TW-02-046", "TW-02-047"} else manifest[key]
                 self.assertEqual(entry["status"], "verified")
-                self.assertTrue(validate_entry(entry))
+                self.assertTrue(validate_entry(manifest[key]))
                 raw = (subprocess.check_output(
                     ["git", "show", f"{revision}:{entry['target_path']}"], cwd=ROOT,
                 ) if key in {"TW-02-046", "TW-02-047"} else (ROOT / entry["target_path"]).read_bytes())
