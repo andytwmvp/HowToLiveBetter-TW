@@ -1249,7 +1249,9 @@ def _pre_cleanup_reviewed_item(
             "before_reader_sha256": cleanup.get("before_reader_sha256"),
             "after_reader_sha256": cleanup.get("after_reader_sha256"),
         })
-    is_active = active_cleanup == expected_active_cleanup
+    is_active = (active_cleanup == expected_active_cleanup
+                 and current_review.get("target_sha256") == cleanup.get("after_sha256")
+                 and current_review.get("source_reviewed_sha256") == cleanup.get("before_sha256"))
     if is_active:
         # The worktree review must exactly describe the active reader-copy edge.
         current = validate_reader_copy_cleanup_history(root, cleanup, item)

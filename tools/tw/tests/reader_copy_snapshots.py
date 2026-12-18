@@ -7,6 +7,9 @@ ADDITIVE_CHAPTER_CATALOG_LINKS = (
     "[第5章：省下不必要支出，保護財務選擇](book/ch05/README.md) · ".encode("utf-8"),
     "[第20章：新生兒與嬰兒照護](book/ch20/README.md) · ".encode("utf-8"),
     "[第22章：休閒與紓壓](book/ch22/README.md) · ".encode("utf-8"),
+    "[第27章：懷孕與生產](book/ch27/README.md) · ".encode("utf-8"),
+    "[第30章：孩子上學後的健康與安全](book/ch30/README.md) · ".encode("utf-8"),
+    "[第33章：脊髓損傷後的生活與照護](book/ch33/README.md) · ".encode("utf-8"),
 )
 TERMINAL_ADDITIVE_CHAPTER_LINK = (
     "[第34章：家庭用藥安全](book/ch34/README.md)".encode("utf-8")
