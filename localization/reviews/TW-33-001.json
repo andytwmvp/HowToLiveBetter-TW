@@ -1,0 +1,87 @@
+{
+  "id": "TW-33-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-001.md",
+  "target_sha256": "3197e3df61602f82f64e9be5b46999782822bf864bb1aab744c10b0926027ada",
+  "source_reviewed_sha256": "3197e3df61602f82f64e9be5b46999782822bf864bb1aab744c10b0926027ada",
+  "before_sha256": null,
+  "after_sha256": "3197e3df61602f82f64e9be5b46999782822bf864bb1aab744c10b0926027ada",
+  "source_bundle_path": "localization/tw-edition/sources/maternal-head-spinal-safety-20261218.json",
+  "source_bundle_sha256": "405d30f584a35fd05fc9ae24a13e0b80de53f28305a249457c36a1b5b3ea7aa3",
+  "source_checks": [
+    {
+      "source_id": "tw33_vghtpe_ad_1174",
+      "title": "臺北榮總護理部：自主神經異常反射照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/1174",
+      "claim": "高位脊髓損傷者可能因膀胱、腸道或皮膚刺激出現頭痛冒汗及血壓上升，應坐起、鬆衣並監測。",
+      "supporting_passage": "編者摘要：高位脊髓損傷者可能因膀胱、腸道或皮膚刺激出現頭痛冒汗及血壓上升，應坐起、鬆衣並監測。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀衛教或專業指引頁面，核對適用族群及求援方式。"
+    },
+    {
+      "source_id": "tw33_nhi_spinal_2760",
+      "title": "健保署：脊椎與脊髓創傷",
+      "url": "https://www.nhi.gov.tw/ch/cp-2760-50513-2951-1.html",
+      "claim": "第六胸椎以上受傷者可能出現自主神經反應過度、血壓升高、頭痛及出汗。",
+      "supporting_passage": "編者摘要：第六胸椎以上受傷者可能出現自主神經反應過度、血壓升高、頭痛及出汗。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀衛教或專業指引頁面，核對適用族群及求援方式。"
+    },
+    {
+      "source_id": "tw33_rnoh_ad",
+      "title": "英國皇家國立骨科醫院：自主神經異常反射",
+      "url": "https://www.rnoh.nhs.uk/services/spinal-cord-injury-centre/clinical-resources-advice/autonomic-dysreflexia",
+      "claim": "此為急症，坐起鬆衣、監測血壓並檢查外部導尿管，收縮壓較基準升高20毫米汞柱可能是警訊。",
+      "supporting_passage": "編者摘要：此為急症，坐起鬆衣、監測血壓並檢查外部導尿管，收縮壓較基準升高20毫米汞柱可能是警訊。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀衛教或專業指引頁面，核對適用族群及求援方式。"
+    }
+  ],
+  "localization_changes": "保留原題的安全求援目的，依臺灣119及就醫流程獨立撰寫。",
+  "review_method": "重讀原題並核對醫療衛教與適用範圍，尚未取得獨立專業審閱。",
+  "limits": [
+    "高位損傷較常見，但較低位也可能發生；缺乏全臺同族群追蹤分母。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "ef9ebf31ea92f4b91f7b1c226f8680d6081dee384a6e690e2f0eeb1923f8f51f",
+  "source_ids": [
+    "tw33_vghtpe_ad_1174",
+    "tw33_nhi_spinal_2760",
+    "tw33_rnoh_ad"
+  ],
+  "frequency_assessment": "高位損傷較常見，但較低位也可能發生；缺乏全臺同族群追蹤分母。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關臨床專科與急救照護"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題安全目的，依臺灣醫療及緊急求援情境重寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "脊髓損傷之後突然劇烈頭痛、出汗，先扶坐直、鬆開衣物，同時叫 120",
+    "reader_content_decision": "脊髓損傷後突然頭痛冒汗，警覺自主神經異常反射",
+    "excluded_original_content": "不沿用不適用的求救電話或一律採固定姿勢的說法。",
+    "reason": "依實際症狀、適用對象與急症分流。"
+  },
+  "cost_time_benefit_assessment": "急症不應等待或為準備證件延誤求援；費用依院所及健保適用情形確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本篇為臨床安全衛教，未主張特定法定給付或法律義務。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

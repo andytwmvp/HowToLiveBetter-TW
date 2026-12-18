@@ -1,0 +1,105 @@
+{
+  "id": "TW-33-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-004.md",
+  "target_sha256": "b6ad9a34b74936d7a345d10fb7a7fabe415c905099e65cc366dc71d9167f710a",
+  "source_reviewed_sha256": "b6ad9a34b74936d7a345d10fb7a7fabe415c905099e65cc366dc71d9167f710a",
+  "before_sha256": null,
+  "after_sha256": "b6ad9a34b74936d7a345d10fb7a7fabe415c905099e65cc366dc71d9167f710a",
+  "source_bundle_path": "localization/tw-edition/sources/spinal-care-safety-20261218.json",
+  "source_bundle_sha256": "a156e7d9d1ec243d8686da1401f3fef66fe60ef3f34aae672ccc9d7d48d72fb2",
+  "source_checks": [
+    {
+      "source_id": "tw_spinal_schulz_caregiver",
+      "title": "Schulz 與 Beach：照顧者健康研究",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/192209?facet=app&mode=dark",
+      "claim": "報告與失能配偶同住且自述照護負荷者之調整後死亡相對風險及信賴區間。",
+      "supporting_passage": "編者摘要：報告與失能配偶同住且自述照護負荷者之調整後死亡相對風險及信賴區間。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_spinal_mohw_lines",
+      "title": "衛福部：諮詢服務專線",
+      "url": "https://www.mohw.gov.tw/chtm/cp-23-135-1.html",
+      "claim": "列出家庭照顧者關懷專線0800-507-272及長照1966。",
+      "supporting_passage": "編者摘要：列出家庭照顧者關懷專線0800-507-272及長照1966。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_spinal_ltc_respite",
+      "title": "衛福部長照專區：喘息服務",
+      "url": "https://1966.gov.tw/LTC/cp-6454-70075-207.html",
+      "claim": "說明居住地申請、訪視評估及照顧計畫流程。",
+      "supporting_passage": "編者摘要：說明居住地申請、訪視評估及照顧計畫流程。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣身心障礙照護、心理支持與就醫服務獨立撰寫。",
+  "review_method": "重讀原題，核對醫療衛教、服務入口及原始研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "美國高齡配偶觀察研究無法證明因果，也不能直接套用臺灣照顧者。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "35674081072faca192bf35709b146dc72af39dc7d11bbafb9c3a49f3e5033fc2",
+  "source_ids": [
+    "tw_spinal_schulz_caregiver",
+    "tw_spinal_mohw_lines",
+    "tw_spinal_ltc_respite"
+  ],
+  "frequency_assessment": "美國高齡配偶觀察研究無法證明因果，也不能直接套用臺灣照顧者。",
+  "statistics_assessed": [
+    {
+      "topic": "配偶照顧者身心負荷與死亡",
+      "value": "調整後相對風險1.63（95%信賴區間1.00至2.65）",
+      "unit": "相對風險",
+      "period": "1993至1998年，平均追蹤約4.5年",
+      "geographic_scope": "美國四個社區",
+      "population": "819名66至96歲與配偶同住者",
+      "numerator": "自述照顧失能配偶且感到負荷組之死亡；相對風險為調整模型估計",
+      "denominator": "與配偶無失能的對照組比較，非臺灣照顧者人口",
+      "event_definition": "追蹤期間全因死亡",
+      "data_type": "前瞻性觀察世代",
+      "source_ids": [
+        "tw_spinal_schulz_caregiver"
+      ],
+      "accessed_at": "2026-12-18",
+      "limitations": "信賴區間下限為1.00，可能有殘餘混雜，無法推論因果或套用臺灣所有照顧者。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關臨床專科與護理專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "復健、泌尿、心理健康或社會照護專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "長期照護家裡殘疾人的那個人，自己的身體要有人盯著",
+    "reader_content_decision": "長期照顧身心障礙家人，也要安排照顧者的休息與就醫",
+    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
+    "reason": "依臺灣實際服務與臨床風險調整。"
+  },
+  "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

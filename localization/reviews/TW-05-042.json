@@ -1,14 +1,14 @@
 {
   "id": "TW-05-042",
-  "reviewer": "ChatGPT（AI 協助查核台灣官方資料與現行法規；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-21",
-  "review_due_at": "2027-02-21",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch05/TW-05-042.md",
-  "target_sha256": "1e213ea8b56f1aab6a8491bb08b943c2790846a9136b7ceae62dcd6d250b3fef",
-  "source_reviewed_sha256": "1e213ea8b56f1aab6a8491bb08b943c2790846a9136b7ceae62dcd6d250b3fef",
-  "source_bundle_path": "localization/tw-edition/sources/ch05-fraud-prepaid-deposit-20261121.json",
-  "source_bundle_sha256": "0660b958a88d09d239e388873b805b5156578ca512d80bf9bb3aa9d3f224c01b",
+  "target_sha256": "13a9d8338e159fb05c6da4512320bbbc3bc42fa7b4b657f2f73abc5141002a9f",
+  "source_reviewed_sha256": "13a9d8338e159fb05c6da4512320bbbc3bc42fa7b4b657f2f73abc5141002a9f",
+  "source_bundle_path": "localization/tw-edition/sources/bank-insurance-recheck-20261218.json",
+  "source_bundle_sha256": "d82084d52715315bbc6eecae0e1e76db5e2c7982186969d9397c0995d2256abe",
   "source_checks": [
     {
       "source_id": "tw05_cdic_deposit_faq",
@@ -45,14 +45,22 @@
       "supporting_passage": "評議中心公開金融消費爭議的申請流程；金融消費者先向業者申訴，對結果不服或業者逾30日未處理，可在法定60日內申請評議。",
       "accessed_at": "2026-11-21",
       "retrieval_method": "直接閱讀金融消費評議中心評議流程圖及申請方式，與現行法第13條期限逐項核對。"
+    },
+    {
+      "source_id": "tw05_cdic_estimate_20261218",
+      "title": "中央存保：保額試算專區",
+      "url": "https://www.cdic.gov.tw/main_estimate/",
+      "claim": "每人在同一要保機構受保障存款本金與利息合計最高300萬元，保單等非存款商品不在此保障範圍。",
+      "supporting_passage": "核對保額試算頁所列計算範圍及非存款排除項目。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "核對保額試算頁所列計算範圍及非存款排除項目。"
     }
   ],
-  "localization_changes": "首次正式發布。保留原作固定ID所承載的讀者問題，依台灣真實消費／金融情境、現行制度和官方求助入口獨立撰寫；把批次及AI查核流程留在本紀錄，不放入讀者正文。",
-  "review_method": "首次正式刊載，不是歷史正文的回溯再審。重讀原作固定ID、上游來源版本、manifest及本章既有結構化草稿；逐項查閱台灣警政統計、主管機關現行法規、消保與存保服務及金融評議程序。逐主張比對正文與來源支持範圍，記錄年份、地區、對象、分子／分母、事件定義、行政統計或個案性質及限制。沒有可信全國暴露分母時不推估個人機率；未取得專業審閱不冒稱完成。",
+  "localization_changes": "核對現行保險代理人規則第35、61條、金融消費者保護法及存保試算說明，補充保單爭議保留文件與申訴起算。",
+  "review_method": "重讀正文、歷史審閱及來源，核對主管機關資料、適用界線、統計與行動步驟。",
   "limits": [
-    "新臺幣300萬元存款保險上限是每位存款人在同一要保機構的要保存款本金與利息合計，不是每一帳戶或每一金融商品各有300萬元保障。",
-    "存款保險不保障保單、基金、股票、債券等非存款商品；其他商品的保障、解約及理賠適用各自契約與制度。",
-    "未找到能估計台灣民眾在銀行通路把金融商品誤認為存款之全國代表性統計或個人發生率。"
+    "個案契約與保障須核對保單及實際交易文件。",
+    "尚待金融法律及保險專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "c7d85c07a609f953c0b86a1830b0b11cef81b10eb052bb5274d80f8eafac1b44",
@@ -60,7 +68,8 @@
     "tw05_cdic_deposit_faq",
     "tw05_insurance_agent_rule",
     "tw05_finconsumer_act",
-    "tw05_foi_appeal_process"
+    "tw05_foi_appeal_process",
+    "tw05_cdic_estimate_20261218"
   ],
   "frequency_assessment": "目前沒有可代表台灣民眾、量測銀行通路金融商品誤認為存款或不理解存款保險範圍的全國調查分母；以法規義務與個別文件查核指引呈現，不推估發生率。",
   "statistics_assessed": [],
@@ -72,9 +81,11 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "銀行與保險代理法規",
-      "金融商品適合度、風險揭露及金融消費爭議程序"
-    ]
+      "金融消費",
+      "保險法律"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "06e229c2d9230b8f3afaa8323e861df83a69fefe760d02bdec9d94ec60c0a5f3",
@@ -104,7 +115,7 @@
   },
   "cost_time_benefit_assessment": "詢問商品種類、索取文件及自行查閱法規不需另購代辦服務；應比較保費、管理費、交易費用、匯率、資金鎖定與提前解約成本。",
   "legal_date_assessment": {
-    "checked_at": "2026-11-21",
+    "checked_at": "2026-12-18",
     "rules": [
       {
         "title": "保險代理人管理規則第35、61條",
@@ -126,11 +137,11 @@
       }
     ]
   },
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "1e213ea8b56f1aab6a8491bb08b943c2790846a9136b7ceae62dcd6d250b3fef",
-    "after_sha256": "1e213ea8b56f1aab6a8491bb08b943c2790846a9136b7ceae62dcd6d250b3fef",
-    "before_reader_sha256": "c3e918729a0ec1103568ea5fcc9362d3c8e275140de7e5db9b0a290fd9c7a261",
-    "after_reader_sha256": "ab5d9fe727d159eb034dc1acad6faa986dc443a8f9a163506af8f03969e2f799"
-  }
+  "prior_review_sha256": "a27c8b5ee674fea142b1e8cf72da68eaa1a6725a158260f80333ee34fe214dfc",
+  "prior_source_reviewed_sha256": "1e213ea8b56f1aab6a8491bb08b943c2790846a9136b7ceae62dcd6d250b3fef",
+  "prior_reviewed_at": "2026-11-21",
+  "prior_review_due_at": "2027-02-21",
+  "before_sha256": "1e213ea8b56f1aab6a8491bb08b943c2790846a9136b7ceae62dcd6d250b3fef",
+  "after_sha256": "13a9d8338e159fb05c6da4512320bbbc3bc42fa7b4b657f2f73abc5141002a9f",
+  "taiwan_context": "銀行兼營保險代理業務時，應讓消費者辨識代理業務及商品風險；申訴須先向金融服務業提出。"
 }

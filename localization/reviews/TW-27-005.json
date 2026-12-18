@@ -1,0 +1,87 @@
+{
+  "id": "TW-27-005",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-005.md",
+  "target_sha256": "2adedc538d7296b8b15f931322bc2eb1c07bba6023ccb99df14f52bf72e0db27",
+  "source_reviewed_sha256": "2adedc538d7296b8b15f931322bc2eb1c07bba6023ccb99df14f52bf72e0db27",
+  "before_sha256": null,
+  "after_sha256": "2adedc538d7296b8b15f931322bc2eb1c07bba6023ccb99df14f52bf72e0db27",
+  "source_bundle_path": "localization/tw-edition/sources/prenatal-pressure-safety-20261218.json",
+  "source_bundle_sha256": "55c1c1a6f3638b9d3670107c1bd03b5f49e7d92d50c4c9b07acf9107e16933d2",
+  "source_checks": [
+    {
+      "source_id": "tw27_hpa_warning_20250424",
+      "title": "國民健康署：注意懷孕期危險徵兆",
+      "url": "https://mammy.hpa.gov.tw/Articles/17/3549",
+      "claim": "列出出血、頭痛、視力模糊、腹痛及胎動改變等懷孕危險徵兆，應立即就醫。",
+      "supporting_passage": "編者摘要：列出出血、頭痛、視力模糊、腹痛及胎動改變等懷孕危險徵兆，應立即就醫。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_prenatal_cych_preeclampsia",
+      "title": "嘉義基督教醫院：子癲前症風險與預防",
+      "url": "https://www.cych.org.tw/news_detail.aspx?ID=4786",
+      "claim": "列出高風險因子及醫師依個別情況決定低劑量阿斯匹靈使用，不應自行服用。",
+      "supporting_passage": "編者摘要：列出高風險因子及醫師依個別情況決定低劑量阿斯匹靈使用，不應自行服用。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_prenatal_hpa_schedule_20261217",
+      "title": "國民健康署：孕婦產前檢查項目及補助金額",
+      "url": "https://www.hpa.gov.tw/pages/list.aspx?nodeid=194",
+      "claim": "列出第2次產檢的B型肝炎及梅毒檢驗、第8次梅毒檢查與24至28週妊娠糖尿病篩檢。",
+      "supporting_passage": "編者摘要：列出第2次產檢的B型肝炎及梅毒檢驗、第8次梅毒檢查與24至28週妊娠糖尿病篩檢。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣產檢補助、醫療轉介與居家照護方式獨立撰寫。",
+  "review_method": "重讀原題，核對主管機關時程及醫療衛教，尚未取得獨立專業審閱。",
+  "limits": [
+    "風險因子不代表必然發病，無法由單一因子估算個人機率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d68d2cbd421787e3eebb200b98927b5f8a712afaf75014276e2e04021dea2aa0",
+  "source_ids": [
+    "tw27_hpa_warning_20250424",
+    "tw_prenatal_cych_preeclampsia",
+    "tw_prenatal_hpa_schedule_20261217"
+  ],
+  "frequency_assessment": "風險因子不代表必然發病，無法由單一因子估算個人機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關臨床專科與護理專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產科或復健與護理專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "有子癇前期高危因素的，孕 12 周後開始每天一片小劑量阿司匹林",
+    "reader_content_decision": "子癲前症高風險孕婦先就醫評估，不自行服用阿斯匹靈",
+    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
+    "reason": "依臺灣實際服務與臨床風險調整。"
+  },
+  "cost_time_benefit_assessment": "產檢依時程安排，額外項目與輔具費用須個別詢問；及早評估可降低延誤風險。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本文描述主管機關補助與臨床衛教，無特定法規施行日主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

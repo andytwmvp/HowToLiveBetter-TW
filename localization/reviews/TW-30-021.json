@@ -1,0 +1,87 @@
+{
+  "id": "TW-30-021",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-021.md",
+  "target_sha256": "4ceac219d9ca62c9e2eb66c6dc9a3e1b2393e7ae4be286db4bb5d7f0bf280fa1",
+  "source_reviewed_sha256": "4ceac219d9ca62c9e2eb66c6dc9a3e1b2393e7ae4be286db4bb5d7f0bf280fa1",
+  "before_sha256": null,
+  "after_sha256": "4ceac219d9ca62c9e2eb66c6dc9a3e1b2393e7ae4be286db4bb5d7f0bf280fa1",
+  "source_bundle_path": "localization/tw-edition/sources/maternal-head-spinal-safety-20261218.json",
+  "source_bundle_sha256": "405d30f584a35fd05fc9ae24a13e0b80de53f28305a249457c36a1b5b3ea7aa3",
+  "source_checks": [
+    {
+      "source_id": "tw30_vghtpe_head_346",
+      "title": "臺北榮總護理部：頭部外傷之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/346",
+      "claim": "頭部受傷後注意意識及症狀變化，運動應經醫師允許。",
+      "supporting_passage": "編者摘要：頭部受傷後注意意識及症狀變化，運動應經醫師允許。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀衛教或專業指引頁面，核對適用族群及求援方式。"
+    },
+    {
+      "source_id": "tw30_cdc_concussion_20250915",
+      "title": "美國疾管中心：兒童腦震盪症狀與警訊",
+      "url": "https://www.cdc.gov/heads-up/signs-symptoms/index.html",
+      "claim": "症狀可能延後出現；反覆嘔吐、意識改變、抽搐或惡化頭痛等需緊急醫療。",
+      "supporting_passage": "編者摘要：症狀可能延後出現；反覆嘔吐、意識改變、抽搐或惡化頭痛等需緊急醫療。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀衛教或專業指引頁面，核對適用族群及求援方式。"
+    },
+    {
+      "source_id": "tw30_cdc_return_20250915",
+      "title": "美國疾管中心：逐步恢復運動",
+      "url": "https://www.cdc.gov/heads-up/guidelines/returning-to-sports.html",
+      "claim": "恢復運動須經醫療人員同意並逐步進行，症狀復發時停止並聯絡醫療人員。",
+      "supporting_passage": "編者摘要：恢復運動須經醫療人員同意並逐步進行，症狀復發時停止並聯絡醫療人員。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀衛教或專業指引頁面，核對適用族群及求援方式。"
+    }
+  ],
+  "localization_changes": "保留原題的安全求援目的，依臺灣119及就醫流程獨立撰寫。",
+  "review_method": "重讀原題並核對醫療衛教與適用範圍，尚未取得獨立專業審閱。",
+  "limits": [
+    "沒有全臺各運動暴露人時與一致診斷分母，不能以急診人次估算個人機率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "87c34b2b4f2a38f4dcbb16a07e92e90d1096cd30907b7ff3032331c14238f19f",
+  "source_ids": [
+    "tw30_vghtpe_head_346",
+    "tw30_cdc_concussion_20250915",
+    "tw30_cdc_return_20250915"
+  ],
+  "frequency_assessment": "沒有全臺各運動暴露人時與一致診斷分母，不能以急診人次估算個人機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關臨床專科與急救照護"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題安全目的，依臺灣醫療及緊急求援情境重寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孩子運動時撞了頭、之後頭痛頭暈或者發懵，當天別再上場；吐了又吐、越來越困、頭痛越來越重，立刻去急診",
+    "reader_content_decision": "孩子運動撞到頭後停止活動，留意腦震盪警訊",
+    "excluded_original_content": "不沿用不適用的求救電話或一律採固定姿勢的說法。",
+    "reason": "依實際症狀、適用對象與急症分流。"
+  },
+  "cost_time_benefit_assessment": "急症不應等待或為準備證件延誤求援；費用依院所及健保適用情形確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本篇為臨床安全衛教，未主張特定法定給付或法律義務。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

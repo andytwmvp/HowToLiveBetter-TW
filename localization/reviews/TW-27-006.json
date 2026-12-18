@@ -1,0 +1,87 @@
+{
+  "id": "TW-27-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-006.md",
+  "target_sha256": "dc36268985cecf528e34692917965a8d5247b7d95f5371321ff42fc6286edd44",
+  "source_reviewed_sha256": "dc36268985cecf528e34692917965a8d5247b7d95f5371321ff42fc6286edd44",
+  "before_sha256": null,
+  "after_sha256": "dc36268985cecf528e34692917965a8d5247b7d95f5371321ff42fc6286edd44",
+  "source_bundle_path": "localization/tw-edition/sources/prenatal-pressure-safety-20261218.json",
+  "source_bundle_sha256": "55c1c1a6f3638b9d3670107c1bd03b5f49e7d92d50c4c9b07acf9107e16933d2",
+  "source_checks": [
+    {
+      "source_id": "tw_prenatal_hpa_schedule_20261217",
+      "title": "國民健康署：孕婦產前檢查項目及補助金額",
+      "url": "https://www.hpa.gov.tw/pages/list.aspx?nodeid=194",
+      "claim": "列出第2次產檢的B型肝炎及梅毒檢驗、第8次梅毒檢查與24至28週妊娠糖尿病篩檢。",
+      "supporting_passage": "編者摘要：列出第2次產檢的B型肝炎及梅毒檢驗、第8次梅毒檢查與24至28週妊娠糖尿病篩檢。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw02_hpa_gdm_postpartum_1945",
+      "title": "國健署：妊娠糖尿病產後追蹤",
+      "url": "https://mammy.hpa.gov.tw/Articles/14/1945",
+      "claim": "國健署建議妊娠糖尿病產婦於產後4至12週安排口服葡萄糖試驗，確認是否有糖尿病。",
+      "supporting_passage": "編者摘要：國健署建議妊娠糖尿病產婦於產後4至12週安排口服葡萄糖試驗，確認是否有糖尿病。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_prenatal_gdm_guideline_2025",
+      "title": "臺灣妊娠糖尿病照護指引",
+      "url": "https://health99.hpa.gov.tw/storage/pdf/materials/22219.pdf",
+      "claim": "指引第七節建議產後6至12週75公克口服葡萄糖耐受試驗，正常者定期評估血糖。",
+      "supporting_passage": "編者摘要：指引第七節建議產後6至12週75公克口服葡萄糖耐受試驗，正常者定期評估血糖。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣產檢補助、醫療轉介與居家照護方式獨立撰寫。",
+  "review_method": "重讀原題，核對主管機關時程及醫療衛教，尚未取得獨立專業審閱。",
+  "limits": [
+    "診斷界值為臨床檢驗標準，並非發生率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "8558cbfe02fe1ec2203e18433601ed0157b9895b7fe8299bc917021cf13e9e07",
+  "source_ids": [
+    "tw_prenatal_hpa_schedule_20261217",
+    "tw02_hpa_gdm_postpartum_1945",
+    "tw_prenatal_gdm_guideline_2025"
+  ],
+  "frequency_assessment": "診斷界值為臨床檢驗標準，並非發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關臨床專科與護理專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產科或復健與護理專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孕 24 周及以後做一次妊娠期糖尿病篩查，別嫌喝糖水麻煩",
+    "reader_content_decision": "妊娠糖尿病依產檢安排篩檢，產後仍需追蹤血糖",
+    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
+    "reason": "依臺灣實際服務與臨床風險調整。"
+  },
+  "cost_time_benefit_assessment": "產檢依時程安排，額外項目與輔具費用須個別詢問；及早評估可降低延誤風險。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本文描述主管機關補助與臨床衛教，無特定法規施行日主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
