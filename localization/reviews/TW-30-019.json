@@ -1,0 +1,107 @@
+{
+  "id": "TW-30-019",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-019.md",
+  "target_sha256": "24061e15daadfcca99a552ff25da2e7b2f43125e398d05a4ccef0898fa3c6bd1",
+  "source_reviewed_sha256": "24061e15daadfcca99a552ff25da2e7b2f43125e398d05a4ccef0898fa3c6bd1",
+  "before_sha256": null,
+  "after_sha256": "24061e15daadfcca99a552ff25da2e7b2f43125e398d05a4ccef0898fa3c6bd1",
+  "source_bundle_path": "localization/tw-edition/sources/mental-child-protection-20261218.json",
+  "source_bundle_sha256": "11e7013c6e5c4f937ce2ce525a77f5faf75064a57ee103ee3a3d22a89cd673d7",
+  "source_checks": [
+    {
+      "source_id": "tw_mcp_child_law",
+      "title": "全國法規資料庫：兒童及少年福利與權益保障法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050001",
+      "claim": "第49及53條規範兒少保護、特定人員通報及一般人通報。",
+      "supporting_passage": "編者摘要：第49及53條規範兒少保護、特定人員通報及一般人通報。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    },
+    {
+      "source_id": "tw_mcp_sexual_law",
+      "title": "全國法規資料庫：性侵害犯罪防治法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080079",
+      "claim": "第11條規範特定人員疑似性侵害通報。",
+      "supporting_passage": "編者摘要：第11條規範特定人員疑似性侵害通報。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    },
+    {
+      "source_id": "assault_113_dops",
+      "title": "衛生福利部保護服務司：113保護專線介紹",
+      "url": "https://dep.mohw.gov.tw/DOPs/cp-1183-6499-105.html",
+      "claim": "113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "supporting_passage": "編者摘要：113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    },
+    {
+      "source_id": "tw_mcp_taipei_police",
+      "title": "臺北市警察局：兒少性侵害求助與保護",
+      "url": "https://police.gov.taipei/News_Content.aspx?n=471D7CA98EADC7B6&s=D03B9B9862FE0480&sms=72544237BBE4C5F6",
+      "claim": "提醒耐心聆聽、避免反覆問話、保留訊息及求助。",
+      "supporting_passage": "編者摘要：提醒耐心聆聽、避免反覆問話、保留訊息及求助。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    },
+    {
+      "source_id": "tw_mcp_mohw_assault",
+      "title": "衛福部：性侵害後如何求助",
+      "url": "https://www.mohw.gov.tw/ss/cp-4530-63643-204.html",
+      "claim": "說明就醫驗傷、採證與求助管道。",
+      "supporting_passage": "編者摘要：說明就醫驗傷、採證與求助管道。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣精神醫療、兒少保護與產後照護制度獨立撰寫。",
+  "review_method": "重讀原題，核對法規、主管機關公告及服務說明，尚未取得獨立專業審閱。",
+  "limits": [
+    "通報資料受通報意願及制度影響，無法據此推算個別孩子遭受侵害的機率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3feb15a61f01351015bc0f7fe9941dded2497cdc30affcc2337d85de3733553a",
+  "source_ids": [
+    "tw_mcp_child_law",
+    "tw_mcp_sexual_law",
+    "assault_113_dops",
+    "tw_mcp_taipei_police",
+    "tw_mcp_mohw_assault"
+  ],
+  "frequency_assessment": "通報資料受通報意願及制度影響，無法據此推算個別孩子遭受侵害的機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關臨床及法律或兒少保護專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "精神醫療、兒少保護、婦產照護或法律專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "教孩子認識身體的隱私部位，被人碰了、被要求保密都要回家說；孩子說了先信、別罵，帶去報警和就醫",
+    "reader_content_decision": "孩子說遭到不當碰觸時先聆聽，協助求助與就醫",
+    "excluded_original_content": "不套用外地法規或未經查證的情況。",
+    "reason": "依臺灣實際服務與風險調整。"
+  },
+  "cost_time_benefit_assessment": "服務時間、費用與資格依各條所列制度或向服務機構確認；急迫情況先求援。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "兒少法第49、53條於2019年4月24日修正公布，2019年4月26日生效。性侵害犯罪防治法第11條於2023年2月15日修正公布，2023年2月17日生效。",
+    "promulgated_at": "2019-04-24",
+    "effective_at": "2019-04-26"
+  }
+}
