@@ -2,38 +2,69 @@
   "id": "TW-13-040",
   "reviewer": "ChatGPT（AI輔助逐主張再核對，非獨立專業簽證）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-05",
-  "review_due_at": "2027-02-05",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
   "target_path": "locales/zh-TW/book/ch13/TW-13-040.md",
-  "target_sha256": "b988b7dde03cad02ab67a327879e75a53837de33eed0e919465a2b8787b53c31",
+  "target_sha256": "d26d1a72a42913543c8fd69a545ac0a6d723ba2b42e2eff36c90d42831d12d2d",
   "source_checks": [
     {
       "source_id": "ch13_impaled_tainan",
+      "title": "臺南市消防局：如何止血與刺入異物",
       "url": "https://119.tainan.gov.tw/News_Content.aspx?n=25539&s=8545256",
       "claim": "2026年更新的消防局止血教學指出鐵釘、玻璃刺入不可擅自拔除，應穩定並用布料固定周圍。",
-      "supporting_passage": "指定來源相關公開文字摘要（非逐字引文）：2026年更新的消防局止血教學指出鐵釘、玻璃刺入不可擅自拔除，應穩定並用布料固定周圍。",
-      "accessed_at": "2026-11-05",
-      "retrieval_method": "2026-11-05重讀指定官方頁面或文件，核對與本篇讀者主張直接相關的段落；未閱讀的附件或研究全文不作支持。"
+      "supporting_passage": "編者摘要：2026年更新的消防局止血教學指出鐵釘、玻璃刺入不可擅自拔除，應穩定並用布料固定周圍。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
     },
     {
       "source_id": "ch13_bleeding_mnd",
+      "title": "國防部全民安全指引：傷患處理與大量出血",
       "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
       "claim": "大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
-      "supporting_passage": "指定來源相關公開文字摘要（非逐字引文）：大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
-      "accessed_at": "2026-11-05",
-      "retrieval_method": "2026-11-05重讀指定官方頁面或文件，核對與本篇讀者主張直接相關的段落；未閱讀的附件或研究全文不作支持。"
+      "supporting_passage": "編者摘要：大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
+    },
+    {
+      "source_id": "firstaid_ifrc_2025_chest_abdomen",
+      "title": "國際紅十字會與紅新月會聯合會：2025年急救指引",
+      "url": "https://www.ifrc.org/sites/default/files/2026-03/IFRC%20International%20First%20Aid%2C%20Resuscitation%20and%20Education%20Guidelines%202025.pdf#page=267",
+      "claim": "第266至268頁說明開放性胸傷不可密封，腹部外露器官不推回並可用乾淨濕敷料覆蓋；嵌入物應穩定。",
+      "supporting_passage": "編者摘要：第266至268頁說明開放性胸傷不可密封，腹部外露器官不推回並可用乾淨濕敷料覆蓋；嵌入物應穩定。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
     }
   ],
-  "localization_changes": "改以119、異物周圍固定、不拔除、分部位止血與避免任意搬動為主，移除國外NHS依據與編輯工作備註，記錄無全國發生率資料。",
-  "review_method": "逐篇重讀臺灣正文、固定ID原作主題、前次審閱與來源；直接核對現行臺灣官方網頁、法規和可讀研究摘要，檢查場景、急迫性、資料口徑及具體行動；本次為AI輔助來源再審，沒有宣稱正式專業簽證。",
+  "localization_changes": "補充胸腹傷口的不同處置界線，保留台灣119求援。",
+  "review_method": "重新核對國防部及IFRC急救指引，區分開放性胸傷與腹部外露組織。",
   "limits": [
     "沒有可用全國發生率；依異物部位及119派遣處置，不拔除，也不套用眼球或頸部方法。",
     "缺少全國同口徑穿刺異物事故與暴露分母；急救細節須以119派遣及現場救援指示為準。",
     "未取得急診、外傷或消防救護專業審閱。"
   ],
-  "source_reviewed_sha256": "b988b7dde03cad02ab67a327879e75a53837de33eed0e919465a2b8787b53c31",
+  "source_reviewed_sha256": "d26d1a72a42913543c8fd69a545ac0a6d723ba2b42e2eff36c90d42831d12d2d",
   "unresolved_questions": [
     "缺少全國同口徑穿刺異物事故與暴露分母；急救細節須以119派遣及現場救援指示為準。",
     "未取得急診、外傷或消防救護專業審閱。"
-  ]
+  ],
+  "after_sha256": "d26d1a72a42913543c8fd69a545ac0a6d723ba2b42e2eff36c90d42831d12d2d",
+  "before_sha256": "b988b7dde03cad02ab67a327879e75a53837de33eed0e919465a2b8787b53c31",
+  "source_ids": [
+    "ch13_impaled_tainan",
+    "ch13_bleeding_mnd",
+    "firstaid_ifrc_2025_chest_abdomen"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/chest-abdominal-first-aid-20261220.json",
+  "source_bundle_sha256": "b94a221dbad36e480abc52dd0a21cd9152f60a176c07132c1f62ca6912c228e8",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "急診外傷",
+      "消防緊急救護",
+      "急救訓練"
+    ],
+    "status": "pending",
+    "reason": "尚待具名獨立專業審閱。"
+  }
 }
