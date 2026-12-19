@@ -1,0 +1,77 @@
+{
+  "id": "TW-29-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch29/TW-29-001.md",
+  "target_sha256": "aec7948371007812a7bffd2c1699b35da1de654ca717850330d38d441995348c",
+  "source_reviewed_sha256": "aec7948371007812a7bffd2c1699b35da1de654ca717850330d38d441995348c",
+  "before_sha256": null,
+  "after_sha256": "aec7948371007812a7bffd2c1699b35da1de654ca717850330d38d441995348c",
+  "source_bundle_path": "localization/tw-edition/sources/major-loss-support-20261219.json",
+  "source_bundle_sha256": "bcc5f18fe03f373eca7a2c72bcba6ae89a1a962ea578466017797de6a5e72b47",
+  "source_checks": [
+    {
+      "source_id": "tw02_hpa_heart_emergency",
+      "title": "國健署：心血管疾病發作時的緊急處理",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
+      "claim": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+      "supporting_passage": "編者摘要：疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw29_mohw_grief",
+      "title": "衛福部：災難心理重建Q&A",
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html",
+      "claim": "創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+      "supporting_passage": "編者摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "心血管急症須立即求援，哀傷反應因人而異。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "24d876d0142eb5d9f1d568a3f3a39bfbf688545783e8bd7b58ba54365fa090ba",
+  "source_ids": [
+    "tw02_hpa_heart_emergency",
+    "tw29_mohw_grief"
+  ],
+  "frequency_assessment": "心血管急症須立即求援，哀傷反應因人而異。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "親人剛走的那幾天別一個人待著，有心臟病、高血壓、糖尿病的照常吃藥，胸口壓著疼就叫 120",
+    "reader_content_decision": "喪親初期留意胸痛與呼吸困難，立即求援",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
