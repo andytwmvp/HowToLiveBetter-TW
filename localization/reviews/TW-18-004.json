@@ -1,0 +1,82 @@
+{
+  "id": "TW-18-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch18/TW-18-004.md",
+  "target_sha256": "644a24ff4c67f3b3268cbb94150d9bf7dbf76656ee4e1758e0b277540dbfba88",
+  "source_reviewed_sha256": "644a24ff4c67f3b3268cbb94150d9bf7dbf76656ee4e1758e0b277540dbfba88",
+  "before_sha256": null,
+  "after_sha256": "644a24ff4c67f3b3268cbb94150d9bf7dbf76656ee4e1758e0b277540dbfba88",
+  "source_bundle_path": "localization/tw-edition/sources/care-autonomy-20261219.json",
+  "source_bundle_sha256": "3ed067bd12218033084d5f50cafcab76d1bdda1dc9732280da8d1b231b1ddd4f",
+  "source_checks": [
+    {
+      "source_id": "care_time_113",
+      "title": "衛福部：113年婦女生活狀況調查結果分析",
+      "url": "https://www.mohw.gov.tw/dl-98951-2535b530-b651-46b8-981d-f479c8a65f50.html",
+      "claim": "113年有配偶或同居伴侶婦女每日無酬照顧4.41小時，配偶或伴侶1.72小時；包含家務、照顧及志工服務。",
+      "supporting_passage": "編者摘要：113年有配偶或同居伴侶婦女每日無酬照顧4.41小時，配偶或伴侶1.72小時；包含家務、照顧及志工服務。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關原始資料及法規。"
+    }
+  ],
+  "localization_changes": "依台灣照顧與教育制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "各家庭照顧需求及費用不同，補助依個案資格。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "7d6e757e816126f4a30cab7b142f05f0959c9ac10f2d478bd5bc552f12bb7d40",
+  "source_ids": [
+    "care_time_113"
+  ],
+  "frequency_assessment": "調查時間為平均每日時數，不能推為個人發生機率。",
+  "statistics_assessed": [
+    {
+      "value": "4.41及1.72小時",
+      "unit": "每日平均小時",
+      "period": "113年",
+      "geographic_scope": "台灣及金馬",
+      "population": "15至64歲有配偶或同居伴侶婦女及其伴侶",
+      "numerator": "各組無酬照顧時間合計",
+      "denominator": "各組對象人數，含未從事者",
+      "event_definition": "照顧家人、家務及志工服務時間",
+      "data_type": "抽樣調查推估",
+      "source_id": "care_time_113",
+      "accessed_at": "2026-12-19",
+      "limitations": "非純育兒時間；非個別家庭時間，伴侶資料由調查蒐集。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待社會福利、教育及家庭照顧專業獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社會福利、教育及家庭照顧"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "養孩子的時間賬按「誰的時間被佔掉」算，不按「辛不辛苦」算",
+    "reader_content_decision": "安排育兒時間時把照顧與家務一起算",
+    "excluded_original_content": "不以單一家庭情境推定所有人的選擇。",
+    "reason": "依台灣生活情境調整。"
+  },
+  "cost_time_benefit_assessment": "依家庭分工及實際支出確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "查閱適用規定；費用與補助依個案確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

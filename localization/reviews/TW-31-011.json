@@ -1,0 +1,97 @@
+{
+  "id": "TW-31-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-011.md",
+  "target_sha256": "9f8603959c1be1c92b8a63d53130b5699cff292d622adf272151c5ad81870857",
+  "source_reviewed_sha256": "9f8603959c1be1c92b8a63d53130b5699cff292d622adf272151c5ad81870857",
+  "before_sha256": null,
+  "after_sha256": "9f8603959c1be1c92b8a63d53130b5699cff292d622adf272151c5ad81870857",
+  "source_bundle_path": "localization/tw-edition/sources/work-platform-support-20261219.json",
+  "source_bundle_sha256": "d4d1092450af0f13e01b0d6a82c908957613ab0e5ae5a10fa32c9e9c9d992732",
+  "source_checks": [
+    {
+      "source_id": "platform_insurance_eligibility",
+      "title": "勞保局：職業工會加保注意事項",
+      "url": "https://www.bli.gov.tw/0105268.html",
+      "claim": "職業工會加保須實際從事本業工作，並符合無一定雇主或自營作業資格。",
+      "supporting_passage": "編者摘要：職業工會加保須實際從事本業工作，並符合無一定雇主或自營作業資格。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規及服務說明。"
+    },
+    {
+      "source_id": "nhi_class_priority_2025",
+      "title": "健保署：投保身分、類別順位及眷屬資格",
+      "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+      "claim": "健保署頁面更新日期為2025-11-20，列投保類別與眷屬條件；離職後依實際身分及法定順位接續。",
+      "supporting_passage": "編者摘要：健保署頁面更新日期為2025-11-20，列投保類別與眷屬條件；離職後依實際身分及法定順位接續。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規及服務說明。"
+    },
+    {
+      "source_id": "nhi_person_enrollment_order_2024",
+      "title": "健保署：人員投保申辦與投保身分順位（2024-01-19更新）",
+      "url": "https://www.nhi.gov.tw/ch/cp-7244-12ae4-2618-1.html",
+      "claim": "健保署官方頁面2024-01-19更新；轉換身分時應接續投保，依序核對受僱工作單位、符合資格的工會／農漁會、可依法依附之眷屬及戶籍地公所，不把待業視為免投保。",
+      "supporting_passage": "編者摘要：健保署官方頁面2024-01-19更新；轉換身分時應接續投保，依序核對受僱工作單位、符合資格的工會／農漁會、可依法依附之眷屬及戶籍地公所，不把待業視為免投保。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規及服務說明。"
+    },
+    {
+      "source_id": "ch07_nationalpension",
+      "title": "勞保局：國民年金納保對象",
+      "url": "https://www.bli.gov.tw/0013590.html",
+      "claim": "原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。",
+      "supporting_passage": "編者摘要：原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規及服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案投保、法律與稅務須由主管機關或專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "32d7363808dc14a7dc7f3c735ec0913dffdc48a3b61f1b5bf859c7cf54dafb82",
+  "source_ids": [
+    "platform_insurance_eligibility",
+    "nhi_class_priority_2025",
+    "nhi_person_enrollment_order_2024",
+    "ch07_nationalpension"
+  ],
+  "frequency_assessment": "未取得可代表本文個別工作型態的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動、法律及稅務專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、法律、稅務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不進單位就是靈活就業：養老和醫療要自己在就業地參保，戶籍限制已經放開",
+    "reader_content_decision": "接案或自營時，分別確認勞保、國保與健保",
+    "excluded_original_content": "不採用外地制度與固定金額。",
+    "reason": "依台灣制度與證據調整。"
+  },
+  "cost_time_benefit_assessment": "保費、申報與服務費用依適用身分及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "外送專法2026年1月21日公布，7月21日施行。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

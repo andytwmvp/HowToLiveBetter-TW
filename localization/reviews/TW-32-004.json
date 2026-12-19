@@ -1,0 +1,97 @@
+{
+  "id": "TW-32-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch32/TW-32-004.md",
+  "target_sha256": "10a680894b92a9188cc3b3f7df80ce07dcea985a3071ac59dbddf2b68a9e0773",
+  "source_reviewed_sha256": "10a680894b92a9188cc3b3f7df80ce07dcea985a3071ac59dbddf2b68a9e0773",
+  "before_sha256": null,
+  "after_sha256": "10a680894b92a9188cc3b3f7df80ce07dcea985a3071ac59dbddf2b68a9e0773",
+  "source_bundle_path": "localization/tw-edition/sources/study-abroad-support-20261219.json",
+  "source_bundle_sha256": "dfb7a6c6316414ab378a13453443f578ef85adb4bf8beba72c162d6f05727d20",
+  "source_checks": [
+    {
+      "source_id": "study_ca_leave",
+      "title": "加拿大移民局：學習許可條件",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/while-you-study/study-permit-conditions.html",
+      "claim": "經授權休學期間通常不得校內外工作，罷工等情況有例外。",
+      "supporting_passage": "編者摘要：經授權休學期間通常不得校內外工作，罷工等情況有例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱各國移民主管機關資料。"
+    },
+    {
+      "source_id": "study_uk_leave",
+      "title": "英國移民局：學生贊助責任",
+      "url": "https://www.gov.uk/government/publications/student-sponsor-guidance/sponsorship-duties-accessible",
+      "claim": "延期與停止贊助依情況判斷，許可可能被取消。",
+      "supporting_passage": "編者摘要：延期與停止贊助依情況判斷，許可可能被取消。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱各國移民主管機關資料。"
+    },
+    {
+      "source_id": "study_us_work",
+      "title": "USCIS：學生與就業",
+      "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment",
+      "claim": "F-1 校內工作有條件，學期中通常每週至多20小時；校外實習須事先符合授權條件。",
+      "supporting_passage": "編者摘要：F-1 校內工作有條件，學期中通常每週至多20小時；校外實習須事先符合授權條件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱各國移民主管機關資料。"
+    },
+    {
+      "source_id": "study_au_work",
+      "title": "澳洲內政部：簽證條件8105",
+      "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105&product=500",
+      "claim": "上課期間通常每14日至多48小時，研究型碩博士及必修實習等有例外。",
+      "supporting_passage": "編者摘要：上課期間通常每14日至多48小時，研究型碩博士及必修實習等有例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱各國移民主管機關資料。"
+    }
+  ],
+  "localization_changes": "依台灣讀者赴海外就學情境核對目的地制度。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "簽證規定與個案授權須向當地主管機關或合格專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "333e1b55a7b0e6cb468d2bd6790d215548044b32e2d8e9163ca65d47972ad087",
+  "source_ids": [
+    "study_ca_leave",
+    "study_uk_leave",
+    "study_us_work",
+    "study_au_work"
+  ],
+  "frequency_assessment": "本文為資格及法規說明，未取得可代表台灣留學生違規頻率的資料。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待移民法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "移民與勞動法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對適用條件。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "身份的根是「全日制在讀」：休學、退學、轉學空檔期一律不能打工",
+    "reader_content_decision": "休學或轉學期間先確認留學工作資格",
+    "excluded_original_content": "不採用未核實的絕對化說法。",
+    "reason": "依目的地主管機關規定調整。"
+  },
+  "cost_time_benefit_assessment": "費用與期限依個人申請條件及主管機關公告確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依各國現行規定核對，實際生效與個人適用須確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

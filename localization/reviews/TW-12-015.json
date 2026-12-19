@@ -1,0 +1,97 @@
+{
+  "id": "TW-12-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-015.md",
+  "target_sha256": "62231e5876356a7c15ba5d65e2d8edaf196f184a3060de0af9a32200d2e7a332",
+  "source_reviewed_sha256": "62231e5876356a7c15ba5d65e2d8edaf196f184a3060de0af9a32200d2e7a332",
+  "before_sha256": null,
+  "after_sha256": "62231e5876356a7c15ba5d65e2d8edaf196f184a3060de0af9a32200d2e7a332",
+  "source_bundle_path": "localization/tw-edition/sources/business-risk-20261219.json",
+  "source_bundle_sha256": "17d46fac97187744021697929bedf690518cc4d7e8d621cff535e1db2f9c743a",
+  "source_checks": [
+    {
+      "source_id": "risk_civil248",
+      "title": "民法第248條：定金與契約成立",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=248&pcode=B0000001",
+      "claim": "收受定金時推定契約成立，仍須依約定與事實判斷。",
+      "supporting_passage": "編者摘要：收受定金時推定契約成立，仍須依約定與事實判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "ch15_deposit",
+      "title": "民法第249條：定金效果與可歸責性",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=249&pcode=B0000001",
+      "claim": "除另有約定，履約時抵充或返還；因付定金方可歸責致不能履約不得請返還，受定金方可歸責則加倍返還，雙方均不可歸責則返還。貸不到款不自動屬同一責任類型。",
+      "supporting_passage": "編者摘要：除另有約定，履約時抵充或返還；因付定金方可歸責致不能履約不得請返還，受定金方可歸責則加倍返還，雙方均不可歸責則返還。貸不到款不自動屬同一責任類型。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "risk_civil250",
+      "title": "民法第250條：違約金",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=250&pcode=B0000001",
+      "claim": "可約定違約金，除另有訂定外視為不履行損害賠償總額。",
+      "supporting_passage": "編者摘要：可約定違約金，除另有訂定外視為不履行損害賠償總額。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "risk_civil252",
+      "title": "民法第252條：過高違約金",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=252&pcode=B0000001",
+      "claim": "約定違約金過高時，法院得減至相當數額。",
+      "supporting_passage": "編者摘要：約定違約金過高時，法院得減至相當數額。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    }
+  ],
+  "localization_changes": "依台灣契約、清算、金融及場所管理制度獨立撰寫。",
+  "review_method": "核對原題、現行條文及政府機關說明。",
+  "limits": [
+    "法律責任與申請程序須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "45a9ed690ab4bfe955781e26bade3be716c5ec0db94af64bb43344c714357f39",
+  "source_ids": [
+    "risk_civil248",
+    "ch15_deposit",
+    "risk_civil250",
+    "risk_civil252"
+  ],
+  "frequency_assessment": "無可信全國資料可推估個人涉案或開業受罰機率，不以個案推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關行政實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與行政實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題契約、退場、籌資及場所合規問題。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "收錢寫「定金」不寫「訂金」，違約金寫明數，賬期當放貸來審",
+    "reader_content_decision": "收取定金與約定違約金前先寫清楚",
+    "excluded_original_content": "不套用外地法規、刑責門檻及行政程序。",
+    "reason": "依台灣法規及實際服務入口調整。"
+  },
+  "cost_time_benefit_assessment": "時間與費用依契約、案件及地方規定而異，事前查詢可降低損失。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規；個案適用及地方規定須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
