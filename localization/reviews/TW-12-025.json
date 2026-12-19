@@ -1,0 +1,87 @@
+{
+  "id": "TW-12-025",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-025.md",
+  "target_sha256": "ad696b0707a5ac54b3e89895f4115d8be1c9b14bbad117638eaaba3431b31322",
+  "source_reviewed_sha256": "ad696b0707a5ac54b3e89895f4115d8be1c9b14bbad117638eaaba3431b31322",
+  "before_sha256": null,
+  "after_sha256": "ad696b0707a5ac54b3e89895f4115d8be1c9b14bbad117638eaaba3431b31322",
+  "source_bundle_path": "localization/tw-edition/sources/business-employment-20261219.json",
+  "source_bundle_sha256": "c63440970a92241431824c4db08ac9fb5220ae6198ae21a4d17e1742e15f9355",
+  "source_checks": [
+    {
+      "source_id": "employment_company_report",
+      "title": "公司法第22條之一資料申報及管理辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080057",
+      "claim": "第6條規定設立後及變動後15日內申報，年度3月1日至31日申報，當年1至3月已變動申報者免年度申報；第7條列例外。",
+      "supporting_passage": "編者摘要：第6條規定設立後及變動後15日內申報，年度3月1日至31日申報，當年1至3月已變動申報者免年度申報；第7條列例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "employment_company_platform",
+      "title": "經濟部：公司負責人及主要股東年度申報",
+      "url": "https://www.moea.gov.tw/Mns/populace/news/News.aspx?kind=1&menu_id=40&news_id=121845",
+      "claim": "非公開發行公司等適用者即使停業仍須申報，國營與公開發行公司等有例外。",
+      "supporting_passage": "編者摘要：非公開發行公司等適用者即使停業仍須申報，國營與公開發行公司等有例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "companyact",
+      "title": "公司法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001",
+      "claim": "公司型態、負責人、資本及公司資訊申報；登記不等於取得其他業務許可。",
+      "supporting_passage": "編者摘要：公司型態、負責人、資本及公司資訊申報；登記不等於取得其他業務許可。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    }
+  ],
+  "localization_changes": "依台灣勞動、智慧財產及公司申報制度獨立撰寫。",
+  "review_method": "核對原題、現行條文及政府機關說明。",
+  "limits": [
+    "法律責任與申請程序須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "68731d619742e8dccbd39f055fc4514d32710e068a4787b6c99157f710e1e6a1",
+  "source_ids": [
+    "employment_company_report",
+    "employment_company_platform",
+    "companyact"
+  ],
+  "frequency_assessment": "無可信全國資料可推估個人涉案或開業受罰機率，不以個案推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關行政實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與行政實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題用人、工資、採購、圖案授權及申報問題。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "開公司、當個體戶的，每年 1 月 1 日到 6 月 30 日上網報上一年的年報，沒生意也要報，年報不收費",
+    "reader_content_decision": "公司年度申報與稅務分開確認",
+    "excluded_original_content": "不套用外地法規、刑責門檻及行政程序。",
+    "reason": "依台灣法規及實際服務入口調整。"
+  },
+  "cost_time_benefit_assessment": "時間與費用依契約、案件及地方規定而異，事前查詢可降低損失。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規；個案適用及地方規定須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
