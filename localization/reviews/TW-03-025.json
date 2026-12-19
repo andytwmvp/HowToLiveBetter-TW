@@ -1,0 +1,97 @@
+{
+  "id": "TW-03-025",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-025.md",
+  "target_sha256": "2c5548e8873a1f3b9a5ea45f3b29ee7b02f50b8df4c17c07263d489401f816fd",
+  "source_reviewed_sha256": "2c5548e8873a1f3b9a5ea45f3b29ee7b02f50b8df4c17c07263d489401f816fd",
+  "before_sha256": null,
+  "after_sha256": "2c5548e8873a1f3b9a5ea45f3b29ee7b02f50b8df4c17c07263d489401f816fd",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-and-pain-20261219.json",
+  "source_bundle_sha256": "a3848a2d07c122f3d150cb389394cdcca82905eb7658fe974d6be3b8275e069c",
+  "source_checks": [
+    {
+      "source_id": "sleep_menstrual",
+      "title": "臺北榮總：經痛之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/1190",
+      "claim": "經痛可分原發性與續發性，續發性可能涉及婦科疾病。",
+      "supporting_passage": "編者摘要：經痛可分原發性與續發性，續發性可能涉及婦科疾病。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    },
+    {
+      "source_id": "sleep_endo",
+      "title": "臺中榮總：子宮內膜異位症",
+      "url": "https://ihealth.vghtc.gov.tw/media/612",
+      "claim": "經痛與慢性骨盆疼痛可能是子宮內膜異位症表現，嚴重疼痛或異常出血應就醫。",
+      "supporting_passage": "編者摘要：經痛與慢性骨盆疼痛可能是子宮內膜異位症表現，嚴重疼痛或異常出血應就醫。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    },
+    {
+      "source_id": "sleep_fda",
+      "title": "食藥署：止痛藥可以任意吃嗎",
+      "url": "https://www.fda.gov.tw/TC/newsContent.aspx?id=27172",
+      "claim": "止痛藥依仿單使用仍無效或出現新症狀時應就醫，並詢問藥師交互作用。",
+      "supporting_passage": "編者摘要：止痛藥依仿單使用仍無效或出現新症狀時應就醫，並詢問藥師交互作用。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    },
+    {
+      "source_id": "sleep_ectopic",
+      "title": "臺北榮總：子宮外孕之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/589",
+      "claim": "懷孕早期突然劇烈腹痛、肩痛、頭暈或昏厥可能有內出血，應急診。",
+      "supporting_passage": "編者摘要：懷孕早期突然劇烈腹痛、肩痛、頭暈或昏厥可能有內出血，應急診。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    }
+  ],
+  "localization_changes": "依台灣醫療情境及服務獨立撰寫。",
+  "review_method": "核對症狀分流、用藥限制及醫療機構資訊。",
+  "limits": [
+    "診斷及治療須由醫療人員依個別情況評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "25e4e3e9ac6da307b9eec1f89b2e1dc26bee71ded159c5d95a3bfe50e7708449",
+  "source_ids": [
+    "sleep_menstrual",
+    "sleep_endo",
+    "sleep_fda",
+    "sleep_ectopic"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題健康需求，依台灣醫療資訊調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "痛經就吃布洛芬這類止痛藥，別硬扛；痛到耽誤上班上學、吃三個月藥也壓不住，就去婦科查",
+    "reader_content_decision": "經痛影響生活時及早就醫",
+    "excluded_original_content": "不將單一條件當成診斷或必然治療。",
+    "reason": "依症狀及個別評估分流。"
+  },
+  "cost_time_benefit_assessment": "記錄症狀有助門診評估，費用依院所及給付條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本篇為醫療衛教，未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

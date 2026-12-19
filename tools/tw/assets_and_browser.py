@@ -145,6 +145,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].append('網站、自我檢視與離線HTML的小標順序均與正式runtime一致；全部runtime文章可見，第2章每篇都可搜尋，且來源與站內連結正常。')
             from check_account_contract_browser import check_account_contract_browser
             result['checks'].extend(check_account_contract_browser(page,context,url,review))
+            from check_sleep_and_pain_browser import check_sleep_and_pain_browser
+            result['checks'].extend(check_sleep_and_pain_browser(page,context,url,review))
             from check_final_ch08_browser import check_final_ch08_browser
             result['checks'].extend(check_final_ch08_browser(page,context,url,review))
             from check_crisis_rights_browser import check_crisis_rights_browser

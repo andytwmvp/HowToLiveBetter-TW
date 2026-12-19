@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-026",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-026.md",
+  "target_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
+  "source_reviewed_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
+  "before_sha256": null,
+  "after_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-and-pain-20261219.json",
+  "source_bundle_sha256": "a3848a2d07c122f3d150cb389394cdcca82905eb7658fe974d6be3b8275e069c",
+  "source_checks": [
+    {
+      "source_id": "sleep_insomnia",
+      "title": "臺大醫院：失眠怎麼辦",
+      "url": "https://hmc.ntuh.gov.tw/health-quality-of-life-promotion/0n012367945607771580",
+      "claim": "慢性失眠常以每週至少三次、持續三個月及日間影響評估，須區分睡眠不足。",
+      "supporting_passage": "編者摘要：慢性失眠常以每週至少三次、持續三個月及日間影響評估，須區分睡眠不足。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    },
+    {
+      "source_id": "sleep_cbt",
+      "title": "衛福部：失眠治療共享決策手冊",
+      "url": "https://www.chhw.mohw.gov.tw/english/public/news2/337/c98ef78a8ad699b57bff77e97edfc2bc.pdf",
+      "claim": "治療前評估共病及藥物，行為治療含認知行為治療等選項。",
+      "supporting_passage": "編者摘要：治療前評估共病及藥物，行為治療含認知行為治療等選項。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    }
+  ],
+  "localization_changes": "依台灣醫療情境及服務獨立撰寫。",
+  "review_method": "核對症狀分流、用藥限制及醫療機構資訊。",
+  "limits": [
+    "診斷及治療須由醫療人員依個別情況評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "9d2f8518087bf85136da561904be4ba0fe94c0846f6b0113ab4dd58c03860acc",
+  "source_ids": [
+    "sleep_insomnia",
+    "sleep_cbt"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題健康需求，依台灣醫療資訊調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "長期失眠（一週三晚以上、拖了三個月以上）先做失眠的認知行為治療，別一上來就長期吃安眠藥",
+    "reader_content_decision": "失眠持續影響白天時尋求評估",
+    "excluded_original_content": "不將單一條件當成診斷或必然治療。",
+    "reason": "依症狀及個別評估分流。"
+  },
+  "cost_time_benefit_assessment": "記錄症狀有助門診評估，費用依院所及給付條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本篇為醫療衛教，未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
