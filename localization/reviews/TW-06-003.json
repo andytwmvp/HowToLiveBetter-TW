@@ -1,0 +1,104 @@
+{
+  "id": "TW-06-003",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-003.md",
+  "target_sha256": "bfb46fb6a4bb6011fa39ea000a38ae37cac0fde5b0d719e3c63812a1b1f730c3",
+  "source_reviewed_sha256": "bfb46fb6a4bb6011fa39ea000a38ae37cac0fde5b0d719e3c63812a1b1f730c3",
+  "before_sha256": null,
+  "after_sha256": "bfb46fb6a4bb6011fa39ea000a38ae37cac0fde5b0d719e3c63812a1b1f730c3",
+  "source_bundle_path": "localization/tw-edition/sources/supplements-20261220.json",
+  "source_bundle_sha256": "9b4e69602c4fd4908395b057621a58a041dabe28b0ebb9e0eda12b627dbda6f0",
+  "source_checks": [
+    {
+      "source_id": "supp_vital",
+      "title": "VITAL：維生素D與癌症及心血管疾病預防試驗",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30415629/",
+      "claim": "美國25,871名中高齡成人隨機試驗，中位追蹤5.3年，維生素D未顯著降低侵襲性癌症或主要心血管事件。",
+      "supporting_passage": "編者摘要：美國25,871名中高齡成人隨機試驗，中位追蹤5.3年，維生素D未顯著降低侵襲性癌症或主要心血管事件。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "supp_ods_d",
+      "title": "美國NIH：維生素D專業資料",
+      "url": "https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/",
+      "claim": "維生素D不足與過量風險須依個別情況評估，健康成人不建議常規檢測。",
+      "supporting_passage": "編者摘要：維生素D不足與過量風險須依個別情況評估，健康成人不建議常規檢測。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "supp_hch",
+      "title": "新竹臺大分院：認識保健品",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81",
+      "claim": "健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
+      "supporting_passage": "編者摘要：健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣就醫與營養補充情境獨立撰寫。",
+  "review_method": "核對主管機關及專業研究，區分適用對象。",
+  "limits": [
+    "個人補充需求及藥物交互作用須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3421790e82da8f4b6af1b1c6def5a01e70c7edc884a283e53200e7d1f2310e14",
+  "source_ids": [
+    "supp_vital",
+    "supp_ods_d",
+    "supp_hch"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "topic": "維生素D與癌症及心血管疾病",
+      "value": "主要結果未顯著降低",
+      "unit": "隨機試驗結果",
+      "period": "中位追蹤5.3年，2019年發表",
+      "geographic_scope": "美國",
+      "population": "男性50歲以上及女性55歲以上成人",
+      "numerator": "侵襲性癌症及主要心血管事件，分別分析",
+      "denominator": "隨機分派25,871人",
+      "event_definition": "侵襲性癌症及心肌梗塞、中風或心血管死亡複合終點",
+      "data_type": "隨機安慰劑對照試驗",
+      "limitations": "多數基線維生素D足夠，無法推算台灣個人風險或缺乏者療效。",
+      "source_ids": [
+        "supp_vital"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    "尚待醫療及營養專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療與營養"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要為了長壽給不缺維生素 D 的人補維生素 D",
+    "reader_content_decision": "維生素D補充應依缺乏風險與醫療需求評估",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
