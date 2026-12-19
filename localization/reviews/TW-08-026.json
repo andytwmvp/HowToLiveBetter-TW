@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-026",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-026.md",
+  "target_sha256": "dcc2501678a2027a54ca8fab1cb8e1f33d73dbfaad529d2b0dc6f7c446d8d1b7",
+  "source_reviewed_sha256": "dcc2501678a2027a54ca8fab1cb8e1f33d73dbfaad529d2b0dc6f7c446d8d1b7",
+  "before_sha256": null,
+  "after_sha256": "dcc2501678a2027a54ca8fab1cb8e1f33d73dbfaad529d2b0dc6f7c446d8d1b7",
+  "source_bundle_path": "localization/tw-edition/sources/family-property-20261219.json",
+  "source_bundle_sha256": "32331a8d5bfabab93a27f7f1c60eb2865d33839337980cee18b552fec2dfed2d",
+  "source_checks": [
+    {
+      "source_id": "family_household",
+      "title": "戶政司：戶籍資料申請資格",
+      "url": "https://www.ris.gov.tw/documents/html/2/3/5/390.html",
+      "claim": "本人、利害關係人或受委託人依資格及文件申請戶籍資料。",
+      "supporting_passage": "編者摘要：本人、利害關係人或受委託人依資格及文件申請戶籍資料。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    },
+    {
+      "source_id": "family_marriageproof",
+      "title": "戶政司：結婚證明書申請",
+      "url": "https://www.ris.gov.tw/documents/html/8/7/1/150_Q11.html",
+      "claim": "結婚當事人得申請結婚證明書或載有結婚記事的戶籍謄本。",
+      "supporting_passage": "編者摘要：結婚當事人得申請結婚證明書或載有結婚記事的戶籍謄本。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    },
+    {
+      "source_id": "family_marriage985",
+      "title": "民法第985條：重婚限制",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=985&pcode=B0000001",
+      "claim": "有配偶者不得重婚，一人不得同時與二人以上結婚。",
+      "supporting_passage": "編者摘要：有配偶者不得重婚，一人不得同時與二人以上結婚。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    },
+    {
+      "source_id": "family_marriage997",
+      "title": "民法第997條：受詐欺或脅迫結婚",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=997&pcode=B0000001",
+      "claim": "因詐欺或脅迫結婚者得於發見或脅迫終止後六個月內向法院請求撤銷。",
+      "supporting_passage": "編者摘要：因詐欺或脅迫結婚者得於發見或脅迫終止後六個月內向法院請求撤銷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    },
+    {
+      "source_id": "family_fraud339",
+      "title": "刑法第339條：詐欺",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001",
+      "claim": "以詐術使人交付財物或取得財產上不法利益，須符合犯罪構成要件。",
+      "supporting_passage": "編者摘要：以詐術使人交付財物或取得財產上不法利益，須符合犯罪構成要件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    }
+  ],
+  "localization_changes": "依台灣婚姻、財產及消費制度獨立撰寫。",
+  "review_method": "核對原題、法規、判決及服務說明。",
+  "limits": [
+    "法律及稅務適用須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "66b507f4a7c8c8efa79ab3c7f3d13147761df7f615883d6da70acf4ba196499d",
+  "source_ids": [
+    "family_household",
+    "family_marriageproof",
+    "family_marriage985",
+    "family_marriage997",
+    "family_fraud339"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題生活需求，依台灣法律與服務調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "結婚前核對對方婚姻狀況，以結婚為幌子騙錢的按詐騙罪追究",
+    "reader_content_decision": "結婚前確認婚姻狀況並留意金錢往來",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早查明約定可降低爭議，費用及期限依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及判決。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

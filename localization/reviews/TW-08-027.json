@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-027",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-027.md",
+  "target_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
+  "source_reviewed_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
+  "before_sha256": null,
+  "after_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
+  "source_bundle_path": "localization/tw-edition/sources/family-property-20261219.json",
+  "source_bundle_sha256": "32331a8d5bfabab93a27f7f1c60eb2865d33839337980cee18b552fec2dfed2d",
+  "source_checks": [
+    {
+      "source_id": "family_carrepair",
+      "title": "行政院：汽車維修定型化契約範本",
+      "url": "https://www.ey.gov.tw/File/B57AE8FB325E395E?A=C#page=1",
+      "claim": "範本要求維修前告知項目費用並經同意；拆裝或診斷估價費用另行約定。",
+      "supporting_passage": "編者摘要：範本要求維修前告知項目費用並經同意；拆裝或診斷估價費用另行約定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    },
+    {
+      "source_id": "family_renovation",
+      "title": "臺南市政府：室內裝修契約及分期付款提醒",
+      "url": "https://web.tainan.gov.tw/legal/News_Content.aspx?n=297&s=4110257",
+      "claim": "建議書面約定工程進度、分期付款及保固。",
+      "supporting_passage": "編者摘要：建議書面約定工程進度、分期付款及保固。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    },
+    {
+      "source_id": "ch25_consumer_process",
+      "title": "行政院消費者保護會：消費爭議處理程序與1950／線上申訴",
+      "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+      "claim": "說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+      "supporting_passage": "編者摘要：說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    }
+  ],
+  "localization_changes": "依台灣婚姻、財產及消費制度獨立撰寫。",
+  "review_method": "核對原題、法規、判決及服務說明。",
+  "limits": [
+    "法律及稅務適用須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "e92e90e67c7b7678c44235278f60992e8e2577de6d52e9b91b12eb279ceee93c",
+  "source_ids": [
+    "family_carrepair",
+    "family_renovation",
+    "ch25_consumer_process"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題生活需求，依台灣法律與服務調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "上門維修、驗車、裝修，先問價再動手，全程在旁邊看著",
+    "reader_content_decision": "維修與裝修先確認估價及追加費用",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早查明約定可降低爭議，費用及期限依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及判決。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
