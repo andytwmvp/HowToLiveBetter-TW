@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-010",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-010.md",
+  "target_sha256": "9c5651889257fe624da3321b0db7f7d637e4b86d5d18062100c2230a3bd73495",
+  "source_reviewed_sha256": "9c5651889257fe624da3321b0db7f7d637e4b86d5d18062100c2230a3bd73495",
+  "before_sha256": null,
+  "after_sha256": "9c5651889257fe624da3321b0db7f7d637e4b86d5d18062100c2230a3bd73495",
+  "source_bundle_path": "localization/tw-edition/sources/focus-decisions-20261220.json",
+  "source_bundle_sha256": "1935feb1ff49da30a27c1d9eb0ec51ebb3b2b5db6ae902e19c6cb374114d8995",
+  "source_checks": [
+    {
+      "source_id": "focus_fatigue",
+      "title": "職安署：異常工作負荷與預防",
+      "url": "https://www.osha.gov.tw/48110/48417/48419/86812/post",
+      "claim": "工作負荷應綜合評估工時、輪班及精神負荷，必要時洽職業醫學。",
+      "supporting_passage": "編者摘要：工作負荷應綜合評估工時、輪班及精神負荷，必要時洽職業醫學。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "routine_road",
+      "title": "交通部：拒絕疲勞駕駛",
+      "url": "https://168.motc.gov.tw/theme/motorcycle/post/2002201524926",
+      "claim": "疲勞時避免繼續駕駛，應安全停車休息。",
+      "supporting_passage": "編者摘要：疲勞時避免繼續駕駛，應安全停車休息。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣職場協作、職業安全與行政服務情境獨立撰寫。",
+  "review_method": "核對工作安全、注意力研究及行政程序。",
+  "limits": [
+    "工作責任與法律程序依個案及適用規定而異，必要時向主管機關或專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d932c36c5a5ade81c9e8adede5211666b97ed4c5cc737eaa83f04fd22606248f",
+  "source_ids": [
+    "focus_fatigue",
+    "routine_road"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動與行政法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "d536ed7a439ebc01ba639485898381aec35346b4f6dbe89c06d2b5662b609938",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題需求，依工作責任與台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "深夜不做重大決定、不發要緊的消息",
+    "reader_content_decision": "疲倦或情緒強烈時先緩下重大決定",
+    "excluded_original_content": "未將固定做法視為所有職務或申請案件的必要條件。",
+    "reason": "依台灣工作責任、服務流程及安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "一般通知設定與工作紀錄可使用既有工具，法律諮詢及申請費用依服務項目確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所附資料核對適用界線，個案勞動規定須另行確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
