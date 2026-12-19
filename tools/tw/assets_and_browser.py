@@ -303,6 +303,12 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_ch26_browser(page,context,url,review))
             from check_ch24_browser import check_ch24_browser
             result['checks'].extend(check_ch24_browser(page,context,url,review))
+            from check_weight_nutrition_browser import check_weight_nutrition_browser
+            result['checks'].extend(check_weight_nutrition_browser(page,context,url,review))
+            from check_decisions_savings_browser import check_decisions_savings_browser
+            result['checks'].extend(check_decisions_savings_browser(page,context,url,review))
+            from check_health_study_service_browser import check_health_study_service_browser
+            result['checks'].extend(check_health_study_service_browser(page,context,url,review))
             page.set_viewport_size({'width':1440,'height':1000});page.goto(url+'source.html',wait_until='domcontentloaded')
             page.wait_for_function("document.querySelectorAll('.card').length === 765",timeout=120000)
             assert page.locator('html').get_attribute('lang')=='zh-TW'
