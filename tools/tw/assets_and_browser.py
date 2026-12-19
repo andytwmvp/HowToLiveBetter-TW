@@ -144,6 +144,7 @@ def run(render: bool,browser_test: bool) -> None:
                 assert card.locator('a').filter(has_text='本批核對').count()==0,'臺灣閱讀頁仍顯示內部批次文字：'+path
             result['checks'].append('網站、自我檢視與離線HTML的小標順序均與正式runtime一致；全部runtime文章可見，第2章每篇都可搜尋，且來源與站內連結正常。')
             from check_newborn_registration_browser import check_newborn_registration_browser
+            from check_pregnancy_prevention_browser import check_pregnancy_prevention_browser
             from check_mental_child_protection_browser import check_mental_child_protection_browser
             from check_spinal_care_safety_browser import check_spinal_care_safety_browser
             from check_child_pregnancy_safety_browser import check_child_pregnancy_safety_browser
@@ -193,6 +194,7 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_wills_fraud_medical_recheck_browser(page,context,url,review))
             result['checks'].extend(check_mental_child_protection_browser(page,context,url,review))
             result['checks'].extend(check_newborn_registration_browser(page,context,url,review))
+            result['checks'].extend(check_pregnancy_prevention_browser(page,context,url,review))
             result['checks'].extend(check_spinal_care_safety_browser(page,context,url,review))
             result['checks'].extend(check_child_pregnancy_safety_browser(page,context,url,review))
             result['checks'].extend(check_safety_navigation_browser(page,context,url,review))
