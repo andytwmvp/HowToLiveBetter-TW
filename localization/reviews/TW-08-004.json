@@ -1,0 +1,77 @@
+{
+  "id": "TW-08-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-004.md",
+  "target_sha256": "6ec3946f63d0271c5075017e6a69e1ec5ce384a399420007f07e8230f043d429",
+  "source_reviewed_sha256": "6ec3946f63d0271c5075017e6a69e1ec5ce384a399420007f07e8230f043d429",
+  "before_sha256": null,
+  "after_sha256": "6ec3946f63d0271c5075017e6a69e1ec5ce384a399420007f07e8230f043d429",
+  "source_bundle_path": "localization/tw-edition/sources/traffic-fraud-20261219.json",
+  "source_bundle_sha256": "1c3b5642c1da6275ab568be221b92e060713e701e25abb057367c6e44124fa8d",
+  "source_checks": [
+    {
+      "source_id": "fraud_voice_tainan",
+      "title": "臺南市政府：辨識AI假冒親友",
+      "url": "https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8627387",
+      "claim": "遇親友視訊或來電要求匯款，使用原有聯絡方式向本人查證。",
+      "supporting_passage": "編者摘要：遇親友視訊或來電要求匯款，使用原有聯絡方式向本人查證。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    },
+    {
+      "source_id": "ch17_165",
+      "title": "內政部警政署：165全民防騙網",
+      "url": "https://165.npa.gov.tw/",
+      "claim": "遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+      "supporting_passage": "編者摘要：遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    }
+  ],
+  "localization_changes": "依台灣交通、警政及信用查詢制度獨立撰寫。",
+  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "limits": [
+    "服務資格、費用與個案處理須依當時規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "93eded3e4b479b231c2d91d101f6b7824c83b4d3c3fd7e6212b5a4bc1b08648a",
+  "source_ids": [
+    "fraud_voice_tainan",
+    "ch17_165"
+  ],
+  "frequency_assessment": "未以通報件數推估個人受騙或事故機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題事故處置、防詐、身分查證及信用查詢需求。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "視頻裡看見臉、電話裡聽見聲音都不算核實，涉及轉賬先掛斷，用自己通訊錄裡的舊號碼打回去",
+    "reader_content_decision": "親友視訊借錢也要換管道查證",
+    "excluded_original_content": "不套用外地電話及信用查詢費用。",
+    "reason": "依台灣制度與服務流程調整。"
+  },
+  "cost_time_benefit_assessment": "救援與止付須立即處理，查詢費用依方式與資格而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規，個案適用須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-001.md",
+  "target_sha256": "cba8601c604aa657ac0bf3f94ac5c0274b3968300dbd58d00e7bcdfaa1b6ea18",
+  "source_reviewed_sha256": "cba8601c604aa657ac0bf3f94ac5c0274b3968300dbd58d00e7bcdfaa1b6ea18",
+  "before_sha256": null,
+  "after_sha256": "cba8601c604aa657ac0bf3f94ac5c0274b3968300dbd58d00e7bcdfaa1b6ea18",
+  "source_bundle_path": "localization/tw-edition/sources/traffic-fraud-20261219.json",
+  "source_bundle_sha256": "1c3b5642c1da6275ab568be221b92e060713e701e25abb057367c6e44124fa8d",
+  "source_checks": [
+    {
+      "source_id": "traffic_rules",
+      "title": "道路交通事故處理辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090",
+      "claim": "第3條規定事故警告、救護、移車與通知警察，移車及報警有條件與例外。",
+      "supporting_passage": "編者摘要：第3條規定事故警告、救護、移車與通知警察，移車及報警有條件與例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    },
+    {
+      "source_id": "traffic_guide",
+      "title": "彰化縣警察局：交通事故處理幫手",
+      "url": "https://www.chpb.gov.tw/StaticPage/TrafficAccidentsHelperStep2",
+      "claim": "說明報警、救護、拍攝紀錄及安全移車流程。",
+      "supporting_passage": "編者摘要：說明報警、救護、拍攝紀錄及安全移車流程。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    },
+    {
+      "source_id": "ch01_npa_traffic_accident_handbook",
+      "title": "內政部警政署：用路人安全手冊—交通事故處理原則",
+      "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1135384689465364480&module=wg075&type=s",
+      "claim": "警政署手冊說明有人傷亡時應儘速救護並報警；在事故流程及報案注意事項中列出110／119，並提醒放置警告標誌、拍照或移車全程注意安全。",
+      "supporting_passage": "編者摘要：警政署手冊說明有人傷亡時應儘速救護並報警；在事故流程及報案注意事項中列出110／119，並提醒放置警告標誌、拍照或移車全程注意安全。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    }
+  ],
+  "localization_changes": "依台灣交通、警政及信用查詢制度獨立撰寫。",
+  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "limits": [
+    "服務資格、費用與個案處理須依當時規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "60867897231a0c6c81eb4471070119626ac0fc67f2ebf27fb324b204e6f759e5",
+  "source_ids": [
+    "traffic_rules",
+    "traffic_guide",
+    "ch01_npa_traffic_accident_handbook"
+  ],
+  "frequency_assessment": "未以通報件數推估個人受騙或事故機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題事故處置、防詐、身分查證及信用查詢需求。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "出了交通事故先停車、救人、報警，不要跑",
+    "reader_content_decision": "交通事故先確保安全並通知救援",
+    "excluded_original_content": "不套用外地電話及信用查詢費用。",
+    "reason": "依台灣制度與服務流程調整。"
+  },
+  "cost_time_benefit_assessment": "救援與止付須立即處理，查詢費用依方式與資格而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規，個案適用須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

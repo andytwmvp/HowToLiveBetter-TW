@@ -3,6 +3,7 @@ import hashlib
 
 
 ADDITIVE_CHAPTER_CATALOG_LINKS = (
+    "[第8章：交通事故、防詐與法律求助](book/ch08/README.md) · ".encode("utf-8"),
     "[第2章：建立能持續的健康生活](book/ch02/README.md) · ".encode("utf-8"),
     "[第5章：省下不必要支出，保護財務選擇](book/ch05/README.md) · ".encode("utf-8"),
     "[第12章：食品營業與安全](book/ch12/README.md) · ".encode("utf-8"),
