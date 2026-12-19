@@ -387,7 +387,11 @@ class RetroactiveAuditTests(unittest.TestCase):
         }
 
         with patch.object(
-            audit, "load", return_value={"reader_copy_cleanup": review_marker}
+            audit, "load", return_value={
+                "reader_copy_cleanup": review_marker,
+                "target_sha256": cleanup["after_sha256"],
+                "source_reviewed_sha256": cleanup["before_sha256"],
+            }
         ), patch.object(
             audit, "validate_reader_copy_cleanup_history", return_value=previous
         ), patch.object(
@@ -438,7 +442,11 @@ class RetroactiveAuditTests(unittest.TestCase):
         ]
 
         with patch.object(
-            audit, "load", return_value={"reader_copy_cleanup": review_marker}
+            audit, "load", return_value={
+                "reader_copy_cleanup": review_marker,
+                "target_sha256": cleanup["after_sha256"],
+                "source_reviewed_sha256": cleanup["before_sha256"],
+            }
         ), patch.object(
             audit, "validate_reader_copy_cleanup_history", return_value=previous
         ), patch.object(
