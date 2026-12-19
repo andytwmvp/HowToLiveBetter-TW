@@ -1,0 +1,97 @@
+{
+  "id": "TW-31-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-009.md",
+  "target_sha256": "32989ac2c45f42de14002ef9fbf57897d5f8b3d607935dede5084b363deeb897",
+  "source_reviewed_sha256": "32989ac2c45f42de14002ef9fbf57897d5f8b3d607935dede5084b363deeb897",
+  "before_sha256": null,
+  "after_sha256": "32989ac2c45f42de14002ef9fbf57897d5f8b3d607935dede5084b363deeb897",
+  "source_bundle_path": "localization/tw-edition/sources/career-education-rights-20261220.json",
+  "source_bundle_sha256": "f8a5455a0c8cadf557e1eadb947f868c28b9cbcfbfc644e2c7a2b98e8ad00282",
+  "source_checks": [
+    {
+      "source_id": "ce_police",
+      "title": "全國法規資料庫：一般警察人員考試規則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=R0030076",
+      "claim": "一般警察人員特考類科及應考資格依規則及附表。",
+      "supporting_passage": "編者摘要：一般警察人員特考類科及應考資格依規則及附表。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    },
+    {
+      "source_id": "ce_fire",
+      "title": "臺中市消防局：如何成為消防人員",
+      "url": "https://www.fire.taichung.gov.tw/faq/index-1.asp?Parser=27%2C6%2C47%2C%2C%2C%2C837%2C111%2C%2C%2C%2C%2C%2C%2C4",
+      "claim": "消防人員可循警校或一般警察特考等途徑，資格依當年簡章。",
+      "supporting_passage": "編者摘要：消防人員可循警校或一般警察特考等途徑，資格依當年簡章。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    },
+    {
+      "source_id": "ce_hire",
+      "title": "國防法規資料庫：國軍編制內及臨時聘雇人員管理作業規定",
+      "url": "https://law.mnd.gov.tw/scp/Query4B.aspx?no=1A003714051",
+      "claim": "第2、3點區分編制內及臨時聘雇人員，招考計畫由進用單位依規定辦理。",
+      "supporting_passage": "編者摘要：第2、3點區分編制內及臨時聘雇人員，招考計畫由進用單位依規定辦理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    },
+    {
+      "source_id": "ce_vet",
+      "title": "全國法規資料庫：退除役軍人轉任公務人員考試規則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0030074",
+      "claim": "退除役軍人轉任特考依規則及附表審查資格。",
+      "supporting_passage": "編者摘要：退除役軍人轉任特考依規則及附表審查資格。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "資格、聘任及契約以適用年度公告和個案規定為準。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c7a8762cb334e8d0971bf79b65a4ebf60aa575b46b4868152229aef940c4f15b",
+  "source_ids": [
+    "ce_police",
+    "ce_fire",
+    "ce_hire",
+    "ce_vet"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "消防員和軍隊文職是另外兩個公開招錄的口子，門檻比考公低",
+    "reader_content_decision": "消防警察與國軍聘雇職缺先查各自資格",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "一般警察人員考試規則2026年1月30日修正；退除役軍人轉任考試規則2023年7月13日修正。國軍聘雇依2025年10月16日修正之管理作業規定及各單位公告。各規則施行與適用依條文確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
