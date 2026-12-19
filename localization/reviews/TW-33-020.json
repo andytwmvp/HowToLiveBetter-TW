@@ -1,0 +1,87 @@
+{
+  "id": "TW-33-020",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-020.md",
+  "target_sha256": "7d9dbe2cd5f924ce76cabe59ca85c7bbcce81cae5f91a6743bfc33a93e4278c2",
+  "source_reviewed_sha256": "7d9dbe2cd5f924ce76cabe59ca85c7bbcce81cae5f91a6743bfc33a93e4278c2",
+  "before_sha256": null,
+  "after_sha256": "7d9dbe2cd5f924ce76cabe59ca85c7bbcce81cae5f91a6743bfc33a93e4278c2",
+  "source_bundle_path": "localization/tw-edition/sources/disability-care-support-20261219.json",
+  "source_bundle_sha256": "d831a987f5b7e3d4625b6d769d6b9990d7aab10c08a5c13690f5512b300eaf95",
+  "source_checks": [
+    {
+      "source_id": "disability_work",
+      "title": "勞動部：身心障礙者職場合理調整問答",
+      "url": "https://www.mol.gov.tw/1607/28690/2282/2284/81410/81413/",
+      "claim": "合理調整可依需求提出，歧視由地方政府依個案認定。",
+      "supporting_passage": "編者摘要：合理調整可依需求提出，歧視由地方政府依個案認定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    },
+    {
+      "source_id": "disability_complaint",
+      "title": "勞動部：就業歧視申訴流程",
+      "url": "https://www.mol.gov.tw/1607/28162/28166/28276/28280/29108?forward=Y",
+      "claim": "疑似就業歧視可向地方主管機關申訴。",
+      "supporting_passage": "編者摘要：疑似就業歧視可向地方主管機關申訴。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    },
+    {
+      "source_id": "disability_employment_law",
+      "title": "就業服務法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001",
+      "claim": "第5條禁止雇主以身心障礙等為由歧視求職人或員工。",
+      "supporting_passage": "編者摘要：第5條禁止雇主以身心障礙等為由歧視求職人或員工。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    }
+  ],
+  "localization_changes": "依台灣醫療與法律制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案醫療與法律判斷須由專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f6a632a7e34779efd8f96d19079849f46a9a3eff63f7ef0b4f5e856851bbd4ef",
+  "source_ids": [
+    "disability_work",
+    "disability_complaint",
+    "disability_employment_law"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療及法律等相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療、法律與勞動"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "因為殘疾被拒招、不轉正、少發錢，可以告，但先把過程成本算清",
+    "reader_content_decision": "求職遭遇身心障礙差別待遇時保存證據",
+    "excluded_original_content": "不採用外地制度與絕對化判斷。",
+    "reason": "依台灣制度與醫療證據調整。"
+  },
+  "cost_time_benefit_assessment": "醫療、鑑定及法律程序費用依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行民法及家事事件法核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
