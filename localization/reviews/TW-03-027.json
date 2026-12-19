@@ -1,0 +1,87 @@
+{
+  "id": "TW-03-027",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-027.md",
+  "target_sha256": "a9dce87ca01066a9c2892b23f8563f5b0899c8fa2c18f14ef8c4e6f079d2174a",
+  "source_reviewed_sha256": "a9dce87ca01066a9c2892b23f8563f5b0899c8fa2c18f14ef8c4e6f079d2174a",
+  "before_sha256": null,
+  "after_sha256": "a9dce87ca01066a9c2892b23f8563f5b0899c8fa2c18f14ef8c4e6f079d2174a",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-and-pain-20261219.json",
+  "source_bundle_sha256": "a3848a2d07c122f3d150cb389394cdcca82905eb7658fe974d6be3b8275e069c",
+  "source_checks": [
+    {
+      "source_id": "tw02_vghtpe_sleep_safety_20261109",
+      "title": "臺北榮總：阻塞性睡眠呼吸中止症照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/494",
+      "claim": "睡眠檢查可協助診斷睡眠呼吸中止症；白天嗜睡可能影響駕駛和操作危險機械安全。",
+      "supporting_passage": "編者摘要：睡眠檢查可協助診斷睡眠呼吸中止症；白天嗜睡可能影響駕駛和操作危險機械安全。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    },
+    {
+      "source_id": "sleep_apnea",
+      "title": "衛福部臺北醫院：成人睡眠呼吸中止症",
+      "url": "https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211",
+      "claim": "成人睡眠呼吸中止症需臨床評估，睡眠多項生理檢查為標準診斷方式。",
+      "supporting_passage": "編者摘要：成人睡眠呼吸中止症需臨床評估，睡眠多項生理檢查為標準診斷方式。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    },
+    {
+      "source_id": "sleep_wanfang",
+      "title": "臺大醫院：打鼾及阻塞型睡眠呼吸中止症",
+      "url": "https://hmc.ntuh.gov.tw/disease-symptoms/0m209407642724907379",
+      "claim": "打鼾不等於睡眠呼吸中止症，醫師依症狀與檢查評估並討論治療。",
+      "supporting_passage": "編者摘要：打鼾不等於睡眠呼吸中止症，醫師依症狀與檢查評估並討論治療。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+    }
+  ],
+  "localization_changes": "依台灣醫療情境及服務獨立撰寫。",
+  "review_method": "核對症狀分流、用藥限制及醫療機構資訊。",
+  "limits": [
+    "診斷及治療須由醫療人員依個別情況評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "ab1f00067d7f2b2242ef0b6fee3eec4885d34adc6a470dcad5d058439341a991",
+  "source_ids": [
+    "tw02_vghtpe_sleep_safety_20261109",
+    "sleep_apnea",
+    "sleep_wanfang"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題健康需求，依台灣醫療資訊調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "打鼾很響、有人看見你睡著時憋氣、白天困到開車都想睡的，去醫院做睡眠監測查睡眠呼吸暫停，中重度的夜裡戴呼吸機",
+    "reader_content_decision": "打鼾合併呼吸中止或嗜睡時就醫",
+    "excluded_original_content": "不將單一條件當成診斷或必然治療。",
+    "reason": "依症狀及個別評估分流。"
+  },
+  "cost_time_benefit_assessment": "記錄症狀有助門診評估，費用依院所及給付條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本篇為醫療衛教，未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

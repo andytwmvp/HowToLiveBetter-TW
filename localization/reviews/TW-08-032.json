@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-032",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-032.md",
+  "target_sha256": "8093d459e75b7fa10dd2d2dbd2bf92f72af31f917af2b5b0b5f4de0ac54bf6b6",
+  "source_reviewed_sha256": "8093d459e75b7fa10dd2d2dbd2bf92f72af31f917af2b5b0b5f4de0ac54bf6b6",
+  "before_sha256": null,
+  "after_sha256": "8093d459e75b7fa10dd2d2dbd2bf92f72af31f917af2b5b0b5f4de0ac54bf6b6",
+  "source_bundle_path": "localization/tw-edition/sources/criminal-rights-20261219.json",
+  "source_bundle_sha256": "9310411213d721178464b3dff5cdb2e8e010e160eef61975739a15818daf1d95",
+  "source_checks": [
+    {
+      "source_id": "criminal_319a",
+      "title": "刑法第319條之1：性影像攝錄",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=319-1&pcode=C0000001",
+      "claim": "未經同意無故攝錄他人性影像等行為有刑事規定。",
+      "supporting_passage": "編者摘要：未經同意無故攝錄他人性影像等行為有刑事規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_319c",
+      "title": "刑法第319條之3：性影像傳播",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=319-3&pcode=C0000001",
+      "claim": "未經同意無故重製、傳播等他人性影像有刑事規定。",
+      "supporting_passage": "編者摘要：未經同意無故重製、傳播等他人性影像有刑事規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_346",
+      "title": "刑法第346條：恐嚇取財",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=346&pcode=C0000001",
+      "claim": "意圖不法所有而以恐嚇使人交付財物等行為有刑事規定。",
+      "supporting_passage": "編者摘要：意圖不法所有而以恐嚇使人交付財物等行為有刑事規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "ch26_siarc",
+      "title": "衛福部性影像處理中心：下架及當事人協助",
+      "url": "https://siarc.mohw.gov.tw/service.php",
+      "claim": "非法性影像處理含保留網址線索、隱私保護、通知平臺移除及法律轉介；成人與兒少防護途徑有不同要求。",
+      "supporting_passage": "編者摘要：非法性影像處理含保留網址線索、隱私保護、通知平臺移除及法律轉介；成人與兒少防護途徑有不同要求。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "assault_113_dops",
+      "title": "衛生福利部保護服務司：113保護專線介紹",
+      "url": "https://dep.mohw.gov.tw/DOPs/cp-1183-6499-105.html",
+      "claim": "113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "supporting_passage": "編者摘要：113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣刑事法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6046352c348f19e08ccbcd8b3da194aa949c06bc6c949459aca4c5943804a068",
+  "source_ids": [
+    "criminal_319a",
+    "criminal_319c",
+    "criminal_346",
+    "ch26_siarc",
+    "assault_113_dops"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "發生關係、裸聊之後對方拿報警、發照片、告訴你單位來要錢，一分錢不給，一條記錄不刪，直接報警",
+    "reader_content_decision": "遭性影像威脅時先保護自己並求助",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

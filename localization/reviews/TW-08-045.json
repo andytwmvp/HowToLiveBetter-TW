@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-045",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-045.md",
+  "target_sha256": "0a933fa076057a687c93ee16c22328c427e9e5a6d5a9716de3468b33d76a727f",
+  "source_reviewed_sha256": "0a933fa076057a687c93ee16c22328c427e9e5a6d5a9716de3468b33d76a727f",
+  "before_sha256": null,
+  "after_sha256": "0a933fa076057a687c93ee16c22328c427e9e5a6d5a9716de3468b33d76a727f",
+  "source_bundle_path": "localization/tw-edition/sources/account-contract-safety-20261219.json",
+  "source_bundle_sha256": "2f0d50299487c45a24a596ca7e429dc631e9af7ad1bdf2ffed61424a7cf84ecd",
+  "source_checks": [
+    {
+      "source_id": "account_civil474",
+      "title": "民法第474條：消費借貸",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=474&pcode=B0000001",
+      "claim": "借貸關係涉及移轉金錢等所有權並約定返還。",
+      "supporting_passage": "編者摘要：借貸關係涉及移轉金錢等所有權並約定返還。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "account_civil478",
+      "title": "民法第478條：返還借款",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=478&pcode=B0000001",
+      "claim": "借款人應於約定期限返還，未定期限另有催告規定。",
+      "supporting_passage": "編者摘要：借款人應於約定期限返還，未定期限另有催告規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "enterprise_guarantee",
+      "title": "全國法規資料庫：民法保證規定",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=739&pcode=B0000001",
+      "claim": "第739條定義保證契約，主債務人不履行時由保證人代負履行責任。",
+      "supporting_passage": "編者摘要：第739條定義保證契約，主債務人不履行時由保證人代負履行責任。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "account_immigration",
+      "title": "移民署：申辦貸款防詐提醒",
+      "url": "https://news.immigration.gov.tw/NewsSection/Detail/EAD74F8F-A31C-4100-B5AA-CFADA6371034?lang=TW",
+      "claim": "貸款詐騙可能索取SIM卡、網銀密碼及驗證碼，可撥165查證。",
+      "supporting_passage": "編者摘要：貸款詐騙可能索取SIM卡、網銀密碼及驗證碼，可撥165查證。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "account_mlaunder22",
+      "title": "洗錢防制法第22條：交付帳戶與帳號",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0380131",
+      "claim": "禁止無正當理由交付帳戶或帳號，並定有告誡與刑事處罰條件。",
+      "supporting_passage": "編者摘要：禁止無正當理由交付帳戶或帳號，並定有告誡與刑事處罰條件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣借貸、保證、公司及防詐制度獨立撰寫。",
+  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "limits": [
+    "個案責任及法律適用須另行確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "574d1f33368cc84f83a34c6749d4677663afcf19996afd302032cc8904ae0c51",
+  "source_ids": [
+    "account_civil474",
+    "account_civil478",
+    "enterprise_guarantee",
+    "account_immigration",
+    "account_mlaunder22"
+  ],
+  "frequency_assessment": "未取得適用的個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的求助、安全與權益需求，修正不適用台灣的制度及期限。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "熟人讓你「幫忙刷個臉、做個見證」去辦貸款，或者要你念驗證碼，別答應：這叫 AB 貸，借款人是你，不是擔保人",
+    "reader_content_decision": "貸款驗證前確認自己是否為借款人",
+    "excluded_original_content": "不套用外地法律期限及程序。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "法律服務費用與資格依個案確認，疑遭詐騙應及早聯絡金融機構及警察。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及其適用條件。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

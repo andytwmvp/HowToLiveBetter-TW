@@ -1,0 +1,77 @@
+{
+  "id": "TW-08-010",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-010.md",
+  "target_sha256": "e8e446ef42daf531abe8741193316912f8648369a95c8b4a3450147ae2b06ae8",
+  "source_reviewed_sha256": "e8e446ef42daf531abe8741193316912f8648369a95c8b4a3450147ae2b06ae8",
+  "before_sha256": null,
+  "after_sha256": "e8e446ef42daf531abe8741193316912f8648369a95c8b4a3450147ae2b06ae8",
+  "source_bundle_path": "localization/tw-edition/sources/crisis-and-rights-20261219.json",
+  "source_bundle_sha256": "b42770e4889e8822a004f86ba049f69a3aeb3d48e4e901f6cefcc079c3d4b482",
+  "source_checks": [
+    {
+      "source_id": "crisis_defense23",
+      "title": "刑法第23條：正當防衛",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=23&pcode=C0000001",
+      "claim": "對現在不法侵害而防衛自己或他人權利有不罰規定，過當另有規定。",
+      "supporting_passage": "編者摘要：對現在不法侵害而防衛自己或他人權利有不罰規定，過當另有規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "crisis_defense_guide",
+      "title": "司法院：正當防衛",
+      "url": "https://terms.judicial.gov.tw/TermContent.aspx?SYS=M&TRMTERM=%E6%AD%A3%E7%95%B6%E9%98%B2%E8%A1%9B",
+      "claim": "正當防衛須考量現在不法侵害及防衛必要性等條件。",
+      "supporting_passage": "編者摘要：正當防衛須考量現在不法侵害及防衛必要性等條件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣法律、醫療及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f8f632f70b2abefca8f68e48e3c52ce754595091ee9937d8e893213dd8aaa749",
+  "source_ids": [
+    "crisis_defense23",
+    "crisis_defense_guide"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "起了衝突先報警不動手，先動手的那個容易讓對方的還手算成正當防衛",
+    "reader_content_decision": "發生衝突時先離開危險並報警",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

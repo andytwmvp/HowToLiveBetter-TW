@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-041",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-041.md",
+  "target_sha256": "3bc30a09cc3a582ed6f7ca0915d7cd6826c86efe143ee51e5ea5259f52101411",
+  "source_reviewed_sha256": "3bc30a09cc3a582ed6f7ca0915d7cd6826c86efe143ee51e5ea5259f52101411",
+  "before_sha256": null,
+  "after_sha256": "3bc30a09cc3a582ed6f7ca0915d7cd6826c86efe143ee51e5ea5259f52101411",
+  "source_bundle_path": "localization/tw-edition/sources/pet-and-evidence-20261219.json",
+  "source_bundle_sha256": "dd6c18c905ecb3981479f6979db6cd825a5f46f9ab64f81d12872014a8d158af",
+  "source_checks": [
+    {
+      "source_id": "record_29",
+      "title": "通訊保障及監察法第29條：通訊一方",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=K0060044",
+      "claim": "通訊一方或經一方事先同意且非出於不法目的，符合該條不罰規定。",
+      "supporting_passage": "編者摘要：通訊一方或經一方事先同意且非出於不法目的，符合該條不罰規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "record_315",
+      "title": "刑法第315條之1：隱私",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=315-1&pcode=C0000001",
+      "claim": "無故窺視、竊聽或竊錄他人非公開活動、言論或談話等有刑事規定。",
+      "supporting_passage": "編者摘要：無故窺視、竊聽或竊錄他人非公開活動、言論或談話等有刑事規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "record_case",
+      "title": "臺中地院111年度訴字第21號",
+      "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TCDV%2C111%2C%E8%A8%B4%2C21%2C20220516%2C1",
+      "claim": "個案審酌參與談話者錄音及目的，仍須依具體情形判斷。",
+      "supporting_passage": "編者摘要：個案審酌參與談話者錄音及目的，仍須依具體情形判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "078209e59a5c53c540ec12bddc1538f6cfc49f8ef7925d998b415fed04816832",
+  "source_ids": [
+    "record_29",
+    "record_315",
+    "record_case"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "可能翻臉的電話和麵談，直接開錄音：自己參加的談話，不用先徵得對方同意",
+    "reader_content_decision": "談話錄音前先確認目的與隱私界線",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

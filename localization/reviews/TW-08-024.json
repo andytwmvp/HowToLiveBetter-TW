@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-024",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-024.md",
+  "target_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
+  "source_reviewed_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
+  "before_sha256": null,
+  "after_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
+  "source_bundle_path": "localization/tw-edition/sources/family-property-20261219.json",
+  "source_bundle_sha256": "32331a8d5bfabab93a27f7f1c60eb2865d33839337980cee18b552fec2dfed2d",
+  "source_checks": [
+    {
+      "source_id": "family_engage979",
+      "title": "民法第979條之1：婚約贈與",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=979-1&pcode=B0000001",
+      "claim": "因訂定婚約而贈與，婚約無效、解除或撤銷時得請求返還。",
+      "supporting_passage": "編者摘要：因訂定婚約而贈與，婚約無效、解除或撤銷時得請求返還。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    },
+    {
+      "source_id": "family_engage_case",
+      "title": "臺中地院113年度家訴字第22號",
+      "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TCDU%2C113%2C%E5%AE%B6%E8%A8%B4%2C22%2C20251212%2C2",
+      "claim": "法院依婚約贈與目的及不當得利規定審酌返還。",
+      "supporting_passage": "編者摘要：法院依婚約贈與目的及不當得利規定審酌返還。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    },
+    {
+      "source_id": "family_gift406",
+      "title": "民法第406條：贈與",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=406&pcode=B0000001",
+      "claim": "贈與為無償給與財產並經他方允受的契約。",
+      "supporting_passage": "編者摘要：贈與為無償給與財產並經他方允受的契約。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+    }
+  ],
+  "localization_changes": "依台灣婚姻、財產及消費制度獨立撰寫。",
+  "review_method": "核對原題、法規、判決及服務說明。",
+  "limits": [
+    "法律及稅務適用須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "4c0f4675a6657cd62975e6172dea778f33a68c4bf61869bb32c06d2b989deb79",
+  "source_ids": [
+    "family_engage979",
+    "family_engage_case",
+    "family_gift406"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題生活需求，依台灣法律與服務調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "彩禮走轉賬並備註，聊天記錄留好；借婚姻要錢可以要回",
+    "reader_content_decision": "訂婚金飾與聘金返還先看給付目的",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早查明約定可降低爭議，費用及期限依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及判決。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

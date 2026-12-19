@@ -1,0 +1,97 @@
+{
+  "id": "TW-12-023",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-023.md",
+  "target_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
+  "source_reviewed_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
+  "before_sha256": null,
+  "after_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
+  "source_bundle_path": "localization/tw-edition/sources/business-risk-20261219.json",
+  "source_bundle_sha256": "17d46fac97187744021697929bedf690518cc4d7e8d621cff535e1db2f9c743a",
+  "source_checks": [
+    {
+      "source_id": "risk_company24",
+      "title": "公司法第24條：解散與清算",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=24&pcode=J0080001",
+      "claim": "公司解散除因合併、分割或破產外，應行清算。",
+      "supporting_passage": "編者摘要：公司解散除因合併、分割或破產外，應行清算。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "risk_company211",
+      "title": "公司法第211條：股份有限公司虧損與破產",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=211&pcode=J0080001",
+      "claim": "股份有限公司虧損達實收資本額二分之一時董事會應向最近一次股東會報告；資產顯不足償債時，除得依第282條辦理外應即聲請破產。",
+      "supporting_passage": "編者摘要：股份有限公司虧損達實收資本額二分之一時董事會應向最近一次股東會報告；資產顯不足償債時，除得依第282條辦理外應即聲請破產。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "risk_close_faq",
+      "title": "商業發展署：公司法人格消滅時點",
+      "url": "https://serv.gcis.nat.gov.tw/crm/faqAction.do?id=915&method=faqDetl",
+      "claim": "一般解散公司須完成清算，法人人格始消滅。",
+      "supporting_passage": "編者摘要：一般解散公司須完成清算，法人人格始消滅。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "risk_close_tax",
+      "title": "財政部：決算及清算申報",
+      "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/profit-seeking-enterprise-income-tax/liquidation-procedure/x6mOPan",
+      "claim": "年度中解散等情形原則於核准日起45日內決算申報，清算所得於清算結束日起30日內申報。",
+      "supporting_passage": "編者摘要：年度中解散等情形原則於核准日起45日內決算申報，清算所得於清算結束日起30日內申報。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    }
+  ],
+  "localization_changes": "依台灣契約、清算、金融及場所管理制度獨立撰寫。",
+  "review_method": "核對原題、現行條文及政府機關說明。",
+  "limits": [
+    "法律責任與申請程序須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "886af262d6aadae9562cbcf2f4355499fb93fc2c4abdf92a248d66402142be24",
+  "source_ids": [
+    "risk_company24",
+    "risk_company211",
+    "risk_close_faq",
+    "risk_close_tax"
+  ],
+  "frequency_assessment": "無可信全國資料可推估個人涉案或開業受罰機率，不以個案推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關行政實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與行政實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題契約、退場、籌資及場所合規問題。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "虧了就按程序退場：能簡易註銷就註銷，資不抵債走破產，別放著不管",
+    "reader_content_decision": "停止營業後確認解散、清算與稅務申報",
+    "excluded_original_content": "不套用外地法規、刑責門檻及行政程序。",
+    "reason": "依台灣法規及實際服務入口調整。"
+  },
+  "cost_time_benefit_assessment": "時間與費用依契約、案件及地方規定而異，事前查詢可降低損失。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規；個案適用及地方規定須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

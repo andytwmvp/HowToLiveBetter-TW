@@ -1,0 +1,67 @@
+{
+  "id": "TW-12-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-011.md",
+  "target_sha256": "16f347fa2543e121d86fab4e15a3dca5e990ed135fb30be554dd1a9f7f6f3f65",
+  "source_reviewed_sha256": "16f347fa2543e121d86fab4e15a3dca5e990ed135fb30be554dd1a9f7f6f3f65",
+  "before_sha256": null,
+  "after_sha256": "16f347fa2543e121d86fab4e15a3dca5e990ed135fb30be554dd1a9f7f6f3f65",
+  "source_bundle_path": "localization/tw-edition/sources/food-business-safety-20261219.json",
+  "source_bundle_sha256": "4c39e5bc129e99ffa8aa0b0eadf9f6a691940d979bd60137ff3dbd63d86ec3ee",
+  "source_checks": [
+    {
+      "source_id": "tw02_tfda_food_act_labeling",
+      "title": "全國法規資料庫：《食品安全衛生管理法》第 22、23、25 條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+      "claim": "第7條規定有危害之虞時停止製造販售、回收與通報，第15及49條規定禁止行為與刑責。",
+      "supporting_passage": "編者摘要：第7條規定有危害之虞時停止製造販售、回收與通報，第15及49條規定禁止行為與刑責。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱正式法規及食藥署公告。"
+    }
+  ],
+  "localization_changes": "依台灣食品業務與法規獨立撰寫。",
+  "review_method": "重讀原題並核對法規與主管機關指引。",
+  "limits": [
+    "個案適用及刑事責任須由主管機關或法院依事實判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "92fe9205ba560b8780715b9c6c5150469b0a9f7055507f12b18a373af1c917dc",
+  "source_ids": [
+    "tw02_tfda_food_act_labeling"
+  ],
+  "frequency_assessment": "未找到可作為個人違規或中毒機率之全國分母資料，不以裁罰件數推估風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待食品衛生及法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "食品衛生與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "食品這一行有刑事線：賣病死肉、超標貨就夠罪，摻了有毒有害的不看金額、起刑五年以下",
+    "reader_content_decision": "販售問題食品可能涉及哪些法律責任",
+    "excluded_original_content": "不套用外地許可或刑罰標準。",
+    "reason": "依台灣法規調整。"
+  },
+  "cost_time_benefit_assessment": "登錄方式及場地要求依所在地與業務確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行食安法、施行細則及登錄公告查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

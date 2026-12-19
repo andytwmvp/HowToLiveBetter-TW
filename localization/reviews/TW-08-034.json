@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-034",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-034.md",
+  "target_sha256": "abe4201b488616715546977da584efe805b623db884265b141f69ce310e3af6b",
+  "source_reviewed_sha256": "abe4201b488616715546977da584efe805b623db884265b141f69ce310e3af6b",
+  "before_sha256": null,
+  "after_sha256": "abe4201b488616715546977da584efe805b623db884265b141f69ce310e3af6b",
+  "source_bundle_path": "localization/tw-edition/sources/criminal-rights-20261219.json",
+  "source_bundle_sha256": "9310411213d721178464b3dff5cdb2e8e010e160eef61975739a15818daf1d95",
+  "source_checks": [
+    {
+      "source_id": "criminal_proc154",
+      "title": "刑事訴訟法第154條：無罪推定",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=154&pcode=C0010001",
+      "claim": "有罪確定前推定無罪，犯罪事實應依證據認定。",
+      "supporting_passage": "編者摘要：有罪確定前推定無罪，犯罪事實應依證據認定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_proc156",
+      "title": "刑事訴訟法第156條：自白",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=156&pcode=C0010001",
+      "claim": "自白須出於自由意志且與事實相符；不得作為有罪判決的唯一證據。",
+      "supporting_passage": "編者摘要：自白須出於自由意志且與事實相符；不得作為有罪判決的唯一證據。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_proc301",
+      "title": "刑事訴訟法第301條：無罪判決",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=301&pcode=C0010001",
+      "claim": "不能證明被告犯罪或其行為不罰者，應諭知無罪。",
+      "supporting_passage": "編者摘要：不能證明被告犯罪或其行為不罰者，應諭知無罪。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_proc349",
+      "title": "刑事訴訟法第349條：上訴期間",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=349&pcode=C0010001",
+      "claim": "上訴期間二十日，自送達判決後起算，宣示後送達前上訴亦有效。",
+      "supporting_passage": "編者摘要：上訴期間二十日，自送達判決後起算，宣示後送達前上訴亦有效。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_proc420",
+      "title": "刑事訴訟法第420條：有利再審",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=420&pcode=C0010001",
+      "claim": "有罪判決確定後符合列舉事由，例如足以影響判決的新事實或新證據，得為受判決人利益聲請再審。",
+      "supporting_passage": "編者摘要：有罪判決確定後符合列舉事由，例如足以影響判決的新事實或新證據，得為受判決人利益聲請再審。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣刑事法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "4ab327e11bb4216e78eb0dead741bb8dfb67d6bd0f39a98104d958c2c8ed1040",
+  "source_ids": [
+    "criminal_proc154",
+    "criminal_proc156",
+    "criminal_proc301",
+    "criminal_proc349",
+    "criminal_proc420"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "證據不足本來就應當判無罪，逼出來的口供應當排除；判了還有申訴和再審",
+    "reader_content_decision": "刑事判決與自白爭議的救濟方式",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

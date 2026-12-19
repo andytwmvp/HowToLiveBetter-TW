@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-015.md",
+  "target_sha256": "e62bcac73b65439b0926106893a99461663e48608dbe75bd80a0e818b69065b4",
+  "source_reviewed_sha256": "e62bcac73b65439b0926106893a99461663e48608dbe75bd80a0e818b69065b4",
+  "before_sha256": null,
+  "after_sha256": "e62bcac73b65439b0926106893a99461663e48608dbe75bd80a0e818b69065b4",
+  "source_bundle_path": "localization/tw-edition/sources/crisis-and-rights-20261219.json",
+  "source_bundle_sha256": "b42770e4889e8822a004f86ba049f69a3aeb3d48e4e901f6cefcc079c3d4b482",
+  "source_checks": [
+    {
+      "source_id": "crisis_mental48",
+      "title": "精神衛生法第48條：就醫協助",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=48&pcode=L0020030",
+      "claim": "警消遇有自傷或傷人風險時，依危險與法定條件通知地方主管機關及協助就醫。",
+      "supporting_passage": "編者摘要：警消遇有自傷或傷人風險時，依危險與法定條件通知地方主管機關及協助就醫。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "crisis_mental59",
+      "title": "精神衛生法第59條：強制住院",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=59&pcode=L0020030",
+      "claim": "嚴重病人符合醫療及法定條件時，經指定醫師鑑定並由法院裁定強制住院。",
+      "supporting_passage": "編者摘要：嚴重病人符合醫療及法定條件時，經指定醫師鑑定並由法院裁定強制住院。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "crisis_mental_effective",
+      "title": "衛福部：強制住院新制施行",
+      "url": "https://mohw.gov.tw/cp-16-87291-1.html",
+      "claim": "精神衛生法第五章強制住院新制自115年8月1日施行，由法院裁定。",
+      "supporting_passage": "編者摘要：精神衛生法第五章強制住院新制自115年8月1日施行，由法院裁定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "loss_helplines",
+      "title": "衛福部：全國諮詢及救援服務專線",
+      "url": "https://dep.mohw.gov.tw/domhaoh/cp-327-8715-107.html",
+      "claim": "列出1925、1995、1980、110、119及113等服務電話。",
+      "supporting_passage": "編者摘要：列出1925、1995、1980、110、119及113等服務電話。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "ch01_gambling_mental",
+      "title": "衛福部：安心專線服務",
+      "url": "https://www.mohw.gov.tw/cp-16-19209-1.html",
+      "claim": "情緒困擾可使用安心專線；生命立即危險仍優先119與急診。",
+      "supporting_passage": "編者摘要：情緒困擾可使用安心專線；生命立即危險仍優先119與急診。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣法律、醫療及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "15345249791f21d738482a31bc7119228aee2a488c35e69ffa9a1177c2c8ca18",
+  "source_ids": [
+    "crisis_mental48",
+    "crisis_mental59",
+    "crisis_mental_effective",
+    "loss_helplines",
+    "ch01_gambling_mental"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "身邊人說出「誰也別想好過」「帶著孩子一起走」，別當氣話：近親屬可以直接送診，公安接到報警也必須管",
+    "reader_content_decision": "親友說要傷害自己或他人時先求援",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

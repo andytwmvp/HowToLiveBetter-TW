@@ -1,0 +1,77 @@
+{
+  "id": "TW-08-035",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-035.md",
+  "target_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
+  "source_reviewed_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
+  "before_sha256": null,
+  "after_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
+  "source_bundle_path": "localization/tw-edition/sources/criminal-rights-20261219.json",
+  "source_bundle_sha256": "9310411213d721178464b3dff5cdb2e8e010e160eef61975739a15818daf1d95",
+  "source_checks": [
+    {
+      "source_id": "criminal_comp",
+      "title": "刑事補償法：請求條件、金額及期間",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0010009",
+      "claim": "第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
+      "supporting_passage": "編者摘要：第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_comp_court",
+      "title": "司法院：刑事補償",
+      "url": "https://www.judicial.gov.tw/tw/cp-233-57047-30284-1.html",
+      "claim": "提供刑事補償業務與請求相關資訊。",
+      "supporting_passage": "編者摘要：提供刑事補償業務與請求相關資訊。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣刑事法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "462fb3db806e86db91c260d916fb244ad7d9be339c6068793088d14097861c19",
+  "source_ids": [
+    "criminal_comp",
+    "criminal_comp_court"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "被羈押後撤案、不起訴或者判無罪的，去申請國家賠償，按天算錢",
+    "reader_content_decision": "羈押後案件終結時確認刑事補償資格",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

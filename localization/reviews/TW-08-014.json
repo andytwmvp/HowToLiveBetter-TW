@@ -1,0 +1,77 @@
+{
+  "id": "TW-08-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-014.md",
+  "target_sha256": "352ba825792e2afaa829c3c4978070e02ba19d8e126c9766d9abc84c751dc09e",
+  "source_reviewed_sha256": "352ba825792e2afaa829c3c4978070e02ba19d8e126c9766d9abc84c751dc09e",
+  "before_sha256": null,
+  "after_sha256": "352ba825792e2afaa829c3c4978070e02ba19d8e126c9766d9abc84c751dc09e",
+  "source_bundle_path": "localization/tw-edition/sources/crisis-and-rights-20261219.json",
+  "source_bundle_sha256": "b42770e4889e8822a004f86ba049f69a3aeb3d48e4e901f6cefcc079c3d4b482",
+  "source_checks": [
+    {
+      "source_id": "ch01_gambling_mental",
+      "title": "衛福部：安心專線服務",
+      "url": "https://www.mohw.gov.tw/cp-16-19209-1.html",
+      "claim": "情緒困擾可使用安心專線；生命立即危險仍優先119與急診。",
+      "supporting_passage": "編者摘要：情緒困擾可使用安心專線；生命立即危險仍優先119與急診。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "loss_helplines",
+      "title": "衛福部：全國諮詢及救援服務專線",
+      "url": "https://dep.mohw.gov.tw/domhaoh/cp-327-8715-107.html",
+      "claim": "列出1925、1995、1980、110、119及113等服務電話。",
+      "supporting_passage": "編者摘要：列出1925、1995、1980、110、119及113等服務電話。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣法律、醫療及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "2854fda89d8d9db9c6cb0a37a36016b2a4f2449d40b8a56bfe0425c2c9781d68",
+  "source_ids": [
+    "ch01_gambling_mental",
+    "loss_helplines"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "冒出「拉個墊背的」「同歸於盡」這種念頭，當急症處理：離開現場，把車鑰匙和刀交給別人，打 12356",
+    "reader_content_decision": "有傷害自己或他人的念頭時立即求助",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

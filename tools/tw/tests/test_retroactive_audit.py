@@ -32,6 +32,35 @@ class RetroactiveAuditTests(unittest.TestCase):
             [final, intermediate],
         )
 
+    def test_git_json_does_not_retain_duplicate_raw_snapshots(self):
+        with tempfile.TemporaryDirectory(prefix="tw-git-json-test-") as folder:
+            root = Path(folder)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            subprocess.run(["git", "config", "user.name", "Test"], cwd=root, check=True)
+            subprocess.run(["git", "config", "user.email", "test@example.invalid"], cwd=root, check=True)
+            (root / "snapshot.json").write_text('{"items": ["台灣"]}', encoding="utf-8")
+            (root / "invalid.json").write_text('{', encoding="utf-8")
+            subprocess.run(["git", "add", "snapshot.json", "invalid.json"], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-qm", "snapshot"], cwd=root, check=True)
+            revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+            try:
+                value = audit._git_json(root, revision, "snapshot.json")
+                self.assertEqual(value, {"items": ["台灣"]})
+                self.assertIs(audit._git_json(root, revision, "snapshot.json"), value)
+                key = (str(root.resolve()), audit.rewritten_revision(revision), "snapshot.json")
+                self.assertNotIn(key, audit._GIT_OBJECT_CACHE)
+                self.assertEqual(audit._git_blob(root, revision, "snapshot.json"), '{"items": ["台灣"]}'.encode())
+                with self.assertRaises(json.JSONDecodeError):
+                    audit._git_json(root, revision, "invalid.json")
+                invalid_key = (str(root.resolve()), audit.rewritten_revision(revision), "invalid.json")
+                self.assertNotIn(invalid_key, audit._GIT_OBJECT_CACHE)
+            finally:
+                audit._close_git_batch_reader(root)
+                for cache in (audit._GIT_OBJECT_CACHE, audit._GIT_JSON_CACHE):
+                    for key in list(cache):
+                        if key[0] == str(root.resolve()):
+                            del cache[key]
+
     def test_git_blob_reuses_one_batch_process_for_multiple_history_reads(self):
         with tempfile.TemporaryDirectory(prefix="tw-git-batch-test-") as folder:
             root = Path(folder)

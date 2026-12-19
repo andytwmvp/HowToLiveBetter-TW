@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-005",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-005.md",
+  "target_sha256": "d9ded51ba5374734123a46cf2d1668f3b1527c4cd3224bda0dd0be7e0576babe",
+  "source_reviewed_sha256": "d9ded51ba5374734123a46cf2d1668f3b1527c4cd3224bda0dd0be7e0576babe",
+  "before_sha256": null,
+  "after_sha256": "d9ded51ba5374734123a46cf2d1668f3b1527c4cd3224bda0dd0be7e0576babe",
+  "source_bundle_path": "localization/tw-edition/sources/justice-road-safety-20261219.json",
+  "source_bundle_sha256": "f0904640bbd6e8969dc3c42a5fa101789dd80a649aaa9befe40d3c7361d11863",
+  "source_checks": [
+    {
+      "source_id": "justice_crim27",
+      "title": "刑事訴訟法第27條：選任辯護人",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=C0010001",
+      "claim": "被告及受司法警察調查的犯罪嫌疑人得選任辯護人。",
+      "supporting_passage": "編者摘要：被告及受司法警察調查的犯罪嫌疑人得選任辯護人。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "justice_crim95",
+      "title": "刑事訴訟法第95條：訊問前告知事項",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=95&pcode=C0010001",
+      "claim": "告知罪名、緘默、選任辯護人及請求調查有利證據等權利。",
+      "supporting_passage": "編者摘要：告知罪名、緘默、選任辯護人及請求調查有利證據等權利。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "justice_crim100_2",
+      "title": "刑事訴訟法第100條之2：司法警察詢問",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=100-2&pcode=C0010001",
+      "claim": "本章規定於司法警察官或司法警察詢問犯罪嫌疑人時準用。",
+      "supporting_passage": "編者摘要：本章規定於司法警察官或司法警察詢問犯罪嫌疑人時準用。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "justice_laf",
+      "title": "法律扶助基金會：檢警偵訊律師陪同專案",
+      "url": "https://www.laf.org.tw/lawyer-hire-detail/3",
+      "claim": "檢警第一次偵訊律師陪同等專案提供24小時申請專線，適用資格須依專案確認。",
+      "supporting_passage": "編者摘要：檢警第一次偵訊律師陪同等專案提供24小時申請專線，適用資格須依專案確認。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "justice_crim71_1",
+      "title": "刑事訴訟法第71條之1：警察通知到場",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=71-1&pcode=C0010001",
+      "claim": "合法通知無正當理由不到場，司法警察得報請檢察官核發拘票。",
+      "supporting_passage": "編者摘要：合法通知無正當理由不到場，司法警察得報請檢察官核發拘票。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規與服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣刑事程序、交通、民事及家暴保護制度獨立撰寫。",
+  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "limits": [
+    "個案適用及服務資格須另行確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "e7334f8e770a4ea3e95fa9ae07d9e498f58b639e45bd9c64c204962749949f75",
+  "source_ids": [
+    "justice_crim27",
+    "justice_crim95",
+    "justice_crim100_2",
+    "justice_laf",
+    "justice_crim71_1"
+  ],
+  "frequency_assessment": "未取得適用的個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的求助、安全與權益需求，修正不適用台灣的制度及期限。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "被指控或被傳喚，先請律師，不私了、不刪記錄",
+    "reader_content_decision": "收到刑事傳喚先確認身分並尋求法律協助",
+    "excluded_original_content": "不套用外地法律期限及程序。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "急迫危險立即求援，法律服務費用與資格依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文；道交條例部分條文另定施行日。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
