@@ -1,0 +1,87 @@
+{
+  "id": "TW-18-003",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch18/TW-18-003.md",
+  "target_sha256": "bc319aa3b685b1588350cb2e34f41fc22da056279c58ac46d86a6f76e2ed77cc",
+  "source_reviewed_sha256": "bc319aa3b685b1588350cb2e34f41fc22da056279c58ac46d86a6f76e2ed77cc",
+  "before_sha256": null,
+  "after_sha256": "bc319aa3b685b1588350cb2e34f41fc22da056279c58ac46d86a6f76e2ed77cc",
+  "source_bundle_path": "localization/tw-edition/sources/family-support-fertility-20261219.json",
+  "source_bundle_sha256": "91845ecbef319fd0be3a61566966aa674c3c67afb35ea4307df58fbaf4c87c33",
+  "source_checks": [
+    {
+      "source_id": "family_pregnancy_rights",
+      "title": "勞動部：雇主可以資遣或解僱我嗎",
+      "url": "https://www.mol.gov.tw/2623/2625/2627/",
+      "claim": "不得以懷孕、分娩或育兒為解僱理由，其他終止契約須有合法事由。",
+      "supporting_passage": "編者摘要：不得以懷孕、分娩或育兒為解僱理由，其他終止契約須有合法事由。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "genderwork",
+      "title": "性別平等工作法：懷孕與育兒工作保障",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030014",
+      "claim": "性別平等工作法規範產假、育兒請假及懷孕相關工作保障。",
+      "supporting_passage": "編者摘要：依第11、15、21條核對懷孕及育兒相關工作保障。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "tw27_mol_leave_2027",
+      "title": "勞動部：性別平等工作法修正新制問答",
+      "url": "https://www.mol.gov.tw/1607/28162/28166/90735/100097/post",
+      "claim": "產假與陪產檢及陪產假新制自2027年1月1日施行，跨日適用依是否尚未請畢判斷。",
+      "supporting_passage": "編者摘要：產假與陪產檢及陪產假新制自2027年1月1日施行，跨日適用依是否尚未請畢判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "給付與制度依適用日期及個案資格確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6d2e4a497a19f2efce1dd75e9223084812eb9e7c4829420ce02da997ef718fc2",
+  "source_ids": [
+    "family_pregnancy_rights",
+    "genderwork",
+    "tw27_mol_leave_2027"
+  ],
+  "frequency_assessment": "未以給付案件數推算個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動、稅務或醫療專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、稅務及生殖醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "知道這條：不得因懷孕、生育、哺乳降工資或者辭退",
+    "reader_content_decision": "懷孕育兒遭減薪或解僱時如何求助",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及申請依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依適用年度及現行規定查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

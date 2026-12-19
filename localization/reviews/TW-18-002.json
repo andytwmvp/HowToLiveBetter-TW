@@ -1,0 +1,107 @@
+{
+  "id": "TW-18-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch18/TW-18-002.md",
+  "target_sha256": "b24e09f07975caa6a741a4a4a2dd5dd96be0adb5ecec0ba54003611c603ea080",
+  "source_reviewed_sha256": "b24e09f07975caa6a741a4a4a2dd5dd96be0adb5ecec0ba54003611c603ea080",
+  "before_sha256": null,
+  "after_sha256": "b24e09f07975caa6a741a4a4a2dd5dd96be0adb5ecec0ba54003611c603ea080",
+  "source_bundle_path": "localization/tw-edition/sources/family-support-fertility-20261219.json",
+  "source_bundle_sha256": "91845ecbef319fd0be3a61566966aa674c3c67afb35ea4307df58fbaf4c87c33",
+  "source_checks": [
+    {
+      "source_id": "tw27_bli_maternity",
+      "title": "勞保局：勞保生育給付請領資格",
+      "url": "https://www.bli.gov.tw/0004844.html",
+      "claim": "勞保女性被保險人依投保日數及生產時點審核，另有符合資格的生育補助。",
+      "supporting_passage": "編者摘要：勞保女性被保險人依投保日數及生產時點審核，另有符合資格的生育補助。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "family_bli_supplement",
+      "title": "勞保局：勞工生育補助問答",
+      "url": "https://www.bli.gov.tw/0109643.html",
+      "claim": "2026年起符合資格者給付與補助合計至10萬元，同一事故同性質給付擇一。",
+      "supporting_passage": "編者摘要：2026年起符合資格者給付與補助合計至10萬元，同一事故同性質給付擇一。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "genderwork",
+      "title": "性別平等工作法：產假與請假權益",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030014",
+      "claim": "性別平等工作法規範產假、育兒請假及懷孕相關工作保障。",
+      "supporting_passage": "編者摘要：依第11、15、21條核對懷孕及育兒相關工作保障。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "tw27_mol_leave_2027",
+      "title": "勞動部：性別平等工作法修正新制問答",
+      "url": "https://www.mol.gov.tw/1607/28162/28166/90735/100097/post",
+      "claim": "產假與陪產檢及陪產假新制自2027年1月1日施行，跨日適用依是否尚未請畢判斷。",
+      "supporting_passage": "編者摘要：產假與陪產檢及陪產假新制自2027年1月1日施行，跨日適用依是否尚未請畢判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "tw27_exec_leave_order",
+      "title": "行政院公報：性別平等工作法施行令",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num2/Eg.htm",
+      "claim": "2026年12月16日行政院令指定2026年12月2日修正條文自2027年1月1日施行。",
+      "supporting_passage": "編者摘要：2026年12月16日行政院令指定2026年12月2日修正條文自2027年1月1日施行。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "給付與制度依適用日期及個案資格確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "2b6dd69c7a47b5041614cbb911a61fda33cd8beeb4481b16711cc7cbfe760202",
+  "source_ids": [
+    "tw27_bli_maternity",
+    "family_bli_supplement",
+    "genderwork",
+    "tw27_mol_leave_2027",
+    "tw27_exec_leave_order"
+  ],
+  "frequency_assessment": "未以給付案件數推算個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動、稅務或醫療專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、稅務及生殖醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "產假 98 天，生育津貼由生育保險基金按單位上年度職工月平均工資發；男方的陪產假和夫妻倆的育兒假按本省條例休",
+    "reader_content_decision": "產假與陪產假先確認生產日期及給付資格",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及申請依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "性別平等工作法修正於2026年12月2日公布，2027年1月1日施行。",
+    "promulgated_at": "2026-12-02",
+    "effective_at": "2027-01-01"
+  }
+}
