@@ -1,0 +1,97 @@
+{
+  "id": "TW-33-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-017.md",
+  "target_sha256": "55fb4a1e64582187b78c1d6f58de84b60242ae0c9f49e1a0f7c15a9e2630aaf6",
+  "source_reviewed_sha256": "55fb4a1e64582187b78c1d6f58de84b60242ae0c9f49e1a0f7c15a9e2630aaf6",
+  "before_sha256": null,
+  "after_sha256": "55fb4a1e64582187b78c1d6f58de84b60242ae0c9f49e1a0f7c15a9e2630aaf6",
+  "source_bundle_path": "localization/tw-edition/sources/disability-care-support-20261219.json",
+  "source_bundle_sha256": "d831a987f5b7e3d4625b6d769d6b9990d7aab10c08a5c13690f5512b300eaf95",
+  "source_checks": [
+    {
+      "source_id": "disability_hearing",
+      "title": "臺北榮總：聽力保健",
+      "url": "https://ihealth.vghtpe.gov.tw/media/759",
+      "claim": "突發性聽力損失為耳科急症，應及早就醫。",
+      "supporting_passage": "編者摘要：突發性聽力損失為耳科急症，應及早就醫。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    },
+    {
+      "source_id": "disability_aid",
+      "title": "食藥署：助聽器使用與選配",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=24865",
+      "claim": "依聽力檢查與耳形選配並由專業人員調整。",
+      "supporting_passage": "編者摘要：依聽力檢查與耳形選配並由專業人員調整。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    },
+    {
+      "source_id": "disability_achieve",
+      "title": "ACHIEVE：美國聽力介入隨機試驗",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37478886/",
+      "claim": "美國四地70至84歲未有重大認知障礙者三年主要分析未顯示整體認知衰退改善。",
+      "supporting_passage": "編者摘要：美國四地70至84歲未有重大認知障礙者三年主要分析未顯示整體認知衰退改善。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    }
+  ],
+  "localization_changes": "依台灣醫療與法律制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案醫療與法律判斷須由專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "0d325de16b1c77df02c751095adbf1ad3c7010f40e215a189e0649a3a09075d4",
+  "source_ids": [
+    "disability_hearing",
+    "disability_aid",
+    "disability_achieve"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [
+    {
+      "source_id": "disability_achieve",
+      "population": "美國四地70至84歲有聽損且無重大認知障礙成人",
+      "denominator": "隨機分派977人，非台灣全國樣本",
+      "period": "三年",
+      "measure": "認知測驗變化，主要分析未見顯著差異",
+      "limitations": "無法證明可預防失智或直接推估台灣風險。",
+      "accessed_at": "2026-12-19"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待醫療及法律等相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療、法律與勞動"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "聽力下降就去配助聽器，配它的理由是聽得見，不是防痴呆",
+    "reader_content_decision": "聽力下降時先就醫，再評估助聽器",
+    "excluded_original_content": "不採用外地制度與絕對化判斷。",
+    "reason": "依台灣制度與醫療證據調整。"
+  },
+  "cost_time_benefit_assessment": "醫療、鑑定及法律程序費用依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行民法及家事事件法核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

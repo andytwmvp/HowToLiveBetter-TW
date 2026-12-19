@@ -1,0 +1,87 @@
+{
+  "id": "TW-12-026",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-026.md",
+  "target_sha256": "41104aa897fb5a0a03009c8fe6bf0ab872def116f2ba04fc9246ca38bc91e87b",
+  "source_reviewed_sha256": "41104aa897fb5a0a03009c8fe6bf0ab872def116f2ba04fc9246ca38bc91e87b",
+  "before_sha256": null,
+  "after_sha256": "41104aa897fb5a0a03009c8fe6bf0ab872def116f2ba04fc9246ca38bc91e87b",
+  "source_bundle_path": "localization/tw-edition/sources/business-risk-20261219.json",
+  "source_bundle_sha256": "17d46fac97187744021697929bedf690518cc4d7e8d621cff535e1db2f9c743a",
+  "source_checks": [
+    {
+      "source_id": "law_bankact_29_20261102",
+      "title": "全國法規資料庫：《銀行法》第29條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=G0380001",
+      "claim": "現行銀行法第29條原則上禁止非銀行經營收受存款、受託經理信託資金或公眾財產及辦理匯兌業務，法律另有規定者除外。",
+      "supporting_passage": "編者摘要：現行銀行法第29條原則上禁止非銀行經營收受存款、受託經理信託資金或公眾財產及辦理匯兌業務，法律另有規定者除外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "law_bankact_29_1_20261102",
+      "title": "全國法規資料庫：《銀行法》第29-1條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29-1&pcode=G0380001",
+      "claim": "現行銀行法第29-1條涵蓋以借款、收受投資、加入股東等名義，向多數人或不特定人吸收資金，並約定或給付與本金顯不相當報酬的情形。",
+      "supporting_passage": "編者摘要：現行銀行法第29-1條涵蓋以借款、收受投資、加入股東等名義，向多數人或不特定人吸收資金，並約定或給付與本金顯不相當報酬的情形。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "risk_bank125",
+      "title": "銀行法第125條：違法經營相關刑責",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=125&pcode=G0380001",
+      "claim": "違反銀行法第29條等規定可能涉及刑責，依具體事實及法定要件判斷。",
+      "supporting_passage": "編者摘要：違反銀行法第29條等規定可能涉及刑責，依具體事實及法定要件判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    }
+  ],
+  "localization_changes": "依台灣契約、清算、金融及場所管理制度獨立撰寫。",
+  "review_method": "核對原題、現行條文及政府機關說明。",
+  "limits": [
+    "法律責任與申請程序須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "def130355530013fbd8989a143e26f2b20f6103e4eff1ab69ff1099a922ba3dc",
+  "source_ids": [
+    "law_bankact_29_20261102",
+    "law_bankact_29_1_20261102",
+    "risk_bank125"
+  ],
+  "frequency_assessment": "無可信全國資料可推估個人涉案或開業受罰機率，不以個案推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關行政實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與行政實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題契約、退場、籌資及場所合規問題。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "找人湊錢做生意，只找親友和員工當面談，不在朋友圈、群裡公開招人投錢，也別讓親友替你再去拉人",
+    "reader_content_decision": "向親友籌資仍須確認金融法規",
+    "excluded_original_content": "不套用外地法規、刑責門檻及行政程序。",
+    "reason": "依台灣法規及實際服務入口調整。"
+  },
+  "cost_time_benefit_assessment": "時間與費用依契約、案件及地方規定而異，事前查詢可降低損失。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規；個案適用及地方規定須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

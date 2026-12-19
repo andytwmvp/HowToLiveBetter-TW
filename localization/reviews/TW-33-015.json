@@ -1,0 +1,77 @@
+{
+  "id": "TW-33-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-015.md",
+  "target_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
+  "source_reviewed_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
+  "before_sha256": null,
+  "after_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
+  "source_bundle_path": "localization/tw-edition/sources/disability-access-support-20261219.json",
+  "source_bundle_sha256": "ede44a1a786f985e69640d828dd1fbe6c9c4037d0d59d4e2cb911a913a9632ed",
+  "source_checks": [
+    {
+      "source_id": "access_driving",
+      "title": "臺北區監理所：身心障礙者考照須知",
+      "url": "https://tpmvo.thb.gov.tw/cp.aspx?Create=1&n=14406",
+      "claim": "依體檢及審核結果選擇一般、自動排檔或特製車考照。",
+      "supporting_passage": "編者摘要：依體檢及審核結果選擇一般、自動排檔或特製車考照。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "access_driving_order",
+      "title": "交通部：身心障礙者報考汽機車駕照處理要點修正",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030069/ch06/type2/gov50/num21/Eg.htm",
+      "claim": "113年4月16日修正即日生效，依功能及車輛種類辦理考照鑑定。",
+      "supporting_passage": "編者摘要：113年4月16日修正即日生效，依功能及車輛種類辦理考照鑑定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "服務資格及費用依個案與地方規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "71306327ee766a5a4811910156de00029158f658062bc1408af7541d805869e4",
+  "source_ids": [
+    "access_driving",
+    "access_driving_order"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待社福、醫療或法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社福、醫療與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "右下肢或者雙下肢沒了也能考駕照，準駕車型叫 C5",
+    "reader_content_decision": "身心障礙者考照先向監理機關確認",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及補助額度依項目和地方核定。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行法規及主管機關說明核對；駕照要點113年4月16日修正即日生效。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
