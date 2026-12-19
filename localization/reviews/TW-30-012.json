@@ -1,0 +1,87 @@
+{
+  "id": "TW-30-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-012.md",
+  "target_sha256": "ce2c2e65dc4f00072c4b48756ac080dccd5e66fff46beeadb7556b4be67c8dbb",
+  "source_reviewed_sha256": "ce2c2e65dc4f00072c4b48756ac080dccd5e66fff46beeadb7556b4be67c8dbb",
+  "before_sha256": null,
+  "after_sha256": "ce2c2e65dc4f00072c4b48756ac080dccd5e66fff46beeadb7556b4be67c8dbb",
+  "source_bundle_path": "localization/tw-edition/sources/child-vision-support-20261219.json",
+  "source_bundle_sha256": "7cac9422cbc9170c835041e0f6e6d20e1b85c52bc477618817674fab7c5c8afa",
+  "source_checks": [
+    {
+      "source_id": "vision_risk_ntuh",
+      "title": "臺大醫院：青少年視力保健與高度近視防治",
+      "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf",
+      "claim": "眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。兒童可由醫師評估散瞳驗光。",
+      "supporting_passage": "編者摘要：眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。兒童可由醫師評估散瞳驗光。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    },
+    {
+      "source_id": "vision_school_law",
+      "title": "學生健康檢查實施辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020052",
+      "claim": "第2條依附表辦理，第3條規範執行人員，第7條規範異常轉介複查及追蹤。",
+      "supporting_passage": "編者摘要：第2條依附表辦理，第3條規範執行人員，第7條規範異常轉介複查及追蹤。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    },
+    {
+      "source_id": "child_myopia_fda",
+      "title": "食藥署：散瞳劑與近視",
+      "url": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=5049&id=26787",
+      "claim": "散瞳劑須依醫師指示使用，無法治癒已形成的近視。",
+      "supporting_passage": "編者摘要：散瞳劑須依醫師指示使用，無法治癒已形成的近視。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案醫療評估及治療需由眼科醫師決定。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "4e227178140ef39e077a11875ff0eb17a25c79bc2fbe1f4793a1ab4bb5064491",
+  "source_ids": [
+    "vision_risk_ntuh",
+    "vision_school_law",
+    "child_myopia_fda"
+  ],
+  "frequency_assessment": "研究為特定學校試驗，不代表台灣全國發生率。未以篩檢異常比例推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待眼科及相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒童眼科"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "查出視力不良，去醫院做散瞳驗光，之後按醫生給的間隔複查",
+    "reader_content_decision": "孩子視力不良時由眼科評估是否散瞳驗光",
+    "excluded_original_content": "不採用沒有證據支持的絕對化建議。",
+    "reason": "依台灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "檢查及療程費用、時程依院所及個別情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規與施行日依來源核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "TW-18-005",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch18/TW-18-005.md",
+  "target_sha256": "f1d29ff260f6afdfb3c0289cacfb95f23e548d26f9129a212a5284b2de144dd6",
+  "source_reviewed_sha256": "f1d29ff260f6afdfb3c0289cacfb95f23e548d26f9129a212a5284b2de144dd6",
+  "before_sha256": null,
+  "after_sha256": "f1d29ff260f6afdfb3c0289cacfb95f23e548d26f9129a212a5284b2de144dd6",
+  "source_bundle_path": "localization/tw-edition/sources/care-autonomy-20261219.json",
+  "source_bundle_sha256": "3ed067bd12218033084d5f50cafcab76d1bdda1dc9732280da8d1b231b1ddd4f",
+  "source_checks": [
+    {
+      "source_id": "education_cost_rules",
+      "title": "國民教育法施行細則：代收代辦費",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070008",
+      "claim": "第9條列出書籍、寄宿、家長會、學生團體保險及午餐等代收代辦費。",
+      "supporting_passage": "編者摘要：第9條列出書籍、寄宿、家長會、學生團體保險及午餐等代收代辦費。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關原始資料及法規。"
+    },
+    {
+      "source_id": "education_cost_aid",
+      "title": "國教署：補助國民中小學學生代收代辦費",
+      "url": "https://www.k12ea.gov.tw/Tw/Station/AffairDetail?filter=63F293A9-0155-41A3-97B7-46E43E4685FE&id=5a084583-904b-41a7-93c2-fdd812109792",
+      "claim": "低收入、中低收入或經訪視認定因家庭變故有需要的國中小學生，可由學校辦理書籍、家長會與團體保險費補助。",
+      "supporting_passage": "編者摘要：低收入、中低收入或經訪視認定因家庭變故有需要的國中小學生，可由學校辦理書籍、家長會與團體保險費補助。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關原始資料及法規。"
+    },
+    {
+      "source_id": "ch23_tuition",
+      "title": "國教署：高中職全面免學費常見問答",
+      "url": "https://www.k12ea.gov.tw/Tw/Unique/FAQDetail?Keywords=&cate1_id=C0C06A62-A856-48BB-A410-9E9C361BE503&filter=C49CFCC1-11D8-49BD-AFB8-95856E82E58D&page=0",
+      "claim": "112學年度第2學期起具中華民國國籍高中職學生免學費，重讀及私立學校獨立招生有例外；免學費不等於免雜費及其他費用。",
+      "supporting_passage": "編者摘要：112學年度第2學期起具中華民國國籍高中職學生免學費，重讀及私立學校獨立招生有例外；免學費不等於免雜費及其他費用。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關原始資料及法規。"
+    },
+    {
+      "source_id": "family_childcare_under2",
+      "title": "政府入口網：育有未滿2歲兒童育兒津貼",
+      "url": "https://www.gov.tw/News_Content_2_375315",
+      "claim": "未滿2歲津貼依國籍、戶籍及托育等條件審核，第一、二、三名以上子女每月分別5,000、6,000、7,000元。",
+      "supporting_passage": "編者摘要：未滿2歲津貼依國籍、戶籍及托育等條件審核，第一、二、三名以上子女每月分別5,000、6,000、7,000元。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關原始資料及法規。"
+    }
+  ],
+  "localization_changes": "依台灣照顧與教育制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "各家庭照顧需求及費用不同，補助依個案資格。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "bbb168ded1bc8d32a309e479bd41b798e8ccf5a1c0657e7037659acad020f860",
+  "source_ids": [
+    "education_cost_rules",
+    "education_cost_aid",
+    "ch23_tuition",
+    "family_childcare_under2"
+  ],
+  "frequency_assessment": "調查時間為平均每日時數，不能推為個人發生機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待社會福利、教育及家庭照顧專業獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社會福利、教育及家庭照顧"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "錢賬分三段算：0 到 3 歲、義務教育、義務教育之後",
+    "reader_content_decision": "依孩子成長階段估算家庭支出",
+    "excluded_original_content": "不以單一家庭情境推定所有人的選擇。",
+    "reason": "依台灣生活情境調整。"
+  },
+  "cost_time_benefit_assessment": "依家庭分工及實際支出確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "查閱適用規定；費用與補助依個案確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
