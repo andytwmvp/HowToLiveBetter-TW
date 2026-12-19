@@ -1,0 +1,77 @@
+{
+  "id": "TW-29-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch29/TW-29-011.md",
+  "target_sha256": "813d0f28542d2cad772612610f88ad0844d11cf3840d7538097b59be41b7ed37",
+  "source_reviewed_sha256": "813d0f28542d2cad772612610f88ad0844d11cf3840d7538097b59be41b7ed37",
+  "before_sha256": null,
+  "after_sha256": "813d0f28542d2cad772612610f88ad0844d11cf3840d7538097b59be41b7ed37",
+  "source_bundle_path": "localization/tw-edition/sources/loss-family-support-20261219.json",
+  "source_bundle_sha256": "718536d390e659359d2f9a78968c8cdf54caa7b8c14362eff1b94ba528356890",
+  "source_checks": [
+    {
+      "source_id": "loss_helplines",
+      "title": "衛福部：全國諮詢及救援服務專線",
+      "url": "https://dep.mohw.gov.tw/domhaoh/cp-327-8715-107.html",
+      "claim": "列出1925、1995、1980、110、119及113等服務電話。",
+      "supporting_passage": "編者摘要：列出1925、1995、1980、110、119及113等服務電話。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+    },
+    {
+      "source_id": "tw28_mohw_1925",
+      "title": "衛福部：諮詢服務專線",
+      "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
+      "claim": "1925安心專線提供全天心理支持。",
+      "supporting_passage": "編者摘要：1925安心專線提供全天心理支持。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定官方來源。",
+  "limits": [
+    "個案資格與服務須由主管機關或專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "8cfa9319a0707e337b6a55f9006c75c286d90d696118447cb9c996f7c4621f20",
+  "source_ids": [
+    "loss_helplines",
+    "tw28_mohw_1925"
+  ],
+  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療、心理或法律專業人員依適用範圍獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、心理或法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對臺灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "要人陪著說話打 12356，未成年人和青少年打 12355，要看醫生掛心理門診",
+    "reader_content_decision": "需要心理支持時，依急迫程度選擇求助管道",
+    "excluded_original_content": "不適用的制度或絕對化建議不採用。",
+    "reason": "依臺灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規及施行日依來源核對；未來修法另行標示。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
