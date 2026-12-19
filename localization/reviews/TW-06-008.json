@@ -1,0 +1,94 @@
+{
+  "id": "TW-06-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-008.md",
+  "target_sha256": "74e1cf89be633386a0bbe552ff8dc1249483ccdca8c1ca32b8d99e0bc8680f35",
+  "source_reviewed_sha256": "74e1cf89be633386a0bbe552ff8dc1249483ccdca8c1ca32b8d99e0bc8680f35",
+  "before_sha256": null,
+  "after_sha256": "74e1cf89be633386a0bbe552ff8dc1249483ccdca8c1ca32b8d99e0bc8680f35",
+  "source_bundle_path": "localization/tw-edition/sources/weight-nutrition-20261220.json",
+  "source_bundle_sha256": "8055439a8538e2cc198ec9033e116d094853a0a527f4255a6cb8a43572416fff",
+  "source_checks": [
+    {
+      "source_id": "wn_wearable",
+      "title": "JAMA：穿戴裝置與長期體重變化",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2553448/",
+      "claim": "美國隨機試驗納入471名18至35歲過重或肥胖成人，24個月時穿戴裝置組平均減重較少，不能推論所有裝置或台灣使用者。",
+      "supporting_passage": "編者摘要：美國隨機試驗納入471名18至35歲過重或肥胖成人，24個月時穿戴裝置組平均減重較少，不能推論所有裝置或台灣使用者。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "wn_food",
+      "title": "國民健康署：外食均衡飲食",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4687&pid=11680",
+      "claim": "外食可依我的餐盤原則搭配不同類食物。",
+      "supporting_passage": "編者摘要：外食可依我的餐盤原則搭配不同類食物。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人醫療需求須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "5c65eb30cb1c2807c1dfe5c087358d02c67abf6402c2c0ab0d2b2b656631b419",
+  "source_ids": [
+    "wn_wearable",
+    "wn_food"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "topic": "穿戴裝置與體重",
+      "value": "24個月平均減重3.5與5.9公斤，組間差2.4公斤",
+      "unit": "公斤",
+      "period": "2016年發表，追蹤24個月",
+      "geographic_scope": "美國匹茲堡",
+      "population": "471名18至35歲、BMI 25至未滿40成人隨機分組，74.5%完成研究",
+      "numerator": "不適用，連續體重變化",
+      "denominator": "471名隨機分組者，非發生率分母",
+      "event_definition": "穿戴裝置加行為介入與標準行為介入的體重變化",
+      "data_type": "隨機對照試驗",
+      "limitations": "兩組介入細節不同，裝置年代與族群有限，不能推估台灣個人效果。",
+      "source_ids": [
+        "wn_wearable"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    "尚待醫療或相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要指望手環/手錶的運動量化幫你減重",
+    "reader_content_decision": "運動手環可記錄活動，減重仍需整體規劃",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

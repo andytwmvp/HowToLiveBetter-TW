@@ -1,0 +1,67 @@
+{
+  "id": "TW-06-010",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-010.md",
+  "target_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
+  "source_reviewed_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
+  "before_sha256": null,
+  "after_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
+  "source_bundle_path": "localization/tw-edition/sources/weight-nutrition-20261220.json",
+  "source_bundle_sha256": "8055439a8538e2cc198ec9033e116d094853a0a527f4255a6cb8a43572416fff",
+  "source_checks": [
+    {
+      "source_id": "risk_supp_interaction",
+      "title": "食藥署：食品藥品交互作用與濃縮紅麴",
+      "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=51084",
+      "claim": "2018-05-17發布、2026-06-17維護；食品不替代藥品、交互作用須個別核對，濃縮產品不等於一般紅麴食品；未採網站未讀底層文獻。",
+      "supporting_passage": "編者摘要：2018-05-17發布、2026-06-17維護；食品不替代藥品、交互作用須個別核對，濃縮產品不等於一般紅麴食品；未採網站未讀底層文獻。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人醫療需求須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "e4ce445c70340582fa889cf6fd5bdb1f5866834a31dbf251abbd51cc48e84482",
+  "source_ids": [
+    "risk_supp_interaction"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療或相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要花大錢買保健品、膏方、滋補品來「調理身體」",
+    "reader_content_decision": "滋補品與保健食品先核對成分及用藥",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

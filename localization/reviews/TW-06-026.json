@@ -1,0 +1,114 @@
+{
+  "id": "TW-06-026",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-026.md",
+  "target_sha256": "7074b8ad176d5126f1641092eee52c8b572cacd2256fe50ce9e28bcec7e3130a",
+  "source_reviewed_sha256": "7074b8ad176d5126f1641092eee52c8b572cacd2256fe50ce9e28bcec7e3130a",
+  "before_sha256": null,
+  "after_sha256": "7074b8ad176d5126f1641092eee52c8b572cacd2256fe50ce9e28bcec7e3130a",
+  "source_bundle_path": "localization/tw-edition/sources/weight-nutrition-20261220.json",
+  "source_bundle_sha256": "8055439a8538e2cc198ec9033e116d094853a0a527f4255a6cb8a43572416fff",
+  "source_checks": [
+    {
+      "source_id": "wn_time",
+      "title": "NEJM：熱量限制與限時進食試驗",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35443107/",
+      "claim": "中國139名肥胖成人隨機分組，限時進食加熱量限制與單純熱量限制在12個月體重減輕差異未達統計顯著。",
+      "supporting_passage": "編者摘要：中國139名肥胖成人隨機分組，限時進食加熱量限制與單純熱量限制在12個月體重減輕差異未達統計顯著。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "wn_diabetes",
+      "title": "國民健康署：糖尿病與斷食風險",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=12339",
+      "claim": "國健署說明每週兩天大幅限熱量的斷食法可能使糖尿病患者低血糖，建議與醫療團隊討論。",
+      "supporting_passage": "編者摘要：國健署說明每週兩天大幅限熱量的斷食法可能使糖尿病患者低血糖，建議與醫療團隊討論。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "wn_food",
+      "title": "國民健康署：外食均衡飲食",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4687&pid=11680",
+      "claim": "外食可依我的餐盤原則搭配不同類食物。",
+      "supporting_passage": "編者摘要：外食可依我的餐盤原則搭配不同類食物。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "wn_hypo",
+      "title": "國民健康署：低血糖處理與運動",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14279",
+      "claim": "低血糖可出現冒冷汗等症狀，能進食者可補充含醣食物，症狀未改善應送醫。",
+      "supporting_passage": "編者摘要：低血糖可出現冒冷汗等症狀，能進食者可補充含醣食物，症狀未改善應送醫。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱國民健康署低血糖衛教。"
+    }
+  ],
+  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人醫療需求須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "b40d9741fa75589558723efd4accfaa23fc6f6b93177f74cb0a43bf493416192",
+  "source_ids": [
+    "wn_time",
+    "wn_diabetes",
+    "wn_food",
+    "wn_hypo"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "topic": "限時進食與體重",
+      "value": "12個月平均變化負8.0與負6.3公斤，組間估計差負1.8公斤，95%信賴區間負4.0至0.4公斤",
+      "unit": "公斤",
+      "period": "2018至2021年收案，追蹤12個月",
+      "geographic_scope": "中國廣州",
+      "population": "139名肥胖成人隨機分組，118名完成12個月追蹤",
+      "numerator": "不適用，連續體重變化",
+      "denominator": "139名隨機分組者，非發生率分母",
+      "event_definition": "限時進食加熱量限制與單純熱量限制的體重變化",
+      "data_type": "隨機對照試驗",
+      "limitations": "研究未證實組間差異，信賴區間仍容許效益或無效，不能推算台灣個人效果。",
+      "source_ids": [
+        "wn_time"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    "尚待醫療或相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要指望吃早餐或 16:8 輕斷食幫你控制體重，吃飯時間挑你能長期堅持的",
+    "reader_content_decision": "限時進食是否適合減重須看健康與作息",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
