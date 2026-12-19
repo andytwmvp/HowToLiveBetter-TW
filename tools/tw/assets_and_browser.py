@@ -313,6 +313,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_service_study_rights_browser(page,context,url,review))
             from check_career_education_rights_browser import check_career_education_rights_browser
             result['checks'].extend(check_career_education_rights_browser(page,context,url,review))
+            from check_public_career_paths_browser import check_public_career_paths_browser
+            result['checks'].extend(check_public_career_paths_browser(page,context,url,review))
             page.set_viewport_size({'width':1440,'height':1000});page.goto(url+'source.html',wait_until='domcontentloaded')
             page.wait_for_function("document.querySelectorAll('.card').length === 765",timeout=120000)
             assert page.locator('html').get_attribute('lang')=='zh-TW'
