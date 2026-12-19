@@ -1,0 +1,102 @@
+{
+  "id": "TW-30-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-004.md",
+  "target_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
+  "source_reviewed_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
+  "before_sha256": null,
+  "after_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
+  "source_bundle_path": "localization/tw-edition/sources/child-vision-support-20261219.json",
+  "source_bundle_sha256": "7cac9422cbc9170c835041e0f6e6d20e1b85c52bc477618817674fab7c5c8afa",
+  "source_checks": [
+    {
+      "source_id": "child_health_outdoor",
+      "title": "國民健康署：戶外活動與近視防治",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14626",
+      "claim": "國健署鼓勵每日戶外活動120分鐘以上並定時休息，屬保健建議。",
+      "supporting_passage": "編者摘要：國健署鼓勵每日戶外活動120分鐘以上並定時休息，屬保健建議。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    },
+    {
+      "source_id": "vision_taiwan_trial",
+      "title": "Wu等：台灣學校戶外活動與近視群集隨機試驗",
+      "url": "https://doi.org/10.1016/j.ophtha.2017.12.011",
+      "claim": "2018年研究追蹤16校693名一年級學童一年，介入組近視位移與眼軸增長較少。",
+      "supporting_passage": "編者摘要：2018年研究追蹤16校693名一年級學童一年，介入組近視位移與眼軸增長較少。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    },
+    {
+      "source_id": "vision_screen_hpa",
+      "title": "國民健康署：兒童視力保健建議",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18759&sid=18751",
+      "claim": "國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
+      "supporting_passage": "編者摘要：國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案醫療評估及治療需由眼科醫師決定。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "df9e3047e8c357c4d135ec3f573f43cf7170ddffb9d7a9056eea34c32268fa8b",
+  "source_ids": [
+    "child_health_outdoor",
+    "vision_taiwan_trial",
+    "vision_screen_hpa"
+  ],
+  "frequency_assessment": "研究為特定學校試驗，不代表台灣全國發生率。未以篩檢異常比例推估個人風險。",
+  "statistics_assessed": [
+    {
+      "value": "0.35 vs 0.47",
+      "unit": "屈光度D，一年平均近視位移",
+      "period": "研究介入後一年，2018年發表",
+      "geographic_scope": "台灣16所學校",
+      "population": "一年級學童693名，介入267名、對照426名",
+      "numerator": null,
+      "denominator": "各組參與學童；非全國人口分母",
+      "event_definition": "一年屈光度變化，非個人近視發生率",
+      "data_type": "學校群集隨機試驗",
+      "source_id": "vision_taiwan_trial",
+      "accessed_at": "2026-12-19",
+      "limitations": "原24校隨機分派後8校於收案前退出，可能造成選擇偏差；不能推估全國發生率或兩小時唯一門檻。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待眼科及相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒童眼科"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "讓孩子每天在戶外待夠 2 小時，這是目前不花錢、不用藥的辦法裡，唯一有隨機試驗支持的防近視辦法",
+    "reader_content_decision": "讓孩子每天有戶外活動時間，留意近視變化",
+    "excluded_original_content": "不採用沒有證據支持的絕對化建議。",
+    "reason": "依台灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "檢查及療程費用、時程依院所及個別情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規與施行日依來源核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
