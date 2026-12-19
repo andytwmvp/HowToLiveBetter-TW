@@ -1,0 +1,97 @@
+{
+  "id": "TW-32-003",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch32/TW-32-003.md",
+  "target_sha256": "2fc5b11a3be4157fb8fe9a6f9b838e3d2969a656e17e40eabd3dd6f2410e1d06",
+  "source_reviewed_sha256": "2fc5b11a3be4157fb8fe9a6f9b838e3d2969a656e17e40eabd3dd6f2410e1d06",
+  "before_sha256": null,
+  "after_sha256": "2fc5b11a3be4157fb8fe9a6f9b838e3d2969a656e17e40eabd3dd6f2410e1d06",
+  "source_bundle_path": "localization/tw-edition/sources/study-abroad-support-20261219.json",
+  "source_bundle_sha256": "dfb7a6c6316414ab378a13453443f578ef85adb4bf8beba72c162d6f05727d20",
+  "source_checks": [
+    {
+      "source_id": "study_us_work",
+      "title": "USCIS：學生與就業",
+      "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment",
+      "claim": "F-1 校內工作有條件，學期中通常每週至多20小時；校外實習須事先符合授權條件。",
+      "supporting_passage": "編者摘要：F-1 校內工作有條件，學期中通常每週至多20小時；校外實習須事先符合授權條件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱各國移民主管機關資料。"
+    },
+    {
+      "source_id": "study_ca_work",
+      "title": "加拿大移民局：國際學生校外工作",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+      "claim": "符合條件者學期中校外工作每週至多24小時；休學或轉學期間未就學不得校外工作。",
+      "supporting_passage": "編者摘要：符合條件者學期中校外工作每週至多24小時；休學或轉學期間未就學不得校外工作。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱各國移民主管機關資料。"
+    },
+    {
+      "source_id": "study_uk_work",
+      "title": "英國移民規則：學生工作條件",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+      "claim": "ST26依課程與贊助機構區分20、10小時或不得工作。",
+      "supporting_passage": "編者摘要：ST26依課程與贊助機構區分20、10小時或不得工作。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱各國移民主管機關資料。"
+    },
+    {
+      "source_id": "study_au_work",
+      "title": "澳洲內政部：簽證條件8105",
+      "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105&product=500",
+      "claim": "上課期間通常每14日至多48小時，研究型碩博士及必修實習等有例外。",
+      "supporting_passage": "編者摘要：上課期間通常每14日至多48小時，研究型碩博士及必修實習等有例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱各國移民主管機關資料。"
+    }
+  ],
+  "localization_changes": "依台灣讀者赴海外就學情境核對目的地制度。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "簽證規定與個案授權須向當地主管機關或合格專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "086fff37174d0a88326f58fa86b7a0b7ef5d508ae6134eae33531206366f8475",
+  "source_ids": [
+    "study_us_work",
+    "study_ca_work",
+    "study_uk_work",
+    "study_au_work"
+  ],
+  "frequency_assessment": "本文為資格及法規說明，未取得可代表台灣留學生違規頻率的資料。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待移民法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "移民與勞動法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對適用條件。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "打工時數是美加英澳四國都寫死的紅線，超一小時就是違反簽證條件",
+    "reader_content_decision": "留學打工前核對簽證與工時",
+    "excluded_original_content": "不採用未核實的絕對化說法。",
+    "reason": "依目的地主管機關規定調整。"
+  },
+  "cost_time_benefit_assessment": "費用與期限依個人申請條件及主管機關公告確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依各國現行規定核對，實際生效與個人適用須確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
