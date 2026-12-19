@@ -1,0 +1,87 @@
+{
+  "id": "TW-30-018",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-018.md",
+  "target_sha256": "4626023824421b7a6eea8053a8f89013b64957503aa37f0643017640ff9aee3e",
+  "source_reviewed_sha256": "4626023824421b7a6eea8053a8f89013b64957503aa37f0643017640ff9aee3e",
+  "before_sha256": null,
+  "after_sha256": "4626023824421b7a6eea8053a8f89013b64957503aa37f0643017640ff9aee3e",
+  "source_bundle_path": "localization/tw-edition/sources/mental-child-protection-20261218.json",
+  "source_bundle_sha256": "73d23acea8e9997f42cfaf0d88a33e2fb5e44707c1d296be973b07bf768a8180",
+  "source_checks": [
+    {
+      "source_id": "tw_mcp_mohw_internet",
+      "title": "衛福部：網路成癮與服務資源",
+      "url": "https://dep.mohw.gov.tw/domhaoh/cp-4104-87265-107.html",
+      "claim": "說明遊戲障礙的功能受損評估、家庭支持與各縣市服務。",
+      "supporting_passage": "編者摘要：說明遊戲障礙的功能受損評估、家庭支持與各縣市服務。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    },
+    {
+      "source_id": "tw_mcp_child_law",
+      "title": "全國法規資料庫：兒童及少年福利與權益保障法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050001",
+      "claim": "第49及53條規範兒少保護、特定人員通報及一般人通報。",
+      "supporting_passage": "編者摘要：第49及53條規範兒少保護、特定人員通報及一般人通報。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    },
+    {
+      "source_id": "assault_113_dops",
+      "title": "衛生福利部保護服務司：113保護專線介紹",
+      "url": "https://dep.mohw.gov.tw/DOPs/cp-1183-6499-105.html",
+      "claim": "113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "supporting_passage": "編者摘要：113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣精神醫療、兒少保護與產後照護制度獨立撰寫。",
+  "review_method": "重讀原題，核對法規、主管機關公告及服務說明，尚未取得獨立專業審閱。",
+  "limits": [
+    "遊戲障礙與一般上網時間不同；沒有可直接套用全臺孩子的單一發生率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "1e0ae4c569b383ed80cccabb85b7a473016303510bae5221444a1c62e22348c5",
+  "source_ids": [
+    "tw_mcp_mohw_internet",
+    "tw_mcp_child_law",
+    "assault_113_dops"
+  ],
+  "frequency_assessment": "遊戲障礙與一般上網時間不同；沒有可直接套用全臺孩子的單一發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關臨床及法律或兒少保護專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "精神醫療、兒少保護、婦產照護或法律專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "別把孩子送進封閉管理的「戒網癮學校」「特訓營」：法律禁止用傷害身心的辦法戒網癮，已經有孩子被關死",
+    "reader_content_decision": "孩子上網影響生活時先了解原因，留意封閉管教風險",
+    "excluded_original_content": "不套用外地法規或未經查證的情況。",
+    "reason": "依臺灣實際服務與風險調整。"
+  },
+  "cost_time_benefit_assessment": "服務時間、費用與資格依各條所列制度或向服務機構確認；急迫情況先求援。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "兒少法第49、53條於2019年4月24日修正公布，2019年4月26日生效。",
+    "promulgated_at": "2019-04-24",
+    "effective_at": "2019-04-26"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "TW-27-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-008.md",
+  "target_sha256": "5290dbbfef15fef28d61a85a5f7ef3a253cdacbae8730195b12bfd921f420fe0",
+  "source_reviewed_sha256": "5290dbbfef15fef28d61a85a5f7ef3a253cdacbae8730195b12bfd921f420fe0",
+  "before_sha256": null,
+  "after_sha256": "5290dbbfef15fef28d61a85a5f7ef3a253cdacbae8730195b12bfd921f420fe0",
+  "source_bundle_path": "localization/tw-edition/sources/maternal-head-spinal-safety-20261218.json",
+  "source_bundle_sha256": "405d30f584a35fd05fc9ae24a13e0b80de53f28305a249457c36a1b5b3ea7aa3",
+  "source_checks": [
+    {
+      "source_id": "tw27_vghtpe_birth_634",
+      "title": "臺北榮總護理部：生產徵兆",
+      "url": "https://ihealth.vghtpe.gov.tw/media/634",
+      "claim": "破水不論是否陣痛都應立即就醫；大量鮮血或胎動改變須立即就醫。",
+      "supporting_passage": "編者摘要：破水不論是否陣痛都應立即就醫；大量鮮血或胎動改變須立即就醫。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀衛教或專業指引頁面，核對適用族群及求援方式。"
+    },
+    {
+      "source_id": "tw27_rcog_cord_20250804",
+      "title": "英國皇家婦產科醫學院：臍帶脫垂",
+      "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/umbilical-cord-prolapse-in-late-pregnancy/",
+      "claim": "疑似摸到或看到臍帶時叫救護車，勿觸碰或推回，採膝胸或側躺墊高臀部並避免飲食。",
+      "supporting_passage": "編者摘要：疑似摸到或看到臍帶時叫救護車，勿觸碰或推回，採膝胸或側躺墊高臀部並避免飲食。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀衛教或專業指引頁面，核對適用族群及求援方式。"
+    }
+  ],
+  "localization_changes": "保留原題的安全求援目的，依臺灣119及就醫流程獨立撰寫。",
+  "review_method": "重讀原題並核對醫療衛教與適用範圍，尚未取得獨立專業審閱。",
+  "limits": [
+    "臍帶脫垂少見但可能危及胎兒，缺乏可直接套用的全臺發生率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "51e1f1e46d264d02dbdb0f3f783e6dfc09f1364ec7e9c09a5d78663724a07f69",
+  "source_ids": [
+    "tw27_vghtpe_birth_634",
+    "tw27_rcog_cord_20250804"
+  ],
+  "frequency_assessment": "臍帶脫垂少見但可能危及胎兒，缺乏可直接套用的全臺發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關臨床專科與急救照護"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題安全目的，依臺灣醫療及緊急求援情境重寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "破水了就地平躺、墊高臀部、打 120，不要走動也不要洗澡",
+    "reader_content_decision": "疑似破水立即就醫，看到或摸到臍帶先撥119",
+    "excluded_original_content": "不沿用不適用的求救電話或一律採固定姿勢的說法。",
+    "reason": "依實際症狀、適用對象與急症分流。"
+  },
+  "cost_time_benefit_assessment": "急症不應等待或為準備證件延誤求援；費用依院所及健保適用情形確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本篇為臨床安全衛教，未主張特定法定給付或法律義務。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

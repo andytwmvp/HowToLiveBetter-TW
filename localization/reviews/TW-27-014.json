@@ -1,0 +1,87 @@
+{
+  "id": "TW-27-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-014.md",
+  "target_sha256": "bafbef43cb5183abac413c6c79c7be2a1dce8bb64e982c969be8b3729382d74d",
+  "source_reviewed_sha256": "bafbef43cb5183abac413c6c79c7be2a1dce8bb64e982c969be8b3729382d74d",
+  "before_sha256": null,
+  "after_sha256": "bafbef43cb5183abac413c6c79c7be2a1dce8bb64e982c969be8b3729382d74d",
+  "source_bundle_path": "localization/tw-edition/sources/newborn-registration-20261218.json",
+  "source_bundle_sha256": "6dbb15c95a5292175051bba599cb10ec7e5f0eff7218b25ba970a3a1a38813ab",
+  "source_checks": [
+    {
+      "source_id": "tw_nbc_nhi_office",
+      "title": "健保署：戶政事務所代辦新生兒健保卡",
+      "url": "https://www.nhi.gov.tw/ch/cp-4965-c5207-2669-1.html",
+      "claim": "說明出生登記併辦、60日內就醫、14日證明單及首張卡費與寄送時間。",
+      "supporting_passage": "編者摘要：說明出生登記併辦、60日內就醫、14日證明單及首張卡費與寄送時間。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規及服務說明相關段落。"
+    },
+    {
+      "source_id": "tw_nbc_nhi_card",
+      "title": "健保署：新生兒健保卡申辦方法",
+      "url": "https://www.nhi.gov.tw/ch/cp-4963-899d7-2669-1.html",
+      "claim": "說明戶政事務所及投保單位等申辦管道。",
+      "supporting_passage": "編者摘要：說明戶政事務所及投保單位等申辦管道。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規及服務說明相關段落。"
+    },
+    {
+      "source_id": "tw_nbc_nhi_elig",
+      "title": "健保署：投保資格",
+      "url": "https://www.nhi.gov.tw/ch/cp-3638-fc192-3249-1.html",
+      "claim": "說明在臺辦理戶籍出生登記新生兒自出生日起加保及其他投保資格。",
+      "supporting_passage": "編者摘要：說明在臺辦理戶籍出生登記新生兒自出生日起加保及其他投保資格。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關法規及服務說明相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣出生登記、健保與新生兒篩檢制度獨立撰寫。",
+  "review_method": "重讀原題，核對主管機關服務說明及現行法規，尚未取得獨立專業審閱。",
+  "limits": [
+    "在臺出生並辦妥戶籍出生登記之本國籍新生兒適用說明；其他身分須個別確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "5c5a4a82020b823fc4e6580f7054574fe1725e5a4c6dcf2080df02ab1f9bce7f",
+  "source_ids": [
+    "tw_nbc_nhi_office",
+    "tw_nbc_nhi_card",
+    "tw_nbc_nhi_elig"
+  ],
+  "frequency_assessment": "在臺出生並辦妥戶籍出生登記之本國籍新生兒適用說明；其他身分須個別確認。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關臨床或法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "新生兒照護、戶籍與健保制度，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "拿到出生醫學證明就給孩子辦居民醫保，別等落完戶",
+    "reader_content_decision": "辦出生登記時可併辦新生兒健保加保與首張健保卡",
+    "excluded_original_content": "不套用外地法規或未經查證的情況。",
+    "reason": "依臺灣實際服務與風險調整。"
+  },
+  "cost_time_benefit_assessment": "費用、時程及資格依主管機關說明，院所行政費用須個別確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "戶籍法第48條依現行條文；2026年7月1日起新生兒公費篩檢擴增至22項。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

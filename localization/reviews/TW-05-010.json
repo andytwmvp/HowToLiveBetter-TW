@@ -1,14 +1,14 @@
 {
   "id": "TW-05-010",
-  "reviewer": "ChatGPT（AI 協助查核台灣官方資料與現行法規；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對；未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-21",
-  "review_due_at": "2027-02-21",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
   "target_path": "locales/zh-TW/book/ch05/TW-05-010.md",
-  "target_sha256": "02e20d95447d0bd31308d7778c8c9d64c73e936b51735e6f4bf225e9770d86da",
-  "source_reviewed_sha256": "be8b00cb6a9ef2152fd118f3483c11f9d4949b7bad1eb3f0bc59302636663212",
-  "source_bundle_path": "localization/tw-edition/sources/ch05-fraud-prepaid-deposit-20261121.json",
-  "source_bundle_sha256": "0660b958a88d09d239e388873b805b5156578ca512d80bf9bb3aa9d3f224c01b",
+  "target_sha256": "5db58637e19f6d1943587fb84ade56196640f4ccb52770ab863bb2bd5736a91b",
+  "source_reviewed_sha256": "5db58637e19f6d1943587fb84ade56196640f4ccb52770ab863bb2bd5736a91b",
+  "source_bundle_path": "localization/tw-edition/sources/child-otp-recheck-20261218.json",
+  "source_bundle_sha256": "8b1495b6eaabf332ddda2e97bbdf55ff8359fb8f3e52119bd109f2bef508f380",
   "source_checks": [
     {
       "source_id": "tw05_cib_child_otp_2026",
@@ -29,12 +29,11 @@
       "retrieval_method": "直接閱讀警政署165 FAQ，核對官方諮詢及報案入口、頁面日期與通話費差異；未將2022年的費率細節泛化到個別門號方案。"
     }
   ],
-  "localization_changes": "首次正式發布。保留原作固定ID所承載的讀者問題，依台灣真實消費／金融情境、現行制度和官方求助入口獨立撰寫；把批次及AI查核流程留在本紀錄，不放入讀者正文。",
-  "review_method": "首次正式刊載，不是歷史正文的回溯再審。重讀原作固定ID、上游來源版本、manifest及本章既有結構化草稿；逐項查閱台灣警政統計、主管機關現行法規、消保與存保服務及金融評議程序。逐主張比對正文與來源支持範圍，記錄年份、地區、對象、分子／分母、事件定義、行政統計或個案性質及限制。沒有可信全國暴露分母時不推估個人機率；未取得專業審閱不冒稱完成。",
+  "localization_changes": "核對刑事局2026年個案與165入口，補強電信門號異常開通後的處理及通報。",
+  "review_method": "重讀正文、歷史審閱及來源，核對主管機關資料、適用界線、統計與行動步驟。",
   "limits": [
-    "刑事警察局公布的彰化縣單一個案可說明OTP被利用的途徑，但沒有全國兒少暴露人數或通報分母，不能推算發生率。",
-    "收到未主動申請的驗證碼本身不證明帳號已遭控制；應由官方帳戶或客服確認。",
-    "家長應先協助保存證據及處理帳號與門號，不責罵孩子或公開其個資。"
+    "個案宣導沒有兒少接觸驗證碼的全國分母。",
+    "尚待兒少網路安全及電信專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "96b9132dee7eb2c55d250f65b35ef400baf3a8bf8618934e2ea3c7c9db2b3efe",
@@ -74,9 +73,11 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "兒少網路安全／數位素養",
-      "電信帳號安全與家庭照護"
-    ]
+      "兒少網路安全",
+      "電信及金融防詐"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源核對，尚未取得獨立專業審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "e9d3575f3b6585a485209c75c0a8b4f802b7fc1a2bc0c4d82e04738a2d547201",
@@ -101,33 +102,19 @@
   },
   "cost_time_benefit_assessment": "家庭情境演練與查看手機安全設定不需另購服務；實際帳號復原或電信申訴依業者流程辦理。",
   "legal_date_assessment": {
-    "checked_at": "2026-11-21",
-    "rules": [
-      {
-        "title": "保險代理人管理規則第35、61條",
-        "latest_amendment_at": "2026-09-30",
-        "effective_at": "現行第61條規定除明列條文及部分老人保障條款另定施行日外，本規則自發布日施行；2026-09-30修正未修改第35條，本文依查閱日現行第35條。",
-        "current_text_url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL006749",
-        "history_url": "https://law.fsc.gov.tw/LawContentSource.aspx?id=FL006749"
-      },
-      {
-        "title": "金融消費者保護法第9、10、13條",
-        "original_promulgation_at": "2011-06-29",
-        "initial_effective_at": "2011-12-30",
-        "latest_amendment_at": "2023-12-06",
-        "article_13_effective_date": "第13條不在2023-12-06修正條文清單；該次修正僅列第3、11-1、19條，三條依2023-12-21行政院令自2024-02-01施行；不得把此日期套用至第13條。",
-        "current_text_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226",
-        "history_url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=G0380226",
-        "effective_order_url": "https://gazette.nat.gov.tw/egFront/e_detail.do?metaid=145997",
-        "application": "引用現行第13條30日適當處理及60日申請評議期限；2024-02-01只適用該施行令列明的第3、11-1、19條。"
-      }
-    ]
+    "checked_at": "2026-12-18",
+    "assessment": "本篇使用電信及警政防詐衛教，未以個案宣導認定特定行為違法。",
+    "instrument": "警政署與刑事警察局防詐資訊",
+    "promulgated_at": null,
+    "effective_at": null,
+    "note": "個案公告日期非法律施行日。",
+    "effective_date_note": "未引用特定法規施行日。"
   },
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "be8b00cb6a9ef2152fd118f3483c11f9d4949b7bad1eb3f0bc59302636663212",
-    "after_sha256": "02e20d95447d0bd31308d7778c8c9d64c73e936b51735e6f4bf225e9770d86da",
-    "before_reader_sha256": "dd4066ec4c3d6edef19c85916371d6e9af73a78b50dacd72cf086c222486478b",
-    "after_reader_sha256": "84e32762c5799ae8b655216ed2b2ea1145f749e20bf72e0c162d5acb7a62ef8a"
-  }
+  "prior_review_sha256": "d22a9861dfe4d44589ad253a56490d4488d50c2c084026280931263d83892013",
+  "prior_source_reviewed_sha256": "02e20d95447d0bd31308d7778c8c9d64c73e936b51735e6f4bf225e9770d86da",
+  "prior_reviewed_at": "2026-11-21",
+  "prior_review_due_at": "2027-02-21",
+  "before_sha256": "02e20d95447d0bd31308d7778c8c9d64c73e936b51735e6f4bf225e9770d86da",
+  "after_sha256": "5db58637e19f6d1943587fb84ade56196640f4ccb52770ab863bb2bd5736a91b",
+  "taiwan_context": "收到未申請的驗證碼不代表帳戶已被控制，應核對實際門號服務及登入紀錄。"
 }

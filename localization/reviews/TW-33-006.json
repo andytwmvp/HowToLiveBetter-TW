@@ -1,0 +1,97 @@
+{
+  "id": "TW-33-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-18",
+  "review_due_at": "2027-03-18",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-006.md",
+  "target_sha256": "ba0d5896a19930dac3f9343375f1d05a1b1af32ce6eed1be70a6a1f67010521c",
+  "source_reviewed_sha256": "ba0d5896a19930dac3f9343375f1d05a1b1af32ce6eed1be70a6a1f67010521c",
+  "before_sha256": null,
+  "after_sha256": "ba0d5896a19930dac3f9343375f1d05a1b1af32ce6eed1be70a6a1f67010521c",
+  "source_bundle_path": "localization/tw-edition/sources/spinal-care-safety-20261218.json",
+  "source_bundle_sha256": "a156e7d9d1ec243d8686da1401f3fef66fe60ef3f34aae672ccc9d7d48d72fb2",
+  "source_checks": [
+    {
+      "source_id": "tw_spinal_mohw_medical",
+      "title": "衛福部：醫療照護與醫事查詢",
+      "url": "https://www.mohw.gov.tw/cp-189-207-1.html",
+      "claim": "提供醫事機構及醫事人員查詢入口。",
+      "supporting_passage": "編者摘要：提供醫事機構及醫事人員查詢入口。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_spinal_fda_udid",
+      "title": "食藥署：醫療器材許可證與登錄查詢",
+      "url": "https://udid.fda.gov.tw/ManageEquipmentSearch.aspx?sk=%2Fstati",
+      "claim": "提供醫療器材許可證、登錄資料查詢。",
+      "supporting_passage": "編者摘要：提供醫療器材許可證、登錄資料查詢。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw_spinal_fda_fake",
+      "title": "食藥署：未經證實的偏方",
+      "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=5049&id=19751",
+      "claim": "提醒勿輕信缺乏科學依據的偏方及神奇療效。",
+      "supporting_passage": "編者摘要：提醒勿輕信缺乏科學依據的偏方及神奇療效。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "ch17_165",
+      "title": "內政部警政署：165全民防騙網",
+      "url": "https://165.npa.gov.tw/",
+      "claim": "遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+      "supporting_passage": "編者摘要：遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+      "accessed_at": "2026-12-18",
+      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    }
+  ],
+  "localization_changes": "依臺灣身心障礙照護、心理支持與就醫服務獨立撰寫。",
+  "review_method": "重讀原題，核對醫療衛教、服務入口及原始研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "廣告宣稱與個別療效須分別評估，許可證登錄不代表可治癒疾病。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "19a7fbb866898d54fb41f9b23e1c6dfe46da0328c8e9dc855bc2f05ba1a08dc3",
+  "source_ids": [
+    "tw_spinal_mohw_medical",
+    "tw_spinal_fda_udid",
+    "tw_spinal_fda_fake",
+    "ch17_165"
+  ],
+  "frequency_assessment": "廣告宣稱與個別療效須分別評估，許可證登錄不代表可治癒疾病。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關臨床專科與護理專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "復健、泌尿、心理健康或社會照護專業，依條目適用"
+    ],
+    "status": "pending",
+    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "別買「能治好癱瘓、失明、耳聾」的療法和器械",
+    "reader_content_decision": "遇到宣稱能治好癱瘓或失明的療法，先查證再決定",
+    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
+    "reason": "依臺灣實際服務與臨床風險調整。"
+  },
+  "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-18",
+    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
