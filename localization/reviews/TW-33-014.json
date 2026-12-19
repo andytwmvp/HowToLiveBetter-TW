@@ -1,0 +1,77 @@
+{
+  "id": "TW-33-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-014.md",
+  "target_sha256": "ed1e24d39aaa984b703b8b64893fafb10d4d58b3cd5756d97b5a268562af532e",
+  "source_reviewed_sha256": "ed1e24d39aaa984b703b8b64893fafb10d4d58b3cd5756d97b5a268562af532e",
+  "before_sha256": null,
+  "after_sha256": "ed1e24d39aaa984b703b8b64893fafb10d4d58b3cd5756d97b5a268562af532e",
+  "source_bundle_path": "localization/tw-edition/sources/disability-employment-education-20261219.json",
+  "source_bundle_sha256": "d58f7aff6745c1acd7c72f8b0e5d5acba6e072f8ea1c20068aeccc7744f8070b",
+  "source_checks": [
+    {
+      "source_id": "disability_education",
+      "title": "教育部：特殊教育法",
+      "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009136",
+      "claim": "第25條禁止以身心障礙拒絕入學或應試，應提供合理調整。",
+      "supporting_passage": "編者摘要：第25條禁止以身心障礙拒絕入學或應試，應提供合理調整。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "disability_home_school",
+      "title": "臺北市：國民義務教育階段身心障礙學生申請在家教育鑑定審查計畫",
+      "url": "https://www.esut.tp.edu.tw/uploads/1760957631477d34wJVvO.pdf#page=1",
+      "claim": "臺北市在家教育須符資格，由法定代理人向設籍學校申請，經評估審議。",
+      "supporting_passage": "編者摘要：臺北市在家教育須符資格，由法定代理人向設籍學校申請，經評估審議。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "資格與程序依年度及個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "55498a50af8c23f55170f33e0f44dabd64008aa20620434845af5c053cc5befe",
+  "source_ids": [
+    "disability_education",
+    "disability_home_school"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動、稅務或教育專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、稅務與教育"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "殘疾孩子申請入學，學校不得拒收；到不了校的由教育局安排送教上門",
+    "reader_content_decision": "身心障礙學生入學與在家教育先洽學校",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及申請依年度與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行法規核對；115年度扣除額於114年11月27日公告，116年5月申報適用。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

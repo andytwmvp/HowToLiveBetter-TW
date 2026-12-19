@@ -1,0 +1,77 @@
+{
+  "id": "TW-33-013",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-013.md",
+  "target_sha256": "9de665738e0732191b957553f388dd69bbcca622e7bfd53606a6d75e41b4cb30",
+  "source_reviewed_sha256": "9de665738e0732191b957553f388dd69bbcca622e7bfd53606a6d75e41b4cb30",
+  "before_sha256": null,
+  "after_sha256": "9de665738e0732191b957553f388dd69bbcca622e7bfd53606a6d75e41b4cb30",
+  "source_bundle_path": "localization/tw-edition/sources/disability-employment-education-20261219.json",
+  "source_bundle_sha256": "d58f7aff6745c1acd7c72f8b0e5d5acba6e072f8ea1c20068aeccc7744f8070b",
+  "source_checks": [
+    {
+      "source_id": "disability_exam_law",
+      "title": "教育部：身心障礙學生考試服務辦法",
+      "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000679&kw=%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E6%B3%95",
+      "claim": "依個別需求申請考試服務，包含延長作答時間、點字及輔具。",
+      "supporting_passage": "編者摘要：依個別需求申請考試服務，包含延長作答時間、點字及輔具。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "disability_exam",
+      "title": "大考中心：特殊應考服務篇",
+      "url": "https://www.ceec.edu.tw/xcepaper/cont?qunit=0J066616271308361355&sid=0P261376608799952161&xsmsid=0J066588036013658199",
+      "claim": "115學年度範例依考試及身分申請，須查看當年度簡章與期限。",
+      "supporting_passage": "編者摘要：115學年度範例依考試及身分申請，須查看當年度簡章與期限。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "資格與程序依年度及個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3974912e71ebcb2755dd2b8fd311a849d1e412f71e3197fb00709f1949318305",
+  "source_ids": [
+    "disability_exam_law",
+    "disability_exam"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動、稅務或教育專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、稅務與教育"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "殘疾人參加高考可以申請合理便利，用盲文卷的考試時間加一半",
+    "reader_content_decision": "身心障礙考生依考試簡章申請應考服務",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及申請依年度與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行法規核對；115年度扣除額於114年11月27日公告，116年5月申報適用。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
