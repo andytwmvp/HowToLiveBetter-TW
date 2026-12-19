@@ -1,0 +1,107 @@
+{
+  "id": "TW-12-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-002.md",
+  "target_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
+  "source_reviewed_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
+  "before_sha256": null,
+  "after_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
+  "source_bundle_path": "localization/tw-edition/sources/enterprise-liability-20261219.json",
+  "source_bundle_sha256": "93cc085e71a43a176663d64b53fc4b94e95ceac3c6fee617c5651e407f65857c",
+  "source_checks": [
+    {
+      "source_id": "enterprise_guarantee",
+      "title": "全國法規資料庫：民法保證規定",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=739&pcode=B0000001",
+      "claim": "第739條定義保證契約，主債務人不履行時由保證人代負履行責任。",
+      "supporting_passage": "編者摘要：第739條定義保證契約，主債務人不履行時由保證人代負履行責任。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+    },
+    {
+      "source_id": "enterprise_guarantee_defense",
+      "title": "全國法規資料庫：民法第745條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=745&pcode=B0000001",
+      "claim": "一般保證人原則上可在對主債務人強制執行無效果前拒絕清償，第746條另有例外。",
+      "supporting_passage": "編者摘要：一般保證人原則上可在對主債務人強制執行無效果前拒絕清償，第746條另有例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+    },
+    {
+      "source_id": "enterprise_spouse",
+      "title": "全國法規資料庫：民法第1023條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1023&pcode=B0000001",
+      "claim": "夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+      "supporting_passage": "編者摘要：夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+    },
+    {
+      "source_id": "enterprise_bank",
+      "title": "全國法規資料庫：銀行法第12條之1",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12-1&pcode=G0380001",
+      "claim": "自用住宅及消費性放款不得要求連帶保證人，足額擔保時不得要求保證人；企業授信須另看適用規定。",
+      "supporting_passage": "編者摘要：自用住宅及消費性放款不得要求連帶保證人，足額擔保時不得要求保證人；企業授信須另看適用規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+    },
+    {
+      "source_id": "enterprise_guarantee_exceptions",
+      "title": "全國法規資料庫：民法第746條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=746&pcode=B0000001",
+      "claim": "保證人拋棄先訴抗辯權、主債務人受破產宣告或財產不足清償時，不得主張第745條權利。",
+      "supporting_passage": "編者摘要：保證人拋棄先訴抗辯權、主債務人受破產宣告或財產不足清償時，不得主張第745條權利。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱民法第746條。"
+    }
+  ],
+  "localization_changes": "依台灣創業環境及法律責任獨立撰寫。",
+  "review_method": "核對原題、主管機關資料與現行法規。",
+  "limits": [
+    "個案契約與責任須依具體事實判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "8de3d4061bcc6dd0eeeca04e2080d686bb813544f6ecfc09de98fa7e217d008a",
+  "source_ids": [
+    "enterprise_guarantee",
+    "enterprise_guarantee_defense",
+    "enterprise_spouse",
+    "enterprise_bank",
+    "enterprise_guarantee_exceptions"
+  ],
+  "frequency_assessment": "未找到可比較個人創業損失或借名爭議機率的全國統計，不以裁判件數推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及財務專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與財務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不給公司貸款籤個人擔保，配偶更不要跟著籤",
+    "reader_content_decision": "公司借款要求個人或配偶保證時先看契約",
+    "excluded_original_content": "不套用外地組織或保證制度。",
+    "reason": "依台灣法規調整。"
+  },
+  "cost_time_benefit_assessment": "資金與契約成本依個案核算，登記與專業諮詢費用另行確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規查核；個別條文施行日須依沿革確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
