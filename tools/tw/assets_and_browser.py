@@ -144,6 +144,30 @@ def run(render: bool,browser_test: bool) -> None:
                 assert card.locator('a').filter(has_text='本批核對').count()==0,'臺灣閱讀頁仍顯示內部批次文字：'+path
             result['checks'].append('網站、自我檢視與離線HTML的小標順序均與正式runtime一致；全部runtime文章可見，第2章每篇都可搜尋，且來源與站內連結正常。')
             from check_newborn_registration_browser import check_newborn_registration_browser
+            from check_enterprise_liability_browser import check_enterprise_liability_browser
+            result['checks'].extend(check_enterprise_liability_browser(page,context,url,review))
+            from check_food_business_browser import check_food_business_browser
+            result['checks'].extend(check_food_business_browser(page,context,url,review))
+            from check_care_autonomy_browser import check_care_autonomy_browser
+            result['checks'].extend(check_care_autonomy_browser(page,context,url,review))
+            from check_family_support_fertility_browser import check_family_support_fertility_browser
+            result['checks'].extend(check_family_support_fertility_browser(page,context,url,review))
+            from check_disability_employment_education_browser import check_disability_employment_education_browser
+            result['checks'].extend(check_disability_employment_education_browser(page,context,url,review))
+            from check_disability_access_support_browser import check_disability_access_support_browser
+            result['checks'].extend(check_disability_access_support_browser(page,context,url,review))
+            from check_disability_care_support_browser import check_disability_care_support_browser
+            result['checks'].extend(check_disability_care_support_browser(page,context,url,review))
+            from check_study_abroad_support_browser import check_study_abroad_support_browser
+            result['checks'].extend(check_study_abroad_support_browser(page,context,url,review))
+            from check_work_platform_support_browser import check_work_platform_support_browser
+            result['checks'].extend(check_work_platform_support_browser(page,context,url,review))
+            from check_child_school_support_browser import check_child_school_support_browser
+            result['checks'].extend(check_child_school_support_browser(page,context,url,review))
+            from check_child_vision_support_browser import check_child_vision_support_browser
+            result['checks'].extend(check_child_vision_support_browser(page,context,url,review))
+            from check_child_safety_support_browser import check_child_safety_support_browser
+            result['checks'].extend(check_child_safety_support_browser(page,context,url,review))
             from check_loss_family_support_browser import check_loss_family_support_browser
             result['checks'].extend(check_loss_family_support_browser(page,context,url,review))
             from check_major_loss_support_browser import check_major_loss_support_browser

@@ -1,0 +1,87 @@
+{
+  "id": "TW-31-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-014.md",
+  "target_sha256": "ae30cdb042faf4f7c148f35a82083c4f2ff837ddbb044fe5fdb55847db51fe00",
+  "source_reviewed_sha256": "ae30cdb042faf4f7c148f35a82083c4f2ff837ddbb044fe5fdb55847db51fe00",
+  "before_sha256": null,
+  "after_sha256": "ae30cdb042faf4f7c148f35a82083c4f2ff837ddbb044fe5fdb55847db51fe00",
+  "source_bundle_path": "localization/tw-edition/sources/work-platform-support-20261219.json",
+  "source_bundle_sha256": "d4d1092450af0f13e01b0d6a82c908957613ab0e5ae5a10fa32c9e9c9d992732",
+  "source_checks": [
+    {
+      "source_id": "platform_agent",
+      "title": "勞動部：私立就業服務機構查詢系統",
+      "url": "https://agent.wda.gov.tw/agentext/MainMenuExt.jsp",
+      "claim": "可查詢經許可的私立就業服務機構。",
+      "supporting_passage": "編者摘要：可查詢經許可的私立就業服務機構。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規及服務說明。"
+    },
+    {
+      "source_id": "platform_boca",
+      "title": "外交部領事事務局：海外度假打工指南",
+      "url": "https://www.boca.gov.tw/dl-4177-cd46edcf313f4bc298bb5fbd6ca74382.html#page=76",
+      "claim": "媒合國人海外工作應由合法私立就業服務機構辦理，並確認契約與勞動條件。",
+      "supporting_passage": "編者摘要：媒合國人海外工作應由合法私立就業服務機構辦理，並確認契約與勞動條件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規及服務說明。"
+    },
+    {
+      "source_id": "platform_overseas_fraud",
+      "title": "警政署：海外求職詐騙與165",
+      "url": "https://www.npa.gov.tw/ch/app/news/view?id=2139&module=news&serno=ac2042e1-5ff9-4eb7-b804-479b959d82a2",
+      "claim": "警方提醒海外求職有疑義可撥165，並可查閱外交部海外求職陷阱資訊。",
+      "supporting_passage": "編者摘要：警方提醒海外求職有疑義可撥165，並可查閱外交部海外求職陷阱資訊。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱警政署公開說明。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案投保、法律與稅務須由主管機關或專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "56d674f1414533445f0b6ef28199475c21dbaba037bbfe6c4b395ac3c96c1833",
+  "source_ids": [
+    "platform_agent",
+    "platform_boca",
+    "platform_overseas_fraud"
+  ],
+  "frequency_assessment": "未取得可代表本文個別工作型態的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動、法律及稅務專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、法律、稅務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "想出國打工，先查這家公司有沒有對外勞務合作經營資格：它不得向你收押金",
+    "reader_content_decision": "透過仲介赴海外工作前查驗許可",
+    "excluded_original_content": "不採用外地制度與固定金額。",
+    "reason": "依台灣制度與證據調整。"
+  },
+  "cost_time_benefit_assessment": "保費、申報與服務費用依適用身分及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "外送專法2026年1月21日公布，7月21日施行。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

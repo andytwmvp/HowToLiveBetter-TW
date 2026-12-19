@@ -1,0 +1,77 @@
+{
+  "id": "TW-30-013",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-013.md",
+  "target_sha256": "32c49e7af2f4069a13daad6be450a2b1b9d59e02283a75b8423468dbd162e397",
+  "source_reviewed_sha256": "32c49e7af2f4069a13daad6be450a2b1b9d59e02283a75b8423468dbd162e397",
+  "before_sha256": null,
+  "after_sha256": "32c49e7af2f4069a13daad6be450a2b1b9d59e02283a75b8423468dbd162e397",
+  "source_bundle_path": "localization/tw-edition/sources/child-school-support-20261219.json",
+  "source_bundle_sha256": "36e99b1af1a62f2b94922642bb77de8c00e7373165ed2a764cd54afaaa4ebd1c",
+  "source_checks": [
+    {
+      "source_id": "school_oral_service",
+      "title": "衛福部：國小學童窩溝封填補助服務方案",
+      "url": "https://www.mohw.gov.tw/dl-103177-0c494a8b-c86c-4533-aea2-9532a3b9fbc8.html#page=23",
+      "claim": "補助年齡以72至144個月計，第一大臼齒完全萌出後由牙醫評估，封填後6及12個月追蹤。",
+      "supporting_passage": "編者摘要：補助年齡以72至144個月計，第一大臼齒完全萌出後由牙醫評估，封填後6及12個月追蹤。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+    },
+    {
+      "source_id": "school_oral_date",
+      "title": "衛福部：窩溝封填補助年齡調整",
+      "url": "https://dep.mohw.gov.tw/pro/fp-2731-74036-120.html",
+      "claim": "自2022年9月1日起，窩溝封填補助年齡由6至9歲放寬至6至12歲。",
+      "supporting_passage": "編者摘要：自2022年9月1日起，窩溝封填補助年齡由6至9歲放寬至6至12歲。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+    }
+  ],
+  "localization_changes": "依台灣制度及生活情境獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "醫療、學籍與補助資格須個別確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "17175e4371df3a2f58c9185b0c70630e12f54a13ac8fafb4f1d20eb83fb72e9f",
+  "source_ids": [
+    "school_oral_service",
+    "school_oral_date"
+  ],
+  "frequency_assessment": "未找到與本文個別情境一致的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "教育、兒童醫療與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "恆磨牙長出來以後做窩溝封閉",
+    "reader_content_decision": "第一大臼齒長出後，詢問牙醫是否適合窩溝封填",
+    "excluded_original_content": "不採用不適用台灣的制度及絕對化建議。",
+    "reason": "依台灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "服務時程與費用依實際院所及學校公告。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "學籍及評量依現行法規；封填補助年齡自2022-09-01調整。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
