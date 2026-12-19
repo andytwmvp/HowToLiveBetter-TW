@@ -1,0 +1,97 @@
+{
+  "id": "TW-30-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-017.md",
+  "target_sha256": "ded88c7007cf396ddb69dc5ca293425396cb04fdb5a036502d85e61fc30fa8fb",
+  "source_reviewed_sha256": "ded88c7007cf396ddb69dc5ca293425396cb04fdb5a036502d85e61fc30fa8fb",
+  "before_sha256": null,
+  "after_sha256": "ded88c7007cf396ddb69dc5ca293425396cb04fdb5a036502d85e61fc30fa8fb",
+  "source_bundle_path": "localization/tw-edition/sources/child-safety-support-20261219.json",
+  "source_bundle_sha256": "fec70792f038438e1e8805ae8142c01020fa025b01b3cf22487e592669353cb6",
+  "source_checks": [
+    {
+      "source_id": "child_positive",
+      "title": "教育部人權教育資源網：正向教養",
+      "url": "https://hre.pro.edu.tw/society/5236",
+      "claim": "親職可透過指導、設限、練習與解決問題，避免暴力或羞辱。",
+      "supporting_passage": "編者摘要：親職可透過指導、設限、練習與解決問題，避免暴力或羞辱。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "child_parenting_law",
+      "title": "家庭教育法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080050",
+      "claim": "家庭教育包含親職教育，地方及學校可提供相關服務。",
+      "supporting_passage": "編者摘要：家庭教育包含親職教育，地方及學校可提供相關服務。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "child_parent_law",
+      "title": "兒少權益保障法第49條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=49&pcode=D0050001",
+      "claim": "任何人不得對兒少身心虐待。",
+      "supporting_passage": "編者摘要：任何人不得對兒少身心虐待。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "loss_violence",
+      "title": "衛福部：家暴防治",
+      "url": "https://www.mohw.gov.tw/cp-190-231-1.html",
+      "claim": "家庭暴力當下優先安全、110報警，113提供諮詢通報及轉介。",
+      "supporting_passage": "編者摘要：家庭暴力當下優先安全、110報警，113提供諮詢通報及轉介。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案風險、法律與服務資格須由專業人員或主管機關確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "58bfd29aae566884dc18685e1c169affcdee801fa264c97b09f738d2c118fda9",
+  "source_ids": [
+    "child_positive",
+    "child_parenting_law",
+    "child_parent_law",
+    "loss_violence"
+  ],
+  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療、教育或法律專業人員依適用範圍獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒少醫療、教育與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對臺灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孩子難管、自己總忍不住打罵，去上一期教具體做法的家長課",
+    "reader_content_decision": "照顧者常忍不住打罵時，尋求親職支持",
+    "excluded_original_content": "不適用的制度或絕對化建議不採用。",
+    "reason": "依臺灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規與施行日依來源核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
