@@ -1,4 +1,4 @@
-"""核對兒少安全文章在各閱讀出口的正文、來源與搜尋。"""
+"""核對身心障礙與照護文章在各閱讀出口的正文、來源與搜尋。"""
 from review_contract import ROOT, validate_runtime
 from body_renderer import body_blocks, reader_visible_text
 
