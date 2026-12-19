@@ -1,0 +1,87 @@
+{
+  "id": "TW-27-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-002.md",
+  "target_sha256": "fd8df2bbf2d20fbf51f25ff946c7c971501c8d6874d72e89eed2e0adbbc1b29e",
+  "source_reviewed_sha256": "fd8df2bbf2d20fbf51f25ff946c7c971501c8d6874d72e89eed2e0adbbc1b29e",
+  "before_sha256": null,
+  "after_sha256": "fd8df2bbf2d20fbf51f25ff946c7c971501c8d6874d72e89eed2e0adbbc1b29e",
+  "source_bundle_path": "localization/tw-edition/sources/birth-choices-20261219.json",
+  "source_bundle_sha256": "9fda931da7caf8b3ce3baaa0eabd4ece08265fb50b3b99984c6565304c2d9cfa",
+  "source_checks": [
+    {
+      "source_id": "tw27_hpa_visits",
+      "title": "國民健康署：懷孕三階段產檢時間表",
+      "url": "https://mammy.hpa.gov.tw/Articles/14/3547",
+      "claim": "公費產檢14次，依孕週安排並評估血壓、體重、胎心音及檢驗。",
+      "supporting_passage": "編者摘要：公費產檢14次，依孕週安排並評估血壓、體重、胎心音及檢驗。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_hpa_handbook",
+      "title": "國民健康署：孕婦產檢服務說明",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19370",
+      "claim": "確認懷孕後院所發給健康手冊，攜手冊及健保卡至健保特約產檢院所。",
+      "supporting_passage": "編者摘要：確認懷孕後院所發給健康手冊，攜手冊及健保卡至健保特約產檢院所。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_hpa_ultrasound",
+      "title": "國民健康署：孕期三次超音波",
+      "url": "https://mammy.hpa.gov.tw/Articles/17/3583",
+      "claim": "常規超音波3次，檢查範圍與時點依孕週，不能排除所有異常。",
+      "supporting_passage": "編者摘要：常規超音波3次，檢查範圍與時點依孕週，不能排除所有異常。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    }
+  ],
+  "localization_changes": "依臺灣孕產照護與給付制度獨立撰寫。",
+  "review_method": "重讀原題並查閱官方資料與研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "公費項目不涵蓋所有檢查，額外檢查依孕況評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "90e6929e9730d28ff35bab0e9c5ed63ab08ec746edf3bbf16e334617254f5541",
+  "source_ids": [
+    "tw27_hpa_visits",
+    "tw27_hpa_handbook",
+    "tw27_hpa_ultrasound"
+  ],
+  "frequency_assessment": "公費項目不涵蓋所有檢查，額外檢查依孕況評估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待婦產科、麻醉科或勞動法規相關專業人員依主題獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產照護與相關專業"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孕 13 周前去社區衛生服務中心建《母子健康手冊》，把免費產檢額度用掉",
+    "reader_content_decision": "確認懷孕後按時產檢，攜帶孕婦健康手冊與健保卡",
+    "excluded_original_content": "外地制度及未經查核的絕對敘述不採用。",
+    "reason": "以臺灣服務、資格與研究適用限制為準。"
+  },
+  "cost_time_benefit_assessment": "依孕況、院所與投保身分確認費用及適用資格。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教及服務說明，適用項目依主管機關公告。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
