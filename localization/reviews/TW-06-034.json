@@ -1,0 +1,114 @@
+{
+  "id": "TW-06-034",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-034.md",
+  "target_sha256": "06d2d9e90d7ae953745e02ca72f4abf8d69d0416bd0f306d1700e96991c7db60",
+  "source_reviewed_sha256": "06d2d9e90d7ae953745e02ca72f4abf8d69d0416bd0f306d1700e96991c7db60",
+  "before_sha256": null,
+  "after_sha256": "06d2d9e90d7ae953745e02ca72f4abf8d69d0416bd0f306d1700e96991c7db60",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-and-sleep-20261220.json",
+  "source_bundle_sha256": "4950a65cc10b792c3200ec4faec3de7ce1925365008d3f8f6a3a1dbe5f35b130",
+  "source_checks": [
+    {
+      "source_id": "prev_melatonin",
+      "title": "褪黑激素治療原發性睡眠障礙統合分析",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3656905/",
+      "claim": "2013年19項試驗共1683人，入睡時間平均縮短7.06分鐘，研究涵蓋不同年齡與原發性睡眠障礙。",
+      "supporting_passage": "編者摘要：2013年19項試驗共1683人，入睡時間平均縮短7.06分鐘，研究涵蓋不同年齡與原發性睡眠障礙。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "prev_fda_sleep",
+      "title": "食藥署：吃褪黑激素能幫助睡眠嗎？",
+      "url": "https://www.fda.gov.tw/TC/newsContent.aspx?id=28747",
+      "claim": "褪黑激素療效仍需更多研究，在台灣屬藥品管理，勿自行購買來路不明產品。",
+      "supporting_passage": "編者摘要：褪黑激素療效仍需更多研究，在台灣屬藥品管理，勿自行購買來路不明產品。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "prev_cbt_tw",
+      "title": "彰化縣衛生局：睡眠認知行為治療",
+      "url": "https://www.chshb.gov.tw/node/219115824",
+      "claim": "失眠治療可先採認知行為治療，包含睡眠日記及調整睡眠行為。",
+      "supporting_passage": "編者摘要：失眠治療可先採認知行為治療，包含睡眠日記及調整睡眠行為。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "prev_annan",
+      "title": "台南市立安南醫院：失眠非藥物治療的原則",
+      "url": "https://www.tmanh.org.tw/HealthEdus/Detail?no=5234",
+      "claim": "認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+      "supporting_passage": "編者摘要：認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣健檢、就醫與生活情境獨立撰寫。",
+  "review_method": "核對主管機關與專業來源及適用範圍。",
+  "limits": [
+    "個案診療與法律判斷須由相關專業人員進行。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "9ac2cd7d1a07451025937ff1dbbdafcfe75e30cf85e8d6b290f35d998196847c",
+  "source_ids": [
+    "prev_melatonin",
+    "prev_fda_sleep",
+    "prev_cbt_tw",
+    "prev_annan"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "topic": "褪黑激素與入睡時間",
+      "value": "平均縮短7.06分鐘，95%信賴區間4.37至9.75分鐘",
+      "unit": "分鐘",
+      "period": "2013年統合分析",
+      "geographic_scope": "國際試驗",
+      "population": "原發性睡眠障礙成人與兒童，19項試驗共1683人",
+      "numerator": "不適用，連續變數的加權平均差",
+      "denominator": "納入研究參與者1683人，非發生率分母",
+      "event_definition": "褪黑激素與安慰劑相比的入睡潛伏時間",
+      "data_type": "隨機安慰劑對照試驗統合分析",
+      "limitations": "研究對象及療程不同，平均差不代表個人療效，也非台灣發生率。",
+      "source_ids": [
+        "prev_melatonin"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據補充風險界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要指望長期失眠靠吃褪黑素治好，它平均只讓人早睡著約 7 分鐘，先做失眠的認知行為治療",
+    "reader_content_decision": "長期失眠先評估原因，討論睡眠認知行為治療",
+    "excluded_original_content": "避免將原題概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依院所、給付及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

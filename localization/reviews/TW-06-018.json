@@ -1,0 +1,87 @@
+{
+  "id": "TW-06-018",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-018.md",
+  "target_sha256": "4b1b9d12ff08719994a477c9157d61addabbd4f2ea4a6833d33d3d9c14bce819",
+  "source_reviewed_sha256": "4b1b9d12ff08719994a477c9157d61addabbd4f2ea4a6833d33d3d9c14bce819",
+  "before_sha256": null,
+  "after_sha256": "4b1b9d12ff08719994a477c9157d61addabbd4f2ea4a6833d33d3d9c14bce819",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-and-sleep-20261220.json",
+  "source_bundle_sha256": "4950a65cc10b792c3200ec4faec3de7ce1925365008d3f8f6a3a1dbe5f35b130",
+  "source_checks": [
+    {
+      "source_id": "prev_hpa",
+      "title": "國健署：癌症篩檢訊息",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=612&pid=1102&sid=11389",
+      "claim": "國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
+      "supporting_passage": "編者摘要：國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "prev_markers",
+      "title": "臺大醫院：聰明看待腫瘤標記檢查",
+      "url": "https://hmcportal.ntuh.gov.tw/yl/editor/assetmanager/Assets/%E8%81%B0%E6%98%8E%E7%9C%8B%E5%BE%85%E8%85%AB%E7%98%A4%E6%A8%99%E8%A8%98%E6%AA%A2%E6%9F%A5.pdf#page=3",
+      "claim": "腫瘤標記可能有偽陽性及偽陰性，須配合醫師評估與其他檢查。",
+      "supporting_passage": "編者摘要：腫瘤標記可能有偽陽性及偽陰性，須配合醫師評估與其他檢查。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "prev_pet",
+      "title": "臺大醫院：健檢數據無異常真的無異常？",
+      "url": "https://epaper.ntuh.gov.tw/health/202501/project_2.html",
+      "claim": "全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
+      "supporting_passage": "編者摘要：全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣健檢、就醫與生活情境獨立撰寫。",
+  "review_method": "核對主管機關與專業來源及適用範圍。",
+  "limits": [
+    "個案診療與法律判斷須由相關專業人員進行。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "62f4f5908fddbe62d1ac6d8958f72298bb0143c29033de9ba7a71569a5f89293",
+  "source_ids": [
+    "prev_hpa",
+    "prev_markers",
+    "prev_pet"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據補充風險界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要靠通用體檢套餐防病，按年齡性別做那幾項有證據的篩查",
+    "reader_content_decision": "健檢依風險選項目，異常結果要追蹤",
+    "excluded_original_content": "避免將原題概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依院所、給付及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

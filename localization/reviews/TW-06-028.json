@@ -1,0 +1,97 @@
+{
+  "id": "TW-06-028",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-028.md",
+  "target_sha256": "ec7621288995b8d81a374bb1a134245be93e93aa8b43f5c11b79747b55873310",
+  "source_reviewed_sha256": "ec7621288995b8d81a374bb1a134245be93e93aa8b43f5c11b79747b55873310",
+  "before_sha256": null,
+  "after_sha256": "ec7621288995b8d81a374bb1a134245be93e93aa8b43f5c11b79747b55873310",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-and-sleep-20261220.json",
+  "source_bundle_sha256": "4950a65cc10b792c3200ec4faec3de7ce1925365008d3f8f6a3a1dbe5f35b130",
+  "source_checks": [
+    {
+      "source_id": "prev_sexuality",
+      "title": "衛福部2018年性傾向扭轉函釋",
+      "url": "https://www.cmu.edu.tw/file.php?attach=201807311556361.pdf&fn=1070222%E6%80%A7%E5%82%BE%E5%90%91%E6%89%AD%E8%BD%89%E6%B2%BB%E7%99%82#page=1",
+      "claim": "衛福部指出性傾向不是疾病，扭轉行為應依實際事實判斷是否違反相關法規。",
+      "supporting_passage": "編者摘要：衛福部指出性傾向不是疾病，扭轉行為應依實際事實判斷是否違反相關法規。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "prev_mdlaw",
+      "title": "全國法規資料庫：醫師法第28條之4",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=28-4&pcode=L0020001",
+      "claim": "醫師執行中央主管機關規定不得執行之醫療行為，涉及醫師法第28條之4。",
+      "supporting_passage": "編者摘要：醫師執行中央主管機關規定不得執行之醫療行為，涉及醫師法第28條之4。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "prev_child",
+      "title": "衛福部：兒少保護",
+      "url": "https://www.mohw.gov.tw/fp-190-233-1.html",
+      "claim": "兒少疑似受虐或性剝削可通報，113提供保護諮詢。",
+      "supporting_passage": "編者摘要：兒少疑似受虐或性剝削可通報，113提供保護諮詢。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱衛福部兒少保護頁面。"
+    },
+    {
+      "source_id": "prev_medlaw_history",
+      "title": "總統府公報：2002年修正醫師法",
+      "url": "https://www.president.gov.tw/Page/294/34755",
+      "claim": "2002年修正公布的醫師法第28條之4列有執行中央主管機關規定不得執行之醫療行為。",
+      "supporting_passage": "編者摘要：2002年修正公布的醫師法第28條之4列有執行中央主管機關規定不得執行之醫療行為。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱總統府公報與全國法規資料庫沿革。"
+    }
+  ],
+  "localization_changes": "依台灣健檢、就醫與生活情境獨立撰寫。",
+  "review_method": "核對主管機關與專業來源及適用範圍。",
+  "limits": [
+    "個案診療與法律判斷須由相關專業人員進行。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "0c1cb6368d5f8902b6081f509e9025d6303b2c8520c3975695b7bd5551185f49",
+  "source_ids": [
+    "prev_sexuality",
+    "prev_mdlaw",
+    "prev_child",
+    "prev_medlaw_history"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據補充風險界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要花錢做「性取向矯正」「同性戀治療」，也不要把家裡人送去",
+    "reader_content_decision": "性傾向不需要矯正，遇到強迫應尋求協助",
+    "excluded_original_content": "避免將原題概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依院所、給付及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "第28條之4於2002年修正公布，依醫師法第43條及中央法規標準法第13條計算生效日。2018年函釋說明性傾向扭轉不屬醫療行為，是否違法依個案事實判斷。",
+    "promulgated_at": "2002-01-16",
+    "effective_at": "2002-01-18"
+  }
+}
