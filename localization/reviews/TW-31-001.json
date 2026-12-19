@@ -1,0 +1,87 @@
+{
+  "id": "TW-31-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-001.md",
+  "target_sha256": "4b1e608b97701e5d286b111e79b5afaff6248645195862ff173683ab16377600",
+  "source_reviewed_sha256": "4b1e608b97701e5d286b111e79b5afaff6248645195862ff173683ab16377600",
+  "before_sha256": null,
+  "after_sha256": "4b1e608b97701e5d286b111e79b5afaff6248645195862ff173683ab16377600",
+  "source_bundle_path": "localization/tw-edition/sources/career-education-rights-20261220.json",
+  "source_bundle_sha256": "f8a5455a0c8cadf557e1eadb947f868c28b9cbcfbfc644e2c7a2b98e8ad00282",
+  "source_checks": [
+    {
+      "source_id": "ce_exam",
+      "title": "全國法規資料庫：公務人員考試法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=R0030001",
+      "claim": "第9、12條規定應考資格與特考條件依相關規定辦理。",
+      "supporting_passage": "編者摘要：第9、12條規定應考資格與特考條件依相關規定辦理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    },
+    {
+      "source_id": "ce_moex",
+      "title": "考選部：高普初考應考資格",
+      "url": "https://wwwc.moex.gov.tw/main/Questions/wfrmQuestions.aspx?menu_id=72&questions_id=423",
+      "claim": "各等級及類科學歷與其他資格不同，應查各該考試規則。",
+      "supporting_passage": "編者摘要：各等級及類科學歷與其他資格不同，應查各該考試規則。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    },
+    {
+      "source_id": "ce_grad",
+      "title": "考選部：應屆畢業生附條件應考",
+      "url": "https://wwwc.moex.gov.tw/main/Questions/wfrmQuestions.aspx?menu_id=72&questions_id=387",
+      "claim": "應屆畢業生得依規定申請附條件應考，須依限補繳證書。",
+      "supporting_passage": "編者摘要：應屆畢業生得依規定申請附條件應考，須依限補繳證書。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "資格、聘任及契約以適用年度公告和個案規定為準。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "2c8d9a7208f344781af624acdd60803ac1a4c642d546c6b47ddd14cb15a87560",
+  "source_ids": [
+    "ce_exam",
+    "ce_moex",
+    "ce_grad"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "先把門檻對一遍：十二條路的年齡和學歷要求大多都是明文寫死的",
+    "reader_content_decision": "報考公職先核對學歷與各類科資格",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "公務人員考試法2023年11月29日修正公布；各考試資格仍須核對當年度規則與簡章。",
+    "promulgated_at": "2023-11-29",
+    "effective_at": null
+  }
+}

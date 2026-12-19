@@ -75480,6 +75480,164 @@
       "source_reviewed_sha256": "a7dd7963199d49203265ccb6e383a9accaf11cffcc1e2c68e9e5b32d3e9b0434",
       "taiwan_context": "台灣讀者可向家醫科、身心科或睡眠門診詢問評估及治療。",
       "changes": "核對睡前活動、失眠評估與治療界線，補充受訓人員安排認知行為治療，更新失效來源。"
+    },
+    {
+      "id": "TW-13-012",
+      "title": "大量出血先打119並持續加壓；四肢危及生命且加壓無效時，評估使用止血帶",
+      "before_sha256": "851b5a756f22e4ef48248215e85d2cc2655b5850711593b761f62957e7a40ee9",
+      "after_sha256": "da1e470915bc9329180f3c1c16abb74bfdb46f1896a5fd02804dddc1d1d8fb6e",
+      "prior_revision": "bc02fddd0e95aec2f172a635c47d82501620cdb5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "51d0e709cbab8bfc5a39edf52632d919fcd640264f98dce64a9982900479c249",
+      "prior_source_reviewed_sha256": "819782cf67f025851652f7d3b24dec6eeff9de6f1945dc7c3bb82d8a57f48697",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_due_at": "2027-02-22",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch13_bleeding_mnd",
+        "firstaid_ifrc_2025_chest_abdomen"
+      ],
+      "previous_source_ids": [
+        "ch13_bleeding_mnd"
+      ],
+      "new_source_ids": [
+        "firstaid_ifrc_2025_chest_abdomen"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_bleeding_mnd"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_bleeding_mnd",
+          "title": "國防部全民安全指引：傷患處理與大量出血",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
+          "supporting_passage": "編者摘要：大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
+        },
+        {
+          "source_id": "firstaid_ifrc_2025_chest_abdomen",
+          "title": "國際紅十字會與紅新月會聯合會：2025年急救指引",
+          "url": "https://www.ifrc.org/sites/default/files/2026-03/IFRC%20International%20First%20Aid%2C%20Resuscitation%20and%20Education%20Guidelines%202025.pdf#page=267",
+          "claim": "第266至268頁說明開放性胸傷不可密封，腹部外露器官不推回並可用乾淨濕敷料覆蓋；嵌入物應穩定。",
+          "supporting_passage": "編者摘要：第266至268頁說明開放性胸傷不可密封，腹部外露器官不推回並可用乾淨濕敷料覆蓋；嵌入物應穩定。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
+        }
+      ],
+      "frequency_assessment": "未取得全國相同定義傷勢與暴露分母，不以整體外傷統計推算個人機率。",
+      "statistics_assessed": [],
+      "limits": [
+        "國防部頁面未標示單次修訂日期，本輪按2026-11-22公開版本逐項查核；現場有疑問時依119派遣員指示。",
+        "尚無具一致嚴重外部出血定義及暴露分母的全國統計，不能估算個人機率；本文不涵蓋內出血或取代專業救護訓練。",
+        "尚未取得急診、外傷照護、消防救護或急救訓練專業的獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "急診外傷",
+          "消防緊急救護",
+          "急救訓練"
+        ],
+        "status": "pending",
+        "reason": "尚待具名獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-012.json",
+      "review_sha256": "37824c8de7f7dfbf20e1ffc3c1776bb4dc39f7dcdf8a85918851b05917509a26",
+      "source_reviewed_sha256": "da1e470915bc9329180f3c1c16abb74bfdb46f1896a5fd02804dddc1d1d8fb6e",
+      "taiwan_context": "車禍、居家及工作場所外傷先打119，依傷口位置分流。",
+      "changes": "區分開放性胸傷不可密封與腹部組織外露不可推回，補充局部出血處置。"
+    },
+    {
+      "id": "TW-13-040",
+      "title": "刀、玻璃或鋼筋刺入身體別拔除，穩住異物並撥119",
+      "before_sha256": "b988b7dde03cad02ab67a327879e75a53837de33eed0e919465a2b8787b53c31",
+      "after_sha256": "d26d1a72a42913543c8fd69a545ac0a6d723ba2b42e2eff36c90d42831d12d2d",
+      "prior_revision": "bc02fddd0e95aec2f172a635c47d82501620cdb5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "679ef22294ab61c5e71ad9ab54ee349e3bcad4fc3c90a0247b3e43fff83f4418",
+      "prior_source_reviewed_sha256": "b988b7dde03cad02ab67a327879e75a53837de33eed0e919465a2b8787b53c31",
+      "prior_reviewed_at": "2026-11-05",
+      "prior_review_due_at": "2027-02-05",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "ch13_impaled_tainan",
+        "ch13_bleeding_mnd",
+        "firstaid_ifrc_2025_chest_abdomen"
+      ],
+      "previous_source_ids": [
+        "ch13_impaled_tainan",
+        "ch13_bleeding_mnd"
+      ],
+      "new_source_ids": [
+        "firstaid_ifrc_2025_chest_abdomen"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_impaled_tainan",
+        "ch13_bleeding_mnd"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_impaled_tainan",
+          "title": "臺南市消防局：如何止血與刺入異物",
+          "url": "https://119.tainan.gov.tw/News_Content.aspx?n=25539&s=8545256",
+          "claim": "2026年更新的消防局止血教學指出鐵釘、玻璃刺入不可擅自拔除，應穩定並用布料固定周圍。",
+          "supporting_passage": "編者摘要：2026年更新的消防局止血教學指出鐵釘、玻璃刺入不可擅自拔除，應穩定並用布料固定周圍。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
+        },
+        {
+          "source_id": "ch13_bleeding_mnd",
+          "title": "國防部全民安全指引：傷患處理與大量出血",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
+          "supporting_passage": "編者摘要：大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
+        },
+        {
+          "source_id": "firstaid_ifrc_2025_chest_abdomen",
+          "title": "國際紅十字會與紅新月會聯合會：2025年急救指引",
+          "url": "https://www.ifrc.org/sites/default/files/2026-03/IFRC%20International%20First%20Aid%2C%20Resuscitation%20and%20Education%20Guidelines%202025.pdf#page=267",
+          "claim": "第266至268頁說明開放性胸傷不可密封，腹部外露器官不推回並可用乾淨濕敷料覆蓋；嵌入物應穩定。",
+          "supporting_passage": "編者摘要：第266至268頁說明開放性胸傷不可密封，腹部外露器官不推回並可用乾淨濕敷料覆蓋；嵌入物應穩定。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
+        }
+      ],
+      "frequency_assessment": "未取得全國相同定義傷勢與暴露分母，不以整體外傷統計推算個人機率。",
+      "statistics_assessed": [],
+      "limits": [
+        "沒有可用全國發生率；依異物部位及119派遣處置，不拔除，也不套用眼球或頸部方法。",
+        "缺少全國同口徑穿刺異物事故與暴露分母；急救細節須以119派遣及現場救援指示為準。",
+        "未取得急診、外傷或消防救護專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "急診外傷",
+          "消防緊急救護",
+          "急救訓練"
+        ],
+        "status": "pending",
+        "reason": "尚待具名獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-040.json",
+      "review_sha256": "63af47a56684ff233c8956fc51d2cb7fa7e0292a4f7e68263a121b05687bcdb7",
+      "source_reviewed_sha256": "d26d1a72a42913543c8fd69a545ac0a6d723ba2b42e2eff36c90d42831d12d2d",
+      "taiwan_context": "車禍、居家及工作場所外傷先打119，依傷口位置分流。",
+      "changes": "區分開放性胸傷不可密封與腹部組織外露不可推回，補充局部出血處置。"
     }
   ],
   "reader_copy_cleanups": [

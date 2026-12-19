@@ -1,0 +1,97 @@
+{
+  "id": "TW-31-005",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-005.md",
+  "target_sha256": "db2cc539f891e1a2337de38bd437c30410e8e57c1e14d95b803b8efff968bb92",
+  "source_reviewed_sha256": "db2cc539f891e1a2337de38bd437c30410e8e57c1e14d95b803b8efff968bb92",
+  "before_sha256": null,
+  "after_sha256": "db2cc539f891e1a2337de38bd437c30410e8e57c1e14d95b803b8efff968bb92",
+  "source_bundle_path": "localization/tw-edition/sources/public-career-paths-20261220.json",
+  "source_bundle_sha256": "08ff9a1bb0c846bcd5528c43f5281c076ad030917d01af0a129eb78f7b44a92e",
+  "source_checks": [
+    {
+      "source_id": "pc_vet",
+      "title": "全國法規資料庫：國軍退除役官兵輔導條例施行細則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0150002",
+      "claim": "第2條及第2條之1規範志願服役年限與分類，第2條另列特殊情形。",
+      "supporting_passage": "編者摘要：第2條及第2條之1規範志願服役年限與分類，第2條另列特殊情形。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及服務說明，核對適用範圍。"
+    },
+    {
+      "source_id": "ss_vac",
+      "title": "全國法規資料庫：國軍退除役官兵輔導條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0150001",
+      "claim": "第2條定義適用退除役官兵，單純服完義務役不當然符合各項退輔資格。",
+      "supporting_passage": "編者摘要：第2條定義適用退除役官兵，單純服完義務役不當然符合各項退輔資格。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及服務說明，核對適用範圍。"
+    },
+    {
+      "source_id": "pc_vac",
+      "title": "退輔會：外介就業",
+      "url": "https://www.vac.gov.tw/vac_service/kaosiung/cp-3132-59835-1.html",
+      "claim": "榮服處提供就業推介、職涯諮詢及就業媒合。",
+      "supporting_passage": "編者摘要：榮服處提供就業推介、職涯諮詢及就業媒合。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及服務說明，核對適用範圍。"
+    },
+    {
+      "source_id": "pc_allowance",
+      "title": "全國法規資料庫：促進退除役官兵穩定就業津貼發給辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0150120",
+      "claim": "第7條規定推介就業津貼的介紹卡與連續就業期間，第12條列申請文件。",
+      "supporting_passage": "編者摘要：第7條規定推介就業津貼的介紹卡與連續就業期間，第12條列申請文件。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告。"
+    }
+  ],
+  "localization_changes": "依台灣制度及服務流程獨立撰寫。",
+  "review_method": "核對來源條文與實際服務範圍。",
+  "limits": [
+    "資格、待遇及服務依適用規定與個案公告確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6aaba7b79c47fe182d67c7140b22f91c138b2764de848b571797ee296106e3b9",
+  "source_ids": [
+    "pc_vet",
+    "ss_vac",
+    "pc_vac",
+    "pc_allowance"
+  ],
+  "frequency_assessment": "本篇為資格與程序指引，無適用的個人事件發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待制度專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "制度與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題生活需求，依台灣制度獨立核對。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "退役後只有六種情況由政府安排工作；自主就業的 30 日內必須報到",
+    "reader_content_decision": "退伍後先確認退輔資格與就業服務",
+    "excluded_original_content": "外地制度與資格不直接套用。",
+    "reason": "依台灣現行規定及服務調整。"
+  },
+  "cost_time_benefit_assessment": "費用及辦理時間依受理單位公告確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "津貼辦法2026年8月28日修正；退輔資格及各項津貼依個案規定審核。",
+    "promulgated_at": "2026-08-28",
+    "effective_at": null
+  }
+}

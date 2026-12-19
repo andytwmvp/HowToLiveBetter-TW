@@ -1,0 +1,77 @@
+{
+  "id": "TW-31-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-008.md",
+  "target_sha256": "b5fc6f1c86aab14b2baafc4305210199c4e60e69e3c1972be11b8565cd46c13d",
+  "source_reviewed_sha256": "b5fc6f1c86aab14b2baafc4305210199c4e60e69e3c1972be11b8565cd46c13d",
+  "before_sha256": null,
+  "after_sha256": "b5fc6f1c86aab14b2baafc4305210199c4e60e69e3c1972be11b8565cd46c13d",
+  "source_bundle_path": "localization/tw-edition/sources/career-education-rights-20261220.json",
+  "source_bundle_sha256": "f8a5455a0c8cadf557e1eadb947f868c28b9cbcfbfc644e2c7a2b98e8ad00282",
+  "source_checks": [
+    {
+      "source_id": "ce_proxy",
+      "title": "全國法規資料庫：高級中等以下學校兼任代課及代理教師聘任辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0150024",
+      "claim": "第2、3條定義職務並規定三個月以上代理及代課教師甄選順序。",
+      "supporting_passage": "編者摘要：第2、3條定義職務並規定三個月以上代理及代課教師甄選順序。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    },
+    {
+      "source_id": "ce_teacher_law",
+      "title": "全國法規資料庫：教師法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=h0020040",
+      "claim": "高級中等以下學校教師聘任須具教師證書，並依適用聘任程序辦理。",
+      "supporting_passage": "教師法規定高級中等以下學校教師之聘任以具教師證書者為限。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "資格、聘任及契約以適用年度公告和個案規定為準。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "1b02f6b9d1131efd41c940dc4537ed27f4dd5527687c364d139802dc1241d4ef",
+  "source_ids": [
+    "ce_proxy",
+    "ce_teacher_law"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "特崗教師三年服務期滿、考核合格又願意留下的，應當及時入編",
+    "reader_content_decision": "代理教師與正式教師的聘任資格不同",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "聘任辦法2025年6月27日修正發布，第16條自8月1日施行；第3條依發布日施行規定辦理。",
+    "promulgated_at": "2025-06-27",
+    "effective_at": null
+  }
+}
