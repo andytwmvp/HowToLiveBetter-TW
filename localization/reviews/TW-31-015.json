@@ -1,0 +1,77 @@
+{
+  "id": "TW-31-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-015.md",
+  "target_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
+  "source_reviewed_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
+  "before_sha256": null,
+  "after_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
+  "source_bundle_path": "localization/tw-edition/sources/work-platform-support-20261219.json",
+  "source_bundle_sha256": "d4d1092450af0f13e01b0d6a82c908957613ab0e5ae5a10fa32c9e9c9d992732",
+  "source_checks": [
+    {
+      "source_id": "platform_tax_source",
+      "title": "財政部：中華民國來源所得",
+      "url": "https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-individual-income-tax/wPKao9v",
+      "claim": "在境內提供勞務的報酬依所得及居留條件判斷來源，境外雇主另有90日規定。",
+      "supporting_passage": "編者摘要：在境內提供勞務的報酬依所得及居留條件判斷來源，境外雇主另有90日規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規及服務說明。"
+    },
+    {
+      "source_id": "platform_tax_filing",
+      "title": "財政部：居住者與非居住者報繳方式",
+      "url": "https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/3rPz1Pw",
+      "claim": "居住者依規定結算申報，非居住者另依扣繳及自行申報條件辦理。",
+      "supporting_passage": "編者摘要：居住者依規定結算申報，非居住者另依扣繳及自行申報條件辦理。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規及服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案投保、法律與稅務須由主管機關或專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "97dc89d755619d21225c3356604e8f269521545eda02bb20c396861f2107fd52",
+  "source_ids": [
+    "platform_tax_source",
+    "platform_tax_filing"
+  ],
+  "frequency_assessment": "未取得可代表本文個別工作型態的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動、法律及稅務專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、法律、稅務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "在家給境外公司遠程幹活，這筆錢在稅法上算境內所得：個稅自己報，收匯走「職工報酬」",
+    "reader_content_decision": "在台灣替境外公司遠距工作時確認所得申報",
+    "excluded_original_content": "不採用外地制度與固定金額。",
+    "reason": "依台灣制度與證據調整。"
+  },
+  "cost_time_benefit_assessment": "保費、申報與服務費用依適用身分及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "外送專法2026年1月21日公布，7月21日施行。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "TW-33-007",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-007.md",
+  "target_sha256": "7d2362164d38358b1a954a3b0e22c39de6d2e5b323a5441c24a0ad5333869b8e",
+  "source_reviewed_sha256": "7d2362164d38358b1a954a3b0e22c39de6d2e5b323a5441c24a0ad5333869b8e",
+  "before_sha256": null,
+  "after_sha256": "7d2362164d38358b1a954a3b0e22c39de6d2e5b323a5441c24a0ad5333869b8e",
+  "source_bundle_path": "localization/tw-edition/sources/disability-access-support-20261219.json",
+  "source_bundle_sha256": "ede44a1a786f985e69640d828dd1fbe6c9c4037d0d59d4e2cb911a913a9632ed",
+  "source_checks": [
+    {
+      "source_id": "ch24_disability",
+      "title": "我的E政府：身心障礙證明鑑定與需求評估",
+      "url": "https://www.gov.tw/News_Content_26_677435",
+      "claim": "依地方規定可由戶籍地公所或符合條件的線上管道提出鑑定需求；須經鑑定與需求評估，不是病名自動換證。",
+      "supporting_passage": "編者摘要：依地方規定可由戶籍地公所或符合條件的線上管道提出鑑定需求；須經鑑定與需求評估，不是病名自動換證。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "ch24_disability_process_law_20261121",
+      "title": "全國法規資料庫：身心障礙者福利與服務需求評估及證明核發辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050050",
+      "claim": "身心障礙證明申請、戶籍地公所受理、醫療鑑定、地方政府福利需求評估與核發的法定流程。",
+      "supporting_passage": "編者摘要：身心障礙證明申請、戶籍地公所受理、醫療鑑定、地方政府福利需求評估與核發的法定流程。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "access_living",
+      "title": "身心障礙者生活補助費發給辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050189",
+      "claim": "生活補助須符合資格及財務審查，向戶籍地主管機關申請或轉介。",
+      "supporting_passage": "編者摘要：生活補助須符合資格及財務審查，向戶籍地主管機關申請或轉介。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "服務資格及費用依個案與地方規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "44c192b5a12d1795b9aba10352f49df3a909abb1986d78d4056a3abb4f0f2b6c",
+  "source_ids": [
+    "ch24_disability",
+    "ch24_disability_process_law_20261121",
+    "access_living"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待社福、醫療或法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社福、醫療與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "殘疾人證辦下來之後，去縣級殘聯把能申請的東西一次問全",
+    "reader_content_decision": "申請身心障礙證明後確認各項服務資格",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及補助額度依項目和地方核定。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行法規及主管機關說明核對；駕照要點113年4月16日修正即日生效。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

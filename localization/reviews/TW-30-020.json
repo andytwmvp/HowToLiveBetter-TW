@@ -1,0 +1,97 @@
+{
+  "id": "TW-30-020",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-020.md",
+  "target_sha256": "3945a7db5effefb1e8c81770385337711ac14c37442590a6db50b1b698ed02fe",
+  "source_reviewed_sha256": "3945a7db5effefb1e8c81770385337711ac14c37442590a6db50b1b698ed02fe",
+  "before_sha256": null,
+  "after_sha256": "3945a7db5effefb1e8c81770385337711ac14c37442590a6db50b1b698ed02fe",
+  "source_bundle_path": "localization/tw-edition/sources/child-safety-support-20261219.json",
+  "source_bundle_sha256": "fec70792f038438e1e8805ae8142c01020fa025b01b3cf22487e592669353cb6",
+  "source_checks": [
+    {
+      "source_id": "child_traffic_age",
+      "title": "道路交通管理處罰條例第72條之2",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=72-2&pcode=K0040012",
+      "claim": "未滿14歲駕駛微型電動二輪車或個人行動器具受罰並禁止駕駛。",
+      "supporting_passage": "編者摘要：未滿14歲駕駛微型電動二輪車或個人行動器具受罰並禁止駕駛。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "child_ebike_rules",
+      "title": "交通部：微型電動二輪車掛牌規定",
+      "url": "https://168.motc.gov.tw/theme/ebike/post/2412241624153",
+      "claim": "微型電動二輪車須掛牌、投保，駕駛年滿14歲、戴安全帽且不得載人。",
+      "supporting_passage": "編者摘要：微型電動二輪車須掛牌、投保，駕駛年滿14歲、戴安全帽且不得載人。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "child_civil187",
+      "title": "民法第187條：法定代理人責任",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=187&pcode=B0000001",
+      "claim": "責任依行為時識別能力及法定代理人監督情形判斷，另有法院酌定規定。",
+      "supporting_passage": "編者摘要：責任依行為時識別能力及法定代理人監督情形判斷，另有法院酌定規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "violence_npa_110",
+      "title": "內政部警政署110報案服務",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1048&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950",
+      "claim": "發現治安事件、影響治安與需警察處理急難，可立即110報案。",
+      "supporting_passage": "編者摘要：發現治安事件、影響治安與需警察處理急難，可立即110報案。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案風險、法律與服務資格須由專業人員或主管機關確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "48e9a474a4bc8778634245ca551f40d790e5bda3ec92a107def5f31a8c3b6ee4",
+  "source_ids": [
+    "child_traffic_age",
+    "child_ebike_rules",
+    "child_civil187",
+    "violence_npa_110"
+  ],
+  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療、教育或法律專業人員依適用範圍獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒少醫療、教育與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對臺灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "別讓不滿 12 週歲的孩子騎自行車上路、不滿 16 週歲的騎電動自行車上路：撞了人父母賠，自己被撞也可能要擔一部分",
+    "reader_content_decision": "孩子騎自行車前先評估路況與車種規定",
+    "excluded_original_content": "不適用的制度或絕對化建議不採用。",
+    "reason": "依臺灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規與施行日依來源核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
