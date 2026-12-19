@@ -1,0 +1,77 @@
+{
+  "id": "TW-28-005",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch28/TW-28-005.md",
+  "target_sha256": "11ab619c4e5cd8e988221dadab0f9074ff98dde08b1f8457d06dfd450d1f8520",
+  "source_reviewed_sha256": "11ab619c4e5cd8e988221dadab0f9074ff98dde08b1f8457d06dfd450d1f8520",
+  "before_sha256": null,
+  "after_sha256": "11ab619c4e5cd8e988221dadab0f9074ff98dde08b1f8457d06dfd450d1f8520",
+  "source_bundle_path": "localization/tw-edition/sources/appearance-safety-20261219.json",
+  "source_bundle_sha256": "0493f2d6f43a660c8ff78ee3d002d6d78f2406df8eae1ed9185a8a6dc0e66f04",
+  "source_checks": [
+    {
+      "source_id": "tw28_vgh_aas",
+      "title": "臺北榮總藥學部：美國FDA用藥警訊",
+      "url": "https://www.vghtpe.gov.tw/pharm/Fpage.action?muid=6057",
+      "claim": "濫用同化性類固醇可能造成心、肝、內分泌與精神不良反應。",
+      "supporting_passage": "編者摘要：濫用同化性類固醇可能造成心、肝、內分泌與精神不良反應。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_nida_aas",
+      "title": "美國NIDA：合成代謝類固醇與其他增能藥物",
+      "url": "https://nida.nih.gov/sites/default/files/815-steroids-and-other-appearance-and-performance-enhancing-drugs-apeds.pdf",
+      "claim": "停用後可能有戒斷與憂鬱，需尋求醫療協助。",
+      "supporting_passage": "編者摘要：停用後可能有戒斷與憂鬱，需尋求醫療協助。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "不同藥物與使用情境風險不同。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "fa9733b56ecb727fa8f0ee82227c879f5c7f35b6ebfa4575ba20f2c1777ce02d",
+  "source_ids": [
+    "tw28_vgh_aas",
+    "tw28_nida_aas"
+  ],
+  "frequency_assessment": "不同藥物與使用情境風險不同。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要用合成代謝類固醇（「增肌針」「口服藥」）來長肌肉",
+    "reader_content_decision": "避免自行使用增肌類固醇，已使用者尋求醫療協助",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
