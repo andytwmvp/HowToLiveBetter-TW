@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-031",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-031.md",
+  "target_sha256": "4ffb0b46c5151b57e86761c8272d024b8f1cd7a481ef076585709bf0cd139898",
+  "source_reviewed_sha256": "4ffb0b46c5151b57e86761c8272d024b8f1cd7a481ef076585709bf0cd139898",
+  "before_sha256": null,
+  "after_sha256": "4ffb0b46c5151b57e86761c8272d024b8f1cd7a481ef076585709bf0cd139898",
+  "source_bundle_path": "localization/tw-edition/sources/criminal-rights-20261219.json",
+  "source_bundle_sha256": "9310411213d721178464b3dff5cdb2e8e010e160eef61975739a15818daf1d95",
+  "source_checks": [
+    {
+      "source_id": "criminal_225",
+      "title": "刑法第225條：利用不能或不知抗拒情形",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=225&pcode=C0000001",
+      "claim": "利用不能或不知抗拒的相類情形而為性交或猥褻，可能成立犯罪。",
+      "supporting_passage": "編者摘要：利用不能或不知抗拒的相類情形而為性交或猥褻，可能成立犯罪。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_227",
+      "title": "刑法第227條：未滿十六歲者",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=227&pcode=C0000001",
+      "claim": "對未滿十四歲及十四歲以上未滿十六歲者的性交或猥褻行為分別有處罰規定。",
+      "supporting_passage": "編者摘要：對未滿十四歲及十四歲以上未滿十六歲者的性交或猥褻行為分別有處罰規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_227a",
+      "title": "刑法第227條之1：十八歲以下行為人",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=227-1&pcode=C0000001",
+      "claim": "十八歲以下之人犯前條之罪者，減輕或免除其刑。",
+      "supporting_passage": "編者摘要：十八歲以下之人犯前條之罪者，減輕或免除其刑。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "assault_113_dops",
+      "title": "衛生福利部保護服務司：113保護專線介紹",
+      "url": "https://dep.mohw.gov.tw/DOPs/cp-1183-6499-105.html",
+      "claim": "113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "supporting_passage": "編者摘要：113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "tw02_nfa_emergency_119",
+      "title": "消防署：119與112緊急報案資訊",
+      "url": "https://www.nfa.gov.tw/cht/index.php?code=list&ids=66",
+      "claim": "119為消防緊急救護求助管道。",
+      "supporting_passage": "編者摘要：消防署說明119緊急報案及救護服務。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱消防署緊急電話說明。"
+    }
+  ],
+  "localization_changes": "依台灣刑事法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "2d77820cdb141e282cf4770b8668ad797ac41dd9a504d9aab8ed7a875ad2af26",
+  "source_ids": [
+    "criminal_225",
+    "criminal_227",
+    "criminal_227a",
+    "assault_113_dops",
+    "tw02_nfa_emergency_119"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "對方喝到意識不清、睡著，或者可能不滿 14 歲，就不要發生關係",
+    "reader_content_decision": "對方意識不清時停止親密接觸",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
