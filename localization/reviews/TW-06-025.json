@@ -1,0 +1,95 @@
+{
+  "id": "TW-06-025",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-025.md",
+  "target_sha256": "64117e850ea5e3df7e57c906d92672210d21a51eaf4728be41896fe8fc9b1074",
+  "source_reviewed_sha256": "64117e850ea5e3df7e57c906d92672210d21a51eaf4728be41896fe8fc9b1074",
+  "before_sha256": null,
+  "after_sha256": "64117e850ea5e3df7e57c906d92672210d21a51eaf4728be41896fe8fc9b1074",
+  "source_bundle_path": "localization/tw-edition/sources/decisions-savings-20261220.json",
+  "source_bundle_sha256": "08bac3058ffd03a269271381ad8ddf21a703fa16a5006ac9f0336441b98ad9ab",
+  "source_checks": [
+    {
+      "source_id": "ds_will1",
+      "title": "心理科學：自我控制耗竭多地重複研究",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34113424/",
+      "claim": "12間實驗室1775人研究發現很小的自我控制耗竭效果。",
+      "supporting_passage": "編者摘要：12間實驗室1775人研究發現很小的自我控制耗竭效果。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ds_will2",
+      "title": "心理科學：自我控制耗竭預先登錄研究",
+      "url": "https://escholarship.org/uc/item/82w5b9w1",
+      "claim": "36間實驗室3531人的預先登錄分析未發現顯著耗竭效果。",
+      "supporting_passage": "編者摘要：36間實驗室3531人的預先登錄分析未發現顯著耗竭效果。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與消費情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人情境與財務需求須個別評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "7e2b415520ab53afc600e15a83345bdc413c72128cf579f2651df4678b46d6c1",
+  "source_ids": [
+    "ds_will1",
+    "ds_will2"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "topic": "自我控制耗竭",
+      "value": "12間實驗室1775人發現小效果；36間實驗室3531人預先登錄分析未達顯著",
+      "unit": "人及實驗室",
+      "period": "2021年發表",
+      "geographic_scope": "多國實驗室",
+      "population": "不同研究的成人實驗參與者",
+      "numerator": "不適用，效果量比較",
+      "denominator": "各研究分別1775及3531人，非發生率分母",
+      "event_definition": "先進行自我控制作業後的後續作業表現",
+      "data_type": "預先登錄多實驗室重複研究",
+      "limitations": "作業及分析方法不同，無法推估個人意志力的固定容量。",
+      "source_ids": [
+        "ds_will1",
+        "ds_will2"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理及財務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要相信「意志力像肌肉，用一會兒就沒了」",
+    "reader_content_decision": "意志力會受情境影響，安排環境有助持續行動",
+    "excluded_original_content": "避免將概括建議視為個人必然結果。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與效益依個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
