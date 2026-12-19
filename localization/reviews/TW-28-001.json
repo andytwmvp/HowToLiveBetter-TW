@@ -1,0 +1,77 @@
+{
+  "id": "TW-28-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch28/TW-28-001.md",
+  "target_sha256": "2cbccc1938a5baca53c884fa6dc2c6243fd3df5c9bb20ed3f5da282e3542f9cd",
+  "source_reviewed_sha256": "2cbccc1938a5baca53c884fa6dc2c6243fd3df5c9bb20ed3f5da282e3542f9cd",
+  "before_sha256": null,
+  "after_sha256": "2cbccc1938a5baca53c884fa6dc2c6243fd3df5c9bb20ed3f5da282e3542f9cd",
+  "source_bundle_path": "localization/tw-edition/sources/weight-aesthetics-20261219.json",
+  "source_bundle_sha256": "f2d873f60c212a634d70a6f3298f5d6160dd469ba73831a3724b2843983f5af3",
+  "source_checks": [
+    {
+      "source_id": "tw28_hpa_weight",
+      "title": "國民健康署：減重期間的飲食選擇",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=19624",
+      "claim": "減重應維持均衡飲食及身體活動。",
+      "supporting_passage": "編者摘要：減重應維持均衡飲食及身體活動。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_vgh_eating",
+      "title": "臺北榮總：飲食障礙之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/801",
+      "claim": "過度限制飲食、催吐可能造成電解質異常，嚴重時需住院。",
+      "supporting_passage": "編者摘要：過度限制飲食、催吐可能造成電解質異常，嚴重時需住院。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "飲食障礙及急症須個別評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a379ec30bdfc5ab32c011f1a324ced634f433d1f0acc1e1908e705024cac143e",
+  "source_ids": [
+    "tw28_hpa_weight",
+    "tw28_vgh_eating"
+  ],
+  "frequency_assessment": "飲食障礙及急症須個別評估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要用極端節食、斷食或催吐來控制體重，要減就從運動那一側減",
+    "reader_content_decision": "減重避免極端節食與催吐，出現不適儘速就醫",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

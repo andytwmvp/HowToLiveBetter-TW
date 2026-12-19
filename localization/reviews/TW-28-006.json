@@ -1,0 +1,95 @@
+{
+  "id": "TW-28-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch28/TW-28-006.md",
+  "target_sha256": "2d0a4cdd935e671d17ef948a02626835b3f6e0ec29c97f0cfd82c9d3a749e477",
+  "source_reviewed_sha256": "2d0a4cdd935e671d17ef948a02626835b3f6e0ec29c97f0cfd82c9d3a749e477",
+  "before_sha256": null,
+  "after_sha256": "2d0a4cdd935e671d17ef948a02626835b3f6e0ec29c97f0cfd82c9d3a749e477",
+  "source_bundle_path": "localization/tw-edition/sources/weight-aesthetics-20261219.json",
+  "source_bundle_sha256": "f2d873f60c212a634d70a6f3298f5d6160dd469ba73831a3724b2843983f5af3",
+  "source_checks": [
+    {
+      "source_id": "tw28_fda_weight",
+      "title": "食藥署：減重針須由醫師評估",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t624106",
+      "claim": "減重針屬處方藥，不宜網購；疑似不良反應通報不能當作發生率。",
+      "supporting_passage": "編者摘要：減重針屬處方藥，不宜網購；疑似不良反應通報不能當作發生率。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_ntuh_weight",
+      "title": "臺大醫院：減重藥物介紹",
+      "url": "https://epaper.ntuh.gov.tw/health/202605/project_3.html",
+      "claim": "藥物作為生活型態調整的輔助，需評估禁忌及追蹤副作用。",
+      "supporting_passage": "編者摘要：藥物作為生活型態調整的輔助，需評估禁忌及追蹤副作用。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "疑似不良反應通報缺乏使用人數分母。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "53f537fbf599560965b9d0fd6abcdcb949a416929bfa04fefdd0511db1657204",
+  "source_ids": [
+    "tw28_fda_weight",
+    "tw28_ntuh_weight"
+  ],
+  "frequency_assessment": "疑似不良反應通報缺乏使用人數分母。",
+  "statistics_assessed": [
+    {
+      "topic": "減重針疑似不良反應通報",
+      "value": "21件",
+      "unit": "通報件數",
+      "period": "2023年1月1日至2025年12月31日",
+      "geographic_scope": "臺灣全國藥物不良反應通報系統",
+      "population": "系統收到的疑似不良反應通報",
+      "numerator": "21件疑似通報",
+      "denominator": "使用人數不明",
+      "event_definition": "疑似相關不良反應通報，非確定因果",
+      "data_type": "行政通報",
+      "source_ids": [
+        "tw28_fda_weight"
+      ],
+      "accessed_at": "2026-12-19",
+      "limitations": "可能漏報或重複，無暴露人數，不能推算發生率。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "要吃減肥藥、打司美格魯肽這類減重針，就去醫院拿處方、按醫生安排加量和複查，別在不用處方就發貨的網店買，也別去美容院打",
+    "reader_content_decision": "減重藥物須經醫師評估，避免網購與自行加量",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

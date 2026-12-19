@@ -1,0 +1,77 @@
+{
+  "id": "TW-28-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch28/TW-28-002.md",
+  "target_sha256": "668ba6ccac0689553047912affc70c6df955f2b4655356a4b42cd26376bd4cda",
+  "source_reviewed_sha256": "668ba6ccac0689553047912affc70c6df955f2b4655356a4b42cd26376bd4cda",
+  "before_sha256": null,
+  "after_sha256": "668ba6ccac0689553047912affc70c6df955f2b4655356a4b42cd26376bd4cda",
+  "source_bundle_path": "localization/tw-edition/sources/weight-aesthetics-20261219.json",
+  "source_bundle_sha256": "f2d873f60c212a634d70a6f3298f5d6160dd469ba73831a3724b2843983f5af3",
+  "source_checks": [
+    {
+      "source_id": "tw28_cosmetic_law",
+      "title": "全國法規資料庫：特定醫療技術管理辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075",
+      "claim": "第4、4-1、23至27-3條規範登記、說明同意與醫師資格，並有過渡規定。",
+      "supporting_passage": "編者摘要：第4、4-1、23至27-3條規範登記、說明同意與醫師資格，並有過渡規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_mohw_cosmetic",
+      "title": "臺中市衛生局：美容醫學資訊專區",
+      "url": "https://www.health.taichung.gov.tw/26198/27065/1327490/1327491/1328322",
+      "claim": "提供衛福部美容醫學機構與醫事人員查詢入口。",
+      "supporting_passage": "編者摘要：提供衛福部美容醫學機構與醫事人員查詢入口。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "資格依項目與過渡規定判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "9bb77ac710a67a7b03d8bd0b6a2abe84031ff179d34eac1a97d2efe208a3107d",
+  "source_ids": [
+    "tw28_cosmetic_law",
+    "tw28_mohw_cosmetic"
+  ],
+  "frequency_assessment": "資格依項目與過渡規定判斷。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "打針、埋線、開刀之前查兩樣：機構許可證上有沒有「醫療美容」，動手的人是不是主診醫師",
+    "reader_content_decision": "接受醫美前查詢院所與施行醫師資格",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "特管辦法2025年12月31日修正發布，2026年1月1日施行。",
+    "promulgated_at": "2025-12-31",
+    "effective_at": "2026-01-01"
+  }
+}
