@@ -1,0 +1,77 @@
+{
+  "id": "TW-33-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-011.md",
+  "target_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
+  "source_reviewed_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
+  "before_sha256": null,
+  "after_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
+  "source_bundle_path": "localization/tw-edition/sources/disability-employment-education-20261219.json",
+  "source_bundle_sha256": "d58f7aff6745c1acd7c72f8b0e5d5acba6e072f8ea1c20068aeccc7744f8070b",
+  "source_checks": [
+    {
+      "source_id": "disability_tax",
+      "title": "財政部：115年度綜合所得稅扣除額公告說明",
+      "url": "https://www.dot.gov.tw/singlehtml/ch26?WT.mc_id=facebook_ownedsocial_organic&cntId=cf5db69f558d42409aa56c70838e8802",
+      "claim": "115年度身心障礙特別扣除額每人22.7萬元，116年5月申報適用。",
+      "supporting_passage": "編者摘要：115年度身心障礙特別扣除額每人22.7萬元，116年5月申報適用。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "disability_tax_eligibility",
+      "title": "財政部稅務入口網：身心障礙特別扣除額申報資格",
+      "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/alien-tax-question/exemption/RPGMNvn",
+      "claim": "本人、配偶或申報受扶養親屬持身心障礙證明或符合精神衛生法所定嚴重病人資格，須依規定檢附證明。",
+      "supporting_passage": "編者摘要：本人、配偶或申報受扶養親屬持身心障礙證明或符合精神衛生法所定嚴重病人資格，須依規定檢附證明。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱財政部稅務入口網問答。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "資格與程序依年度及個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f9dafeb44f00e36784c09a8a22b306b3b124525e8a324def0a49a83930f74bf1",
+  "source_ids": [
+    "disability_tax",
+    "disability_tax_eligibility"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動、稅務或教育專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、稅務與教育"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "殘疾人的個人所得稅可以減徵，減多少打電話問省稅務局",
+    "reader_content_decision": "申報身心障礙特別扣除額先確認所得年度",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及申請依年度與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行法規核對；115年度扣除額於114年11月27日公告，116年5月申報適用。",
+    "promulgated_at": "2025-11-27",
+    "effective_at": "2026-01-01"
+  }
+}
