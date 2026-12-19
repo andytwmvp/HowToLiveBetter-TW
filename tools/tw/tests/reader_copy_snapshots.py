@@ -9,6 +9,7 @@ ADDITIVE_CHAPTER_CATALOG_LINKS = (
     "[第22章：休閒與紓壓](book/ch22/README.md) · ".encode("utf-8"),
     "[第27章：懷孕與生產](book/ch27/README.md) · ".encode("utf-8"),
     "[第28章：體重管理與美容醫學](book/ch28/README.md) · ".encode("utf-8"),
+    "[第29章：重大變故後的身心支持](book/ch29/README.md) · ".encode("utf-8"),
     "[第30章：孩子上學後的健康與安全](book/ch30/README.md) · ".encode("utf-8"),
     "[第33章：脊髓損傷後的生活與照護](book/ch33/README.md) · ".encode("utf-8"),
 )

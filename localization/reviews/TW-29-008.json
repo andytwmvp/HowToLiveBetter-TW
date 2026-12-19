@@ -1,0 +1,77 @@
+{
+  "id": "TW-29-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch29/TW-29-008.md",
+  "target_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
+  "source_reviewed_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
+  "before_sha256": null,
+  "after_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
+  "source_bundle_path": "localization/tw-edition/sources/major-loss-support-20261219.json",
+  "source_bundle_sha256": "12ac5f1f190ca344e6e4f30bfc9de024e84787812f886f7e1c57b49eae8d03cd",
+  "source_checks": [
+    {
+      "source_id": "tw29_mohw_grief",
+      "title": "衛福部：災難心理重建Q&A",
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html",
+      "claim": "創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+      "supporting_passage": "編者摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_mohw_1925",
+      "title": "衛福部：諮詢服務專線",
+      "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
+      "claim": "1925安心專線提供全天心理支持。",
+      "supporting_passage": "編者摘要：1925安心專線提供全天心理支持。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "時間長短不能單獨用來診斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "72e2a6f36e4bfbe15d2868eadee7a3d4d027b9c216ba27e831ffe5da4c66e781",
+  "source_ids": [
+    "tw29_mohw_grief",
+    "tw28_mohw_1925"
+  ],
+  "frequency_assessment": "時間長短不能單獨用來診斷。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "哀傷過了半年還在原地、日子過不下去，去精神科或臨床心理科掛號",
+    "reader_content_decision": "哀傷持續影響生活時可尋求專業協助",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

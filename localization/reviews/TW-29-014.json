@@ -1,0 +1,87 @@
+{
+  "id": "TW-29-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch29/TW-29-014.md",
+  "target_sha256": "093b71b27a52442a060886076e43aaa57a2a64957141d54d102ebe2f2efd38ae",
+  "source_reviewed_sha256": "093b71b27a52442a060886076e43aaa57a2a64957141d54d102ebe2f2efd38ae",
+  "before_sha256": null,
+  "after_sha256": "093b71b27a52442a060886076e43aaa57a2a64957141d54d102ebe2f2efd38ae",
+  "source_bundle_path": "localization/tw-edition/sources/major-loss-support-20261219.json",
+  "source_bundle_sha256": "12ac5f1f190ca344e6e4f30bfc9de024e84787812f886f7e1c57b49eae8d03cd",
+  "source_checks": [
+    {
+      "source_id": "tw29_mohw_grief",
+      "title": "衛福部：災難心理重建Q&A",
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html",
+      "claim": "創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+      "supporting_passage": "編者摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw29_vgh_ptsd",
+      "title": "臺北榮總：創傷後壓力症候群之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/799",
+      "claim": "創傷後壓力症狀影響生活且持續時應接受評估。",
+      "supporting_passage": "編者摘要：創傷後壓力症狀影響生活且持續時應接受評估。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw29_nice_ptsd",
+      "title": "NICE：創傷後壓力症指引",
+      "url": "https://www.nice.org.uk/guidance/ng116/chapter/Rationale-and-impact",
+      "claim": "不建議以心理晤談作為預防創傷後壓力症的常規介入。",
+      "supporting_passage": "編者摘要：不建議以心理晤談作為預防創傷後壓力症的常規介入。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "早期症狀嚴重時也可求助。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "43387a8411983db423e26a4db07f2539941d4e714d2f7170d656ec8be7395a9f",
+  "source_ids": [
+    "tw29_mohw_grief",
+    "tw29_vgh_ptsd",
+    "tw29_nice_ptsd"
+  ],
+  "frequency_assessment": "早期症狀嚴重時也可求助。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "自己經歷車禍、被打、災難之後，別指望出事後馬上做的一次性心理晤談；過了一個月噩夢、閃回、提心吊膽還很重的，去精神科做創傷聚焦的心理治療",
+    "reader_content_decision": "經歷事故或災害後，創傷症狀影響生活可及早求助",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

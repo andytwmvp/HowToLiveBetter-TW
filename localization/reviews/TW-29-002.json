@@ -1,0 +1,77 @@
+{
+  "id": "TW-29-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch29/TW-29-002.md",
+  "target_sha256": "9e3b64ead5f5fd0b4fc3bebd609012cad7558da72fec52b24b53ddeab4fbaf20",
+  "source_reviewed_sha256": "9e3b64ead5f5fd0b4fc3bebd609012cad7558da72fec52b24b53ddeab4fbaf20",
+  "before_sha256": null,
+  "after_sha256": "9e3b64ead5f5fd0b4fc3bebd609012cad7558da72fec52b24b53ddeab4fbaf20",
+  "source_bundle_path": "localization/tw-edition/sources/major-loss-support-20261219.json",
+  "source_bundle_sha256": "12ac5f1f190ca344e6e4f30bfc9de024e84787812f886f7e1c57b49eae8d03cd",
+  "source_checks": [
+    {
+      "source_id": "tw29_mohw_cancer",
+      "title": "衛福部：癌症診療品質保證措施準則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070016",
+      "claim": "癌症醫療機構應提供資訊並建立病人及家屬參與治療決策機制。",
+      "supporting_passage": "編者摘要：癌症醫療機構應提供資訊並建立病人及家屬參與治療決策機制。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw29_mohw_family",
+      "title": "衛福部：癌友家庭照護支持",
+      "url": "https://www.mohw.gov.tw/cp-6650-79129-1.html",
+      "claim": "癌症診療可結合心理需求與家庭支持。",
+      "supporting_passage": "編者摘要：癌症診療可結合心理需求與家庭支持。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "急迫治療不可延誤，陪診依病人意願。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3cc3a790da87eeaef4da22a8ac48478bbb1db9e4d4331796af2a2be802004198",
+  "source_ids": [
+    "tw29_mohw_cancer",
+    "tw29_mohw_family"
+  ],
+  "frequency_assessment": "急迫治療不可延誤，陪診依病人意願。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "被告知重病診斷的那一週，別一個人去拿報告，治療以外的決定往後放",
+    "reader_content_decision": "接獲重病診斷可邀信任的人陪診，先確認治療時程",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
