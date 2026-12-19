@@ -1,0 +1,97 @@
+{
+  "id": "TW-30-003",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-003.md",
+  "target_sha256": "0d07ac30748cb8a41aea8f7b2dccdf58b7ee3cb1bd48f051473a9a8f93826b68",
+  "source_reviewed_sha256": "0d07ac30748cb8a41aea8f7b2dccdf58b7ee3cb1bd48f051473a9a8f93826b68",
+  "before_sha256": null,
+  "after_sha256": "0d07ac30748cb8a41aea8f7b2dccdf58b7ee3cb1bd48f051473a9a8f93826b68",
+  "source_bundle_path": "localization/tw-edition/sources/child-safety-support-20261219.json",
+  "source_bundle_sha256": "fec70792f038438e1e8805ae8142c01020fa025b01b3cf22487e592669353cb6",
+  "source_checks": [
+    {
+      "source_id": "child_campus_rules",
+      "title": "校園霸凌防制準則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020081",
+      "claim": "第17條規定校方通報，第18條規定檢舉對象、方式與保密，第4條定義霸凌。2024年4月修正。",
+      "supporting_passage": "編者摘要：第17條規定校方通報，第18條規定檢舉對象、方式與保密，第4條定義霸凌。2024年4月修正。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "child_bully_1953",
+      "title": "教育部：反霸凌專線1953",
+      "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D8CEF09020269056",
+      "claim": "1953提供校園霸凌諮詢及通報管道，教育部公告為全天服務。",
+      "supporting_passage": "編者摘要：1953提供校園霸凌諮詢及通報管道，教育部公告為全天服務。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "violence_npa_110",
+      "title": "內政部警政署110報案服務",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1048&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950",
+      "claim": "發現治安事件、影響治安與需警察處理急難，可立即110報案。",
+      "supporting_passage": "編者摘要：發現治安事件、影響治安與需警察處理急難，可立即110報案。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "assault_113_dops",
+      "title": "衛生福利部保護服務司：113保護專線介紹",
+      "url": "https://dep.mohw.gov.tw/DOPs/cp-1183-6499-105.html",
+      "claim": "113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "supporting_passage": "編者摘要：113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案風險、法律與服務資格須由專業人員或主管機關確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "570dc5e458aa8662cdbace66640890b56f1aed77bd3f6c80c2d4a7f8d05244c8",
+  "source_ids": [
+    "child_campus_rules",
+    "child_bully_1953",
+    "violence_npa_110",
+    "assault_113_dops"
+  ],
+  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療、教育或法律專業人員依適用範圍獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒少醫療、教育與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對臺灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孩子被欺凌，當天就報到學校並要求書面處理，涉及打人、搶錢、傳謠的直接報警",
+    "reader_content_decision": "孩子遭疑似霸凌，先確保安全並向學校反映",
+    "excluded_original_content": "不適用的制度或絕對化建議不採用。",
+    "reason": "依臺灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規與施行日依來源核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
