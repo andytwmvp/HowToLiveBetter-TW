@@ -1,0 +1,87 @@
+{
+  "id": "TW-03-018",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-018.md",
+  "target_sha256": "27504a0a740f8d64029a6f2a9810f36e4c8551abf264b2685e1ba6a8e678c7d9",
+  "source_reviewed_sha256": "27504a0a740f8d64029a6f2a9810f36e4c8551abf264b2685e1ba6a8e678c7d9",
+  "before_sha256": null,
+  "after_sha256": "27504a0a740f8d64029a6f2a9810f36e4c8551abf264b2685e1ba6a8e678c7d9",
+  "source_bundle_path": "localization/tw-edition/sources/emotional-health-20261220.json",
+  "source_bundle_sha256": "16efa571abaf236c5121ac8e6345593074fd1f1541ba69562f79ea1c901f1191",
+  "source_checks": [
+    {
+      "source_id": "emo_depression_tw",
+      "title": "臺北榮總玉里分院：聆聽自己 認識憂鬱症",
+      "url": "https://org.vghtpe.gov.tw/vhyl/freePage/-1/72",
+      "claim": "持續低落、失去興趣、睡眠及食慾改變等可能影響生活，須由醫療人員評估。",
+      "supporting_passage": "編者摘要：持續低落、失去興趣、睡眠及食慾改變等可能影響生活，須由醫療人員評估。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    },
+    {
+      "source_id": "ch01_mental_support_fees",
+      "title": "我的E政府：2026心理諮商費用及期間",
+      "url": "https://www.gov.tw/News_Content_26_826198",
+      "claim": "2026-01-01至12-31方案3次個別諮商，補助不含掛號等行政規費；名額與預約需確認，地方方案不同。",
+      "supporting_passage": "編者摘要：2026-01-01至12-31方案3次個別諮商，補助不含掛號等行政規費；名額與預約需確認，地方方案不同。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    },
+    {
+      "source_id": "tw_spinal_mohw_1925",
+      "title": "衛福部：1925安心專線",
+      "url": "https://dep.mohw.gov.tw/domhAoh/cp-4906-54077-107.html",
+      "claim": "提供24小時免付費心理諮詢。",
+      "supporting_passage": "編者摘要：提供24小時免付費心理諮詢。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    }
+  ],
+  "localization_changes": "以台灣求助服務及生活情境獨立撰寫。",
+  "review_method": "核對情緒調適、醫療分流及研究適用範圍。",
+  "limits": [
+    "研究結果無法直接推算台灣個人發生率，個別診療需專業評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "5bc1c0282a6293c3fe3bcd732cab2fb4275635c69e7505190582583929f70a1c",
+  "source_ids": [
+    "emo_depression_tw",
+    "ch01_mental_support_fees",
+    "tw_spinal_mohw_1925"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待心理健康專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理健康"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "d8695b56182491d620cb3ee22e7c4f226992adb5f26db07af5aa6d5b2efffd18",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補強安全分流及證據限制。舊草稿未作正式讀者來源，維持原狀。",
+  "topic_fidelity_assessment": "保留原題的情緒調適需求並核對證據。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "情緒低落時先做性價比最高的幾件事：動起來、多見光、按時睡、找人說、打 12356",
+    "reader_content_decision": "情緒低落時先確認安全並尋求支持",
+    "excluded_original_content": "未將單一方法視為診斷或治療。",
+    "reason": "依台灣求助資源與研究限制調整。"
+  },
+  "cost_time_benefit_assessment": "可先使用免費日常調適方法，諮商費用依機構及補助而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

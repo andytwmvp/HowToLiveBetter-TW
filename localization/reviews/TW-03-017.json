@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-017.md",
+  "target_sha256": "1c40dca53eb5bb23fcffe84deacec410066fa7f8a0dba3f2220d61684bf5a8d1",
+  "source_reviewed_sha256": "1c40dca53eb5bb23fcffe84deacec410066fa7f8a0dba3f2220d61684bf5a8d1",
+  "before_sha256": null,
+  "after_sha256": "1c40dca53eb5bb23fcffe84deacec410066fa7f8a0dba3f2220d61684bf5a8d1",
+  "source_bundle_path": "localization/tw-edition/sources/emotional-health-20261220.json",
+  "source_bundle_sha256": "16efa571abaf236c5121ac8e6345593074fd1f1541ba69562f79ea1c901f1191",
+  "source_checks": [
+    {
+      "source_id": "emo_anger_tw",
+      "title": "衛福部心快活：處理憤怒情緒的技巧",
+      "url": "https://wellbeing.mohw.gov.tw/nor/pstunt/3/3016",
+      "claim": "憤怒時先暫停、辨識情緒與想法，練習適當回應。",
+      "supporting_passage": "編者摘要：憤怒時先暫停、辨識情緒與想法，練習適當回應。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    },
+    {
+      "source_id": "emo_anger_review",
+      "title": "Kjærvik 與 Bushman：憤怒管理統合分析",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0272735824000357",
+      "claim": "154項研究、184個獨立樣本共10,189人。降低生理喚起的活動整體可減少憤怒與攻擊，增加喚起的活動整體效果不明顯。",
+      "supporting_passage": "編者摘要：154項研究、184個獨立樣本共10,189人。降低生理喚起的活動整體可減少憤怒與攻擊，增加喚起的活動整體效果不明顯。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    }
+  ],
+  "localization_changes": "以台灣求助服務及生活情境獨立撰寫。",
+  "review_method": "核對情緒調適、醫療分流及研究適用範圍。",
+  "limits": [
+    "研究結果無法直接推算台灣個人發生率，個別診療需專業評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "739bc56d35e79d872a8e3bde0ead6b3429abc60331aa5b9eec470e8ea3942cd7",
+  "source_ids": [
+    "emo_anger_tw",
+    "emo_anger_review"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待心理健康專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理健康"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "72b7c01a728804b9bf87076606e25981ade3070cb79cf7cbd48826f68e99838f",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補強安全分流及證據限制。舊草稿未作正式讀者來源，維持原狀。",
+  "topic_fidelity_assessment": "保留原題的情緒調適需求並核對證據。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "生氣時先離場，把對方當天氣而不是當敵人",
+    "reader_content_decision": "生氣時先暫停衝突",
+    "excluded_original_content": "未將單一方法視為診斷或治療。",
+    "reason": "依台灣求助資源與研究限制調整。"
+  },
+  "cost_time_benefit_assessment": "可先使用免費日常調適方法，諮商費用依機構及補助而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

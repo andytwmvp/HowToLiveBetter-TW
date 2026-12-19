@@ -4,7 +4,7 @@
   "jurisdiction": "TW",
   "title": "臺灣生活指南｜實用資訊與自我檢視",
   "scope": "本指南依臺灣生活情境整理健康、安全、工作與日常生活資訊，並提供可查來源和實際做法。找不到想看的主題時，可以換個關鍵字或從章節目錄瀏覽；目錄未列出的主題，目前沒有可供閱讀的台灣版指引。",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "review_due_at": "2027-11-30",
   "sources": [
     {
@@ -19536,6 +19536,41 @@
       "url": "https://hmc.ntuh.gov.tw/disease-symptoms/0m209407642724907379",
       "supports": "打鼾不等於睡眠呼吸中止症，醫師依症狀與檢查評估並討論治療。",
       "accessed_at": "2026-12-19"
+    },
+    {
+      "id": "emo_anger_tw",
+      "title": "衛福部心快活：處理憤怒情緒的技巧",
+      "url": "https://wellbeing.mohw.gov.tw/nor/pstunt/3/3016",
+      "supports": "憤怒時先暫停、辨識情緒與想法，練習適當回應。",
+      "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "emo_anger_review",
+      "title": "Kjærvik 與 Bushman：憤怒管理統合分析",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0272735824000357",
+      "supports": "154項研究、184個獨立樣本共10,189人。降低生理喚起的活動整體可減少憤怒與攻擊，增加喚起的活動整體效果不明顯。",
+      "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "emo_depression_tw",
+      "title": "臺北榮總玉里分院：聆聽自己 認識憂鬱症",
+      "url": "https://org.vghtpe.gov.tw/vhyl/freePage/-1/72",
+      "supports": "持續低落、失去興趣、睡眠及食慾改變等可能影響生活，須由醫療人員評估。",
+      "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "emo_perfection_tw",
+      "title": "國軍心理衛生平台：備婚總想做到完美",
+      "url": "https://gpwd-mhcp.mnd.gov.tw/articles/49",
+      "supports": "反覆確認與害怕犯錯可能伴隨焦慮，可練習檢視最糟預期及容許不確定。",
+      "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "emo_writing_review",
+      "title": "表達性書寫對憂鬱、焦慮與壓力的統合分析",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36536513/",
+      "supports": "31項隨機實驗共4,012人，健康或亞臨床樣本的症狀改善平均幅度小，效果可能延後出現。",
+      "accessed_at": "2026-12-20"
     }
   ],
   "items": [
@@ -29882,6 +29917,87 @@
       "question": "打鼾很響、有人看見你睡著時憋氣、白天困到開車都想睡的，去醫院做睡眠監測查睡眠呼吸暫停，中重度的夜裡戴呼吸機",
       "body": "<!-- TW-ID: TW-03-027 -->\n\n# 打鼾合併呼吸中止或嗜睡時就醫\n\n## 白天想睡時先停止駕駛\n\n若開車或騎車時打瞌睡，先在安全處停車，改搭其他交通工具。不要靠咖啡硬撐。工作時若嗜睡影響機具操作，先停止危險作業並告知主管。\n\n## 安排睡眠門診評估\n\n家人觀察到睡眠中反覆停止呼吸、喘醒，或本人白天常嗜睡，可掛胸腔內科、耳鼻喉科或睡眠門診。醫師會依症狀評估是否安排睡眠檢查。打鼾本身不能確診。\n\n## 依檢查結果討論治療\n\n陽壓呼吸器等治療需由醫師依診斷及病情評估。檢查與設備費用及給付條件請向院所確認。帶上睡眠紀錄及用藥清單，並持續追蹤白天嗜睡。\n\n## 參考資料\n\n- [臺北榮總：阻塞性睡眠呼吸中止症照護](https://ihealth.vghtpe.gov.tw/media/494)\n- [衛福部臺北醫院：成人睡眠呼吸中止症](https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211)\n- [臺大醫院：打鼾及阻塞型睡眠呼吸中止症](https://hmc.ntuh.gov.tw/disease-symptoms/0m209407642724907379)\n",
       "target_path": "locales/zh-TW/book/ch03/TW-03-027.md"
+    },
+    {
+      "id": "TW-03-017",
+      "title": "生氣時先暫停衝突",
+      "limits": "心理與醫療需求須依個別情況評估。",
+      "source_ids": [
+        "emo_anger_tw",
+        "emo_anger_review"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "生氣時先離場，把對方當天氣而不是當敵人",
+      "body": "<!-- TW-ID: TW-03-017 -->\n\n# 生氣時先暫停衝突\n\n## 先讓自己與旁人安全\n\n感到快失控時，先停止爭論，與對方保持距離，移到安全的地方。若有人正面臨立即危險，先離開並打110或119求援。遭受家暴時，安全離開與求助優先，無須留下來協調。\n\n## 等情緒緩和再談\n\n試著放慢呼吸，暫停傳訊或開車。等雙方能安全交談時，說明發生什麼事、自己的感受及希望如何處理。可先約定稍後再談。若反覆失控或影響生活，可洽心理師或身心科。\n\n## 參考資料\n\n- [衛福部心快活：處理憤怒情緒的技巧](https://wellbeing.mohw.gov.tw/nor/pstunt/3/3016)\n- [Kjærvik 與 Bushman：憤怒管理統合分析](https://www.sciencedirect.com/science/article/pii/S0272735824000357)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-017.md"
+    },
+    {
+      "id": "TW-03-018",
+      "title": "情緒低落時先確認安全並尋求支持",
+      "limits": "心理與醫療需求須依個別情況評估。",
+      "source_ids": [
+        "emo_depression_tw",
+        "ch01_mental_support_fees",
+        "tw_spinal_mohw_1925"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "情緒低落時先做性價比最高的幾件事：動起來、多見光、按時睡、找人說、打 12356",
+      "body": "<!-- TW-ID: TW-03-018 -->\n\n# 情緒低落時先確認安全並尋求支持\n\n## 有立即危險時先求援\n\n若自己或身邊的人有立即自傷危險，打119或前往急診。陪伴者先確保自身安全，盡可能陪在身邊並請可信任的人協助。需要心理支持可撥1925安心專線，提供24小時免付費心理諮詢。\n\n## 低落持續或影響生活時就醫\n\n情緒低落、失去興趣、睡眠或食慾改變若持續約兩週，或已明顯影響工作與生活，可掛身心科或精神科評估。症狀嚴重時不必等兩週。可請信任的人陪同，帶上症狀與用藥紀錄。\n\n## 日常支持與諮商\n\n依體力安排散步、日間戶外活動與規律作息，找信任的人談談。這些方法可作為支持，無法取代診斷與治療。心理諮商可詢問所在地衛生局或社區心理衛生中心，預約前確認費用、名額與補助期限。\n\n## 參考資料\n\n- [臺北榮總玉里分院：聆聽自己 認識憂鬱症](https://org.vghtpe.gov.tw/vhyl/freePage/-1/72)\n- [我的E政府：2026心理諮商費用及期間](https://www.gov.tw/News_Content_26_826198)\n- [衛福部：1925安心專線](https://dep.mohw.gov.tw/domhAoh/cp-4906-54077-107.html)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-018.md"
+    },
+    {
+      "id": "TW-03-022",
+      "title": "檢查完美要求是否來自焦慮",
+      "limits": "心理與醫療需求須依個別情況評估。",
+      "source_ids": [
+        "emo_perfection_tw",
+        "ch01_mental_support_fees"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "把「別人要求我做到完美」當症狀看，不當事實看",
+      "body": "<!-- TW-ID: TW-03-022 -->\n\n# 檢查完美要求是否來自焦慮\n\n## 分清要求與自己的推測\n\n遇到工作或家務壓力時，先寫下對方實際提出的要求，再列出自己擔心的後果。可以詢問交付標準與期限，也留意是否有不合理的要求或職場壓力。\n\n## 設定可調整的完成標準\n\n先做出符合需求的版本，約定一次檢查時間。若反覆確認已影響睡眠或工作，可向心理師或身心科求助。心理諮商的費用及補助依機構與當年度方案確認。\n\n## 參考資料\n\n- [國軍心理衛生平台：備婚總想做到完美](https://gpwd-mhcp.mnd.gov.tw/articles/49)\n- [我的E政府：2026心理諮商費用及期間](https://www.gov.tw/News_Content_26_826198)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-022.md"
+    },
+    {
+      "id": "TW-03-023",
+      "title": "憤怒時先降低身體的激動程度",
+      "limits": "心理與醫療需求須依個別情況評估。",
+      "source_ids": [
+        "emo_anger_review",
+        "emo_anger_tw"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "生氣時別靠打沙袋、跑一圈來發洩，先讓身體慢下來",
+      "body": "<!-- TW-ID: TW-03-023 -->\n\n# 憤怒時先降低身體的激動程度\n\n## 先暫停並找安全空間\n\n生氣時先離開衝突，緩慢呼吸或做放鬆練習。若有立即傷害風險，先離開並尋求警消協助。避免在激動時開車或傳出可能造成衝突的訊息。\n\n## 不必靠用力宣洩\n\n研究整體未支持靠提高身體激動程度來消氣。跑步仍可作為日常運動，效果因人與情境而異。等情緒緩和後再處理爭議，反覆影響生活時可尋求心理專業協助。\n\n## 參考資料\n\n- [Kjærvik 與 Bushman：憤怒管理統合分析](https://www.sciencedirect.com/science/article/pii/S0272735824000357)\n- [衛福部心快活：處理憤怒情緒的技巧](https://wellbeing.mohw.gov.tw/nor/pstunt/3/3016)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-023.md"
+    },
+    {
+      "id": "TW-03-024",
+      "title": "用書寫整理感受並留意不適",
+      "limits": "心理與醫療需求須依個別情況評估。",
+      "source_ids": [
+        "emo_writing_review",
+        "emo_depression_tw"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "心裡壓著一件事，可以連著幾天把想法和感受寫下來，但別指望它治病",
+      "body": "<!-- TW-ID: TW-03-024 -->\n\n# 用書寫整理感受並留意不適\n\n## 從短時間的記錄開始\n\n可寫下事件、感受及接下來需要的協助，保留在只有自己能安全存取的位置。是否持續由自己決定，不必逼自己重述痛苦經驗。\n\n## 留意效果與界線\n\n研究在健康或亞臨床樣本觀察到的平均改善幅度小，不能據此保證治療效果。若書寫讓情緒明顯惡化，先停止並找可信任的人或心理專業人員協助。持續低落或影響生活時，可安排身心科評估。\n\n## 參考資料\n\n- [表達性書寫對憂鬱、焦慮與壓力的統合分析](https://pubmed.ncbi.nlm.nih.gov/36536513/)\n- [臺北榮總玉里分院：聆聽自己 認識憂鬱症](https://org.vghtpe.gov.tw/vhyl/freePage/-1/72)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-024.md"
     }
   ],
   "reader_source_titles": {
