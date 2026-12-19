@@ -1,0 +1,77 @@
+{
+  "id": "TW-12-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-014.md",
+  "target_sha256": "4366ff7a960c27b187f001a27b29441b5b5662b7eefd5b5e1087645203021362",
+  "source_reviewed_sha256": "4366ff7a960c27b187f001a27b29441b5b5662b7eefd5b5e1087645203021362",
+  "before_sha256": null,
+  "after_sha256": "4366ff7a960c27b187f001a27b29441b5b5662b7eefd5b5e1087645203021362",
+  "source_bundle_path": "localization/tw-edition/sources/business-tax-20261219.json",
+  "source_bundle_sha256": "826ec88ecafc7717cbd31d83677baef51c5dfe0e182c36589fe28a08320bf2bd",
+  "source_checks": [
+    {
+      "source_id": "business_tax_phishing",
+      "title": "財政部高雄國稅局：查帳通知防詐",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=db8563ec1a2543208b7f50a0bfbbcc74",
+      "claim": "稅務調查以正式函文通知，勿點不明連結或下載可疑附件，可撥0800-000-321或165查證。",
+      "supporting_passage": "編者摘要：稅務調查以正式函文通知，勿點不明連結或下載可疑附件，可撥0800-000-321或165查證。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱財政部資料及現行法規。"
+    },
+    {
+      "source_id": "business_tax_contacts",
+      "title": "財政部稅務入口網：稅捐機關聯絡資訊",
+      "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/my-tax/location-address/office-information",
+      "claim": "國稅及地方稅免付費電話0800-000-321，並提供各稽徵機關地址與電話。",
+      "supporting_passage": "編者摘要：國稅及地方稅免付費電話0800-000-321，並提供各稽徵機關地址與電話。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱財政部資料及現行法規。"
+    }
+  ],
+  "localization_changes": "依台灣稅籍、申報與防詐服務獨立撰寫。",
+  "review_method": "核對原題、財政部說明及現行法規。",
+  "limits": [
+    "課稅方式與個案責任依稅籍及實際交易判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "362a353297ff3b55fd3f9ce336e9e9b1324ffed1377f952fc1e2c3e2eb18799b",
+  "source_ids": [
+    "business_tax_phishing",
+    "business_tax_contacts"
+  ],
+  "frequency_assessment": "未取得可推估個人漏報或稅務詐騙機率的全國資料，不以案件數推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待稅務與法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "稅務與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留申報、發票及稅務通知核實的原題問題。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "自稱稅務局、打電話或發消息催你往指定賬號交錢報稅的都是騙子，辦稅只走電子稅務局和 12366",
+    "reader_content_decision": "收到稅務催繳或查帳通知先向官方核實",
+    "excluded_original_content": "不套用外地稅務機關與制度。",
+    "reason": "依台灣稅制及服務入口調整。"
+  },
+  "cost_time_benefit_assessment": "申報方式及期限依稅籍與核定情況，核實可避免漏報與詐騙損失。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行規定及財政部公告，網路銷售起徵點自2025年1月1日起適用。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

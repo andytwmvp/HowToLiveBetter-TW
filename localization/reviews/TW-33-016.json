@@ -1,0 +1,87 @@
+{
+  "id": "TW-33-016",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-016.md",
+  "target_sha256": "a8f8d5c1161ca271eb5188d0f5b0f08192273a6a120befa0a9416e650bc0a839",
+  "source_reviewed_sha256": "a8f8d5c1161ca271eb5188d0f5b0f08192273a6a120befa0a9416e650bc0a839",
+  "before_sha256": null,
+  "after_sha256": "a8f8d5c1161ca271eb5188d0f5b0f08192273a6a120befa0a9416e650bc0a839",
+  "source_bundle_path": "localization/tw-edition/sources/disability-care-support-20261219.json",
+  "source_bundle_sha256": "d831a987f5b7e3d4625b6d769d6b9990d7aab10c08a5c13690f5512b300eaf95",
+  "source_checks": [
+    {
+      "source_id": "disability_stroke",
+      "title": "臺中榮總：復健要何時開始",
+      "url": "https://ihealth.vghtc.gov.tw/media/1701",
+      "claim": "中風後應及早評估復健，不建議發病後24小時內高強度復健。",
+      "supporting_passage": "編者摘要：中風後應及早評估復健，不建議發病後24小時內高強度復健。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    },
+    {
+      "source_id": "disability_stroke_team",
+      "title": "衛福部：中風個案身體復健照顧實證建議",
+      "url": "https://www.mohw.gov.tw/dl-58247-a8369d18-042b-4ef3-9978-443e882dc7d2.html#page=31",
+      "claim": "醫療穩定後由跨專業團隊評估復健需求及目標。",
+      "supporting_passage": "編者摘要：醫療穩定後由跨專業團隊評估復健需求及目標。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    },
+    {
+      "source_id": "disability_fast",
+      "title": "國健署：辨認腦中風警訊",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20433",
+      "claim": "突然臉歪、單側無力或說話不清時立即撥119。",
+      "supporting_passage": "編者摘要：突然臉歪、單側無力或說話不清時立即撥119。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    }
+  ],
+  "localization_changes": "依台灣醫療與法律制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案醫療與法律判斷須由專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6b38e81e42b08d5b667e8238139280fd9fea97ae945b92cacaa8c7343e58300a",
+  "source_ids": [
+    "disability_stroke",
+    "disability_stroke_team",
+    "disability_fast"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療及法律等相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療、法律與勞動"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "康復在有康復醫學科的正規機構做，強度聽治療師的，不是越猛越好（證據來自中風）",
+    "reader_content_decision": "中風後復健先由醫療團隊評估",
+    "excluded_original_content": "不採用外地制度與絕對化判斷。",
+    "reason": "依台灣制度與醫療證據調整。"
+  },
+  "cost_time_benefit_assessment": "醫療、鑑定及法律程序費用依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行民法及家事事件法核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

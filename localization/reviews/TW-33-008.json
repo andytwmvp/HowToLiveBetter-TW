@@ -1,0 +1,77 @@
+{
+  "id": "TW-33-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-008.md",
+  "target_sha256": "ab5e16cb525dfe919df9f9756bfe4a753465994a689245ebd384bcbc84e47e99",
+  "source_reviewed_sha256": "ab5e16cb525dfe919df9f9756bfe4a753465994a689245ebd384bcbc84e47e99",
+  "before_sha256": null,
+  "after_sha256": "ab5e16cb525dfe919df9f9756bfe4a753465994a689245ebd384bcbc84e47e99",
+  "source_bundle_path": "localization/tw-edition/sources/disability-access-support-20261219.json",
+  "source_bundle_sha256": "ede44a1a786f985e69640d828dd1fbe6c9c4037d0d59d4e2cb911a913a9632ed",
+  "source_checks": [
+    {
+      "source_id": "access_early",
+      "title": "我的E政府：發展遲緩及早期療育補助",
+      "url": "https://www.gov.tw/News_Content_26_578611",
+      "claim": "疑似發展遲緩可至醫院或聯合評估中心評估，補助由地方政府訂定。",
+      "supporting_passage": "編者摘要：疑似發展遲緩可至醫院或聯合評估中心評估，補助由地方政府訂定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "access_early_law",
+      "title": "兒童及少年福利與權益保障法施行細則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050010",
+      "claim": "早期療育依未滿六歲發展遲緩兒童及家庭個別需求提供服務。",
+      "supporting_passage": "編者摘要：早期療育依未滿六歲發展遲緩兒童及家庭個別需求提供服務。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "服務資格及費用依個案與地方規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c1a435d683b92af63f088c89a4ae24e9e542a63edeee0344ccc4e084091e225e",
+  "source_ids": [
+    "access_early",
+    "access_early_law"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待社福、醫療或法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社福、醫療與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孩子不滿 7 歲又有殘疾或者孤獨症的，去縣級殘聯申請康復救助",
+    "reader_content_decision": "孩子疑似發展遲緩時及早評估",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及補助額度依項目和地方核定。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行法規及主管機關說明核對；駕照要點113年4月16日修正即日生效。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

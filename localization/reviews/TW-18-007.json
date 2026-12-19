@@ -1,0 +1,92 @@
+{
+  "id": "TW-18-007",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch18/TW-18-007.md",
+  "target_sha256": "2c5ebd74bb865420b3787a96f873ac75c21031c5024881603c206b3163561cf9",
+  "source_reviewed_sha256": "2c5ebd74bb865420b3787a96f873ac75c21031c5024881603c206b3163561cf9",
+  "before_sha256": null,
+  "after_sha256": "2c5ebd74bb865420b3787a96f873ac75c21031c5024881603c206b3163561cf9",
+  "source_bundle_path": "localization/tw-edition/sources/family-support-fertility-20261219.json",
+  "source_bundle_sha256": "91845ecbef319fd0be3a61566966aa674c3c67afb35ea4307df58fbaf4c87c33",
+  "source_checks": [
+    {
+      "source_id": "family_fertility_age",
+      "title": "國民健康署：不孕症試管嬰兒補助與生育健康",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20562",
+      "claim": "規律性生活且未避孕，女性未滿35歲一年、35歲以上半年未懷孕，建議雙方就醫評估。",
+      "supporting_passage": "編者摘要：規律性生活且未避孕，女性未滿35歲一年、35歲以上半年未懷孕，建議雙方就醫評估。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    },
+    {
+      "source_id": "family_fertility_cycles",
+      "title": "國民健康署：111年人工生殖施行結果說明",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19116",
+      "claim": "111年使用配偶精卵之本國籍夫妻，受術妻30、35、40歲治療週期懷孕率分別32.6%、28.6%、19.1%，不代表自然受孕率。",
+      "supporting_passage": "編者摘要：111年使用配偶精卵之本國籍夫妻，受術妻30、35、40歲治療週期懷孕率分別32.6%、28.6%、19.1%，不代表自然受孕率。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關及正式法規。"
+    }
+  ],
+  "localization_changes": "依台灣制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "給付與制度依適用日期及個案資格確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "176d13f50f02831896c6ee307237029e8682171e88ebb85696d177841496b65d",
+  "source_ids": [
+    "family_fertility_age",
+    "family_fertility_cycles"
+  ],
+  "frequency_assessment": "未以給付案件數推算個人風險。",
+  "statistics_assessed": [
+    {
+      "value": "32.6%、28.6%、19.1%",
+      "unit": "治療週期懷孕率",
+      "period": "111年",
+      "geographic_scope": "台灣人工生殖施行結果",
+      "population": "使用配偶精卵的本國籍夫妻",
+      "numerator": "各年齡組懷孕治療週期",
+      "denominator": "各年齡組治療週期",
+      "event_definition": "治療週期懷孕，非活產或自然受孕",
+      "data_type": "人工生殖施行結果統計",
+      "source_id": "family_fertility_cycles",
+      "accessed_at": "2026-12-19",
+      "limitations": "來源摘要未列各組實際件數；接受療程者不能代表一般人口。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待勞動、稅務或醫療專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、稅務及生殖醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "打算晚幾年再生孩子的，先把女方的年齡這筆賬算上：40 歲前後自然懷上的幾率、試管嬰兒的成功率都明顯往下走",
+    "reader_content_decision": "規劃生育時如何評估年齡與就醫時機",
+    "excluded_original_content": "不套用外地制度及固定資格。",
+    "reason": "依台灣制度調整。"
+  },
+  "cost_time_benefit_assessment": "費用、等待及申請依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依適用年度及現行規定查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
