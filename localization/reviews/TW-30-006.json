@@ -1,0 +1,87 @@
+{
+  "id": "TW-30-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-006.md",
+  "target_sha256": "94528d559e84529c91c6fdc7270e333a51f55a535f207b4f4fa1df8bd524bb3b",
+  "source_reviewed_sha256": "94528d559e84529c91c6fdc7270e333a51f55a535f207b4f4fa1df8bd524bb3b",
+  "before_sha256": null,
+  "after_sha256": "94528d559e84529c91c6fdc7270e333a51f55a535f207b4f4fa1df8bd524bb3b",
+  "source_bundle_path": "localization/tw-edition/sources/child-vision-support-20261219.json",
+  "source_bundle_sha256": "7cac9422cbc9170c835041e0f6e6d20e1b85c52bc477618817674fab7c5c8afa",
+  "source_checks": [
+    {
+      "source_id": "vision_risk_ntuh",
+      "title": "臺大醫院：青少年視力保健與高度近視防治",
+      "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf",
+      "claim": "眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。",
+      "supporting_passage": "編者摘要：眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    },
+    {
+      "source_id": "child_myopia_risk",
+      "title": "國民健康署：視力保健基本功",
+      "url": "https://mammy.hpa.gov.tw/Articles/1015/1868",
+      "claim": "高度近視與視網膜剝離、黃斑病變及青光眼等風險相關。",
+      "supporting_passage": "編者摘要：高度近視與視網膜剝離、黃斑病變及青光眼等風險相關。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    },
+    {
+      "source_id": "vision_wanfang_floaters",
+      "title": "萬芳醫院：認識飛蚊症",
+      "url": "https://www.wanfang.gov.tw/departments/education/post/20adcfb7c635750e",
+      "claim": "飛蚊突增、閃光或視野缺損應立即就醫。",
+      "supporting_passage": "編者摘要：飛蚊突增、閃光或視野缺損應立即就醫。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案醫療評估及治療需由眼科醫師決定。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "feb5d8a65f25c3624427aa1f5acfcd622726a1261d1eaf3cda97d5ef52e1b405",
+  "source_ids": [
+    "vision_risk_ntuh",
+    "child_myopia_risk",
+    "vision_wanfang_floaters"
+  ],
+  "frequency_assessment": "研究為特定學校試驗，不代表台灣全國發生率。未以篩檢異常比例推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待眼科及相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒童眼科"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "把近視當成會留下的損傷：度數越深，將來視網膜脫離、黃斑病變、青光眼越多",
+    "reader_content_decision": "近視加深時留意眼底風險與警訊",
+    "excluded_original_content": "不採用沒有證據支持的絕對化建議。",
+    "reason": "依台灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "檢查及療程費用、時程依院所及個別情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規與施行日依來源核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
