@@ -1,0 +1,105 @@
+{
+  "id": "TW-27-019",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-019.md",
+  "target_sha256": "f343d76523d72bdc831a77cba124e8917e0b5a0d883496434d80d4475ed453ab",
+  "source_reviewed_sha256": "f343d76523d72bdc831a77cba124e8917e0b5a0d883496434d80d4475ed453ab",
+  "before_sha256": null,
+  "after_sha256": "f343d76523d72bdc831a77cba124e8917e0b5a0d883496434d80d4475ed453ab",
+  "source_bundle_path": "localization/tw-edition/sources/pregnancy-prevention-20261219.json",
+  "source_bundle_sha256": "277ab780159e1cd2908fde10dcade7e0e39f64c77a76c725c927d444b05463a1",
+  "source_checks": [
+    {
+      "source_id": "tw27_hpa_sleep",
+      "title": "國民健康署：懷孕期間的睡眠姿勢",
+      "url": "https://mammy.hpa.gov.tw/Articles/17/2544",
+      "claim": "左右側睡皆可，睡醒發現仰睡不必擔心。",
+      "supporting_passage": "編者摘要：左右側睡皆可，睡醒發現仰睡不必擔心。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_crbss_sleep_2019",
+      "title": "Cronin等：入睡姿勢與晚期死產個別資料統合分析",
+      "url": "https://doi.org/10.1016/j.eclinm.2019.03.014",
+      "claim": "五項病例對照研究851例與2257名對照，孕28週以上仰睡入睡相對左側的調整勝算比2.63，右側1.04；回憶偏差及混雜限制因果推論。",
+      "supporting_passage": "編者摘要：五項病例對照研究851例與2257名對照，孕28週以上仰睡入睡相對左側的調整勝算比2.63，右側1.04；回憶偏差及混雜限制因果推論。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_nhs_stillbirth",
+      "title": "NHS：降低死產風險",
+      "url": "https://www.nhs.uk/conditions/stillbirth/prevention/",
+      "claim": "建議28週後以側躺入睡，醒來仰躺可翻身，胎動減少須立即聯絡產科。",
+      "supporting_passage": "編者摘要：建議28週後以側躺入睡，醒來仰躺可翻身，胎動減少須立即聯絡產科。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    }
+  ],
+  "localization_changes": "依臺灣孕產照護及實際服務獨立撰寫。",
+  "review_method": "重讀原題並查閱衛教與研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "病例對照研究可能有回憶偏差，無法推算個人絕對風險。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "9a8bf16774e693e7771dde8ef7a9b6556f5434f802bb4b1ae5681da632af29d7",
+  "source_ids": [
+    "tw27_hpa_sleep",
+    "tw27_crbss_sleep_2019",
+    "tw27_nhs_stillbirth"
+  ],
+  "frequency_assessment": "病例對照研究可能有回憶偏差，無法推算個人絕對風險。",
+  "statistics_assessed": [
+    {
+      "topic": "孕晚期入睡姿勢與死產",
+      "value": "仰躺相對左側調整勝算比2.63（95% CI 1.72–4.04），右側1.04（0.83–1.31）",
+      "unit": "調整勝算比",
+      "period": "2019年發表，納入截至2018年1月研究",
+      "geographic_scope": "五項病例對照研究",
+      "population": "孕28週以上單胎，851名晚期死產個案及2257名對照",
+      "numerator": "851名病例，按入睡姿勢比較",
+      "denominator": "2257名對照；病例對照抽樣無人口發生率分母",
+      "event_definition": "孕28週以上死產，暴露為自陳入睡姿勢",
+      "data_type": "個別參與者資料統合分析，病例對照研究",
+      "source_ids": [
+        "tw27_crbss_sleep_2019"
+      ],
+      "accessed_at": "2026-12-19",
+      "limitations": "回憶偏差、殘餘混雜與研究地區限制，勝算比非個人風險。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待婦產科及相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產科、孕產照護及相關專業"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "懷孕 28 周以後入睡時側著躺，左側右側都行，別仰面躺著睡",
+    "reader_content_decision": "懷孕滿28週以側躺入睡，醒來仰躺可再翻身",
+    "excluded_original_content": "未經查核的外地制度與絕對化風險敘述不採用。",
+    "reason": "依現行臺灣服務與研究適用限制調整。"
+  },
+  "cost_time_benefit_assessment": "先詢問院所資格、時程與自費費用；具體處置依個別評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為衛教及年度服務說明，年度資格依主管機關公告。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

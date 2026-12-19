@@ -1,0 +1,115 @@
+{
+  "id": "TW-27-018",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-018.md",
+  "target_sha256": "d6f4c79c49373c564431193b952a91de930477d5c07c18064915dc5a16a9fe8b",
+  "source_reviewed_sha256": "d6f4c79c49373c564431193b952a91de930477d5c07c18064915dc5a16a9fe8b",
+  "before_sha256": null,
+  "after_sha256": "d6f4c79c49373c564431193b952a91de930477d5c07c18064915dc5a16a9fe8b",
+  "source_bundle_path": "localization/tw-edition/sources/pregnancy-prevention-20261219.json",
+  "source_bundle_sha256": "277ab780159e1cd2908fde10dcade7e0e39f64c77a76c725c927d444b05463a1",
+  "source_checks": [
+    {
+      "source_id": "tw27_cdc_flu_preg",
+      "title": "疾管署：流感疫苗孕婦篇",
+      "url": "https://www.cdc.gov.tw/Category/QAPage/UVXtkUrPYdBmTg3eDN93Bg",
+      "claim": "孕期各階段可接種不活化流感疫苗，不建議孕婦使用鼻噴活性減毒疫苗，發燒或急性中重度疾病先評估。",
+      "supporting_passage": "編者摘要：孕期各階段可接種不活化流感疫苗，不建議孕婦使用鼻噴活性減毒疫苗，發燒或急性中重度疾病先評估。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_cdc_flu_season",
+      "title": "疾管署：流感疫苗",
+      "url": "https://www.cdc.gov.tw/Category/Page/sc9enn8wcrLIufbqD9MFpw",
+      "claim": "公費不活化流感疫苗包含孕婦，列接種禁忌及注意事項。",
+      "supporting_passage": "編者摘要：公費不活化流感疫苗包含孕婦，列接種禁忌及注意事項。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_cdc_flu_2026",
+      "title": "疾管署：公費流感疫苗接種計畫",
+      "url": "https://www.cdc.gov.tw/Category/QAPage/T93ZfoLyyuCaZvKf7v9eww",
+      "claim": "115年度孕婦列第一階段公費接種對象，須符合國籍或居留資格；依年度公告辦理。",
+      "supporting_passage": "編者摘要：115年度孕婦列第一階段公費接種對象，須符合國籍或居留資格；依年度公告辦理。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_madhi_flu_2014",
+      "title": "Madhi等：孕婦流感疫苗隨機試驗",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1401480",
+      "claim": "南非隨機試驗中，未感染HIV孕婦接種組與安慰劑組實驗室確認流感比例為1.8%與3.6%；效果隨流行季與族群而異。",
+      "supporting_passage": "編者摘要：南非隨機試驗中，未感染HIV孕婦接種組與安慰劑組實驗室確認流感比例為1.8%與3.6%；效果隨流行季與族群而異。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱原始隨機試驗摘要及研究方法。"
+    }
+  ],
+  "localization_changes": "依臺灣孕產照護及實際服務獨立撰寫。",
+  "review_method": "重讀原題並查閱衛教與研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "公費資格與供應依年度公告及院所狀況。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "8b643057232bc32c27f5a187b8104f4724f2e21b1cd2b90efbf0b4978b5f3833",
+  "source_ids": [
+    "tw27_cdc_flu_preg",
+    "tw27_cdc_flu_season",
+    "tw27_cdc_flu_2026",
+    "tw27_madhi_flu_2014"
+  ],
+  "frequency_assessment": "公費資格與供應依年度公告及院所狀況。",
+  "statistics_assessed": [
+    {
+      "topic": "南非孕婦流感疫苗試驗",
+      "value": "接種組1.8%，安慰劑組3.6%；疫苗效力50.4%（95% CI 14.5–71.2）",
+      "unit": "研究期間檢驗確認流感比例及相對效力",
+      "period": "2011至2012年，2014年發表",
+      "geographic_scope": "南非",
+      "population": "未感染HIV孕婦2,116人，隨機分派接種1,062人與安慰劑1,054人",
+      "numerator": "各組實驗室確認流感個案",
+      "denominator": "各組隨機分派孕婦，研究公布比例以追蹤分析為準",
+      "event_definition": "研究期間實驗室確認流感",
+      "data_type": "雙盲隨機安慰劑對照試驗",
+      "source_ids": [
+        "tw27_madhi_flu_2014"
+      ],
+      "accessed_at": "2026-12-19",
+      "limitations": "研究地區、流行株及季節與臺灣不同，不能視為臺灣發生率。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待婦產科及相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產科、孕產照護及相關專業"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "懷孕期間趕上流感季就打一針流感滅活疫苗，孕期哪個階段都能打，別用鼻噴的",
+    "reader_content_decision": "孕期可接種不活化流感疫苗，先確認公費資格與禁忌",
+    "excluded_original_content": "未經查核的外地制度與絕對化風險敘述不採用。",
+    "reason": "依現行臺灣服務與研究適用限制調整。"
+  },
+  "cost_time_benefit_assessment": "先詢問院所資格、時程與自費費用；具體處置依個別評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為衛教及年度服務說明，年度資格依主管機關公告。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

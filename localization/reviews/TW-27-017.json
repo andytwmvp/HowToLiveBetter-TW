@@ -1,0 +1,87 @@
+{
+  "id": "TW-27-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-017.md",
+  "target_sha256": "861d4f74fbfc02abff865f94921ce4af58b5b101e0db148de80febef37de761d",
+  "source_reviewed_sha256": "861d4f74fbfc02abff865f94921ce4af58b5b101e0db148de80febef37de761d",
+  "before_sha256": null,
+  "after_sha256": "861d4f74fbfc02abff865f94921ce4af58b5b101e0db148de80febef37de761d",
+  "source_bundle_path": "localization/tw-edition/sources/pregnancy-prevention-20261219.json",
+  "source_bundle_sha256": "277ab780159e1cd2908fde10dcade7e0e39f64c77a76c725c927d444b05463a1",
+  "source_checks": [
+    {
+      "source_id": "tw27_hpa_infection",
+      "title": "國民健康署：孕期傳染病防治",
+      "url": "https://mammy.hpa.gov.tw/Articles/14/3554",
+      "claim": "孕期避免生食、生熟分開，處理貓砂或土壤戴手套並洗手。",
+      "supporting_passage": "編者摘要：孕期避免生食、生熟分開，處理貓砂或土壤戴手套並洗手。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_cdc_toxo_2025",
+      "title": "疾管署：2023年孕婦及新生兒弓形蟲感染症案例報告",
+      "url": "https://www.cdc.gov.tw/EpidemicTheme/Detail/wRe2wQO2JCW83hbs2HNztA?archiveId=jbQcR26NT15I5emyPjJPYA",
+      "claim": "臺灣個案顯示先天性感染可能有眼部病變；建議養貓家庭衛教與高風險者諮詢醫師。",
+      "supporting_passage": "編者摘要：臺灣個案顯示先天性感染可能有眼部病變；建議養貓家庭衛教與高風險者諮詢醫師。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_uscdc_toxo",
+      "title": "美國CDC：預防弓形蟲感染",
+      "url": "https://www.cdc.gov/toxoplasmosis/prevention/index.html",
+      "claim": "建議充分煮熟肉類、清洗蔬果及每天清理貓砂；排出後約1至5天才具感染力。",
+      "supporting_passage": "編者摘要：建議充分煮熟肉類、清洗蔬果及每天清理貓砂；排出後約1至5天才具感染力。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關衛教或研究摘要及方法。"
+    }
+  ],
+  "localization_changes": "依臺灣孕產照護及實際服務獨立撰寫。",
+  "review_method": "重讀原題並查閱衛教與研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "臺灣個案報告不能估算孕婦感染率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3b318f549a8fc6c14e1e834cc077416d0f133cbc6fb7e8c3703ff3b5f85130c1",
+  "source_ids": [
+    "tw27_hpa_infection",
+    "tw27_cdc_toxo_2025",
+    "tw27_uscdc_toxo"
+  ],
+  "frequency_assessment": "臺灣個案報告不能估算孕婦感染率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待婦產科及相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產科、孕產照護及相關專業"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "懷孕了不用把貓送走，貓砂換別人每天鏟，肉要做熟、碰土戴手套",
+    "reader_content_decision": "懷孕照顧家中貓咪，注意食物與貓砂的弓形蟲風險",
+    "excluded_original_content": "未經查核的外地制度與絕對化風險敘述不採用。",
+    "reason": "依現行臺灣服務與研究適用限制調整。"
+  },
+  "cost_time_benefit_assessment": "先詢問院所資格、時程與自費費用；具體處置依個別評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為衛教及年度服務說明，年度資格依主管機關公告。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
