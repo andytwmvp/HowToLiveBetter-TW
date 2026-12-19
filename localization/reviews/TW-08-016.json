@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-016",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-016.md",
+  "target_sha256": "ce4774eec65ece2cabca792b44ba7e0acb862b69ca4e6daf50d3d92c406beee4",
+  "source_reviewed_sha256": "ce4774eec65ece2cabca792b44ba7e0acb862b69ca4e6daf50d3d92c406beee4",
+  "before_sha256": null,
+  "after_sha256": "ce4774eec65ece2cabca792b44ba7e0acb862b69ca4e6daf50d3d92c406beee4",
+  "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261219.json",
+  "source_bundle_sha256": "e290f5ce28e39bcc509423a8b6319d75b511c1a2b014ccb52c07ca5cc0d8a846",
+  "source_checks": [
+    {
+      "source_id": "remedy_crim309",
+      "title": "刑法第309條：公然侮辱",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=309&pcode=C0000001",
+      "claim": "公然侮辱須依憲法法庭判決及個案脈絡判斷。",
+      "supporting_passage": "編者摘要：公然侮辱須依憲法法庭判決及個案脈絡判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    },
+    {
+      "source_id": "remedy_crim310",
+      "title": "刑法第310條：誹謗",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=310&pcode=C0000001",
+      "claim": "誹謗規定及真實性抗辯有法定條件。",
+      "supporting_passage": "編者摘要：誹謗規定及真實性抗辯有法定條件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    },
+    {
+      "source_id": "remedy_const309",
+      "title": "憲法法庭113年憲判字第3號",
+      "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340393",
+      "claim": "公然侮辱應衡量表意脈絡及名譽權與言論自由。",
+      "supporting_passage": "編者摘要：公然侮辱應衡量表意脈絡及名譽權與言論自由。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    },
+    {
+      "source_id": "remedy_const310",
+      "title": "憲法法庭112年憲判字第8號",
+      "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=52&id=340775",
+      "claim": "涉及公共利益的事實性言論應依合理查證及個案情況判斷。",
+      "supporting_passage": "編者摘要：涉及公共利益的事實性言論應依合理查證及個案情況判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    },
+    {
+      "source_id": "remedy_bully_gov",
+      "title": "我的E政府：網路霸凌求助與蒐證",
+      "url": "https://www.gov.tw/News_Content_26_914097",
+      "claim": "保存網路內容、平台檢舉及警察求助方式。",
+      "supporting_passage": "編者摘要：保存網路內容、平台檢舉及警察求助方式。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣網路求助、執行及刑事救濟制度獨立撰寫。",
+  "review_method": "核對原題、法規、判決與服務說明。",
+  "limits": [
+    "個案程序及期限須另行確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d94443b9bb38e2d9f7146ff581699a5141f4ebe02d78510be6040d27ab00dec9",
+  "source_ids": [
+    "remedy_crim309",
+    "remedy_crim310",
+    "remedy_const309",
+    "remedy_const310",
+    "remedy_bully_gov"
+  ],
+  "frequency_assessment": "未取得適用的個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留求助與權益需求，依台灣程序調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "網上不罵人、不造謠、不轉發沒核實的事；被網暴先留證再報警",
+    "reader_content_decision": "遭遇網路霸凌時保存證據並求助",
+    "excluded_original_content": "不套用外地法律期限及程序。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早求助可避免延誤期限，費用及資格依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及判決。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-039",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-039.md",
+  "target_sha256": "baeae673e0f2e66707379814dd87a0b802eb36de6173f665711e51070841faa7",
+  "source_reviewed_sha256": "baeae673e0f2e66707379814dd87a0b802eb36de6173f665711e51070841faa7",
+  "before_sha256": null,
+  "after_sha256": "baeae673e0f2e66707379814dd87a0b802eb36de6173f665711e51070841faa7",
+  "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261219.json",
+  "source_bundle_sha256": "e290f5ce28e39bcc509423a8b6319d75b511c1a2b014ccb52c07ca5cc0d8a846",
+  "source_checks": [
+    {
+      "source_id": "remedy_police_form",
+      "title": "刑事警察局：受（處）理案件證明單",
+      "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=b7e05e5d-e03d-4a80-b387-8e670e7dc76f",
+      "claim": "警察受理案件使用統一證明單。",
+      "supporting_passage": "編者摘要：警察受理案件使用統一證明單。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    },
+    {
+      "source_id": "remedy_police_query",
+      "title": "警政署：受理案件查詢",
+      "url": "https://eze8.npa.gov.tw/NpaE8ServerRWD/RP_Query.jsp",
+      "claim": "一般刑案可依證明單查詢，部分案件為保護隱私不開放。",
+      "supporting_passage": "編者摘要：一般刑案可依證明單查詢，部分案件為保護隱私不開放。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    },
+    {
+      "source_id": "remedy_crim256",
+      "title": "刑事訴訟法第256條：聲請再議",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=256&pcode=C0010001",
+      "claim": "告訴人收受不起訴或緩起訴處分書後原則上十日內聲請再議。",
+      "supporting_passage": "編者摘要：告訴人收受不起訴或緩起訴處分書後原則上十日內聲請再議。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    },
+    {
+      "source_id": "remedy_prosecutor",
+      "title": "新竹地檢署：不起訴處分再議",
+      "url": "https://www.scc.moj.gov.tw/295217/295230/1282044/1282045/1282078/1282132/post",
+      "claim": "說明再議條件、期限及書狀遞送方式。",
+      "supporting_passage": "編者摘要：說明再議條件、期限及書狀遞送方式。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    },
+    {
+      "source_id": "tw05_npa_165_reporting_faq",
+      "title": "警政署：165反詐騙諮詢專線費用及報案方式常見問答",
+      "url": "https://www.npa.gov.tw/ch/app/faq/view?module=faq&id=2144&serno=A1078837",
+      "claim": "警政署說明可撥165諮詢，受騙後也可向鄰近警察機關報案，並提供網路報案或相關處理入口及費用說明；查閱官方常見問答並以當前頁面為準。",
+      "supporting_passage": "編者摘要：警政署說明可撥165諮詢，受騙後也可向鄰近警察機關報案，並提供網路報案或相關處理入口及費用說明；查閱官方常見問答並以當前頁面為準。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規、判決及主管機關服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣網路求助、執行及刑事救濟制度獨立撰寫。",
+  "review_method": "核對原題、法規、判決與服務說明。",
+  "limits": [
+    "個案程序及期限須另行確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d66021c92fdc166e70ed99e7d9eb264b8af23619eb3a9fd554d3352db84d291e",
+  "source_ids": [
+    "remedy_police_form",
+    "remedy_police_query",
+    "remedy_crim256",
+    "remedy_prosecutor",
+    "tw05_npa_165_reporting_faq"
+  ],
+  "frequency_assessment": "未取得適用的個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留求助與權益需求，依台灣程序調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "報警當場要受案回執，不立案要書面通知：7 日內可申請複議，再 7 日可申請複核，檢察院能通知公安立案",
+    "reader_content_decision": "報案與收到不起訴處分時確認救濟期限",
+    "excluded_original_content": "不套用外地法律期限及程序。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早求助可避免延誤期限，費用及資格依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及判決。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
