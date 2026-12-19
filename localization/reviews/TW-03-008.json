@@ -5,12 +5,12 @@
   "reviewed_at": "2026-12-20",
   "review_due_at": "2027-03-20",
   "target_path": "locales/zh-TW/book/ch03/TW-03-008.md",
-  "target_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
-  "source_reviewed_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
-  "before_sha256": null,
-  "after_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
-  "source_bundle_path": "localization/tw-edition/sources/sleep-routines-20261220.json",
-  "source_bundle_sha256": "973d65e3d52d29564cb57718a6387d7deb8f7a8b29f1fd290d16e05369d6a3b8",
+  "target_sha256": "2abd554369fae0fcfdacfdf6868751105818c7924c0ca47b5c325c8f55bcd409",
+  "source_reviewed_sha256": "2abd554369fae0fcfdacfdf6868751105818c7924c0ca47b5c325c8f55bcd409",
+  "before_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
+  "after_sha256": "2abd554369fae0fcfdacfdf6868751105818c7924c0ca47b5c325c8f55bcd409",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-source-recheck-20261220.json",
+  "source_bundle_sha256": "85fda1ce61895be534c48af9c74b028c605af3976c869a43c5a942c9e59b1c11",
   "source_checks": [
     {
       "source_id": "routine_ntuh",
@@ -19,7 +19,7 @@
       "claim": "規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
       "supporting_passage": "編者摘要：規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
       "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "retrieval_method": "查閱來源正文並核對適用範圍。"
     },
     {
       "source_id": "tw02_nhi_sleep_advice_20261109",
@@ -28,20 +28,20 @@
       "claim": "健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
       "supporting_passage": "編者摘要：健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
       "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "retrieval_method": "查閱來源正文並核對適用範圍。"
     },
     {
-      "source_id": "sleep_cbt",
-      "title": "衛福部：失眠治療共享決策手冊",
-      "url": "https://www.chhw.mohw.gov.tw/english/public/news2/337/c98ef78a8ad699b57bff77e97edfc2bc.pdf",
-      "claim": "治療前評估共病及藥物，行為治療含認知行為治療等選項。",
-      "supporting_passage": "編者摘要：治療前評估共病及藥物，行為治療含認知行為治療等選項。",
+      "source_id": "prev_annan",
+      "title": "台南市立安南醫院：失眠非藥物治療的原則",
+      "url": "https://www.tmanh.org.tw/HealthEdus/Detail?no=5234",
+      "claim": "認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+      "supporting_passage": "編者摘要：認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
       "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "retrieval_method": "查閱來源正文並核對適用範圍。"
     }
   ],
-  "localization_changes": "依台灣輪班、通勤及就醫情境獨立撰寫。",
-  "review_method": "核對睡眠衛教、疲勞駕駛及咖啡因適用範圍。",
+  "localization_changes": "補充失眠認知行為治療的適用範圍並更新來源。",
+  "review_method": "重新核對失效手冊的替代來源及睡眠照護說明。",
   "limits": [
     "個人睡眠需求不同，醫療評估需由專業人員進行。"
   ],
@@ -50,7 +50,7 @@
   "source_ids": [
     "routine_ntuh",
     "tw02_nhi_sleep_advice_20261109",
-    "sleep_cbt"
+    "prev_annan"
   ],
   "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
   "statistics_assessed": [],

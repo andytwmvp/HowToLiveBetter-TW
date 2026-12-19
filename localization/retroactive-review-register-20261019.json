@@ -75310,6 +75310,176 @@
       "taiwan_context": "台灣小店及個人網站可能採靜態代管或會員服務，應依資料類型、停機容忍度及委外責任選擇。",
       "changes": "補充網站類型、備份隔離與還原演練、費用及資料交接，改採可直接核對的中小企業指引，區分公私部門法律適用。",
       "previous_body": "<!-- TW-ID: TW-26-011 -->\n\n# 架設網站時，先選易維護、可復原的主機方案，再依需求擴充\n\n## 適用情境與第一步\n\n依真正流量與容許停機時間選方案，先做好監控、更新、備份及復原測試，再決定是否需要多區或專用主機。\n\n先建立最小可用部署、MFA、更新及權限控管，定義最大可接受停機與備份還原目標，實測供應商停用帳號或資料庫毀損時能否還原。\n\n## 實際辦理與判斷\n\n以新臺幣估算月費、流量、備份、網域名稱、郵件寄送、告警、資料轉出費用及維運工時成本，並設定費用上限與用量警示；測試資料能否匯出、帳號能否交接，以及供應商倒閉或停權時能否復原。國家資通安全研究院（NICS）的指引是重要的資安實務參考，但不代表所有民間企業都必須遵循同等級的政府強制標準。\n\n## 成本與預期效益\n\n先以現有需求做容量測試，避免預付多年卻無法轉移或失控的按量帳單。\n\n先評估法遵、資料治理及事故應變的人力與固定支出；效益是減少不必要的罰則、重工和營運中斷，不是保證營收成長或免除申訴。\n\n## 限制與容易誤讀的地方\n\n免費或低價方案未必有可用性保證，昂貴主機也不能代替維運。受管制資料的地點與安全要求優先於便宜。\n\n## 參考資料\n\n技術指引、現行法規及尚未施行的草案，法律效力不同。\n\n[國家資通安全研究院：共通資安及營運持續參考指引](https://www.nics.nat.gov.tw/cybersecurity_resources/reference_guide/Common_Standards/)\n\n提供系統安全、備援、事件應變與營運持續等實務參考；不代表所有民間小型網站都須遵循同等級的法定標準，也不保證付贖金可恢復。\n\n[行政院及所屬機關（構）使用生成式AI參考指引](https://www.sme.gov.tw/article-tw-2391-11626)\n\n適用對象不能擴張成所有私人的法定禁令。\n\n[個人資料保護法：權利、必要性、告知及非公務機關蒐用](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021)\n\n不把全部最新修正當成已施行。\n\n遇個案前需核實官方現行公告與法域。\n"
+    },
+    {
+      "id": "TW-03-008",
+      "title": "睡前減少螢幕刺激，留一段放鬆時間",
+      "before_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
+      "after_sha256": "2abd554369fae0fcfdacfdf6868751105818c7924c0ca47b5c325c8f55bcd409",
+      "prior_revision": "fb3348afeb599bfeba7e268320da06c82bcc6b6e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "06f78f3b9a4adcfc7db9c7b080d2d1b0c267e640a5eaba05bda065efcac9d4db",
+      "prior_source_reviewed_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "routine_ntuh",
+        "tw02_nhi_sleep_advice_20261109",
+        "prev_annan"
+      ],
+      "previous_source_ids": [
+        "routine_ntuh",
+        "tw02_nhi_sleep_advice_20261109",
+        "sleep_cbt"
+      ],
+      "new_source_ids": [
+        "prev_annan"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "sleep_cbt",
+          "reason": "原共享決策手冊網址回傳404，改以可直接讀取的醫院衛教支持治療說明。",
+          "prior_source_sha256": "d3b7796b4131da1de258b9c91700438fd5ec45d10a1d5160c57fc73d7d67e64c",
+          "replacement_ids": [
+            "prev_annan"
+          ]
+        }
+      ],
+      "source_records_reused": [
+        "routine_ntuh",
+        "tw02_nhi_sleep_advice_20261109"
+      ],
+      "source_checks": [
+        {
+          "source_id": "routine_ntuh",
+          "title": "臺大醫院：失眠怎麼辦",
+          "url": "https://epaper.ntuh.gov.tw/health/202301/project_2.html",
+          "claim": "規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+          "supporting_passage": "編者摘要：規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱來源正文並核對適用範圍。"
+        },
+        {
+          "source_id": "tw02_nhi_sleep_advice_20261109",
+          "title": "健保署：成人睡眠與生活型態衛教",
+          "url": "https://www.nhi.gov.tw/ch/lp-4009-1.html?cat=4",
+          "claim": "健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
+          "supporting_passage": "編者摘要：健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱來源正文並核對適用範圍。"
+        },
+        {
+          "source_id": "prev_annan",
+          "title": "台南市立安南醫院：失眠非藥物治療的原則",
+          "url": "https://www.tmanh.org.tw/HealthEdus/Detail?no=5234",
+          "claim": "認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+          "supporting_passage": "編者摘要：認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱來源正文並核對適用範圍。"
+        }
+      ],
+      "frequency_assessment": "本篇為睡眠行為與就醫指引，無可用於個人風險推算的全國發生率。",
+      "statistics_assessed": [],
+      "limits": [
+        "個人睡眠需求不同，醫療評估需由專業人員進行。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "睡眠醫學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-03-008.json",
+      "review_sha256": "deb2f7781693c48d0d46e44ddc5a5ebfc7779461fead01e97e26817515a201a1",
+      "source_reviewed_sha256": "2abd554369fae0fcfdacfdf6868751105818c7924c0ca47b5c325c8f55bcd409",
+      "taiwan_context": "台灣讀者可向家醫科、身心科或睡眠門診詢問評估及治療。",
+      "changes": "核對睡前活動、失眠評估與治療界線，補充受訓人員安排認知行為治療，更新失效來源。"
+    },
+    {
+      "id": "TW-03-026",
+      "title": "失眠持續影響白天時尋求評估",
+      "before_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
+      "after_sha256": "a7dd7963199d49203265ccb6e383a9accaf11cffcc1e2c68e9e5b32d3e9b0434",
+      "prior_revision": "fb3348afeb599bfeba7e268320da06c82bcc6b6e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1a1af5413b01351fa8aaa6c596d77f74e9193869e3decd42c0b40654d5b740fe",
+      "prior_source_reviewed_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "status": "ai_source_rechecked_professional_pending",
+      "source_ids": [
+        "sleep_insomnia",
+        "prev_annan"
+      ],
+      "previous_source_ids": [
+        "sleep_insomnia",
+        "sleep_cbt"
+      ],
+      "new_source_ids": [
+        "prev_annan"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "sleep_cbt",
+          "reason": "原共享決策手冊網址回傳404，改以可直接讀取的醫院衛教支持治療說明。",
+          "prior_source_sha256": "d3b7796b4131da1de258b9c91700438fd5ec45d10a1d5160c57fc73d7d67e64c",
+          "replacement_ids": [
+            "prev_annan"
+          ]
+        }
+      ],
+      "source_records_reused": [
+        "sleep_insomnia"
+      ],
+      "source_checks": [
+        {
+          "source_id": "sleep_insomnia",
+          "title": "臺大醫院：失眠怎麼辦",
+          "url": "https://hmc.ntuh.gov.tw/health-quality-of-life-promotion/0n012367945607771580",
+          "claim": "慢性失眠常以每週至少三次、持續三個月及日間影響評估，須區分睡眠不足。",
+          "supporting_passage": "編者摘要：慢性失眠常以每週至少三次、持續三個月及日間影響評估，須區分睡眠不足。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱來源正文並核對適用範圍。"
+        },
+        {
+          "source_id": "prev_annan",
+          "title": "台南市立安南醫院：失眠非藥物治療的原則",
+          "url": "https://www.tmanh.org.tw/HealthEdus/Detail?no=5234",
+          "claim": "認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+          "supporting_passage": "編者摘要：認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱來源正文並核對適用範圍。"
+        }
+      ],
+      "frequency_assessment": "本篇為睡眠行為與就醫指引，無可用於個人風險推算的全國發生率。",
+      "statistics_assessed": [],
+      "limits": [
+        "診斷及治療須由醫療人員依個別情況評估。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "睡眠醫學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-03-026.json",
+      "review_sha256": "30453da72fcd2ce1780b1d5369bb32e5534fa7885966ee6de8e0f17119cfd312",
+      "source_reviewed_sha256": "a7dd7963199d49203265ccb6e383a9accaf11cffcc1e2c68e9e5b32d3e9b0434",
+      "taiwan_context": "台灣讀者可向家醫科、身心科或睡眠門診詢問評估及治療。",
+      "changes": "核對睡前活動、失眠評估與治療界線，補充受訓人員安排認知行為治療，更新失效來源。"
     }
   ],
   "reader_copy_cleanups": [

@@ -2,15 +2,15 @@
   "id": "TW-03-026",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
   "target_path": "locales/zh-TW/book/ch03/TW-03-026.md",
-  "target_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
-  "source_reviewed_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
-  "before_sha256": null,
-  "after_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
-  "source_bundle_path": "localization/tw-edition/sources/sleep-and-pain-20261219.json",
-  "source_bundle_sha256": "a3848a2d07c122f3d150cb389394cdcca82905eb7658fe974d6be3b8275e069c",
+  "target_sha256": "a7dd7963199d49203265ccb6e383a9accaf11cffcc1e2c68e9e5b32d3e9b0434",
+  "source_reviewed_sha256": "a7dd7963199d49203265ccb6e383a9accaf11cffcc1e2c68e9e5b32d3e9b0434",
+  "before_sha256": "e0a6565c11e942ecb2a1e6da9b4a98e51958603b5941f340dd09a2bf9204d100",
+  "after_sha256": "a7dd7963199d49203265ccb6e383a9accaf11cffcc1e2c68e9e5b32d3e9b0434",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-source-recheck-20261220.json",
+  "source_bundle_sha256": "85fda1ce61895be534c48af9c74b028c605af3976c869a43c5a942c9e59b1c11",
   "source_checks": [
     {
       "source_id": "sleep_insomnia",
@@ -18,21 +18,21 @@
       "url": "https://hmc.ntuh.gov.tw/health-quality-of-life-promotion/0n012367945607771580",
       "claim": "慢性失眠常以每週至少三次、持續三個月及日間影響評估，須區分睡眠不足。",
       "supporting_passage": "編者摘要：慢性失眠常以每週至少三次、持續三個月及日間影響評估，須區分睡眠不足。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源正文並核對適用範圍。"
     },
     {
-      "source_id": "sleep_cbt",
-      "title": "衛福部：失眠治療共享決策手冊",
-      "url": "https://www.chhw.mohw.gov.tw/english/public/news2/337/c98ef78a8ad699b57bff77e97edfc2bc.pdf",
-      "claim": "治療前評估共病及藥物，行為治療含認知行為治療等選項。",
-      "supporting_passage": "編者摘要：治療前評估共病及藥物，行為治療含認知行為治療等選項。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "source_id": "prev_annan",
+      "title": "台南市立安南醫院：失眠非藥物治療的原則",
+      "url": "https://www.tmanh.org.tw/HealthEdus/Detail?no=5234",
+      "claim": "認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+      "supporting_passage": "編者摘要：認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源正文並核對適用範圍。"
     }
   ],
-  "localization_changes": "依台灣醫療情境及服務獨立撰寫。",
-  "review_method": "核對症狀分流、用藥限制及醫療機構資訊。",
+  "localization_changes": "補充失眠認知行為治療的適用範圍並更新來源。",
+  "review_method": "重新核對失效手冊的替代來源及睡眠照護說明。",
   "limits": [
     "診斷及治療須由醫療人員依個別情況評估。"
   ],
@@ -40,7 +40,7 @@
   "upstream_text_sha256": "9d2f8518087bf85136da561904be4ba0fe94c0846f6b0113ab4dd58c03860acc",
   "source_ids": [
     "sleep_insomnia",
-    "sleep_cbt"
+    "prev_annan"
   ],
   "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
   "statistics_assessed": [],
