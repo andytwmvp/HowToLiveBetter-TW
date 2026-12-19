@@ -1,0 +1,87 @@
+{
+  "id": "TW-12-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-008.md",
+  "target_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
+  "source_reviewed_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
+  "before_sha256": null,
+  "after_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
+  "source_bundle_path": "localization/tw-edition/sources/food-business-safety-20261219.json",
+  "source_bundle_sha256": "4c39e5bc129e99ffa8aa0b0eadf9f6a691940d979bd60137ff3dbd63d86ec3ee",
+  "source_checks": [
+    {
+      "source_id": "tw02_tfda_food_act_labeling",
+      "title": "全國法規資料庫：《食品安全衛生管理法》第 22、23、25 條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+      "claim": "第8條第3項規定公告類別及規模之食品業者應登錄始得營業，第1項規定良好衛生規範。",
+      "supporting_passage": "編者摘要：第8條第3項規定公告類別及規模之食品業者應登錄始得營業，第1項規定良好衛生規範。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱正式法規及食藥署公告。"
+    },
+    {
+      "source_id": "food_registration_notice",
+      "title": "食藥署：應申請登錄始得營業之食品業者類別及規模",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637572034252669477",
+      "claim": "公告按製造加工、餐飲、輸入、販售及物流類別與登記規模規範登錄。",
+      "supporting_passage": "編者摘要：公告按製造加工、餐飲、輸入、販售及物流類別與登記規模規範登錄。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱正式法規及食藥署公告。"
+    },
+    {
+      "source_id": "food_registration_rules",
+      "title": "全國法規資料庫：食品業者登錄辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040112",
+      "claim": "登錄內容變更應於事實發生日起30日內申請，並每年申報確認。",
+      "supporting_passage": "編者摘要：登錄內容變更應於事實發生日起30日內申請，並每年申報確認。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱正式法規及食藥署公告。"
+    }
+  ],
+  "localization_changes": "依台灣食品業務與法規獨立撰寫。",
+  "review_method": "重讀原題並核對法規與主管機關指引。",
+  "limits": [
+    "個案適用及刑事責任須由主管機關或法院依事實判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "632c3fbd306b2f6c1844a0ebe49f98eb540c810fae7ebfc04f67065b3522f5ee",
+  "source_ids": [
+    "tw02_tfda_food_act_labeling",
+    "food_registration_notice",
+    "food_registration_rules"
+  ],
+  "frequency_assessment": "未找到可作為個人違規或中毒機率之全國分母資料，不以裁罰件數推估風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待食品衛生及法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "食品衛生與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "做食品先看自己落在哪一檔：生產和做餐飲要許可，只賣預包裝的改備案，賣生鮮肉菜不用證",
+    "reader_content_decision": "開食品店前確認業者登錄與場地要求",
+    "excluded_original_content": "不套用外地許可或刑罰標準。",
+    "reason": "依台灣法規調整。"
+  },
+  "cost_time_benefit_assessment": "登錄方式及場地要求依所在地與業務確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行食安法、施行細則及登錄公告查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

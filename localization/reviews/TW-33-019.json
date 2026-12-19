@@ -1,0 +1,77 @@
+{
+  "id": "TW-33-019",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch33/TW-33-019.md",
+  "target_sha256": "d9dbb010f3fdad7a0b3eb71734e9dacfe13fcde3338e292e99b15750192a2236",
+  "source_reviewed_sha256": "d9dbb010f3fdad7a0b3eb71734e9dacfe13fcde3338e292e99b15750192a2236",
+  "before_sha256": null,
+  "after_sha256": "d9dbb010f3fdad7a0b3eb71734e9dacfe13fcde3338e292e99b15750192a2236",
+  "source_bundle_path": "localization/tw-edition/sources/disability-care-support-20261219.json",
+  "source_bundle_sha256": "d831a987f5b7e3d4625b6d769d6b9990d7aab10c08a5c13690f5512b300eaf95",
+  "source_checks": [
+    {
+      "source_id": "disability_civil_damage",
+      "title": "民法第187條",
+      "url": "https://mojlaw.moj.gov.tw/lawcontentextent.aspx?lawno=187&lsid=fl001351",
+      "claim": "識別能力及法定代理人監督情形影響賠償責任，另有法院酌定規定。",
+      "supporting_passage": "編者摘要：識別能力及法定代理人監督情形影響賠償責任，另有法院酌定規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    },
+    {
+      "source_id": "disability_court",
+      "title": "司法院：監護宣告及輔助宣告",
+      "url": "https://www.judicial.gov.tw/tw/cp-107-58173-364a9-1.html",
+      "claim": "法院審理並委請鑑定，分別依能力狀況決定監護或輔助。",
+      "supporting_passage": "編者摘要：法院審理並委請鑑定，分別依能力狀況決定監護或輔助。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+    }
+  ],
+  "localization_changes": "依台灣醫療與法律制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案醫療與法律判斷須由專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "5e230a0a7db3bfc714ff6bc06057265138b11bc7760598e28ed4e51c4dfbdeaf",
+  "source_ids": [
+    "disability_civil_damage",
+    "disability_court"
+  ],
+  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療及法律等相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療、法律與勞動"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "成年人的監護人按法定順序定；被監護人傷了別人，由監護人賠",
+    "reader_content_decision": "受監護人造成損害時先確認責任條件",
+    "excluded_original_content": "不採用外地制度與絕對化判斷。",
+    "reason": "依台灣制度與醫療證據調整。"
+  },
+  "cost_time_benefit_assessment": "醫療、鑑定及法律程序費用依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行民法及家事事件法核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

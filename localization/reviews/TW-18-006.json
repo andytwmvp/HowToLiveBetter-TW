@@ -1,0 +1,77 @@
+{
+  "id": "TW-18-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch18/TW-18-006.md",
+  "target_sha256": "6b17a130bf3368552ce2aa3a9a014cb7774ef77d166992a668d856013f8baa96",
+  "source_reviewed_sha256": "6b17a130bf3368552ce2aa3a9a014cb7774ef77d166992a668d856013f8baa96",
+  "before_sha256": null,
+  "after_sha256": "6b17a130bf3368552ce2aa3a9a014cb7774ef77d166992a668d856013f8baa96",
+  "source_bundle_path": "localization/tw-edition/sources/care-autonomy-20261219.json",
+  "source_bundle_sha256": "3ed067bd12218033084d5f50cafcab76d1bdda1dc9732280da8d1b231b1ddd4f",
+  "source_checks": [
+    {
+      "source_id": "loss_violence",
+      "title": "衛福部：家庭暴力求助與113保護專線",
+      "url": "https://www.mohw.gov.tw/cp-190-231-1.html",
+      "claim": "家庭暴力當下優先安全、110報警，113提供諮詢通報及轉介。",
+      "supporting_passage": "編者摘要：家庭暴力當下優先安全、110報警，113提供諮詢通報及轉介。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關原始資料及法規。"
+    },
+    {
+      "source_id": "care_fertility_support",
+      "title": "國健署：不孕症的心理調適",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=500&pid=426&sid=429",
+      "claim": "生育與不孕治療可能帶來身體、經濟與親友期待的壓力，支持需求因人而異。",
+      "supporting_passage": "編者摘要：生育與不孕治療可能帶來身體、經濟與親友期待的壓力，支持需求因人而異。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關原始資料及法規。"
+    }
+  ],
+  "localization_changes": "依台灣照顧與教育制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "各家庭照顧需求及費用不同，補助依個案資格。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "1f4e351794478431853f38eddccae27e4c4cdbfe959f600e2fa40903e7a221fd",
+  "source_ids": [
+    "loss_violence",
+    "care_fertility_support"
+  ],
+  "frequency_assessment": "調查時間為平均每日時數，不能推為個人發生機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待社會福利、教育及家庭照顧專業獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社會福利、教育及家庭照顧"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "為長輩生、為婚姻生、為養老生，各記一筆賬",
+    "reader_content_decision": "面對生育期待時保留自己的決定空間",
+    "excluded_original_content": "不以單一家庭情境推定所有人的選擇。",
+    "reason": "依台灣生活情境調整。"
+  },
+  "cost_time_benefit_assessment": "依家庭分工及實際支出確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "查閱適用規定；費用與補助依個案確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

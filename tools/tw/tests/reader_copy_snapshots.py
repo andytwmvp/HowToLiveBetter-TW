@@ -5,6 +5,10 @@ import hashlib
 ADDITIVE_CHAPTER_CATALOG_LINKS = (
     "[第2章：建立能持續的健康生活](book/ch02/README.md) · ".encode("utf-8"),
     "[第5章：省下不必要支出，保護財務選擇](book/ch05/README.md) · ".encode("utf-8"),
+    "[第12章：食品營業與安全](book/ch12/README.md) · ".encode("utf-8"),
+    "[第18章：生育與育兒規劃](book/ch18/README.md) · ".encode("utf-8"),
+    "[第31章：成年後的工作與生活選擇](book/ch31/README.md) · ".encode("utf-8"),
+    "[第32章：海外就學與簽證](book/ch32/README.md) · ".encode("utf-8"),
     "[第20章：新生兒與嬰兒照護](book/ch20/README.md) · ".encode("utf-8"),
     "[第22章：休閒與紓壓](book/ch22/README.md) · ".encode("utf-8"),
     "[第27章：懷孕與生產](book/ch27/README.md) · ".encode("utf-8"),

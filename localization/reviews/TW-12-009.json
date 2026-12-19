@@ -1,0 +1,97 @@
+{
+  "id": "TW-12-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-009.md",
+  "target_sha256": "92306fc371a86e265a3b55c62c63705a0d88f1e3ec949e2d7f32d8f349e30fae",
+  "source_reviewed_sha256": "92306fc371a86e265a3b55c62c63705a0d88f1e3ec949e2d7f32d8f349e30fae",
+  "before_sha256": null,
+  "after_sha256": "92306fc371a86e265a3b55c62c63705a0d88f1e3ec949e2d7f32d8f349e30fae",
+  "source_bundle_path": "localization/tw-edition/sources/food-business-safety-20261219.json",
+  "source_bundle_sha256": "4c39e5bc129e99ffa8aa0b0eadf9f6a691940d979bd60137ff3dbd63d86ec3ee",
+  "source_checks": [
+    {
+      "source_id": "tw02_tfda_food_act_labeling",
+      "title": "全國法規資料庫：《食品安全衛生管理法》第 22、23、25 條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+      "claim": "現行第 22 條規範包裝食品依品類應標示的品名、成分、業者資訊、原產地、有效日期、營養標示等；第 23 條容許主管機關就特殊包裝公告部分免標或採替代標示；第 25 條只對公告特定散裝食品及直接供應飲食場所訂定中文標示或販售限制，不是所有散裝食品一律違法。頁首列最新修正日 2019-06-12。查閱日 2026-11-21。",
+      "supporting_passage": "編者摘要：現行第 22 條規範包裝食品依品類應標示的品名、成分、業者資訊、原產地、有效日期、營養標示等；第 23 條容許主管機關就特殊包裝公告部分免標或採替代標示；第 25 條只對公告特定散裝食品及直接供應飲食場所訂定中文標示或販售限制，不是所有散裝食品一律違法。頁首列最新修正日 2019-06-12。查閱日 2026-11-21。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱正式法規及食藥署公告。"
+    },
+    {
+      "source_id": "food_label_rules",
+      "title": "全國法規資料庫：食品安全衛生管理法施行細則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040003",
+      "claim": "第20條定義散裝食品，包裝與否及包裝特性均須判斷。",
+      "supporting_passage": "編者摘要：第20條定義散裝食品，包裝與否及包裝特性均須判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱正式法規及食藥署公告。"
+    },
+    {
+      "source_id": "food_bulk_labels",
+      "title": "食藥署：散裝食品標示規定",
+      "url": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=12339",
+      "claim": "依販售業者登記及品項區分品名、原產地等標示要求。",
+      "supporting_passage": "編者摘要：依販售業者登記及品項區分品名、原產地等標示要求。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱正式法規及食藥署公告。"
+    },
+    {
+      "source_id": "food_label_dates",
+      "title": "食藥署：包裝食品有效日期標示問答",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639057138540044743",
+      "claim": "包裝食品應標示有效日期，不能只列製造日期與保存期限要求消費者推算。",
+      "supporting_passage": "編者摘要：包裝食品應標示有效日期，不能只列製造日期與保存期限要求消費者推算。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱正式法規及食藥署公告。"
+    }
+  ],
+  "localization_changes": "依台灣食品業務與法規獨立撰寫。",
+  "review_method": "重讀原題並核對法規與主管機關指引。",
+  "limits": [
+    "個案適用及刑事責任須由主管機關或法院依事實判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "dd3f6a254e0286c60e98a192f31eb14b81f6acf2528365fe5535ff46504ae189",
+  "source_ids": [
+    "tw02_tfda_food_act_labeling",
+    "food_label_rules",
+    "food_bulk_labels",
+    "food_label_dates"
+  ],
+  "frequency_assessment": "未找到可作為個人違規或中毒機率之全國分母資料，不以裁罰件數推估風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待食品衛生及法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "食品衛生與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "裝袋賣就是預包裝食品：標籤上生產日期、保質期、配料表一樣都不能少",
+    "reader_content_decision": "食品裝袋販售前先分辨包裝與散裝",
+    "excluded_original_content": "不套用外地許可或刑罰標準。",
+    "reason": "依台灣法規調整。"
+  },
+  "cost_time_benefit_assessment": "登錄方式及場地要求依所在地與業務確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依現行食安法、施行細則及登錄公告查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
