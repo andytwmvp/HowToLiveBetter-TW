@@ -1,0 +1,87 @@
+{
+  "id": "TW-29-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch29/TW-29-012.md",
+  "target_sha256": "eff1ff49bf72e78ff1435a1ea6703264133c2f2c4dff1cc9dfb55e27bc01a4a7",
+  "source_reviewed_sha256": "eff1ff49bf72e78ff1435a1ea6703264133c2f2c4dff1cc9dfb55e27bc01a4a7",
+  "before_sha256": null,
+  "after_sha256": "eff1ff49bf72e78ff1435a1ea6703264133c2f2c4dff1cc9dfb55e27bc01a4a7",
+  "source_bundle_path": "localization/tw-edition/sources/loss-family-support-20261219.json",
+  "source_bundle_sha256": "718536d390e659359d2f9a78968c8cdf54caa7b8c14362eff1b94ba528356890",
+  "source_checks": [
+    {
+      "source_id": "loss_palliative",
+      "title": "台灣安寧緩和醫學會：末期病人照護手冊",
+      "url": "https://www.chshb.gov.tw/sites/default/files/2024-06/%E6%9C%AB%E6%9C%9F%E7%97%85%E4%BA%BA%E7%85%A7%E8%AD%B7%E6%89%8B%E5%86%8A.pdf",
+      "claim": "第15至16頁說明哀傷期間生活支持、兒少溝通與重大決策注意事項；屬照護建議。",
+      "supporting_passage": "編者摘要：第15至16頁說明哀傷期間生活支持、兒少溝通與重大決策注意事項；屬照護建議。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+    },
+    {
+      "source_id": "ch25_inventory",
+      "title": "民法第1156條：陳報遺產清冊",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1156&pcode=B0000001",
+      "claim": "知悉得繼承起3個月內開具遺產清冊陳報法院；必要時法院得依聲請延展；一人陳報視為其他繼承人已陳報。",
+      "supporting_passage": "編者摘要：知悉得繼承起3個月內開具遺產清冊陳報法院；必要時法院得依聲請延展；一人陳報視為其他繼承人已陳報。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+    },
+    {
+      "source_id": "civil1174",
+      "title": "民法第1174條：拋棄繼承",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1174&pcode=B0000001",
+      "claim": "知悉得繼承起3個月內以書面向法院聲明；原則須書面通知因拋棄而應繼承之人，不能通知者除外。",
+      "supporting_passage": "編者摘要：知悉得繼承起3個月內以書面向法院聲明；原則須書面通知因拋棄而應繼承之人，不能通知者除外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定官方來源。",
+  "limits": [
+    "個案資格與服務須由主管機關或專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "18af48851fe10012f07c5d76761544f79564fbbdd3a567c68e2ea893e708f7d8",
+  "source_ids": [
+    "loss_palliative",
+    "ch25_inventory",
+    "civil1174"
+  ],
+  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療、心理或法律專業人員依適用範圍獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、心理或法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對臺灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "變故後的頭三個月，凡是不可逆的大決定一律往後推",
+    "reader_content_decision": "重大變故後，先處理必要期限再評估可延後的決定",
+    "excluded_original_content": "不適用的制度或絕對化建議不採用。",
+    "reason": "依臺灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規及施行日依來源核對；未來修法另行標示。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

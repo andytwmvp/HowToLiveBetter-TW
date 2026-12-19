@@ -11,6 +11,8 @@ ADDITIVE_CHAPTER_CATALOG_LINKS = (
     "[第28章：體重管理與美容醫學](book/ch28/README.md) · ".encode("utf-8"),
     "[第29章：重大變故後的身心支持](book/ch29/README.md) · ".encode("utf-8"),
     "[第30章：孩子上學後的健康與安全](book/ch30/README.md) · ".encode("utf-8"),
+    "[第31章：成年後的工作與生活選擇](book/ch31/README.md) · ".encode("utf-8"),
+    "[第32章：海外就學與簽證](book/ch32/README.md) · ".encode("utf-8"),
     "[第33章：脊髓損傷後的生活與照護](book/ch33/README.md) · ".encode("utf-8"),
 )
 TERMINAL_ADDITIVE_CHAPTER_LINK = (
