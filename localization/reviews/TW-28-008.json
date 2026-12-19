@@ -1,0 +1,77 @@
+{
+  "id": "TW-28-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch28/TW-28-008.md",
+  "target_sha256": "112f04118e558b976ece6cfedb4e868e4d0dfd16427ec461173875b524025eab",
+  "source_reviewed_sha256": "112f04118e558b976ece6cfedb4e868e4d0dfd16427ec461173875b524025eab",
+  "before_sha256": null,
+  "after_sha256": "112f04118e558b976ece6cfedb4e868e4d0dfd16427ec461173875b524025eab",
+  "source_bundle_path": "localization/tw-edition/sources/appearance-safety-20261219.json",
+  "source_bundle_sha256": "0493f2d6f43a660c8ff78ee3d002d6d78f2406df8eae1ed9185a8a6dc0e66f04",
+  "source_checks": [
+    {
+      "source_id": "tw28_tsgh_bdd",
+      "title": "三軍總醫院北投分院：身體臆形症",
+      "url": "https://enews.tsgh.ndmutsgh.edu.tw/edm/content_detail.aspx?eid=267",
+      "claim": "反覆關注外貌且影響生活時可由身心科評估。",
+      "supporting_passage": "編者摘要：反覆關注外貌且影響生活時可由身心科評估。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_mohw_1925",
+      "title": "衛福部：諮詢服務專線",
+      "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
+      "claim": "1925安心專線提供全天心理支持。",
+      "supporting_passage": "編者摘要：1925安心專線提供全天心理支持。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "外貌困擾不等於身體臆形症，須專業評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3e2f35e9a390fc218befc4140a5905fb33bf34ad8c0a7fc717b8a30fa3df82fc",
+  "source_ids": [
+    "tw28_tsgh_bdd",
+    "tw28_mohw_1925"
+  ],
+  "frequency_assessment": "外貌困擾不等於身體臆形症，須專業評估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "如果「覺得自己丑」已經到反覆照鏡子、反覆想改的程度，先做一次體像評估再談手術",
+    "reader_content_decision": "外貌困擾影響生活時，先尋求身心科評估",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

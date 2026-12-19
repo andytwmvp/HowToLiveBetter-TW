@@ -1,0 +1,77 @@
+{
+  "id": "TW-28-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch28/TW-28-004.md",
+  "target_sha256": "08467dd7e81a9fabef7f895126e82f5585a729c2c29e6da0f7db765b3d990c77",
+  "source_reviewed_sha256": "08467dd7e81a9fabef7f895126e82f5585a729c2c29e6da0f7db765b3d990c77",
+  "before_sha256": null,
+  "after_sha256": "08467dd7e81a9fabef7f895126e82f5585a729c2c29e6da0f7db765b3d990c77",
+  "source_bundle_path": "localization/tw-edition/sources/appearance-safety-20261219.json",
+  "source_bundle_sha256": "0493f2d6f43a660c8ff78ee3d002d6d78f2406df8eae1ed9185a8a6dc0e66f04",
+  "source_checks": [
+    {
+      "source_id": "tw28_fda_weight_food",
+      "title": "食藥署：小心來路不明的瘦身產品",
+      "url": "https://www.fda.gov.tw/Tc/PublishOtherEpaperContent.aspx?id=1620&r=1639949781&tid=5628",
+      "claim": "來源不明產品可能違法添加藥品並產生交互作用。",
+      "supporting_passage": "編者摘要：來源不明產品可能違法添加藥品並產生交互作用。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_fda_drug_class",
+      "title": "食藥署：成藥與指示藥分級",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t623365",
+      "claim": "網路販藥僅限符合規定的乙類成藥，減肥藥不得網路販售。",
+      "supporting_passage": "編者摘要：網路販藥僅限符合規定的乙類成藥，減肥藥不得網路販售。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "食品摻藥通報與抽驗不代表市售產品盛行率。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "cc6ba7ea276bf70493c00cf08d242c8d59f6ba603e559788a0fd68bc3b6a4850",
+  "source_ids": [
+    "tw28_fda_weight_food",
+    "tw28_fda_drug_class"
+  ],
+  "frequency_assessment": "食品摻藥通報與抽驗不代表市售產品盛行率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要買承諾「快速瘦」的減肥藥、減肥咖啡、瘦身糖果和酵素梅（號稱泡過酵素的梅子）",
+    "reader_content_decision": "慎選減重食品與藥品，留意非法添加風險",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

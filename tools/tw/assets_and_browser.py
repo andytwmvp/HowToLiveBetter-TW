@@ -144,6 +144,8 @@ def run(render: bool,browser_test: bool) -> None:
                 assert card.locator('a').filter(has_text='本批核對').count()==0,'臺灣閱讀頁仍顯示內部批次文字：'+path
             result['checks'].append('網站、自我檢視與離線HTML的小標順序均與正式runtime一致；全部runtime文章可見，第2章每篇都可搜尋，且來源與站內連結正常。')
             from check_newborn_registration_browser import check_newborn_registration_browser
+            from check_appearance_safety_browser import check_appearance_safety_browser
+            result['checks'].extend(check_appearance_safety_browser(page,context,url,review))
             from check_weight_aesthetics_browser import check_weight_aesthetics_browser
             result['checks'].extend(check_weight_aesthetics_browser(page,context,url,review))
             from check_birth_choices_browser import check_birth_choices_browser

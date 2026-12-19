@@ -1,0 +1,87 @@
+{
+  "id": "TW-28-010",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch28/TW-28-010.md",
+  "target_sha256": "bbac44fccb0dd7cbf3a7639b39c936d74b53acb5ac7ed7d96248ece41f4f05c7",
+  "source_reviewed_sha256": "bbac44fccb0dd7cbf3a7639b39c936d74b53acb5ac7ed7d96248ece41f4f05c7",
+  "before_sha256": null,
+  "after_sha256": "bbac44fccb0dd7cbf3a7639b39c936d74b53acb5ac7ed7d96248ece41f4f05c7",
+  "source_bundle_path": "localization/tw-edition/sources/appearance-safety-20261219.json",
+  "source_bundle_sha256": "0493f2d6f43a660c8ff78ee3d002d6d78f2406df8eae1ed9185a8a6dc0e66f04",
+  "source_checks": [
+    {
+      "source_id": "tw28_fda_cos",
+      "title": "食藥署：化粧品不分類與產品登錄",
+      "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622930",
+      "claim": "2024年7月1日起採化粧品產品登錄制度。",
+      "supporting_passage": "編者摘要：2024年7月1日起採化粧品產品登錄制度。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_cos_law",
+      "title": "全國法規資料庫：化粧品衛生安全管理法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=l0030013",
+      "claim": "第4、5、10條規範登錄、舊查驗登記停止適用及廣告。",
+      "supporting_passage": "編者摘要：第4、5、10條規範登錄、舊查驗登記停止適用及廣告。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_cos_lookup",
+      "title": "彰化縣衛生局：化粧品登錄查詢入口",
+      "url": "https://www.chshb.gov.tw/node/219115846",
+      "claim": "提供化粧品產品登錄平台民眾查詢入口。",
+      "supporting_passage": "編者摘要：提供化粧品產品登錄平台民眾查詢入口。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    }
+  ],
+  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "limits": [
+    "產品登錄不代表療效經政府認證。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c8979fa1d5b1abe8089e38dee4dbea6272a89b2337c9c4ad08bb133b4ce88917",
+  "source_ids": [
+    "tw28_fda_cos",
+    "tw28_cos_law",
+    "tw28_cos_lookup"
+  ],
+  "frequency_assessment": "產品登錄不代表療效經政府認證。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關醫療與法規專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療與法規"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "買祛斑美白霜先拿包裝上的「國妝特字」編號去國家藥監局網站核對，別用微商賣的、美容院自己配的祛斑霜",
+    "reader_content_decision": "選購美白化粧品查詢產品登錄，留意療效宣稱",
+    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
+    "reason": "依臺灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "特定用途化粧品查驗登記規定自2024年7月1日起停止適用。",
+    "promulgated_at": "2018-05-02",
+    "effective_at": "2024-07-01"
+  }
+}
