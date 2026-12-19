@@ -1,0 +1,39 @@
+"""Check birth choices publication and evidence contracts."""
+import hashlib
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+CASES = {
+    "TW-27-002": ("14次", "3次", "健保卡", "119"),
+    "TW-27-009": ("1.07", "0.96", "2005年", "自費"),
+    "TW-27-010": ("1.74", "2.95", "無法證明", "差額"),
+    "TW-27-011": ("280日", "181日", "2027年1月1日", "擇一"),
+}
+
+
+class BirthChoicesTests(unittest.TestCase):
+    def test_publication_and_evidence(self):
+        runtime = json.loads((ROOT / "localization/tw-edition/runtime.json").read_text())
+        manifest = json.loads((ROOT / "localization/manifest.json").read_text())
+        sources = {s["id"]: s for s in runtime["sources"]}
+        items = {i["id"]: i for i in runtime["items"]}
+        entries = {e["id"]: e for e in manifest["entries"]}
+        for key, phrases in CASES.items():
+            with self.subTest(id=key):
+                item, entry = items[key], entries[key]
+                review = json.loads((ROOT / f"localization/reviews/{key}.json").read_text())
+                body = (ROOT / item["target_path"]).read_text()
+                self.assertEqual(entry["status"], "verified")
+                self.assertEqual(body, item["body"])
+                self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["after_sha256"])
+                self.assertFalse(review["professional_review"]["obtained"])
+                self.assertEqual(item["source_ids"], entry["sources"])
+                self.assertEqual(item["source_ids"], review["source_ids"])
+                for sid in item["source_ids"]:
+                    self.assertIn(sources[sid]["url"], body)
+                bundle = ROOT / review["source_bundle_path"]
+                self.assertEqual(hashlib.sha256(bundle.read_bytes()).hexdigest(), review["source_bundle_sha256"])
+                for phrase in phrases:
+                    self.assertIn(phrase, body)

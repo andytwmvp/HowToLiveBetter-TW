@@ -1,0 +1,105 @@
+{
+  "id": "TW-27-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-009.md",
+  "target_sha256": "a5ff53bb9e40950675dacf467650bf150b58bc0561133f4ec7225e73eb04fe1a",
+  "source_reviewed_sha256": "a5ff53bb9e40950675dacf467650bf150b58bc0561133f4ec7225e73eb04fe1a",
+  "before_sha256": null,
+  "after_sha256": "a5ff53bb9e40950675dacf467650bf150b58bc0561133f4ec7225e73eb04fe1a",
+  "source_bundle_path": "localization/tw-edition/sources/birth-choices-20261219.json",
+  "source_bundle_sha256": "9fda931da7caf8b3ce3baaa0eabd4ece08265fb50b3b99984c6565304c2d9cfa",
+  "source_checks": [
+    {
+      "source_id": "tw27_hpa_epidural",
+      "title": "國民健康署：淺談減痛分娩",
+      "url": "https://mammy.hpa.gov.tw/Articles/20/2439",
+      "claim": "硬膜外導管持續給藥減痛，可能血壓下降、排尿困難等，需醫師評估。",
+      "supporting_passage": "編者摘要：硬膜外導管持續給藥減痛，可能血壓下降、排尿困難等，需醫師評估。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_cochrane_epidural",
+      "title": "Cochrane：產程硬膜外鎮痛系統性回顧",
+      "url": "https://www.cochrane.org/evidence/CD000331_epidurals-pain-relief-labour",
+      "claim": "隨機試驗回顧未發現剖腹產或長期腰痛有明確增加，器械助產結果受技術與研究年代影響。",
+      "supporting_passage": "編者摘要：隨機試驗回顧未發現剖腹產或長期腰痛有明確增加，器械助產結果受技術與研究年代影響。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_aftygh_epidural",
+      "title": "臺中榮民總醫院：淺談減痛分娩",
+      "url": "https://www.vghtc.gov.tw/News_Content/1813/3467",
+      "claim": "該院衛教說明技術、藥品及耗材須自費，實際項目向院所確認。",
+      "supporting_passage": "編者摘要：該院衛教說明技術、藥品及耗材須自費，實際項目向院所確認。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    }
+  ],
+  "localization_changes": "依臺灣孕產照護與給付制度獨立撰寫。",
+  "review_method": "重讀原題並查閱官方資料與研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "隨機試驗技術與年代不同，無法預測個人效果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "24b3147b8ee4d24351eb5ef23cdd4ff8e884254f7077cd98ca1fada40ea39742",
+  "source_ids": [
+    "tw27_hpa_epidural",
+    "tw27_cochrane_epidural",
+    "tw27_aftygh_epidural"
+  ],
+  "frequency_assessment": "隨機試驗技術與年代不同，無法預測個人效果。",
+  "statistics_assessed": [
+    {
+      "topic": "硬膜外鎮痛與剖腹產",
+      "value": "RR 1.07（95% CI 0.96–1.18）",
+      "unit": "風險比",
+      "period": "2018年回顧，檢索至2017年4月",
+      "geographic_scope": "國際試驗",
+      "population": "33項試驗10,350名產婦",
+      "numerator": "各組剖腹產人數，彙總事件風險",
+      "denominator": "各組參與者；非臺灣人口發生率",
+      "event_definition": "產程使用硬膜外與其他鎮痛比較之剖腹產",
+      "data_type": "隨機試驗系統性回顧",
+      "source_ids": [
+        "tw27_cochrane_epidural"
+      ],
+      "accessed_at": "2026-12-19",
+      "limitations": "技術、對照與年代不同；信賴區間包含無差異。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待婦產科、麻醉科或勞動法規相關專業人員依主題獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產照護與相關專業"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "想要無痛分娩就直接說，它不增加剖宮產的風險",
+    "reader_content_decision": "想做減痛分娩可先與產科討論，評估效益及自費費用",
+    "excluded_original_content": "外地制度及未經查核的絕對敘述不採用。",
+    "reason": "以臺灣服務、資格與研究適用限制為準。"
+  },
+  "cost_time_benefit_assessment": "依孕況、院所與投保身分確認費用及適用資格。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教及服務說明，適用項目依主管機關公告。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

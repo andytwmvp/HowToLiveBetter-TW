@@ -1,0 +1,132 @@
+{
+  "id": "TW-27-010",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch27/TW-27-010.md",
+  "target_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
+  "source_reviewed_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
+  "before_sha256": null,
+  "after_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
+  "source_bundle_path": "localization/tw-edition/sources/birth-choices-20261219.json",
+  "source_bundle_sha256": "9fda931da7caf8b3ce3baaa0eabd4ece08265fb50b3b99984c6565304c2d9cfa",
+  "source_checks": [
+    {
+      "source_id": "tw27_hpa_cesarean",
+      "title": "國民健康署：生產方式的選擇－剖腹產",
+      "url": "https://mammy.hpa.gov.tw/Articles/20/2514",
+      "claim": "剖腹產為腹部手術，適應症及風險需由醫師依母胎情況評估。",
+      "supporting_passage": "編者摘要：剖腹產為腹部手術，適應症及風險需由醫師依母胎情況評估。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_nhi_cesarean",
+      "title": "健保署：自行要求剖腹產的差額費用",
+      "url": "https://www.nhi.gov.tw/ch/cp-7055-c8cc7-2858-1.html",
+      "claim": "無醫療適應症自行要求剖腹產，健保支付基本自然生產費用，差額由產婦負擔。",
+      "supporting_passage": "編者摘要：無醫療適應症自行要求剖腹產，健保支付基本自然生產費用，差額由產婦負擔。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_plos_cesarean",
+      "title": "Keag等：剖腹產長期結果系統性回顧",
+      "url": "https://doi.org/10.1371/journal.pmed.1002494",
+      "claim": "觀察研究顯示後續妊娠前置胎盤及胎盤植入勝算較高，尿失禁較少；無法確認因果。",
+      "supporting_passage": "編者摘要：觀察研究顯示後續妊娠前置胎盤及胎盤植入勝算較高，尿失禁較少；無法確認因果。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    },
+    {
+      "source_id": "tw27_who_cesarean",
+      "title": "WHO：剖腹產率聲明",
+      "url": "https://www.who.int/publications/i/item/WHO-RHR-15.02",
+      "claim": "群體剖腹產率與死亡率的關係不能作為個人或院所決策門檻。",
+      "supporting_passage": "編者摘要：群體剖腹產率與死亡率的關係不能作為個人或院所決策門檻。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+    }
+  ],
+  "localization_changes": "依臺灣孕產照護與給付制度獨立撰寫。",
+  "review_method": "重讀原題並查閱官方資料與研究，尚未取得獨立專業審閱。",
+  "limits": [
+    "觀察研究無法確認手術與後續風險的因果關係。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "271c79694da440c9fc874666884b64b41aa9f8bafc5dd3f4a30ac731f5bbcc7a",
+  "source_ids": [
+    "tw27_hpa_cesarean",
+    "tw27_nhi_cesarean",
+    "tw27_plos_cesarean",
+    "tw27_who_cesarean"
+  ],
+  "frequency_assessment": "觀察研究無法確認手術與後續風險的因果關係。",
+  "statistics_assessed": [
+    {
+      "topic": "後續妊娠前置胎盤",
+      "value": "OR 1.74（95% CI 1.62–1.87）",
+      "unit": "勝算比",
+      "period": "2018年發表",
+      "geographic_scope": "國際研究",
+      "population": "10項研究共7,101,692人",
+      "numerator": "後續妊娠前置胎盤事件",
+      "denominator": "各研究後續妊娠對象；非臺灣人口分母",
+      "event_definition": "前次剖腹產與陰道生產後之前置胎盤",
+      "data_type": "以觀察研究為主之統合分析",
+      "source_ids": [
+        "tw27_plos_cesarean"
+      ],
+      "accessed_at": "2026-12-19",
+      "limitations": "可能有混雜及研究異質性，勝算比不能直接解讀為個人風險。"
+    },
+    {
+      "topic": "後續妊娠胎盤植入",
+      "value": "OR 2.95（95% CI 1.32–6.60）",
+      "unit": "勝算比",
+      "period": "2018年發表",
+      "geographic_scope": "國際研究",
+      "population": "3項研究共705,108人",
+      "numerator": "後續妊娠胎盤植入事件",
+      "denominator": "各研究後續妊娠對象；非臺灣人口分母",
+      "event_definition": "前次剖腹產與陰道生產後之胎盤植入",
+      "data_type": "以觀察研究為主之統合分析",
+      "source_ids": [
+        "tw27_plos_cesarean"
+      ],
+      "accessed_at": "2026-12-19",
+      "limitations": "研究數少、信賴區間寬，不能確認因果。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待婦產科、麻醉科或勞動法規相關專業人員依主題獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "婦產照護與相關專業"
+    ],
+    "status": "pending",
+    "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "沒有醫學指徵就別主動要求剖宮產，也別為了挑日子開刀",
+    "reader_content_decision": "依母胎狀況選擇生產方式，討論剖腹產的適應症與風險",
+    "excluded_original_content": "外地制度及未經查核的絕對敘述不採用。",
+    "reason": "以臺灣服務、資格與研究適用限制為準。"
+  },
+  "cost_time_benefit_assessment": "依孕況、院所與投保身分確認費用及適用資格。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "本文為醫療衛教及服務說明，適用項目依主管機關公告。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
