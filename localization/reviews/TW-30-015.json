@@ -1,0 +1,97 @@
+{
+  "id": "TW-30-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-015.md",
+  "target_sha256": "a8c8dbc520e438ed6b642e4b4a4d728637d71f7d18d047299402290186384c13",
+  "source_reviewed_sha256": "a8c8dbc520e438ed6b642e4b4a4d728637d71f7d18d047299402290186384c13",
+  "before_sha256": null,
+  "after_sha256": "a8c8dbc520e438ed6b642e4b4a4d728637d71f7d18d047299402290186384c13",
+  "source_bundle_path": "localization/tw-edition/sources/child-safety-support-20261219.json",
+  "source_bundle_sha256": "fec70792f038438e1e8805ae8142c01020fa025b01b3cf22487e592669353cb6",
+  "source_checks": [
+    {
+      "source_id": "child_orientation",
+      "title": "衛福部社家署：兒少反歧視案例彙編",
+      "url": "https://crc.sfaa.gov.tw/Uploadfile/Material/40_20210427122835_2149523.pdf#page=24",
+      "claim": "性傾向並非疾病，性傾向扭轉不屬醫療行為，強迫行為須依具體事實判斷法律責任。",
+      "supporting_passage": "編者摘要：性傾向並非疾病，性傾向扭轉不屬醫療行為，強迫行為須依具體事實判斷法律責任。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "child_parent_law",
+      "title": "兒少權益保障法第49條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=49&pcode=D0050001",
+      "claim": "任何人不得對兒少身心虐待。",
+      "supporting_passage": "編者摘要：任何人不得對兒少身心虐待。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "child_report_law",
+      "title": "兒少權益保障法第53條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=D0050001",
+      "claim": "特定職務人員知悉受虐等情形須立即通報，其他人亦得通報。",
+      "supporting_passage": "編者摘要：特定職務人員知悉受虐等情形須立即通報，其他人亦得通報。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    },
+    {
+      "source_id": "child_gate_mohw",
+      "title": "衛福部：自殺防治守門員",
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4903-78843-107.html",
+      "claim": "可直接詢問自殺意圖，傾聽並協助聯絡可立即提供支援的人員。",
+      "supporting_passage": "編者摘要：可直接詢問自殺意圖，傾聽並協助聯絡可立即提供支援的人員。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "個案風險、法律與服務資格須由專業人員或主管機關確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "84f5d249c56a1ec33985c34eeffd8a7ed341e8e3556e31956c220dff720c8d84",
+  "source_ids": [
+    "child_orientation",
+    "child_parent_law",
+    "child_report_law",
+    "child_gate_mohw"
+  ],
+  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療、教育或法律專業人員依適用範圍獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "兒少醫療、教育與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對臺灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孩子說自己喜歡同性，別罵、別趕出家門、別送去「矯正」：家裡的態度和他會不會自殺有關",
+    "reader_content_decision": "孩子談到喜歡同性時，先聆聽並維護安全",
+    "excluded_original_content": "不適用的制度或絕對化建議不採用。",
+    "reason": "依臺灣制度及安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "適用法規與施行日依來源核對。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
