@@ -1,0 +1,77 @@
+{
+  "id": "TW-06-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-017.md",
+  "target_sha256": "9c917cf01cc1c2e4ddccf16c34f0fff2aac0a1e8b14d1c57366dd3a870adb52f",
+  "source_reviewed_sha256": "9c917cf01cc1c2e4ddccf16c34f0fff2aac0a1e8b14d1c57366dd3a870adb52f",
+  "before_sha256": null,
+  "after_sha256": "9c917cf01cc1c2e4ddccf16c34f0fff2aac0a1e8b14d1c57366dd3a870adb52f",
+  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
+  "source_bundle_sha256": "3c1416641099beeb2609176279818a5ac825c8028de98affe08a7bb2487f3647",
+  "source_checks": [
+    {
+      "source_id": "eh_donor",
+      "title": "加拿大血液服務機構：捐血者健康",
+      "url": "https://professionaleducation.blood.ca/en/transfusion/clinical-guide/overview-donor-wellness-and-perspectives",
+      "claim": "一般捐血者的心血管健康效益缺乏高品質證據，觀察研究可能有健康捐血者偏差。",
+      "supporting_passage": "編者摘要：一般捐血者的心血管健康效益缺乏高品質證據，觀察研究可能有健康捐血者偏差。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "eh_iron",
+      "title": "台灣血液基金會：血紅素與貧血",
+      "url": "https://www.blood.org.tw/files/file_pool/1/0P147367908417166461/4267641d-d1ac-452d-9b2a-5aae39fafe86.pdf",
+      "claim": "頻繁捐血會流失鐵質，嚴重時可能造成缺鐵。",
+      "supporting_passage": "編者摘要：頻繁捐血會流失鐵質，嚴重時可能造成缺鐵。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人醫療需求須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "715edf9f733cc8d8be338bd4ac987b0fc95c79a5e0697e720715673816194f5f",
+  "source_ids": [
+    "eh_donor",
+    "eh_iron"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要把獻血當保健：「排毒、降血脂、防心梗」沒有隨機試驗支持，頻繁獻倒是真會缺鐵",
+    "reader_content_decision": "捐血可助人，頻繁捐血須留意缺鐵",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

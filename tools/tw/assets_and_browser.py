@@ -149,6 +149,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_work_thoughts_browser(page,context,url,review))
             from check_sleep_routines_browser import check_sleep_routines_browser
             result['checks'].extend(check_sleep_routines_browser(page,context,url,review))
+            from check_eye_hydration_browser import check_eye_hydration_browser
+            result['checks'].extend(check_eye_hydration_browser(page,context,url,review))
             from check_supplements_browser import check_supplements_browser
             result['checks'].extend(check_supplements_browser(page,context,url,review))
             from check_prevention_sleep_browser import check_prevention_sleep_browser

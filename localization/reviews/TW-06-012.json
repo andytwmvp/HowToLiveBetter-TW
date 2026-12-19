@@ -1,0 +1,77 @@
+{
+  "id": "TW-06-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-012.md",
+  "target_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
+  "source_reviewed_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
+  "before_sha256": null,
+  "after_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
+  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
+  "source_bundle_sha256": "3c1416641099beeb2609176279818a5ac825c8028de98affe08a7bb2487f3647",
+  "source_checks": [
+    {
+      "source_id": "eh_cold",
+      "title": "PLOS ONE：冷水浸泡健康效益系統性回顧",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317615",
+      "claim": "2025年回顧未發現冷水浸泡立即或一小時後免疫指標有顯著變化，研究有限。",
+      "supporting_passage": "編者摘要：2025年回顧未發現冷水浸泡立即或一小時後免疫指標有顯著變化，研究有限。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "eh_hot",
+      "title": "國民健康署：冬季泡湯安全",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4306&pid=14836",
+      "claim": "心血管疾病及三高患者應避免突然冷熱交替，持續依醫囑用藥。",
+      "supporting_passage": "編者摘要：心血管疾病及三高患者應避免突然冷熱交替，持續依醫囑用藥。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人醫療需求須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "60a17e20d2710d9d47628baffa360a446caa9ba2e903dbf5616245885724e1e4",
+  "source_ids": [
+    "eh_cold",
+    "eh_hot"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要為了「增強免疫力」逼自己洗冷水澡",
+    "reader_content_decision": "不必為了增強免疫力勉強洗冷水澡",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

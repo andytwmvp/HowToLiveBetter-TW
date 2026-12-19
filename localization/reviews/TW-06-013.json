@@ -1,0 +1,77 @@
+{
+  "id": "TW-06-013",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-013.md",
+  "target_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
+  "source_reviewed_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
+  "before_sha256": null,
+  "after_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
+  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
+  "source_bundle_sha256": "3c1416641099beeb2609176279818a5ac825c8028de98affe08a7bb2487f3647",
+  "source_checks": [
+    {
+      "source_id": "eh_detox",
+      "title": "美國NCCIH：排毒與清腸",
+      "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
+      "claim": "排毒產品缺乏可靠療效證據，部分產品含未標示成分，清腸可能造成脫水。",
+      "supporting_passage": "編者摘要：排毒產品缺乏可靠療效證據，部分產品含未標示成分，清腸可能造成脫水。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "eh_fda",
+      "title": "食藥署：鹼性水與體質迷思",
+      "url": "https://www.fda.gov.tw/tc/PublishOtherEpaperContent.aspx?id=1469&r=710751018&tid=",
+      "claim": "喝鹼性水能改變體內酸鹼值的說法缺乏依據。",
+      "supporting_passage": "編者摘要：喝鹼性水能改變體內酸鹼值的說法缺乏依據。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人醫療需求須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f3199f16b57b3518cc6c7cc05bde626bbc98e906169a91215f941a5b118b34d6",
+  "source_ids": [
+    "eh_detox",
+    "eh_fda"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要買排毒、清腸、酵素、鹼性水這類產品",
+    "reader_content_decision": "排毒清腸與鹼性水產品的宣稱須審慎看待",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

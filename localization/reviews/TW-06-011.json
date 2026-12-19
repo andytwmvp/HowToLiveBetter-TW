@@ -1,0 +1,87 @@
+{
+  "id": "TW-06-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-011.md",
+  "target_sha256": "1723d70ba5492786dc3fbb99d4de4605df30edd9e357355ab0fd66f597984d93",
+  "source_reviewed_sha256": "1723d70ba5492786dc3fbb99d4de4605df30edd9e357355ab0fd66f597984d93",
+  "before_sha256": null,
+  "after_sha256": "1723d70ba5492786dc3fbb99d4de4605df30edd9e357355ab0fd66f597984d93",
+  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
+  "source_bundle_sha256": "3c1416641099beeb2609176279818a5ac825c8028de98affe08a7bb2487f3647",
+  "source_checks": [
+    {
+      "source_id": "eh_probiotics",
+      "title": "美國NIH：益生菌專業資料",
+      "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
+      "claim": "益生菌效果與菌株及用途有關，重症或免疫功能低下者曾有嚴重感染報告。",
+      "supporting_passage": "編者摘要：益生菌效果與菌株及用途有關，重症或免疫功能低下者曾有嚴重感染報告。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "eh_cdiff",
+      "title": "Cochrane：抗生素使用者預防困難梭菌相關腹瀉",
+      "url": "https://www.cochrane.org/evidence/CD006095_what-are-benefits-and-harms-probiotics-preventing-clostridioides-difficile-associated-diarrhea",
+      "claim": "2025年回顧認為部分抗生素使用者可能受益，菌株與研究品質不同，不能確定最佳產品。",
+      "supporting_passage": "編者摘要：2025年回顧認為部分抗生素使用者可能受益，菌株與研究品質不同，不能確定最佳產品。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "eh_tph",
+      "title": "衛福部臺北醫院：益生菌與化療用藥",
+      "url": "https://www.tph.mohw.gov.tw/?aid=801&iid=2380&page_name=detail&pid=8",
+      "claim": "白血球低下期間使用益生菌有菌血症風險，應告知醫療團隊。",
+      "supporting_passage": "編者摘要：白血球低下期間使用益生菌有菌血症風險，應告知醫療團隊。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人醫療需求須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6c6bc5311c228b46ff0762ca17ff13c406ae5f25dadb5d8e60843aedbe6fb7dd",
+  "source_ids": [
+    "eh_probiotics",
+    "eh_cdiff",
+    "eh_tph"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要在沒有腸道問題時長期吃益生菌",
+    "reader_content_decision": "益生菌的效果須依菌株與使用目的評估",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
