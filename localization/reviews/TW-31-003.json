@@ -1,0 +1,87 @@
+{
+  "id": "TW-31-003",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-003.md",
+  "target_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
+  "source_reviewed_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
+  "before_sha256": null,
+  "after_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
+  "source_bundle_path": "localization/tw-edition/sources/service-study-rights-20261220.json",
+  "source_bundle_sha256": "26db4be4d03869089cfe8a2d41de92f6067139b7effbe8a7286629d26a96193b",
+  "source_checks": [
+    {
+      "source_id": "ss_crime",
+      "title": "全國法規資料庫：妨害兵役治罪條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0120002",
+      "claim": "第3、4條以意圖避免徵兵處理或徵集及法定行為為要件，個案須依法認定。",
+      "supporting_passage": "編者摘要：第3、4條以意圖避免徵兵處理或徵集及法定行為為要件，個案須依法認定。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ss_exit",
+      "title": "全國法規資料庫：役男出境處理辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006",
+      "claim": "尚未履行兵役義務的役齡男子出境須依規定核准，依事由適用不同程序。",
+      "supporting_passage": "編者摘要：尚未履行兵役義務的役齡男子出境須依規定核准，依事由適用不同程序。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ss_imm",
+      "title": "移民署：役男赴國外就學出境申請須知",
+      "url": "https://www.immigration.gov.tw/5385/7244/7250/7254/16054/16487/?ccms_cs=1",
+      "claim": "役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+      "supporting_passage": "編者摘要：役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個案須依醫療需求或主管機關規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "dbc12720d68d53138190faebf4780b08ad663e44edcb2821f84b87b125075082",
+  "source_ids": [
+    "ss_crime",
+    "ss_exit",
+    "ss_imm"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "應徵之後拒服兵役，兩年內不準出境或升學復學，還進不了公務員和國企",
+    "reader_content_decision": "收到徵集通知有疑問，先聯絡戶籍地役政單位",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "役男出境處理辦法108年4月26日修正；妨害兵役治罪條例111年5月18日修正。",
+    "promulgated_at": "2022-05-18",
+    "effective_at": null
+  }
+}

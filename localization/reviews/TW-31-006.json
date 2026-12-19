@@ -1,0 +1,87 @@
+{
+  "id": "TW-31-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-006.md",
+  "target_sha256": "01e5819147ca5ae84ae5a10ac1cde0e07543b45218334f8d2e95dbe182aeb348",
+  "source_reviewed_sha256": "01e5819147ca5ae84ae5a10ac1cde0e07543b45218334f8d2e95dbe182aeb348",
+  "before_sha256": null,
+  "after_sha256": "01e5819147ca5ae84ae5a10ac1cde0e07543b45218334f8d2e95dbe182aeb348",
+  "source_bundle_path": "localization/tw-edition/sources/service-study-rights-20261220.json",
+  "source_bundle_sha256": "26db4be4d03869089cfe8a2d41de92f6067139b7effbe8a7286629d26a96193b",
+  "source_checks": [
+    {
+      "source_id": "ss_pension",
+      "title": "全國法規資料庫：義務役服役期間提繳退休金條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030048",
+      "claim": "自113年1月1日施行，適用94年1月1日以後出生且符合第2條規定者，依第4條按月提繳。",
+      "supporting_passage": "編者摘要：自113年1月1日施行，適用94年1月1日以後出生且符合第2條規定者，依第4條按月提繳。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ss_vac",
+      "title": "全國法規資料庫：國軍退除役官兵輔導條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0150001",
+      "claim": "第2條定義適用退除役官兵，單純服完義務役不當然符合各項退輔資格。",
+      "supporting_passage": "編者摘要：第2條定義適用退除役官兵，單純服完義務役不當然符合各項退輔資格。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ss_bli",
+      "title": "勞保局：義務役退休金提繳查詢",
+      "url": "https://www.bli.gov.tw/0108228.html",
+      "claim": "役男可透過勞保局查詢個人專戶及提繳情形。",
+      "supporting_passage": "編者摘要：役男可透過勞保局查詢個人專戶及提繳情形。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個案須依醫療需求或主管機關規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "44f49b82640d847ff6e5a903b67aff84bc1c9e8f43413cab59009a61c3b2311d",
+  "source_ids": [
+    "ss_pension",
+    "ss_vac",
+    "ss_bli"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "退役後的三筆賬：一次性退役金、軍齡算工齡、自己幹每年扣減 20000 元稅",
+    "reader_content_decision": "服義務役期間的退休金提繳與退輔資格",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "義務役服役期間提繳退休金條例112年11月29日公布，113年1月1日施行。",
+    "promulgated_at": "2023-11-29",
+    "effective_at": "2024-01-01"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "TW-32-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch32/TW-32-006.md",
+  "target_sha256": "dd5bb8958554493fe5cad0fcbc2fbc0da98ffbbebce29aba3f5445b9c278d156",
+  "source_reviewed_sha256": "dd5bb8958554493fe5cad0fcbc2fbc0da98ffbbebce29aba3f5445b9c278d156",
+  "before_sha256": null,
+  "after_sha256": "dd5bb8958554493fe5cad0fcbc2fbc0da98ffbbebce29aba3f5445b9c278d156",
+  "source_bundle_path": "localization/tw-edition/sources/service-study-rights-20261220.json",
+  "source_bundle_sha256": "26db4be4d03869089cfe8a2d41de92f6067139b7effbe8a7286629d26a96193b",
+  "source_checks": [
+    {
+      "source_id": "ss_safety",
+      "title": "教育部：海外留遊學安全專區",
+      "url": "https://depart.moe.edu.tw/ED2500/Content_List.aspx?n=3EED9F890C6DD952",
+      "claim": "教育部提供海外留遊學安全資訊及相關資源。",
+      "supporting_passage": "編者摘要：教育部提供海外留遊學安全資訊及相關資源。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ss_imm",
+      "title": "移民署：役男赴國外就學出境申請須知",
+      "url": "https://www.immigration.gov.tw/5385/7244/7250/7254/16054/16487/?ccms_cs=1",
+      "claim": "役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+      "supporting_passage": "編者摘要：役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ss_boca",
+      "title": "外交部領事事務局：旅外急難救助服務",
+      "url": "https://www.boca.gov.tw/fp-85-244-cdfdb-1.html",
+      "claim": "駐外館處提供旅外急難救助服務，實際協助範圍依規定。",
+      "supporting_passage": "編者摘要：駐外館處提供旅外急難救助服務，實際協助範圍依規定。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個案須依醫療需求或主管機關規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6d52c2e59481b1447823c7dd67b728c6e508ec6c8d67ef1e8504d69d4a53ab7e",
+  "source_ids": [
+    "ss_safety",
+    "ss_imm",
+    "ss_boca"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "出發前和在讀期間，看一眼教育部的留學預警",
+    "reader_content_decision": "留遊學前與在學期間查詢安全資訊",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
