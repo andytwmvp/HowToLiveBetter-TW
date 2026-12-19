@@ -1,0 +1,87 @@
+{
+  "id": "TW-03-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-008.md",
+  "target_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
+  "source_reviewed_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
+  "before_sha256": null,
+  "after_sha256": "9ec89b26b9790ab90230b8d1d2be51f07de4c08ce9e07ddc2240b0ea102855a3",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-routines-20261220.json",
+  "source_bundle_sha256": "973d65e3d52d29564cb57718a6387d7deb8f7a8b29f1fd290d16e05369d6a3b8",
+  "source_checks": [
+    {
+      "source_id": "routine_ntuh",
+      "title": "臺大醫院：失眠怎麼辦",
+      "url": "https://epaper.ntuh.gov.tw/health/202301/project_2.html",
+      "claim": "規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+      "supporting_passage": "編者摘要：規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw02_nhi_sleep_advice_20261109",
+      "title": "健保署：成人睡眠與生活型態衛教",
+      "url": "https://www.nhi.gov.tw/ch/lp-4009-1.html?cat=4",
+      "claim": "健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
+      "supporting_passage": "編者摘要：健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "sleep_cbt",
+      "title": "衛福部：失眠治療共享決策手冊",
+      "url": "https://www.chhw.mohw.gov.tw/english/public/news2/337/c98ef78a8ad699b57bff77e97edfc2bc.pdf",
+      "claim": "治療前評估共病及藥物，行為治療含認知行為治療等選項。",
+      "supporting_passage": "編者摘要：治療前評估共病及藥物，行為治療含認知行為治療等選項。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣輪班、通勤及就醫情境獨立撰寫。",
+  "review_method": "核對睡眠衛教、疲勞駕駛及咖啡因適用範圍。",
+  "limits": [
+    "個人睡眠需求不同，醫療評估需由專業人員進行。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "97a284994654c7b7c077ce38bde593976435b61dc45e10a1b5b56696ebcb2b85",
+  "source_ids": [
+    "routine_ntuh",
+    "tw02_nhi_sleep_advice_20261109",
+    "sleep_cbt"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "睡眠醫學"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "752576c66e741190fe87575f9aa7954a999782e167e35810992611b4c56638ea",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題睡眠需求，依證據調整固定時數與時間限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "睡前一小時不看發光屏幕，要看就看紙書或不開屏幕燈的墨水屏",
+    "reader_content_decision": "睡前減少螢幕刺激，留一段放鬆時間",
+    "excluded_original_content": "不將固定時數或單一時刻當成所有人的處方。",
+    "reason": "依個人需求與台灣生活情境調整。"
+  },
+  "cost_time_benefit_assessment": "睡眠紀錄及作息調整通常不需額外購買工具，門診費用依院所及給付條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇為睡眠衛教，未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

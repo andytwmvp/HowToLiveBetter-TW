@@ -19634,6 +19634,41 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/10707330/",
       "supports": "實驗參與者有時高估他人注意自己外表與言行的程度，不能套用固定比例。",
       "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "routine_ntuh",
+      "title": "臺大醫院：失眠怎麼辦",
+      "url": "https://epaper.ntuh.gov.tw/health/202301/project_2.html",
+      "supports": "規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+      "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "routine_caffeine",
+      "title": "高雄市衛生局：留意飲品咖啡因含量",
+      "url": "https://www.fda.gov.tw/TC/csmnewsContent.aspx?id=t623961&mid=267",
+      "supports": "咖啡、茶及能量飲含咖啡因，攝取過量可能心悸或影響睡眠，敏感度因人而異。",
+      "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "routine_pregnancy",
+      "title": "國健署：孕婦飲食一般飲食原則",
+      "url": "https://mammy.hpa.gov.tw/Articles/16/1917",
+      "supports": "孕婦每日咖啡因建議不超過200毫克，個別情況應詢問醫師。",
+      "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "routine_nap",
+      "title": "美國職業安全衛生研究所：午睡與睡眠慣性",
+      "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html",
+      "supports": "短暫午睡可增加警覺，醒後可能有睡眠慣性，需留時間恢復。",
+      "accessed_at": "2026-12-20"
+    },
+    {
+      "id": "routine_road",
+      "title": "交通部：拒絕疲勞駕駛",
+      "url": "https://168.motc.gov.tw/theme/motorcycle/post/2002201524926",
+      "supports": "疲勞時避免繼續駕駛，應安全停車休息。",
+      "accessed_at": "2026-12-20"
     }
   ],
   "items": [
@@ -30160,6 +30195,109 @@
       "question": "覺得「所有人都看見我出醜了」的時候，把這個估計除以二",
       "body": "<!-- TW-ID: TW-03-021 -->\n\n# 出糗後先核對別人實際注意到什麼\n\n## 把感受與觀察分開\n\n出糗後可以想想誰真的評論、事情有沒有影響結果，以及其他人當時在做什麼。需要修正或道歉時，針對具體行為處理。\n\n## 留意實際的傷害\n\n研究發現人有時高估他人注意自己的程度，沒有適用所有情境的固定折半比例。若真的遭到霸凌、歧視或網路騷擾，應保留證據並尋求協助。\n\n## 參考資料\n\n- [Gilovich等：聚光燈效應研究](https://pubmed.ncbi.nlm.nih.gov/10707330/)\n- [內政部：走出情緒黑洞](https://ws.moi.gov.tw/001/Upload/407/relfile/9273/5505/448379f4-ed54-4889-a2e5-d34fb289cfb6.pdf)\n",
       "target_path": "locales/zh-TW/book/ch03/TW-03-021.md"
+    },
+    {
+      "id": "TW-03-002",
+      "title": "固定起床時間，輪班與照顧責任另作安排",
+      "limits": "睡眠需求與診療須依個別情況評估。",
+      "source_ids": [
+        "tw02_nhi_sleep_advice_20261109",
+        "routine_ntuh"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "固定起床時間，週末也一樣",
+      "body": "<!-- TW-ID: TW-03-002 -->\n\n# 固定起床時間，輪班與照顧責任另作安排\n\n## 先找出作息變動\n\n記錄一週就寢、起床與白天精神，看看平日與週末是否差很多。日班可嘗試固定起床時間，白天接觸日光並安排活動。\n\n## 留足睡眠機會\n\n如果長期睡不夠，先調整就寢與家務分工。夜班、輪班及照顧幼兒者可依班表安排安靜、遮光的休息時段，和家人協調不中斷的睡眠。持續疲倦或失眠可至家醫科或睡眠門診評估。\n\n## 參考資料\n\n- [健保署：成人睡眠與生活型態衛教](https://www.nhi.gov.tw/ch/lp-4009-1.html?cat=4)\n- [臺大醫院：失眠怎麼辦](https://epaper.ntuh.gov.tw/health/202301/project_2.html)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-002.md"
+    },
+    {
+      "id": "TW-03-003",
+      "title": "睡眠時數與白天精神都要看",
+      "limits": "睡眠需求與診療須依個別情況評估。",
+      "source_ids": [
+        "routine_ntuh",
+        "tw02_nhi_sleep_advice_20261109",
+        "routine_road",
+        "sleep_apnea"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "每晚睡夠 7 到 8 小時，別把 6 小時當作夠用",
+      "body": "<!-- TW-ID: TW-03-003 -->\n\n# 睡眠時數與白天精神都要看\n\n## 先避免疲勞駕駛\n\n騎機車或開車時若打瞌睡，先在安全處停車，改由他人接手或搭大眾運輸。不要靠咖啡硬撐。\n\n## 記錄睡眠並調整安排\n\n多數成人約需7至9小時睡眠，需求因年齡與個人而異。習慣只睡6小時不代表白天功能不受影響。記錄一週睡眠與嗜睡情形，先調整工作及休息安排。若睡眠時間足夠仍很想睡、打鼾或有人發現睡眠中呼吸中止，請就醫評估。\n\n## 參考資料\n\n- [臺大醫院：失眠怎麼辦](https://epaper.ntuh.gov.tw/health/202301/project_2.html)\n- [健保署：成人睡眠與生活型態衛教](https://www.nhi.gov.tw/ch/lp-4009-1.html?cat=4)\n- [交通部：拒絕疲勞駕駛](https://168.motc.gov.tw/theme/motorcycle/post/2002201524926)\n- [衛福部臺北醫院：成人睡眠呼吸中止症](https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-003.md"
+    },
+    {
+      "id": "TW-03-004",
+      "title": "依就寢時間與反應調整咖啡因",
+      "limits": "睡眠需求與診療須依個別情況評估。",
+      "source_ids": [
+        "routine_caffeine",
+        "routine_pregnancy",
+        "routine_ntuh"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "下午兩點以後不碰咖啡因",
+      "body": "<!-- TW-ID: TW-03-004 -->\n\n# 依就寢時間與反應調整咖啡因\n\n## 記下攝取時間與份量\n\n咖啡、茶、能量飲及部分藥品含咖啡因。睡不好時，先把最後一次飲用時間往前調，並觀察睡眠。輪班者可依預定睡眠時間調整，沒有人人適用的下午兩點截止線。\n\n## 注意個人狀況\n\n減量時可逐步調整。孕期國健署建議每日咖啡因不超過200毫克，需合計各種飲食來源。若有心悸、長期失眠或正在用藥，請詢問醫師或藥師。\n\n## 參考資料\n\n- [高雄市衛生局：留意飲品咖啡因含量](https://www.fda.gov.tw/TC/csmnewsContent.aspx?id=t623961&mid=267)\n- [國健署：孕婦飲食一般飲食原則](https://mammy.hpa.gov.tw/Articles/16/1917)\n- [臺大醫院：失眠怎麼辦](https://epaper.ntuh.gov.tw/health/202301/project_2.html)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-004.md"
+    },
+    {
+      "id": "TW-03-008",
+      "title": "睡前減少螢幕刺激，留一段放鬆時間",
+      "limits": "睡眠需求與診療須依個別情況評估。",
+      "source_ids": [
+        "routine_ntuh",
+        "tw02_nhi_sleep_advice_20261109",
+        "sleep_cbt"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "睡前一小時不看發光屏幕，要看就看紙書或不開屏幕燈的墨水屏",
+      "body": "<!-- TW-ID: TW-03-008 -->\n\n# 睡前減少螢幕刺激，留一段放鬆時間\n\n## 調整睡前活動\n\n睡前可先結束工作、遊戲與容易一直滑下去的影音，改做整理、閱讀或安靜活動。需要使用手機時，調整亮度並設定結束時間。\n\n## 留意持續失眠\n\n不必為了遵守固定一小時規則而緊張。調暗螢幕仍可能因內容刺激或延後就寢而影響睡眠。若持續睡不好並影響白天生活，可至家醫科或睡眠門診評估。\n\n## 參考資料\n\n- [臺大醫院：失眠怎麼辦](https://epaper.ntuh.gov.tw/health/202301/project_2.html)\n- [健保署：成人睡眠與生活型態衛教](https://www.nhi.gov.tw/ch/lp-4009-1.html?cat=4)\n- [衛福部：失眠治療共享決策手冊](https://www.chhw.mohw.gov.tw/english/public/news2/337/c98ef78a8ad699b57bff77e97edfc2bc.pdf)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-008.md"
+    },
+    {
+      "id": "TW-03-009",
+      "title": "替晚間娛樂安排結束時間",
+      "limits": "睡眠需求與診療須依個別情況評估。",
+      "source_ids": [
+        "routine_ntuh",
+        "tw02_nhi_sleep_advice_20261109",
+        "routine_road"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "到點就睡，不為遊戲、短視頻、色情內容熬夜",
+      "body": "<!-- TW-ID: TW-03-009 -->\n\n# 替晚間娛樂安排結束時間\n\n## 提前決定何時停下\n\n遊戲、短影音或成人內容都可能讓人延後睡覺。可先關閉自動播放、設提醒，並預留洗漱及準備隔天用品的時間。\n\n## 留意生活是否受影響\n\n若隔天需騎車、開車或操作設備，提早安排睡眠。若反覆無法控制使用且影響工作、關係或睡眠，可找心理師或身心科協助。娛樂偏好本身不代表成癮。\n\n## 參考資料\n\n- [臺大醫院：失眠怎麼辦](https://epaper.ntuh.gov.tw/health/202301/project_2.html)\n- [健保署：成人睡眠與生活型態衛教](https://www.nhi.gov.tw/ch/lp-4009-1.html?cat=4)\n- [交通部：拒絕疲勞駕駛](https://168.motc.gov.tw/theme/motorcycle/post/2002201524926)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-009.md"
+    },
+    {
+      "id": "TW-03-011",
+      "title": "短暫午休後留意是否清醒",
+      "limits": "睡眠需求與診療須依個別情況評估。",
+      "source_ids": [
+        "routine_nap",
+        "routine_ntuh",
+        "routine_road",
+        "sleep_apnea"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "下午困了就睡 10 分鐘，不要睡半小時",
+      "body": "<!-- TW-ID: TW-03-011 -->\n\n# 短暫午休後留意是否清醒\n\n## 在安全處短暫休息\n\n可依班表試著短暫午休，設定鬧鐘並觀察晚間入睡情形。醒來後若仍昏沉，先休息到清醒，再騎車、開車或操作設備。午睡長度與醒後反應因人而異。\n\n## 檢查夜間睡眠\n\n午休無法長期取代足夠的夜間睡眠。若白天經常難以保持清醒，或有大聲打鼾、睡眠中呼吸中止，請就醫評估。\n\n## 參考資料\n\n- [美國職業安全衛生研究所：午睡與睡眠慣性](https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html)\n- [臺大醫院：失眠怎麼辦](https://epaper.ntuh.gov.tw/health/202301/project_2.html)\n- [交通部：拒絕疲勞駕駛](https://168.motc.gov.tw/theme/motorcycle/post/2002201524926)\n- [衛福部臺北醫院：成人睡眠呼吸中止症](https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211)\n",
+      "target_path": "locales/zh-TW/book/ch03/TW-03-011.md"
     }
   ],
   "reader_source_titles": {

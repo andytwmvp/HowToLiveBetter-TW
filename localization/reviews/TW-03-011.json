@@ -1,0 +1,97 @@
+{
+  "id": "TW-03-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-011.md",
+  "target_sha256": "0a2618478532c25e51aa5e4ad7a869c4f5ba43cf72e16d2c950612c8437ee0c3",
+  "source_reviewed_sha256": "0a2618478532c25e51aa5e4ad7a869c4f5ba43cf72e16d2c950612c8437ee0c3",
+  "before_sha256": null,
+  "after_sha256": "0a2618478532c25e51aa5e4ad7a869c4f5ba43cf72e16d2c950612c8437ee0c3",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-routines-20261220.json",
+  "source_bundle_sha256": "973d65e3d52d29564cb57718a6387d7deb8f7a8b29f1fd290d16e05369d6a3b8",
+  "source_checks": [
+    {
+      "source_id": "routine_nap",
+      "title": "美國職業安全衛生研究所：午睡與睡眠慣性",
+      "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html",
+      "claim": "短暫午睡可增加警覺，醒後可能有睡眠慣性，需留時間恢復。",
+      "supporting_passage": "編者摘要：短暫午睡可增加警覺，醒後可能有睡眠慣性，需留時間恢復。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "routine_ntuh",
+      "title": "臺大醫院：失眠怎麼辦",
+      "url": "https://epaper.ntuh.gov.tw/health/202301/project_2.html",
+      "claim": "規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+      "supporting_passage": "編者摘要：規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "routine_road",
+      "title": "交通部：拒絕疲勞駕駛",
+      "url": "https://168.motc.gov.tw/theme/motorcycle/post/2002201524926",
+      "claim": "疲勞時避免繼續駕駛，應安全停車休息。",
+      "supporting_passage": "編者摘要：疲勞時避免繼續駕駛，應安全停車休息。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "sleep_apnea",
+      "title": "衛福部臺北醫院：成人睡眠呼吸中止症",
+      "url": "https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211",
+      "claim": "成人睡眠呼吸中止症需臨床評估，睡眠多項生理檢查為標準診斷方式。",
+      "supporting_passage": "編者摘要：成人睡眠呼吸中止症需臨床評估，睡眠多項生理檢查為標準診斷方式。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣輪班、通勤及就醫情境獨立撰寫。",
+  "review_method": "核對睡眠衛教、疲勞駕駛及咖啡因適用範圍。",
+  "limits": [
+    "個人睡眠需求不同，醫療評估需由專業人員進行。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f0eab8f28cf326d3c82e722638f8cabe72951c945da885ec3a808ea87d0eed56",
+  "source_ids": [
+    "routine_nap",
+    "routine_ntuh",
+    "routine_road",
+    "sleep_apnea"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "睡眠醫學"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "563516929e661574b9bc4f03e030212d1f90186b52b3f85c8dd29ec1cce152aa",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題睡眠需求，依證據調整固定時數與時間限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "下午困了就睡 10 分鐘，不要睡半小時",
+    "reader_content_decision": "短暫午休後留意是否清醒",
+    "excluded_original_content": "不將固定時數或單一時刻當成所有人的處方。",
+    "reason": "依個人需求與台灣生活情境調整。"
+  },
+  "cost_time_benefit_assessment": "睡眠紀錄及作息調整通常不需額外購買工具，門診費用依院所及給付條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇為睡眠衛教，未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

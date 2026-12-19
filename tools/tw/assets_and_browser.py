@@ -147,6 +147,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_account_contract_browser(page,context,url,review))
             from check_work_thoughts_browser import check_work_thoughts_browser
             result['checks'].extend(check_work_thoughts_browser(page,context,url,review))
+            from check_sleep_routines_browser import check_sleep_routines_browser
+            result['checks'].extend(check_sleep_routines_browser(page,context,url,review))
             from check_emotional_health_browser import check_emotional_health_browser
             result['checks'].extend(check_emotional_health_browser(page,context,url,review))
             from check_sleep_and_pain_browser import check_sleep_and_pain_browser
