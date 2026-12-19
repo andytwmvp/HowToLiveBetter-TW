@@ -1,0 +1,87 @@
+{
+  "id": "TW-12-007",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-007.md",
+  "target_sha256": "31fcc90877be3bfb686aa98d6b38c664a5e0b87e3a9d133fee119075031ef9ad",
+  "source_reviewed_sha256": "31fcc90877be3bfb686aa98d6b38c664a5e0b87e3a9d133fee119075031ef9ad",
+  "before_sha256": null,
+  "after_sha256": "31fcc90877be3bfb686aa98d6b38c664a5e0b87e3a9d133fee119075031ef9ad",
+  "source_bundle_path": "localization/tw-edition/sources/franchise-registration-20261219.json",
+  "source_bundle_sha256": "1d08c08ff34712a7ece02039a25c8e00b44b7031d2b3223067cc766938875b3a",
+  "source_checks": [
+    {
+      "source_id": "franchise_company_permit",
+      "title": "全國法規資料庫：公司法第17條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&pcode=J0080001",
+      "claim": "依法須政府許可的公司業務，領得許可文件後方得申請公司登記。",
+      "supporting_passage": "編者摘要：依法須政府許可的公司業務，領得許可文件後方得申請公司登記。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關資料及法規。"
+    },
+    {
+      "source_id": "franchise_business_permit",
+      "title": "全國法規資料庫：商業登記法第6條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=J0080004",
+      "claim": "依法須目的事業主管機關許可的商業業務，領得許可文件後方得申請商業登記。",
+      "supporting_passage": "編者摘要：依法須目的事業主管機關許可的商業業務，領得許可文件後方得申請商業登記。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關資料及法規。"
+    },
+    {
+      "source_id": "franchise_operation",
+      "title": "高雄市政府：特許與特定營業項目",
+      "url": "https://edbkcg-st.kcg.gov.tw/News_Photo_Content.aspx?n=04B1891413C382AA&s=5E773CD078B63FF0&sms=EE2351971790B5B8",
+      "claim": "特許項目須先取得許可才能登記，部分項目可先登記，營業前仍須取得許可。",
+      "supporting_passage": "編者摘要：特許項目須先取得許可才能登記，部分項目可先登記，營業前仍須取得許可。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關資料及法規。"
+    }
+  ],
+  "localization_changes": "依台灣登記、加盟及合夥制度獨立撰寫。",
+  "review_method": "核對原題、主管機關資料與現行法規。",
+  "limits": [
+    "個案適用須依契約、業務及所在地確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d878a74e482c62029379a4c5bcca2d58eb126fb99e61390d9fd0a58f7e2f2bcc",
+  "source_ids": [
+    "franchise_company_permit",
+    "franchise_business_permit",
+    "franchise_operation"
+  ],
+  "frequency_assessment": "未取得足以推估個人加盟或登記爭議機率的全國資料，不以個案數推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及會計專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與會計"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "要許可證的行當，證沒下來不開張",
+    "reader_content_decision": "須許可的業務先查登記與開業順序",
+    "excluded_original_content": "不套用外地登記或許可制度。",
+    "reason": "依台灣法規調整。"
+  },
+  "cost_time_benefit_assessment": "申請費用、契約成本及時間依業別與個案核對。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "公平會加盟處理原則2018年8月1日修正發布；個別法規施行及許可條件依主管機關公告確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
