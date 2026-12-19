@@ -1,0 +1,77 @@
+{
+  "id": "TW-30-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch30/TW-30-014.md",
+  "target_sha256": "14c3d8a9a32b801ffb666cb98ec6e2890c466062fa55996e47148ab934b6c21c",
+  "source_reviewed_sha256": "14c3d8a9a32b801ffb666cb98ec6e2890c466062fa55996e47148ab934b6c21c",
+  "before_sha256": null,
+  "after_sha256": "14c3d8a9a32b801ffb666cb98ec6e2890c466062fa55996e47148ab934b6c21c",
+  "source_bundle_path": "localization/tw-edition/sources/child-school-support-20261219.json",
+  "source_bundle_sha256": "36e99b1af1a62f2b94922642bb77de8c00e7373165ed2a764cd54afaaa4ebd1c",
+  "source_checks": [
+    {
+      "source_id": "school_game_mohw",
+      "title": "衛福部心理健康司：網路成癮專區",
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4104-87265-107.html",
+      "claim": "遊戲障礙涉及控制受損、優先順序改變及重大功能損害，通常持續至少12個月。",
+      "supporting_passage": "編者摘要：遊戲障礙涉及控制受損、優先順序改變及重大功能損害，通常持續至少12個月。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+    },
+    {
+      "source_id": "school_game_support",
+      "title": "衛福部心快活：青少年網路使用與生活",
+      "url": "https://wellbeing.mohw.gov.tw/nor/pstunt/1/3462",
+      "claim": "可與孩子討論使用情境與睡眠、課業及日常活動，培養自我調節。",
+      "supporting_passage": "編者摘要：可與孩子討論使用情境與睡眠、課業及日常活動，培養自我調節。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+    }
+  ],
+  "localization_changes": "依台灣制度及生活情境獨立撰寫。",
+  "review_method": "重讀原題並核對指定來源。",
+  "limits": [
+    "醫療、學籍與補助資格須個別確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c5865071415d7a5cd3bdc6b6e140dad41d9c6142a8c642e87b1705c04d6bf857",
+  "source_ids": [
+    "school_game_mohw",
+    "school_game_support"
+  ],
+  "frequency_assessment": "未找到與本文個別情境一致的全國發生率，未推估個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "教育、兒童醫療與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孩子愛打遊戲，先看睡覺、作業和出門活動有沒有被擠掉，別光盯著玩了多久",
+    "reader_content_decision": "孩子打遊戲影響作息時，先了解生活變化",
+    "excluded_original_content": "不採用不適用台灣的制度及絕對化建議。",
+    "reason": "依台灣制度與安全證據調整。"
+  },
+  "cost_time_benefit_assessment": "服務時程與費用依實際院所及學校公告。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "學籍及評量依現行法規；封填補助年齡自2022-09-01調整。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
