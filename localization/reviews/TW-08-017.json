@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-017.md",
+  "target_sha256": "743829c53e83570f90c89b370537f2be928475eedc5715689f4344c0534b5567",
+  "source_reviewed_sha256": "743829c53e83570f90c89b370537f2be928475eedc5715689f4344c0534b5567",
+  "before_sha256": null,
+  "after_sha256": "743829c53e83570f90c89b370537f2be928475eedc5715689f4344c0534b5567",
+  "source_bundle_path": "localization/tw-edition/sources/account-contract-safety-20261219.json",
+  "source_bundle_sha256": "2f0d50299487c45a24a596ca7e429dc631e9af7ad1bdf2ffed61424a7cf84ecd",
+  "source_checks": [
+    {
+      "source_id": "account_civil153",
+      "title": "民法第153條：契約成立",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=153&pcode=B0000001",
+      "claim": "當事人意思表示一致，契約即成立，明示或默示均可。",
+      "supporting_passage": "編者摘要：當事人意思表示一致，契約即成立，明示或默示均可。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "account_bill11",
+      "title": "票據法第11條：票據記載",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=G0380028",
+      "claim": "欠缺應記載事項的效力及善意取得等例外須依法判斷。",
+      "supporting_passage": "編者摘要：欠缺應記載事項的效力及善意取得等例外須依法判斷。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "account_bill120",
+      "title": "票據法第120條：本票記載",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=120&pcode=G0380028",
+      "claim": "本票須記載法定事項，部分事項未記載時有法定補充規定。",
+      "supporting_passage": "編者摘要：本票須記載法定事項，部分事項未記載時有法定補充規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣借貸、保證、公司及防詐制度獨立撰寫。",
+  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "limits": [
+    "個案責任及法律適用須另行確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "9507bb2f64576b62b2a09de8c92ea619a350f03d4b272fcef1bda36d2a2af5c3",
+  "source_ids": [
+    "account_civil153",
+    "account_bill11",
+    "account_bill120"
+  ],
+  "frequency_assessment": "未取得適用的個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的求助、安全與權益需求，修正不適用台灣的制度及期限。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "簽字前把紙看完，不替人簽字，不在空白紙上籤",
+    "reader_content_decision": "簽名前確認文件內容及空白欄位",
+    "excluded_original_content": "不套用外地法律期限及程序。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "法律服務費用與資格依個案確認，疑遭詐騙應及早聯絡金融機構及警察。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及其適用條件。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
