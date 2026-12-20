@@ -1,0 +1,87 @@
+{
+  "id": "TW-22-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch22/TW-22-008.md",
+  "target_sha256": "dac3015caf9ce5b516d9cf8ddefc0cae1aedb8fbd2bc7b23a0a2f8509904b470",
+  "source_reviewed_sha256": "dac3015caf9ce5b516d9cf8ddefc0cae1aedb8fbd2bc7b23a0a2f8509904b470",
+  "before_sha256": null,
+  "after_sha256": "dac3015caf9ce5b516d9cf8ddefc0cae1aedb8fbd2bc7b23a0a2f8509904b470",
+  "source_bundle_path": "localization/tw-edition/sources/venue-mental-health-20261220.json",
+  "source_bundle_sha256": "9aab126f9b60aec3823ddaab00b3963f199b7574930db6d21ab0b52935bd4205",
+  "source_checks": [
+    {
+      "source_id": "tw22_breath",
+      "title": "Balban等：短時間呼吸練習隨機研究（2023）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/",
+      "claim": "遠距隨機研究比較每天5分鐘呼吸練習與正念，持續一個月；延長吐氣的循環嘆息在情緒與呼吸速率有改善。",
+      "supporting_passage": "編者摘要：遠距隨機研究比較每天5分鐘呼吸練習與正念，持續一個月；延長吐氣的循環嘆息在情緒與呼吸速率有改善。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_hch",
+      "title": "新竹臺大分院：廣泛性焦慮症與就醫",
+      "url": "https://www.hch.gov.tw/?aid=503&iid=356&page_name=detail&pid=0",
+      "claim": "焦慮持續影響生活時應尋求專業治療，放鬆與規律生活可作輔助。",
+      "supporting_passage": "編者摘要：焦慮持續影響生活時應尋求專業治療，放鬆與規律生活可作輔助。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_mohw",
+      "title": "衛福部：心理健康資源彙整表",
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-328-88642-107.html",
+      "claim": "1925安心專線提供全年無休免費心理支持，並列社區心理衛生中心與諮商資源。",
+      "supporting_passage": "編者摘要：1925安心專線提供全年無休免費心理支持，並列社區心理衛生中心與諮商資源。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別醫療需求及場所合法性須由專業人員或主管機關確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "2a649c90535f8cfcfab57ca976b00a6785238d5e82e88194e64ab9526e488cb5",
+  "source_ids": [
+    "tw22_breath",
+    "tw22_hch",
+    "tw22_mohw"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "當場想緩過來，用 5 分鐘「循環嘆息」：吸氣兩段，呼氣拉長",
+    "reader_content_decision": "緊張時可試溫和延長吐氣，感到不適就停止",
+    "excluded_original_content": "避免將外國制度、研究結果或場所特徵直接套用個案。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依實際需求、業者或院所確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未作特定法規施行日期主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
