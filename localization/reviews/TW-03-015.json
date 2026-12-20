@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-015.md",
+  "target_sha256": "90f144ba95264910974aada07e0cf89aca119757e5053479eac0890f1efe2606",
+  "source_reviewed_sha256": "90f144ba95264910974aada07e0cf89aca119757e5053479eac0890f1efe2606",
+  "before_sha256": null,
+  "after_sha256": "90f144ba95264910974aada07e0cf89aca119757e5053479eac0890f1efe2606",
+  "source_bundle_path": "localization/tw-edition/sources/work-and-thoughts-20261220.json",
+  "source_bundle_sha256": "7d1b6c7aee0f0d72d8ddb35591c62c477e41e6b44c7b0fcd3764a0f66dce1565",
+  "source_checks": [
+    {
+      "source_id": "thought_reframe",
+      "title": "內政部：走出情緒黑洞",
+      "url": "https://ws.moi.gov.tw/001/Upload/407/relfile/9273/5505/448379f4-ed54-4889-a2e5-d34fb289cfb6.pdf",
+      "claim": "可辨識災難化推測，檢查支持與反對的證據，形成較符合事實的想法。",
+      "supporting_passage": "編者摘要：可辨識災難化推測，檢查支持與反對的證據，形成較符合事實的想法。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    },
+    {
+      "source_id": "thought_rumination",
+      "title": "國軍心理衛生平台：過度思考迴圈",
+      "url": "https://gpwd-mhcp.mnd.gov.tw/articles/1",
+      "claim": "反覆思考可先暫停、轉換活動、檢查證據，持續影響生活時尋求協助。",
+      "supporting_passage": "編者摘要：反覆思考可先暫停、轉換活動、檢查證據，持續影響生活時尋求協助。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    }
+  ],
+  "localization_changes": "以台灣求助服務及生活情境獨立撰寫。",
+  "review_method": "核對情緒調適、醫療分流及研究適用範圍。",
+  "limits": [
+    "研究結果無法直接推算台灣個人發生率，個別診療需專業評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a9b8b48831c62d4797b79769479dca7181e4fa6245c304d689b4b674f81840a4",
+  "source_ids": [
+    "thought_reframe",
+    "thought_rumination"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待心理健康專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理健康"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "a26e0f145771c35398685ca672971fe897d35da1462a3936350453852b8f8c18",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題的情緒調適需求並核對證據。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "把「事情肯定會更糟」這類念頭當症狀看，不當事實看",
+    "reader_content_decision": "擔心事情變糟時先核對證據",
+    "excluded_original_content": "未將單一方法視為診斷或治療。",
+    "reason": "依台灣求助資源與研究限制調整。"
+  },
+  "cost_time_benefit_assessment": "可先使用免費日常調適方法，諮商費用依機構及補助而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

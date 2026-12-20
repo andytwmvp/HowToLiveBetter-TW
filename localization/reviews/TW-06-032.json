@@ -1,0 +1,104 @@
+{
+  "id": "TW-06-032",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-032.md",
+  "target_sha256": "1901697ed70f4a0a032f292d63f6d7f44d3ecd5e96ff6cc08714d708567cf608",
+  "source_reviewed_sha256": "1901697ed70f4a0a032f292d63f6d7f44d3ecd5e96ff6cc08714d708567cf608",
+  "before_sha256": null,
+  "after_sha256": "1901697ed70f4a0a032f292d63f6d7f44d3ecd5e96ff6cc08714d708567cf608",
+  "source_bundle_path": "localization/tw-edition/sources/decisions-savings-20261220.json",
+  "source_bundle_sha256": "08bac3058ffd03a269271381ad8ddf21a703fa16a5006ac9f0336441b98ad9ab",
+  "source_checks": [
+    {
+      "source_id": "ds_life",
+      "title": "衛福部統計處：內政部簡易生命表",
+      "url": "https://statistics.health.gov.tw/tbl/b126%E7%B0%A1%E6%98%93%E7%94%9F%E5%91%BD%E8%A1%A8.html",
+      "claim": "114年全國總計生命表30歲生存數98998、60歲93473，條件生存比約94.4%。",
+      "supporting_passage": "編者摘要：114年全國總計生命表30歲生存數98998、60歲93473，條件生存比約94.4%。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ds_saving",
+      "title": "移民署：家庭財務管理",
+      "url": "https://nit.immigration.gov.tw/Multicultural/Detail/ca33ea0a-97c1-4a4d-91b9-e53aac0b2498",
+      "claim": "家庭可從記帳開始檢視收入、支出與儲蓄。",
+      "supporting_passage": "編者摘要：家庭可從記帳開始檢視收入、支出與儲蓄。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ds_fund",
+      "title": "花蓮縣政府：緊急預備金與財務規劃",
+      "url": "https://labor.hl.gov.tw/cp.aspx?n=24464",
+      "claim": "預備金可依家庭生活開銷與收入穩定程度調整，須留意可動用性。",
+      "supporting_passage": "編者摘要：預備金可依家庭生活開銷與收入穩定程度調整，須留意可動用性。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與消費情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人情境與財務需求須個別評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "4af910ec5d31689550c1611697f857c244db981b5afd0aac7d98fb22de048823",
+  "source_ids": [
+    "ds_life",
+    "ds_saving",
+    "ds_fund"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "topic": "30歲至60歲條件生存比例",
+      "value": "約94.4%，93473除以98998",
+      "unit": "百分比",
+      "period": "2025年（民國114年）",
+      "geographic_scope": "台灣全國總計",
+      "population": "依當年各年齡死亡率建立的假想生命表群體",
+      "numerator": "60歲生存數93473",
+      "denominator": "30歲生存數98998",
+      "event_definition": "已達30歲者在當期死亡率假設下活至60歲",
+      "data_type": "行政人口及死亡資料編算的期間生命表",
+      "limitations": "並未追蹤同一世代30年，未反映未來死亡率變化或個人健康差異。",
+      "source_ids": [
+        "ds_life"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理及財務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要因為「人隨時會死，早點把錢花完才快樂」就不存錢，三十歲的人約九成能活到六十歲",
+    "reader_content_decision": "依生活風險準備儲蓄與緊急預備金",
+    "excluded_original_content": "避免將概括建議視為個人必然結果。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與效益依個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

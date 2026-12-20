@@ -1,0 +1,87 @@
+{
+  "id": "TW-31-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-017.md",
+  "target_sha256": "61591a8955de378d33a851e6c8b991b9dcd3dbac6f4b55155e85a6ccec5dbebe",
+  "source_reviewed_sha256": "61591a8955de378d33a851e6c8b991b9dcd3dbac6f4b55155e85a6ccec5dbebe",
+  "before_sha256": null,
+  "after_sha256": "61591a8955de378d33a851e6c8b991b9dcd3dbac6f4b55155e85a6ccec5dbebe",
+  "source_bundle_path": "localization/tw-edition/sources/public-career-paths-20261220.json",
+  "source_bundle_sha256": "08ff9a1bb0c846bcd5528c43f5281c076ad030917d01af0a129eb78f7b44a92e",
+  "source_checks": [
+    {
+      "source_id": "ce_exam",
+      "title": "全國法規資料庫：公務人員考試法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=R0030001",
+      "claim": "第9、12條規定應考資格與特考條件依相關規定辦理。",
+      "supporting_passage": "編者摘要：第9、12條規定應考資格與特考條件依相關規定辦理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及服務說明，核對適用範圍。"
+    },
+    {
+      "source_id": "pc_examrules",
+      "title": "全國法規資料庫：公務人員高等考試三級考試暨普通考試規則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=R0030018",
+      "claim": "高考三級及普考依附表所列類科資格報考。",
+      "supporting_passage": "編者摘要：高考三級及普考依附表所列類科資格報考。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及服務說明，核對適用範圍。"
+    },
+    {
+      "source_id": "ce_grad",
+      "title": "考選部：應屆畢業生附條件應考",
+      "url": "https://wwwc.moex.gov.tw/main/Questions/wfrmQuestions.aspx?menu_id=72&questions_id=387",
+      "claim": "應屆畢業生得依規定申請附條件應考，須依限補繳證書。",
+      "supporting_passage": "編者摘要：應屆畢業生得依規定申請附條件應考，須依限補繳證書。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關法規及服務說明，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣制度及服務流程獨立撰寫。",
+  "review_method": "核對來源條文與實際服務範圍。",
+  "limits": [
+    "資格、待遇及服務依適用規定與個案公告確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "104c3712f9d9d183604a944b653a5e661a7d235700a09107b8756baf1b2c20ba",
+  "source_ids": [
+    "ce_exam",
+    "pc_examrules",
+    "ce_grad"
+  ],
+  "frequency_assessment": "本篇為資格與程序指引，無適用的個人事件發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待制度專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "制度與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題生活需求，依台灣制度獨立核對。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "畢業兩年內還想考公務員的，籤工作、轉檔案之前先查招考公告怎麼認「應屆生」：國考要檔案和戶口留在學校或人才服務機構",
+    "reader_content_decision": "畢業後報考公職先核對應考資格",
+    "excluded_original_content": "外地制度與資格不直接套用。",
+    "reason": "依台灣現行規定及服務調整。"
+  },
+  "cost_time_benefit_assessment": "費用及辦理時間依受理單位公告確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行法規及主管機關說明核對，資格與適用年度須依公告確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

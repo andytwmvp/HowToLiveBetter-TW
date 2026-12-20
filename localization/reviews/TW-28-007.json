@@ -1,0 +1,77 @@
+{
+  "id": "TW-28-007",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch28/TW-28-007.md",
+  "target_sha256": "529889b3da97ab424434bc323bb420dfab1fdca4f41cc7010784567591d07949",
+  "source_reviewed_sha256": "529889b3da97ab424434bc323bb420dfab1fdca4f41cc7010784567591d07949",
+  "before_sha256": null,
+  "after_sha256": "529889b3da97ab424434bc323bb420dfab1fdca4f41cc7010784567591d07949",
+  "source_bundle_path": "localization/tw-edition/sources/health-study-service-20261220.json",
+  "source_bundle_sha256": "9ca493fa6e8acea0e0bdb38cace52390dfe343c7a8e80df679ebd327827c2a0d",
+  "source_checks": [
+    {
+      "source_id": "hs_hormone",
+      "title": "臺北榮總：更年期婦女荷爾蒙療法之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/652",
+      "claim": "荷爾蒙療法應依醫師評估使用，發生副作用應與醫師討論並定期追蹤。",
+      "supporting_passage": "編者摘要：荷爾蒙療法應依醫師評估使用，發生副作用應與醫師討論並定期追蹤。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "hs_drug",
+      "title": "食藥署：網路購買來源不明藥品風險",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t622240",
+      "claim": "應使用有我國藥品許可證的藥品，避免網購來路不明藥品。",
+      "supporting_passage": "編者摘要：應使用有我國藥品許可證的藥品，避免網購來路不明藥品。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個案須依醫療需求或主管機關規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "040245ac65b367afa492b1e5ece875517478ec5cebd94b3589091c84d4d268b3",
+  "source_ids": [
+    "hs_hormone",
+    "hs_drug"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "性激素類藥只在醫生開方並定期複查的前提下用，不要網購、不要自己加量",
+    "reader_content_decision": "荷爾蒙藥物須經醫師評估並定期追蹤",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

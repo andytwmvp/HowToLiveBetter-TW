@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-020",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-020.md",
+  "target_sha256": "db4144a204872c86ff39182bd6203ba84b114a32626f196737e2df9e94752231",
+  "source_reviewed_sha256": "db4144a204872c86ff39182bd6203ba84b114a32626f196737e2df9e94752231",
+  "before_sha256": null,
+  "after_sha256": "db4144a204872c86ff39182bd6203ba84b114a32626f196737e2df9e94752231",
+  "source_bundle_path": "localization/tw-edition/sources/work-and-thoughts-20261220.json",
+  "source_bundle_sha256": "7d1b6c7aee0f0d72d8ddb35591c62c477e41e6b44c7b0fcd3764a0f66dce1565",
+  "source_checks": [
+    {
+      "source_id": "thought_social",
+      "title": "國科會科普：網路下的心理健康",
+      "url": "https://www.charmingscitech.nat.gov.tw/post/6g-mentalhealth",
+      "claim": "社群使用方式與心理感受有關，社會比較可能造成不適，影響因使用模式而異。",
+      "supporting_passage": "編者摘要：社群使用方式與心理感受有關，社會比較可能造成不適，影響因使用模式而異。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    },
+    {
+      "source_id": "thought_rumination",
+      "title": "國軍心理衛生平台：過度思考迴圈",
+      "url": "https://gpwd-mhcp.mnd.gov.tw/articles/1",
+      "claim": "反覆思考可先暫停、轉換活動、檢查證據，持續影響生活時尋求協助。",
+      "supporting_passage": "編者摘要：反覆思考可先暫停、轉換活動、檢查證據，持續影響生活時尋求協助。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    }
+  ],
+  "localization_changes": "以台灣求助服務及生活情境獨立撰寫。",
+  "review_method": "核對情緒調適、醫療分流及研究適用範圍。",
+  "limits": [
+    "研究結果無法直接推算台灣個人發生率，個別診療需專業評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "8887757c95db042c354d997dc430833ae56da17cece9cd7c3b292684adc158b5",
+  "source_ids": [
+    "thought_social",
+    "thought_rumination"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待心理健康專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理健康"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "3863ff56f42cc1e7b5be028b51c53216c4afb4c112acd95fdc21e72ae2250c09",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題的情緒調適需求並核對證據。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "別把「別人過得怎麼樣」當每日必讀：給刷同齡人動態的應用設限或關掉",
+    "reader_content_decision": "社群比較讓你更累時調整使用方式",
+    "excluded_original_content": "未將單一方法視為診斷或治療。",
+    "reason": "依台灣求助資源與研究限制調整。"
+  },
+  "cost_time_benefit_assessment": "可先使用免費日常調適方法，諮商費用依機構及補助而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

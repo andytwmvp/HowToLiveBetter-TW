@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-006.md",
+  "target_sha256": "bf2d29f7f05030926b4c709d1dba51e5ac9daecde87b30a5f56d6c955a869bb9",
+  "source_reviewed_sha256": "bf2d29f7f05030926b4c709d1dba51e5ac9daecde87b30a5f56d6c955a869bb9",
+  "before_sha256": null,
+  "after_sha256": "bf2d29f7f05030926b4c709d1dba51e5ac9daecde87b30a5f56d6c955a869bb9",
+  "source_bundle_path": "localization/tw-edition/sources/focus-decisions-20261220.json",
+  "source_bundle_sha256": "1935feb1ff49da30a27c1d9eb0ec51ebb3b2b5db6ae902e19c6cb374114d8995",
+  "source_checks": [
+    {
+      "source_id": "focus_interruption",
+      "title": "Monk等：中斷後恢復任務的實驗",
+      "url": "https://interruptions.net/literature/Monk-JEPA08.pdf",
+      "claim": "三項實驗中，中斷長度與認知負荷影響恢復時間，結果不能直接推算台灣職場效率。",
+      "supporting_passage": "編者摘要：三項實驗中，中斷長度與認知負荷影響恢復時間，結果不能直接推算台灣職場效率。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "focus_afterhours",
+      "title": "基隆市政府：下班後通訊交辦與勞動權益",
+      "url": "https://www.klcg.gov.tw/tw/legallabor/4870-317940.html",
+      "claim": "可事先協商聯絡與工作時間，實際工作應記錄；加班須依法處理。",
+      "supporting_passage": "編者摘要：可事先協商聯絡與工作時間，實際工作應記錄；加班須依法處理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣職場協作、職業安全與行政服務情境獨立撰寫。",
+  "review_method": "核對工作安全、注意力研究及行政程序。",
+  "limits": [
+    "工作責任與法律程序依個案及適用規定而異，必要時向主管機關或專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "b6515a66690f0051a8bfd307a378952cb437f2e0e13a6b0027e526ceeef3dd22",
+  "source_ids": [
+    "focus_interruption",
+    "focus_afterhours"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動與行政法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "0a8c1041bc16634626c150900e2c1ddf01484bef7f16fed135bdd19bf4e6b8ef",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題需求，依工作責任與台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "做需要連續思考的工作時，把哪怕幾秒鐘的打斷也擋在外面",
+    "reader_content_decision": "需要連續思考時先安排專注時段",
+    "excluded_original_content": "未將固定做法視為所有職務或申請案件的必要條件。",
+    "reason": "依台灣工作責任、服務流程及安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "一般通知設定與工作紀錄可使用既有工具，法律諮詢及申請費用依服務項目確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所附資料核對適用界線，個案勞動規定須另行確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-008.md",
+  "target_sha256": "bf9f8942d3f651688c26e49906d326afc87ae56bccf36f7251e94225dee48860",
+  "source_reviewed_sha256": "bf9f8942d3f651688c26e49906d326afc87ae56bccf36f7251e94225dee48860",
+  "before_sha256": null,
+  "after_sha256": "bf9f8942d3f651688c26e49906d326afc87ae56bccf36f7251e94225dee48860",
+  "source_bundle_path": "localization/tw-edition/sources/account-contract-safety-20261219.json",
+  "source_bundle_sha256": "2f0d50299487c45a24a596ca7e429dc631e9af7ad1bdf2ffed61424a7cf84ecd",
+  "source_checks": [
+    {
+      "source_id": "account_mlaunder22",
+      "title": "洗錢防制法第22條：交付帳戶與帳號",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0380131",
+      "claim": "禁止無正當理由交付帳戶或帳號，並定有告誡與刑事處罰條件。",
+      "supporting_passage": "編者摘要：禁止無正當理由交付帳戶或帳號，並定有告誡與刑事處罰條件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "account_immigration",
+      "title": "移民署：申辦貸款防詐提醒",
+      "url": "https://news.immigration.gov.tw/NewsSection/Detail/EAD74F8F-A31C-4100-B5AA-CFADA6371034?lang=TW",
+      "claim": "貸款詐騙可能索取SIM卡、網銀密碼及驗證碼，可撥165查證。",
+      "supporting_passage": "編者摘要：貸款詐騙可能索取SIM卡、網銀密碼及驗證碼，可撥165查證。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "ch24_npa_165_20261025",
+      "title": "警政署：165反詐騙諮詢及網路報案方式",
+      "url": "https://www.npa.gov.tw/ch/app/faq/view?id=2144&module=faq&serno=A1078837",
+      "claim": "警政署FAQ列明遭遇詐騙可撥165諮詢、檢舉或報案，並提供165官方網站預製筆錄及後續由警方接續處理的入口。頁面更新日期為2022-11-01，本輪不引用其中電話費率。",
+      "supporting_passage": "編者摘要：警政署FAQ列明遭遇詐騙可撥165諮詢、檢舉或報案，並提供165官方網站預製筆錄及後續由警方接續處理的入口。頁面更新日期為2022-11-01，本輪不引用其中電話費率。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣借貸、保證、公司及防詐制度獨立撰寫。",
+  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "limits": [
+    "個案責任及法律適用須另行確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c46bd1dee1557a27b1b3cf72c558152dcfb8a43d7efa070da6d195e29e0ab4e2",
+  "source_ids": [
+    "account_mlaunder22",
+    "account_immigration",
+    "ch24_npa_165_20261025"
+  ],
+  "frequency_assessment": "未取得適用的個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的求助、安全與權益需求，修正不適用台灣的制度及期限。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不把銀行卡、手機卡、支付賬號借給任何人，「跑分」不是兼職",
+    "reader_content_decision": "保護金融帳戶與手機門號避免遭冒用",
+    "excluded_original_content": "不套用外地法律期限及程序。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "法律服務費用與資格依個案確認，疑遭詐騙應及早聯絡金融機構及警察。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及其適用條件。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

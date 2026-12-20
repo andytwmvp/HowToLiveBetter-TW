@@ -1,0 +1,104 @@
+{
+  "id": "TW-06-033",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-033.md",
+  "target_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
+  "source_reviewed_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
+  "before_sha256": null,
+  "after_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
+  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
+  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "source_checks": [
+    {
+      "source_id": "med_knee_cochrane",
+      "title": "Cochrane：退化性膝關節病的關節鏡手術",
+      "url": "https://www.cochrane.org/evidence/CD014328_arthroscopic-surgery-degenerative-knee-disease",
+      "claim": "16項隨機試驗共2,105人；退化性膝病關節鏡對疼痛或功能幾乎沒有具臨床重要性的效益。",
+      "supporting_passage": "編者摘要：16項隨機試驗共2,105人；退化性膝病關節鏡對疼痛或功能幾乎沒有具臨床重要性的效益。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_knee_tw",
+      "title": "臺中榮總：退化性膝關節炎",
+      "url": "https://ihealth.vghtc.gov.tw/media/489",
+      "claim": "膝退化可能疼痛、僵硬與活動受限，運動與治療須依個別狀況評估。",
+      "supporting_passage": "編者摘要：膝退化可能疼痛、僵硬與活動受限，運動與治療須依個別狀況評估。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_knee_exercise",
+      "title": "萬芳醫院：怎麼預防退化性膝關節炎",
+      "url": "https://www.wanfang.gov.tw/departments/education/post/8120f5e5c5840d97",
+      "claim": "退化性膝關節炎可依狀況調整體重、加強膝周肌力並接受復健評估。",
+      "supporting_passage": "編者摘要：退化性膝關節炎可依狀況調整體重、加強膝周肌力並接受復健評估。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
+  "review_method": "核對來源適用範圍、風險與行動界線。",
+  "limits": [
+    "個案處置及專業判斷須由相關專業人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "23f3dc2ed8aae15b1dea8b6104424c808ec58e9df5e65a1f35aabfe0cf6d215e",
+  "source_ids": [
+    "med_knee_cochrane",
+    "med_knee_tw",
+    "med_knee_exercise"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "topic": "退化性膝病關節鏡與疼痛及功能",
+      "value": "16項隨機試驗，共2,105人",
+      "unit": "試驗數及參與者人數",
+      "period": "2022年系統性回顧",
+      "geographic_scope": "國際研究",
+      "population": "納入試驗的退化性膝病患者",
+      "numerator": "16項試驗",
+      "denominator": "2,105名參與者，並非事件率分母",
+      "event_definition": "退化性膝病關節鏡與疼痛及功能",
+      "data_type": "系統性回顧",
+      "limitations": "研究結果不能換算為台灣發生率，各試驗介入及證據確定性不同。",
+      "source_ids": [
+        "med_knee_cochrane"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境補充風險與適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要因為中老年人膝蓋慢慢疼起來（骨關節炎、退化性半月板撕裂）就做關節鏡清理或切半月板，先減重、練大腿肌肉",
+    "reader_content_decision": "膝蓋逐漸疼痛，先評估復健與非手術選項",
+    "excluded_original_content": "不將原題的概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

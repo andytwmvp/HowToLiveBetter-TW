@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-016",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-016.md",
+  "target_sha256": "2d15f82bfc2a7d793a676ffeb69dc5512711c73865ac2cbdaa2f585ea004acd9",
+  "source_reviewed_sha256": "2d15f82bfc2a7d793a676ffeb69dc5512711c73865ac2cbdaa2f585ea004acd9",
+  "before_sha256": null,
+  "after_sha256": "2d15f82bfc2a7d793a676ffeb69dc5512711c73865ac2cbdaa2f585ea004acd9",
+  "source_bundle_path": "localization/tw-edition/sources/work-and-thoughts-20261220.json",
+  "source_bundle_sha256": "7d1b6c7aee0f0d72d8ddb35591c62c477e41e6b44c7b0fcd3764a0f66dce1565",
+  "source_checks": [
+    {
+      "source_id": "loss_violence",
+      "title": "衛福部：家暴防治",
+      "url": "https://www.mohw.gov.tw/cp-190-231-1.html",
+      "claim": "家庭暴力當下優先安全、110報警，113提供諮詢通報及轉介。",
+      "supporting_passage": "編者摘要：家庭暴力當下優先安全、110報警，113提供諮詢通報及轉介。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關及司法院家庭暴力服務資訊。"
+    },
+    {
+      "source_id": "justice_court_dv",
+      "title": "司法院：家庭暴力防治及民事保護令",
+      "url": "https://www.judicial.gov.tw/tw/cp-104-4892-04014-1.html",
+      "claim": "提供聲請管道、管轄法院、應備文件及裁判費與其他費用說明。",
+      "supporting_passage": "編者摘要：提供聲請管道、管轄法院、應備文件及裁判費與其他費用說明。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關及司法院家庭暴力服務資訊。"
+    }
+  ],
+  "localization_changes": "以台灣求助服務及生活情境獨立撰寫。",
+  "review_method": "核對情緒調適、醫療分流及研究適用範圍。",
+  "limits": [
+    "研究結果無法直接推算台灣個人發生率，個別診療需專業評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a847e7b888545fa1b6c039278fb49967dc310b39bacbe499b9825771a11afe68",
+  "source_ids": [
+    "loss_violence",
+    "justice_court_dv"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待心理健康專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理健康"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "b4269a89b1513881e40dc7c68b7afe8d76972a3759c7ddc119d31882891fdfa8",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題的情緒調適需求並核對證據。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "減少讓你消耗的人際關係，學會拒絕不想接的請求",
+    "reader_content_decision": "拒絕額外要求時說清楚可做的範圍",
+    "excluded_original_content": "未將單一方法視為診斷或治療。",
+    "reason": "依台灣求助資源與研究限制調整。"
+  },
+  "cost_time_benefit_assessment": "可先使用免費日常調適方法，諮商費用依機構及補助而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

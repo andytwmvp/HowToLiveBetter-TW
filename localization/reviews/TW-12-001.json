@@ -1,0 +1,67 @@
+{
+  "id": "TW-12-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-001.md",
+  "target_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
+  "source_reviewed_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
+  "before_sha256": null,
+  "after_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
+  "source_bundle_path": "localization/tw-edition/sources/enterprise-liability-20261219.json",
+  "source_bundle_sha256": "93cc085e71a43a176663d64b53fc4b94e95ceac3c6fee617c5651e407f65857c",
+  "source_checks": [
+    {
+      "source_id": "enterprise_cash",
+      "title": "經濟部中小及新創企業署：開店成本估算",
+      "url": "https://startup.sme.gov.tw/home/modules/faq/detial.php?sId=8",
+      "claim": "將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
+      "supporting_passage": "編者摘要：將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+    }
+  ],
+  "localization_changes": "依台灣創業環境及法律責任獨立撰寫。",
+  "review_method": "核對原題、主管機關資料與現行法規。",
+  "limits": [
+    "個案契約與責任須依具體事實判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "47732b8f04c0841721edaef3169b0e5743e9f742ce3ad4585f4d9d8198155c8f",
+  "source_ids": [
+    "enterprise_cash"
+  ],
+  "frequency_assessment": "未找到可比較個人創業損失或借名爭議機率的全國統計，不以裁判件數推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及財務專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與財務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "只拿虧得起的錢創業，不動家底、不借錢開張",
+    "reader_content_decision": "創業前算清生活預備金與營運週轉金",
+    "excluded_original_content": "不套用外地組織或保證制度。",
+    "reason": "依台灣法規調整。"
+  },
+  "cost_time_benefit_assessment": "資金與契約成本依個案核算，登記與專業諮詢費用另行確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規查核；個別條文施行日須依沿革確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

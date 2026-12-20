@@ -1,0 +1,97 @@
+{
+  "id": "TW-12-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-017.md",
+  "target_sha256": "a17ad7ee2039fc30523e2cc57396c5206e7f2f558c8903cfde1ecbfefc02bd65",
+  "source_reviewed_sha256": "a17ad7ee2039fc30523e2cc57396c5206e7f2f558c8903cfde1ecbfefc02bd65",
+  "before_sha256": null,
+  "after_sha256": "a17ad7ee2039fc30523e2cc57396c5206e7f2f558c8903cfde1ecbfefc02bd65",
+  "source_bundle_path": "localization/tw-edition/sources/business-employment-20261219.json",
+  "source_bundle_sha256": "c63440970a92241431824c4db08ac9fb5220ae6198ae21a4d17e1742e15f9355",
+  "source_checks": [
+    {
+      "source_id": "employment_wages22",
+      "title": "勞動基準法第22條：工資給付",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=N0030001",
+      "claim": "工資原則全額直接給付，法令另有規定或勞雇另有約定者除外。",
+      "supporting_passage": "編者摘要：工資原則全額直接給付，法令另有規定或勞雇另有約定者除外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "employment_wages23",
+      "title": "勞動基準法第23條：工資明細",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=23&pcode=N0030001",
+      "claim": "工資定期發給並提供計算明細，雇主工資清冊保存五年。",
+      "supporting_passage": "編者摘要：工資定期發給並提供計算明細，雇主工資清冊保存五年。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "employment_wages26",
+      "title": "勞動基準法第26條：不得預扣工資",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=26&pcode=N0030001",
+      "claim": "雇主不得預扣工資作為違約金或賠償費用。",
+      "supporting_passage": "編者摘要：雇主不得預扣工資作為違約金或賠償費用。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    },
+    {
+      "source_id": "employment_bonus29",
+      "title": "勞動基準法第29條：獎金或紅利",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=N0030001",
+      "claim": "事業年度結算有盈餘，扣除法定項目後，對全年工作無過失勞工應給獎金或分配紅利。",
+      "supporting_passage": "編者摘要：事業年度結算有盈餘，扣除法定項目後，對全年工作無過失勞工應給獎金或分配紅利。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+    }
+  ],
+  "localization_changes": "依台灣勞動、智慧財產及公司申報制度獨立撰寫。",
+  "review_method": "核對原題、現行條文及政府機關說明。",
+  "limits": [
+    "法律責任與申請程序須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "218a2bb86e9a98937df95f41dc3307665c41d660495d91dd513b2faa70fb4d2f",
+  "source_ids": [
+    "employment_wages22",
+    "employment_wages23",
+    "employment_wages26",
+    "employment_bonus29"
+  ],
+  "frequency_assessment": "無可信全國資料可推估個人涉案或開業受罰機率，不以個案推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關行政實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與行政實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題用人、工資、採購、圖案授權及申報問題。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "工資按合同和法律給，加薪、借款、獎金都走書面",
+    "reader_content_decision": "工資、獎金與私人借款分開記錄",
+    "excluded_original_content": "不套用外地法規、刑責門檻及行政程序。",
+    "reason": "依台灣法規及實際服務入口調整。"
+  },
+  "cost_time_benefit_assessment": "時間與費用依契約、案件及地方規定而異，事前查詢可降低損失。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規；個案適用及地方規定須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

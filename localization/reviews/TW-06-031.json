@@ -1,0 +1,87 @@
+{
+  "id": "TW-06-031",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-031.md",
+  "target_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
+  "source_reviewed_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
+  "before_sha256": null,
+  "after_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
+  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
+  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "source_checks": [
+    {
+      "source_id": "med_ai_who",
+      "title": "世界衛生組織：生成式多模態模型與醫療",
+      "url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models",
+      "claim": "生成式模型可能產生錯誤、偏誤或不完整資訊，也有病人隱私風險。",
+      "supporting_passage": "編者摘要：生成式模型可能產生錯誤、偏誤或不完整資訊，也有病人隱私風險。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_ai_tw",
+      "title": "金門縣警察局：AI 時代安全與智慧使用指南",
+      "url": "https://kmasd.kinmen.gov.tw/News_Content.aspx?n=C0AA7DA1A318888E&s=D16DFE6F2CF941DC&sms=A2C62D68901B977C",
+      "claim": "關鍵事實及法條須人工核對，避免輸入身分證件與機密個資。",
+      "supporting_passage": "編者摘要：關鍵事實及法條須人工核對，避免輸入身分證件與機密個資。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_legal_aid",
+      "title": "司法院：到哪裡申請法律扶助",
+      "url": "https://www.judicial.gov.tw/tw/cp-1303-91165-cd895-1.html",
+      "claim": "法律扶助基金會提供法律扶助資訊及聯絡管道。",
+      "supporting_passage": "編者摘要：法律扶助基金會提供法律扶助資訊及聯絡管道。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
+  "review_method": "核對來源適用範圍、風險與行動界線。",
+  "limits": [
+    "個案處置及專業判斷須由相關專業人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "920da840b46f9becd23a7541089b70369b36f2f46f5db5179461a7cba48091ae",
+  "source_ids": [
+    "med_ai_who",
+    "med_ai_tw",
+    "med_legal_aid"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療與法律資訊"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境補充風險與適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要指望靠 AI 聊天機器人自己判斷病情和法律問題，看病、打官司、花大錢之前，把它說的依據找到原文核一遍",
+    "reader_content_decision": "用 AI 查醫療與法律資訊前，先核對原始資料",
+    "excluded_original_content": "不將原題的概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "TW-06-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-004.md",
+  "target_sha256": "8c5216564ccb75b053d073271ddd02385650987b727b146587e21651c4964417",
+  "source_reviewed_sha256": "8c5216564ccb75b053d073271ddd02385650987b727b146587e21651c4964417",
+  "before_sha256": null,
+  "after_sha256": "8c5216564ccb75b053d073271ddd02385650987b727b146587e21651c4964417",
+  "source_bundle_path": "localization/tw-edition/sources/supplements-20261220.json",
+  "source_bundle_sha256": "9b4e69602c4fd4908395b057621a58a041dabe28b0ebb9e0eda12b627dbda6f0",
+  "source_checks": [
+    {
+      "source_id": "supp_uspstf",
+      "title": "美國預防服務工作小組：維生素與心血管疾病及癌症預防",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication",
+      "claim": "2022年建議不使用β-胡蘿蔔素或維生素E預防心血管疾病或癌症；其他綜合維生素的利弊證據不足。適用於社區非孕成人。",
+      "supporting_passage": "編者摘要：2022年建議不使用β-胡蘿蔔素或維生素E預防心血管疾病或癌症；其他綜合維生素的利弊證據不足。適用於社區非孕成人。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "supp_hch",
+      "title": "新竹臺大分院：認識保健品",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81",
+      "claim": "健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
+      "supporting_passage": "編者摘要：健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣就醫與營養補充情境獨立撰寫。",
+  "review_method": "核對主管機關及專業研究，區分適用對象。",
+  "limits": [
+    "個人補充需求及藥物交互作用須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "77e0a76e0158ccf91a6d866115d0e6d8f98b4f55bd705c0e0fe51bfbffd19953",
+  "source_ids": [
+    "supp_uspstf",
+    "supp_hch"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療及營養專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療與營養"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要為了防癌吃抗氧化補劑（β 胡蘿蔔素、維生素 E、維生素 A）",
+    "reader_content_decision": "防癌補充品須留意維生素E與β胡蘿蔔素風險",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

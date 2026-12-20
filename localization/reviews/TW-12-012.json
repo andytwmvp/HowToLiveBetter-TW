@@ -1,0 +1,77 @@
+{
+  "id": "TW-12-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-012.md",
+  "target_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
+  "source_reviewed_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
+  "before_sha256": null,
+  "after_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
+  "source_bundle_path": "localization/tw-edition/sources/business-tax-20261219.json",
+  "source_bundle_sha256": "826ec88ecafc7717cbd31d83677baef51c5dfe0e182c36589fe28a08320bf2bd",
+  "source_checks": [
+    {
+      "source_id": "business_tax_period",
+      "title": "全國法規資料庫：營業稅法第35條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=35&pcode=G0340080",
+      "claim": "申報繳納營業人原則每二月一期，次期開始十五日內申報；適用零稅率者得申請按月。",
+      "supporting_passage": "編者摘要：申報繳納營業人原則每二月一期，次期開始十五日內申報；適用零稅率者得申請按月。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱財政部資料及現行法規。"
+    },
+    {
+      "source_id": "business_tax_deadline",
+      "title": "財政部稅務入口網：營業稅申報期限",
+      "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/business-tax/collection-prcedure/oVL9pwM",
+      "claim": "自行申報繳納的營業人不論有無銷售額，原則每二月申報一次，另有按月例外。",
+      "supporting_passage": "編者摘要：自行申報繳納的營業人不論有無銷售額，原則每二月申報一次，另有按月例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱財政部資料及現行法規。"
+    }
+  ],
+  "localization_changes": "依台灣稅籍、申報與防詐服務獨立撰寫。",
+  "review_method": "核對原題、財政部說明及現行法規。",
+  "limits": [
+    "課稅方式與個案責任依稅籍及實際交易判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f8a989ede6c63e57dcb6089c84fb5d1a7fdd67ac549e0be3979d0cea48a62c1b",
+  "source_ids": [
+    "business_tax_period",
+    "business_tax_deadline"
+  ],
+  "frequency_assessment": "未取得可推估個人漏報或稅務詐騙機率的全國資料，不以案件數推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待稅務與法律專業人員獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "稅務與法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留申報、發票及稅務通知核實的原題問題。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "領了執照就開始有申報義務，沒有收入也要按期零申報（照報一張全是零的表）",
+    "reader_content_decision": "沒有銷售也要確認營業稅申報義務",
+    "excluded_original_content": "不套用外地稅務機關與制度。",
+    "reason": "依台灣稅制及服務入口調整。"
+  },
+  "cost_time_benefit_assessment": "申報方式及期限依稅籍與核定情況，核實可避免漏報與詐騙損失。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行規定及財政部公告，網路銷售起徵點自2025年1月1日起適用。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

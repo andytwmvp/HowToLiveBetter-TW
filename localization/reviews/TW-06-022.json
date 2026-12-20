@@ -1,0 +1,77 @@
+{
+  "id": "TW-06-022",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-022.md",
+  "target_sha256": "aaee5956e09b72fc50c578c1c6dcab5247ac537c63c32adbc13e637509d1db23",
+  "source_reviewed_sha256": "aaee5956e09b72fc50c578c1c6dcab5247ac537c63c32adbc13e637509d1db23",
+  "before_sha256": null,
+  "after_sha256": "aaee5956e09b72fc50c578c1c6dcab5247ac537c63c32adbc13e637509d1db23",
+  "source_bundle_path": "localization/tw-edition/sources/decisions-savings-20261220.json",
+  "source_bundle_sha256": "08bac3058ffd03a269271381ad8ddf21a703fa16a5006ac9f0336441b98ad9ab",
+  "source_checks": [
+    {
+      "source_id": "ds_crystal",
+      "title": "國家資通安全研究院：網購水晶等商品風險",
+      "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/cybersecuritynews/1fafc5f5-45f1-4ca4-9ef7-cf247c5fb316/",
+      "claim": "私訊購買水晶或珠寶應核對來源、鑑定與退換貨方式，避免未查證就匯款。",
+      "supporting_passage": "編者摘要：私訊購買水晶或珠寶應核對來源、鑑定與退換貨方式，避免未查證就匯款。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ds_fraud",
+      "title": "刑事警察局：假算命改運詐騙",
+      "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=ff276f4e-a854-4918-b014-6768160d92ca",
+      "claim": "假借改運恐嚇要求匯款是詐騙常見話術，應停止金錢往來、保留證據並聯絡165或110。",
+      "supporting_passage": "編者摘要：假借改運恐嚇要求匯款是詐騙常見話術，應停止金錢往來、保留證據並聯絡165或110。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與消費情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人情境與財務需求須個別評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "ed39e7ea5b80ee4df6e48124e3e9e34a8e425ca0909abd64e54ac695193a4621",
+  "source_ids": [
+    "ds_crystal",
+    "ds_fraud"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理及財務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要為了「轉運」「招財」「養人」買水晶、手串、貔貅這類物件",
+    "reader_content_decision": "購買水晶與開運物件前先確認用途及價格",
+    "excluded_original_content": "避免將概括建議視為個人必然結果。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與效益依個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

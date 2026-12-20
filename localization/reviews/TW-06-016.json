@@ -1,0 +1,77 @@
+{
+  "id": "TW-06-016",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-016.md",
+  "target_sha256": "716ea37c2b4806d20cc719fb2709c5006b226b68408c3e66439de36e1ea9c2ca",
+  "source_reviewed_sha256": "716ea37c2b4806d20cc719fb2709c5006b226b68408c3e66439de36e1ea9c2ca",
+  "before_sha256": null,
+  "after_sha256": "716ea37c2b4806d20cc719fb2709c5006b226b68408c3e66439de36e1ea9c2ca",
+  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
+  "source_bundle_sha256": "747dfd8a04278b3140d59d0e63beb70e0e3ac0d164a09edb54fea9813b467421",
+  "source_checks": [
+    {
+      "source_id": "eh_blue",
+      "title": "Cochrane：濾藍光鏡片與視覺",
+      "url": "https://www.cochrane.org/evidence/CD013244_blue-light-filtering-spectacle-lenses-visual-performance-macular-back-part-eye-protection-and",
+      "claim": "短期眼疲勞改善證據有限，納入試驗未評估黃斑部健康，無法判定保護效果。",
+      "supporting_passage": "編者摘要：短期眼疲勞改善證據有限，納入試驗未評估黃斑部健康，無法判定保護效果。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    },
+    {
+      "source_id": "eh_eye",
+      "title": "臺北榮總：青光眼衛教",
+      "url": "https://wd.vghtpe.gov.tw/oph/oph/wd.vghtpe.gov.tw/oph/Fpage.action?fid=1140&muid=6",
+      "claim": "急性隅角閉鎖型青光眼可能有劇烈眼痛、視力模糊、噁心，須即時就診。",
+      "supporting_passage": "編者摘要：急性隅角閉鎖型青光眼可能有劇烈眼痛、視力模糊、噁心，須即時就診。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+    }
+  ],
+  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人醫療需求須由醫療人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "dd9732f2a863a4bd6fd8da858c9c698b39ab0607ba21c47782bbeb60f1b87343",
+  "source_ids": [
+    "eh_blue",
+    "eh_eye"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要買防藍光眼鏡來「保護視力」，也不要相信「對著屏幕幹幾個月眼睛就廢了」，但眼睛脹痛發紅要當急症",
+    "reader_content_decision": "濾藍光眼鏡的效益有限，眼睛劇痛須立即就醫",
+    "excluded_original_content": "避免將概括建議視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

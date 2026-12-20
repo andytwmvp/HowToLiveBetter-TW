@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-018",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-018.md",
+  "target_sha256": "7721992e6f8043d2f91d5528e72cfc3b8dd640b7478bcf77c8975aa2082977e0",
+  "source_reviewed_sha256": "7721992e6f8043d2f91d5528e72cfc3b8dd640b7478bcf77c8975aa2082977e0",
+  "before_sha256": null,
+  "after_sha256": "7721992e6f8043d2f91d5528e72cfc3b8dd640b7478bcf77c8975aa2082977e0",
+  "source_bundle_path": "localization/tw-edition/sources/account-contract-safety-20261219.json",
+  "source_bundle_sha256": "2f0d50299487c45a24a596ca7e429dc631e9af7ad1bdf2ffed61424a7cf84ecd",
+  "source_checks": [
+    {
+      "source_id": "account_civil474",
+      "title": "民法第474條：消費借貸",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=474&pcode=B0000001",
+      "claim": "借貸關係涉及移轉金錢等所有權並約定返還。",
+      "supporting_passage": "編者摘要：借貸關係涉及移轉金錢等所有權並約定返還。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "account_civil478",
+      "title": "民法第478條：返還借款",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=478&pcode=B0000001",
+      "claim": "借款人應於約定期限返還，未定期限另有催告規定。",
+      "supporting_passage": "編者摘要：借款人應於約定期限返還，未定期限另有催告規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "enterprise_guarantee",
+      "title": "全國法規資料庫：民法保證規定",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=739&pcode=B0000001",
+      "claim": "第739條定義保證契約，主債務人不履行時由保證人代負履行責任。",
+      "supporting_passage": "編者摘要：第739條定義保證契約，主債務人不履行時由保證人代負履行責任。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "enterprise_guarantee_defense",
+      "title": "全國法規資料庫：民法第745條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=745&pcode=B0000001",
+      "claim": "一般保證人原則上可在對主債務人強制執行無效果前拒絕清償，第746條另有例外。",
+      "supporting_passage": "編者摘要：一般保證人原則上可在對主債務人強制執行無效果前拒絕清償，第746條另有例外。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "enterprise_guarantee_exceptions",
+      "title": "全國法規資料庫：民法第746條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=746&pcode=B0000001",
+      "claim": "保證人拋棄先訴抗辯權、主債務人受破產宣告或財產不足清償時，不得主張第745條權利。",
+      "supporting_passage": "編者摘要：保證人拋棄先訴抗辯權、主債務人受破產宣告或財產不足清償時，不得主張第745條權利。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關服務說明。"
+    }
+  ],
+  "localization_changes": "依台灣借貸、保證、公司及防詐制度獨立撰寫。",
+  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "limits": [
+    "個案責任及法律適用須另行確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d15cbbbacb2f8e73664a6c1168aae10d4cdf280e932daa1f8d7b6d0535c6f5de",
+  "source_ids": [
+    "account_civil474",
+    "account_civil478",
+    "enterprise_guarantee",
+    "enterprise_guarantee_defense",
+    "enterprise_guarantee_exceptions"
+  ],
+  "frequency_assessment": "未取得適用的個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的求助、安全與權益需求，修正不適用台灣的制度及期限。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "借錢寫清借條，替人擔保前先想清楚自己願不願意替他還",
+    "reader_content_decision": "借款與保證先確認責任和還款條件",
+    "excluded_original_content": "不套用外地法律期限及程序。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "法律服務費用與資格依個案確認，疑遭詐騙應及早聯絡金融機構及警察。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文及其適用條件。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

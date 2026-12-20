@@ -1,0 +1,87 @@
+{
+  "id": "TW-29-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch29/TW-29-009.md",
+  "target_sha256": "2f5479a28bba99f17b35b3828bf0384f5e304a6d33fa30b2725e95ee4edd8161",
+  "source_reviewed_sha256": "2f5479a28bba99f17b35b3828bf0384f5e304a6d33fa30b2725e95ee4edd8161",
+  "before_sha256": null,
+  "after_sha256": "2f5479a28bba99f17b35b3828bf0384f5e304a6d33fa30b2725e95ee4edd8161",
+  "source_bundle_path": "localization/tw-edition/sources/health-study-service-20261220.json",
+  "source_bundle_sha256": "9ca493fa6e8acea0e0bdb38cace52390dfe343c7a8e80df679ebd327827c2a0d",
+  "source_checks": [
+    {
+      "source_id": "hs_grief",
+      "title": "臺北榮總：親人離世後的哀傷調適",
+      "url": "https://ihealth.vghtpe.gov.tw/media/4971",
+      "claim": "哀傷強度及持續時間因人而異，可能影響睡眠、食慾與人際關係。",
+      "supporting_passage": "編者摘要：哀傷強度及持續時間因人而異，可能影響睡眠、食慾與人際關係。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "hs_grief2",
+      "title": "衛福部：災難心理重建問答",
+      "url": "https://dep.mohw.gov.tw/Domhaoh/cp-334-618-107.html",
+      "claim": "持續且明顯影響日常生活的創傷與哀傷反應可尋求心理健康專業協助。",
+      "supporting_passage": "編者摘要：持續且明顯影響日常生活的創傷與哀傷反應可尋求心理健康專業協助。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ch01_crisis_mohw_1925_2026",
+      "title": "衛福部心理健康司：1925安心專線（頁面更新至2026-10-22）",
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4906-54077-107.html",
+      "claim": "衛福部心理健康司現行頁說明心理壓力或情緒困擾可撥1925，提供24小時免付費心理諮詢；立即生命危險仍先119。",
+      "supporting_passage": "編者摘要：衛福部心理健康司現行頁說明心理壓力或情緒困擾可撥1925，提供24小時免付費心理諮詢；立即生命危險仍先119。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個案須依醫療需求或主管機關規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "1b5e76e250225d8049ca3df23f0257a44ff92b8a0e443691eabba5bc1383b2e0",
+  "source_ids": [
+    "hs_grief",
+    "hs_grief2",
+    "ch01_crisis_mohw_1925_2026"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "別一上來就花錢做哀傷諮詢，先看自己的哀傷是不是真的卡住了（第 8 條那幾條症狀）",
+    "reader_content_decision": "哀傷沒有固定期限，需要時可以求助",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

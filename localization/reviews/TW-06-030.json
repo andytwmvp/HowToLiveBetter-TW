@@ -1,0 +1,77 @@
+{
+  "id": "TW-06-030",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-030.md",
+  "target_sha256": "e2fe2f10217ad1acde51f2c36c0f896f947e8e6bc5f521f8acadea0fafe769e1",
+  "source_reviewed_sha256": "e2fe2f10217ad1acde51f2c36c0f896f947e8e6bc5f521f8acadea0fafe769e1",
+  "before_sha256": null,
+  "after_sha256": "e2fe2f10217ad1acde51f2c36c0f896f947e8e6bc5f521f8acadea0fafe769e1",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-and-sleep-20261220.json",
+  "source_bundle_sha256": "e2d4d8dbd150d4ec9aa411000c60fecef040b9d9463d06fcbbe61e7419d1cf32",
+  "source_checks": [
+    {
+      "source_id": "prev_broth",
+      "title": "國健署：喝大骨湯補鈣？",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1425&pid=8447",
+      "claim": "台灣小吃店採樣的大骨湯鈣含量低，不是可靠的主要鈣質來源。",
+      "supporting_passage": "編者摘要：台灣小吃店採樣的大骨湯鈣含量低，不是可靠的主要鈣質來源。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "prev_fracture",
+      "title": "臺大醫院：骨裂與骨折評估",
+      "url": "https://www.ntuh.gov.tw/orth/Faq.action?agroup=a&fid=2138&q_type=-1",
+      "claim": "臺大醫院指出骨裂仍須骨科評估，依治療計畫照護與復健。",
+      "supporting_passage": "編者摘要：臺大醫院指出骨裂仍須骨科評估，依治療計畫照護與復健。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣健檢、就醫與生活情境獨立撰寫。",
+  "review_method": "核對主管機關與專業來源及適用範圍。",
+  "limits": [
+    "個案診療與法律判斷須由相關專業人員進行。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "19545a28c830943e5cac2cb6add9b69965df95c8c1f9d791a6f6173bfda4957d",
+  "source_ids": [
+    "prev_broth",
+    "prev_fracture"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據補充風險界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要指望骨折之後猛補鈣、喝骨頭湯能讓骨頭長得更快",
+    "reader_content_decision": "骨折照護重視固定與營養，骨頭湯不能取代治療",
+    "excluded_original_content": "避免將原題概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依院所、給付及個人條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

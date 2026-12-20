@@ -1,0 +1,77 @@
+{
+  "id": "TW-31-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-004.md",
+  "target_sha256": "13e7b423a666b8e60a66e0ad11fb390c20b11ec72a8b2ab013dbb1b584c2f1f9",
+  "source_reviewed_sha256": "13e7b423a666b8e60a66e0ad11fb390c20b11ec72a8b2ab013dbb1b584c2f1f9",
+  "before_sha256": null,
+  "after_sha256": "13e7b423a666b8e60a66e0ad11fb390c20b11ec72a8b2ab013dbb1b584c2f1f9",
+  "source_bundle_path": "localization/tw-edition/sources/service-study-rights-20261220.json",
+  "source_bundle_sha256": "26db4be4d03869089cfe8a2d41de92f6067139b7effbe8a7286629d26a96193b",
+  "source_checks": [
+    {
+      "source_id": "ss_edu",
+      "title": "教育部：彈性修業實施指引",
+      "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D9A0B19F683E43BE",
+      "claim": "一年期義務役適用對象得依學校措施彈性修業，超過原定修業期限學雜費額度的差額依措施補助。",
+      "supporting_passage": "編者摘要：一年期義務役適用對象得依學校措施彈性修業，超過原定修業期限學雜費額度的差額依措施補助。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "hs_draftlaw",
+      "title": "全國法規資料庫：兵役法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040001",
+      "claim": "兵役法第44條規定在營服役或接受常備兵役軍事訓練期間學生保留學籍。",
+      "supporting_passage": "第44條第1項第1款規定在營服役或接受常備兵役軍事訓練期間保留學籍。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個案須依醫療需求或主管機關規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c836144e10acb5a818d7043cf54db47a6959212380903b12f598770e9036f1c9",
+  "source_ids": [
+    "ss_edu",
+    "hs_draftlaw"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "大學生當兵最實的兩塊：學費每年補最高 20000 元，學籍保留到退役後兩年、考研有專項計劃",
+    "reader_content_decision": "大學生服義務役，先確認學籍與彈性修業安排",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "兵役法第44條及教育部彈性修業指引，補助依適用措施確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

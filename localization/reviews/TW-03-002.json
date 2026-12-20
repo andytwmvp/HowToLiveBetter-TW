@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-002.md",
+  "target_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
+  "source_reviewed_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
+  "before_sha256": null,
+  "after_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-routines-20261220.json",
+  "source_bundle_sha256": "973d65e3d52d29564cb57718a6387d7deb8f7a8b29f1fd290d16e05369d6a3b8",
+  "source_checks": [
+    {
+      "source_id": "tw02_nhi_sleep_advice_20261109",
+      "title": "健保署：成人睡眠與生活型態衛教",
+      "url": "https://www.nhi.gov.tw/ch/lp-4009-1.html?cat=4",
+      "claim": "健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
+      "supporting_passage": "編者摘要：健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "routine_ntuh",
+      "title": "臺大醫院：失眠怎麼辦",
+      "url": "https://epaper.ntuh.gov.tw/health/202301/project_2.html",
+      "claim": "規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+      "supporting_passage": "編者摘要：規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣輪班、通勤及就醫情境獨立撰寫。",
+  "review_method": "核對睡眠衛教、疲勞駕駛及咖啡因適用範圍。",
+  "limits": [
+    "個人睡眠需求不同，醫療評估需由專業人員進行。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a272a7c695aaa5dedb6612f774f1269e04c1a195d427da55fd2d19960e70f323",
+  "source_ids": [
+    "tw02_nhi_sleep_advice_20261109",
+    "routine_ntuh"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待醫療專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "睡眠醫學"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "f0247243d2d504cbd5d839966a021f2695281beaf948117c3f2bdbcc8fc72605",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題睡眠需求，依證據調整固定時數與時間限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "固定起床時間，週末也一樣",
+    "reader_content_decision": "固定起床時間，輪班與照顧責任另作安排",
+    "excluded_original_content": "不將固定時數或單一時刻當成所有人的處方。",
+    "reason": "依個人需求與台灣生活情境調整。"
+  },
+  "cost_time_benefit_assessment": "睡眠紀錄及作息調整通常不需額外購買工具，門診費用依院所及給付條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇為睡眠衛教，未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

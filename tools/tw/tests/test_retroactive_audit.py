@@ -32,6 +32,35 @@ class RetroactiveAuditTests(unittest.TestCase):
             [final, intermediate],
         )
 
+    def test_git_json_does_not_retain_duplicate_raw_snapshots(self):
+        with tempfile.TemporaryDirectory(prefix="tw-git-json-test-") as folder:
+            root = Path(folder)
+            subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+            subprocess.run(["git", "config", "user.name", "Test"], cwd=root, check=True)
+            subprocess.run(["git", "config", "user.email", "test@example.invalid"], cwd=root, check=True)
+            (root / "snapshot.json").write_text('{"items": ["台灣"]}', encoding="utf-8")
+            (root / "invalid.json").write_text('{', encoding="utf-8")
+            subprocess.run(["git", "add", "snapshot.json", "invalid.json"], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-qm", "snapshot"], cwd=root, check=True)
+            revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+            try:
+                value = audit._git_json(root, revision, "snapshot.json")
+                self.assertEqual(value, {"items": ["台灣"]})
+                self.assertIs(audit._git_json(root, revision, "snapshot.json"), value)
+                key = (str(root.resolve()), audit.rewritten_revision(revision), "snapshot.json")
+                self.assertNotIn(key, audit._GIT_OBJECT_CACHE)
+                self.assertEqual(audit._git_blob(root, revision, "snapshot.json"), '{"items": ["台灣"]}'.encode())
+                with self.assertRaises(json.JSONDecodeError):
+                    audit._git_json(root, revision, "invalid.json")
+                invalid_key = (str(root.resolve()), audit.rewritten_revision(revision), "invalid.json")
+                self.assertNotIn(invalid_key, audit._GIT_OBJECT_CACHE)
+            finally:
+                audit._close_git_batch_reader(root)
+                for cache in (audit._GIT_OBJECT_CACHE, audit._GIT_JSON_CACHE):
+                    for key in list(cache):
+                        if key[0] == str(root.resolve()):
+                            del cache[key]
+
     def test_git_blob_reuses_one_batch_process_for_multiple_history_reads(self):
         with tempfile.TemporaryDirectory(prefix="tw-git-batch-test-") as folder:
             root = Path(folder)
@@ -689,7 +718,6 @@ class RetroactiveAuditTests(unittest.TestCase):
                     ]
                     self.assertEqual(len(linked_rechecks), 1, key)
                     recheck = linked_rechecks[0]
-                    self.assertEqual(recheck["previous_body"], normalized["body"], key)
                     prior_runtime = audit._git_json(
                         audit.ROOT, recheck["prior_revision"], "localization/tw-edition/runtime.json"
                     )
@@ -707,25 +735,15 @@ class RetroactiveAuditTests(unittest.TestCase):
                 digest = hashlib.sha256(normalized["body"].encode("utf-8")).hexdigest()
                 recheck = next(item for item in register["substantive_rechecks"]
                                if item["id"] == key and item["before_sha256"] == digest)
-                self.assertEqual(recheck["previous_body"], normalized["body"])
-                if key in {"TW-13-012", "TW-13-027"}:
-                    # Later substantive reviews advance the current body and
-                    # review file. Keep the earlier cleanup edge immutable,
-                    # verify the hash chain joins, and validate the latest edge.
-                    current_digest = hashlib.sha256(items[key]["body"].encode("utf-8")).hexdigest()
-                    latest = next(item for item in reversed(register["substantive_rechecks"])
-                                  if item["id"] == key and item["after_sha256"] == current_digest)
-                    prior_runtime = audit._git_json(
-                        audit.ROOT, latest["prior_revision"], "localization/tw-edition/runtime.json"
-                    )
-                    prior_item = next(item for item in prior_runtime["items"] if item["id"] == key)
-                    prior_digest = hashlib.sha256(prior_item["body"].encode("utf-8")).hexdigest()
-                    self.assertEqual(recheck["after_sha256"], latest["before_sha256"])
-                    self.assertEqual(latest["before_sha256"], prior_digest)
-                    self.assertEqual(latest["previous_body"], prior_item["body"])
-                    audit.validate_recheck_history(audit.ROOT, latest, items[key])
-                else:
-                    audit.validate_recheck_history(audit.ROOT, recheck, items[key])
+                prior_runtime = audit._git_json(
+                    audit.ROOT, recheck["prior_revision"], "localization/tw-edition/runtime.json"
+                )
+                prior_item = next(item for item in prior_runtime["items"] if item["id"] == key)
+                self.assertEqual(prior_item["body"], normalized["body"], key)
+                if "previous_body" in recheck:
+                    self.assertEqual(recheck["previous_body"], normalized["body"], key)
+                # Follow all recorded substantive reviews after the copy cleanup.
+                audit.assert_preserved_or_rechecked(self, normalized, items[key])
             else:
                 self.assertEqual(normalized, items[key], key)
 

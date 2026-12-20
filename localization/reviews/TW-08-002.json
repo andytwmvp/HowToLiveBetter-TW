@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-002.md",
+  "target_sha256": "6671588bad45f634d1a57a240112fe368d7fcfd6200fda7a53779baabe90fe31",
+  "source_reviewed_sha256": "6671588bad45f634d1a57a240112fe368d7fcfd6200fda7a53779baabe90fe31",
+  "before_sha256": null,
+  "after_sha256": "6671588bad45f634d1a57a240112fe368d7fcfd6200fda7a53779baabe90fe31",
+  "source_bundle_path": "localization/tw-edition/sources/traffic-fraud-20261219.json",
+  "source_bundle_sha256": "1c3b5642c1da6275ab568be221b92e060713e701e25abb057367c6e44124fa8d",
+  "source_checks": [
+    {
+      "source_id": "fraud_report_tpe",
+      "title": "臺北市警察局：報案、諮詢及檢舉",
+      "url": "https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1",
+      "claim": "165可諮詢及轉介；完成報案須取得受理案件證明。",
+      "supporting_passage": "編者摘要：165可諮詢及轉介；完成報案須取得受理案件證明。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    },
+    {
+      "source_id": "ch17_165",
+      "title": "內政部警政署：165全民防騙網",
+      "url": "https://165.npa.gov.tw/",
+      "claim": "遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+      "supporting_passage": "編者摘要：遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    },
+    {
+      "source_id": "tw05_anti_fraud_article28",
+      "title": "銀行局：《金融機構及提供虛擬資產服務之事業或人員防制詐欺犯罪危害應遵循事項辦法》第28條",
+      "url": "https://law.banking.gov.tw/Chi/FLAW/FLAWDOC01.aspx?lno=28&lsid=FL104315",
+      "claim": "2026-07-20修正的現行法規第28條規定，受詐民眾於存款業務機構營業時間親自至任一家存款業務機構告知受詐，經確認身分及匯款／轉帳資訊、填寫切結書並撥打165後，警方應於二小時內派員到該機構受理報案；依法受理不保證款項已攔阻或追回。",
+      "supporting_passage": "編者摘要：2026-07-20修正的現行法規第28條規定，受詐民眾於存款業務機構營業時間親自至任一家存款業務機構告知受詐，經確認身分及匯款／轉帳資訊、填寫切結書並撥打165後，警方應於二小時內派員到該機構受理報案；依法受理不保證款項已攔阻或追回。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    }
+  ],
+  "localization_changes": "依台灣交通、警政及信用查詢制度獨立撰寫。",
+  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "limits": [
+    "服務資格、費用與個案處理須依當時規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "e90a2c4d9fe8f0733a53451301532fb0a7c4292e83f093d7a483777b93c0740a",
+  "source_ids": [
+    "fraud_report_tpe",
+    "ch17_165",
+    "tw05_anti_fraud_article28"
+  ],
+  "frequency_assessment": "未以通報件數推估個人受騙或事故機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關專業實務審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題事故處置、防詐、身分查證及信用查詢需求。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "發現被騙，立刻打 110 或 96110 要求止付，別先自己查",
+    "reader_content_decision": "發現受騙先聯絡銀行並報警",
+    "excluded_original_content": "不套用外地電話及信用查詢費用。",
+    "reason": "依台灣制度與服務流程調整。"
+  },
+  "cost_time_benefit_assessment": "救援與止付須立即處理，查詢費用依方式與資格而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規，個案適用須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

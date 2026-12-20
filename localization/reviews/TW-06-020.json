@@ -1,0 +1,77 @@
+{
+  "id": "TW-06-020",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-020.md",
+  "target_sha256": "c7afda8691cc597d7bae97ab9838a4cbd1b05005b2dc7254077be74139168d77",
+  "source_reviewed_sha256": "c7afda8691cc597d7bae97ab9838a4cbd1b05005b2dc7254077be74139168d77",
+  "before_sha256": null,
+  "after_sha256": "c7afda8691cc597d7bae97ab9838a4cbd1b05005b2dc7254077be74139168d77",
+  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
+  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "source_checks": [
+    {
+      "source_id": "med_gall_wanfang",
+      "title": "萬芳醫院：認識膽結石與膽息肉",
+      "url": "https://www.wanfang.gov.tw/departments/education/post/b1d749f426918e41",
+      "claim": "無症狀膽結石可追蹤，膽管結石、膽囊炎或胰臟炎等須由醫師評估。",
+      "supporting_passage": "編者摘要：無症狀膽結石可追蹤，膽管結石、膽囊炎或胰臟炎等須由醫師評估。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_gall_symptoms",
+      "title": "臺北榮總：膽結石之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/559",
+      "claim": "膽道結石可能伴隨腹痛、發燒、畏寒與黃疸。",
+      "supporting_passage": "編者摘要：膽道結石可能伴隨腹痛、發燒、畏寒與黃疸。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
+  "review_method": "核對來源適用範圍、風險與行動界線。",
+  "limits": [
+    "個案處置及專業判斷須由相關專業人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f28fc2d034e6b0d54827356f7471ed0f42815be2f76759b84ca7ad8d12738d71",
+  "source_ids": [
+    "med_gall_wanfang",
+    "med_gall_symptoms"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境補充風險與適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要因為體檢查出膽囊結石、但從沒疼過，就去預防性切膽囊",
+    "reader_content_decision": "健檢發現膽囊結石，依症狀與風險決定追蹤",
+    "excluded_original_content": "不將原題的概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

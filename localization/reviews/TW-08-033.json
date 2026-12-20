@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-033",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-033.md",
+  "target_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
+  "source_reviewed_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
+  "before_sha256": null,
+  "after_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
+  "source_bundle_path": "localization/tw-edition/sources/criminal-rights-20261219.json",
+  "source_bundle_sha256": "9310411213d721178464b3dff5cdb2e8e010e160eef61975739a15818daf1d95",
+  "source_checks": [
+    {
+      "source_id": "criminal_169",
+      "title": "刑法第169條：誣告",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=169&pcode=C0000001",
+      "claim": "意圖使他人受刑事或懲戒處分而向該管公務員誣告，有刑事規定。",
+      "supporting_passage": "編者摘要：意圖使他人受刑事或懲戒處分而向該管公務員誣告，有刑事規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_proc154",
+      "title": "刑事訴訟法第154條：無罪推定",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=154&pcode=C0010001",
+      "claim": "有罪確定前推定無罪，犯罪事實應依證據認定。",
+      "supporting_passage": "編者摘要：有罪確定前推定無罪，犯罪事實應依證據認定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "criminal_proc301",
+      "title": "刑事訴訟法第301條：無罪判決",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=301&pcode=C0010001",
+      "claim": "不能證明被告犯罪或其行為不罰者，應諭知無罪。",
+      "supporting_passage": "編者摘要：不能證明被告犯罪或其行為不罰者，應諭知無罪。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣刑事法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "1fb1d291bae66f17d2788b3c7eb942abcd99fc95d346f5e8e01ddabc5171e25e",
+  "source_ids": [
+    "criminal_169",
+    "criminal_proc154",
+    "criminal_proc301"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "被人捏造事實舉報，可以要求追究：夠治安處罰的拘留 5 日起，夠罪的判 3 年以下",
+    "reader_content_decision": "遭不實檢舉時整理證據並確認程序",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

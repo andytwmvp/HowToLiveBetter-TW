@@ -126,8 +126,10 @@ class PowerbankSafetyNavigationTests(unittest.TestCase):
                     self.assertEqual(current_entry["sources"], review["source_ids"])
                     self.assertEqual(runtime_item["source_ids"], current_entry["sources"])
                     self.assertEqual(runtime_item["body"].encode("utf-8"), body)
-                    if item_id in {"TW-34-006", "TW-34-009"}:
-                        revision = "c43c0752279dd4f176937bae379830cd423c9cee"
+                    if item_id in {"TW-34-006", "TW-34-009", "TW-03-008", "TW-03-026"}:
+                        revision = ("fb3348afeb599bfeba7e268320da06c82bcc6b6e"
+                                    if item_id.startswith("TW-03-") else
+                                    "c43c0752279dd4f176937bae379830cd423c9cee")
                         snapshot = read_at(revision, "localization/tw-edition/runtime.json")
                         first = next(row for row in snapshot["items"] if row["id"] == item_id)
                         audit.assert_preserved_or_rechecked(self, first, runtime_item)

@@ -1,0 +1,94 @@
+{
+  "id": "TW-06-023",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-023.md",
+  "target_sha256": "b626c3b1e010bb9f0632f999b4ed281ca6712587d595c15e7770242e1c3280eb",
+  "source_reviewed_sha256": "b626c3b1e010bb9f0632f999b4ed281ca6712587d595c15e7770242e1c3280eb",
+  "before_sha256": null,
+  "after_sha256": "b626c3b1e010bb9f0632f999b4ed281ca6712587d595c15e7770242e1c3280eb",
+  "source_bundle_path": "localization/tw-edition/sources/decisions-savings-20261220.json",
+  "source_bundle_sha256": "08bac3058ffd03a269271381ad8ddf21a703fa16a5006ac9f0336441b98ad9ab",
+  "source_checks": [
+    {
+      "source_id": "ds_emotion",
+      "title": "消費決策研究：悲傷與價格判斷",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36951743/",
+      "claim": "403人的預先登錄重複研究支持悲傷可能提高選擇價格，部分原研究結果未重現。",
+      "supporting_passage": "編者摘要：403人的預先登錄重複研究支持悲傷可能提高選擇價格，部分原研究結果未重現。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "ds_hospital",
+      "title": "衛福部臺南醫院：強迫性購物",
+      "url": "https://tnhosp.mohw.gov.tw/page.asp?mainid=%7B45A0449A-FE29-4D65-8875-6E37151FD080%7D",
+      "claim": "反覆購買造成財務與情緒困擾時可尋求專業協助。",
+      "supporting_passage": "編者摘要：反覆購買造成財務與情緒困擾時可尋求專業協助。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與消費情境獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個人情境與財務需求須個別評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "52197385ee0d5b1ad6cf69cf078a55f37a4c5acd013d2fe260fd7f77aa0f53aa",
+  "source_ids": [
+    "ds_emotion",
+    "ds_hospital"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "topic": "悲傷與購買價格判斷",
+      "value": "研究納入403人，悲傷組的選擇價格較高",
+      "unit": "人及價格判斷",
+      "period": "2023年發表",
+      "geographic_scope": "海外實驗",
+      "population": "403名實驗參與者",
+      "numerator": "不適用，價格判斷比較",
+      "denominator": "403名參與者，非發生率分母",
+      "event_definition": "情緒誘發後的商品選擇價格",
+      "data_type": "預先登錄重複實驗",
+      "limitations": "實驗價格不等於台灣日常實際購物，厭惡情緒的部分結果未重現。",
+      "source_ids": [
+        "ds_emotion"
+      ]
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理及財務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依證據與個別情況調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要指望買東西改善心情或身份感",
+    "reader_content_decision": "購物前先辨識心情與實際需求",
+    "excluded_original_content": "避免將概括建議視為個人必然結果。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "費用與效益依個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

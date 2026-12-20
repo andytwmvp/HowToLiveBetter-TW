@@ -1,0 +1,87 @@
+{
+  "id": "TW-08-044",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-044.md",
+  "target_sha256": "5438c78cb410bc3e571218be6d2d71f0739c7fc7cf8c55ae33e20daa0ca9d3cf",
+  "source_reviewed_sha256": "5438c78cb410bc3e571218be6d2d71f0739c7fc7cf8c55ae33e20daa0ca9d3cf",
+  "before_sha256": null,
+  "after_sha256": "5438c78cb410bc3e571218be6d2d71f0739c7fc7cf8c55ae33e20daa0ca9d3cf",
+  "source_bundle_path": "localization/tw-edition/sources/final-ch08-20261219.json",
+  "source_bundle_sha256": "9eed60d1f146dc97d3a826e31cf47d8ee86e28d65ab97c8c6f3e1130cfe8930e",
+  "source_checks": [
+    {
+      "source_id": "enterprise_spouse",
+      "title": "全國法規資料庫：民法第1023條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1023&pcode=B0000001",
+      "claim": "夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+      "supporting_passage": "編者摘要：夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+    },
+    {
+      "source_id": "rights_family10031",
+      "title": "民法第1003-1條：家庭生活費用",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1003-1&pcode=B0000001",
+      "claim": "家庭生活費用所生債務，夫妻負連帶責任。",
+      "supporting_passage": "編者摘要：家庭生活費用所生債務，夫妻負連帶責任。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+    },
+    {
+      "source_id": "rights_gambling_case",
+      "title": "最高法院113年度台上字第1808號民事判決",
+      "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPSV%2C113%2C%E5%8F%B0%E4%B8%8A%2C1808%2C20260428%2C1",
+      "claim": "代償賭債的給付關係及不法程度須依具體事證判斷，最高法院廢棄發回。",
+      "supporting_passage": "編者摘要：代償賭債的給付關係及不法程度須依具體事證判斷，最高法院廢棄發回。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+    }
+  ],
+  "localization_changes": "依台灣法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規與主管機關資訊。",
+  "limits": [
+    "個案責任與救濟須依事證確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "034995cb8ef00b20bfdd18589c6971b4d793d756994edd37a1181ef1930ea209",
+  "source_ids": [
+    "enterprise_spouse",
+    "rights_family10031",
+    "rights_gambling_case"
+  ],
+  "frequency_assessment": "未取得可代表全台個人風險的發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "家裡人賭博欠了債，別急著替他還：賭債法律不保護，為賭借的錢也不算夫妻共同債務",
+    "reader_content_decision": "家人因賭博欠債時先查清債務性質",
+    "excluded_original_content": "不套用外地制度及概括法律結論。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料與確認期限有助維護權益。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

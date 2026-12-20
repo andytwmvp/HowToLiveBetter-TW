@@ -2,29 +2,38 @@
   "id": "TW-13-012",
   "reviewer": "ChatGPT（AI輔助核對台灣官方公開資料，非獨立醫療、急救或消防專業簽證）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-22",
-  "review_due_at": "2027-02-22",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
   "target_path": "locales/zh-TW/book/ch13/TW-13-012.md",
-  "target_sha256": "851b5a756f22e4ef48248215e85d2cc2655b5850711593b761f62957e7a40ee9",
+  "target_sha256": "da1e470915bc9329180f3c1c16abb74bfdb46f1896a5fd02804dddc1d1d8fb6e",
   "source_checks": [
     {
       "source_id": "ch13_bleeding_mnd",
       "title": "國防部全民安全指引：傷患處理與大量出血",
       "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
-      "claim": "大量出血立即119；依傷處位置施救。四肢先壓迫，止不住時可用止血帶並記錄時間；頭頸及胸腹不可使用止血帶。",
-      "supporting_passage": "國防部全民安全指引逐部位說明：手腳直接加壓、仍止不住時止血帶置於傷口上方5至8公分並記錄時間；頸部與胸腹不可用止血帶，胸腹異物不得拔除且不可用力壓迫。",
-      "accessed_at": "2026-11-22",
-      "retrieval_method": "2026-11-22直接閱讀國防部全民安全指引大量出血各部位文字；頁面未標示單次修訂日期，按當日公開版本核對。"
+      "claim": "大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
+      "supporting_passage": "編者摘要：大量出血應立即打119並先加壓止血；危及生命的四肢大量出血可用止血帶，頭頸不可用止血帶。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
+    },
+    {
+      "source_id": "firstaid_ifrc_2025_chest_abdomen",
+      "title": "國際紅十字會與紅新月會聯合會：2025年急救指引",
+      "url": "https://www.ifrc.org/sites/default/files/2026-03/IFRC%20International%20First%20Aid%2C%20Resuscitation%20and%20Education%20Guidelines%202025.pdf#page=267",
+      "claim": "第266至268頁說明開放性胸傷不可密封，腹部外露器官不推回並可用乾淨濕敷料覆蓋；嵌入物應穩定。",
+      "supporting_passage": "編者摘要：第266至268頁說明開放性胸傷不可密封，腹部外露器官不推回並可用乾淨濕敷料覆蓋；嵌入物應穩定。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接閱讀公開指引相關段落，分別核對部位與適用條件。"
     }
   ],
-  "localization_changes": "重新核對國防部現行公開全民安全指引及四部位分流；使止血帶條件更直接：四肢持續大量出血、直接加壓仍止不住時使用合用止血帶並記錄時間，無器材或不確定時持續加壓並聽從119；不使用細繩替代。再次確認沒有可支持全國個人發生率的統計分母。",
-  "review_method": "2026-11-22逐段重讀台灣版正文、最新manifest/runtime、前次審閱與可讀官方來源；比對急救行動、症狀、來源時效及統計定義。機器檢查僅驗證資料契約，未作為實質審閱依據。",
+  "localization_changes": "補充胸腹傷口的不同處置界線，保留台灣119求援。",
+  "review_method": "重新核對國防部及IFRC急救指引，區分開放性胸傷與腹部外露組織。",
   "limits": [
     "國防部頁面未標示單次修訂日期，本輪按2026-11-22公開版本逐項查核；現場有疑問時依119派遣員指示。",
     "尚無具一致嚴重外部出血定義及暴露分母的全國統計，不能估算個人機率；本文不涵蓋內出血或取代專業救護訓練。",
     "尚未取得急診、外傷照護、消防救護或急救訓練專業的獨立審閱。"
   ],
-  "source_reviewed_sha256": "819782cf67f025851652f7d3b24dec6eeff9de6f1945dc7c3bb82d8a57f48697",
+  "source_reviewed_sha256": "da1e470915bc9329180f3c1c16abb74bfdb46f1896a5fd02804dddc1d1d8fb6e",
   "statistics_assessed": [
     {
       "value": "未列數值；資料不足",
@@ -50,15 +59,16 @@
     "required": true,
     "obtained": false,
     "scope": [
-      "急診醫學／外傷照護",
+      "急診外傷",
       "消防緊急救護",
       "急救訓練"
     ],
     "status": "pending",
-    "reason": "本次為AI輔助來源與正文核對，未取得具名且具資格的獨立專業審閱。"
+    "reason": "尚待具名獨立專業審閱。"
   },
   "source_ids": [
-    "ch13_bleeding_mnd"
+    "ch13_bleeding_mnd",
+    "firstaid_ifrc_2025_chest_abdomen"
   ],
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v6",
@@ -66,5 +76,9 @@
     "after_sha256": "851b5a756f22e4ef48248215e85d2cc2655b5850711593b761f62957e7a40ee9",
     "before_reader_sha256": "9144be69d13d97c766cb33797f10a1eef096f874a3a9f156287c1c919c728d9b",
     "after_reader_sha256": "1dbc298039e4304555c81532188a1cd5021db841240eea25bda4af9aa90c00dc"
-  }
+  },
+  "after_sha256": "da1e470915bc9329180f3c1c16abb74bfdb46f1896a5fd02804dddc1d1d8fb6e",
+  "before_sha256": "851b5a756f22e4ef48248215e85d2cc2655b5850711593b761f62957e7a40ee9",
+  "source_bundle_path": "localization/tw-edition/sources/chest-abdominal-first-aid-20261220.json",
+  "source_bundle_sha256": "b94a221dbad36e480abc52dd0a21cd9152f60a176c07132c1f62ca6912c228e8"
 }

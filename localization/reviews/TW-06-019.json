@@ -1,0 +1,67 @@
+{
+  "id": "TW-06-019",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-019.md",
+  "target_sha256": "9e165bde061e80f2fb83cdf36584b2b86649393bb5815ef4bc62b1920c5c4e89",
+  "source_reviewed_sha256": "9e165bde061e80f2fb83cdf36584b2b86649393bb5815ef4bc62b1920c5c4e89",
+  "before_sha256": null,
+  "after_sha256": "9e165bde061e80f2fb83cdf36584b2b86649393bb5815ef4bc62b1920c5c4e89",
+  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
+  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "source_checks": [
+    {
+      "source_id": "med_urate_fda",
+      "title": "食藥署：痛風了，是不是一定要吃藥？",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638284085191459729#page=3",
+      "claim": "無症狀高尿酸通常不需用藥，應找原因；慢性痛風依醫囑治療。",
+      "supporting_passage": "編者摘要：無症狀高尿酸通常不需用藥，應找原因；慢性痛風依醫囑治療。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
+  "review_method": "核對來源適用範圍、風險與行動界線。",
+  "limits": [
+    "個案處置及專業判斷須由相關專業人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "23b1d0a572c9f025cf4908f9a2e25cc933dd369578be7d59faa45ecc9c9a4625",
+  "source_ids": [
+    "med_urate_fda"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境補充風險與適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要因為體檢查出尿酸高、但從沒痛過，就開始吃降尿酸藥",
+    "reader_content_decision": "健檢尿酸偏高，先和醫師確認是否需要治療",
+    "excluded_original_content": "不將原題的概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

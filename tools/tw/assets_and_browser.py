@@ -143,7 +143,59 @@ def run(render: bool,browser_test: bool) -> None:
                 assert card.locator('a').filter(has_text=title).count()==1,'臺灣閱讀頁未顯示讀者用來源標題：'+path
                 assert card.locator('a').filter(has_text='本批核對').count()==0,'臺灣閱讀頁仍顯示內部批次文字：'+path
             result['checks'].append('網站、自我檢視與離線HTML的小標順序均與正式runtime一致；全部runtime文章可見，第2章每篇都可搜尋，且來源與站內連結正常。')
+            from check_account_contract_browser import check_account_contract_browser
+            result['checks'].extend(check_account_contract_browser(page,context,url,review))
+            from check_work_thoughts_browser import check_work_thoughts_browser
+            result['checks'].extend(check_work_thoughts_browser(page,context,url,review))
+            from check_sleep_routines_browser import check_sleep_routines_browser
+            result['checks'].extend(check_sleep_routines_browser(page,context,url,review))
+            from check_eye_hydration_browser import check_eye_hydration_browser
+            result['checks'].extend(check_eye_hydration_browser(page,context,url,review))
+            from check_supplements_browser import check_supplements_browser
+            result['checks'].extend(check_supplements_browser(page,context,url,review))
+            from check_prevention_sleep_browser import check_prevention_sleep_browser
+            result['checks'].extend(check_prevention_sleep_browser(page,context,url,review))
+            from check_medical_decisions_browser import check_medical_decisions_browser
+            result['checks'].extend(check_medical_decisions_browser(page,context,url,review))
+            from check_focus_decisions_browser import check_focus_decisions_browser
+            result['checks'].extend(check_focus_decisions_browser(page,context,url,review))
+            from check_emotional_health_browser import check_emotional_health_browser
+            result['checks'].extend(check_emotional_health_browser(page,context,url,review))
+            from check_sleep_and_pain_browser import check_sleep_and_pain_browser
+            result['checks'].extend(check_sleep_and_pain_browser(page,context,url,review))
+            from check_final_ch08_browser import check_final_ch08_browser
+            result['checks'].extend(check_final_ch08_browser(page,context,url,review))
+            from check_crisis_rights_browser import check_crisis_rights_browser
+            result['checks'].extend(check_crisis_rights_browser(page,context,url,review))
+            from check_pet_evidence_browser import check_pet_evidence_browser
+            result['checks'].extend(check_pet_evidence_browser(page,context,url,review))
+            from check_criminal_rights_browser import check_criminal_rights_browser
+            result['checks'].extend(check_criminal_rights_browser(page,context,url,review))
+            from check_family_property_browser import check_family_property_browser
+            result['checks'].extend(check_family_property_browser(page,context,url,review))
+            from check_legal_remedies_browser import check_legal_remedies_browser
+            result['checks'].extend(check_legal_remedies_browser(page,context,url,review))
+            from check_justice_road_browser import check_justice_road_browser
+            from check_traffic_fraud_browser import check_traffic_fraud_browser
             from check_newborn_registration_browser import check_newborn_registration_browser
+            from check_business_production_browser import check_business_production_browser
+            result["checks"].extend(check_business_production_browser(page,context,url,review))
+            from check_business_employment_browser import check_business_employment_browser
+            result['checks'].extend(check_business_employment_browser(page,context,url,review))
+            from check_business_risk_browser import check_business_risk_browser
+            result['checks'].extend(check_business_risk_browser(page,context,url,review))
+            from check_business_tax_browser import check_business_tax_browser
+            result['checks'].extend(check_business_tax_browser(page,context,url,review))
+            from check_franchise_registration_browser import check_franchise_registration_browser
+            result['checks'].extend(check_franchise_registration_browser(page,context,url,review))
+            from check_enterprise_liability_browser import check_enterprise_liability_browser
+            result['checks'].extend(check_enterprise_liability_browser(page,context,url,review))
+            from check_food_business_browser import check_food_business_browser
+            result['checks'].extend(check_food_business_browser(page,context,url,review))
+            from check_care_autonomy_browser import check_care_autonomy_browser
+            result['checks'].extend(check_care_autonomy_browser(page,context,url,review))
+            from check_family_support_fertility_browser import check_family_support_fertility_browser
+            result['checks'].extend(check_family_support_fertility_browser(page,context,url,review))
             from check_disability_employment_education_browser import check_disability_employment_education_browser
             result['checks'].extend(check_disability_employment_education_browser(page,context,url,review))
             from check_disability_access_support_browser import check_disability_access_support_browser
@@ -219,6 +271,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_conflict_rescue_rights_browser(page,context,url,review))
             result['checks'].extend(check_wills_fraud_medical_recheck_browser(page,context,url,review))
             result['checks'].extend(check_mental_child_protection_browser(page,context,url,review))
+            result['checks'].extend(check_justice_road_browser(page,context,url,review))
+            result['checks'].extend(check_traffic_fraud_browser(page,context,url,review))
             result['checks'].extend(check_newborn_registration_browser(page,context,url,review))
             result['checks'].extend(check_pregnancy_prevention_browser(page,context,url,review))
             result['checks'].extend(check_spinal_care_safety_browser(page,context,url,review))
@@ -249,6 +303,20 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_ch26_browser(page,context,url,review))
             from check_ch24_browser import check_ch24_browser
             result['checks'].extend(check_ch24_browser(page,context,url,review))
+            from check_weight_nutrition_browser import check_weight_nutrition_browser
+            result['checks'].extend(check_weight_nutrition_browser(page,context,url,review))
+            from check_decisions_savings_browser import check_decisions_savings_browser
+            result['checks'].extend(check_decisions_savings_browser(page,context,url,review))
+            from check_health_study_service_browser import check_health_study_service_browser
+            result['checks'].extend(check_health_study_service_browser(page,context,url,review))
+            from check_service_study_rights_browser import check_service_study_rights_browser
+            result['checks'].extend(check_service_study_rights_browser(page,context,url,review))
+            from check_career_education_rights_browser import check_career_education_rights_browser
+            result['checks'].extend(check_career_education_rights_browser(page,context,url,review))
+            from check_public_career_paths_browser import check_public_career_paths_browser
+            result['checks'].extend(check_public_career_paths_browser(page,context,url,review))
+            from check_chest_abdominal_browser import check_chest_abdominal_browser
+            result['checks'].extend(check_chest_abdominal_browser(page,context,url,review))
             page.set_viewport_size({'width':1440,'height':1000});page.goto(url+'source.html',wait_until='domcontentloaded')
             page.wait_for_function("document.querySelectorAll('.card').length === 765",timeout=120000)
             assert page.locator('html').get_attribute('lang')=='zh-TW'

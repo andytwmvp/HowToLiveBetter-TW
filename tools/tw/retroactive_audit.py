@@ -1780,7 +1780,13 @@ def _git_json(root: Path, revision: str, path: str) -> dict:
     """Parse each immutable Git JSON snapshot once; callers treat results as read-only."""
     cache_key = (str(root.resolve()), revision, path)
     if cache_key not in _GIT_JSON_CACHE:
-        _GIT_JSON_CACHE[cache_key] = json.loads(_git_blob(root, revision, path))
+        raw = _git_blob(root, revision, path)
+        try:
+            _GIT_JSON_CACHE[cache_key] = json.loads(raw)
+        finally:
+            # The parsed snapshot is already cached. Retaining its full Git
+            # blob as well doubles storage for large historical JSON files.
+            _GIT_OBJECT_CACHE.pop((cache_key[0], rewritten_revision(revision), path), None)
     return _GIT_JSON_CACHE[cache_key]
 
 

@@ -1,0 +1,77 @@
+{
+  "id": "TW-03-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch03/TW-03-014.md",
+  "target_sha256": "109da26d1ba42e7f0ec471232dd2282147ac0cc3057cd2ea2b3e85a0b2abf187",
+  "source_reviewed_sha256": "109da26d1ba42e7f0ec471232dd2282147ac0cc3057cd2ea2b3e85a0b2abf187",
+  "before_sha256": null,
+  "after_sha256": "109da26d1ba42e7f0ec471232dd2282147ac0cc3057cd2ea2b3e85a0b2abf187",
+  "source_bundle_path": "localization/tw-edition/sources/work-and-thoughts-20261220.json",
+  "source_bundle_sha256": "7d1b6c7aee0f0d72d8ddb35591c62c477e41e6b44c7b0fcd3764a0f66dce1565",
+  "source_checks": [
+    {
+      "source_id": "thought_rumination",
+      "title": "國軍心理衛生平台：過度思考迴圈",
+      "url": "https://gpwd-mhcp.mnd.gov.tw/articles/1",
+      "claim": "反覆思考可先暫停、轉換活動、檢查證據，持續影響生活時尋求協助。",
+      "supporting_passage": "編者摘要：反覆思考可先暫停、轉換活動、檢查證據，持續影響生活時尋求協助。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    },
+    {
+      "source_id": "emo_depression_tw",
+      "title": "臺北榮總玉里分院：聆聽自己 認識憂鬱症",
+      "url": "https://org.vghtpe.gov.tw/vhyl/freePage/-1/72",
+      "claim": "持續低落、失去興趣、睡眠及食慾改變等可能影響生活，須由醫療人員評估。",
+      "supporting_passage": "編者摘要：持續低落、失去興趣、睡眠及食慾改變等可能影響生活，須由醫療人員評估。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱來源頁面與研究摘要，核對適用對象。"
+    }
+  ],
+  "localization_changes": "以台灣求助服務及生活情境獨立撰寫。",
+  "review_method": "核對情緒調適、醫療分流及研究適用範圍。",
+  "limits": [
+    "研究結果無法直接推算台灣個人發生率，個別診療需專業評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c2f6fba54f0dc4e596763f5c6577307c697b56aed82374fcec1f50ee833d8b9f",
+  "source_ids": [
+    "thought_rumination",
+    "emo_depression_tw"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待心理健康專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理健康"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "e08a4f42335c18784eb41ef9de3c0bc2d7854d6be5cab024f2f1ef34eae5c44f",
+  "prior_structured_draft_review": "已核對第三章舊結構化草稿，保留原題需求並補充台灣適用界線。舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題的情緒調適需求並核對證據。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "發現自己在反覆回想同一件糟心事時，換個需要動手的活",
+    "reader_content_decision": "反覆回想時先做一件可掌握的小事",
+    "excluded_original_content": "未將單一方法視為診斷或治療。",
+    "reason": "依台灣求助資源與研究限制調整。"
+  },
+  "cost_time_benefit_assessment": "可先使用免費日常調適方法，諮商費用依機構及補助而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用法律規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

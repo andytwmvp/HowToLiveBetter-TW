@@ -1,0 +1,77 @@
+{
+  "id": "TW-08-040",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-040.md",
+  "target_sha256": "d4c519130c0c3f2bc5902dfe9aaeee36ac901dd6fac1e710a75d491831c5e361",
+  "source_reviewed_sha256": "d4c519130c0c3f2bc5902dfe9aaeee36ac901dd6fac1e710a75d491831c5e361",
+  "before_sha256": null,
+  "after_sha256": "d4c519130c0c3f2bc5902dfe9aaeee36ac901dd6fac1e710a75d491831c5e361",
+  "source_bundle_path": "localization/tw-edition/sources/pet-and-evidence-20261219.json",
+  "source_bundle_sha256": "dd6c18c905ecb3981479f6979db6cd825a5f46f9ab64f81d12872014a8d158af",
+  "source_checks": [
+    {
+      "source_id": "corruption_11",
+      "title": "第11條：對公務員行賄的刑事規定",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=C0000007",
+      "claim": "對法定人員就職務行為行求、期約或交付賄賂或不正利益有刑事規定。",
+      "supporting_passage": "編者摘要：對法定人員就職務行為行求、期約或交付賄賂或不正利益有刑事規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    },
+    {
+      "source_id": "integrity_rules",
+      "title": "臺北關：行政院廉政倫理規範",
+      "url": "https://www.judicial.gov.tw/tw/cp-1284-57025-a83fb-1.html",
+      "claim": "規範公務員受贈財物及與職務有利害關係者往來。",
+      "supporting_passage": "編者摘要：規範公務員受贈財物及與職務有利害關係者往來。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱法規及主管機關求助說明。"
+    }
+  ],
+  "localization_changes": "依台灣法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規及主管機關服務。",
+  "limits": [
+    "刑事責任與救濟須依個案確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "bf4c887f300dd03d437a2a3dac4dfdad1a040605d121b4c7307f6af4b1569ed5",
+  "source_ids": [
+    "corruption_11",
+    "integrity_rules"
+  ],
+  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律及相關實務專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及相關實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "別給辦案、執法的人送錢送卡：行賄自己也判，對監察、執法、司法人員行賄還要從重",
+    "reader_content_decision": "洽公時避免以禮物影響職務",
+    "excluded_original_content": "不套用外地制度及法律判斷。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

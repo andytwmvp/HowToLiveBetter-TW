@@ -1,0 +1,77 @@
+{
+  "id": "TW-32-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch32/TW-32-001.md",
+  "target_sha256": "15d4c73812414088b2e2abd0d9d8df99ee244a9760adbaaf13e5fbaed217cbe7",
+  "source_reviewed_sha256": "15d4c73812414088b2e2abd0d9d8df99ee244a9760adbaaf13e5fbaed217cbe7",
+  "before_sha256": null,
+  "after_sha256": "15d4c73812414088b2e2abd0d9d8df99ee244a9760adbaaf13e5fbaed217cbe7",
+  "source_bundle_path": "localization/tw-edition/sources/health-study-service-20261220.json",
+  "source_bundle_sha256": "9ca493fa6e8acea0e0bdb38cace52390dfe343c7a8e80df679ebd327827c2a0d",
+  "source_checks": [
+    {
+      "source_id": "hs_school",
+      "title": "教育部：外國大學校院參考名冊",
+      "url": "https://depart.moe.edu.tw/ed2500/News.aspx?n=E8380E03A0E16960&sms=D2E10027BB4EC1833",
+      "claim": "參考名冊供選校參考，非學歷認可名冊，採認由受理機關依規定判斷。",
+      "supporting_passage": "編者摘要：參考名冊供選校參考，非學歷認可名冊，採認由受理機關依規定判斷。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "hs_degree",
+      "title": "教育部：大學辦理國外學歷採認辦法",
+      "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL040632",
+      "claim": "大學入學採認涉及學校資格、修業期限、文件及查證，依各條規定與例外辦理。",
+      "supporting_passage": "編者摘要：大學入學採認涉及學校資格、修業期限、文件及查證，依各條規定與例外辦理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個案須依醫療需求或主管機關規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "ec941f3218298ad0c448d427ea47283a908293250304c1b5f41638a7d654a210",
+  "source_ids": [
+    "hs_school",
+    "hs_degree"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "交學費之前先查學校在不在留服中心的認證院校名單裡",
+    "reader_content_decision": "出國留學先查學校資格與學歷採認用途",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "大學辦理國外學歷採認辦法95年10月2日發布，103年8月5日修正，依現行條文。",
+    "promulgated_at": "2014-08-05",
+    "effective_at": null
+  }
+}

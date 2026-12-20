@@ -1,0 +1,97 @@
+{
+  "id": "TW-31-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch31/TW-31-002.md",
+  "target_sha256": "f947495611d98d35c3e2cf3734f77133237beb7cbf99072b35aa6b0475df33e6",
+  "source_reviewed_sha256": "f947495611d98d35c3e2cf3734f77133237beb7cbf99072b35aa6b0475df33e6",
+  "before_sha256": null,
+  "after_sha256": "f947495611d98d35c3e2cf3734f77133237beb7cbf99072b35aa6b0475df33e6",
+  "source_bundle_path": "localization/tw-edition/sources/health-study-service-20261220.json",
+  "source_bundle_sha256": "9ca493fa6e8acea0e0bdb38cace52390dfe343c7a8e80df679ebd327827c2a0d",
+  "source_checks": [
+    {
+      "source_id": "hs_service",
+      "title": "內政部役政司：服役須知",
+      "url": "https://dca.moi.gov.tw/chaspx/Faq_Detail.aspx?id=257&web=84",
+      "claim": "役男在19歲之年起役，兵籍調查及在學緩徵有各自程序。",
+      "supporting_passage": "編者摘要：役男在19歲之年起役，兵籍調查及在學緩徵有各自程序。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "hs_mnd",
+      "title": "國防法規資料庫：回復徵集常備兵現役公告",
+      "url": "https://law.mnd.gov.tw/scp/Query2k.aspx?no=EF00000%2C%E5%9C%8B%E8%B3%87%E4%BA%BA%E5%8A%9B%2C1110346212%2C20221229",
+      "claim": "自113年起徵集94年次以後出生役男服一年義務役。",
+      "supporting_passage": "編者摘要：自113年起徵集94年次以後出生役男服一年義務役。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "hs_draftlaw",
+      "title": "全國法規資料庫：兵役法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040001",
+      "claim": "第3條規定役齡期間，第35條規定在學等緩徵情形。",
+      "supporting_passage": "編者摘要：第3條規定役齡期間，第35條規定在學等緩徵情形。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    },
+    {
+      "source_id": "hs_fourmonth",
+      "title": "桃園市政府：現行役期",
+      "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=7956&s=1469741&sms=12221",
+      "claim": "83至93年次常備役體位役男接受四個月軍事訓練，實際依適用規定辦理。",
+      "supporting_passage": "編者摘要：83至93年次常備役體位役男接受四個月軍事訓練，實際依適用規定辦理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "review_method": "核對來源與適用範圍。",
+  "limits": [
+    "個案須依醫療需求或主管機關規定確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d7cfb2efff5681d053d61b6dcaef792d55c11f43679d9659a75c5b7e02918ef0",
+  "source_ids": [
+    "hs_service",
+    "hs_mnd",
+    "hs_draftlaw",
+    "hs_fourmonth"
+  ],
+  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或制度專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣制度與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "十八歲那年 10 月 31 日前要做兵役登記；義務兵服現役就是兩年",
+    "reader_content_decision": "役男依年次與體位確認兵籍調查及役期",
+    "excluded_original_content": "避免套用外地制度或自行判定個案。",
+    "reason": "依台灣適用規範與安全需求調整。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "兵役法112年5月3日修正；一年役期自113年1月1日起徵集適用年次。",
+    "promulgated_at": "2023-05-03",
+    "effective_at": null
+  }
+}

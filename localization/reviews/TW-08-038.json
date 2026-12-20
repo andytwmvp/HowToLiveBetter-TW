@@ -1,0 +1,107 @@
+{
+  "id": "TW-08-038",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch08/TW-08-038.md",
+  "target_sha256": "16acc86d86d8313cf7f78d71a323a14d5a427c42b93da68810d4d46e349e69df",
+  "source_reviewed_sha256": "16acc86d86d8313cf7f78d71a323a14d5a427c42b93da68810d4d46e349e69df",
+  "before_sha256": null,
+  "after_sha256": "16acc86d86d8313cf7f78d71a323a14d5a427c42b93da68810d4d46e349e69df",
+  "source_bundle_path": "localization/tw-edition/sources/final-ch08-20261219.json",
+  "source_bundle_sha256": "9eed60d1f146dc97d3a826e31cf47d8ee86e28d65ab97c8c6f3e1130cfe8930e",
+  "source_checks": [
+    {
+      "source_id": "rights_insurance121",
+      "title": "保險法第121條：受益權喪失",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=121&pcode=G0390002",
+      "claim": "受益人故意致被保險人於死或未遂時喪失受益權，要保人故意致死另有規定。",
+      "supporting_passage": "編者摘要：受益人故意致被保險人於死或未遂時喪失受益權，要保人故意致死另有規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+    },
+    {
+      "source_id": "rights_insurance105",
+      "title": "保險法第105條：他人死亡保險",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=105&pcode=G0390002",
+      "claim": "第三人訂立死亡保險契約須經被保險人書面同意並約定保險金額。",
+      "supporting_passage": "編者摘要：第三人訂立死亡保險契約須經被保險人書面同意並約定保險金額。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+    },
+    {
+      "source_id": "ch25_insurance",
+      "title": "保險法第112條：指定受益人之死亡保險金",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=112&pcode=G0390002",
+      "claim": "約定死亡時給付所指定受益人的保險金，不作為被保險人遺產；不在此推論所有保險與全部稅務情形一律免稅。",
+      "supporting_passage": "編者摘要：約定死亡時給付所指定受益人的保險金，不作為被保險人遺產；不在此推論所有保險與全部稅務情形一律免稅。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+    },
+    {
+      "source_id": "rights_homicide271",
+      "title": "刑法第271條：故意殺人",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=271&pcode=C0000001",
+      "claim": "故意殺人及其未遂有刑事責任。",
+      "supporting_passage": "編者摘要：故意殺人及其未遂有刑事責任。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+    },
+    {
+      "source_id": "family_fraud339",
+      "title": "刑法第339條：詐欺",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001",
+      "claim": "以詐術使人交付財物或取得財產上不法利益，須符合犯罪構成要件。",
+      "supporting_passage": "編者摘要：以詐術使人交付財物或取得財產上不法利益，須符合犯罪構成要件。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+    }
+  ],
+  "localization_changes": "依台灣法律及求助服務獨立撰寫。",
+  "review_method": "核對原題、現行法規與主管機關資訊。",
+  "limits": [
+    "個案責任與救濟須依事證確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "97064f7a572e183490cf1bd3159f7d821990ee927f13cac3ba12613077007cb0",
+  "source_ids": [
+    "rights_insurance121",
+    "rights_insurance105",
+    "ch25_insurance",
+    "rights_homicide271",
+    "family_fraud339"
+  ],
+  "frequency_assessment": "未取得可代表全台個人風險的發生率，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待法律專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題的安全及權益需求。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "「先給人買保險再動手」這條路法律上從頭堵死：錢一分拿不到，罪按故意殺人加保險詐騙數罪併罰",
+    "reader_content_decision": "保險受益權與故意傷害的法律界線",
+    "excluded_original_content": "不套用外地制度及概括法律結論。",
+    "reason": "依台灣現行制度調整。"
+  },
+  "cost_time_benefit_assessment": "及早保存資料與確認期限有助維護權益。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行條文。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

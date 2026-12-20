@@ -1,0 +1,107 @@
+{
+  "id": "TW-06-035",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch06/TW-06-035.md",
+  "target_sha256": "da2f43c97d4bdf9a553a82b03c2bae22662d4552a37dd5df98f8ae89864049dc",
+  "source_reviewed_sha256": "da2f43c97d4bdf9a553a82b03c2bae22662d4552a37dd5df98f8ae89864049dc",
+  "before_sha256": null,
+  "after_sha256": "da2f43c97d4bdf9a553a82b03c2bae22662d4552a37dd5df98f8ae89864049dc",
+  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
+  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "source_checks": [
+    {
+      "source_id": "med_iv_cold",
+      "title": "衛福部醫院：上呼吸道感染自我照顧手冊",
+      "url": "https://www.syh.mohw.gov.tw/english/public/hygiene/16511409626555.pdf#page=26",
+      "claim": "能正常進食與喝水時，點滴無法加速一般感冒復原。",
+      "supporting_passage": "編者摘要：能正常進食與喝水時，點滴無法加速一般感冒復原。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_iv_care",
+      "title": "臺北榮總：周邊靜脈注射導管病人之照護",
+      "url": "https://ihealth.vghtpe.gov.tw/media/377",
+      "claim": "輸液部位紅腫熱痛或滲漏應告知護理人員。",
+      "supporting_passage": "編者摘要：輸液部位紅腫熱痛或滲漏應告知護理人員。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_cold_tw",
+      "title": "臺南榮家：正確使用綜合感冒藥",
+      "url": "https://www.vac.gov.tw/cp-3078-143392-211.html",
+      "claim": "感冒藥主要緩解症狀，使用前核對成分並告知醫師或藥師病史及用藥。",
+      "supporting_passage": "編者摘要：感冒藥主要緩解症狀，使用前核對成分並告知醫師或藥師病史及用藥。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_respiratory",
+      "title": "健保署：呼吸系統急症",
+      "url": "https://www.nhi.gov.tw/ch/cp-2794-a7c50-2951-1.html",
+      "claim": "呼吸困難、發紺或意識不清可能是急症警訊。",
+      "supporting_passage": "編者摘要：呼吸困難、發紺或意識不清可能是急症警訊。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "med_stroke_iv",
+      "title": "臺中榮總：定期打通血路的針有沒有效？",
+      "url": "https://ihealth.vghtc.gov.tw/media/1700",
+      "claim": "宣稱定期輸液可疏通腦血管或預防中風缺乏證據，部分藥物可能造成出血。",
+      "supporting_passage": "編者摘要：宣稱定期輸液可疏通腦血管或預防中風缺乏證據，部分藥物可能造成出血。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱醫院衛教。"
+    }
+  ],
+  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
+  "review_method": "核對來源適用範圍、風險與行動界線。",
+  "limits": [
+    "個案處置及專業判斷須由相關專業人員評估。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "8d78ef1082bddbaa92f42231904495550cdc4ef2f735cefe42d1b775c99d87a5",
+  "source_ids": [
+    "med_iv_cold",
+    "med_iv_care",
+    "med_cold_tw",
+    "med_respiratory",
+    "med_stroke_iv"
+  ],
+  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "臨床醫療"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境補充風險與適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不要因為感冒、普通發燒就要求輸液，也不要在換季時去輸液「衝血管」「通血管」",
+    "reader_content_decision": "感冒先補水休息，輸液由醫師評估",
+    "excluded_original_content": "不將原題的概括說法視為個人診療結論。",
+    "reason": "依證據與個別情況調整。"
+  },
+  "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

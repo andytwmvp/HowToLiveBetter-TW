@@ -1,0 +1,92 @@
+{
+  "id": "TW-12-018",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-19",
+  "review_due_at": "2027-03-19",
+  "target_path": "locales/zh-TW/book/ch12/TW-12-018.md",
+  "target_sha256": "8a5a4d07e7022743ab24385eb1abdf3c7b8ab06c6953c4c50be858bafdb8c0cb",
+  "source_reviewed_sha256": "8a5a4d07e7022743ab24385eb1abdf3c7b8ab06c6953c4c50be858bafdb8c0cb",
+  "before_sha256": null,
+  "after_sha256": "8a5a4d07e7022743ab24385eb1abdf3c7b8ab06c6953c4c50be858bafdb8c0cb",
+  "source_bundle_path": "localization/tw-edition/sources/business-production-20261219.json",
+  "source_bundle_sha256": "0b2e789da3c6594aa34cf4c8593fcdab9c641576f28b4aa2bb494585a12df721",
+  "source_checks": [
+    {
+      "source_id": "production_experiment",
+      "title": "Camuffo 等：創業決策隨機試驗",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3249",
+      "claim": "研究納入116家義大利新創，約一年蒐集16個時間點資料；不提供台灣成功率。",
+      "supporting_passage": "編者摘要：研究納入116家義大利新創，約一年蒐集16個時間點資料；不提供台灣成功率。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱原始研究或主管機關資料及現行法規。"
+    },
+    {
+      "source_id": "production_consumer19",
+      "title": "消費者保護法第19條：通訊交易解除權",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=J0170001",
+      "claim": "通訊或訪問交易消費者原則上收受商品或服務後七日內得解除，通訊交易合理例外依規定。",
+      "supporting_passage": "編者摘要：通訊或訪問交易消費者原則上收受商品或服務後七日內得解除，通訊交易合理例外依規定。",
+      "accessed_at": "2026-12-19",
+      "retrieval_method": "查閱原始研究或主管機關資料及現行法規。"
+    }
+  ],
+  "localization_changes": "依台灣交易、商品及工作安全制度獨立撰寫。",
+  "review_method": "核對原題、原始研究及主管機關資料。",
+  "limits": [
+    "個案適用及費用須另行確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "97a8c0c42d3ce09498f17fdc839a6d9f4b97b1c5a03348f172c9c8e5063c4d3c",
+  "source_ids": [
+    "production_experiment",
+    "production_consumer19"
+  ],
+  "frequency_assessment": "無可信台灣資料可推估個別創業成功或受騙機率。義大利研究樣本不代表台灣。",
+  "statistics_assessed": [
+    {
+      "value": "116",
+      "unit": "家新創",
+      "period": "約一年，16個資料蒐集時間點",
+      "geographic_scope": "義大利",
+      "population": "參與創業決策訓練的新創企業",
+      "numerator": null,
+      "denominator": 116,
+      "event_definition": "試驗納入企業數，非成功或失敗事件數",
+      "data_type": "隨機試驗樣本",
+      "source_id": "production_experiment",
+      "accessed_at": "2026-12-19",
+      "limitations": "非台灣代表性樣本，不能估計台灣預售成功率。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律與相關專業實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": null,
+  "topic_fidelity_assessment": "保留原題試賣、量產、職務責任與網店委託問題。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "先賣再造：用預售和小訂單驗證有人買，再投錢生產",
+    "reader_content_decision": "小量試賣先驗證需求並寫清退款條件",
+    "excluded_original_content": "不套用外地制度及無法驗證的成效承諾。",
+    "reason": "依台灣制度及可查證風險調整。"
+  },
+  "cost_time_benefit_assessment": "成本與交期依商品及契約而異，先確認可降低損失。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-19",
+    "assessment": "依查閱日現行法規，個案須另確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
