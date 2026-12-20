@@ -1,0 +1,77 @@
+{
+  "id": "TW-10-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-011.md",
+  "target_sha256": "a6e6fa954d480607f89c2af771a2ec4fa810ebd9deb6e3377651bc31d485b26e",
+  "source_reviewed_sha256": "a6e6fa954d480607f89c2af771a2ec4fa810ebd9deb6e3377651bc31d485b26e",
+  "before_sha256": null,
+  "after_sha256": "a6e6fa954d480607f89c2af771a2ec4fa810ebd9deb6e3377651bc31d485b26e",
+  "source_bundle_path": "localization/tw-edition/sources/family-legal-safety-20261220.json",
+  "source_bundle_sha256": "8006ba99023f7d3b34642fee7e437d539aa977c8db0cf4724b6f91e95041acb6",
+  "source_checks": [
+    {
+      "source_id": "tw11_civil",
+      "title": "全國法規資料庫：民法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "claim": "第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "supporting_passage": "編者摘要：第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_parent_funding",
+      "title": "臺灣臺南地方法院114年度訴字第348號民事判決",
+      "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TNDV%2C114%2C%E8%A8%B4%2C348%2C20250918%2C1",
+      "claim": "個案指出出資登記他人名下可能有贈與或借貸等原因，仍需證據認定。",
+      "supporting_passage": "編者摘要：個案指出出資登記他人名下可能有贈與或借貸等原因，仍需證據認定。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a6bc08a3f3c980e2cf75a0d73d5fe14262487492190a198f884c2052d4f3abd0",
+  "source_ids": [
+    "tw11_civil",
+    "tw10_parent_funding"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "父母出資買房，在轉賬的時候就把是借是送寫清楚",
+    "reader_content_decision": "父母協助買房先寫清楚贈與或借款",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
