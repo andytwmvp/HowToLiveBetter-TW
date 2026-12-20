@@ -1,0 +1,77 @@
+{
+  "id": "TW-04-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch04/TW-04-009.md",
+  "target_sha256": "b88d328a2b40068eb21f77eba4eb5150561da5d64f2a0729671ff8a3e0bd8758",
+  "source_reviewed_sha256": "b88d328a2b40068eb21f77eba4eb5150561da5d64f2a0729671ff8a3e0bd8758",
+  "before_sha256": null,
+  "after_sha256": "b88d328a2b40068eb21f77eba4eb5150561da5d64f2a0729671ff8a3e0bd8758",
+  "source_bundle_path": "localization/tw-edition/sources/habits-decisions-20261220.json",
+  "source_bundle_sha256": "6215bc8a6bd0b6d86e9a3ae642e53f5f1b7cb8d2b2a995768f9b64b21a83719f",
+  "source_checks": [
+    {
+      "source_id": "habit_procrastination_mood_2013",
+      "title": "Sirois 與 Pychyl：拖延與短期情緒調節",
+      "url": "https://compass.onlinelibrary.wiley.com/doi/abs/10.1111/spc3.12011",
+      "claim": "短期情緒調節可解釋部分拖延行為，不能據此判定個人原因。",
+      "supporting_passage": "編者摘要：短期情緒調節可解釋部分拖延行為，不能據此判定個人原因。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、回顧或主管機關衛教，核對適用限制。"
+    },
+    {
+      "source_id": "habit_taipei_procrastination",
+      "title": "臺北市衛生局：為什麼我們總是拖延",
+      "url": "https://mental-health.gov.taipei/News_Content.aspx?n=CFB4198B850ECC95&s=7829AAB9690E36B0&sms=F3B948768F07712C",
+      "claim": "衛生局衛教提供辨識情緒及降低開始門檻的生活建議。",
+      "supporting_passage": "編者摘要：衛生局衛教提供辨識情緒及降低開始門檻的生活建議。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、回顧或主管機關衛教，核對適用限制。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、研究方法及適用範圍。",
+  "limits": [
+    "研究結果不能直接推算台灣個人效果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "27e40fb111edbb4b2d83eccaccec8c49081dd0c5238b5f7dfbcf154fc609ebbf",
+  "source_ids": [
+    "habit_procrastination_mood_2013",
+    "habit_taipei_procrastination"
+  ],
+  "frequency_assessment": "行為建議，未取得可直接套用的台灣個人發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "行為科學適用性待獨立專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "行為科學"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "8e4ad7cccb1caa5dd69ac6d1880c36540c2f766ca189731989200c00b5428064",
+  "prior_structured_draft_review": "已核對第四章結構化草稿，依研究獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "把拖延當成在躲開難受，不要當成不夠努力",
+    "reader_content_decision": "先找出拖延時想避開的感受",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究及台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個人情境試行，時間與效益需實際評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇不提供特定法規解釋。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
