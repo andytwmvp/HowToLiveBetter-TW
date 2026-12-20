@@ -1,0 +1,87 @@
+{
+  "id": "TW-09-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-011.md",
+  "target_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
+  "source_reviewed_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
+  "before_sha256": null,
+  "after_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
+  "source_bundle_path": "localization/tw-edition/sources/disaster-public-safety-20261220.json",
+  "source_bundle_sha256": "9c60b7bb5efbf1efae997d859fc469f6cc7ee907068a6385764135dfa9c9dc37",
+  "source_checks": [
+    {
+      "source_id": "tw09_drone_registration",
+      "title": "民航局：遙控無人機註冊業務",
+      "url": "https://www.caa.gov.tw/Article.aspx?a=3820&lang=1",
+      "claim": "自然人所有最大起飛重量250公克以上等無人機須註冊並標明號碼，登記費每架50元。",
+      "supporting_passage": "編者摘要：自然人所有最大起飛重量250公克以上等無人機須註冊並標明號碼，登記費每架50元。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_drone_operations",
+      "title": "民航局：遙控無人機操作規範",
+      "url": "https://www.caa.gov.tw/article.aspx?a=2430&lang=1",
+      "claim": "民用航空法第99條之14規範高度、目視、夜間及人群上空等操作限制與申請例外。",
+      "supporting_passage": "編者摘要：民用航空法第99條之14規範高度、目視、夜間及人群上空等操作限制與申請例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_drone_map",
+      "title": "民航局：遙控無人機管理資訊系統",
+      "url": "https://drone.caa.gov.tw/Default/RedirectEGov",
+      "claim": "可查詢活動區域及地方政府公告之禁止或限制區域。",
+      "supporting_passage": "編者摘要：可查詢活動區域及地方政府公告之禁止或限制區域。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律及安全情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "110a8a9a3e689824fd59f0488d58f1227543539a8cc25aa97d7617fc24cc51c5",
+  "source_ids": [
+    "tw09_drone_registration",
+    "tw09_drone_operations",
+    "tw09_drone_map"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "買了無人機先實名登記，機場、軍事區和城市管制空域不飛，不破解限高",
+    "reader_content_decision": "操作遙控無人機前先查註冊與飛航區域",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依申請及受理單位確認；安全處置應優先。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "遙控無人機專章於2018-04-25公布，經行政院定自2020-03-31施行；依查閱日現行條文及公告確認。",
+    "promulgated_at": "2018-04-25",
+    "effective_at": "2020-03-31"
+  }
+}
