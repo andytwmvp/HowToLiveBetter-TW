@@ -21720,6 +21720,41 @@
       "url": "https://www.tii.org.tw/tii/insurance/insurance7/index.html",
       "accessed_at": "2026-12-20",
       "supports": "保障型保險以個人及家庭風險管理為目的，包含壽險、傷害與醫療保障等。"
+    },
+    {
+      "id": "ir_etf",
+      "title": "證交所：ETF投資風險",
+      "url": "https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2",
+      "accessed_at": "2026-12-20",
+      "supports": "ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。"
+    },
+    {
+      "id": "ir_cost",
+      "title": "投信投顧公會：基金費用問答",
+      "url": "https://www.sitca.org.tw/ROC/Retire/m/faq.html",
+      "accessed_at": "2026-12-20",
+      "supports": "經理費及保管費通常由基金資產扣除，通路費用另依契約。"
+    },
+    {
+      "id": "ir_futures",
+      "title": "期交所：期貨交易及保證金控管",
+      "url": "https://www.taifex.com.tw/cht/4/tradingAndMargingControl",
+      "accessed_at": "2026-12-20",
+      "supports": "保證金低於維持水準時，期貨商依契約追繳，並依規定處理風險。"
+    },
+    {
+      "id": "ir_foreign",
+      "title": "證交所：證券商受託買賣外國有價證券規範",
+      "url": "https://twse-regulation.twse.com.tw/TW/law/DAT0201_print.aspx?FLCODE=FL007039",
+      "accessed_at": "2026-12-20",
+      "supports": "複委託涉及交易、匯率、費用與境外市場等風險，應閱讀風險預告。"
+    },
+    {
+      "id": "ir_track",
+      "title": "證交所：ETF追蹤差距與追蹤誤差",
+      "url": "https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf",
+      "accessed_at": "2026-12-20",
+      "supports": "ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。"
     }
   ],
   "items": [
@@ -35151,6 +35186,102 @@
       "question": "如何估算家人對收入的依賴？",
       "body": "<!-- TW-ID: TW-05-040 -->\n\n# 家庭仰賴單一收入時盤點保障\n\n## 算出收入中斷的缺口\n\n列出家庭每月必要支出、負債、照顧費與可用存款，估算主要收入者暫時或長期無法工作時，其他收入能支應多久。與家人確認照顧安排及保單受益人資料。\n\n## 比較可負擔的保障\n\n檢查既有壽險、傷害及醫療保障的給付條件、除外責任與保費。不同風險需要不同保障，不能只看保額。需要時向合格保險專業人員詢問並保留書面說明。\n\n## 參考資料\n\n- [金管會：保險法](https://law.fsc.gov.tw/LawContent.aspx?id=FL006746)\n- [保險事業發展中心：保障型保險](https://www.tii.org.tw/tii/insurance/insurance7/index.html)\n",
       "target_path": "locales/zh-TW/book/ch05/TW-05-040.md"
+    },
+    {
+      "id": "TW-05-015",
+      "title": "交易前寫下理由，避免頻繁換手",
+      "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
+      "source_ids": [
+        "ir_etf",
+        "ir_cost"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "投資交易前如何確認理由？",
+      "body": "<!-- TW-ID: TW-05-015 -->\n\n# 交易前寫下理由，避免頻繁換手\n\n## 先寫下目標與期限\n\n交易前記下用途、預計持有期間、可承受損失及何種情況會改變決定。比較買賣手續費、價差與相關稅費，避免只因價格波動或社群喊單反覆交易。\n\n## 定期檢查理由\n\n假設改變、資金即將使用或風險超出能力時，重新評估。長期持有也可能虧損，基金費用與市場風險仍會影響結果。\n\n## 參考資料\n\n- [證交所：ETF投資風險](https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2)\n- [投信投顧公會：基金費用問答](https://www.sitca.org.tw/ROC/Retire/m/faq.html)\n",
+      "target_path": "locales/zh-TW/book/ch05/TW-05-015.md"
+    },
+    {
+      "id": "TW-05-016",
+      "title": "不懂槓桿與追繳時先暫緩交易",
+      "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
+      "source_ids": [
+        "ir_futures",
+        "ir_track"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "槓桿交易可能帶來哪些風險？",
+      "body": "<!-- TW-ID: TW-05-016 -->\n\n# 不懂槓桿與追繳時先暫緩交易\n\n## 先弄清楚損失與追繳\n\n融資或期貨可能放大損失。先閱讀契約，確認保證金、追繳期限、強制平倉及費用，評估價格跳動時是否仍有能力補足。生活費與急用金應保留。\n\n## 留意產品目標\n\n槓桿反向ETF通常追求單日倍數，長期報酬可能因每日複利與波動而偏離指數倍數。不同產品規則各異，不理解時先不交易。\n\n## 參考資料\n\n- [期交所：期貨交易及保證金控管](https://www.taifex.com.tw/cht/4/tradingAndMargingControl)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n",
+      "target_path": "locales/zh-TW/book/ch05/TW-05-016.md"
+    },
+    {
+      "id": "TW-05-017",
+      "title": "比較基金時先看追蹤標的與集中程度",
+      "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
+      "source_ids": [
+        "ir_etf",
+        "ir_track"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "如何判斷基金是否分散？",
+      "body": "<!-- TW-ID: TW-05-017 -->\n\n# 比較基金時先看追蹤標的與集中程度\n\n## 查公開說明書\n\n確認基金追蹤指數、主要成分、產業與地區集中程度。名稱有指數或高股息，仍可能集中少數產業。也要查看複製方式、費用及交易流動性。\n\n## 比較同一目標的產品\n\n同類產品可比較追蹤差距、匯率曝險及買賣價差。ETF仍有市場下跌風險，分散程度取決於實際持有內容。\n\n## 參考資料\n\n- [證交所：ETF投資風險](https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n",
+      "target_path": "locales/zh-TW/book/ch05/TW-05-017.md"
+    },
+    {
+      "id": "TW-05-018",
+      "title": "比較基金時把各項費用算進去",
+      "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
+      "source_ids": [
+        "ir_cost",
+        "ir_track"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "基金費用應該看哪些項目？",
+      "body": "<!-- TW-ID: TW-05-018 -->\n\n# 比較基金時把各項費用算進去\n\n## 分開列出費用\n\n查看公開說明書的經理費、保管費及申購、贖回或通路費用。經理費與保管費通常由基金資產扣除，報酬資料可能已反映這些費用。\n\n## 用相同期間比較\n\n比較相同策略、期間及幣別的產品，核對換匯、最低收費及轉換成本。費用低不保證績效好，追蹤差距也受其他因素影響。\n\n## 參考資料\n\n- [投信投顧公會：基金費用問答](https://www.sitca.org.tw/ROC/Retire/m/faq.html)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n",
+      "target_path": "locales/zh-TW/book/ch05/TW-05-018.md"
+    },
+    {
+      "id": "TW-05-019",
+      "title": "分散投資先檢查共同風險",
+      "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
+      "source_ids": [
+        "ir_etf",
+        "ir_track"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "持有多檔基金就能分散嗎？",
+      "body": "<!-- TW-ID: TW-05-019 -->\n\n# 分散投資先檢查共同風險\n\n## 看實際曝險\n\n列出股票、基金、房產與工作收入，檢查是否同時依賴某產業、地區或貨幣。比對基金成分與權重，避免多檔產品持有大量相同標的。\n\n## 保留不同用途的資金\n\n依使用時間與承受損失能力調整配置，近期必要支出另行規劃。分散無法消除市場風險，匯率、流動性及費用也會影響結果。\n\n## 參考資料\n\n- [證交所：ETF投資風險](https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n",
+      "target_path": "locales/zh-TW/book/ch05/TW-05-019.md"
+    },
+    {
+      "id": "TW-05-038",
+      "title": "海外投資先核對合法管道與跨境成本",
+      "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
+      "source_ids": [
+        "ir_foreign",
+        "ir_etf"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "透過複委託投資海外要注意什麼？",
+      "body": "<!-- TW-ID: TW-05-038 -->\n\n# 海外投資先核對合法管道與跨境成本\n\n## 查詢業者與契約\n\n透過合格證券商詢問受託買賣外國有價證券的服務，確認交易市場、保管方式、費用及換匯。自行開立境外帳戶則須查當地規則、稅務及爭議處理管道。\n\n## 比較實際風險\n\n外幣價格變動可能影響換回新臺幣的金額，市場交易時間與假日也可能不同。保留對帳單與契約，遇到不明投資平台先查合法資格。\n\n## 參考資料\n\n- [證交所：證券商受託買賣外國有價證券規範](https://twse-regulation.twse.com.tw/TW/law/DAT0201_print.aspx?FLCODE=FL007039)\n- [證交所：ETF投資風險](https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2)\n",
+      "target_path": "locales/zh-TW/book/ch05/TW-05-038.md"
     }
   ],
   "reader_source_titles": {

@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-016",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-016.md",
+  "target_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
+  "source_reviewed_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
+  "before_sha256": null,
+  "after_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
+  "source_bundle_path": "localization/tw-edition/sources/investment-risk-20261220.json",
+  "source_bundle_sha256": "46560a469aac02655db8300ed6d19b5eb22419a52cad73bf956c86c815dc4e6c",
+  "source_checks": [
+    {
+      "source_id": "ir_futures",
+      "title": "期交所：期貨交易及保證金控管",
+      "url": "https://www.taifex.com.tw/cht/4/tradingAndMargingControl",
+      "claim": "保證金低於維持水準時，期貨商依契約追繳，並依規定處理風險。",
+      "supporting_passage": "編者摘要：保證金低於維持水準時，期貨商依契約追繳，並依規定處理風險。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱交易所與公會資料。"
+    },
+    {
+      "source_id": "ir_track",
+      "title": "證交所：ETF追蹤差距與追蹤誤差",
+      "url": "https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf",
+      "claim": "ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+      "supporting_passage": "編者摘要：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱交易所與公會資料。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "投資損益與適合度依個人及商品條件而異。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "24d99798ac994735df1f47fe3b5f1d6f0a34a0651c25013d3b42bebe66836aec",
+  "source_ids": [
+    "ir_futures",
+    "ir_track"
+  ],
+  "frequency_assessment": "本篇為風險與決策說明，未使用個人發生率推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "金融實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "c015c5fe650d87eb055c4a0f2b58b1ebf9c6b00d6e02380a9d163047375efcce",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "不借錢投資、不加槓桿、不買自己看不懂的",
+    "reader_content_decision": "不懂槓桿與追繳時先暫緩交易",
+    "excluded_original_content": "不套用原作制度或保證收益。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個人需求與商品費用評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "交易與費用依商品契約及現行規定確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
