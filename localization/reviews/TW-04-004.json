@@ -1,0 +1,77 @@
+{
+  "id": "TW-04-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch04/TW-04-004.md",
+  "target_sha256": "9713d313f8b2c65fdc9f4a31664756ee9d460e1064637c41f5df70236a07f505",
+  "source_reviewed_sha256": "9713d313f8b2c65fdc9f4a31664756ee9d460e1064637c41f5df70236a07f505",
+  "before_sha256": null,
+  "after_sha256": "9713d313f8b2c65fdc9f4a31664756ee9d460e1064637c41f5df70236a07f505",
+  "source_bundle_path": "localization/tw-edition/sources/planning-decisions-20261220.json",
+  "source_bundle_sha256": "a9765fe9b348adfe9247a975c311654f38e166f3f7e45dd2da39db68e0c7f9eb",
+  "source_checks": [
+    {
+      "source_id": "planning_schedule_2021",
+      "title": "Lorko 等：專案時程估計實驗",
+      "url": "https://mpra.ub.uni-muenchen.de/103367/1/MPRA_paper_103367.pdf",
+      "claim": "提供相近專案歷史資訊可改善該實驗中的工期估計。",
+      "supporting_passage": "編者摘要：提供相近專案歷史資訊可改善該實驗中的工期估計。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究全文或出版者摘要，核對研究設計與適用限制。"
+    },
+    {
+      "source_id": "planning_decomposition_1997",
+      "title": "Connolly 與 Dean：軟體工作估時實驗",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.43.7.1029",
+      "claim": "兩項程式設計學生實驗中，拆分工作沒有消除估計區間過窄的問題。",
+      "supporting_passage": "編者摘要：兩項程式設計學生實驗中，拆分工作沒有消除估計區間過窄的問題。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究全文或出版者摘要，核對研究設計與適用限制。"
+    }
+  ],
+  "localization_changes": "依台灣生活與工作情境獨立撰寫。",
+  "review_method": "核對原題、研究方法與適用範圍。",
+  "limits": [
+    "研究情境不保證適用所有讀者。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "1bea5a80ca4bf5311d5336a594d2dc71b9bf1986394aef1455ab2e1d8cde599f",
+  "source_ids": [
+    "planning_schedule_2021",
+    "planning_decomposition_1997"
+  ],
+  "frequency_assessment": "屬行為與決策建議，無可直接套用台灣居民的發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "行為科學與實務適用性仍待獨立專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "行為科學及工作實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "fa9fbb1749b7b71b90f10873443baa03d26e6a2f4ce039d7d9d6f064a7db5f3a",
+  "prior_structured_draft_review": "已核對第四章結構化草稿，保留原題問題並以研究重新撰寫；舊草稿維持原狀。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "估工期時按過去同類任務的實際耗時估，不按計劃推",
+    "reader_content_decision": "估工作時間先查相似任務的實際紀錄",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "以研究及台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "以既有工具記錄及檢查，時間隨任務而異。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇不提供特定法規解釋。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
