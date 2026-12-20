@@ -1,0 +1,77 @@
+{
+  "id": "TW-04-007",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch04/TW-04-007.md",
+  "target_sha256": "223ddbb8ad32c209c45d27cd2dca68f5a49542d18281e62b1cf7733ed19367c0",
+  "source_reviewed_sha256": "223ddbb8ad32c209c45d27cd2dca68f5a49542d18281e62b1cf7733ed19367c0",
+  "before_sha256": null,
+  "after_sha256": "223ddbb8ad32c209c45d27cd2dca68f5a49542d18281e62b1cf7733ed19367c0",
+  "source_bundle_path": "localization/tw-edition/sources/work-planning-20261220.json",
+  "source_bundle_sha256": "783d44cd493a1090914b1ac9b2ce5dae57dd2303962232bb4c019c29f1635883",
+  "source_checks": [
+    {
+      "source_id": "planning_schedule_2021",
+      "title": "Lorko 等：專案時程估計實驗",
+      "url": "https://mpra.ub.uni-muenchen.de/103367/1/MPRA_paper_103367.pdf",
+      "claim": "提供相近專案歷史資訊可改善該實驗中的工期估計。",
+      "supporting_passage": "編者摘要：提供相近專案歷史資訊可改善該實驗中的工期估計。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或期刊公告，核對設計與限制。"
+    },
+    {
+      "source_id": "planning_decomposition_1997",
+      "title": "Connolly 與 Dean：軟體工作估時實驗",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.43.7.1029",
+      "claim": "兩項程式設計學生實驗中，拆分工作沒有消除估計區間過窄的問題。",
+      "supporting_passage": "編者摘要：兩項程式設計學生實驗中，拆分工作沒有消除估計區間過窄的問題。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱研究或期刊公告，核對設計與限制。"
+    }
+  ],
+  "localization_changes": "依台灣工作情境獨立撰寫。",
+  "review_method": "核對原題、研究方法及適用範圍。",
+  "limits": [
+    "研究結果不能直接推算台灣個人效果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "9346ece41da51ace7e63f95ca479316019103994f640a62027baf844cd4b6db2",
+  "source_ids": [
+    "planning_schedule_2021",
+    "planning_decomposition_1997"
+  ],
+  "frequency_assessment": "工作安排建議，無可直接套用台灣居民的發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "工作實務及行為科學適用性待獨立專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "工作實務及行為科學"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "ea4c84e884cb580cc94950e69fb44518dc326456e228814b5b92e7c65cbba252",
+  "prior_structured_draft_review": "已核對第四章結構化草稿，依研究獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "把大任務拆成子任務再估時、再開工",
+    "reader_content_decision": "大任務拆成能開始、能驗收的小步驟",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究及台灣工作情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依工作需求安排，時間與效益須實際評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇不提供特定法規解釋。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
