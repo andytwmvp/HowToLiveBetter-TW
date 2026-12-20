@@ -1,0 +1,112 @@
+{
+  "id": "TW-22-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch22/TW-22-012.md",
+  "target_sha256": "fb97e3bd237e638669555ee651ad345fc1b874ac6dbbaebc3546df881d27c25b",
+  "source_reviewed_sha256": "fb97e3bd237e638669555ee651ad345fc1b874ac6dbbaebc3546df881d27c25b",
+  "before_sha256": null,
+  "after_sha256": "fb97e3bd237e638669555ee651ad345fc1b874ac6dbbaebc3546df881d27c25b",
+  "source_bundle_path": "localization/tw-edition/sources/venue-safety-followup-20261220.json",
+  "source_bundle_sha256": "9a3b5b16746f9835b8ee6bfafc09d3fa89687b02951ae2ac0453afd4739c70b3",
+  "source_checks": [
+    {
+      "source_id": "tw22_bikehelmet",
+      "title": "標準檢驗局：自行車頭盔選購與使用",
+      "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1502671152769.pdf",
+      "claim": "選擇適合用途且有商品檢驗標識的自行車頭盔，試戴並檢查損傷。",
+      "supporting_passage": "編者摘要：選擇適合用途且有商品檢驗標識的自行車頭盔，試戴並檢查損傷。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_snowhelmet",
+      "title": "國家公園署：冬季登山裝備與路線注意事項",
+      "url": "https://www.taiwan.nps.gov.tw/home/zh-tw/topic/32819.html",
+      "claim": "雪季登山有路線管制與裝備要求，頭盔可降低落石與頭部撞擊傷害。",
+      "supporting_passage": "編者摘要：雪季登山有路線管制與裝備要求，頭盔可降低落石與頭部撞擊傷害。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_skihelmet",
+      "title": "滑雪與滑雪板頭盔頭頸傷害統合分析（2010）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2831705/",
+      "claim": "觀察研究統合顯示戴頭盔與較少頭部傷害相關，未發現頸部傷害增加。",
+      "supporting_passage": "編者摘要：觀察研究統合顯示戴頭盔與較少頭部傷害相關，未發現頸部傷害增加。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_bikeevidence",
+      "title": "自行車頭盔與傷害系統性回顧（2017）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27450862/",
+      "claim": "40項研究逾64,000名受傷騎士納入統合分析，頭盔使用與較少頭部傷害相關。",
+      "supporting_passage": "編者摘要：40項研究逾64,000名受傷騎士納入統合分析，頭盔使用與較少頭部傷害相關。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "ce212e94c5aff94a52f24dc31ef1970c665e126375b84bb371776a180c256e30",
+  "source_ids": [
+    "tw22_bikehelmet",
+    "tw22_snowhelmet",
+    "tw22_skihelmet",
+    "tw22_bikeevidence"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "value": "40項研究、逾64,000人",
+      "unit": "研究與受傷騎士",
+      "period": "2017年發表",
+      "geographic_scope": "多國研究",
+      "population": "自行車事故或跌倒受傷騎士",
+      "numerator": null,
+      "denominator": "納入研究的受傷騎士，非所有騎乘人次",
+      "event_definition": "頭部與其他傷害和配戴頭盔之關聯",
+      "data_type": "系統性回顧與統合分析",
+      "source_id": "tw22_bikeevidence",
+      "accessed_at": "2026-12-20",
+      "limitations": "觀察研究可能有混雜，不能推估台灣每次騎乘的絕對風險。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "滑雪、滑單板、輪滑、騎山地車時戴頭盔",
+    "reader_content_decision": "滑雪、直排輪與騎登山車選用適合用途的頭盔",
+    "excluded_original_content": "避免將外國制度或觀察研究結果直接套用個案。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未作特定法規施行日期主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

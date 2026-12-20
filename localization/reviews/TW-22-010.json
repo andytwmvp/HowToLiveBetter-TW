@@ -1,0 +1,82 @@
+{
+  "id": "TW-22-010",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch22/TW-22-010.md",
+  "target_sha256": "83121848e0023371d05d11259bf73a2954db087c41c15f6deee55dde32047277",
+  "source_reviewed_sha256": "83121848e0023371d05d11259bf73a2954db087c41c15f6deee55dde32047277",
+  "before_sha256": null,
+  "after_sha256": "83121848e0023371d05d11259bf73a2954db087c41c15f6deee55dde32047277",
+  "source_bundle_path": "localization/tw-edition/sources/venue-safety-followup-20261220.json",
+  "source_bundle_sha256": "9a3b5b16746f9835b8ee6bfafc09d3fa89687b02951ae2ac0453afd4739c70b3",
+  "source_checks": [
+    {
+      "source_id": "tw22_green",
+      "title": "住宅周邊綠地與死亡率世代研究統合分析（2019）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31777338/",
+      "claim": "九項研究涵蓋七國8,324,652人，住宅500公尺內或更小範圍的植被指數與全死因死亡相關。",
+      "supporting_passage": "編者摘要：九項研究涵蓋七國8,324,652人，住宅500公尺內或更小範圍的植被指數與全死因死亡相關。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a1e5eb6fb9d815bf6dfa7e72d153852c70a9ac8446c93c3eb17a6dfb1af278f9",
+  "source_ids": [
+    "tw22_green"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "value": "9項、8,324,652人；危險比0.96",
+      "unit": "世代研究與參與者",
+      "period": "2019年發表",
+      "geographic_scope": "七國",
+      "population": "住宅周邊綠化研究參與者",
+      "numerator": null,
+      "denominator": "各研究追蹤族群，非台灣人口",
+      "event_definition": "住宅周邊植被指數每增加0.1與全死因死亡的關聯",
+      "data_type": "世代研究統合分析",
+      "source_id": "tw22_green",
+      "accessed_at": "2026-12-20",
+      "limitations": "研究間異質性I²為95%，衛星綠度不代表實際使用或因果效果。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "選住處時把周邊綠地算進去，但別指望「多去公園」就延壽",
+    "reader_content_decision": "選住處時一起評估綠地與步行環境",
+    "excluded_original_content": "避免將外國制度或觀察研究結果直接套用個案。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未作特定法規施行日期主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -315,6 +315,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_career_education_rights_browser(page,context,url,review))
             from check_public_career_paths_browser import check_public_career_paths_browser
             result['checks'].extend(check_public_career_paths_browser(page,context,url,review))
+            from check_venue_safety_followup_browser import check_venue_safety_followup_browser
+            result['checks'].extend(check_venue_safety_followup_browser(page,context,url,review))
             from check_chest_abdominal_browser import check_chest_abdominal_browser
             result['checks'].extend(check_chest_abdominal_browser(page,context,url,review))
             page.set_viewport_size({'width':1440,'height':1000});page.goto(url+'source.html',wait_until='domcontentloaded')

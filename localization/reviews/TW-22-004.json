@@ -1,0 +1,87 @@
+{
+  "id": "TW-22-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch22/TW-22-004.md",
+  "target_sha256": "40fd38e31858d3c8beda12dcb3157fcdac77c3b57bca54a83f855f20c925f6ae",
+  "source_reviewed_sha256": "40fd38e31858d3c8beda12dcb3157fcdac77c3b57bca54a83f855f20c925f6ae",
+  "before_sha256": null,
+  "after_sha256": "40fd38e31858d3c8beda12dcb3157fcdac77c3b57bca54a83f855f20c925f6ae",
+  "source_bundle_path": "localization/tw-edition/sources/venue-safety-followup-20261220.json",
+  "source_bundle_sha256": "9a3b5b16746f9835b8ee6bfafc09d3fa89687b02951ae2ac0453afd4739c70b3",
+  "source_checks": [
+    {
+      "source_id": "ch13_poison_nhi",
+      "title": "健保署：意外中毒",
+      "url": "https://www.nhi.gov.tw/ch/cp-2765-532c8-2951-1.html",
+      "claim": "疑似中毒勿自行催吐，有不適、意識變化或潛在危險應立即就醫。",
+      "supporting_passage": "編者摘要：疑似中毒勿自行催吐，有不適、意識變化或潛在危險應立即就醫。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw_mcp_mohw_assault",
+      "title": "衛福部：性侵害後如何求助",
+      "url": "https://www.mohw.gov.tw/ss/cp-4530-63643-204.html",
+      "claim": "性侵害後可就醫診療驗傷並尋求113保護專線協助。",
+      "supporting_passage": "編者摘要：性侵害後可就醫診療驗傷並尋求113保護專線協助。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw02_moj_tobacco_hazards_act_20261107",
+      "title": "全國法規資料庫：菸害防制法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021",
+      "claim": "第3條定義類菸品，第15條禁止製造、輸入、販賣、供應、展示、廣告及使用類菸品或其組合元件。",
+      "supporting_passage": "編者摘要：第3條定義類菸品，第15條禁止製造、輸入、販賣、供應、展示、廣告及使用類菸品或其組合元件。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "aca1e71d22eccdb0ef735bcfbc2351b7431ef2cade954f2435fc71c0d14c3f3d",
+  "source_ids": [
+    "ch13_poison_nhi",
+    "tw_mcp_mohw_assault",
+    "tw02_moj_tobacco_hazards_act_20261107"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不吃陌生人給的糖和零食，不喝離開過視線的飲料，不接別人遞的煙彈",
+    "reader_content_decision": "飲料疑似遭動手腳時，先找安全處並就醫",
+    "excluded_original_content": "避免將外國制度或觀察研究結果直接套用個案。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "菸害防制法2023年2月15日公布，主要條文2023年3月22日施行。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
