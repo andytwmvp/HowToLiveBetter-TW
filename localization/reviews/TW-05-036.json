@@ -1,0 +1,87 @@
+{
+  "id": "TW-05-036",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-036.md",
+  "target_sha256": "43366676e2ac543a4d310f85f82e65d407e5ac2e174e00471a1e43418af7cb55",
+  "source_reviewed_sha256": "43366676e2ac543a4d310f85f82e65d407e5ac2e174e00471a1e43418af7cb55",
+  "before_sha256": null,
+  "after_sha256": "43366676e2ac543a4d310f85f82e65d407e5ac2e174e00471a1e43418af7cb55",
+  "source_bundle_path": "localization/tw-edition/sources/food-consumer-20261220.json",
+  "source_bundle_sha256": "d5c6927d83bb6143fee6e6ee337c35637123a9fdd76aa162c39603ae639f481f",
+  "source_checks": [
+    {
+      "source_id": "tw02_tfda_food_act_labeling",
+      "title": "食品安全衛生管理法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+      "claim": "第22及25條分別規範包裝與散裝食品標示，第56條的賠償須依違反規定及損害等條件判斷。",
+      "supporting_passage": "編者摘要：第22及25條分別規範包裝與散裝食品標示，第56條的賠償須依違反規定及損害等條件判斷。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關正式資料。"
+    },
+    {
+      "source_id": "food_bulk_labels",
+      "title": "食藥署：散裝食品標示規定",
+      "url": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=12339",
+      "claim": "散裝食品標示依業者與品項規定，部分品項另須標示原產地。",
+      "supporting_passage": "編者摘要：散裝食品標示依業者與品項規定，部分品項另須標示原產地。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關正式資料。"
+    },
+    {
+      "source_id": "fc_bulkdate",
+      "title": "食藥署：訂定散裝食品標示規定",
+      "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=3&id=26338",
+      "claim": "散裝食品標示規定自2021年1月1日生效。",
+      "supporting_passage": "編者摘要：散裝食品標示規定自2021年1月1日生效。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關正式資料。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "個案適用條件及責任須依事實確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "849df3a785971bc7c5eded64148ead432df9bbb09032a1c87e9c14508d32b093",
+  "source_ids": [
+    "tw02_tfda_food_act_labeling",
+    "food_bulk_labels",
+    "fc_bulkdate"
+  ],
+  "frequency_assessment": "未取得可推算台灣個人發生率的資料。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "醫療及法律實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之醫療及法律實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "61f2e18ce327ea8f18a86f3e794161607f1d8357a39ccd65c83206e3cdfb1fa6",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "在意食品里加了什麼，就買預包裝的：散裝櫃檯法律上不要求標配料表",
+    "reader_content_decision": "買食品先看包裝與散裝標示",
+    "excluded_original_content": "不套用原作制度或固定倍數賠償。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "先使用官方服務，費用及時間依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "散裝食品標示規定自2021年1月1日生效，食安法另有不同條文施行日期。",
+    "promulgated_at": "2020-08-28",
+    "effective_at": "2021-01-01"
+  }
+}

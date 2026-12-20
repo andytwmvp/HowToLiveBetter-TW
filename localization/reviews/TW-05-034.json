@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-034",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-034.md",
+  "target_sha256": "c2418985cea7ff667e8c4f9baef653c4786d6c473f07265badb55bcbee324412",
+  "source_reviewed_sha256": "c2418985cea7ff667e8c4f9baef653c4786d6c473f07265badb55bcbee324412",
+  "before_sha256": null,
+  "after_sha256": "c2418985cea7ff667e8c4f9baef653c4786d6c473f07265badb55bcbee324412",
+  "source_bundle_path": "localization/tw-edition/sources/food-consumer-20261220.json",
+  "source_bundle_sha256": "d5c6927d83bb6143fee6e6ee337c35637123a9fdd76aa162c39603ae639f481f",
+  "source_checks": [
+    {
+      "source_id": "fc_gem",
+      "title": "伊犁寶石鑑定所：鑑定服務範圍",
+      "url": "https://yiligem.com.tw/Certificate",
+      "claim": "該鑑定所說明其報告依檢測結果出具，並不提供鑑價服務；其他機構服務範圍須另行確認。",
+      "supporting_passage": "編者摘要：該鑑定所說明其報告依檢測結果出具，並不提供鑑價服務；其他機構服務範圍須另行確認。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關正式資料。"
+    },
+    {
+      "source_id": "cs_collect",
+      "title": "警政署：玉石投資詐騙案例",
+      "url": "https://police.npa.gov.tw/ch/app/data/view?id=1835&module=wg081&serno=fc364ca2-ab59-4444-b8b6-733e16d281a3",
+      "claim": "警方提醒以玉石投資為名的保證獲利詐騙。",
+      "supporting_passage": "編者摘要：警方提醒以玉石投資為名的保證獲利詐騙。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關正式資料。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "個案適用條件及責任須依事實確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "5a3ccc9a0743f91d7fcbd343ef124f7ff2a6824b1b93d98d4ee41328a8d15d5b",
+  "source_ids": [
+    "fc_gem",
+    "cs_collect"
+  ],
+  "frequency_assessment": "未取得可推算台灣個人發生率的資料。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "醫療及法律實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之醫療及法律實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "339594751a7750149fcae54fc7d56becb84cbd75c12a7bee0242d7363c93050d",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "珠寶玉石只認帶 CMA 標誌的檢測報告，併到發證部門官網核一下這家機構",
+    "reader_content_decision": "珠寶鑑定先核對報告與檢測範圍",
+    "excluded_original_content": "不套用原作制度或固定倍數賠償。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "先使用官方服務，費用及時間依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行來源及個案適用條件查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
