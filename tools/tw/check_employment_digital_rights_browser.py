@@ -16,7 +16,7 @@ def check_employment_digital_rights_browser(page, context, url, review):
             for key in keys:
                 article = page.locator("#" + key)
                 assert article.count() == 1, (target, key)
-                for block in body_blocks(items[key]["body"]):
+                for block in body_blocks(items[key]):
                     assert reader_visible_text(block["text"]) in article.text_content(), (target, key)
                 for sid in items[key]["source_ids"]:
                     assert article.locator("a").evaluate_all("(xs,u)=>xs.some(a=>a.href===u)", sources[sid]["url"]), (key, sid)
