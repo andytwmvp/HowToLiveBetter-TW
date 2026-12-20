@@ -1,0 +1,77 @@
+{
+  "id": "TW-09-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-001.md",
+  "target_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
+  "source_reviewed_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
+  "before_sha256": null,
+  "after_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
+  "source_bundle_path": "localization/tw-edition/sources/disaster-public-safety-20261220.json",
+  "source_bundle_sha256": "9c60b7bb5efbf1efae997d859fc469f6cc7ee907068a6385764135dfa9c9dc37",
+  "source_checks": [
+    {
+      "source_id": "tw09_disaster_law",
+      "title": "全國法規資料庫：災害防救法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014",
+      "claim": "第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
+      "supporting_passage": "編者摘要：第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_disaster_info",
+      "title": "我的E政府：防災資訊平臺",
+      "url": "https://www.gov.tw/News_Content_37_764076",
+      "claim": "彙整氣象署、消防署及地方政府的防災與交通資訊入口。",
+      "supporting_passage": "編者摘要：彙整氣象署、消防署及地方政府的防災與交通資訊入口。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律及安全情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d1dd4b0ebe0ee919ee4f6cbbeb3f12d46237093a47079b838941d4f2b6dd69ef",
+  "source_ids": [
+    "tw09_disaster_law",
+    "tw09_disaster_info"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "群裡不轉發不知真假的災情、疫情、警情消息，不 P 圖、不用 AI 造現場圖",
+    "reader_content_decision": "災情訊息先查證，緊急求援不要等轉傳",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依申請及受理單位確認；安全處置應優先。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "第53條於2022-06-15全法修正公布時保留相關規定，依法自公布日起算第三日生效；2025年修正未變更第53條。",
+    "promulgated_at": "2022-06-15",
+    "effective_at": "2022-06-17"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "TW-09-013",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-013.md",
+  "target_sha256": "5d5b1fe3e866b1e0851ae511a122e291e3b1d23bc313170085667eea6013a967",
+  "source_reviewed_sha256": "5d5b1fe3e866b1e0851ae511a122e291e3b1d23bc313170085667eea6013a967",
+  "before_sha256": null,
+  "after_sha256": "5d5b1fe3e866b1e0851ae511a122e291e3b1d23bc313170085667eea6013a967",
+  "source_bundle_path": "localization/tw-edition/sources/disaster-public-safety-20261220.json",
+  "source_bundle_sha256": "9c60b7bb5efbf1efae997d859fc469f6cc7ee907068a6385764135dfa9c9dc37",
+  "source_checks": [
+    {
+      "source_id": "tw09_criminal266",
+      "title": "全國法規資料庫：刑法第266條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=266&pcode=C0000001",
+      "claim": "第266條規範公共場所及電信網路等賭博財物，並有暫時娛樂之物例外。",
+      "supporting_passage": "編者摘要：第266條規範公共場所及電信網路等賭博財物，並有暫時娛樂之物例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_criminal268",
+      "title": "全國法規資料庫：刑法第268條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=268&pcode=C0000001",
+      "claim": "第268條規範意圖營利供給賭博場所或聚眾賭博。",
+      "supporting_passage": "編者摘要：第268條規範意圖營利供給賭博場所或聚眾賭博。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_order_law",
+      "title": "全國法規資料庫：社會秩序維護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067",
+      "claim": "第84條規範非公共或非公眾得出入之職業賭博場所賭博財物。",
+      "supporting_passage": "編者摘要：第84條規範非公共或非公眾得出入之職業賭博場所賭博財物。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律及安全情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d5b9878509d251acc95ec27e0d891388f10fecb79650d283bd4e67c2910c0123",
+  "source_ids": [
+    "tw09_criminal266",
+    "tw09_criminal268",
+    "tw09_order_law"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "麻將、撲克可以打，不抽頭、不當莊、不組局收錢，不玩網絡賭博",
+    "reader_content_decision": "打牌涉及財物時，先確認場所與營利界線",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依申請及受理單位確認；安全處置應優先。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "刑法第266條於2022-01-12修正公布，依中央法規標準法第13條自2022-01-14生效；第268條與社會秩序維護法第84條另依各該條沿革及行為時法。",
+    "promulgated_at": "2022-01-12",
+    "effective_at": "2022-01-14"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "TW-09-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-009.md",
+  "target_sha256": "244a32115a4c7e15ca08e6005f94c134b6c96768876f142926a30d68816baba5",
+  "source_reviewed_sha256": "244a32115a4c7e15ca08e6005f94c134b6c96768876f142926a30d68816baba5",
+  "before_sha256": null,
+  "after_sha256": "244a32115a4c7e15ca08e6005f94c134b6c96768876f142926a30d68816baba5",
+  "source_bundle_path": "localization/tw-edition/sources/disaster-public-safety-20261220.json",
+  "source_bundle_sha256": "9c60b7bb5efbf1efae997d859fc469f6cc7ee907068a6385764135dfa9c9dc37",
+  "source_checks": [
+    {
+      "source_id": "tw09_criminal284",
+      "title": "全國法規資料庫：刑法第284條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=284&pcode=C0000001",
+      "claim": "第284條規範過失傷害及致重傷之刑責。",
+      "supporting_passage": "編者摘要：第284條規範過失傷害及致重傷之刑責。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_waste_law",
+      "title": "環境部：廢棄物清理法",
+      "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=FL015604",
+      "claim": "第27條規範指定清除地區內拋棄菸蒂等行為，第50條規範罰鍰。",
+      "supporting_passage": "編者摘要：第27條規範指定清除地區內拋棄菸蒂等行為，第50條規範罰鍰。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律及安全情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d8265b5e3fd631423052dd7c2fc10415518652f2b606b59bf1174bd47809e866",
+  "source_ids": [
+    "tw09_criminal284",
+    "tw09_waste_law"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "陽臺、窗戶不往外扔任何東西，菸頭、垃圾袋、酒瓶都算",
+    "reader_content_decision": "別從陽臺或窗戶丟東西，先處理墜物風險",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依申請及受理單位確認；安全處置應優先。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "刑法第284條於2019-05-29修正公布，2019-05-31生效。廢棄物清理法第50條於2026-07-15修正公布，適用自2026-07-17起生效之規定；第39條相關部分另定2028-07-15施行，與本文第27條行為不同。",
+    "promulgated_at": "2019-05-29",
+    "effective_at": "2019-05-31"
+  }
+}
