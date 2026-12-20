@@ -1,0 +1,87 @@
+{
+  "id": "TW-22-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch22/TW-22-002.md",
+  "target_sha256": "8b7b3dcc3e150aa07ed31410777edbd0fae2d8d2ced3da545d76fc2d992e9f9d",
+  "source_reviewed_sha256": "8b7b3dcc3e150aa07ed31410777edbd0fae2d8d2ced3da545d76fc2d992e9f9d",
+  "before_sha256": null,
+  "after_sha256": "8b7b3dcc3e150aa07ed31410777edbd0fae2d8d2ced3da545d76fc2d992e9f9d",
+  "source_bundle_path": "localization/tw-edition/sources/venue-safety-followup-20261220.json",
+  "source_bundle_sha256": "9a3b5b16746f9835b8ee6bfafc09d3fa89687b02951ae2ac0453afd4739c70b3",
+  "source_checks": [
+    {
+      "source_id": "tw05_consumer_protection_act",
+      "title": "全國法規資料庫：消費者保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170001",
+      "claim": "第13條規範定型化契約條款明示，第22條要求廣告真實，第43條規範申訴與15日內妥適處理。",
+      "supporting_passage": "編者摘要：第13條規範定型化契約條款明示，第22條要求廣告真實，第43條規範申訴與15日內妥適處理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw05_cpc_dispute_process",
+      "title": "行政院消費者保護會：消費爭議處理程序",
+      "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+      "claim": "可向業者申訴、於上班時間撥1950諮詢或線上申訴與調解。",
+      "supporting_passage": "編者摘要：可向業者申訴、於上班時間撥1950諮詢或線上申訴與調解。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_ylktv",
+      "title": "雲林縣政府：KTV彈性假期計費應充分揭露",
+      "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1246&s=255595",
+      "claim": "以彈性假期計費爭議說明業者應充分揭露計價方式。",
+      "supporting_passage": "編者摘要：以彈性假期計費爭議說明業者應充分揭露計價方式。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f27004dc07b7ed4ece996c38b762e295a766af208146ccb46550cb9fe5049a7b",
+  "source_ids": [
+    "tw05_consumer_protection_act",
+    "tw05_cpc_dispute_process",
+    "tw22_ylktv"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "點單前要價目表，娛樂場所必須明碼標價，不接受「先玩後算」",
+    "reader_content_decision": "唱歌前先確認計費方式，結帳有爭議可申訴",
+    "excluded_original_content": "避免將外國制度或觀察研究結果直接套用個案。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "消費者保護法2015年6月17日修正，個別條文施行依第64條及行政院所定日期。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "TW-22-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch22/TW-22-009.md",
+  "target_sha256": "1619bf4bca2f372db0438a5dc5606c958b5786e8705fbf823bdc03aa5a0d13fa",
+  "source_reviewed_sha256": "1619bf4bca2f372db0438a5dc5606c958b5786e8705fbf823bdc03aa5a0d13fa",
+  "before_sha256": null,
+  "after_sha256": "1619bf4bca2f372db0438a5dc5606c958b5786e8705fbf823bdc03aa5a0d13fa",
+  "source_bundle_path": "localization/tw-edition/sources/venue-safety-followup-20261220.json",
+  "source_bundle_sha256": "9a3b5b16746f9835b8ee6bfafc09d3fa89687b02951ae2ac0453afd4739c70b3",
+  "source_checks": [
+    {
+      "source_id": "tw22_social",
+      "title": "Wang等：社會孤立、孤獨與死亡率統合分析（2023）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37337095/",
+      "claim": "90項前瞻世代研究共2,205,199人，社會孤立與孤獨分別和全死因死亡呈相關。",
+      "supporting_passage": "編者摘要：90項前瞻世代研究共2,205,199人，社會孤立與孤獨分別和全死因死亡呈相關。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_carepoints",
+      "title": "新北市政府：社區照顧關懷據點",
+      "url": "https://lkk.ntpc.gov.tw/home.jsp?id=9539ce925ac3028d",
+      "claim": "提供新北市社區照顧關懷據點資訊，可查詢附近服務。",
+      "supporting_passage": "編者摘要：提供新北市社區照顧關懷據點資訊，可查詢附近服務。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "974629184ceb40d2ffe494610869037044c2e641ff50480dda66ebda571a1cb8",
+  "source_ids": [
+    "tw22_social",
+    "tw22_carepoints"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "value": "90項、2,205,199人；效應值1.32與1.14",
+      "unit": "世代研究與參與者",
+      "period": "2023年發表",
+      "geographic_scope": "多國研究",
+      "population": "前瞻世代研究參與者",
+      "numerator": null,
+      "denominator": "各研究追蹤族群，非台灣人口",
+      "event_definition": "全死因死亡相對關聯，分別比較社會孤立與孤獨",
+      "data_type": "觀察研究統合分析",
+      "source_id": "tw22_social",
+      "accessed_at": "2026-12-20",
+      "limitations": "不同研究定義與調整變項不同，可能有殘餘混雜及反向因果。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "把「定期和人見面」當成健康支出，別隻在心情差時才找人",
+    "reader_content_decision": "平時維持有支持感的人際連結",
+    "excluded_original_content": "避免將外國制度或觀察研究結果直接套用個案。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未作特定法規施行日期主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

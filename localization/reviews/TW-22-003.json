@@ -1,0 +1,87 @@
+{
+  "id": "TW-22-003",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch22/TW-22-003.md",
+  "target_sha256": "641561944cf4aa74f6ff894fb7155dfe4b0bb8a76956f60cc45f3fbbb107cb11",
+  "source_reviewed_sha256": "641561944cf4aa74f6ff894fb7155dfe4b0bb8a76956f60cc45f3fbbb107cb11",
+  "before_sha256": null,
+  "after_sha256": "641561944cf4aa74f6ff894fb7155dfe4b0bb8a76956f60cc45f3fbbb107cb11",
+  "source_bundle_path": "localization/tw-edition/sources/venue-safety-followup-20261220.json",
+  "source_bundle_sha256": "9a3b5b16746f9835b8ee6bfafc09d3fa89687b02951ae2ac0453afd4739c70b3",
+  "source_checks": [
+    {
+      "source_id": "tw22_druglaw",
+      "title": "全國法規資料庫：毒品危害防制條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0000008",
+      "claim": "第8條規範轉讓毒品，第10條規範施用，第31條之1規範特定營業場所通報與防制措施。",
+      "supporting_passage": "編者摘要：第8條規範轉讓毒品，第10條規範施用，第31條之1規範特定營業場所通報與防制措施。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_drugvenue",
+      "title": "全國法規資料庫：特定營業場所執行毒品防制措施辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030054",
+      "claim": "第2、3條界定場所類型、查獲後三年及事先通報例外，並規定地方政府書面通知。",
+      "supporting_passage": "編者摘要：第2、3條界定場所類型、查獲後三年及事先通報例外，並規定地方政府書面通知。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_drughelp",
+      "title": "衛福部：毒品危害防制中心諮詢專線",
+      "url": "https://dep.mohw.gov.tw/domhaoh/cp-4103-83088-107.html",
+      "claim": "0800-770-885提供24小時免費諮詢，地方中心提供轉介服務。",
+      "supporting_passage": "編者摘要：0800-770-885提供24小時免費諮詢，地方中心提供轉介服務。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "647f2967dbee74bc9352b70bc2f3fba28cd071a6173f24fd67fe131d9b86c28d",
+  "source_ids": [
+    "tw22_druglaw",
+    "tw22_drugvenue",
+    "tw22_drughelp"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "場子裡有人遞「東西」就立刻走，容留和提供都不是「幫朋友」",
+    "reader_content_decision": "遇到不明物品或疑似毒品，先離開並求助",
+    "excluded_original_content": "避免將外國制度或觀察研究結果直接套用個案。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "毒品危害防制條例2022年5月4日修正條文自公布日施行；辦法2021年12月6日修正。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
