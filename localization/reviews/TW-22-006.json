@@ -1,0 +1,102 @@
+{
+  "id": "TW-22-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch22/TW-22-006.md",
+  "target_sha256": "74182ff10770aba1568ec91ecea22ca29f89d007531cb561e0eea27b71f99010",
+  "source_reviewed_sha256": "74182ff10770aba1568ec91ecea22ca29f89d007531cb561e0eea27b71f99010",
+  "before_sha256": null,
+  "after_sha256": "74182ff10770aba1568ec91ecea22ca29f89d007531cb561e0eea27b71f99010",
+  "source_bundle_path": "localization/tw-edition/sources/venue-mental-health-20261220.json",
+  "source_bundle_sha256": "a8081ffc8b37460bc4ad407646b1003965600fd97f51c56ab895dd57632436b8",
+  "source_checks": [
+    {
+      "source_id": "tw22_exercise",
+      "title": "Noetel等：運動治療憂鬱症系統性回顧（2024）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38355154/",
+      "claim": "218項試驗共14170人；多種運動較主動對照改善症狀，證據信心低至極低。",
+      "supporting_passage": "編者摘要：218項試驗共14170人；多種運動較主動對照改善症狀，證據信心低至極低。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_dephosp",
+      "title": "臺大醫院：憂鬱症藥品簡介",
+      "url": "https://epaper.ntuh.gov.tw/health/202412/project_3.html",
+      "claim": "憂鬱症需依症狀及功能評估，心理與藥物治療由醫療團隊規劃，不自行停藥。",
+      "supporting_passage": "編者摘要：憂鬱症需依症狀及功能評估，心理與藥物治療由醫療團隊規劃，不自行停藥。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    },
+    {
+      "source_id": "tw22_mohw",
+      "title": "衛福部：心理健康資源彙整表",
+      "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-328-88642-107.html",
+      "claim": "1925安心專線提供全年無休免費心理支持，並列社區心理衛生中心與諮商資源。",
+      "supporting_passage": "編者摘要：1925安心專線提供全年無休免費心理支持，並列社區心理衛生中心與諮商資源。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別醫療需求及場所合法性須由專業人員或主管機關確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "941841f7b8d85d09fc77b64f81cc2f4d86cd8ff2c53086a704aecd1988f94898",
+  "source_ids": [
+    "tw22_exercise",
+    "tw22_dephosp",
+    "tw22_mohw"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [
+    {
+      "value": "218項、14170人",
+      "unit": "隨機試驗與參與者",
+      "period": "2024年發表",
+      "geographic_scope": "多國研究",
+      "population": "符合重度憂鬱症臨床門檻者",
+      "numerator": null,
+      "denominator": "納入試驗參與者，非台灣人口",
+      "event_definition": "憂鬱症狀評分變化，非發生率",
+      "data_type": "系統性回顧與網絡統合分析",
+      "source_id": "tw22_exercise",
+      "accessed_at": "2026-12-20",
+      "limitations": "僅一項試驗低偏差風險，證據信心低至極低；強度關聯不能推算個人效果。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "醫療或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "心情差到抑鬱的程度，就去走或者跑，抗抑鬱的效應量（效果大小）跟強度成正比",
+    "reader_content_decision": "情緒低落可以從活動開始，持續不適時就醫",
+    "excluded_original_content": "避免將外國制度、研究結果或場所特徵直接套用個案。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依實際需求、業者或院所確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇未作特定法規施行日期主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
