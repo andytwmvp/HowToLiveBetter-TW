@@ -299,7 +299,33 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                 for old, new, occurrences in edits:
                     self.assertEqual(expected.count(old), occurrences)
                     expected = expected.replace(old, new, occurrences)
-                self.assertEqual((ROOT / path).read_text(encoding="utf-8"), expected)
+                actual = (ROOT / path).read_text(encoding="utf-8")
+                if path == "locales/zh-TW/book/ch05/README.md":
+                    # Later publications add these exact links in ID order.
+                    # Verify their titles and targets independently before
+                    # replaying the older reader-copy snapshot.
+                    additions = {
+                        "TW-05-007": "信用卡只繳最低金額前先看循環利息與還款方案",
+                        "TW-05-013": "家人看病先確認健保投保身分與給付範圍",
+                        "TW-05-026": "投保車險先分清強制險與第三人責任險",
+                        "TW-05-041": "收到人身保單後先確認契約撤銷期限",
+                        "TW-05-043": "想終止保單先向保險公司確認程序與損失",
+                        "TW-05-044": "確認保單受益人並及早查詢理賠期限",
+                    }
+                    for key, title in additions.items():
+                        line = f"- [{title}]({key}.md)\n"
+                        self.assertEqual(actual.count(line), 1)
+                        actual = actual.replace(line, "", 1)
+                    # Sorting publications may also move historical links.
+                    # Restore their original order using the snapshot itself.
+                    lines = actual.splitlines(keepends=True)
+                    old_lines = [line for line in expected.splitlines(keepends=True) if line.startswith("- [")]
+                    live_lines = [line for line in lines if line.startswith("- [")]
+                    self.assertCountEqual(live_lines, old_lines)
+                    ordered = iter(old_lines)
+                    actual = "".join(next(ordered) if line.startswith("- [") else line for line in lines)
+                    actual = actual.replace("\n\n\n", "\n\n")
+                self.assertEqual(actual, expected)
 
     def test_substantive_reviews_match_runtime_hashes_and_keep_expert_review_pending(self):
         base_register = json.loads(git_bytes(

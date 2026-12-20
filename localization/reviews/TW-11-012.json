@@ -1,0 +1,97 @@
+{
+  "id": "TW-11-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-012.md",
+  "target_sha256": "725b49edd4155089056646d510f082f35de3235251b65ea5683afb51ea59623c",
+  "source_reviewed_sha256": "725b49edd4155089056646d510f082f35de3235251b65ea5683afb51ea59623c",
+  "before_sha256": null,
+  "after_sha256": "725b49edd4155089056646d510f082f35de3235251b65ea5683afb51ea59623c",
+  "source_bundle_path": "localization/tw-edition/sources/employment-digital-rights-20261220.json",
+  "source_bundle_sha256": "f913c6979302a57fd4f20038d81acf4e28868eebdfbde3448deda59c22ada176",
+  "source_checks": [
+    {
+      "source_id": "tw11_labor",
+      "title": "全國法規資料庫：勞動基準法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+      "claim": "第9條之一規定離職後競業禁止四項要件、違反無效及最長二年。",
+      "supporting_passage": "編者摘要：第9條之一規定離職後競業禁止四項要件、違反無效及最長二年。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_labor_rules",
+      "title": "全國法規資料庫：勞動基準法施行細則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030002",
+      "claim": "第7條之一至之三規定書面、合理範圍及補償評估，包含每月補償不低於平均工資50%。",
+      "supporting_passage": "編者摘要：第7條之一至之三規定書面、合理範圍及補償評估，包含每月補償不低於平均工資50%。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_mediation",
+      "title": "勞動部：勞資爭議調解",
+      "url": "https://www.mol.gov.tw/1607/28162/28296/28410/28412/",
+      "claim": "勞資任一方可向勞務提供地的地方政府申請調解。",
+      "supporting_passage": "編者摘要：勞資任一方可向勞務提供地的地方政府申請調解。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_trade_secret",
+      "title": "全國法規資料庫：營業秘密法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080028",
+      "claim": "第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+      "supporting_passage": "編者摘要：第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "19063c3b094df7837728491559d7c67e0a363e207017b98fb2b49049a9ce527a",
+  "source_ids": [
+    "tw11_labor",
+    "tw11_labor_rules",
+    "tw11_mediation",
+    "tw11_trade_secret"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "簽了競業協議，離職後公司不按月給補償就書面催告，滿 3 個月沒給可以解除；沒接觸過商業秘密的崗位可請求確認條款不生效",
+    "reader_content_decision": "離職競業限制須符合法定要件，補償爭議可調解",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "勞動基準法第9條之一於2015-12-16公布，依公布日起算第三日生效；施行細則另於2016-10-07增訂。",
+    "promulgated_at": "2015-12-16",
+    "effective_at": "2015-12-18"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "TW-10-023",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-023.md",
+  "target_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
+  "source_reviewed_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
+  "before_sha256": null,
+  "after_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
+  "source_bundle_path": "localization/tw-edition/sources/family-care-decisions-20261220.json",
+  "source_bundle_sha256": "f09ec365fa2b7e3cd85a3258551f1e8a633f1fec084f19fea8c64f6c16d4cf42",
+  "source_checks": [
+    {
+      "source_id": "tw11_civil",
+      "title": "全國法規資料庫：民法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "claim": "第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "supporting_passage": "編者摘要：第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_laf_family",
+      "title": "法律扶助基金會：離婚協議書重點",
+      "url": "https://www.laf.org.tw/edu-detail/468",
+      "claim": "說明離婚方式及子女扶養、會面交往與財產約定。",
+      "supporting_passage": "編者摘要：說明離婚方式及子女扶養、會面交往與財產約定。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_family_procedure",
+      "title": "司法院：家事程序須知",
+      "url": "https://www.judicial.gov.tw/tw/cp-165-123027-1420b-1.html",
+      "claim": "說明家事調解與裁判程序及調解成立效力。",
+      "supporting_passage": "編者摘要：說明家事調解與裁判程序及調解成立效力。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_domestic_help",
+      "title": "衛福部：家庭暴力求助管道",
+      "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+      "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+      "supporting_passage": "編者摘要：立即危險撥110，113提供保護諮詢、通報與轉介。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "54d876291dd8987881f8dcd89233b0bb56a8e9260984767216703ffdfcee081f",
+  "source_ids": [
+    "tw11_civil",
+    "tw10_laf_family",
+    "tw10_family_procedure",
+    "tw10_domestic_help"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "有未成年孩子的夫妻離婚時，把孩子跟誰、每月撫養費多少、探望的方式和時間都寫進離婚協議：寫得越具體，離婚後越少再打官司",
+    "reader_content_decision": "離婚時以子女利益安排照顧與扶養",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

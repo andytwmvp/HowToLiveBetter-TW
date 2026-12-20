@@ -1,0 +1,77 @@
+{
+  "id": "TW-10-020",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-020.md",
+  "target_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
+  "source_reviewed_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
+  "before_sha256": null,
+  "after_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
+  "source_bundle_path": "localization/tw-edition/sources/family-care-decisions-20261220.json",
+  "source_bundle_sha256": "f09ec365fa2b7e3cd85a3258551f1e8a633f1fec084f19fea8c64f6c16d4cf42",
+  "source_checks": [
+    {
+      "source_id": "tw10_counsel",
+      "title": "衛福部：婚姻諮商與家庭暴力",
+      "url": "https://dep.mohw.gov.tw/DOPS/cp-1160-7993-105.html",
+      "claim": "婚姻諮商可協助溝通，家庭暴力須先處理安全與保護。",
+      "supporting_passage": "編者摘要：婚姻諮商可協助溝通，家庭暴力須先處理安全與保護。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_domestic_help",
+      "title": "衛福部：家庭暴力求助管道",
+      "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+      "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+      "supporting_passage": "編者摘要：立即危險撥110，113提供保護諮詢、通報與轉介。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "080e634ebd1b75388fd8cda8d2cc04830b096ba41d0ee17771e35e35858d275e",
+  "source_ids": [
+    "tw10_counsel",
+    "tw10_domestic_help"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "關係卡在反覆吵架和冷戰裡，兩個人一起去做伴侶治療：乾等著基本不會自己好",
+    "reader_content_decision": "伴侶反覆衝突時先評估安全與諮商需求",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

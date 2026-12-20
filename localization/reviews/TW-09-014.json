@@ -1,0 +1,107 @@
+{
+  "id": "TW-09-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-014.md",
+  "target_sha256": "8032d321b5c14c81b340f3175d042efb64921e9d251f124f8046f0fafc607015",
+  "source_reviewed_sha256": "8032d321b5c14c81b340f3175d042efb64921e9d251f124f8046f0fafc607015",
+  "before_sha256": null,
+  "after_sha256": "8032d321b5c14c81b340f3175d042efb64921e9d251f124f8046f0fafc607015",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-rights-20261220.json",
+  "source_bundle_sha256": "f4287e47ebef3b816bf063d764bff271a3207d7189fbb0a4c6a33b548806eed8",
+  "source_checks": [
+    {
+      "source_id": "tw09_wild_law",
+      "title": "全國法規資料庫：野生動物保育法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0120001",
+      "claim": "第16、18、35、40條分別規範保育類野生動物利用、買賣及相關刑責，另有法定例外。",
+      "supporting_passage": "編者摘要：第16、18、35、40條分別規範保育類野生動物利用、買賣及相關刑責，另有法定例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_wild_list",
+      "title": "林業及自然保育署：陸域保育類野生動物名錄",
+      "url": "https://www.forest.gov.tw/0008324",
+      "claim": "陸域保育類依主管機關公告名錄認定，名錄可能調整。",
+      "supporting_passage": "編者摘要：陸域保育類依主管機關公告名錄認定，名錄可能調整。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_wild_rescue",
+      "title": "林業及自然保育署：發現受傷野生動物",
+      "url": "https://www.forest.gov.tw/0010124",
+      "claim": "發現受傷野生動物可撥1999請地方政府協助，避免自行接觸。",
+      "supporting_passage": "編者摘要：發現受傷野生動物可撥1999請地方政府協助，避免自行接觸。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_heritage_law",
+      "title": "全國法規資料庫：文化資產保存法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=h0170001",
+      "claim": "第85條限制採摘、砍伐或挖掘自然紀念物，第86條規範自然保留區。",
+      "supporting_passage": "編者摘要：第85條限制採摘、砍伐或挖掘自然紀念物，第86條規範自然保留區。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_forest_law",
+      "title": "全國法規資料庫：森林法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0040001",
+      "claim": "森林產物採取及竊取依森林法及相關規定辦理。",
+      "supporting_passage": "編者摘要：森林產物採取及竊取依森林法及相關規定辦理。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "b16a645abefa315c589eac10fd5642181c736d81f657ba2a11cffebed0f62657",
+  "source_ids": [
+    "tw09_wild_law",
+    "tw09_wild_list",
+    "tw09_wild_rescue",
+    "tw09_heritage_law",
+    "tw09_forest_law"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不吃野味，不買賣、不養保護動物當寵物，野蘭花、崖柏、紅豆杉也別挖別買賣",
+    "reader_content_decision": "野生動植物先辨識保育規定，受傷動物通報協助",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "野生動物保育法第19條等於2025-02-18修正公布，依第57條及中央法規標準法第13條自第三日生效。第35、40條於2009-07-08修正，文化資產保存法第85條應另查指定公告與行為時法。",
+    "promulgated_at": "2025-02-18",
+    "effective_at": "2025-02-20"
+  }
+}

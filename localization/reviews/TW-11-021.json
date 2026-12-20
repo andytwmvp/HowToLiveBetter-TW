@@ -1,0 +1,77 @@
+{
+  "id": "TW-11-021",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-021.md",
+  "target_sha256": "a760d5ae00580e7914d3edaeb9f4bf1a313143f30497a4322052362ee21c5dba",
+  "source_reviewed_sha256": "a760d5ae00580e7914d3edaeb9f4bf1a313143f30497a4322052362ee21c5dba",
+  "before_sha256": null,
+  "after_sha256": "a760d5ae00580e7914d3edaeb9f4bf1a313143f30497a4322052362ee21c5dba",
+  "source_bundle_path": "localization/tw-edition/sources/digital-service-safety-20261220.json",
+  "source_bundle_sha256": "c86e095fcb7a239f349a2404022717f511bcae0986303a0affd256ebb5da7e5a",
+  "source_checks": [
+    {
+      "source_id": "tw11_criminal",
+      "title": "全國法規資料庫：中華民國刑法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "claim": "第358至360條規範無故入侵、變更電磁紀錄及妨礙電腦等行為，須分別符合各條要件。",
+      "supporting_passage": "編者摘要：第358至360條規範無故入侵、變更電磁紀錄及妨礙電腦等行為，須分別符合各條要件。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_cert_policy",
+      "title": "TWCERT/CC：漏洞揭露政策",
+      "url": "https://www.twcert.org.tw/tw/dl-365-89f30879c74a49d38509c6ccb47d2a6b.html",
+      "claim": "TWCERT/CC 說明漏洞通報與廠商間的協調角色，並提供通報聯絡方式。",
+      "supporting_passage": "編者摘要：TWCERT/CC 說明漏洞通報與廠商間的協調角色，並提供通報聯絡方式。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "81d7bfe2d4cafbeed5d98251907ed0288b98098fe1b0ff0585ef54acefed91cd",
+  "source_ids": [
+    "tw11_criminal",
+    "tw11_cert_policy"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不幫人發起 DDoS 流量攻擊，不賣、不租「壓力測試」打流量平臺，打遊戲輸了也別去打對方的服務器",
+    "reader_content_decision": "網路服務遭流量妨礙時停止協助並通報",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

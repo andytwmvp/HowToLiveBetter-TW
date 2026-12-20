@@ -1,0 +1,87 @@
+{
+  "id": "TW-11-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-004.md",
+  "target_sha256": "9a6c24d18d189333a1bad440886d8fff9d25cb83b4ed80a90c0113b99df2da7c",
+  "source_reviewed_sha256": "9a6c24d18d189333a1bad440886d8fff9d25cb83b4ed80a90c0113b99df2da7c",
+  "before_sha256": null,
+  "after_sha256": "9a6c24d18d189333a1bad440886d8fff9d25cb83b4ed80a90c0113b99df2da7c",
+  "source_bundle_path": "localization/tw-edition/sources/platform-digital-rights-20261220.json",
+  "source_bundle_sha256": "45aee9caf01d2c0fdbcff7a2d2367f5b2860fc42ebf365ce0417b6e53e565bdd",
+  "source_checks": [
+    {
+      "source_id": "tw11_privacy",
+      "title": "全國法規資料庫：個人資料保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+      "claim": "第5、8、9、19、20條規範目的必要性、告知、蒐集及利用，第51條有特定例外。",
+      "supporting_passage": "編者摘要：第5、8、9、19、20條規範目的必要性、告知、蒐集及利用，第51條有特定例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_copyright",
+      "title": "全國法規資料庫：著作權法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+      "claim": "第10條之一、第11條、第22條、第28條及第87條分別規範保護範圍、職務著作、利用及特定侵權行為。",
+      "supporting_passage": "編者摘要：第10條之一、第11條、第22條、第28條及第87條分別規範保護範圍、職務著作、利用及特定侵權行為。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_criminal",
+      "title": "全國法規資料庫：中華民國刑法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "claim": "第30、339、358至360條規範幫助、詐欺及電腦使用犯罪，各須符合構成要件。",
+      "supporting_passage": "編者摘要：第30、339、358至360條規範幫助、詐欺及電腦使用犯罪，各須符合構成要件。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "28322d9cd501c7abee6e3e909b8b211ad2e424c180e12f9a57876a51e3fdbb19",
+  "source_ids": [
+    "tw11_privacy",
+    "tw09_copyright",
+    "tw11_criminal"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "爬蟲只爬無需登錄的公開頁面，不繞反爬、不碰個人信息，爬到的數據不賣",
+    "reader_content_decision": "蒐集公開網頁資料前確認個資與使用範圍",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

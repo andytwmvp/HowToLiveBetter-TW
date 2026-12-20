@@ -1,0 +1,107 @@
+{
+  "id": "TW-10-018",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-018.md",
+  "target_sha256": "4a196ba0f5e72ca079df4d9d1df2b7c7284603aa81947e229004d7c18e90f97d",
+  "source_reviewed_sha256": "4a196ba0f5e72ca079df4d9d1df2b7c7284603aa81947e229004d7c18e90f97d",
+  "before_sha256": null,
+  "after_sha256": "4a196ba0f5e72ca079df4d9d1df2b7c7284603aa81947e229004d7c18e90f97d",
+  "source_bundle_path": "localization/tw-edition/sources/family-legal-safety-20261220.json",
+  "source_bundle_sha256": "8006ba99023f7d3b34642fee7e437d539aa977c8db0cf4724b6f91e95041acb6",
+  "source_checks": [
+    {
+      "source_id": "tw10_family_law",
+      "title": "全國法規資料庫：司法院釋字第七四八號解釋施行法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008",
+      "claim": "第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+      "supporting_passage": "編者摘要：第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_civil",
+      "title": "全國法規資料庫：民法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "claim": "第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "supporting_passage": "編者摘要：第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_guardian",
+      "title": "司法院：意定監護契約公證參考流程",
+      "url": "https://www.judicial.gov.tw/tw/dl-85355-e70472d6a3dd4ddbb7dd02f9f6aec66a.html",
+      "claim": "意定監護契約訂立或變更須由公證人作成公證書。",
+      "supporting_passage": "編者摘要：意定監護契約訂立或變更須由公證人作成公證書。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_will",
+      "title": "司法院：公證遺囑常見問答",
+      "url": "https://www.judicial.gov.tw/tw/lp-1303-1-3-20.html",
+      "claim": "公證遺囑應由遺囑人及兩名適格見證人等依程序辦理，須注意特留分。",
+      "supporting_passage": "編者摘要：公證遺囑應由遺囑人及兩名適格見證人等依程序辦理，須注意特留分。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_patient",
+      "title": "全國法規資料庫：病人自主權利法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020189",
+      "claim": "第5、6條規範告知與同意，第10條規範醫療委任代理人。",
+      "supporting_passage": "編者摘要：第5、6條規範告知與同意，第10條規範醫療委任代理人。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "8221466eadff894fe9139a4f4021fe347770c684ee7c1f34265d57bb33c4b75d",
+  "source_ids": [
+    "tw10_family_law",
+    "tw11_civil",
+    "tw10_guardian",
+    "tw10_will",
+    "tw10_patient"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "同性伴侶趁兩個人都清醒，辦好授權委託、意定監護和遺囑：法律上你們不是近親屬，不辦就沒有簽字權和繼承權",
+    "reader_content_decision": "同性伴侶依登記狀態安排醫療與財產事務",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

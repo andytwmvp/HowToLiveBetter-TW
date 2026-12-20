@@ -1,0 +1,87 @@
+{
+  "id": "TW-05-013",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-013.md",
+  "target_sha256": "b8c94b29e5a662def34cc00059422727473a98a5a6b20f2bad0fc5b63de7e408",
+  "source_reviewed_sha256": "b8c94b29e5a662def34cc00059422727473a98a5a6b20f2bad0fc5b63de7e408",
+  "before_sha256": null,
+  "after_sha256": "b8c94b29e5a662def34cc00059422727473a98a5a6b20f2bad0fc5b63de7e408",
+  "source_bundle_path": "localization/tw-edition/sources/financial-insurance-20261220.json",
+  "source_bundle_sha256": "6787d9c01a49de0908d341da97b72d963dfa17513838a1376040c9c0e6c5455e",
+  "source_checks": [
+    {
+      "source_id": "nhiact",
+      "title": "全民健康保險法：投保身分與投保金額",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001",
+      "claim": "第2、10至12及40條規定投保身分、眷屬與醫療給付。",
+      "supporting_passage": "編者摘要：第2、10至12及40條規定投保身分、眷屬與醫療給付。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "nhi_class_priority_2025",
+      "title": "健保署：投保身分、類別順位及眷屬資格",
+      "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+      "claim": "說明投保順位及無職業眷屬資格。",
+      "supporting_passage": "編者摘要：說明投保順位及無職業眷屬資格。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_nhi_counter_20261220",
+      "title": "健保署：健保櫃檯介紹",
+      "url": "https://www.nhi.gov.tw/ch/np-4107-1.html",
+      "claim": "健保快易通提供投保紀錄與承保服務。",
+      "supporting_passage": "編者摘要：健保快易通提供投保紀錄與承保服務。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣金融與社會保險制度獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與適用限制。",
+  "limits": [
+    "金融及保險個案仍需專業確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f3d518400a13feaa7a7d8611c17c002afd7a316c9373590c1d0559796b9e43d3",
+  "source_ids": [
+    "nhiact",
+    "nhi_class_priority_2025",
+    "finance_nhi_counter_20261220"
+  ],
+  "frequency_assessment": "本篇說明制度及決策流程，未找到可代表個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融、保險及相關法律專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "在醫保 App 上辦一次家庭共濟綁定，職工醫保個人賬戶的錢就能給配偶、父母、子女看病買藥",
+    "reader_content_decision": "家人看病先確認健保投保身分與給付範圍",
+    "excluded_original_content": "不沿用外地制度及期限。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依契約與服務確認成本及期限。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

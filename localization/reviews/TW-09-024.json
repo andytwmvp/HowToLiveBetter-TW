@@ -1,0 +1,87 @@
+{
+  "id": "TW-09-024",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-024.md",
+  "target_sha256": "fd66831b5ce186d31b22375f46b64f385842ab650bf2883f9d63ae473b84ff32",
+  "source_reviewed_sha256": "fd66831b5ce186d31b22375f46b64f385842ab650bf2883f9d63ae473b84ff32",
+  "before_sha256": null,
+  "after_sha256": "fd66831b5ce186d31b22375f46b64f385842ab650bf2883f9d63ae473b84ff32",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-rights-20261220.json",
+  "source_bundle_sha256": "f4287e47ebef3b816bf063d764bff271a3207d7189fbb0a4c6a33b548806eed8",
+  "source_checks": [
+    {
+      "source_id": "tw09_copyright",
+      "title": "全國法規資料庫：著作權法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+      "claim": "第22、26條之一、28、65條規範重製、公開傳輸、改作及合理使用判斷。",
+      "supporting_passage": "編者摘要：第22、26條之一、28、65條規範重製、公開傳輸、改作及合理使用判斷。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_link_faq",
+      "title": "智慧財產局：分享影片的著作權問題",
+      "url": "https://www.tipo.gov.tw/tw/copyright/773-4956.html",
+      "claim": "單純提供合法影片超連結與自行上傳影片涉及的利用行為不同。",
+      "supporting_passage": "編者摘要：單純提供合法影片超連結與自行上傳影片涉及的利用行為不同。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_piracy_link",
+      "title": "智慧財產局：分享盜版連結的風險",
+      "url": "https://www.tipo.gov.tw/tw/tipo1/424-80940.html",
+      "claim": "明知連結為盜版內容而分享給公眾，可能涉及共同侵權責任。",
+      "supporting_passage": "編者摘要：明知連結為盜版內容而分享給公眾，可能涉及共同侵權責任。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "817863a2f65c7221e49ea49f76e3b1c3c7eeeb05a90761726fee9fe3f61a16be",
+  "source_ids": [
+    "tw09_copyright",
+    "tw09_link_faq",
+    "tw09_piracy_link"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "漢化漫畫、搬運影視劇、分享網盤資源和盜版電子書，不收錢也是侵權；掛廣告、收會員費就可能判刑",
+    "reader_content_decision": "分享影音與電子書前，先確認授權方式",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "著作權法第65條於2014-01-22修正公布，依第117條及中央法規標準法第13條自第三日生效。2022-05-04公布之第91、91條之一、100等修正施行日期未定，刑責依現行有效條文。",
+    "promulgated_at": "2014-01-22",
+    "effective_at": "2014-01-24"
+  }
+}

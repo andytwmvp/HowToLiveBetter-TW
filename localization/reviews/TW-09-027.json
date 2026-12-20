@@ -1,0 +1,87 @@
+{
+  "id": "TW-09-027",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-027.md",
+  "target_sha256": "26d4ce65ba99ab10994f16d7eb90dc5db78917eb2e96f956805ada5ceffac7e6",
+  "source_reviewed_sha256": "26d4ce65ba99ab10994f16d7eb90dc5db78917eb2e96f956805ada5ceffac7e6",
+  "before_sha256": null,
+  "after_sha256": "26d4ce65ba99ab10994f16d7eb90dc5db78917eb2e96f956805ada5ceffac7e6",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-rights-20261220.json",
+  "source_bundle_sha256": "f4287e47ebef3b816bf063d764bff271a3207d7189fbb0a4c6a33b548806eed8",
+  "source_checks": [
+    {
+      "source_id": "tw09_fish_law",
+      "title": "全國法規資料庫：漁業法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050001",
+      "claim": "第44、45、48條規範採捕、漁區漁期、保育區及禁止方法，並有研究許可例外。",
+      "supporting_passage": "編者摘要：第44、45、48條規範採捕、漁區漁期、保育區及禁止方法，並有研究許可例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_fishing_port",
+      "title": "全國法規資料庫：漁港法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050010",
+      "claim": "第18條規範漁港採捕限制及公告開放垂釣區域。",
+      "supporting_passage": "編者摘要：第18條規範漁港採捕限制及公告開放垂釣區域。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_fishing_port_info",
+      "title": "漁業署：漁港垂釣與漁獲販售",
+      "url": "https://www.fa.gov.tw/view.php?font-size=m&id=1618&theme=Press_release",
+      "claim": "漁港須依公告區域與措施垂釣，營利經營漁業另須核准。",
+      "supporting_passage": "編者摘要：漁港須依公告區域與措施垂釣，營利經營漁業另須核准。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "37869299768a40473d5ef208ccdd6b9c8d7965986d9a344acc546297959e496c",
+  "source_ids": [
+    "tw09_fish_law",
+    "tw09_fishing_port",
+    "tw09_fishing_port_info"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "捕魚、釣魚時，禁漁期和禁漁區不下網，任何時候都不電魚、毒魚、炸魚，不用禁用漁具",
+    "reader_content_decision": "休閒釣魚前查禁漁公告與漁港規定",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "漁業法第44條於2013-08-21修正公布，依第71條及中央法規標準法第13條自第三日生效。漁港法第18條於2006-01-27修正公布，適用時另查地方公告。",
+    "promulgated_at": "2013-08-21",
+    "effective_at": "2013-08-23"
+  }
+}

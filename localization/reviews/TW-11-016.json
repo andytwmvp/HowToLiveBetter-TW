@@ -1,0 +1,97 @@
+{
+  "id": "TW-11-016",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-016.md",
+  "target_sha256": "2aebcae633c37e4b8286579a1c30614bce28573c7604e33f89991f8fdb2f20ef",
+  "source_reviewed_sha256": "2aebcae633c37e4b8286579a1c30614bce28573c7604e33f89991f8fdb2f20ef",
+  "before_sha256": null,
+  "after_sha256": "2aebcae633c37e4b8286579a1c30614bce28573c7604e33f89991f8fdb2f20ef",
+  "source_bundle_path": "localization/tw-edition/sources/digital-service-safety-20261220.json",
+  "source_bundle_sha256": "c86e095fcb7a239f349a2404022717f511bcae0986303a0affd256ebb5da7e5a",
+  "source_checks": [
+    {
+      "source_id": "tw11_acs_law",
+      "title": "全國法規資料庫：資通安全管理法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+      "claim": "第3條定義公務機關及特定非公務機關，相關義務須依納管身分與規定判斷。",
+      "supporting_passage": "編者摘要：第3條定義公務機關及特定非公務機關，相關義務須依納管身分與規定判斷。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_acs_levels",
+      "title": "全國法規資料庫：資通安全責任等級分級辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+      "claim": "依責任等級及附表規定應辦事項，附表十為資通系統防護基準。",
+      "supporting_passage": "編者摘要：依責任等級及附表規定應辦事項，附表十為資通系統防護基準。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_acs_logs",
+      "title": "資通安全署：資通安全責任等級分級辦法常見問題",
+      "url": "https://moda.gov.tw/ACS/laws/faq/04/638",
+      "claim": "第4.12題說明機關日誌留存政策及至少6個月的要求。",
+      "supporting_passage": "編者摘要：第4.12題說明機關日誌留存政策及至少6個月的要求。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_privacy",
+      "title": "全國法規資料庫：個人資料保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+      "claim": "第5、19、20條規範蒐集及利用的必要範圍與合法依據。",
+      "supporting_passage": "編者摘要：第5、19、20條規範蒐集及利用的必要範圍與合法依據。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "7b4819cb89644c60f09363848450e3e96d34ee9f9bef3d18cc2730b7ef6218e4",
+  "source_ids": [
+    "tw11_acs_law",
+    "tw11_acs_levels",
+    "tw11_acs_logs",
+    "tw11_privacy"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "網站、App 上線前先做 ICP 備案，按等級保護要求留 6 個月以上日誌",
+    "reader_content_decision": "網站上線前確認資安義務與日誌保存範圍",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

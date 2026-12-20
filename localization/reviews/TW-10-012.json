@@ -1,0 +1,77 @@
+{
+  "id": "TW-10-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-012.md",
+  "target_sha256": "66911e6b6622fdcda506e8734ec85fa770aa82ed8a8e791019fe809947f63071",
+  "source_reviewed_sha256": "66911e6b6622fdcda506e8734ec85fa770aa82ed8a8e791019fe809947f63071",
+  "before_sha256": null,
+  "after_sha256": "66911e6b6622fdcda506e8734ec85fa770aa82ed8a8e791019fe809947f63071",
+  "source_bundle_path": "localization/tw-edition/sources/family-legal-safety-20261220.json",
+  "source_bundle_sha256": "8006ba99023f7d3b34642fee7e437d539aa977c8db0cf4724b6f91e95041acb6",
+  "source_checks": [
+    {
+      "source_id": "tw11_civil",
+      "title": "全國法規資料庫：民法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "claim": "第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "supporting_passage": "編者摘要：第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_family_law",
+      "title": "全國法規資料庫：司法院釋字第七四八號解釋施行法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008",
+      "claim": "第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+      "supporting_passage": "編者摘要：第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "741ea23bc1a468bbe398ec5559170c372b567f857bdd6f5d0c65405e06c0de80",
+  "source_ids": [
+    "tw11_civil",
+    "tw10_family_law"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "配偶一方大額借的錢，你沒簽字也沒追認，不自動變成你的債",
+    "reader_content_decision": "配偶借款先分清個人債務與家庭生活費",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

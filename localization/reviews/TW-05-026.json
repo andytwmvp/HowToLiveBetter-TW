@@ -1,0 +1,87 @@
+{
+  "id": "TW-05-026",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-026.md",
+  "target_sha256": "e83840e10930923c817ec12944d56b1567ffe13196306180ba38f12fd3e54628",
+  "source_reviewed_sha256": "e83840e10930923c817ec12944d56b1567ffe13196306180ba38f12fd3e54628",
+  "before_sha256": null,
+  "after_sha256": "e83840e10930923c817ec12944d56b1567ffe13196306180ba38f12fd3e54628",
+  "source_bundle_path": "localization/tw-edition/sources/financial-insurance-20261220.json",
+  "source_bundle_sha256": "6787d9c01a49de0908d341da97b72d963dfa17513838a1376040c9c0e6c5455e",
+  "source_checks": [
+    {
+      "source_id": "finance_motor_law_20261220",
+      "title": "全國法規資料庫：強制汽車責任保險法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390060",
+      "claim": "第7、27、32條規定給付項目及與賠償之關係。",
+      "supporting_passage": "編者摘要：第7、27、32條規定給付項目及與賠償之關係。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_motor_standard_20261220",
+      "title": "全國法規資料庫：強制汽車責任保險給付標準",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390067",
+      "claim": "第2、3、6、7條規定醫療、失能、死亡給付，115年5月29日修正，7月1日施行。",
+      "supporting_passage": "編者摘要：第2、3、6、7條規定醫療、失能、死亡給付，115年5月29日修正，7月1日施行。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_auto_contract_20261220",
+      "title": "金管會：自用汽車保險定型化契約範本",
+      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL047990",
+      "claim": "第三人責任保險條款區分傷害責任、財損及保險金額。",
+      "supporting_passage": "編者摘要：第三人責任保險條款區分傷害責任、財損及保險金額。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣金融與社會保險制度獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與適用限制。",
+  "limits": [
+    "金融及保險個案仍需專業確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "eeffb07481dc6b675daf49d11bf75c2a556d92c153dcd1163aec1cb33df123df",
+  "source_ids": [
+    "finance_motor_law_20261220",
+    "finance_motor_standard_20261220",
+    "finance_auto_contract_20261220"
+  ],
+  "frequency_assessment": "本篇說明制度及決策流程，未找到可代表個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融、保險及相關法律專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "三者險買夠：交強險限額全國統一且不高，超出的部分從你自己家裡出",
+    "reader_content_decision": "投保車險先分清強制險與第三人責任險",
+    "excluded_original_content": "不沿用外地制度及期限。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依契約與服務確認成本及期限。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "強制汽車責任保險給付標準於2026年5月29日修正發布，7月1日施行；依事故發生日期確認適用版本。",
+    "promulgated_at": "2026-05-29",
+    "effective_at": "2026-07-01"
+  }
+}

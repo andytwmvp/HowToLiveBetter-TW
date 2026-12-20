@@ -1,0 +1,97 @@
+{
+  "id": "TW-05-007",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-007.md",
+  "target_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
+  "source_reviewed_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
+  "before_sha256": null,
+  "after_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
+  "source_bundle_path": "localization/tw-edition/sources/financial-insurance-20261220.json",
+  "source_bundle_sha256": "6787d9c01a49de0908d341da97b72d963dfa17513838a1376040c9c0e6c5455e",
+  "source_checks": [
+    {
+      "source_id": "finance_card_contract_20261220",
+      "title": "金管會銀行局：信用卡定型化契約範本",
+      "url": "https://law.banking.gov.tw/chi/FLAW/PrintFLAW02.aspx?lsid=FL006555",
+      "claim": "第十四、十五條說明最低應繳金額、循環信用與利息。",
+      "supporting_passage": "編者摘要：第十四、十五條說明最低應繳金額、循環信用與利息。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_bank_rate_20261220",
+      "title": "全國法規資料庫：銀行法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380001",
+      "claim": "第47條之1規定信用卡循環信用利率上限。",
+      "supporting_passage": "編者摘要：第47條之1規定信用卡循環信用利率上限。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_apr_20261220",
+      "title": "金管會銀行局：消費者信用交易總費用年百分率計算標準",
+      "url": "https://law.banking.gov.tw/Chi/FLAW/PrintFLAW02.aspx?kw=&lsid=FL036733",
+      "claim": "第5、6條說明消費者信用交易及總費用年百分率範圍。",
+      "supporting_passage": "編者摘要：第5、6條說明消費者信用交易及總費用年百分率範圍。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_consumer_law_20261220",
+      "title": "金管會：金融消費者保護法",
+      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000206",
+      "claim": "第13條規定先向業者申訴、三十日處理及六十日申請評議。",
+      "supporting_passage": "編者摘要：第13條規定先向業者申訴、三十日處理及六十日申請評議。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣金融與社會保險制度獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與適用限制。",
+  "limits": [
+    "金融及保險個案仍需專業確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d3b6103695ad8ef0db5724bf97f465ec421a19944103306f2cba4c1106f86977",
+  "source_ids": [
+    "finance_card_contract_20261220",
+    "finance_bank_rate_20261220",
+    "finance_apr_20261220",
+    "finance_consumer_law_20261220"
+  ],
+  "frequency_assessment": "本篇說明制度及決策流程，未找到可代表個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融、保險及相關法律專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不用信用卡最低還款，不為消費開分期或消費貸；非借不可，先把利息換成年化利率再比",
+    "reader_content_decision": "信用卡只繳最低金額前先看循環利息與還款方案",
+    "excluded_original_content": "不沿用外地制度及期限。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依契約與服務確認成本及期限。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
