@@ -1,0 +1,87 @@
+{
+  "id": "TW-11-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-015.md",
+  "target_sha256": "e1a9822be9b44e640a57381a88054b9ed1e25eb8b1abf9a3ec7c81cd9f4ba888",
+  "source_reviewed_sha256": "e1a9822be9b44e640a57381a88054b9ed1e25eb8b1abf9a3ec7c81cd9f4ba888",
+  "before_sha256": null,
+  "after_sha256": "e1a9822be9b44e640a57381a88054b9ed1e25eb8b1abf9a3ec7c81cd9f4ba888",
+  "source_bundle_path": "localization/tw-edition/sources/platform-digital-rights-20261220.json",
+  "source_bundle_sha256": "45aee9caf01d2c0fdbcff7a2d2367f5b2860fc42ebf365ce0417b6e53e565bdd",
+  "source_checks": [
+    {
+      "source_id": "tw11_privacy",
+      "title": "全國法規資料庫：個人資料保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+      "claim": "第5、8、9、19、20條規範目的必要性、告知、蒐集及利用，第51條有特定例外。",
+      "supporting_passage": "編者摘要：第5、8、9、19、20條規範目的必要性、告知、蒐集及利用，第51條有特定例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_child_privacy",
+      "title": "個人資料保護委員會籌備處：未成年學童個資告知",
+      "url": "https://www.pdpc.gov.tw/News_Content/101/395/",
+      "claim": "蒐集學童資料時告知應符合年齡與理解能力，以同意為依據時須注意有效同意。",
+      "supporting_passage": "編者摘要：蒐集學童資料時告知應符合年齡與理解能力，以同意為依據時須注意有效同意。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_civil",
+      "title": "全國法規資料庫：民法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "claim": "第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。",
+      "supporting_passage": "編者摘要：第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "b0e5b0ba9a9f61cecd39406b6e60a534e38d85b117716f045f5fcb1f6a5472da",
+  "source_ids": [
+    "tw11_privacy",
+    "tw11_child_privacy",
+    "tw11_civil"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "做 App 只收業務必需的個人信息，14 歲以下要監護人同意，隱私政策寫清楚",
+    "reader_content_decision": "開發 App 只蒐集必要個資並清楚告知",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

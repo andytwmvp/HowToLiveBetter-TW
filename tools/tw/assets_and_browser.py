@@ -317,6 +317,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_public_career_paths_browser(page,context,url,review))
             from check_venue_safety_followup_browser import check_venue_safety_followup_browser
             result['checks'].extend(check_venue_safety_followup_browser(page,context,url,review))
+            from check_platform_digital_rights_browser import check_platform_digital_rights_browser
+            result['checks'].extend(check_platform_digital_rights_browser(page,context,url,review))
             from check_employment_digital_rights_browser import check_employment_digital_rights_browser
             result['checks'].extend(check_employment_digital_rights_browser(page,context,url,review))
             from check_consumer_rights_browser import check_consumer_rights_browser

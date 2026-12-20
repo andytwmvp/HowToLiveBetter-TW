@@ -1,0 +1,107 @@
+{
+  "id": "TW-11-003",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-003.md",
+  "target_sha256": "45c87b2ed647c9c06fbf93c3a4d231053977129b47c94ca3871c6682b694af8f",
+  "source_reviewed_sha256": "45c87b2ed647c9c06fbf93c3a4d231053977129b47c94ca3871c6682b694af8f",
+  "before_sha256": null,
+  "after_sha256": "45c87b2ed647c9c06fbf93c3a4d231053977129b47c94ca3871c6682b694af8f",
+  "source_bundle_path": "localization/tw-edition/sources/platform-digital-rights-20261220.json",
+  "source_bundle_sha256": "45aee9caf01d2c0fdbcff7a2d2367f5b2860fc42ebf365ce0417b6e53e565bdd",
+  "source_checks": [
+    {
+      "source_id": "tw11_culture_ticket",
+      "title": "全國法規資料庫：文化創意產業發展法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170075",
+      "claim": "第10條之一規範藝文表演票券加價販售及以不正方式購票取得憑證。",
+      "supporting_passage": "編者摘要：第10條之一規範藝文表演票券加價販售及以不正方式購票取得憑證。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_sport_ticket",
+      "title": "全國法規資料庫：運動產業發展條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0120056",
+      "claim": "第24條之一規範運動賽事或活動票券加價販售及不正購票。",
+      "supporting_passage": "編者摘要：第24條之一規範運動賽事或活動票券加價販售及不正購票。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_order_law",
+      "title": "全國法規資料庫：社會秩序維護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067",
+      "claim": "第64條規範非供自用購買運輸、遊樂票券而轉售圖利。",
+      "supporting_passage": "編者摘要：第64條規範非供自用購買運輸、遊樂票券而轉售圖利。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_fair_trade",
+      "title": "全國法規資料庫：公平交易法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150002",
+      "claim": "第21條禁止事業為影響交易決定之虛偽不實或引人錯誤表示，第25條規範其他足以影響交易秩序之欺罔或顯失公平行為。",
+      "supporting_passage": "編者摘要：第21條禁止事業為影響交易決定之虛偽不實或引人錯誤表示，第25條規範其他足以影響交易秩序之欺罔或顯失公平行為。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_criminal",
+      "title": "全國法規資料庫：中華民國刑法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "claim": "第30、339、358至360條規範幫助、詐欺及電腦使用犯罪，各須符合構成要件。",
+      "supporting_passage": "編者摘要：第30、339、358至360條規範幫助、詐欺及電腦使用犯罪，各須符合構成要件。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "dd26d88f11a9e95471f5d71a20b305f9ab5af4f0300bcdbde7c4dcae46c364a5",
+  "source_ids": [
+    "tw11_culture_ticket",
+    "tw11_sport_ticket",
+    "tw09_order_law",
+    "tw11_fair_trade",
+    "tw11_criminal"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不寫、不賣搶票、秒殺、刷單、薅羊毛腳本，哪怕只是「自動化點按鈕」",
+    "reader_content_decision": "代購票券與優惠前確認規則及交易風險",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "文化創意產業發展法第10條之一於2023-05-31公布，2023-06-02生效。運動賽事適用另行查核的運動產業發展條例。",
+    "promulgated_at": "2023-05-31",
+    "effective_at": "2023-06-02"
+  }
+}
