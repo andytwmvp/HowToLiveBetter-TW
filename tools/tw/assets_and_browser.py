@@ -317,6 +317,24 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_public_career_paths_browser(page,context,url,review))
             from check_venue_safety_followup_browser import check_venue_safety_followup_browser
             result['checks'].extend(check_venue_safety_followup_browser(page,context,url,review))
+            from check_investment_risk_browser import check_investment_risk_browser
+            result['checks'].extend(check_investment_risk_browser(page,context,url,review))
+            from check_household_finance_browser import check_household_finance_browser
+            result['checks'].extend(check_household_finance_browser(page,context,url,review))
+            from check_food_consumer_browser import check_food_consumer_browser
+            result['checks'].extend(check_food_consumer_browser(page,context,url,review))
+            from check_consumer_savings_browser import check_consumer_savings_browser
+            result['checks'].extend(check_consumer_savings_browser(page,context,url,review))
+            from check_consumer_time_browser import check_consumer_time_browser
+            result['checks'].extend(check_consumer_time_browser(page,context,url,review))
+            from check_daily_time_browser import check_daily_time_browser
+            result['checks'].extend(check_daily_time_browser(page,context,url,review))
+            from check_habits_decisions_browser import check_habits_decisions_browser
+            result['checks'].extend(check_habits_decisions_browser(page,context,url,review))
+            from check_work_planning_browser import check_work_planning_browser
+            result['checks'].extend(check_work_planning_browser(page,context,url,review))
+            from check_planning_decisions_browser import check_planning_decisions_browser
+            result['checks'].extend(check_planning_decisions_browser(page,context,url,review))
             from check_financial_insurance_browser import check_financial_insurance_browser
             result['checks'].extend(check_financial_insurance_browser(page,context,url,review))
             from check_family_care_decisions_browser import check_family_care_decisions_browser

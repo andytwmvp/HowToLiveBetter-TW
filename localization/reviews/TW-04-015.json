@@ -1,0 +1,95 @@
+{
+  "id": "TW-04-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch04/TW-04-015.md",
+  "target_sha256": "cf6c25dffbf906f34e65a4844a00ac63c808fb17ee49fbd6e5d872f307b01a55",
+  "source_reviewed_sha256": "cf6c25dffbf906f34e65a4844a00ac63c808fb17ee49fbd6e5d872f307b01a55",
+  "before_sha256": null,
+  "after_sha256": "cf6c25dffbf906f34e65a4844a00ac63c808fb17ee49fbd6e5d872f307b01a55",
+  "source_bundle_path": "localization/tw-edition/sources/daily-time-20261220.json",
+  "source_bundle_sha256": "07bd8fa9e96c82f45891e110068c7f0d26388f83eb5a3e7ae26eac7759b29038",
+  "source_checks": [
+    {
+      "source_id": "time_screen_trial_2023",
+      "title": "Zimmermann 與 Sobolev：手機時間限制試驗",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36577008/",
+      "claim": "112人的數週試驗發現灰階與設定目標可減少螢幕時間，未發現即時幸福感與學業效果。",
+      "supporting_passage": "編者摘要：112人的數週試驗發現灰階與設定目標可減少螢幕時間，未發現即時幸福感與學業效果。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、調查或主管機關與產品文件。"
+    },
+    {
+      "source_id": "time_twnic_2026",
+      "title": "2026 台灣網路報告：短影音使用習慣",
+      "url": "https://report.twnic.tw/2026/assets/download/TWNIC_TaiwanInternetReport_2026_CH_all.pdf",
+      "claim": "全國18歲以上雙底冊電話調查加權後，81.91%近三個月看過短影音，不能視為過度使用比例。",
+      "supporting_passage": "編者摘要：全國18歲以上雙底冊電話調查加權後，81.91%近三個月看過短影音，不能視為過度使用比例。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、調查或主管機關與產品文件。"
+    }
+  ],
+  "localization_changes": "依台灣生活與工作情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "研究結果不能直接推算台灣個人效果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "e7a35b5aa8af766bcb29804667d6f242a025fc8c6b7710a2e630433d681707ce",
+  "source_ids": [
+    "time_screen_trial_2023",
+    "time_twnic_2026"
+  ],
+  "frequency_assessment": "依主題核對適用調查；無個人發生率可供推估。",
+  "statistics_assessed": [
+    {
+      "topic": "2026台灣短影音觀看經驗",
+      "value": "81.91%",
+      "unit": "加權受訪者比例",
+      "period": "2026年8月25日至9月10日調查，詢問最近三個月",
+      "geographic_scope": "全國22縣市",
+      "population": "18歲以上民眾，市話與手機雙底冊完成2152份",
+      "numerator": "加權後有觀看經驗比例，非原始人數",
+      "denominator": "全體受訪者，包含未上網者",
+      "event_definition": "最近三個月觀看過短影音",
+      "data_type": "加權電話抽樣調查",
+      "source_ids": [
+        "time_twnic_2026"
+      ],
+      "accessed_at": "2026-12-20",
+      "limitations": "自陳資料及電話涵蓋與回憶偏差，不能推算成癮或個人使用時數。"
+    }
+  ],
+  "unresolved_questions": [
+    "生活實務及研究適用性待獨立專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "生活實務及行為科學"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "fc48c197df6c05be8b074691e4605284226350169eb2a2e72e9a9b0fad1c8af4",
+  "prior_structured_draft_review": "已核對第四章結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "給短視頻和無目的刷屏設硬上限",
+    "reader_content_decision": "短影音設使用提醒，依生活影響調整",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究及台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依實際報價與使用情況評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇不提供特定法規解釋。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
