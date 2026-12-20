@@ -1,0 +1,77 @@
+{
+  "id": "TW-04-016",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch04/TW-04-016.md",
+  "target_sha256": "c220e95950c811240212fc692893ce07012905e1f4e3b92c92ebad0fff03d34d",
+  "source_reviewed_sha256": "c220e95950c811240212fc692893ce07012905e1f4e3b92c92ebad0fff03d34d",
+  "before_sha256": null,
+  "after_sha256": "c220e95950c811240212fc692893ce07012905e1f4e3b92c92ebad0fff03d34d",
+  "source_bundle_path": "localization/tw-edition/sources/daily-time-20261220.json",
+  "source_bundle_sha256": "07bd8fa9e96c82f45891e110068c7f0d26388f83eb5a3e7ae26eac7759b29038",
+  "source_checks": [
+    {
+      "source_id": "time_news_2020",
+      "title": "Hoog 與 Verboon：日常新聞與情緒研究",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/bjop.12389",
+      "claim": "63名受訪者每天多次記錄十天，負面新聞感受與情緒相關，不能推論人人應停止看新聞。",
+      "supporting_passage": "編者摘要：63名受訪者每天多次記錄十天，負面新聞感受與情緒相關，不能推論人人應停止看新聞。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、調查或主管機關與產品文件。"
+    },
+    {
+      "source_id": "time_alert_ncdr_2023",
+      "title": "國家災害防救科技中心：災防告警",
+      "url": "https://www.ncdr.nat.gov.tw/NCDR-Topic/2023/Dec/index.html",
+      "claim": "災防告警依類型有不同接收設定，應保留必要警報並查核發布區域。",
+      "supporting_passage": "編者摘要：災防告警依類型有不同接收設定，應保留必要警報並查核發布區域。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、調查或主管機關與產品文件。"
+    }
+  ],
+  "localization_changes": "依台灣生活與工作情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "研究結果不能直接推算台灣個人效果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6ae45094796b821b4912851cbd131f1f2a80fc3e104744fb4ee1b5c5c4bfc9f3",
+  "source_ids": [
+    "time_news_2020",
+    "time_alert_ncdr_2023"
+  ],
+  "frequency_assessment": "依主題核對適用調查；無個人發生率可供推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "生活實務及研究適用性待獨立專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "生活實務及行為科學"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "6723b96bc73fb46f744e129e3a02b278189ff1b4bfa4bbe714de311468484a40",
+  "prior_structured_draft_review": "已核對第四章結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "不看電視和滾動新聞，需要的信息定時集中看",
+    "reader_content_decision": "固定查閱新聞，保留必要的災防通知",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究及台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依實際報價與使用情況評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇不提供特定法規解釋。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
