@@ -1,0 +1,95 @@
+{
+  "id": "TW-04-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch04/TW-04-012.md",
+  "target_sha256": "cef7d523837a9739e1be1587430e2fb5e7fa674764658be52703dbd2bbb2dd3c",
+  "source_reviewed_sha256": "cef7d523837a9739e1be1587430e2fb5e7fa674764658be52703dbd2bbb2dd3c",
+  "before_sha256": null,
+  "after_sha256": "cef7d523837a9739e1be1587430e2fb5e7fa674764658be52703dbd2bbb2dd3c",
+  "source_bundle_path": "localization/tw-edition/sources/habits-decisions-20261220.json",
+  "source_bundle_sha256": "6215bc8a6bd0b6d86e9a3ae642e53f5f1b7cb8d2b2a995768f9b64b21a83719f",
+  "source_checks": [
+    {
+      "source_id": "habit_lally_2010",
+      "title": "Lally 等：日常習慣形成研究",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ejsp.674",
+      "claim": "82人有足夠資料，39人的曲線擬合良好，其自動化程度達模型極限95%的估計中位數為66天。",
+      "supporting_passage": "編者摘要：82人有足夠資料，39人的曲線擬合良好，其自動化程度達模型極限95%的估計中位數為66天。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、回顧或主管機關衛教，核對適用限制。"
+    },
+    {
+      "source_id": "habit_time_review_2024",
+      "title": "Singh 等：健康習慣形成系統性回顧",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/",
+      "claim": "20項研究共2601人，只有4項直接報告形成時間，個人差異大且多項研究偏差風險高。",
+      "supporting_passage": "編者摘要：20項研究共2601人，只有4項直接報告形成時間，個人差異大且多項研究偏差風險高。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、回顧或主管機關衛教，核對適用限制。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、研究方法及適用範圍。",
+  "limits": [
+    "研究結果不能直接推算台灣個人效果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "1572d2b0741ba00d8727b45fc895b66c90c9dbd5a3c0419d7fa2138a7ea57549",
+  "source_ids": [
+    "habit_lally_2010",
+    "habit_time_review_2024"
+  ],
+  "frequency_assessment": "行為建議，未取得可直接套用的台灣個人發生率。",
+  "statistics_assessed": [
+    {
+      "topic": "Lally 2010 習慣自動化模型",
+      "value": "中位數66天，範圍18至254天",
+      "unit": "天",
+      "period": "2009線上刊登，2010卷期；追蹤12週",
+      "geographic_scope": "英國研究，非台灣人口",
+      "population": "96名志願者，82人資料足夠，39人模型擬合良好",
+      "numerator": "模型估計達個人自動化程度極限95%的時間",
+      "denominator": "39名模型擬合良好者，非全體參與者",
+      "event_definition": "自陳自動化分數的模型推估達極限95%所需時間",
+      "data_type": "志願者自陳與非線性模型",
+      "source_ids": [
+        "habit_lally_2010"
+      ],
+      "accessed_at": "2026-12-20",
+      "limitations": "部分估計超過84天追蹤期，不能視為實際觀察到的固定期限。"
+    }
+  ],
+  "unresolved_questions": [
+    "行為科學適用性待獨立專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "行為科學"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "e6619a79393a05c961a8d5c238d5b27627c8471261a82a33793691c0d788b19a",
+  "prior_structured_draft_review": "已核對第四章結構化草稿，依研究獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "新習慣按月算，不要按「21 天」算",
+    "reader_content_decision": "養成習慣需要多久，依行為與情境調整",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究及台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個人情境試行，時間與效益需實際評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "本篇不提供特定法規解釋。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
