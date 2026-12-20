@@ -1,0 +1,87 @@
+{
+  "id": "TW-09-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-006.md",
+  "target_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
+  "source_reviewed_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
+  "before_sha256": null,
+  "after_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
+  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
+  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "source_checks": [
+    {
+      "source_id": "criminal",
+      "title": "全國法規資料庫：中華民國刑法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "claim": "第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
+      "supporting_passage": "編者摘要：第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "ch26_aml_act_20261030",
+      "title": "全國法規資料庫：洗錢防制法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131",
+      "claim": "第2、19條規範洗錢行為與刑責，第22條規範提供帳戶及例外與處罰。",
+      "supporting_passage": "編者摘要：第2、19條規範洗錢行為與刑責，第22條規範提供帳戶及例外與處罰。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_loanfraud",
+      "title": "刑事警察局：網路找貸款？美化帳戶風險",
+      "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d",
+      "claim": "假貸款以美化帳戶為由索取網銀密碼，可能使帳戶遭警示或管制。",
+      "supporting_passage": "編者摘要：假貸款以美化帳戶為由索取網銀密碼，可能使帳戶遭警示或管制。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "0d15253adf882b7eda4cc970db60bf8bd975eea8bf4f6749af748b826cc285f5",
+  "source_ids": [
+    "criminal",
+    "ch26_aml_act_20261030",
+    "tw09_loanfraud"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "有人拉你去「包裝材料」貸款、按貸款額分你好處費，一個都不做",
+    "reader_content_decision": "貸款資料造假可能涉及詐欺，先向銀行查證",
+    "excluded_original_content": "不沿用未有可靠依據的金額、刑罰或概括犯罪認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "刑法第339條及洗錢防制法第22條須依行為時法規與事實判斷；未將所有代辦認定為犯罪。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

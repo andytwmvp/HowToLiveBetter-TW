@@ -1,0 +1,77 @@
+{
+  "id": "TW-09-005",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-005.md",
+  "target_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
+  "source_reviewed_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
+  "before_sha256": null,
+  "after_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
+  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
+  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "source_checks": [
+    {
+      "source_id": "ch26_aml_act_20261030",
+      "title": "全國法規資料庫：洗錢防制法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131",
+      "claim": "第2、19條規範洗錢行為與刑責，第22條規範提供帳戶及例外與處罰。",
+      "supporting_passage": "編者摘要：第2、19條規範洗錢行為與刑責，第22條規範提供帳戶及例外與處罰。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_jobfraud",
+      "title": "台灣就業通：什麼是人頭帳戶",
+      "url": "https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=39526&uk=2893",
+      "claim": "求職詐騙可能以設定薪轉為由取得帳戶及密碼，供詐騙款項匯入。",
+      "supporting_passage": "編者摘要：求職詐騙可能以設定薪轉為由取得帳戶及密碼，供詐騙款項匯入。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "73ad4506b91c79bf38a0a7dd147ac536da941e0f2590b43cd8958349e883dcb7",
+  "source_ids": [
+    "ch26_aml_act_20261030",
+    "tw09_jobfraud"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "「兼職」要你用自己的卡收錢、取現、轉賬，不管給多少好處費都不做",
+    "reader_content_decision": "求職時別把帳戶交給陌生人收款或轉帳",
+    "excluded_original_content": "不沿用未有可靠依據的金額、刑罰或概括犯罪認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "洗錢防制法2024年7月31日修正公布，第22條於2024年8月2日生效。第6、11條另定施行日。",
+    "promulgated_at": "2024-07-31",
+    "effective_at": "2024-08-02"
+  }
+}
