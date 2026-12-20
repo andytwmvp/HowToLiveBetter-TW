@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-023",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-023.md",
+  "target_sha256": "2d06de9355dc8520f83cbdb85052dde1a8f8d4273a0cf4a3ea15a984e4668df3",
+  "source_reviewed_sha256": "2d06de9355dc8520f83cbdb85052dde1a8f8d4273a0cf4a3ea15a984e4668df3",
+  "before_sha256": null,
+  "after_sha256": "2d06de9355dc8520f83cbdb85052dde1a8f8d4273a0cf4a3ea15a984e4668df3",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-time-20261220.json",
+  "source_bundle_sha256": "ff25e468fa6f2aaaefe398b21c68a5d4d5057e406c1cd68739c6ffe1a058f75f",
+  "source_checks": [
+    {
+      "source_id": "ct_consumer_law",
+      "title": "全國法規資料庫：消費者保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=j0170001",
+      "claim": "第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+      "supporting_passage": "編者摘要：第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    },
+    {
+      "source_id": "ct_consumer_exception",
+      "title": "全國法規資料庫：通訊交易解除權合理例外情事適用準則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170012",
+      "claim": "合理例外準則自2016年1月1日施行，排除適用須告知，特定數位內容須事先同意。",
+      "supporting_passage": "編者摘要：合理例外準則自2016年1月1日施行，排除適用須告知，特定數位內容須事先同意。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "研究及個案不能直接推論所有人的效果或法律結果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "bfff2ee5e783873f31705942ab3d727be4e1cda0c2f217002d9a3e3408fdd93e",
+  "source_ids": [
+    "ct_consumer_law",
+    "ct_consumer_exception"
+  ],
+  "frequency_assessment": "無可信台灣個人發生率可供推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "醫療、法律及生活實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之醫療、法律與生活實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "71dc546083c93ac2a03c68b0bf1e82e39e16c109190e6a92141dbf36d50fbd32",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "大額非必需購買設 24 小時冷靜期，網購善用七日無理由退貨",
+    "reader_content_decision": "大額購買先留思考時間，網購確認解除權",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個別費用、時間與需求評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "合理例外準則於2015年12月31日發布、2016年1月1日施行；消保法第19條修正於2015年6月17日公布，依行政院令自2016年1月1日施行。",
+    "promulgated_at": "2015-12-31",
+    "effective_at": "2016-01-01"
+  }
+}

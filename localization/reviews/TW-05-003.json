@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-003",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-003.md",
+  "target_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
+  "source_reviewed_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
+  "before_sha256": null,
+  "after_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
+  "source_bundle_path": "localization/tw-edition/sources/household-finance-20261220.json",
+  "source_bundle_sha256": "f556fe906522946ff5a32f5d73f1004e101a3d430d608296cb78b31542e926b8",
+  "source_checks": [
+    {
+      "source_id": "hf_rent",
+      "title": "國土署：中央擴大租金補貼專案計畫",
+      "url": "https://www.nlma.gov.tw/ch/legislation/law&regunu/7243",
+      "claim": "租金補貼須核對戶籍、住宅、所得、租約及其他住宅補助條件。",
+      "supporting_passage": "編者摘要：租金補貼須核對戶籍、住宅、所得、租約及其他住宅補助條件。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關與專業資料。"
+    },
+    {
+      "source_id": "hf_rentfaq",
+      "title": "內政部不動產資訊平台：115年度租金補貼問答",
+      "url": "https://pip.moi.gov.tw/Publicize/Info/B1020?n=%E5%95%8F%E8%88%87%E7%AD%94&y=115",
+      "claim": "年度申請及社會住宅、包租代管分別依公告辦理，可由地方政府及官方平台查詢。",
+      "supporting_passage": "編者摘要：年度申請及社會住宅、包租代管分別依公告辦理，可由地方政府及官方平台查詢。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關與專業資料。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "個人資格、稅負及契約給付需依實際資料確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "9c7014507be35b6fd358c1263780f11698881f78abe201f5be9b7ddd3c12d522",
+  "source_ids": [
+    "hf_rent",
+    "hf_rentfaq"
+  ],
+  "frequency_assessment": "本篇為制度與決策說明，未使用個人發生率推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "稅務、法律及金融實務仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之稅務、法律與金融實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "7e242ebe3760821cf346979268ccade9253c7a6e737c50924b5e5203e57f6e5f",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "公積金不只用來買房：租房、裝修、物業費都能提，2026 年 9 月 20 日起按新條例辦",
+    "reader_content_decision": "租屋先查租金補貼與社會住宅資格",
+    "excluded_original_content": "不套用原作制度或固定收益假設。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個人資格、預算與實際費用評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行規定及個案適用條件查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

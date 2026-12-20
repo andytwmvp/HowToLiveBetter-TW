@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-031",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-031.md",
+  "target_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
+  "source_reviewed_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
+  "before_sha256": null,
+  "after_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
+  "source_bundle_path": "localization/tw-edition/sources/food-consumer-20261220.json",
+  "source_bundle_sha256": "d5c6927d83bb6143fee6e6ee337c35637123a9fdd76aa162c39603ae639f481f",
+  "source_checks": [
+    {
+      "source_id": "tw02_tfda_food_safety_faq_20261106",
+      "title": "食藥署：食品中毒常見問答",
+      "url": "https://www.fda.gov.tw/tc/siteContent.aspx?sid=2572",
+      "claim": "疑似食品中毒應迅速就醫，剩餘食品密封冷藏並通知衛生單位。",
+      "supporting_passage": "編者摘要：疑似食品中毒應迅速就醫，剩餘食品密封冷藏並通知衛生單位。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關正式資料。"
+    },
+    {
+      "source_id": "tw02_tfda_food_act_labeling",
+      "title": "食品安全衛生管理法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+      "claim": "第22及25條分別規範包裝與散裝食品標示，第56條的賠償須依違反規定及損害等條件判斷。",
+      "supporting_passage": "編者摘要：第22及25條分別規範包裝與散裝食品標示，第56條的賠償須依違反規定及損害等條件判斷。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關正式資料。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "個案適用條件及責任須依事實確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "e5149887ca9776f863ea56116a7804215bc6d56461eee175eb2b85b67bc657d3",
+  "source_ids": [
+    "tw02_tfda_food_safety_faq_20261106",
+    "tw02_tfda_food_act_labeling"
+  ],
+  "frequency_assessment": "未取得可推算台灣個人發生率的資料。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "醫療及法律實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之醫療及法律實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "8ce1aaa19dfcdb9cef50e64239300fb436ce742287475f92f389652f4a02b080",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "買到不安全的食品，除了退錢還能要十倍價款，增加賠償不足一千元的按一千元算",
+    "reader_content_decision": "疑似食品中毒先就醫並保存證據",
+    "excluded_original_content": "不套用原作制度或固定倍數賠償。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "先使用官方服務，費用及時間依個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行來源及個案適用條件查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
