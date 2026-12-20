@@ -1,0 +1,97 @@
+{
+  "id": "TW-09-020",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-020.md",
+  "target_sha256": "773ba832ba9b47dde10999e23cc91f086c45cc676dec98abcc8e304bef72a840",
+  "source_reviewed_sha256": "773ba832ba9b47dde10999e23cc91f086c45cc676dec98abcc8e304bef72a840",
+  "before_sha256": null,
+  "after_sha256": "773ba832ba9b47dde10999e23cc91f086c45cc676dec98abcc8e304bef72a840",
+  "source_bundle_path": "localization/tw-edition/sources/child-protection-rights-20261220.json",
+  "source_bundle_sha256": "7c9d23de49891b782acee6e5d2b23970d56398971850cd19231bee5b780fe5b6",
+  "source_checks": [
+    {
+      "source_id": "tw09_childrights",
+      "title": "全國法規資料庫：兒童及少年福利與權益保障法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001",
+      "claim": "第15、16、17條規範家庭支持、收出養媒合及法院認可程序。",
+      "supporting_passage": "編者摘要：第15、16、17條規範家庭支持、收出養媒合及法院認可程序。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_adoption",
+      "title": "兒童及少年收養資訊中心：出養前的檢視",
+      "url": "https://adoptinfo.sfaa.gov.tw/dependent/page/before_raise",
+      "claim": "有出養考量可聯絡地方社政或社福中心，由社工評估家庭支持與媒合需求。",
+      "supporting_passage": "編者摘要：有出養考量可聯絡地方社政或社福中心，由社工評估家庭支持與媒合需求。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_civil_adopt",
+      "title": "全國法規資料庫：民法第1079條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1079&pcode=B0000001",
+      "claim": "收養應以書面為之並向法院聲請認可，違反法律規定法院應不予認可。",
+      "supporting_passage": "編者摘要：收養應以書面為之並向法院聲請認可，違反法律規定法院應不予認可。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_protection",
+      "title": "衛福部：113保護專線介紹",
+      "url": "https://dep.mohw.gov.tw/DOPS/fp-1183-6499-105.html",
+      "claim": "113提供全年無休的保護通報及諮詢，立即人身危險先撥110。",
+      "supporting_passage": "編者摘要：113提供全年無休的保護通報及諮詢，立即人身危險先撥110。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "0950a9044c72f0880660330aab981cdf74f955c7d9b88401f87ab26519590acc",
+  "source_ids": [
+    "tw09_childrights",
+    "tw09_adoption",
+    "tw09_civil_adopt",
+    "tw09_protection"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律、兒少保護或醫療專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "孩子生下來養不了，只有民政登記這一條合法出路：收錢把孩子給人可能按拐賣罪判，扔下不管是遺棄罪",
+    "reader_content_decision": "無力照顧孩子時，先聯絡社福中心",
+    "excluded_original_content": "不沿用外地法律制度及概括犯罪認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及受理單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
