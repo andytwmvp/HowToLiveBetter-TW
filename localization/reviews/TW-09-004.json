@@ -1,0 +1,97 @@
+{
+  "id": "TW-09-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-004.md",
+  "target_sha256": "5628709539ef7c6868615097ae2cf2dc2e0a814ad6b6f8723ae2a28cf10df524",
+  "source_reviewed_sha256": "5628709539ef7c6868615097ae2cf2dc2e0a814ad6b6f8723ae2a28cf10df524",
+  "before_sha256": null,
+  "after_sha256": "5628709539ef7c6868615097ae2cf2dc2e0a814ad6b6f8723ae2a28cf10df524",
+  "source_bundle_path": "localization/tw-edition/sources/employment-digital-rights-20261220.json",
+  "source_bundle_sha256": "f913c6979302a57fd4f20038d81acf4e28868eebdfbde3448deda59c22ada176",
+  "source_checks": [
+    {
+      "source_id": "tw11_criminal",
+      "title": "全國法規資料庫：中華民國刑法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "claim": "第235、319條之3規範猥褻資訊傳布及未經同意無故提供性影像，第342、358至360條規範背信與電磁紀錄等行為。",
+      "supporting_passage": "編者摘要：第235、319條之3規範猥褻資訊傳布及未經同意無故提供性影像，第342、358至360條規範背信與電磁紀錄等行為。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_617",
+      "title": "司法院釋字第617號解釋",
+      "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310798",
+      "claim": "刑法第235條的適用須區分內容與適當安全隔絕措施。",
+      "supporting_passage": "編者摘要：刑法第235條的適用須區分內容與適當安全隔絕措施。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_child_image",
+      "title": "全國法規資料庫：兒童及少年性剝削防制條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050023",
+      "claim": "第38條規範散播、交付兒少性影像及意圖散播而持有等行為。",
+      "supporting_passage": "編者摘要：第38條規範散播、交付兒少性影像及意圖散播而持有等行為。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_image_help",
+      "title": "衛福部：性影像處理中心服務介紹",
+      "url": "https://siarc.mohw.gov.tw/service.php",
+      "claim": "中心提供申訴、報案與行政協助說明，並協助通知平台移除。",
+      "supporting_passage": "編者摘要：中心提供申訴、報案與行政協助說明，並協助通知平台移除。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3b4e16ee1726b94d5ac7a4a9bb28e5ded3fdf9713f3d6cba28a624410041fb5d",
+  "source_ids": [
+    "tw11_criminal",
+    "tw11_617",
+    "tw11_child_image",
+    "tw11_image_help"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "黃色視頻自己看歸自己，別往群裡發、別賣「資源」、別建群",
+    "reader_content_decision": "收到私密影像先停止轉傳，外流可申訴",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "刑法第319條之3於2023-02-08公布，2023-02-10施行。兒少相關規定另依行為時法。",
+    "promulgated_at": "2023-02-08",
+    "effective_at": "2023-02-10"
+  }
+}

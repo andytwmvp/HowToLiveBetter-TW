@@ -1,0 +1,77 @@
+{
+  "id": "TW-11-007",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-007.md",
+  "target_sha256": "a40f76a80dfeb03640cbadccafcf3f8e2e1323d46231d87084c07343dac44364",
+  "source_reviewed_sha256": "a40f76a80dfeb03640cbadccafcf3f8e2e1323d46231d87084c07343dac44364",
+  "before_sha256": null,
+  "after_sha256": "a40f76a80dfeb03640cbadccafcf3f8e2e1323d46231d87084c07343dac44364",
+  "source_bundle_path": "localization/tw-edition/sources/employment-digital-rights-20261220.json",
+  "source_bundle_sha256": "f913c6979302a57fd4f20038d81acf4e28868eebdfbde3448deda59c22ada176",
+  "source_checks": [
+    {
+      "source_id": "tw11_trade_secret",
+      "title": "全國法規資料庫：營業秘密法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080028",
+      "claim": "第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+      "supporting_passage": "編者摘要：第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_copyright",
+      "title": "全國法規資料庫：著作權法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+      "claim": "第10條之一及第11條區分著作表達與概念，並規範職務著作歸屬。",
+      "supporting_passage": "編者摘要：第10條之一及第11條區分著作表達與概念，並規範職務著作歸屬。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "436420103eabbba8d38317083214056ceb1e5805077a69cee76ce7e26607213b",
+  "source_ids": [
+    "tw11_trade_secret",
+    "tw09_copyright"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "離職不帶走源碼、客戶名單和技術文檔，不上傳個人網盤，不在下家複用",
+    "reader_content_decision": "離職前確認資料歸屬，勿帶走公司機密",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "營業秘密法第13條之一於2013-01-30公布，2013-02-01生效。",
+    "promulgated_at": "2013-01-30",
+    "effective_at": "2013-02-01"
+  }
+}

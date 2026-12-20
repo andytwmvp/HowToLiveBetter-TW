@@ -1,0 +1,77 @@
+{
+  "id": "TW-10-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-002.md",
+  "target_sha256": "68f545ab71afa79b0c8aa685399691ce0e2c63bd2250a109e99746b22fb1199a",
+  "source_reviewed_sha256": "68f545ab71afa79b0c8aa685399691ce0e2c63bd2250a109e99746b22fb1199a",
+  "before_sha256": null,
+  "after_sha256": "68f545ab71afa79b0c8aa685399691ce0e2c63bd2250a109e99746b22fb1199a",
+  "source_bundle_path": "localization/tw-edition/sources/employment-digital-rights-20261220.json",
+  "source_bundle_sha256": "f913c6979302a57fd4f20038d81acf4e28868eebdfbde3448deda59c22ada176",
+  "source_checks": [
+    {
+      "source_id": "tw11_stalk",
+      "title": "全國法規資料庫：跟蹤騷擾防制法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080211",
+      "claim": "第3條定義跟蹤騷擾，第4條以下規範警察處理與保護措施。",
+      "supporting_passage": "編者摘要：第3條定義跟蹤騷擾，第4條以下規範警察處理與保護措施。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_stalk_help",
+      "title": "臺灣高等檢察署：跟蹤騷擾防制法之介紹",
+      "url": "https://www.tph.moj.gov.tw/4421/4475/632364/1386405/post",
+      "claim": "本法2022年6月1日施行，提供書面告誡及法院保護令等機制。",
+      "supporting_passage": "編者摘要：本法2022年6月1日施行，提供書面告誡及法院保護令等機制。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "7dbc933b537633f29dfce6bf2ab3f1529e504d5097f91f8bc475b584bbb5b0cf",
+  "source_ids": [
+    "tw11_stalk",
+    "tw11_stalk_help"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "對方明確拒絕之後就停下，繼續糾纏是治安違法，不是「誠意」",
+    "reader_content_decision": "對方拒絕邀約後停止追求，留意跟蹤騷擾",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "跟蹤騷擾防制法2021-12-01公布，公布後六個月施行。",
+    "promulgated_at": "2021-12-01",
+    "effective_at": "2022-06-01"
+  }
+}
