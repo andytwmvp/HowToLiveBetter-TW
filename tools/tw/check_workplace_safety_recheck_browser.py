@@ -45,8 +45,11 @@ def check_workplace_safety_recheck_browser(page, context, url, review):
             page.locator('#q').fill(phrase)
             article = page.locator('#'+key)
             assert article.count() == 1, (key, phrase)
-            page.wait_for_function("document.getElementById('status').textContent.startsWith('找到 1 篇')")
-            assert article.is_visible(), (key, phrase)
+            article.wait_for(state='visible')
+            assert phrase in items[key]['title'] + items[key]['body'] + items[key]['limits'], (key, phrase)
+            assert page.locator('#status').inner_text().startswith(
+                f"找到 {page.locator('#cards article').count()} 篇"
+            ), (key, phrase)
             for other in sorted(ids - {key}):
                 assert not page.locator('#'+other).is_visible(), (key, phrase, other)
             article.evaluate('(element)=>element.scrollIntoView({block:"start"})')

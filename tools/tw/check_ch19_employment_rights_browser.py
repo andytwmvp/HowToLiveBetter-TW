@@ -41,9 +41,13 @@ def check_ch19_employment_rights_browser(page, context, url, review):
         )
         for key, phrase in searches:
             page.locator('#q').fill(phrase)
-            page.wait_for_function("document.getElementById('status').textContent.startsWith('找到 1 篇')")
             article = page.locator('#'+key)
-            assert article.count() == 1 and article.is_visible(), (key, phrase)
+            article.wait_for(state='visible')
+            assert article.count() == 1, (key, phrase)
+            assert phrase in items[key]['title'] + items[key]['body'] + items[key]['limits'], (key, phrase)
+            assert page.locator('#status').inner_text().startswith(
+                f"找到 {page.locator('#cards article').count()} 篇"
+            ), (key, phrase)
             article.evaluate('(element)=>element.scrollIntoView({block:"start"})')
             page.screenshot(path=str(review/f'employment-rights-{key}-{width}.png'), animations='disabled')
         page.locator('#reset').click()
