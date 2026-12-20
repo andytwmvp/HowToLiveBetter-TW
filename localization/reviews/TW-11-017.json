@@ -1,0 +1,77 @@
+{
+  "id": "TW-11-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-017.md",
+  "target_sha256": "3c7a4995ae61f7c391e3262e46e001648e7e857148dc79bbd8e1bfc1c5d97577",
+  "source_reviewed_sha256": "3c7a4995ae61f7c391e3262e46e001648e7e857148dc79bbd8e1bfc1c5d97577",
+  "before_sha256": null,
+  "after_sha256": "3c7a4995ae61f7c391e3262e46e001648e7e857148dc79bbd8e1bfc1c5d97577",
+  "source_bundle_path": "localization/tw-edition/sources/digital-service-safety-20261220.json",
+  "source_bundle_sha256": "c86e095fcb7a239f349a2404022717f511bcae0986303a0affd256ebb5da7e5a",
+  "source_checks": [
+    {
+      "source_id": "tw11_ai_basic",
+      "title": "全國法規資料庫：人工智慧基本法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093",
+      "claim": "第4條列政府推動原則，第16條規範風險分類與目的事業主管機關，第20條規定自公布日施行。",
+      "supporting_passage": "編者摘要：第4條列政府推動原則，第16條規範風險分類與目的事業主管機關，第20條規定自公布日施行。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_privacy",
+      "title": "全國法規資料庫：個人資料保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+      "claim": "第5、19、20條規範蒐集及利用的必要範圍與合法依據。",
+      "supporting_passage": "編者摘要：第5、19、20條規範蒐集及利用的必要範圍與合法依據。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "67db21632a747ad0125c15e3bd4944e1fa8e2d3b62a36fb7a1fd43d64bb34080",
+  "source_ids": [
+    "tw11_ai_basic",
+    "tw11_privacy"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "對公眾提供生成式 AI 服務前先按規定做安全評估和算法備案，生成內容加標識",
+    "reader_content_decision": "提供生成式 AI 服務前確認用途與適用規範",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "人工智慧基本法第20條規定自公布之日起施行。各產業管理規範另行確認。",
+    "promulgated_at": "2026-01-14",
+    "effective_at": "2026-01-14"
+  }
+}

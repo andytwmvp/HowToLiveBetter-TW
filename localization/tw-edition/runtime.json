@@ -21090,6 +21090,41 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
       "accessed_at": "2026-12-20",
       "supports": "第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。"
+    },
+    {
+      "id": "tw11_cert_policy",
+      "title": "TWCERT/CC：漏洞揭露政策",
+      "url": "https://www.twcert.org.tw/tw/dl-365-89f30879c74a49d38509c6ccb47d2a6b.html",
+      "accessed_at": "2026-12-20",
+      "supports": "TWCERT/CC 說明漏洞通報與廠商間的協調角色，並提供通報聯絡方式。"
+    },
+    {
+      "id": "tw11_acs_law",
+      "title": "全國法規資料庫：資通安全管理法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+      "accessed_at": "2026-12-20",
+      "supports": "第3條定義公務機關及特定非公務機關，相關義務須依納管身分與規定判斷。"
+    },
+    {
+      "id": "tw11_acs_levels",
+      "title": "全國法規資料庫：資通安全責任等級分級辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+      "accessed_at": "2026-12-20",
+      "supports": "依責任等級及附表規定應辦事項，附表十為資通系統防護基準。"
+    },
+    {
+      "id": "tw11_acs_logs",
+      "title": "資通安全署：資通安全責任等級分級辦法常見問題",
+      "url": "https://moda.gov.tw/ACS/laws/faq/04/638",
+      "accessed_at": "2026-12-20",
+      "supports": "第4.12題說明機關日誌留存政策及至少6個月的要求。"
+    },
+    {
+      "id": "tw11_ai_basic",
+      "title": "全國法規資料庫：人工智慧基本法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093",
+      "accessed_at": "2026-12-20",
+      "supports": "第4條列政府推動原則，第16條規範風險分類與目的事業主管機關，第20條規定自公布日施行。"
     }
   ],
   "items": [
@@ -33497,6 +33532,103 @@
       "question": "做 App 只收業務必需的個人信息，14 歲以下要監護人同意，隱私政策寫清楚",
       "body": "<!-- TW-ID: TW-11-015 -->\n\n# 開發 App 只蒐集必要個資並清楚告知\n\n## 先列出必要資料\n\n依服務目的列出需要的資料、使用期間、對象與刪除方式。個資法第5條要求蒐集及利用與目的有正當關聯，並限於必要範圍。直接蒐集時依第8條告知，間接蒐集另查第9條及例外。\n\n## 服務對象包含未成年人時\n\n用符合年齡與理解能力的方式說明資料用途。台灣民法以滿18歲為成年，未成年人的意思表示及法定代理人允許依年齡、行為性質與例外判斷。若以同意作為蒐集依據，須確認同意有效，必要時請法定代理人參與。不要直接套用外國的14歲門檻。\n\n## 參考資料\n\n- [全國法規資料庫：個人資料保護法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021)\n- [個人資料保護委員會籌備處：未成年學童個資告知](https://www.pdpc.gov.tw/News_Content/101/395/)\n- [全國法規資料庫：民法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001)\n",
       "target_path": "locales/zh-TW/book/ch11/TW-11-015.md"
+    },
+    {
+      "id": "TW-11-010",
+      "title": "發現資安漏洞先透過正式管道通報",
+      "limits": "法律責任與適用條件依個案及行為時法判斷。",
+      "source_ids": [
+        "tw11_cert_policy",
+        "tw11_criminal"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "漏洞按規定報送，修補前不公開細節、不發利用工具、不交給境外",
+      "body": "<!-- TW-ID: TW-11-010 -->\n\n# 發現資安漏洞先透過正式管道通報\n\n## 先停止測試並確認授權\n\n偶然發現網站異常或可能的漏洞時，停止進一步測試。記下發現時間、受影響服務及不含個資的現象，查找業者的資安通報管道。也可透過 TWCERT/CC 詢問協調通報方式。\n\n## 避免擴大損害\n\n不要存取他人資料、公開可被濫用的細節或把資料交給不明人士。是否能測試、何時揭露及應通報誰，依授權範圍、適用法規與事件性質確認。刑法第358至360條各有不同構成要件。\n\n## 參考資料\n\n- [TWCERT/CC：漏洞揭露政策](https://www.twcert.org.tw/tw/dl-365-89f30879c74a49d38509c6ccb47d2a6b.html)\n- [全國法規資料庫：中華民國刑法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n",
+      "target_path": "locales/zh-TW/book/ch11/TW-11-010.md"
+    },
+    {
+      "id": "TW-11-016",
+      "title": "網站上線前確認資安義務與日誌保存範圍",
+      "limits": "法律責任與適用條件依個案及行為時法判斷。",
+      "source_ids": [
+        "tw11_acs_law",
+        "tw11_acs_levels",
+        "tw11_acs_logs",
+        "tw11_privacy"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "網站、App 上線前先做 ICP 備案，按等級保護要求留 6 個月以上日誌",
+      "body": "<!-- TW-ID: TW-11-016 -->\n\n# 網站上線前確認資安義務與日誌保存範圍\n\n## 先確認服務適用的規定\n\n台灣一般網站沒有通用的中國大陸 ICP 備案制度。公務機關與特定非公務機關須依資通安全管理法及責任等級確認應辦事項。受託維運或特定產業另須檢查契約及主管機關規定。\n\n## 設定日誌與保存期限\n\n資通安全署說明，適用的機關應訂定日誌記錄與留存政策，至少保存6個月。一般業者應依適用法令、契約、資安需求及個資必要性決定保存範圍，並限制存取及訂定刪除方式。\n\n## 參考資料\n\n- [全國法規資料庫：資通安全管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297)\n- [全國法規資料庫：資通安全責任等級分級辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304)\n- [資通安全署：資通安全責任等級分級辦法常見問題](https://moda.gov.tw/ACS/laws/faq/04/638)\n- [全國法規資料庫：個人資料保護法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021)\n",
+      "target_path": "locales/zh-TW/book/ch11/TW-11-016.md"
+    },
+    {
+      "id": "TW-11-017",
+      "title": "提供生成式 AI 服務前確認用途與適用規範",
+      "limits": "法律責任與適用條件依個案及行為時法判斷。",
+      "source_ids": [
+        "tw11_ai_basic",
+        "tw11_privacy"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "對公眾提供生成式 AI 服務前先按規定做安全評估和算法備案，生成內容加標識",
+      "body": "<!-- TW-ID: TW-11-017 -->\n\n# 提供生成式 AI 服務前確認用途與適用規範\n\n## 依用途評估風險\n\n台灣人工智慧基本法要求政府推動人工智慧時兼顧隱私、安全與透明。各目的事業主管機關依風險需要訂定管理規範。提供醫療、金融等服務時，另查該產業規定與主管機關公告。\n\n## 上線前確認資料與告知\n\n確認輸入資料的合法使用範圍，避免將不必要的個資交給模型供應商。清楚說明使用 AI 的範圍及內容限制，依適用規定辦理揭露或標示。基本法未建立所有對公眾 AI 服務一律事前備案的制度。\n\n## 參考資料\n\n- [全國法規資料庫：人工智慧基本法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093)\n- [全國法規資料庫：個人資料保護法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021)\n",
+      "target_path": "locales/zh-TW/book/ch11/TW-11-017.md"
+    },
+    {
+      "id": "TW-11-018",
+      "title": "開發廣告過濾工具前確認使用與交易情境",
+      "limits": "法律責任與適用條件依個案及行為時法判斷。",
+      "source_ids": [
+        "tw11_fair_trade",
+        "tw11_criminal"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "不做、不發自動跳過或屏蔽別家 App 廣告的工具，免費也可能被判不正當競爭",
+      "body": "<!-- TW-ID: TW-11-018 -->\n\n# 開發廣告過濾工具前確認使用與交易情境\n\n## 區分個人使用與商業行為\n\n個人為閱讀便利使用瀏覽器的廣告過濾功能，與業者干預競爭者服務的情況不同。公平交易法第25條針對足以影響交易秩序的欺罔或顯失公平行為，須依實際行為判斷。\n\n## 發布工具前檢查權限\n\n查閱平台條款及工具需要的權限，避免蒐集不必要的瀏覽資料。若工具會改動他人系統、冒用帳號或影響服務，可能另涉及刑法規定。免費提供也不能單憑價格判斷法律責任。\n\n## 參考資料\n\n- [全國法規資料庫：公平交易法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150002)\n- [全國法規資料庫：中華民國刑法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n",
+      "target_path": "locales/zh-TW/book/ch11/TW-11-018.md"
+    },
+    {
+      "id": "TW-11-020",
+      "title": "使用或分享軟體前確認授權與著作權",
+      "limits": "法律責任與適用條件依個案及行為時法判斷。",
+      "source_ids": [
+        "tw09_copyright"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "不寫、不賣、不傳軟件的破解補丁、註冊機和破解版，賣錢夠了數就按侵犯著作權罪判",
+      "body": "<!-- TW-ID: TW-11-020 -->\n\n# 使用或分享軟體前確認授權與著作權\n\n## 先確認合法授權\n\n使用軟體前確認來源、授權範圍及是否允許複製或分享。未經授權重製、改作或公開傳輸，可能涉及著作權責任。購買正版或取得權利人授權可降低風險。\n\n## 注意防盜拷措施的規定\n\n著作權法第80條之2規範未經合法授權規避防盜拷措施，以及提供相關設備或服務的限制，並列有例外。第96條之1對部分違反行為設有刑責。是否適用須看具體行為及法定要件。\n\n## 參考資料\n\n- [全國法規資料庫：著作權法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017)\n",
+      "target_path": "locales/zh-TW/book/ch11/TW-11-020.md"
+    },
+    {
+      "id": "TW-11-021",
+      "title": "網路服務遭流量妨礙時停止協助並通報",
+      "limits": "法律責任與適用條件依個案及行為時法判斷。",
+      "source_ids": [
+        "tw11_criminal",
+        "tw11_cert_policy"
+      ],
+      "review_status": "source_checked",
+      "reviewed_at": "2026-12-20",
+      "review_due_at": "2027-03-20",
+      "eligibility": {},
+      "question": "不幫人發起 DDoS 流量攻擊，不賣、不租「壓力測試」打流量平臺，打遊戲輸了也別去打對方的服務器",
+      "body": "<!-- TW-ID: TW-11-021 -->\n\n# 網路服務遭流量妨礙時停止協助並通報\n\n## 遇到服務異常先通報\n\n遊戲或網站突然無法連線，原因可能包括設備故障或流量異常。通知服務業者或管理者，保留時間與錯誤訊息，避免自行對其他系統採取反制。\n\n## 不協助未授權的妨礙\n\n不要替他人發起或販售會妨礙服務的流量攻擊。刑法第360條規範無故以電磁方式妨礙他人電腦並致生損害的行為。合法負載測試須事先取得系統管理者授權並約定範圍。\n\n## 參考資料\n\n- [全國法規資料庫：中華民國刑法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n- [TWCERT/CC：漏洞揭露政策](https://www.twcert.org.tw/tw/dl-365-89f30879c74a49d38509c6ccb47d2a6b.html)\n",
+      "target_path": "locales/zh-TW/book/ch11/TW-11-021.md"
     }
   ],
   "reader_source_titles": {

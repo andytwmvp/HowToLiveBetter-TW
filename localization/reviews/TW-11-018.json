@@ -1,0 +1,77 @@
+{
+  "id": "TW-11-018",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-018.md",
+  "target_sha256": "ff28b0143361c276619f3b4cb4d23c39e47f522fc4bade49113867944bbce28f",
+  "source_reviewed_sha256": "ff28b0143361c276619f3b4cb4d23c39e47f522fc4bade49113867944bbce28f",
+  "before_sha256": null,
+  "after_sha256": "ff28b0143361c276619f3b4cb4d23c39e47f522fc4bade49113867944bbce28f",
+  "source_bundle_path": "localization/tw-edition/sources/digital-service-safety-20261220.json",
+  "source_bundle_sha256": "c86e095fcb7a239f349a2404022717f511bcae0986303a0affd256ebb5da7e5a",
+  "source_checks": [
+    {
+      "source_id": "tw11_fair_trade",
+      "title": "全國法規資料庫：公平交易法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150002",
+      "claim": "第2條定義事業，第25條禁止其他足以影響交易秩序的欺罔或顯失公平行為。",
+      "supporting_passage": "編者摘要：第2條定義事業，第25條禁止其他足以影響交易秩序的欺罔或顯失公平行為。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_criminal",
+      "title": "全國法規資料庫：中華民國刑法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "claim": "第358至360條規範無故入侵、變更電磁紀錄及妨礙電腦等行為，須分別符合各條要件。",
+      "supporting_passage": "編者摘要：第358至360條規範無故入侵、變更電磁紀錄及妨礙電腦等行為，須分別符合各條要件。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "66c5ce7deee8c8684401e81e9c66ab53055a4d6bfba66664633fdeb557aee2cf",
+  "source_ids": [
+    "tw11_fair_trade",
+    "tw11_criminal"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不做、不發自動跳過或屏蔽別家 App 廣告的工具，免費也可能被判不正當競爭",
+    "reader_content_decision": "開發廣告過濾工具前確認使用與交易情境",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
