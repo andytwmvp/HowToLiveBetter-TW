@@ -1,0 +1,77 @@
+{
+  "id": "TW-09-023",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-023.md",
+  "target_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
+  "source_reviewed_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
+  "before_sha256": null,
+  "after_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-rights-20261220.json",
+  "source_bundle_sha256": "f4287e47ebef3b816bf063d764bff271a3207d7189fbb0a4c6a33b548806eed8",
+  "source_checks": [
+    {
+      "source_id": "tw09_order_law",
+      "title": "全國法規資料庫：社會秩序維護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067",
+      "claim": "第80、81、91條之一規範性交易、媒合與地方自治條例例外。",
+      "supporting_passage": "編者摘要：第80、81、91條之一規範性交易、媒合與地方自治條例例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_113",
+      "title": "衛福部：113保護專線",
+      "url": "https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html",
+      "claim": "113全年無休受理性侵害、性騷擾及保護求助，立即危險先撥110。",
+      "supporting_passage": "編者摘要：113全年無休受理性侵害、性騷擾及保護求助，立即危險先撥110。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "ebab721ec3c32b5898f112d3724a2e39c735e79f0d68edc6eea8e4401fe76ae8",
+  "source_ids": [
+    "tw09_order_law",
+    "tw09_113"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "別嫖娼：默認檔是拘留 10 到 15 日，不是罰點錢了事",
+    "reader_content_decision": "性交易涉及地方規範，遇到脅迫先求助",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "第80、81條於2011-11-04修正公布，自公布日起算第三日生效，第91條之一後續於2016年修正。",
+    "promulgated_at": "2011-11-04",
+    "effective_at": "2011-11-06"
+  }
+}

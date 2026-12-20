@@ -1,0 +1,87 @@
+{
+  "id": "TW-09-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-008.md",
+  "target_sha256": "d5f08d6fbf1fec80900256c1a8e18e74fa3dc412759ca34250f824f5d0532827",
+  "source_reviewed_sha256": "d5f08d6fbf1fec80900256c1a8e18e74fa3dc412759ca34250f824f5d0532827",
+  "before_sha256": null,
+  "after_sha256": "d5f08d6fbf1fec80900256c1a8e18e74fa3dc412759ca34250f824f5d0532827",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-rights-20261220.json",
+  "source_bundle_sha256": "f4287e47ebef3b816bf063d764bff271a3207d7189fbb0a4c6a33b548806eed8",
+  "source_checks": [
+    {
+      "source_id": "tw09_fraud339",
+      "title": "全國法規資料庫：刑法第339條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001",
+      "claim": "以詐術使人交付財物或取得不法財產利益，須依構成要件認定。",
+      "supporting_passage": "編者摘要：以詐術使人交付財物或取得不法財產利益，須依構成要件認定。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_shop_warning",
+      "title": "桃園市政府警察局：網購優惠藏陷阱",
+      "url": "https://www.typd.gov.tw/index.php?action=view&catid=551&cid=25&id=1054&pg=2",
+      "claim": "假客服可能要求網銀資料或驗證碼，應由官方管道核對。",
+      "supporting_passage": "編者摘要：假客服可能要求網銀資料或驗證碼，應由官方管道核對。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_165",
+      "title": "警政署：165全民防騙網",
+      "url": "https://165.npa.gov.tw/",
+      "claim": "提供詐騙資訊與查證求助入口。",
+      "supporting_passage": "編者摘要：提供詐騙資訊與查證求助入口。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "4ea22a6da4ed1349bca638c5030be2c676b62344f320e20f71548817016cf9ae",
+  "source_ids": [
+    "tw09_fraud339",
+    "tw09_shop_warning",
+    "tw09_165"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "優惠用自己的真實身份領，不買虛擬號批量註冊小號，不靠漏洞重複領",
+    "reader_content_decision": "領優惠先確認活動規則與官方管道",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "刑法第339條於2014-06-18修正公布，2014-06-20生效。活動條款與刑事責任須分別判斷。",
+    "promulgated_at": "2014-06-18",
+    "effective_at": "2014-06-20"
+  }
+}
