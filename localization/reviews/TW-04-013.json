@@ -1,0 +1,105 @@
+{
+  "id": "TW-04-013",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch04/TW-04-013.md",
+  "target_sha256": "d0f312af5a662cca0f9d25043b0ef31cf37b3c7a649e74edf2c0ac11c12e36d2",
+  "source_reviewed_sha256": "d0f312af5a662cca0f9d25043b0ef31cf37b3c7a649e74edf2c0ac11c12e36d2",
+  "before_sha256": null,
+  "after_sha256": "d0f312af5a662cca0f9d25043b0ef31cf37b3c7a649e74edf2c0ac11c12e36d2",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-time-20261220.json",
+  "source_bundle_sha256": "ff25e468fa6f2aaaefe398b21c68a5d4d5057e406c1cd68739c6ffe1a058f75f",
+  "source_checks": [
+    {
+      "source_id": "ct_cbt_2015",
+      "title": "Rozental 等：網路認知行為治療拖延試驗",
+      "url": "https://doi.org/10.1037/ccp0000023",
+      "claim": "150人分為有指導、無指導自助與等候組，量表改善不能證明任何自助書等同治療。",
+      "supporting_passage": "編者摘要：150人分為有指導、無指導自助與等候組，量表改善不能證明任何自助書等同治療。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    },
+    {
+      "source_id": "ct_mental_mohw",
+      "title": "衛福部：1925安心專線",
+      "url": "https://dep.mohw.gov.tw/domhAoh/cp-4906-54077-107.html",
+      "claim": "1925提供全天免費心理諮詢。",
+      "supporting_passage": "編者摘要：1925提供全天免費心理諮詢。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    },
+    {
+      "source_id": "ct_emergency_mohw",
+      "title": "衛福部：全國諮詢及救援服務專線",
+      "url": "https://dep.mohw.gov.tw/domhaoh/fp-327-8715-107.html",
+      "claim": "消防救援報案電話119。",
+      "supporting_passage": "編者摘要：消防救援報案電話119。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "研究及個案不能直接推論所有人的效果或法律結果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "523fa3cea7ba855caa0dff42a75e2a8f1b2ae0e26da727d8e04132ef8eb875f3",
+  "source_ids": [
+    "ct_cbt_2015",
+    "ct_mental_mohw",
+    "ct_emergency_mohw"
+  ],
+  "frequency_assessment": "無可信台灣個人發生率可供推估。",
+  "statistics_assessed": [
+    {
+      "topic": "瑞典拖延自助試驗",
+      "value": "150人",
+      "unit": "隨機分派受試者",
+      "period": "2015年發表",
+      "geographic_scope": "瑞典研究",
+      "population": "研究招募之拖延困擾者",
+      "numerator": "150名納入者",
+      "denominator": "無母群分母，試驗樣本150人",
+      "event_definition": "分派有指導、無指導自助或等候組",
+      "data_type": "隨機試驗",
+      "source_ids": [
+        "ct_cbt_2015"
+      ],
+      "accessed_at": "2026-12-20",
+      "limitations": "試驗樣本不能推算台灣盛行率或一般自助材料效果。"
+    }
+  ],
+  "unresolved_questions": [
+    "醫療、法律及生活實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之醫療、法律與生活實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "81c67b837de57f00e0a70e3999e4d29fd4ce1a6376d6d48255354c3f852a2a51",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "拖延已經影響生活的，用有隨機試驗支持的自助材料，不用非找治療師",
+    "reader_content_decision": "拖延影響生活時分步練習並尋求協助",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個別費用、時間與需求評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行來源及個案適用條件查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
