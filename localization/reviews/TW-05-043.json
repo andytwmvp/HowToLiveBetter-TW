@@ -1,0 +1,87 @@
+{
+  "id": "TW-05-043",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-043.md",
+  "target_sha256": "2f4c395eaa65aa428c731b1fec311b483a89f992e27a8cb1001e4a60e78c7b06",
+  "source_reviewed_sha256": "2f4c395eaa65aa428c731b1fec311b483a89f992e27a8cb1001e4a60e78c7b06",
+  "before_sha256": null,
+  "after_sha256": "2f4c395eaa65aa428c731b1fec311b483a89f992e27a8cb1001e4a60e78c7b06",
+  "source_bundle_path": "localization/tw-edition/sources/financial-insurance-20261220.json",
+  "source_bundle_sha256": "6787d9c01a49de0908d341da97b72d963dfa17513838a1376040c9c0e6c5455e",
+  "source_checks": [
+    {
+      "source_id": "finance_ins_law_20261220",
+      "title": "保險法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002",
+      "claim": "第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
+      "supporting_passage": "編者摘要：第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_ins_agent_20261220",
+      "title": "全國法規資料庫：保險法第163條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=163&pcode=G0390002",
+      "claim": "保險代理人、經紀人及公證人執業須符合許可及證照規定。",
+      "supporting_passage": "編者摘要：保險代理人、經紀人及公證人執業須符合許可及證照規定。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_consumer_law_20261220",
+      "title": "金管會：金融消費者保護法",
+      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000206",
+      "claim": "第13條規定先向業者申訴、三十日處理及六十日申請評議。",
+      "supporting_passage": "編者摘要：第13條規定先向業者申訴、三十日處理及六十日申請評議。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣金融與社會保險制度獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與適用限制。",
+  "limits": [
+    "金融及保險個案仍需專業確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "4ab2753e19dfb60d3707cb8ef9f2be1761d8a46961b14d9d8e3090a0060932dd",
+  "source_ids": [
+    "finance_ins_law_20261220",
+    "finance_ins_agent_20261220",
+    "finance_consumer_law_20261220"
+  ],
+  "frequency_assessment": "本篇說明制度及決策流程，未找到可代表個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融、保險及相關法律專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "想退保就自己找保險公司辦，別找「代理退保」，覺得被誤導了打 12378 投訴",
+    "reader_content_decision": "想終止保單先向保險公司確認程序與損失",
+    "excluded_original_content": "不沿用外地制度及期限。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依契約與服務確認成本及期限。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

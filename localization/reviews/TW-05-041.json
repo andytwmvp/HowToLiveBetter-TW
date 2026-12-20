@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-041",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-041.md",
+  "target_sha256": "14b0ee4c3792f6cc59d3dd31a34a0b34fa3fcfc6c34613196e31131b44aaf018",
+  "source_reviewed_sha256": "14b0ee4c3792f6cc59d3dd31a34a0b34fa3fcfc6c34613196e31131b44aaf018",
+  "before_sha256": null,
+  "after_sha256": "14b0ee4c3792f6cc59d3dd31a34a0b34fa3fcfc6c34613196e31131b44aaf018",
+  "source_bundle_path": "localization/tw-edition/sources/financial-insurance-20261220.json",
+  "source_bundle_sha256": "6787d9c01a49de0908d341da97b72d963dfa17513838a1376040c9c0e6c5455e",
+  "source_checks": [
+    {
+      "source_id": "finance_revoke_rule_20261220",
+      "title": "金管會：人身保險商品審查應注意事項",
+      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL040352",
+      "claim": "第15之2點規定個人二年期以上人身保險契約應提供撤銷權。",
+      "supporting_passage": "編者摘要：第15之2點規定個人二年期以上人身保險契約應提供撤銷權。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "finance_life_contract_20261220",
+      "title": "金管會：傳統型個人人壽保險定型化契約條款範本（不分紅保單）",
+      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049895",
+      "claim": "第2條範本說明保單送達翌日起十日內撤銷、退費及生效時點。",
+      "supporting_passage": "編者摘要：第2條範本說明保單送達翌日起十日內撤銷、退費及生效時點。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣金融與社會保險制度獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與適用限制。",
+  "limits": [
+    "金融及保險個案仍需專業確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "891677c30ac266dfc5d2db75a57653e7359303ef3a47cfc7916a1ac096d1f48d",
+  "source_ids": [
+    "finance_revoke_rule_20261220",
+    "finance_life_contract_20261220"
+  ],
+  "frequency_assessment": "本篇說明制度及決策流程，未找到可代表個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融、保險及相關法律專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "簽了一年以上的人身險又後悔，在猶豫期內退掉，保費基本全退",
+    "reader_content_decision": "收到人身保單後先確認契約撤銷期限",
+    "excluded_original_content": "不沿用外地制度及期限。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依契約與服務確認成本及期限。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "人身保險商品審查應注意事項現行版本於2025年7月30日修正；個人二年期以上契約應提供撤銷權，個別生效與送件方式依保單確認。",
+    "promulgated_at": "2025-07-30",
+    "effective_at": null
+  }
+}
