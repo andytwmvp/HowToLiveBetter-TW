@@ -1,0 +1,87 @@
+{
+  "id": "TW-10-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-014.md",
+  "target_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
+  "source_reviewed_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
+  "before_sha256": null,
+  "after_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
+  "source_bundle_path": "localization/tw-edition/sources/family-care-decisions-20261220.json",
+  "source_bundle_sha256": "6882f829b57b5083db994cd1f6d22d034c07f21d468c2460dd46b5a80642644c",
+  "source_checks": [
+    {
+      "source_id": "tw10_hiv_screen",
+      "title": "疾管署：愛滋篩檢服務",
+      "url": "https://www.cdc.gov.tw/Category/MPage/Y4wiJu8wKZ_zDKN5efu9KQ",
+      "claim": "提供具名及匿名篩檢服務資訊與查詢管道。",
+      "supporting_passage": "編者摘要：提供具名及匿名篩檢服務資訊與查詢管道。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw10_hiv_law",
+      "title": "全國法規資料庫：人類免疫缺乏病毒傳染防治及感染者權益保障條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0050004",
+      "claim": "第14、15條涉及保密及檢驗同意與法定例外。",
+      "supporting_passage": "編者摘要：第14、15條涉及保密及檢驗同意與法定例外。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw11_civil",
+      "title": "全國法規資料庫：民法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "claim": "第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "supporting_passage": "編者摘要：第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個案法律責任須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a3f6feae5ae45edaf9ba0585c35b795eb540d93ecbcd42f17f77a69de67b082e",
+  "source_ids": [
+    "tw10_hiv_screen",
+    "tw10_hiv_law",
+    "tw11_civil"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關法律與資訊安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "婚前做一次婚檢，有重大疾病必須在登記前如實告訴對方",
+    "reader_content_decision": "婚前健康檢查依個人需求安排並尊重隱私",
+    "excluded_original_content": "不沿用外地制度及概括法律認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
