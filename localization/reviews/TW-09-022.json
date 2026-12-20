@@ -1,0 +1,77 @@
+{
+  "id": "TW-09-022",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-022.md",
+  "target_sha256": "8cdf856f6280c04013361a29692ba4d9e83865cc04ce3b3c8693bce423437910",
+  "source_reviewed_sha256": "8cdf856f6280c04013361a29692ba4d9e83865cc04ce3b3c8693bce423437910",
+  "before_sha256": null,
+  "after_sha256": "8cdf856f6280c04013361a29692ba4d9e83865cc04ce3b3c8693bce423437910",
+  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
+  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "source_checks": [
+    {
+      "source_id": "ch01_organ_law_tw_20261112",
+      "title": "全國法規資料庫：人體器官移植條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020024",
+      "claim": "第8條規範活體捐贈條件與例外，第12條要求無償，第16條處罰違反無償規定之仲介，第18條規範交易訊息。",
+      "supporting_passage": "編者摘要：第8條規範活體捐贈條件與例外，第12條要求無償，第16條處罰違反無償規定之仲介，第18條規範交易訊息。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_organs",
+      "title": "臺中榮民總醫院：活體器官捐贈移植倫理審查",
+      "url": "https://www.vghtc.gov.tw/News_Content/2447/3804",
+      "claim": "活體捐贈者須經心理、社會、醫學評估，並經醫院醫學倫理委員會審查。",
+      "supporting_passage": "編者摘要：活體捐贈者須經心理、社會、醫學評估，並經醫院醫學倫理委員會審查。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "b4a0084af8ef0ea9b72ccccd13a65f06c2fa87ba80fdcc8356c2a8e1d73ead2b",
+  "source_ids": [
+    "ch01_organ_law_tw_20261112",
+    "tw09_organs"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "不賣自己的器官，也別幫人找供體：腎到手 2 萬多，同一枚轉手賣 20 萬，錢要被沒收還要按交易額罰 10 到 20 倍",
+    "reader_content_decision": "台灣禁止器官買賣，捐贈應循合法醫療程序",
+    "excluded_original_content": "不沿用未有可靠依據的金額、刑罰或概括犯罪認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "人體器官移植條例第8條於2021年1月20日公布修正，2023年1月1日施行。第12、16、18條依現行規定說明。",
+    "promulgated_at": "2021-01-20",
+    "effective_at": "2023-01-01"
+  }
+}

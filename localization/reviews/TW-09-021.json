@@ -1,0 +1,77 @@
+{
+  "id": "TW-09-021",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-021.md",
+  "target_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
+  "source_reviewed_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
+  "before_sha256": null,
+  "after_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
+  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
+  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "source_checks": [
+    {
+      "source_id": "criminal",
+      "title": "全國法規資料庫：中華民國刑法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "claim": "第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
+      "supporting_passage": "編者摘要：第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "tw09_insurancefraud",
+      "title": "臺灣高等檢察署：淺談保險詐欺",
+      "url": "https://www.tph.moj.gov.tw/4421/4475/632364/1384190/post",
+      "claim": "虛構事故或偽造理賠資料可能涉及刑法詐欺及偽造文書。",
+      "supporting_passage": "編者摘要：虛構事故或偽造理賠資料可能涉及刑法詐欺及偽造文書。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "d76923704664b417ec2563d934db9829bcd58afdb71ab2e2552b472c638f5247",
+  "source_ids": [
+    "criminal",
+    "tw09_insurancefraud"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "別偽造事故、別誇大損失騙理賠：這是保險詐騙罪，幫你作證、幫你修車、幫你鑑定的人一起算",
+    "reader_content_decision": "申請保險理賠如實提供事故與損失",
+    "excluded_original_content": "不沿用未有可靠依據的金額、刑罰或概括犯罪認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依查閱日刑法第339條及偽造文書相關現行規定，須依具體行為判斷。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

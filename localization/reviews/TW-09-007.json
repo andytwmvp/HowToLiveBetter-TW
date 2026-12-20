@@ -1,0 +1,77 @@
+{
+  "id": "TW-09-007",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-007.md",
+  "target_sha256": "8c5046c9880674369851c64509bb8ec8d5871ae2041b62497e43e1495778c807",
+  "source_reviewed_sha256": "8c5046c9880674369851c64509bb8ec8d5871ae2041b62497e43e1495778c807",
+  "before_sha256": null,
+  "after_sha256": "8c5046c9880674369851c64509bb8ec8d5871ae2041b62497e43e1495778c807",
+  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
+  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "source_checks": [
+    {
+      "source_id": "tw09_lostproperty",
+      "title": "全國法規資料庫：民法第803條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=803&pcode=B0000001",
+      "claim": "拾得遺失物應從速通知有受領權人或報告警察、自治機關並交存。",
+      "supporting_passage": "編者摘要：拾得遺失物應從速通知有受領權人或報告警察、自治機關並交存。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "criminal",
+      "title": "全國法規資料庫：中華民國刑法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "claim": "第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
+      "supporting_passage": "編者摘要：第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "limits": [
+    "個別法律及醫療情境須由相關專業人員確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "df818af6b50372484e3001a30478fc917ac4efb6851281583b13db2d48ac6deb",
+  "source_ids": [
+    "tw09_lostproperty",
+    "criminal"
+  ],
+  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "相關醫療、法律或公共安全專業"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct_taiwan_safety",
+    "original_question": "撿到銀行卡不取錢，撿到手機、錢包聯繫失主或交給警察，不揣走",
+    "reader_content_decision": "撿到皮夾或金融卡，儘速交還",
+    "excluded_original_content": "不沿用未有可靠依據的金額、刑罰或概括犯罪認定。",
+    "reason": "保留原題需求並釐清適用範圍。"
+  },
+  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "民法第803條與刑法第337條、第339條之2依查閱日現行條文說明。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
