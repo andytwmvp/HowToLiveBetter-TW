@@ -33,10 +33,12 @@ ADDITIVE_GUIDE_LINKS = {
     "README.md": (
         " · [行動電源安全](locales/zh-TW/guides/行動電源安全.md)".encode("utf-8"),
         " · [市區淹水與地下空間安全](locales/zh-TW/guides/市區淹水與地下空間安全.md)".encode("utf-8"),
+        " · [搭機亂流與緊急撤離安全](locales/zh-TW/guides/搭機亂流與緊急撤離安全.md)".encode("utf-8"),
     ),
     "locales/zh-TW/README.md": (
         " · [行動電源安全](guides/行動電源安全.md)".encode("utf-8"),
         " · [市區淹水與地下空間安全](guides/市區淹水與地下空間安全.md)".encode("utf-8"),
+        " · [搭機亂流與緊急撤離安全](guides/搭機亂流與緊急撤離安全.md)".encode("utf-8"),
     ),
 }
 
