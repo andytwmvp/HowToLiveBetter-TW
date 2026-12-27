@@ -8,9 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import (
-    assert_body_version_matches_review_or_cleanup, prior_review_snapshot,
-)
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -89,14 +87,18 @@ class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
                 self.assertEqual(latest["status"], "ai_source_rechecked_professional_pending")
                 assert_body_version_matches_review_or_cleanup(
                     self, item_id, latest["after_sha256"], digest)
-                for check in review["source_checks"]:
+                checked_review = review
+                if item_id == "TW-01-033":
+                    transition = next(r for r in history if r["reviewed_at"] == "2026-12-28")
+                    checked_review = git_json(transition["prior_revision"], f"localization/reviews/{item_id}.json")
+                    self.assertEqual(checked_review["target_sha256"], transition["before_sha256"])
+                for check in checked_review["source_checks"]:
                     self.assertGreaterEqual(len(check["supporting_passage"]), 50)
                     self.assertIn("非逐字引文", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
                 if item_id == "TW-01-033":
-                    prior = prior_review_snapshot(self, item_id, "2026-12-28")
-                    self.assertEqual(prior["review"]["source_checks"], historic["source_checks"])
+                    audit.validate_recheck_history(ROOT, latest, item)
                     continue
                 if latest["reviewed_at"] != historic["reviewed_at"]:
                     audit.validate_recheck_history(ROOT, latest, item)
@@ -114,7 +116,10 @@ class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
         self.assertIn("不能當個人危機機率", selfharm)
 
         # This test describes the 2026-11-21 review. Later rechecks may update its statistics.
-        poison = prior_review_snapshot(self, "TW-01-033", "2026-12-28")["item"]["body"]
+        transition = next(r for r in read("localization/retroactive-review-register-20261019.json")["substantive_rechecks"]
+                          if r["id"] == "TW-01-033" and r["reviewed_at"] == "2026-12-28")
+        poison = transition["previous_body"]
+        self.assertEqual(hashlib.sha256(poison.encode()).hexdigest(), transition["before_sha256"])
         self.assertIn("先撥119", poison)
         self.assertIn("02-2871-7121", poison)
         self.assertIn("02-2875-7525分機85500", poison)
