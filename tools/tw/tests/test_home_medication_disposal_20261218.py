@@ -30,7 +30,7 @@ class HomeMedicationDisposalTests(unittest.TestCase):
         self.assertEqual(item["body"].encode(), body)
         self.assertEqual(item["source_ids"], entry["sources"])
         self.assertEqual(review["source_ids"], entry["sources"])
-        self.assertIsNone(review["before_sha256"])
+        self.assertEqual(review["source_reviewed_sha256"], digest(body))
         self.assertEqual(review["target_sha256"], digest(body))
         self.assertEqual(review["source_bundle_sha256"], digest((ROOT / review["source_bundle_path"]).read_bytes()))
         self.assertFalse(review["professional_review"]["obtained"])
