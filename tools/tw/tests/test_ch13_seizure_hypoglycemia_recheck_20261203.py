@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
+from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT, publication_report, validate_runtime
 from ci_language_policy import audit_drafts
 
@@ -70,12 +71,27 @@ class TaiwanSeizureHypoglycemiaRecheckTests(unittest.TestCase):
         for item_id in ITEM_IDS:
             article_path = f"locales/zh-TW/book/ch13/{item_id}.md"
             review_path = f"localization/reviews/{item_id}.json"
-            article = (ROOT / article_path).read_bytes()
-            body = article.decode("utf-8")
-            body_sha = digest(article)
+            # This batch is an immutable historical snapshot. Verify the live
+            # item against the append-only review chain before checking its
+            # original December 3 snapshot.
             runtime = self.runtime_items[item_id]
             manifest = self.manifest_items[item_id]
             review = self.reviews[item_id]
+            if item_id == "TW-13-017":
+                revision = "ed3eb290d0554b0d7fefe10ccc489d50e3cc4601"
+                historical = git_json(revision, "localization/tw-edition/runtime.json")
+                historical_item = next(x for x in historical["items"] if x["id"] == item_id)
+                assert_preserved_or_rechecked(self, historical_item, runtime)
+                runtime = historical_item
+                manifest = next(x for x in git_json(revision, "localization/manifest.json")["entries"] if x["id"] == item_id)
+                review = git_json(revision, review_path)
+                article = subprocess.check_output(["git", "show", f"{revision}:{article_path}"], cwd=ROOT)
+                review_bytes = subprocess.check_output(["git", "show", f"{revision}:{review_path}"], cwd=ROOT)
+            else:
+                article = (ROOT / article_path).read_bytes()
+                review_bytes = (ROOT / review_path).read_bytes()
+            body = article.decode("utf-8")
+            body_sha = digest(article)
             batch_item = self.batch_items[item_id]
 
             self.assertEqual(body, runtime["body"])
@@ -96,7 +112,7 @@ class TaiwanSeizureHypoglycemiaRecheckTests(unittest.TestCase):
             runtime_urls = {self.runtime_sources[source_id]["url"] for source_id in runtime["source_ids"]}
             self.assertEqual(body_urls, review_urls)
             self.assertEqual(body_urls, runtime_urls)
-            self.assertEqual(batch_item["review_sha256"], digest((ROOT / review_path).read_bytes()))
+            self.assertEqual(batch_item["review_sha256"], digest(review_bytes))
             self.assertEqual(review["source_bundle_path"], SOURCE_BUNDLE_PATH)
             self.assertEqual(review["source_bundle_sha256"], digest((ROOT / SOURCE_BUNDLE_PATH).read_bytes()))
             self.assertEqual(batch_item["source_bundle_sha256"], review["source_bundle_sha256"])
@@ -157,7 +173,7 @@ class TaiwanSeizureHypoglycemiaRecheckTests(unittest.TestCase):
             rows = [row for row in self.history if row["id"] == item_id]
             current_rows = [row for row in rows if row.get("reviewed_at") == "2026-12-03"]
 
-            self.assertEqual(len(rows), len(prior_rows) + 1)
+            self.assertGreaterEqual(len(rows), len(prior_rows) + 1)
             self.assertEqual(len(current_rows), 1)
             self.assertEqual(current_rows[0], item)
             self.assertEqual(item["previous_body"].encode("utf-8"), baseline_body)
