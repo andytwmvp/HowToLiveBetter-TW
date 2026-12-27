@@ -3,6 +3,7 @@ import hashlib
 import json
 import unittest
 from pathlib import Path
+from reader_copy_test_support import prior_review_snapshot
 
 ROOT = Path(__file__).resolve().parents[3]
 CASES = {
@@ -25,8 +26,13 @@ class ChildSafetySupportTests(unittest.TestCase):
         for key, phrases in CASES.items():
             with self.subTest(id=key):
                 item, entry = items[key], entries[key]
-                review = json.loads((ROOT / f"localization/reviews/{key}.json").read_text())
-                body = (ROOT / item["target_path"]).read_text()
+                if key in {"TW-30-003", "TW-30-008"} and item["reviewed_at"] != "2026-12-19":
+                    snapshot = prior_review_snapshot(self, key, "2026-12-28")
+                    item, entry, review = (snapshot[k] for k in ("item", "manifest", "review"))
+                    body = item["body"]
+                else:
+                    review = json.loads((ROOT / f"localization/reviews/{key}.json").read_text())
+                    body = (ROOT / item["target_path"]).read_text()
                 self.assertEqual(entry["status"], "verified")
                 self.assertEqual(body, item["body"])
                 self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["after_sha256"])

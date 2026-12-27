@@ -1,16 +1,16 @@
 {
   "id": "TW-27-004",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch27/TW-27-004.md",
-  "target_sha256": "6d037e1ca057d8aeef5fc4d21626cb50129297944c44d97067373aeedae32f1c",
-  "source_reviewed_sha256": "6d037e1ca057d8aeef5fc4d21626cb50129297944c44d97067373aeedae32f1c",
-  "before_sha256": null,
-  "after_sha256": "6d037e1ca057d8aeef5fc4d21626cb50129297944c44d97067373aeedae32f1c",
-  "source_bundle_path": "localization/tw-edition/sources/child-pregnancy-safety-20261218.json",
-  "source_bundle_sha256": "7204d62f68c55d21d4d32f4eea18542c5f298a3e328a42e9ebdf699dc3389867",
+  "target_sha256": "5b9121a34fc665668330de63819044237423861a1733d3229a9c71aa00aa6d22",
+  "source_reviewed_sha256": "5b9121a34fc665668330de63819044237423861a1733d3229a9c71aa00aa6d22",
+  "before_sha256": "6d037e1ca057d8aeef5fc4d21626cb50129297944c44d97067373aeedae32f1c",
+  "after_sha256": "5b9121a34fc665668330de63819044237423861a1733d3229a9c71aa00aa6d22",
+  "source_bundle_path": "localization/tw-edition/sources/pregnancy-weight-school-guardianship-20261228.json",
+  "source_bundle_sha256": "2c66a8cdbe22070d7829bc314d0c7e5a99882643a4841347495e6c9b999f875e",
   "source_checks": [
     {
       "source_id": "tw_child_hpa_quit",
@@ -18,8 +18,8 @@
       "url": "https://mammy.hpa.gov.tw/Articles/17/2503",
       "claim": "說明孕期避免菸酒、二手菸及戒菸協助。",
       "supporting_passage": "編者摘要：說明孕期避免菸酒、二手菸及戒菸協助。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw_child_hpa_lines",
@@ -28,7 +28,7 @@
       "claim": "列出戒菸專線0800-636-363。",
       "supporting_passage": "編者摘要：列出戒菸專線0800-636-363。",
       "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "retrieval_method": "沿用2026-12-18查閱紀錄；本次連線逾時，服務時段須再確認。"
     },
     {
       "source_id": "tw_child_cdc_alcohol",
@@ -36,8 +36,8 @@
       "url": "https://www.cdc.gov/alcohol-pregnancy/about/",
       "claim": "說明孕期沒有已知安全飲酒量或時段。",
       "supporting_passage": "編者摘要：說明孕期沒有已知安全飲酒量或時段。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw_child_tph_withdraw",
@@ -45,12 +45,12 @@
       "url": "https://www.tph.mohw.gov.tw/?aid=801&iid=1132&page_name=detail&pid=26",
       "claim": "說明突然減少酒量可能引起嚴重戒斷，應接受醫療協助。",
       "supporting_passage": "編者摘要：說明突然減少酒量可能引起嚴重戒斷，應接受醫療協助。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣孕期與兒童照護、醫療轉介方式獨立撰寫。",
-  "review_method": "重讀原題，核對主管機關與醫療衛教及相關試驗，尚未取得獨立專業審閱。",
+  "localization_changes": "核對臺灣情境、求援與制度，補充具體行動及適用界線。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
     "個人胎兒風險受暴露量、時間及其他因素影響，不能由單次暴露估算。"
   ],
@@ -62,16 +62,17 @@
     "tw_child_cdc_alcohol",
     "tw_child_tph_withdraw"
   ],
-  "frequency_assessment": "個人胎兒風險受暴露量、時間及其他因素影響，不能由單次暴露估算。",
+  "frequency_assessment": "沒有可用來推算單次孕期暴露後胎兒受影響機率的臺灣代表性資料；戒斷嚴重程度須個別評估。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關臨床專科與護理專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "婦產科、兒科或骨科專業，依條目適用"
+      "婦產科",
+      "成癮醫學"
     ],
     "status": "pending",
     "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
@@ -93,5 +94,7 @@
     "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣就醫、求援與法律制度核對適用情境。",
+  "legal_temporal_checks": []
 }
