@@ -1,0 +1,87 @@
+{
+  "id": "TW-09-010",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch09/TW-09-010.md",
+  "target_sha256": "30c8b8c8b6e0aa3dbf93a36d09485b51ece01fbae8460cf753dcf06a0d038d99",
+  "source_reviewed_sha256": "30c8b8c8b6e0aa3dbf93a36d09485b51ece01fbae8460cf753dcf06a0d038d99",
+  "before_sha256": null,
+  "after_sha256": "30c8b8c8b6e0aa3dbf93a36d09485b51ece01fbae8460cf753dcf06a0d038d99",
+  "source_bundle_path": "localization/tw-edition/sources/public-safety-law-20261227.json",
+  "source_bundle_sha256": "eac2458ff1768cff8540278c36d14d21c6c6944b6cfcd1cc3ad3f6b87faf45a6",
+  "source_checks": [
+    {
+      "source_id": "safe09_control",
+      "title": "槍砲彈藥刀械管制條例",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080047",
+      "claim": "受管制物品的輸入、持有及其他行為須依規定辦理。",
+      "supporting_passage": "第4、5條及相關罰則分別規範適用範圍與許可；個案由主管機關依法認定。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "safe09_customs",
+      "title": "臺北關：攜帶玩具槍入境應辦理手續為何",
+      "url": "https://web.customs.gov.tw/taipei/singlehtml/3130?cntId=cus2_157043_3130",
+      "claim": "入境攜帶相關物品應先向海關與警察確認申報及許可要求。",
+      "supporting_passage": "臺北關說明應主動申報並由海關會同警察查驗；不以商品名稱取代法律程序。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "safe09_110",
+      "title": "警政署：110報案",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?fpid=fp_suigtuj2mvf9svm9&id=1048&module=artwebsite&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950",
+      "claim": "急難或影響治安時可撥110請求警方協助。",
+      "supporting_passage": "警政署列出急難救助及影響治安等110服務範圍。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "safe09_control",
+    "safe09_customs",
+    "safe09_110"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分法律要件及個案限制。",
+  "limits": [
+    "各種物品適用規定不同，不能只憑照片或賣家說法判斷。入境時依法申報；若有立即危險，離開現場並撥110。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "718be44baee750c7aa38d181f32d9b1411fac3406b66ec07c2a8412f7888565c",
+  "frequency_assessment": "法規與申報說明無法推算個別交易違規的機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待法律或資安專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及資安依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "7278b9c0f0ef1f2ee8430537cde57fca827df541af0daa3049a7bc21d3ba0f34",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依台灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣法律與服務條件調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "不網購仿真槍、鋼珠槍、氣槍，不買來路不明的「玩具槍」",
+    "reader_content_decision": "網購疑似受管制物品前先詢問主管機關",
+    "excluded_original_content": "不套用外地刑責或將所有行為一概認定違法。",
+    "reason": "依台灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個案、服務契約及法律扶助資格評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "查閱現行條文；個資法部分修正尚未施行，應以適用時點之規定為準。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
