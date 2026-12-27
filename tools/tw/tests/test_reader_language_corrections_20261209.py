@@ -17,6 +17,7 @@ from publication_growth_test_support import (
 )
 
 BASE = "b2868e20d04a66055eb0b05f0aca4422dfd67b3f"
+CLEANUP_SNAPSHOT = "415f00410d061095203cf64c2273ccd2a65c20c8"
 # This maintainer-only report was intentionally purged from every rewritten
 # Git branch. The historical coverage snapshot still counted it before the
 # purge, so include it when reconciling that snapshot to its filtered tree.
@@ -74,6 +75,8 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
         cls.base_runtime = json.loads(git_blob(BASE, "localization/tw-edition/runtime.json"))
         cls.base_items = {row["id"]: row for row in cls.base_runtime["items"]}
         cls.base_register = json.loads(git_blob(BASE, REGISTER))
+        snapshot = json.loads(git_blob(CLEANUP_SNAPSHOT, "localization/tw-edition/runtime.json"))
+        cls.cleanup_items = {row["id"]: row for row in snapshot["items"]}
 
     def test_exact_edits_replay_and_markdown_runtime_hashes_match(self):
         for item_id, edits in EDITS.items():
@@ -84,7 +87,8 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
                 for field, before, after, count in edits:
                     self.assertEqual(expected[field].count(before), count)
                     expected[field] = expected[field].replace(before, after)
-                self.assertEqual(current, expected)
+                self.assertEqual(self.cleanup_items[item_id], expected)
+                audit.assert_preserved_or_rechecked(self, expected, current)
                 self.assertEqual(
                     (ROOT / current["target_path"]).read_text(encoding="utf-8"),
                     current["body"],
@@ -115,15 +119,15 @@ class ReaderLanguageCorrections20261209Tests(unittest.TestCase):
                     ],
                 )
                 old = self.base_items[item_id]
-                current = self.items[item_id]
+                current = self.cleanup_items[item_id]
                 self.assertEqual(old["source_ids"], current["source_ids"])
                 self.assertTrue(audit.documented_reader_item_cleanup(old, current, record))
-                audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+                audit.validate_reader_copy_cleanup_history(ROOT, record, current, snapshot_revision=CLEANUP_SNAPSHOT)
 
                 review_path = f"localization/reviews/{item_id}.json"
                 previous_review_raw = git_blob(BASE, review_path)
                 previous_review = json.loads(previous_review_raw)
-                review = load_json(review_path)
+                review = json.loads(git_blob(CLEANUP_SNAPSHOT, review_path))
                 expected_review = dict(previous_review)
                 expected_review["target_sha256"] = record["after_sha256"]
                 expected_review["source_reviewed_sha256"] = record["before_sha256"]

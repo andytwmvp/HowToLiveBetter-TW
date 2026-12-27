@@ -63,6 +63,15 @@ def assert_coverage_matches_first_publications(testcase, current, baseline, root
         "topics_without_content": -len(new_topics),
         "topics_with_unreviewed_content": -len(ids & (structured | markdown)),
     }
+    manifest = json.loads((root / "localization/manifest.json").read_text(encoding="utf-8"))
+    professional_pending = False
+    if current["publication_completed_entries"] == len(manifest["entries"]):
+        for entry in manifest["entries"]:
+            review = json.loads((root / f"localization/reviews/{entry['id']}.json").read_text(encoding="utf-8"))
+            professional = review.get("professional_review")
+            if not isinstance(professional, dict) or professional.get("obtained") is not True or professional.get("status") != "approved":
+                professional_pending = True
+                break
     for field in set(current) | set(baseline):
         if field in VOLATILE_COVERAGE_FIELDS:
             continue
@@ -72,6 +81,10 @@ def assert_coverage_matches_first_publications(testcase, current, baseline, root
                 for blocker in baseline[field]
                 if blocker.split(":", 1)[0] not in ids
             ]
+            if professional_pending and "全書：獨立專業審閱尚未完成" not in expected:
+                expected.append("全書：獨立專業審閱尚未完成")
+        elif field == "publication_ready" and professional_pending:
+            expected = False
         elif field in deltas:
             expected = baseline[field] + deltas[field]
         else:
