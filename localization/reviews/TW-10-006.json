@@ -1,0 +1,77 @@
+{
+  "id": "TW-10-006",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-006.md",
+  "target_sha256": "2b0741ef875e126168cb34704e9352a9f8498d3f1e7dd0586b146683e4572940",
+  "source_reviewed_sha256": "2b0741ef875e126168cb34704e9352a9f8498d3f1e7dd0586b146683e4572940",
+  "before_sha256": null,
+  "after_sha256": "2b0741ef875e126168cb34704e9352a9f8498d3f1e7dd0586b146683e4572940",
+  "source_bundle_path": "localization/tw-edition/sources/dating-20261227.json",
+  "source_bundle_sha256": "123b6c5d35752945a90e6fc6d402b6c0b642b0a703148c964a7c1b6149ff95a5",
+  "source_checks": [
+    {
+      "source_id": "tw10_distance_2006",
+      "title": "Stafford等：遠距伴侶重聚經驗",
+      "url": "https://wellness.asu.edu/sites/default/files/pdf_0/When%20Long%20Distance%20Dating%20Partners%20Become%20Geographically%20Close.pdf",
+      "claim": "大學生遠距關係轉為地理接近時，可能需要重新協調時間與自主空間。",
+      "supporting_passage": "研究討論大學生從遠距轉為接近後的變化，受訪者提到時間安排、自主性及衝突。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw10_lat_2019",
+      "title": "德國伴侶追蹤：距離與同住或分手",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30976249/",
+      "claim": "德國伴侶追蹤發現遠距與分手的關聯，不能推算台灣伴侶個人結果。",
+      "supporting_passage": "德國Pairfam七波，分析20至40歲分居伴侶；以單程旅行一小時以上區分遠距，研究分手與開始同住。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "tw10_distance_2006",
+    "tw10_lat_2019"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "遠距對關係的影響因族群與距離定義而異。國外研究觀察到重聚後的時間與自主性變化，沒有足夠台灣資料可認定前三個月是固定的分手高峰。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "ffb0d29a32ed9ec985fb593f3d547e8d726f64d1585c7c9a79beb2626723d4b1",
+  "frequency_assessment": "美國大學生重聚研究與德國20至40歲伴侶追蹤的樣本、距離定義及結果不同，不能外推台灣個人機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "a3af7a20661e443484ea5d57b3ace8c6ec6dd38e7881ed8c941581497badcff3",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "異地戀不比同城差，真正的坎是搬到一起之後的頭三個月",
+    "reader_content_decision": "遠距伴侶重聚前先談時間與生活安排",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
