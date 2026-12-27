@@ -2,9 +2,21 @@
 import hashlib
 import json
 import unittest
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "tools/tw"))
+import retroactive_audit as audit
+
+SNAPSHOT = "5bff38298fe5817b8364b1e8846260b49080e1dc"
+
+
+def historical_json(path):
+    return json.loads(subprocess.check_output(["git", "show", f"{SNAPSHOT}:{path}"], cwd=ROOT))
+
+
 CASES = {
     "TW-27-007": ("孕", ("119", "產後", "胎動")),
     "TW-27-008": ("破水", ("119", "臍帶", "不要觸碰")),
@@ -22,6 +34,7 @@ class MaternalHeadSpinalSafety(unittest.TestCase):
         runtime = load("localization/tw-edition/runtime.json")
         items = {e["id"]: e for e in runtime["items"]}
         sources = {s["id"]: s for s in runtime["sources"]}
+        old_items = {i["id"]: i for i in historical_json("localization/tw-edition/runtime.json")["items"]}
         for key, (topic, actions) in CASES.items():
             with self.subTest(key=key):
                 entry, item = manifest[key], items[key]
@@ -29,6 +42,9 @@ class MaternalHeadSpinalSafety(unittest.TestCase):
                 raw = (ROOT / entry["target_path"]).read_bytes()
                 self.assertEqual(entry["status"], "verified")
                 self.assertEqual(raw.decode(), item["body"])
+                old_review = historical_json(f"localization/reviews/{key}.json")
+                self.assertEqual(hashlib.sha256(old_items[key]["body"].encode()).hexdigest(), old_review["target_sha256"])
+                audit.assert_preserved_or_rechecked(self, old_items[key], item)
                 self.assertEqual(hashlib.sha256(raw).hexdigest(), review["target_sha256"])
                 self.assertEqual(entry["sources"], item["source_ids"])
                 self.assertEqual(review["source_ids"], item["source_ids"])
