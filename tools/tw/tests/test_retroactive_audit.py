@@ -710,6 +710,10 @@ class RetroactiveAuditTests(unittest.TestCase):
                     self.assertEqual(len(historical_edges), 1, key)
                     self.assertEqual(historical_edges[0][0], previous, key)
                     self.assertEqual(historical_edges[0][1], normalized, key)
+                    if key == "TW-13-027":
+                        # Follow the entire substantive chain after this copy edit.
+                        audit.assert_preserved_or_rechecked(self, normalized, items[key])
+                        continue
                     linked_rechecks = [
                         item for item in register["substantive_rechecks"]
                         if item["id"] == key

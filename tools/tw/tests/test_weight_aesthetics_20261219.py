@@ -27,7 +27,7 @@ class WeightAestheticsTests(unittest.TestCase):
                 body = (ROOT / item["target_path"]).read_text()
                 self.assertEqual(entry["status"], "verified")
                 self.assertEqual(body, item["body"])
-                self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["after_sha256"])
+                self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["source_reviewed_sha256"])
                 self.assertFalse(review["professional_review"]["obtained"])
                 self.assertEqual(item["source_ids"], entry["sources"])
                 self.assertEqual(item["source_ids"], review["source_ids"])

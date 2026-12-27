@@ -1,16 +1,16 @@
 {
   "id": "TW-30-002",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch30/TW-30-002.md",
-  "target_sha256": "3be4badc474440cc0a65e60b5c2c4bf9c7d4c2c9a8476286147eb00e4f4014ea",
-  "source_reviewed_sha256": "3be4badc474440cc0a65e60b5c2c4bf9c7d4c2c9a8476286147eb00e4f4014ea",
-  "before_sha256": null,
-  "after_sha256": "3be4badc474440cc0a65e60b5c2c4bf9c7d4c2c9a8476286147eb00e4f4014ea",
-  "source_bundle_path": "localization/tw-edition/sources/child-pregnancy-safety-20261218.json",
-  "source_bundle_sha256": "7204d62f68c55d21d4d32f4eea18542c5f298a3e328a42e9ebdf699dc3389867",
+  "target_sha256": "5b5e71e10e2dc7ac584e61bec21b121d9188808aea21eb9a8c1a992bd20d9bd1",
+  "source_reviewed_sha256": "5b5e71e10e2dc7ac584e61bec21b121d9188808aea21eb9a8c1a992bd20d9bd1",
+  "before_sha256": "3be4badc474440cc0a65e60b5c2c4bf9c7d4c2c9a8476286147eb00e4f4014ea",
+  "after_sha256": "5b5e71e10e2dc7ac584e61bec21b121d9188808aea21eb9a8c1a992bd20d9bd1",
+  "source_bundle_path": "localization/tw-edition/sources/ortho-gall-eye-20261227.json",
+  "source_bundle_sha256": "3bfe8346a90f42ba328067b762e1a92bc485c9c6489368cc08deb964b84c855d",
   "source_checks": [
     {
       "source_id": "tw_child_hch_ortho",
@@ -40,10 +40,10 @@
       "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
     }
   ],
-  "localization_changes": "依臺灣孕期與兒童照護、醫療轉介方式獨立撰寫。",
-  "review_method": "重讀原題，核對主管機關與醫療衛教及相關試驗，尚未取得獨立專業審閱。",
+  "localization_changes": "隨機組背架38/51人、觀察27/65人達到上述結果。這是特定受試者的治療結果，不能直接當作每位臺灣孩子的成功率。",
+  "review_method": "重讀原題、正文與前次審閱，核對醫療衛教、研究及適用界線。",
   "limits": [
-    "背架試驗為特定高風險青少年治療結果，不代表臺灣側彎發生率或所有病童的療效。"
+    "試驗為高進展風險青少年治療結果，無法估計臺灣學童側彎發生率。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "be95911937f39ba4841ae1582c36a1270318b209cba46b5d1a952c164660a84f",
@@ -52,34 +52,39 @@
     "tw_child_mmh_scoliosis",
     "tw_child_braist_2013"
   ],
-  "frequency_assessment": "背架試驗為特定高風險青少年治療結果，不代表臺灣側彎發生率或所有病童的療效。",
+  "frequency_assessment": "試驗為高進展風險青少年治療結果，無法估計臺灣學童側彎發生率。",
   "statistics_assessed": [
     {
-      "topic": "BRAIST 背架試驗",
-      "value": "隨機組成功比例75%與42%，成功定義為骨骼成熟時未達50度",
-      "unit": "受試者比例",
-      "period": "2013年發表；追蹤至骨骼成熟或達終點",
-      "geographic_scope": "美國及加拿大多中心研究，非臺灣樣本",
-      "population": "242名符合背架條件且有進展風險的10至15歲青少年，其中116名隨機分組、126名依偏好分組",
-      "numerator": "隨機分組中達治療成功者；比例為原論文報告值",
-      "denominator": "隨機分組共116名，各組分別計算",
-      "event_definition": "達骨骼成熟時側彎未達50度",
+      "topic": "青少年原發性脊椎側彎背架試驗",
+      "value": {
+        "randomized_brace_success": 38,
+        "randomized_brace_total": 51,
+        "randomized_observation_success": 27,
+        "randomized_observation_total": 65
+      },
+      "unit": "人",
+      "period": "2013年發表之多中心試驗",
+      "geographic_scope": "美國與加拿大研究中心",
+      "population": "10至15歲、骨骼未成熟、Cobb角20至40度且有進展風險的青少年",
+      "numerator": "隨機組背架38人、觀察27人達成功定義",
+      "denominator": "隨機分組背架51人、觀察65人；另126人依偏好選擇",
+      "event_definition": "骨骼成熟時側彎未達50度",
       "data_type": "隨機試驗及偏好世代研究；正文比例僅使用隨機分組",
       "source_ids": [
         "tw_child_braist_2013"
       ],
-      "accessed_at": "2026-12-18",
-      "limitations": "研究提前停止；對象有特定納入條件，不能推算臺灣個人療效。"
+      "accessed_at": "2026-12-27",
+      "limitations": "試驗提前停止；穿戴時數與結果的關聯可能受其他因素影響，不能視為臺灣個人成功率。"
     }
   ],
   "unresolved_questions": [
-    "尚待相關臨床專科與護理專業人員獨立審閱。"
+    "尚待具名獨立醫療專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "婦產科、兒科或骨科專業，依條目適用"
+      "兒童骨科"
     ],
     "status": "pending",
     "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
@@ -97,9 +102,11 @@
   },
   "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
+    "checked_at": "2026-12-27",
+    "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣就醫流程與可取得的醫療證據核對警訊及照護。",
+  "legal_temporal_checks": []
 }

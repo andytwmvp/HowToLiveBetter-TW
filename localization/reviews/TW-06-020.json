@@ -1,26 +1,17 @@
 {
   "id": "TW-06-020",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch06/TW-06-020.md",
-  "target_sha256": "c7afda8691cc597d7bae97ab9838a4cbd1b05005b2dc7254077be74139168d77",
-  "source_reviewed_sha256": "c7afda8691cc597d7bae97ab9838a4cbd1b05005b2dc7254077be74139168d77",
-  "before_sha256": null,
-  "after_sha256": "c7afda8691cc597d7bae97ab9838a4cbd1b05005b2dc7254077be74139168d77",
-  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
-  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "target_sha256": "02aed8a45521f115bc980e55a741332033ac5792c70e903e77f75e7282c02e9a",
+  "source_reviewed_sha256": "02aed8a45521f115bc980e55a741332033ac5792c70e903e77f75e7282c02e9a",
+  "before_sha256": "c7afda8691cc597d7bae97ab9838a4cbd1b05005b2dc7254077be74139168d77",
+  "after_sha256": "02aed8a45521f115bc980e55a741332033ac5792c70e903e77f75e7282c02e9a",
+  "source_bundle_path": "localization/tw-edition/sources/ortho-gall-eye-20261227.json",
+  "source_bundle_sha256": "3bfe8346a90f42ba328067b762e1a92bc485c9c6489368cc08deb964b84c855d",
   "source_checks": [
-    {
-      "source_id": "med_gall_wanfang",
-      "title": "萬芳醫院：認識膽結石與膽息肉",
-      "url": "https://www.wanfang.gov.tw/departments/education/post/b1d749f426918e41",
-      "claim": "無症狀膽結石可追蹤，膽管結石、膽囊炎或胰臟炎等須由醫師評估。",
-      "supporting_passage": "編者摘要：無症狀膽結石可追蹤，膽管結石、膽囊炎或胰臟炎等須由醫師評估。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
-    },
     {
       "source_id": "med_gall_symptoms",
       "title": "臺北榮總：膽結石之照護",
@@ -29,29 +20,48 @@
       "supporting_passage": "編者摘要：膽道結石可能伴隨腹痛、發燒、畏寒與黃疸。",
       "accessed_at": "2026-12-20",
       "retrieval_method": "查閱所列來源並核對適用範圍。"
+    },
+    {
+      "source_id": "tw_gall_decision",
+      "title": "國軍花蓮總醫院：膽囊結石治療的選擇",
+      "url": "https://805.mnd.gov.tw/media/編號5-膽囊結石治療的選擇.pdf",
+      "claim": "無症狀膽囊結石可能不需治療；是否手術須考量症狀與個別風險。",
+      "supporting_passage": "編者摘要：無症狀膽囊結石可能不需治療；是否手術須考量症狀與個別風險。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接查閱研究或醫療衛教的相關段落。"
+    },
+    {
+      "source_id": "tw_gall_cholangitis",
+      "title": "臺中榮總：膽管結石不可輕忽",
+      "url": "https://www.vghtc.gov.tw/News_Content/2558/4056",
+      "claim": "發燒、黃疸及上腹痛可能是膽管炎，應立即就醫，避免感染惡化。",
+      "supporting_passage": "編者摘要：發燒、黃疸及上腹痛可能是膽管炎，應立即就醫，避免感染惡化。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接查閱研究或醫療衛教的相關段落。"
     }
   ],
-  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
-  "review_method": "核對來源適用範圍、風險與行動界線。",
+  "localization_changes": "一般無症狀膽囊結石可能不需治療，可與醫師討論是否追蹤。；右上腹持續劇痛、發燒、畏寒、黃疸或反覆嘔吐時，儘速到急診。發燒合併黃疸及上腹痛可能是膽管炎，應立即就醫，不必等三種症狀都出現。",
+  "review_method": "重讀原題、正文與前次審閱，核對醫療衛教、研究及適用界線。",
   "limits": [
-    "個案處置及專業判斷須由相關專業人員評估。"
+    "未取得可用於臺灣無症狀膽囊結石進展風險的可信全國分母；症狀與結石位置決定處置。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "f28fc2d034e6b0d54827356f7471ed0f42815be2f76759b84ca7ad8d12738d71",
   "source_ids": [
-    "med_gall_wanfang",
-    "med_gall_symptoms"
+    "med_gall_symptoms",
+    "tw_gall_decision",
+    "tw_gall_cholangitis"
   ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得可用於臺灣無症狀膽囊結石進展風險的可信全國分母；症狀與結石位置決定處置。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待具名獨立醫療專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "臨床醫療"
+      "肝膽腸胃醫療"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -69,9 +79,11 @@
   },
   "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "checked_at": "2026-12-27",
+    "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣就醫流程與可取得的醫療證據核對警訊及照護。",
+  "legal_temporal_checks": []
 }

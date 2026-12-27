@@ -1,26 +1,17 @@
 {
   "id": "TW-06-035",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch06/TW-06-035.md",
-  "target_sha256": "da2f43c97d4bdf9a553a82b03c2bae22662d4552a37dd5df98f8ae89864049dc",
-  "source_reviewed_sha256": "da2f43c97d4bdf9a553a82b03c2bae22662d4552a37dd5df98f8ae89864049dc",
-  "before_sha256": null,
-  "after_sha256": "da2f43c97d4bdf9a553a82b03c2bae22662d4552a37dd5df98f8ae89864049dc",
-  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
-  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "target_sha256": "cdcc09af1545fab63189739e6f0b7e5ac0514a9e58aaa05bf2b11bd00417c045",
+  "source_reviewed_sha256": "cdcc09af1545fab63189739e6f0b7e5ac0514a9e58aaa05bf2b11bd00417c045",
+  "before_sha256": "da2f43c97d4bdf9a553a82b03c2bae22662d4552a37dd5df98f8ae89864049dc",
+  "after_sha256": "cdcc09af1545fab63189739e6f0b7e5ac0514a9e58aaa05bf2b11bd00417c045",
+  "source_bundle_path": "localization/tw-edition/sources/ortho-gall-eye-20261227.json",
+  "source_bundle_sha256": "3bfe8346a90f42ba328067b762e1a92bc485c9c6489368cc08deb964b84c855d",
   "source_checks": [
-    {
-      "source_id": "med_iv_cold",
-      "title": "衛福部醫院：上呼吸道感染自我照顧手冊",
-      "url": "https://www.syh.mohw.gov.tw/english/public/hygiene/16511409626555.pdf#page=26",
-      "claim": "能正常進食與喝水時，點滴無法加速一般感冒復原。",
-      "supporting_passage": "編者摘要：能正常進食與喝水時，點滴無法加速一般感冒復原。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
-    },
     {
       "source_id": "med_iv_care",
       "title": "臺北榮總：周邊靜脈注射導管病人之照護",
@@ -56,32 +47,52 @@
       "supporting_passage": "編者摘要：宣稱定期輸液可疏通腦血管或預防中風缺乏證據，部分藥物可能造成出血。",
       "accessed_at": "2026-12-20",
       "retrieval_method": "查閱醫院衛教。"
+    },
+    {
+      "source_id": "tw_cold_fluids",
+      "title": "國民健康署：上呼吸道感染自我照顧手冊",
+      "url": "https://health99.hpa.gov.tw/media/public/pdf/21470.pdf#page=26",
+      "claim": "能正常進食喝水時，點滴無法加速一般感冒復原。",
+      "supporting_passage": "編者摘要：能正常進食喝水時，點滴無法加速一般感冒復原。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接查閱研究或醫療衛教的相關段落。"
+    },
+    {
+      "source_id": "tw_cold_antibiotic",
+      "title": "食藥署：正確用藥五大核心能力－感冒藥篇",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=23416&id=f636695259114071234#page=20",
+      "claim": "感冒是病毒引起時抗生素無效；有細菌感染時由醫師判斷是否處方。",
+      "supporting_passage": "編者摘要：感冒是病毒引起時抗生素無效；有細菌感染時由醫師判斷是否處方。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接查閱研究或醫療衛教的相關段落。"
     }
   ],
-  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
-  "review_method": "核對來源適用範圍、風險與行動界線。",
+  "localization_changes": "一般感冒打點滴無法加速復原。抗生素也無法治療病毒性感冒，是否有細菌感染需由醫師評估。；輸液可能有感染或液體負荷過多等風險，需由醫療人員評估。心臟或腎臟疾病患者若有飲水限制，先詢問醫療團隊。點滴處紅腫、疼痛或滲漏時立即告知護理人員，不自行調整速度。",
+  "review_method": "重讀原題、正文與前次審閱，核對醫療衛教、研究及適用界線。",
   "limits": [
-    "個案處置及專業判斷須由相關專業人員評估。"
+    "一般感冒的輸液需求取決於進食、脫水與病況；沒有適合推估臺灣個人輸液需求的分母。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "8d78ef1082bddbaa92f42231904495550cdc4ef2f735cefe42d1b775c99d87a5",
   "source_ids": [
-    "med_iv_cold",
     "med_iv_care",
     "med_cold_tw",
     "med_respiratory",
-    "med_stroke_iv"
+    "med_stroke_iv",
+    "tw_cold_fluids",
+    "tw_cold_antibiotic"
   ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "frequency_assessment": "一般感冒的輸液需求取決於進食、脫水與病況；沒有適合推估臺灣個人輸液需求的分母。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待具名獨立醫療專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "臨床醫療"
+      "臨床醫療",
+      "用藥安全"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -99,9 +110,11 @@
   },
   "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "checked_at": "2026-12-27",
+    "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣就醫流程與可取得的醫療證據核對警訊及照護。",
+  "legal_temporal_checks": []
 }
