@@ -76507,6 +76507,424 @@
       "source_bundle_path": "localization/tw-edition/sources/ch34-medication-followup-20261227.json",
       "source_bundle_sha256": "b1616ad0914f6f4d6df68ffa6c5cda95573564eb73bb64972b774c3ad25f8737",
       "source_reviewed_sha256": "66ad619a8ff8fd5a1d8068eb4fa3d9936b28460cd3204afcc21048c904a820d6"
+    },
+    {
+      "id": "TW-03-027",
+      "title": "打鼾合併呼吸中止或嗜睡時就醫",
+      "before_sha256": "a9dce87ca01066a9c2892b23f8563f5b0899c8fa2c18f14ef8c4e6f079d2174a",
+      "after_sha256": "652aca86bb93e6251e9d78bded7d33d623a74f28d5fe28fb5dbe0493f133165d",
+      "prior_revision": "564d5fd5a9c1841cd86f0a17b2dd86ca3457707f",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "295366bec2d72fa1cd82d0cec8e0a33222b0d4d95dddd3b35a40cbaddd510de4",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "a9dce87ca01066a9c2892b23f8563f5b0899c8fa2c18f14ef8c4e6f079d2174a",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "臺灣就醫、交通安全及求助情境。",
+      "frequency_assessment": "2020至2021年臺北單院居家睡眠檢查，1,372名30至70歲受檢者中954名符合研究定義，為69.5%；非全國代表性樣本，不能估算全臺盛行率。",
+      "changes": "補充嗜睡駕駛分流、治療評估及臺灣單院研究分母。",
+      "source_ids": [
+        "tw02_vghtpe_sleep_safety_20261109",
+        "sleep_apnea",
+        "sleep_wanfang",
+        "tw03_osa_taipei_hst_2023"
+      ],
+      "previous_source_ids": [
+        "tw02_vghtpe_sleep_safety_20261109",
+        "sleep_apnea",
+        "sleep_wanfang"
+      ],
+      "new_source_ids": [
+        "tw03_osa_taipei_hst_2023"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_vghtpe_sleep_safety_20261109",
+        "sleep_apnea",
+        "sleep_wanfang"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_vghtpe_sleep_safety_20261109",
+          "title": "臺北榮總：阻塞性睡眠呼吸中止症照護",
+          "url": "https://ihealth.vghtpe.gov.tw/media/494",
+          "claim": "睡眠檢查可協助診斷睡眠呼吸中止症；白天嗜睡可能影響駕駛和操作危險機械安全。",
+          "supporting_passage": "編者摘要：睡眠檢查可協助診斷睡眠呼吸中止症；白天嗜睡可能影響駕駛和操作危險機械安全。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "sleep_apnea",
+          "title": "衛福部臺北醫院：成人睡眠呼吸中止症",
+          "url": "https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211",
+          "claim": "成人睡眠呼吸中止症需臨床評估，睡眠多項生理檢查為標準診斷方式。",
+          "supporting_passage": "編者摘要：成人睡眠呼吸中止症需臨床評估，睡眠多項生理檢查為標準診斷方式。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "sleep_wanfang",
+          "title": "臺大醫院：打鼾及阻塞型睡眠呼吸中止症",
+          "url": "https://hmc.ntuh.gov.tw/disease-symptoms/0m209407642724907379",
+          "claim": "打鼾不等於睡眠呼吸中止症，醫師依症狀與檢查評估並討論治療。",
+          "supporting_passage": "編者摘要：打鼾不等於睡眠呼吸中止症，醫師依症狀與檢查評估並討論治療。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw03_osa_taipei_hst_2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38149042/",
+          "claim": "2020至2021年臺北單一醫院研究中，1,372名有相關症狀而受檢的30至70歲民眾有954名檢出睡眠呼吸中止；樣本不能代表全臺人口。",
+          "supporting_passage": "2020至2021年臺北單一醫院研究中，1,372名有相關症狀而受檢的30至70歲民眾有954名檢出睡眠呼吸中止；樣本不能代表全臺人口。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次直接核對來源。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "kind": "clinical_sample_prevalence",
+          "topic": "居家睡眠檢查睡眠呼吸中止",
+          "value": 69.5,
+          "unit": "%",
+          "period": "2020-01至2021-12",
+          "scope": "臺北市立聯合醫院研究",
+          "population": "有相關症狀而轉介、完成居家睡眠檢查的30至70歲民眾",
+          "numerator": 954,
+          "denominator": 1372,
+          "event_definition": "研究以呼吸中止低通氣指數分級的睡眠呼吸中止",
+          "data_type": "前瞻性單院研究",
+          "source_ids": [
+            "tw03_osa_taipei_hst_2023"
+          ],
+          "accessed_at": "2026-12-27",
+          "limitations": "受檢者選擇偏差，非全國代表性樣本。"
+        }
+      ],
+      "limits": [
+        "2020至2021年臺北單院居家睡眠檢查，1,372名30至70歲受檢者中954名符合研究定義，為69.5%；非全國代表性樣本，不能估算全臺盛行率。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "睡眠醫學",
+          "胸腔內科"
+        ],
+        "reason": "尚未取得具名獨立專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-03-027 -->\n\n# 打鼾合併呼吸中止或嗜睡時就醫\n\n## 白天想睡時先停止駕駛\n\n若開車或騎車時打瞌睡，先在安全處停車，改搭其他交通工具。不要靠咖啡硬撐。工作時若嗜睡影響機具操作，先停止危險作業並告知主管。\n\n## 安排睡眠門診評估\n\n家人觀察到睡眠中反覆停止呼吸、喘醒，或本人白天常嗜睡，可掛胸腔內科、耳鼻喉科或睡眠門診。醫師會依症狀評估是否安排睡眠檢查。打鼾本身不能確診。\n\n## 依檢查結果討論治療\n\n陽壓呼吸器等治療需由醫師依診斷及病情評估。檢查與設備費用及給付條件請向院所確認。帶上睡眠紀錄及用藥清單，並持續追蹤白天嗜睡。\n\n## 參考資料\n\n- [臺北榮總：阻塞性睡眠呼吸中止症照護](https://ihealth.vghtpe.gov.tw/media/494)\n- [衛福部臺北醫院：成人睡眠呼吸中止症](https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211)\n- [臺大醫院：打鼾及阻塞型睡眠呼吸中止症](https://hmc.ntuh.gov.tw/disease-symptoms/0m209407642724907379)\n",
+      "body": "<!-- TW-ID: TW-03-027 -->\n\n# 打鼾合併呼吸中止或嗜睡時就醫\n\n## 白天想睡時先停止駕駛\n\n若開車或騎車時打瞌睡，先在安全處停車，改搭其他交通工具。不要靠咖啡硬撐。工作時若嗜睡影響機具操作，先停止危險作業並告知主管。\n\n## 安排睡眠門診評估\n\n家人觀察到睡眠中反覆停止呼吸、喘醒，或本人白天常嗜睡，可掛胸腔內科、耳鼻喉科或睡眠門診。醫師會依症狀評估是否安排睡眠檢查。打鼾本身不能確診。\n\n## 依檢查結果討論治療\n\n正壓呼吸器、口腔矯正器等治療需由醫師依診斷及病情評估；不要自行購機取代檢查。若睡著時叫不醒或沒有正常呼吸，立即打119並依指示處理。檢查與設備費用及給付條件請向院所確認。帶上睡眠紀錄及用藥清單，並持續追蹤白天嗜睡。\n\n## 臺灣研究怎麼看\n\n臺北市立聯合醫院團隊於2020至2021年，從臺北12區健康服務中心轉介有打鼾、嗜睡等相關症狀的民眾，以居家睡眠檢查研究1,372名30至70歲受檢者，其中954名（69.5%）符合研究的睡眠呼吸中止判定。這是單院受檢樣本的盛行比例，不能推算全臺成人盛行率，也不能用來判斷自己是否患病。打鼾、失眠或嗜睡的原因可能不同，應由醫師評估。\n\n## 參考資料\n\n- [臺北榮總：阻塞性睡眠呼吸中止症照護](https://ihealth.vghtpe.gov.tw/media/494)\n- [衛福部臺北醫院：成人睡眠呼吸中止症](https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211)\n- [臺大醫院：打鼾及阻塞型睡眠呼吸中止症](https://hmc.ntuh.gov.tw/disease-symptoms/0m209407642724907379)\n- [Chou等人：臺北市立聯合醫院居家睡眠檢查研究](https://pubmed.ncbi.nlm.nih.gov/38149042/)：2020至2021年臺北單一醫院研究中，1,372名有相關症狀而受檢的30至70歲民眾有954名檢出睡眠呼吸中止；樣本不能代表全臺人口。\n",
+      "review_path": "localization/reviews/TW-03-027.json",
+      "review_sha256": "a1f2a99a2d6bd09be12bdcff4a3b8b5dfdb5d82c70ae1e247348610b3e358224",
+      "source_bundle_path": "localization/tw-edition/sources/ch03-ch22-safety-20261227.json",
+      "source_bundle_sha256": "d1882c94360a88a305dabfbbd4f030d9239931ab9c36d8bf2a852514a5fb1a77",
+      "source_reviewed_sha256": "652aca86bb93e6251e9d78bded7d33d623a74f28d5fe28fb5dbe0493f133165d"
+    },
+    {
+      "id": "TW-03-018",
+      "title": "情緒低落時先確認安全並尋求支持",
+      "before_sha256": "27504a0a740f8d64029a6f2a9810f36e4c8551abf264b2685e1ba6a8e678c7d9",
+      "after_sha256": "ce39732158e44cf923cc086954a4be08981e5de0733c7387370f0f708d99e4cc",
+      "prior_revision": "564d5fd5a9c1841cd86f0a17b2dd86ca3457707f",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f7327eb74cb58874fdff655237324630902133fd97158a187ae522d76a292e6a",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "27504a0a740f8d64029a6f2a9810f36e4c8551abf264b2685e1ba6a8e678c7d9",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "臺灣就醫、交通安全及求助情境。",
+      "frequency_assessment": "本篇提供症狀與求助分流，不以兩週作為自我診斷標準；未使用缺乏一致定義的全國低落情緒發生率。",
+      "changes": "確認1925服務與2026年補助期限，補強立即危險求援及不必等兩週的界線。",
+      "source_ids": [
+        "emo_depression_tw",
+        "ch01_mental_support_fees",
+        "tw_spinal_mohw_1925",
+        "tw03_depression_tph_2021"
+      ],
+      "previous_source_ids": [
+        "emo_depression_tw",
+        "ch01_mental_support_fees",
+        "tw_spinal_mohw_1925"
+      ],
+      "new_source_ids": [
+        "tw03_depression_tph_2021"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "emo_depression_tw",
+        "ch01_mental_support_fees",
+        "tw_spinal_mohw_1925"
+      ],
+      "source_checks": [
+        {
+          "source_id": "emo_depression_tw",
+          "title": "臺北榮總玉里分院：聆聽自己 認識憂鬱症",
+          "url": "https://org.vghtpe.gov.tw/vhyl/freePage/-1/72",
+          "claim": "持續低落、失去興趣、睡眠及食慾改變等可能影響生活，須由醫療人員評估。",
+          "supporting_passage": "編者摘要：持續低落、失去興趣、睡眠及食慾改變等可能影響生活，須由醫療人員評估。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "ch01_mental_support_fees",
+          "title": "我的E政府：2026心理諮商費用及期間",
+          "url": "https://www.gov.tw/News_Content_26_826198",
+          "claim": "2026-01-01至12-31方案3次個別諮商，補助不含掛號等行政規費；名額與預約需確認，地方方案不同。",
+          "supporting_passage": "編者摘要：2026-01-01至12-31方案3次個別諮商，補助不含掛號等行政規費；名額與預約需確認，地方方案不同。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw_spinal_mohw_1925",
+          "title": "衛福部：1925安心專線",
+          "url": "https://dep.mohw.gov.tw/domhAoh/cp-4906-54077-107.html",
+          "claim": "提供24小時免付費心理諮詢。",
+          "supporting_passage": "編者摘要：提供24小時免付費心理諮詢。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw03_depression_tph_2021",
+          "url": "https://www.tph.mohw.gov.tw/?aid=801&iid=1136&page_name=detail&pid=26",
+          "claim": "憂鬱症可能有興趣、食慾、睡眠與自殺意念等變化，需醫療評估。",
+          "supporting_passage": "憂鬱症可能有興趣、食慾、睡眠與自殺意念等變化，需醫療評估。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次直接核對來源。"
+        }
+      ],
+      "statistics_assessed": [],
+      "limits": [
+        "本篇提供症狀與求助分流，不以兩週作為自我診斷標準；未使用缺乏一致定義的全國低落情緒發生率。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "精神醫學",
+          "心理健康"
+        ],
+        "reason": "尚未取得具名獨立專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-03-018 -->\n\n# 情緒低落時先確認安全並尋求支持\n\n## 有立即危險時先求援\n\n若自己或身邊的人有立即自傷危險，打119或前往急診。陪伴者先確保自身安全，盡可能陪在身邊並請可信任的人協助。需要心理支持可撥1925安心專線，提供24小時免付費心理諮詢。\n\n## 低落持續或影響生活時就醫\n\n情緒低落、失去興趣、睡眠或食慾改變若持續約兩週，或已明顯影響工作與生活，可掛身心科或精神科評估。症狀嚴重時不必等兩週。可請信任的人陪同，帶上症狀與用藥紀錄。\n\n## 日常支持與諮商\n\n依體力安排散步、日間戶外活動與規律作息，找信任的人談談。這些方法可作為支持，無法取代診斷與治療。心理諮商可詢問所在地衛生局或社區心理衛生中心，預約前確認費用、名額與補助期限。\n\n## 參考資料\n\n- [臺北榮總玉里分院：聆聽自己 認識憂鬱症](https://org.vghtpe.gov.tw/vhyl/freePage/-1/72)\n- [我的E政府：2026心理諮商費用及期間](https://www.gov.tw/News_Content_26_826198)\n- [衛福部：1925安心專線](https://dep.mohw.gov.tw/domhAoh/cp-4906-54077-107.html)\n",
+      "body": "<!-- TW-ID: TW-03-018 -->\n\n# 情緒低落時先確認安全並尋求支持\n\n## 有立即危險時先求援\n\n若自己或身邊的人有立即自傷危險，打119或前往急診。陪伴者先確保自身安全，盡可能陪在身邊並請可信任的人協助。需要心理支持可撥1925安心專線，提供24小時免付費心理諮詢。\n\n## 低落持續或影響生活時就醫\n\n情緒低落、失去興趣、睡眠或食慾改變若持續約兩週，或已明顯影響工作與生活，可掛身心科或精神科評估。症狀嚴重時不必等兩週。可請信任的人陪同，帶上症狀與用藥紀錄。\n\n## 日常支持與諮商\n\n依體力安排散步、日間戶外活動與規律作息，找信任的人談談。這些方法可作為支持，無法取代診斷與治療。心理諮商可詢問所在地衛生局或社區心理衛生中心。2026年青壯世代心理健康支持方案提供15至45歲民眾個別諮商補助，適用期間至2026年12月31日。預約前確認合作機構、名額、行政費用及是否已有新年度方案。\n\n若擔心自己可能傷害自己，先遠離可能造成傷害的物品，請可信任的人陪同並立即求助。有立即危險時打119或前往急診。\n\n## 參考資料\n\n- [臺北榮總玉里分院：聆聽自己 認識憂鬱症](https://org.vghtpe.gov.tw/vhyl/freePage/-1/72)\n- [我的E政府：2026心理諮商費用及期間](https://www.gov.tw/News_Content_26_826198)\n- [衛福部：1925安心專線](https://dep.mohw.gov.tw/domhAoh/cp-4906-54077-107.html)\n- [衛福部臺北醫院：認識憂鬱症](https://www.tph.mohw.gov.tw/?aid=801&iid=1136&page_name=detail&pid=26)：憂鬱症可能有興趣、食慾、睡眠與自殺意念等變化，需醫療評估。\n",
+      "review_path": "localization/reviews/TW-03-018.json",
+      "review_sha256": "7c80b7b172aa2ba5f243b41d5d5e43b8c603d3c43d7dbf69144245927a2671a6",
+      "source_bundle_path": "localization/tw-edition/sources/ch03-ch22-safety-20261227.json",
+      "source_bundle_sha256": "d1882c94360a88a305dabfbbd4f030d9239931ab9c36d8bf2a852514a5fb1a77",
+      "source_reviewed_sha256": "ce39732158e44cf923cc086954a4be08981e5de0733c7387370f0f708d99e4cc"
+    },
+    {
+      "id": "TW-22-004",
+      "title": "飲料疑似遭動手腳時，先找安全處並就醫",
+      "before_sha256": "40fd38e31858d3c8beda12dcb3157fcdac77c3b57bca54a83f855f20c925f6ae",
+      "after_sha256": "606ca0a09a0d99df74fe26d2897a52755b191bb28b7cc309a6922818080dc201",
+      "prior_revision": "564d5fd5a9c1841cd86f0a17b2dd86ca3457707f",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f526f8021c8defdbc2f148bae6a56414f055bd04f07682b80ff1ffc8baef0260",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "40fd38e31858d3c8beda12dcb3157fcdac77c3b57bca54a83f855f20c925f6ae",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "臺灣就醫、交通安全及求助情境。",
+      "frequency_assessment": "未找到可用清楚暴露分母估算飲料遭動手腳的全臺發生率；性侵通報及中毒就醫數不能直接換算個人風險。",
+      "changes": "補強疑似藥物性侵後及早就醫與113協助，釐清類菸品及指定菸品的法律界線。",
+      "source_ids": [
+        "ch13_poison_nhi",
+        "tw_mcp_mohw_assault",
+        "tw02_moj_tobacco_hazards_act_20261107",
+        "tw20_mohw_113_hotline_2026",
+        "tw22_hpa_tobacco_202307"
+      ],
+      "previous_source_ids": [
+        "ch13_poison_nhi",
+        "tw_mcp_mohw_assault",
+        "tw02_moj_tobacco_hazards_act_20261107"
+      ],
+      "new_source_ids": [
+        "tw20_mohw_113_hotline_2026",
+        "tw22_hpa_tobacco_202307"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_poison_nhi",
+        "tw_mcp_mohw_assault",
+        "tw02_moj_tobacco_hazards_act_20261107"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_poison_nhi",
+          "title": "健保署：意外中毒",
+          "url": "https://www.nhi.gov.tw/ch/cp-2765-532c8-2951-1.html",
+          "claim": "疑似中毒勿自行催吐，有不適、意識變化或潛在危險應立即就醫。",
+          "supporting_passage": "編者摘要：疑似中毒勿自行催吐，有不適、意識變化或潛在危險應立即就醫。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw_mcp_mohw_assault",
+          "title": "衛福部：性侵害後如何求助",
+          "url": "https://www.mohw.gov.tw/ss/cp-4530-63643-204.html",
+          "claim": "性侵害後可就醫診療驗傷並尋求113保護專線協助。",
+          "supporting_passage": "編者摘要：性侵害後可就醫診療驗傷並尋求113保護專線協助。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw02_moj_tobacco_hazards_act_20261107",
+          "title": "全國法規資料庫：菸害防制法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021",
+          "claim": "第3條定義類菸品，第15條禁止製造、輸入、販賣、供應、展示、廣告及使用類菸品或其組合元件。",
+          "supporting_passage": "編者摘要：第3條定義類菸品，第15條禁止製造、輸入、販賣、供應、展示、廣告及使用類菸品或其組合元件。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw20_mohw_113_hotline_2026",
+          "url": "https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html",
+          "claim": "113為全年24小時兒少保護諮詢、通報及求助專線；立即人身安全危險時依官方指引聯絡警察。",
+          "supporting_passage": "113為全年24小時兒少保護諮詢、通報及求助專線；立即人身安全危險時依官方指引聯絡警察。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次直接核對來源。"
+        },
+        {
+          "source_id": "tw22_hpa_tobacco_202307",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4705&pid=17312",
+          "claim": "菸害防制法2023年3月22日修正施行；類菸品與指定菸品的規範有別。",
+          "supporting_passage": "菸害防制法2023年3月22日修正施行；類菸品與指定菸品的規範有別。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次直接核對來源。"
+        }
+      ],
+      "statistics_assessed": [],
+      "limits": [
+        "未找到可用清楚暴露分母估算飲料遭動手腳的全臺發生率；性侵通報及中毒就醫數不能直接換算個人風險。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "急診醫學",
+          "性侵害防治",
+          "法律"
+        ],
+        "reason": "尚未取得具名獨立專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-22-004 -->\n\n# 飲料疑似遭動手腳時，先找安全處並就醫\n\n## 先求安全與醫療協助\n\n飲用後突然異常嗜睡、意識混亂、呼吸困難或失去意識，立即打119。若有人威脅或疑似遭性侵，移到安全處並打110，請信任的人陪同。不要自行開車或騎車，不要催吐。告訴醫護喝了什麼、何時發生、症狀如何變化。即使症狀稍緩，疑似遭下藥也應儘速就醫評估。\n\n## 日常預防與保留線索\n\n不喝來源不明或曾離開視線的飲料，無法確認時換一杯。不要接用不明零食或煙彈。台灣菸害防制法禁止使用、供應等類菸品及其組合元件。若安全可行，保留杯子、包裝或訊息供醫護及警方參考，避免直接接觸不明物質。蒐證或尋找物品不應延誤就醫。\n\n遭性侵可打113保護專線尋求協助，醫療院所可提供診療與驗傷採證。即使已洗澡、換衣或無法記清經過，仍可就醫求助。檢驗能否找到物質需由醫療及鑑驗人員評估。\n\n## 參考資料\n\n- [健保署：意外中毒](https://www.nhi.gov.tw/ch/cp-2765-532c8-2951-1.html)\n- [衛福部：性侵害後如何求助](https://www.mohw.gov.tw/ss/cp-4530-63643-204.html)\n- [全國法規資料庫：菸害防制法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021)\n",
+      "body": "<!-- TW-ID: TW-22-004 -->\n\n# 飲料疑似遭動手腳時，先找安全處並就醫\n\n## 先求安全與醫療協助\n\n飲用後突然異常嗜睡、意識混亂、呼吸困難或失去意識，立即打119。若有人威脅或疑似遭性侵，移到安全處並打110，請信任的人陪同。不要自行開車或騎車，不要催吐。告訴醫護喝了什麼、何時發生、症狀如何變化。即使症狀稍緩，疑似遭下藥也應儘速就醫評估。\n\n## 日常預防與保留線索\n\n不喝來源不明或曾離開視線的飲料，無法確認時換一杯。不要接用不明零食或煙彈。臺灣菸害防制法第15條禁止供應類菸品及其組合元件，也禁止使用類菸品。加熱菸等指定菸品另有健康風險評估審查規定，不能一概視為類菸品。若安全可行，保留杯子、包裝或訊息供醫護及警方參考，避免直接接觸不明物質。蒐證或尋找物品不應延誤就醫。\n\n遭性侵可打113保護專線尋求協助，醫療院所可提供診療與驗傷採證。即使已洗澡、換衣或無法記清經過，仍可就醫求助。檢驗能否找到物質需由醫療及鑑驗人員評估。\n\n## 參考資料\n\n- [健保署：意外中毒](https://www.nhi.gov.tw/ch/cp-2765-532c8-2951-1.html)\n- [衛福部：性侵害後如何求助](https://www.mohw.gov.tw/ss/cp-4530-63643-204.html)\n- [全國法規資料庫：菸害防制法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021)\n- [衛生福利部保護服務司：113保護專線介紹（2026-10-28更新）](https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html)：113為全年24小時保護諮詢、通報及求助專線；立即人身安全危險時依官方指引聯絡警察。\n- [國健署：菸害防制法類菸品及指定菸品說明](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4705&pid=17312)：菸害防制法2023年3月22日修正施行；類菸品與指定菸品的規範有別。\n",
+      "review_path": "localization/reviews/TW-22-004.json",
+      "review_sha256": "a0fe0d9e637dc74f3447a8fc51463c384e9156cdcd248f67e33b0c23b407f679",
+      "source_bundle_path": "localization/tw-edition/sources/ch03-ch22-safety-20261227.json",
+      "source_bundle_sha256": "d1882c94360a88a305dabfbbd4f030d9239931ab9c36d8bf2a852514a5fb1a77",
+      "source_reviewed_sha256": "606ca0a09a0d99df74fe26d2897a52755b191bb28b7cc309a6922818080dc201"
+    },
+    {
+      "id": "TW-22-003",
+      "title": "遇到不明物品或疑似毒品，先離開並求助",
+      "before_sha256": "641561944cf4aa74f6ff894fb7155dfe4b0bb8a76956f60cc45f3fbbb107cb11",
+      "after_sha256": "6dab73e9ec7dcb2d8058cdcb8f61f302a304e7c2a308c5ab65539d790dc14141",
+      "prior_revision": "564d5fd5a9c1841cd86f0a17b2dd86ca3457707f",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ad59a65490c995308a415985e1fa49d81e248909e8d6e0204871f5299446bc84",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "641561944cf4aa74f6ff894fb7155dfe4b0bb8a76956f60cc45f3fbbb107cb11",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "臺灣就醫、交通安全及求助情境。",
+      "frequency_assessment": "毒品案件通報與查獲量受執法及通報方式影響，不能當成在特定場所遇到毒品的個人機率；未提供無可靠分母的估計。",
+      "changes": "核對毒品條例與場所辦法第2、3條，補充通報例外、書面通知與113求助。",
+      "source_ids": [
+        "tw22_druglaw",
+        "tw22_drugvenue",
+        "tw22_drughelp",
+        "tw20_mohw_113_hotline_2026"
+      ],
+      "previous_source_ids": [
+        "tw22_druglaw",
+        "tw22_drugvenue",
+        "tw22_drughelp"
+      ],
+      "new_source_ids": [
+        "tw20_mohw_113_hotline_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw22_druglaw",
+        "tw22_drugvenue",
+        "tw22_drughelp"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw22_druglaw",
+          "title": "全國法規資料庫：毒品危害防制條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0000008",
+          "claim": "第8條規範轉讓毒品，第10條規範施用，第31條之1規範特定營業場所通報與防制措施。",
+          "supporting_passage": "編者摘要：第8條規範轉讓毒品，第10條規範施用，第31條之1規範特定營業場所通報與防制措施。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw22_drugvenue",
+          "title": "全國法規資料庫：特定營業場所執行毒品防制措施辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030054",
+          "claim": "第2、3條界定場所類型、查獲後三年及事先通報例外，並規定地方政府書面通知。",
+          "supporting_passage": "編者摘要：第2、3條界定場所類型、查獲後三年及事先通報例外，並規定地方政府書面通知。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw22_drughelp",
+          "title": "衛福部：毒品危害防制中心諮詢專線",
+          "url": "https://dep.mohw.gov.tw/domhaoh/cp-4103-83088-107.html",
+          "claim": "0800-770-885提供24小時免費諮詢，地方中心提供轉介服務。",
+          "supporting_passage": "編者摘要：0800-770-885提供24小時免費諮詢，地方中心提供轉介服務。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+        },
+        {
+          "source_id": "tw20_mohw_113_hotline_2026",
+          "url": "https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html",
+          "claim": "113為全年24小時兒少保護諮詢、通報及求助專線；立即人身安全危險時依官方指引聯絡警察。",
+          "supporting_passage": "113為全年24小時兒少保護諮詢、通報及求助專線；立即人身安全危險時依官方指引聯絡警察。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "本次直接核對來源。"
+        }
+      ],
+      "statistics_assessed": [],
+      "limits": [
+        "毒品案件通報與查獲量受執法及通報方式影響，不能當成在特定場所遇到毒品的個人機率；未提供無可靠分母的估計。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律",
+          "公共安全"
+        ],
+        "reason": "尚未取得具名獨立專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-22-003 -->\n\n# 遇到不明物品或疑似毒品，先離開並求助\n\n## 先離開可能有危險的現場\n\n有人遞來不明粉末、藥錠或煙彈，拒絕使用，不替人保管、轉交或帶走。若有人施壓、阻止離開或有立即危險，先移到安全處打110。有人昏迷、呼吸異常或疑似中毒，立即打119，依派遣員指示協助。不要自行催吐或讓意識不清的人喝東西。\n\n## 台灣的法律與求助\n\n物品外觀無法判斷成分。毒品危害防制條例對轉讓及施用毒品分別有規範，法律責任須依成分、行為與個案認定。特定營業場所執行毒品防制措施辦法列有視聽歌唱、酒吧、夜店等類型，並以曾遭查獲且在三年期間內等條件界定，事先通報者有例外。業者的通報義務依條例及辦法判斷，不能只憑場所名稱認定違法。\n\n若自己或親友需要戒癮或轉介協助，可打衛福部0800-770-885免費專線，全天提供諮詢。急性不適先求救，不必為了辨識物品而接觸或攜帶它。\n\n## 參考資料\n\n- [全國法規資料庫：毒品危害防制條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0000008)\n- [全國法規資料庫：特定營業場所執行毒品防制措施辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030054)\n- [衛福部：毒品危害防制中心諮詢專線](https://dep.mohw.gov.tw/domhaoh/cp-4103-83088-107.html)\n",
+      "body": "<!-- TW-ID: TW-22-003 -->\n\n# 遇到不明物品或疑似毒品，先離開並求助\n\n## 先離開可能有危險的現場\n\n有人遞來不明粉末、藥錠或煙彈，拒絕使用，不替人保管、轉交或帶走。若有人施壓、阻止離開或有立即危險，先移到安全處打110。有人昏迷、呼吸異常或疑似中毒，立即打119，依派遣員指示協助。不要自行催吐或讓意識不清的人喝東西。\n\n## 台灣的法律與求助\n\n物品外觀無法判斷成分。毒品危害防制條例對轉讓及施用毒品分別有規範，法律責任須依成分、行為與個案認定。特定營業場所執行毒品防制措施辦法列有視聽歌唱、酒吧、夜店等類型，並以曾遭查獲且在三年期間內等條件界定，事先通報者有例外。辦法第2條以查獲翌日起三年計算，多次查獲從最近一次翌日起算；第3條規定地方政府書面通知執行措施。業者的義務依條例及辦法判斷，不能只憑場所名稱認定違法。\n\n若自己或親友需要戒癮或轉介協助，可打衛福部0800-770-885免費專線，全天提供諮詢。急性不適先求救，不必為了辨識物品而接觸或攜帶它。\n\n若同時遇到暴力或性侵害風險，先到安全處並打110；需要保護與轉介可撥113。\n\n## 參考資料\n\n- [全國法規資料庫：毒品危害防制條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0000008)\n- [全國法規資料庫：特定營業場所執行毒品防制措施辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0030054)\n- [衛福部：毒品危害防制中心諮詢專線](https://dep.mohw.gov.tw/domhaoh/cp-4103-83088-107.html)\n- [衛生福利部保護服務司：113保護專線介紹（2026-10-28更新）](https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html)：113為全年24小時保護諮詢、通報及求助專線；立即人身安全危險時依官方指引聯絡警察。\n",
+      "review_path": "localization/reviews/TW-22-003.json",
+      "review_sha256": "55611c99ca3581403ffa3e25c42f42f3d8d297ab6a40cace8625909f36e01140",
+      "source_bundle_path": "localization/tw-edition/sources/ch03-ch22-safety-20261227.json",
+      "source_bundle_sha256": "d1882c94360a88a305dabfbbd4f030d9239931ab9c36d8bf2a852514a5fb1a77",
+      "source_reviewed_sha256": "6dab73e9ec7dcb2d8058cdcb8f61f302a304e7c2a308c5ab65539d790dc14141"
     }
   ],
   "reader_copy_cleanups": [

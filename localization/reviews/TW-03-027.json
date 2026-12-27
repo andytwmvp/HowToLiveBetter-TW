@@ -1,16 +1,18 @@
 {
   "id": "TW-03-027",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch03/TW-03-027.md",
-  "target_sha256": "a9dce87ca01066a9c2892b23f8563f5b0899c8fa2c18f14ef8c4e6f079d2174a",
-  "source_reviewed_sha256": "a9dce87ca01066a9c2892b23f8563f5b0899c8fa2c18f14ef8c4e6f079d2174a",
-  "before_sha256": null,
-  "after_sha256": "a9dce87ca01066a9c2892b23f8563f5b0899c8fa2c18f14ef8c4e6f079d2174a",
-  "source_bundle_path": "localization/tw-edition/sources/sleep-and-pain-20261219.json",
-  "source_bundle_sha256": "a3848a2d07c122f3d150cb389394cdcca82905eb7658fe974d6be3b8275e069c",
+  "target_sha256": "652aca86bb93e6251e9d78bded7d33d623a74f28d5fe28fb5dbe0493f133165d",
+  "source_reviewed_sha256": "652aca86bb93e6251e9d78bded7d33d623a74f28d5fe28fb5dbe0493f133165d",
+  "source_ids": [
+    "tw02_vghtpe_sleep_safety_20261109",
+    "sleep_apnea",
+    "sleep_wanfang",
+    "tw03_osa_taipei_hst_2023"
+  ],
   "source_checks": [
     {
       "source_id": "tw02_vghtpe_sleep_safety_20261109",
@@ -18,8 +20,8 @@
       "url": "https://ihealth.vghtpe.gov.tw/media/494",
       "claim": "睡眠檢查可協助診斷睡眠呼吸中止症；白天嗜睡可能影響駕駛和操作危險機械安全。",
       "supporting_passage": "編者摘要：睡眠檢查可協助診斷睡眠呼吸中止症；白天嗜睡可能影響駕駛和操作危險機械安全。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     },
     {
       "source_id": "sleep_apnea",
@@ -27,8 +29,8 @@
       "url": "https://www.tph.mohw.gov.tw/?aid=63&iid=4&pid=211",
       "claim": "成人睡眠呼吸中止症需臨床評估，睡眠多項生理檢查為標準診斷方式。",
       "supporting_passage": "編者摘要：成人睡眠呼吸中止症需臨床評估，睡眠多項生理檢查為標準診斷方式。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     },
     {
       "source_id": "sleep_wanfang",
@@ -36,52 +38,58 @@
       "url": "https://hmc.ntuh.gov.tw/disease-symptoms/0m209407642724907379",
       "claim": "打鼾不等於睡眠呼吸中止症，醫師依症狀與檢查評估並討論治療。",
       "supporting_passage": "編者摘要：打鼾不等於睡眠呼吸中止症，醫師依症狀與檢查評估並討論治療。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+    },
+    {
+      "source_id": "tw03_osa_taipei_hst_2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38149042/",
+      "claim": "2020至2021年臺北單一醫院研究中，1,372名有相關症狀而受檢的30至70歲民眾有954名檢出睡眠呼吸中止；樣本不能代表全臺人口。",
+      "supporting_passage": "2020至2021年臺北單一醫院研究中，1,372名有相關症狀而受檢的30至70歲民眾有954名檢出睡眠呼吸中止；樣本不能代表全臺人口。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次直接核對來源。"
     }
   ],
-  "localization_changes": "依台灣醫療情境及服務獨立撰寫。",
-  "review_method": "核對症狀分流、用藥限制及醫療機構資訊。",
+  "localization_changes": "補充嗜睡駕駛分流、治療評估及臺灣單院研究分母。",
+  "review_method": "重讀原題、正文及先前審閱，核對主管機關、研究與實際求助流程。",
   "limits": [
-    "診斷及治療須由醫療人員依個別情況評估。"
+    "2020至2021年臺北單院居家睡眠檢查，1,372名30至70歲受檢者中954名符合研究定義，為69.5%；非全國代表性樣本，不能估算全臺盛行率。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "ab1f00067d7f2b2242ef0b6fee3eec4885d34adc6a470dcad5d058439341a991",
-  "source_ids": [
-    "tw02_vghtpe_sleep_safety_20261109",
-    "sleep_apnea",
-    "sleep_wanfang"
-  ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
-  "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待醫療專業審閱。"
+  "source_bundle_path": "localization/tw-edition/sources/ch03-ch22-safety-20261227.json",
+  "source_bundle_sha256": "d1882c94360a88a305dabfbbd4f030d9239931ab9c36d8bf2a852514a5fb1a77",
+  "taiwan_context": "臺灣就醫、交通安全及求助情境。",
+  "frequency_assessment": "2020至2021年臺北單院居家睡眠檢查，1,372名30至70歲受檢者中954名符合研究定義，為69.5%；非全國代表性樣本，不能估算全臺盛行率。",
+  "statistics_assessed": [
+    {
+      "kind": "clinical_sample_prevalence",
+      "topic": "居家睡眠檢查睡眠呼吸中止",
+      "value": 69.5,
+      "unit": "%",
+      "period": "2020-01至2021-12",
+      "scope": "臺北市立聯合醫院研究",
+      "population": "有相關症狀而轉介、完成居家睡眠檢查的30至70歲民眾",
+      "numerator": 954,
+      "denominator": 1372,
+      "event_definition": "研究以呼吸中止低通氣指數分級的睡眠呼吸中止",
+      "data_type": "前瞻性單院研究",
+      "source_ids": [
+        "tw03_osa_taipei_hst_2023"
+      ],
+      "accessed_at": "2026-12-27",
+      "limitations": "受檢者選擇偏差，非全國代表性樣本。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "醫療"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "睡眠醫學",
+      "胸腔內科"
+    ],
+    "reason": "尚未取得具名獨立專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題健康需求，依台灣醫療資訊調整。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "打鼾很響、有人看見你睡著時憋氣、白天困到開車都想睡的，去醫院做睡眠監測查睡眠呼吸暫停，中重度的夜裡戴呼吸機",
-    "reader_content_decision": "打鼾合併呼吸中止或嗜睡時就醫",
-    "excluded_original_content": "不將單一條件當成診斷或必然治療。",
-    "reason": "依症狀及個別評估分流。"
-  },
-  "cost_time_benefit_assessment": "記錄症狀有助門診評估，費用依院所及給付條件確認。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "本篇為醫療衛教，未引用法律規定。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待獨立專業審閱。"
+  ]
 }
