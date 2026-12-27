@@ -317,6 +317,12 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_public_career_paths_browser(page,context,url,review))
             from check_venue_safety_followup_browser import check_venue_safety_followup_browser
             result['checks'].extend(check_venue_safety_followup_browser(page,context,url,review))
+            from check_vehicle_investment_browser import check_vehicle_investment_browser
+            result['checks'].extend(check_vehicle_investment_browser(page,context,url,review))
+            from check_consumer_health_browser import check_consumer_health_browser
+            result['checks'].extend(check_consumer_health_browser(page,context,url,review))
+            from check_investment_risk_browser import check_investment_risk_browser
+            result['checks'].extend(check_investment_risk_browser(page,context,url,review))
             from check_household_finance_browser import check_household_finance_browser
             result['checks'].extend(check_household_finance_browser(page,context,url,review))
             from check_food_consumer_browser import check_food_consumer_browser
