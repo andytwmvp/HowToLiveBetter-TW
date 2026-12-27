@@ -1,16 +1,18 @@
 {
   "id": "TW-08-001",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch08/TW-08-001.md",
-  "target_sha256": "cba8601c604aa657ac0bf3f94ac5c0274b3968300dbd58d00e7bcdfaa1b6ea18",
-  "source_reviewed_sha256": "cba8601c604aa657ac0bf3f94ac5c0274b3968300dbd58d00e7bcdfaa1b6ea18",
-  "before_sha256": null,
-  "after_sha256": "cba8601c604aa657ac0bf3f94ac5c0274b3968300dbd58d00e7bcdfaa1b6ea18",
-  "source_bundle_path": "localization/tw-edition/sources/traffic-fraud-20261219.json",
-  "source_bundle_sha256": "1c3b5642c1da6275ab568be221b92e060713e701e25abb057367c6e44124fa8d",
+  "target_sha256": "be04829a7b6992a2ae53365cb64ed9d248f5f393f776811e49e24329afb25b16",
+  "source_reviewed_sha256": "be04829a7b6992a2ae53365cb64ed9d248f5f393f776811e49e24329afb25b16",
+  "source_ids": [
+    "traffic_rules",
+    "traffic_guide",
+    "ch01_npa_traffic_accident_handbook",
+    "tw_2025_police_statistics"
+  ],
   "source_checks": [
     {
       "source_id": "traffic_rules",
@@ -18,7 +20,7 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090",
       "claim": "第3條規定事故警告、救護、移車與通知警察，移車及報警有條件與例外。",
       "supporting_passage": "編者摘要：第3條規定事故警告、救護、移車與通知警察，移車及報警有條件與例外。",
-      "accessed_at": "2026-12-19",
+      "accessed_at": "2026-12-27",
       "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
     },
     {
@@ -27,7 +29,7 @@
       "url": "https://www.chpb.gov.tw/StaticPage/TrafficAccidentsHelperStep2",
       "claim": "說明報警、救護、拍攝紀錄及安全移車流程。",
       "supporting_passage": "編者摘要：說明報警、救護、拍攝紀錄及安全移車流程。",
-      "accessed_at": "2026-12-19",
+      "accessed_at": "2026-12-27",
       "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
     },
     {
@@ -36,52 +38,74 @@
       "url": "https://www.npa.gov.tw/ch/app/data/doc?detailNo=1135384689465364480&module=wg075&type=s",
       "claim": "警政署手冊說明有人傷亡時應儘速救護並報警；在事故流程及報案注意事項中列出110／119，並提醒放置警告標誌、拍照或移車全程注意安全。",
       "supporting_passage": "編者摘要：警政署手冊說明有人傷亡時應儘速救護並報警；在事故流程及報案注意事項中列出110／119，並提醒放置警告標誌、拍照或移車全程注意安全。",
-      "accessed_at": "2026-12-19",
+      "accessed_at": "2026-12-27",
       "retrieval_method": "查閱主管機關法規、服務說明及聯徵中心公告。"
+    },
+    {
+      "source_id": "tw_2025_police_statistics",
+      "title": "警政署：114年警政統計年報",
+      "url": "https://www.npa.gov.tw/ch/app/data/doc?module=wg056&detailNo=799213765420675072&type=s",
+      "claim": "114年道路交通傷亡事故403,393件、30日內死亡2,858人；警察受理詐欺刑案發生數197,452。自113年9月起部分刑案改按被害人計數。",
+      "supporting_passage": "來源相關段落摘要：114年道路交通傷亡事故403,393件、30日內死亡2,858人；警察受理詐欺刑案發生數197,452。自113年9月起部分刑案改按被害人計數。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方統計、法規或服務說明。"
     }
   ],
-  "localization_changes": "依台灣交通、警政及信用查詢制度獨立撰寫。",
-  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "localization_changes": "有人受傷立即打119並打110，依派遣員指示協助。高速公路或快速道路上先遠離車流，到安全處報出路段、公里數及方向；只有在安全可行時才設置警告標誌。；國道事故可另聯絡1968。2025年全臺警察統計傷亡道路交通事故403,393件，30日內死亡2,858人。這些是事故件數及死亡人數，沒有用路暴露人次分母，不能據此推算個人事故機率。",
+  "review_method": "重讀原題、現行正文與前次審閱，核對官方統計、法規與服務流程。",
   "limits": [
-    "服務資格、費用與個案處理須依當時規定確認。"
+    "全國傷亡事故行政統計與30日內死亡人數分開呈現；不推算個人機率。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "60867897231a0c6c81eb4471070119626ac0fc67f2ebf27fb324b204e6f759e5",
-  "source_ids": [
-    "traffic_rules",
-    "traffic_guide",
-    "ch01_npa_traffic_accident_handbook"
+  "source_bundle_path": "localization/tw-edition/sources/traffic-child-rights-20261227.json",
+  "source_bundle_sha256": "7294bc30ec25fe76f52318925b48cfbea3642d6b68a9c83733085afe548348e3",
+  "taiwan_context": "依臺灣事故救援、防詐與兒少保護制度查核適用流程。",
+  "frequency_assessment": "全國傷亡事故行政統計與30日內死亡人數分開呈現；不推算個人機率。",
+  "statistics_assessed": [
+    {
+      "topic": "道路交通傷亡事故",
+      "value": {
+        "accidents": 403393,
+        "deaths_30days": 2858
+      },
+      "unit": "事故件數及死亡人數",
+      "period": "2025年（民國114年）",
+      "geographic_scope": "臺灣全國",
+      "population": "警政署統計之道路交通傷亡事故及30日內死亡者",
+      "numerator": "403,393件傷亡事故；2,858名30日內死亡者",
+      "denominator": "件數與人數各為行政統計總數，無用路暴露人次分母",
+      "event_definition": "造成傷亡之道路交通事故，死亡以事故後30日內計",
+      "data_type": "警察行政統計",
+      "source_ids": [
+        "tw_2025_police_statistics"
+      ],
+      "accessed_at": "2026-12-27",
+      "limitations": "死亡人數與事故件數單位不同，不能相除當成個人風險；未通報事故可能未納入。"
+    }
   ],
-  "frequency_assessment": "未以通報件數推估個人受騙或事故機率。",
-  "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待法律及相關專業實務審閱。"
+  "legal_temporal_checks": [
+    {
+      "law": "道路交通事故處理辦法第3、4條",
+      "announced_at": null,
+      "effective_at": null,
+      "checked_at": "2026-12-27",
+      "status": "current",
+      "source_ids": [
+        "traffic_rules"
+      ],
+      "method": "核對現行條文；未確認各條歷次修正及施行日期。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "法律及相關專業實務"
+      "交通安全",
+      "事故處理"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題事故處置、防詐、身分查證及信用查詢需求。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "出了交通事故先停車、救人、報警，不要跑",
-    "reader_content_decision": "交通事故先確保安全並通知救援",
-    "excluded_original_content": "不套用外地電話及信用查詢費用。",
-    "reason": "依台灣制度與服務流程調整。"
-  },
-  "cost_time_benefit_assessment": "救援與止付須立即處理，查詢費用依方式與資格而異。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行法規，個案適用須另確認。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

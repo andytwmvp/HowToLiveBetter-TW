@@ -1,16 +1,18 @@
 {
   "id": "TW-09-028",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch09/TW-09-028.md",
-  "target_sha256": "0994d72a1fb27dd3fe9ee757a343f9c82a8cd465bc1b495ccee32438eba8266c",
-  "source_reviewed_sha256": "0994d72a1fb27dd3fe9ee757a343f9c82a8cd465bc1b495ccee32438eba8266c",
-  "before_sha256": null,
-  "after_sha256": "0994d72a1fb27dd3fe9ee757a343f9c82a8cd465bc1b495ccee32438eba8266c",
-  "source_bundle_path": "localization/tw-edition/sources/disaster-public-safety-20261220.json",
-  "source_bundle_sha256": "9c60b7bb5efbf1efae997d859fc469f6cc7ee907068a6385764135dfa9c9dc37",
+  "target_sha256": "1d0f73f397313d071fafaf22e454716ab58211cbf929514c649e68a587493672",
+  "source_reviewed_sha256": "1d0f73f397313d071fafaf22e454716ab58211cbf929514c649e68a587493672",
+  "source_ids": [
+    "tw09_forest_law",
+    "tw09_forest_fire",
+    "tw09_forest_escape",
+    "tw09_forest_stats_city"
+  ],
   "source_checks": [
     {
       "source_id": "tw09_forest_law",
@@ -18,7 +20,7 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0040001",
       "claim": "第34條規範森林區域及森林保護區引火限制與許可，第56條規範罰鍰。",
       "supporting_passage": "編者摘要：第34條規範森林區域及森林保護區引火限制與許可，第56條規範罰鍰。",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2026-12-27",
       "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
     },
     {
@@ -27,7 +29,7 @@
       "url": "https://www.forest.gov.tw/0002812/news/0079530",
       "claim": "發現森林火災可撥0800-000930或119，並提醒避免人為用火不慎。",
       "supporting_passage": "編者摘要：發現森林火災可撥0800-000930或119，並提醒避免人為用火不慎。",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2026-12-27",
       "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
     },
     {
@@ -36,80 +38,74 @@
       "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=602415&sms=9662",
       "claim": "發現林火應遠離火場、避免自行進入滅火並通報位置。",
       "supporting_passage": "編者摘要：發現林火應遠離火場、避免自行進入滅火並通報位置。",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2026-12-27",
       "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
     },
     {
-      "source_id": "tw09_forest_counts",
-      "title": "林業及自然保育署：森林火災好發期",
-      "url": "https://www.forest.gov.tw/0004546/0078042",
-      "claim": "林業保育署統計110至114年全臺森林火災220件，其中3、4月100件。",
-      "supporting_passage": "編者摘要：林業保育署統計110至114年全臺森林火災220件，其中3、4月100件。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱林業保育署公告之全臺期間件數。"
+      "source_id": "tw09_forest_stats_city",
+      "title": "臺中市政府：森林火災複合演習與林火統計",
+      "url": "https://www.economic.taichung.gov.tw/1760762/1760790/nodeCp?nodeId=3377836",
+      "claim": "引用林業保育署統計，2021至2025年全臺森林火災220件，其中3、4月合計100件。",
+      "supporting_passage": "來源相關段落摘要：引用林業保育署統計，2021至2025年全臺森林火災220件，其中3、4月合計100件。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方統計、法規或服務說明。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "100件約占五年已統計火災的45%，不是登山者遭遇林火的機率。統計沒有登山人次或暴露時間分母，無法推算個人風險。",
+  "review_method": "重讀原題、現行正文與前次審閱，核對官方統計、法規與服務流程。",
   "limits": [
-    "個案法律及安全情境須由相關專業人員確認。"
+    "2021至2025年林火件數為行政統計；月份占比不是個人發生率。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "4a92fc8faf58f440e7a9e2175202e07ad54a2689239c5a8e9c1d2c7db703fa4c",
-  "source_ids": [
-    "tw09_forest_law",
-    "tw09_forest_fire",
-    "tw09_forest_escape",
-    "tw09_forest_counts"
-  ],
-  "frequency_assessment": "2021至2025年全臺森林火災220件，3、4月100件。行政統計件數無暴露分母，不推估個人機率。",
+  "source_bundle_path": "localization/tw-edition/sources/traffic-child-rights-20261227.json",
+  "source_bundle_sha256": "7294bc30ec25fe76f52318925b48cfbea3642d6b68a9c83733085afe548348e3",
+  "taiwan_context": "依臺灣事故救援、防詐與兒少保護制度查核適用流程。",
+  "frequency_assessment": "2021至2025年林火件數為行政統計；月份占比不是個人發生率。",
   "statistics_assessed": [
     {
-      "topic": "全臺森林火災月份統計",
-      "value": "220件中3、4月100件（約45.5%）",
+      "topic": "森林火災",
+      "value": {
+        "fires": 220,
+        "march_april": 100
+      },
       "unit": "件",
       "period": "2021至2025年",
-      "geographic_scope": "全臺",
-      "population": "林業保育署統計森林火災事件",
+      "geographic_scope": "臺灣全國",
+      "population": "林業保育署統計之森林火災",
       "numerator": "3、4月共100件",
-      "denominator": "同期間森林火災220件",
-      "event_definition": "林業保育署統計之森林火災事件",
+      "denominator": "五年合計220件森林火災",
+      "event_definition": "統計之森林火災事件",
       "data_type": "行政統計",
       "source_ids": [
-        "tw09_forest_counts"
+        "tw09_forest_stats_city"
       ],
-      "accessed_at": "2026-12-20",
-      "limitations": "未提供登山人次或暴露時間，不代表個人發生機率；公告未詳述事件蒐集完整性。"
+      "accessed_at": "2026-12-27",
+      "limitations": "100/220為已統計火災的月份占比，非登山者發生率，無登山人次或暴露時間分母。"
     }
   ],
-  "unresolved_questions": [
-    "尚待相關專業審閱。"
+  "legal_temporal_checks": [
+    {
+      "law": "森林法第34、56條",
+      "announced_at": null,
+      "effective_at": null,
+      "checked_at": "2026-12-27",
+      "status": "current",
+      "source_ids": [
+        "tw09_forest_law"
+      ],
+      "method": "核對現行條文；未確認各條歷次修正及施行日期。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "相關法律與公共安全專業"
+      "森林防災",
+      "行政法"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
-  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "上墳、燒荒、野炊時不在林區和草原點火，看到山火打 12119 或 119",
-    "reader_content_decision": "山林發現火煙先撤離並通報",
-    "excluded_original_content": "不沿用外地制度及概括法律認定。",
-    "reason": "保留原題需求並釐清適用範圍。"
-  },
-  "cost_time_benefit_assessment": "費用與時間依申請及受理單位確認；安全處置應優先。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "森林法第56條於2015-07-01修正公布，依法自公布日起算第三日生效；第34條另於2004-01-20修正公布。",
-    "promulgated_at": "2015-07-01",
-    "effective_at": "2015-07-03"
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }
