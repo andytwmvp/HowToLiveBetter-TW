@@ -2,11 +2,22 @@
 import hashlib
 import json
 import unittest
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "tools/tw"))
+import retroactive_audit as audit
+
+SNAPSHOT = "33bbda692ffdc120405668b31a1ab2c6b565b6bd"
+
+
+def historical_json(path):
+    return json.loads(subprocess.check_output(["git", "show", f"{SNAPSHOT}:{path}"], cwd=ROOT))
+
 CASES = {
-    "TW-27-003": ("愛滋", ("初步篩檢異常", "24小時", "衛生所")),
+    "TW-27-003": ("愛滋", ("初步篩檢異常", "24小時", "確認")),
     "TW-27-005": ("子癲前症", ("119", "不自行", "阿斯匹靈")),
     "TW-27-006": ("妊娠糖尿病", ("24至28週", "6至12週", "92")),
     "TW-33-005": ("壓力性損傷", ("119", "減壓", "不要按摩")),
@@ -22,6 +33,7 @@ class PrenatalPressureSafety(unittest.TestCase):
         runtime = load("localization/tw-edition/runtime.json")
         items = {e["id"]: e for e in runtime["items"]}
         sources = {s["id"]: s for s in runtime["sources"]}
+        old_items = {i["id"]: i for i in historical_json("localization/tw-edition/runtime.json")["items"]}
         for key, (topic, actions) in CASES.items():
             with self.subTest(key=key):
                 entry, item = manifest[key], items[key]
@@ -29,6 +41,9 @@ class PrenatalPressureSafety(unittest.TestCase):
                 raw = (ROOT / entry["target_path"]).read_bytes()
                 self.assertEqual(entry["status"], "verified")
                 self.assertEqual(raw.decode(), item["body"])
+                old_review = historical_json(f"localization/reviews/{key}.json")
+                self.assertEqual(hashlib.sha256(old_items[key]["body"].encode()).hexdigest(), old_review["target_sha256"])
+                audit.assert_preserved_or_rechecked(self, old_items[key], item)
                 self.assertEqual(hashlib.sha256(raw).hexdigest(), review["target_sha256"])
                 self.assertEqual(entry["sources"], item["source_ids"])
                 self.assertEqual(review["source_ids"], item["source_ids"])

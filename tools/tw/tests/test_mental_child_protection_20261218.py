@@ -2,9 +2,20 @@
 import hashlib
 import json
 import unittest
+import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "tools/tw"))
+import retroactive_audit as audit
+
+SNAPSHOT = "33bbda692ffdc120405668b31a1ab2c6b565b6bd"
+
+
+def historical_json(path):
+    return json.loads(subprocess.check_output(["git", "show", f"{SNAPSHOT}:{path}"], cwd=ROOT))
+
 CASES = {
     "TW-33-003": ("119", "110", "七日", "法院", "2026年8月1日"),
     "TW-30-019": ("113", "110", "119", "不要在群組", "二十四小時"),
@@ -20,6 +31,7 @@ class MentalChildProtectionTests(unittest.TestCase):
         sources = {s["id"]: s for s in runtime["sources"]}
         items = {i["id"]: i for i in runtime["items"]}
         entries = {e["id"]: e for e in manifest["entries"]}
+        old_items = {i["id"]: i for i in historical_json("localization/tw-edition/runtime.json")["items"]}
         for key in CASES:
             with self.subTest(id=key):
                 item, entry = items[key], entries[key]
@@ -27,7 +39,10 @@ class MentalChildProtectionTests(unittest.TestCase):
                 body = (ROOT / item["target_path"]).read_text()
                 self.assertEqual(entry["status"], "verified")
                 self.assertEqual(body, item["body"])
-                self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["after_sha256"])
+                old_review = historical_json(f"localization/reviews/{key}.json")
+                self.assertEqual(hashlib.sha256(old_items[key]["body"].encode()).hexdigest(), old_review["target_sha256"])
+                audit.assert_preserved_or_rechecked(self, old_items[key], item)
+                self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["target_sha256"])
                 self.assertFalse(review["professional_review"]["obtained"])
                 self.assertEqual(item["source_ids"], entry["sources"])
                 self.assertEqual(item["source_ids"], review["source_ids"])

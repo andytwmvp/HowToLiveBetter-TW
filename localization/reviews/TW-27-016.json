@@ -1,16 +1,18 @@
 {
   "id": "TW-27-016",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch27/TW-27-016.md",
-  "target_sha256": "adb2267b3250cd8982241abbbfde720cb054be765ce6c2ac0f686815d505a99a",
-  "source_reviewed_sha256": "adb2267b3250cd8982241abbbfde720cb054be765ce6c2ac0f686815d505a99a",
-  "before_sha256": null,
-  "after_sha256": "adb2267b3250cd8982241abbbfde720cb054be765ce6c2ac0f686815d505a99a",
-  "source_bundle_path": "localization/tw-edition/sources/mental-child-protection-20261218.json",
-  "source_bundle_sha256": "73d23acea8e9997f42cfaf0d88a33e2fb5e44707c1d296be973b07bf768a8180",
+  "target_sha256": "2293341fd7f55e1c125662100a9e2c6f747cd9aa832c8ee9a1707d8db12b9e56",
+  "source_reviewed_sha256": "2293341fd7f55e1c125662100a9e2c6f747cd9aa832c8ee9a1707d8db12b9e56",
+  "source_ids": [
+    "tw_mcp_hpa_post",
+    "tw_mcp_hpa_start",
+    "tw_mcp_hpa_depression",
+    "tw_mcp_hpa_psychosis"
+  ],
   "source_checks": [
     {
       "source_id": "tw_mcp_hpa_post",
@@ -18,8 +20,8 @@
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4996&pid=19790",
       "claim": "列出服務資格、兩次照護時程、地點、攜帶物件及評估項目。",
       "supporting_passage": "編者摘要：列出服務資格、兩次照護時程、地點、攜帶物件及評估項目。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     },
     {
       "source_id": "tw_mcp_hpa_start",
@@ -27,8 +29,8 @@
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19060",
       "claim": "說明方案於2025年5月1日生效及服務內容。",
       "supporting_passage": "編者摘要：說明方案於2025年5月1日生效及服務內容。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     },
     {
       "source_id": "tw_mcp_hpa_depression",
@@ -36,8 +38,8 @@
       "url": "https://mammy.hpa.gov.tw/Articles/18/2053",
       "claim": "說明產後情緒問題及可諮詢的醫療科別。",
       "supporting_passage": "編者摘要：說明產後情緒問題及可諮詢的醫療科別。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     },
     {
       "source_id": "tw_mcp_hpa_psychosis",
@@ -45,53 +47,32 @@
       "url": "https://mammy.hpa.gov.tw/Articles/18/2052",
       "claim": "說明產後精神病可能出現妄想與幻覺，需積極治療。",
       "supporting_passage": "編者摘要：說明產後精神病可能出現妄想與幻覺，需積極治療。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     }
   ],
-  "localization_changes": "依臺灣精神醫療、兒少保護與產後照護制度獨立撰寫。",
-  "review_method": "重讀原題，核對法規、主管機關公告及服務說明，尚未取得獨立專業審閱。",
+  "localization_changes": "核對產後健康照護資格、服務地點與急症分流。",
+  "review_method": "重讀原題、正文及先前審閱，核對主管機關、研究與實際求助流程。",
   "limits": [
-    "情緒量表供篩檢，不能作診斷；未採用缺乏清楚臺灣母數的盛行率。"
+    "產後照護服務次數為政策設計，不能作為產後憂鬱或急症發生率；症狀需個別評估。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "70268cefa92a993b79ba2c62e18e1a579736ab589ff4e6fa29ae2e2858a788e7",
-  "source_ids": [
-    "tw_mcp_hpa_post",
-    "tw_mcp_hpa_start",
-    "tw_mcp_hpa_depression",
-    "tw_mcp_hpa_psychosis"
-  ],
-  "frequency_assessment": "情緒量表供篩檢，不能作診斷；未採用缺乏清楚臺灣母數的盛行率。",
+  "source_bundle_path": "localization/tw-edition/sources/prenatal-care-20261227.json",
+  "source_bundle_sha256": "07b4b560df89e714e55ab31c1510e8eff227c5212ff3209b0a8d81f30a5b5c1e",
+  "taiwan_context": "臺灣孕產照護與產檢服務。",
+  "frequency_assessment": "產後照護服務次數為政策設計，不能作為產後憂鬱或急症發生率；症狀需個別評估。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待相關臨床及法律或兒少保護專業人員獨立審閱。"
-  ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "精神醫療、兒少保護、婦產照護或法律專業，依條目適用"
-    ],
     "status": "pending",
-    "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+    "scope": [
+      "婦產科",
+      "精神醫學",
+      "公共衛生"
+    ],
+    "reason": "尚未取得具名獨立專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "產後 42 天那次複查別跳過，它在一些地方同時是產後抑鬱的篩查",
-    "reader_content_decision": "產後安排兩次健康照護，情緒或身體出現警訊及早就醫",
-    "excluded_original_content": "不套用外地法規或未經查證的情況。",
-    "reason": "依臺灣實際服務與風險調整。"
-  },
-  "cost_time_benefit_assessment": "服務時間、費用與資格依各條所列制度或向服務機構確認；急迫情況先求援。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "產後健康照護方案自2025年5月1日生效；新住民適用條件自2025年8月起。",
-    "promulgated_at": null,
-    "effective_at": "2025-05-01"
-  }
+  "unresolved_questions": [
+    "尚待獨立專業審閱。"
+  ]
 }
