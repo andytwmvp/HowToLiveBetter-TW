@@ -1,16 +1,19 @@
 {
   "id": "TW-08-031",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch08/TW-08-031.md",
-  "target_sha256": "4ffb0b46c5151b57e86761c8272d024b8f1cd7a481ef076585709bf0cd139898",
-  "source_reviewed_sha256": "4ffb0b46c5151b57e86761c8272d024b8f1cd7a481ef076585709bf0cd139898",
-  "before_sha256": null,
-  "after_sha256": "4ffb0b46c5151b57e86761c8272d024b8f1cd7a481ef076585709bf0cd139898",
-  "source_bundle_path": "localization/tw-edition/sources/criminal-rights-20261219.json",
-  "source_bundle_sha256": "9310411213d721178464b3dff5cdb2e8e010e160eef61975739a15818daf1d95",
+  "target_sha256": "cad953cd5a9ebc38cb419b3743d517139d5deaea70a3be1771ff18b390178e68",
+  "source_reviewed_sha256": "cad953cd5a9ebc38cb419b3743d517139d5deaea70a3be1771ff18b390178e68",
+  "source_ids": [
+    "criminal_225",
+    "criminal_227",
+    "criminal_227a",
+    "assault_113_dops",
+    "tw02_nfa_emergency_119"
+  ],
   "source_checks": [
     {
       "source_id": "criminal_225",
@@ -58,50 +61,42 @@
       "retrieval_method": "查閱消防署緊急電話說明。"
     }
   ],
-  "localization_changes": "依台灣刑事法律及求助服務獨立撰寫。",
-  "review_method": "核對原題、現行法規及主管機關服務。",
+  "localization_changes": "對方睡著、醉到無法清楚表達意願或有其他意識障礙時，停止性接觸。確認對方能自由表達意願，任何時候都可撤回同意。；十八歲以下行為人犯第227條之罪，依法減輕或免除其刑；仍須依具體事實判斷。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對求援、法律程序及服務界線。",
   "limits": [
-    "刑事責任與救濟須依個案確認。"
+    "性侵通報與刑事案件均受通報及偵查情況影響，不能推算所有事件的個人風險。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "2d77820cdb141e282cf4770b8668ad797ac41dd9a504d9aab8ed7a875ad2af26",
-  "source_ids": [
-    "criminal_225",
-    "criminal_227",
-    "criminal_227a",
-    "assault_113_dops",
-    "tw02_nfa_emergency_119"
-  ],
-  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "source_bundle_path": "localization/tw-edition/sources/crisis-protection-20261227.json",
+  "source_bundle_sha256": "235c2c805f77b5a0cff4ad0af831d93a76379d812ddc9ae43267b0161fa2f996",
+  "taiwan_context": "依臺灣危機求援及被害人保護制度分流。",
+  "frequency_assessment": "性侵通報與刑事案件均受通報及偵查情況影響，不能推算所有事件的個人風險。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待法律及相關實務專業審閱。"
+  "legal_temporal_checks": [
+    {
+      "law": "刑法第225、227、227條之1",
+      "announced_at": null,
+      "effective_at": null,
+      "checked_at": "2026-12-27",
+      "status": "current",
+      "source_ids": [
+        "criminal_225",
+        "criminal_227",
+        "criminal_227a"
+      ],
+      "method": "核對現行條文；未確認各條歷次修正日期。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "法律及相關實務"
+      "性健康",
+      "刑事法律"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題的安全及權益需求，依台灣制度調整。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "對方喝到意識不清、睡著，或者可能不滿 14 歲，就不要發生關係",
-    "reader_content_decision": "對方意識不清時停止親密接觸",
-    "excluded_original_content": "不套用外地制度及法律判斷。",
-    "reason": "依台灣現行制度調整。"
-  },
-  "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }
