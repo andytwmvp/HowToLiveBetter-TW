@@ -121,7 +121,7 @@ class ReviewBoundaryTests(unittest.TestCase):
         path = root / 'locales/zh-TW/item.md'; path.parent.mkdir(parents=True)
         path.write_text('<!-- TW-ID: TW-01-001 -->\n測試正文。', encoding='utf-8')
         e = dict(id='TW-01-001', status='verified', target_path='locales/zh-TW/item.md', verified_at=TODAY.isoformat())
-        review = dict(id=e['id'], reviewer='test-fixture', jurisdiction='TW', reviewed_at=TODAY.isoformat(), review_due_at='2027-01-15', target_path=e['target_path'], target_sha256=hashlib.sha256(path.read_bytes()).hexdigest(), source_checks=[dict(url='https://example.org/evidence', claim='測試主張', supporting_passage='測試段落，非實際來源證據', accessed_at=TODAY.isoformat())])
+        review = dict(id=e['id'], reviewer='test-fixture', professional_review={'obtained': True, 'status': 'approved'}, jurisdiction='TW', reviewed_at=TODAY.isoformat(), review_due_at='2027-01-15', target_path=e['target_path'], target_sha256=hashlib.sha256(path.read_bytes()).hexdigest(), source_checks=[dict(url='https://example.org/evidence', claim='測試主張', supporting_passage='測試段落，非實際來源證據', accessed_at=TODAY.isoformat())])
         target = root / 'localization/reviews/TW-01-001.json'; target.parent.mkdir(parents=True)
         target.write_text(json.dumps(review), encoding='utf-8')
         return e, review, target
@@ -168,6 +168,21 @@ class ReviewBoundaryTests(unittest.TestCase):
             self.assertFalse(contract.publication_report(root, {'entries':[e]})['publication_ready'])
             data['items'].pop(); data['sources'][0]['url'] = 'https://example.org/different'; target.write_text(json.dumps(data))
             self.assertFalse(contract.publication_report(root, {'entries':[e]})['publication_ready'])
+
+    def test_publication_requires_independent_review_after_structural_completion(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d); e, review, path = self.make_review(root)
+            data = fixture(); data['sources'] = [dict(id='test', title='測試來源', supports='測試範圍', url='https://example.org/evidence', accessed_at=TODAY.isoformat(), published_at=None)]
+            item = data['items'][0]; item.update(id=e['id'], target_path=e['target_path'], body=(root/e['target_path']).read_text(), source_ids=['test'])
+            data['items'] = [item]
+            runtime = root / 'localization/tw-edition/runtime.json'; runtime.parent.mkdir(parents=True)
+            runtime.write_text(json.dumps(data))
+            review['professional_review'] = {'obtained': False, 'status': 'pending'}
+            path.write_text(json.dumps(review))
+            report = contract.publication_report(root, {'entries': [e]})
+            self.assertEqual(report['publication_completed_entries'], 1)
+            self.assertFalse(report['publication_ready'])
+            self.assertIn('全書：獨立專業審閱尚未完成', report['publication_blockers'])
 
     def test_malformed_review_reports_blocker_not_traceback(self):
         with tempfile.TemporaryDirectory() as d:
