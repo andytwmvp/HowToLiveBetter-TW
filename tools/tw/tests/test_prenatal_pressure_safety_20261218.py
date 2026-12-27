@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 import retroactive_audit as audit
 
-SNAPSHOT = "33bbda692ffdc120405668b31a1ab2c6b565b6bd"
+SNAPSHOT = "1834e469c087147a07bbb771f664db5b11472991"
 
 
 def historical_json(path):
