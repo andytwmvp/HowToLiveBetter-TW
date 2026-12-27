@@ -1,16 +1,16 @@
 {
   "id": "TW-27-010",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch27/TW-27-010.md",
-  "target_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
-  "source_reviewed_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
-  "before_sha256": null,
-  "after_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
-  "source_bundle_path": "localization/tw-edition/sources/birth-choices-20261219.json",
-  "source_bundle_sha256": "9fda931da7caf8b3ce3baaa0eabd4ece08265fb50b3b99984c6565304c2d9cfa",
+  "target_sha256": "e874163b4481d36320b0f4887f307cc1a6e158dbbc1fd457908c3218e0b661f4",
+  "source_reviewed_sha256": "e874163b4481d36320b0f4887f307cc1a6e158dbbc1fd457908c3218e0b661f4",
+  "before_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
+  "after_sha256": "e874163b4481d36320b0f4887f307cc1a6e158dbbc1fd457908c3218e0b661f4",
+  "source_bundle_path": "localization/tw-edition/sources/pregnancy-birth-urgent-20261228.json",
+  "source_bundle_sha256": "72581cf14f4d83cdd2538dd0f15ea3734852939a82ae68ca5ee22cd8389a1a4d",
   "source_checks": [
     {
       "source_id": "tw27_hpa_cesarean",
@@ -18,8 +18,8 @@
       "url": "https://mammy.hpa.gov.tw/Articles/20/2514",
       "claim": "剖腹產為腹部手術，適應症及風險需由醫師依母胎情況評估。",
       "supporting_passage": "編者摘要：剖腹產為腹部手術，適應症及風險需由醫師依母胎情況評估。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw27_nhi_cesarean",
@@ -28,7 +28,7 @@
       "claim": "無醫療適應症自行要求剖腹產，健保支付基本自然生產費用，差額由產婦負擔。",
       "supporting_passage": "編者摘要：無醫療適應症自行要求剖腹產，健保支付基本自然生產費用，差額由產婦負擔。",
       "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "retrieval_method": "本次連線受限，保留前次查閱紀錄；相關主張另核對可讀取來源。"
     },
     {
       "source_id": "tw27_plos_cesarean",
@@ -36,8 +36,8 @@
       "url": "https://doi.org/10.1371/journal.pmed.1002494",
       "claim": "觀察研究顯示後續妊娠前置胎盤及胎盤植入勝算較高，尿失禁較少；無法確認因果。",
       "supporting_passage": "編者摘要：觀察研究顯示後續妊娠前置胎盤及胎盤植入勝算較高，尿失禁較少；無法確認因果。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw27_who_cesarean",
@@ -45,12 +45,21 @@
       "url": "https://www.who.int/publications/i/item/WHO-RHR-15.02",
       "claim": "群體剖腹產率與死亡率的關係不能作為個人或院所決策門檻。",
       "supporting_passage": "編者摘要：群體剖腹產率與死亡率的關係不能作為個人或院所決策門檻。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+    },
+    {
+      "source_id": "tw27_hpa_warning_20250424",
+      "title": "國民健康署：注意懷孕期危險徵兆",
+      "url": "https://mammy.hpa.gov.tw/Articles/17/3549",
+      "claim": "列出出血、頭痛、視力模糊、腹痛及胎動改變等懷孕危險徵兆，應立即就醫。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：列出出血、頭痛、視力模糊、腹痛及胎動改變等懷孕危險徵兆，應立即就醫。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文與沿革，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依臺灣孕產照護與給付制度獨立撰寫。",
-  "review_method": "重讀原題並查閱官方資料與研究，尚未取得獨立專業審閱。",
+  "localization_changes": "核對臺灣就醫與照護情境，補充急症分流、研究適用界線及個別評估。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
     "觀察研究無法確認手術與後續風險的因果關係。"
   ],
@@ -60,9 +69,10 @@
     "tw27_hpa_cesarean",
     "tw27_nhi_cesarean",
     "tw27_plos_cesarean",
-    "tw27_who_cesarean"
+    "tw27_who_cesarean",
+    "tw27_hpa_warning_20250424"
   ],
-  "frequency_assessment": "觀察研究無法確認手術與後續風險的因果關係。",
+  "frequency_assessment": "國際觀察研究勝算比無法推算臺灣個人風險；臨床適應症須個別評估。",
   "statistics_assessed": [
     {
       "topic": "後續妊娠前置胎盤",
@@ -78,7 +88,7 @@
       "source_ids": [
         "tw27_plos_cesarean"
       ],
-      "accessed_at": "2026-12-19",
+      "accessed_at": "2026-12-28",
       "limitations": "可能有混雜及研究異質性，勝算比不能直接解讀為個人風險。"
     },
     {
@@ -95,18 +105,19 @@
       "source_ids": [
         "tw27_plos_cesarean"
       ],
-      "accessed_at": "2026-12-19",
+      "accessed_at": "2026-12-28",
       "limitations": "研究數少、信賴區間寬，不能確認因果。"
     }
   ],
   "unresolved_questions": [
-    "尚待婦產科、麻醉科或勞動法規相關專業人員依主題獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "婦產照護與相關專業"
+      "婦產科",
+      "健保制度"
     ],
     "status": "pending",
     "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
@@ -128,5 +139,7 @@
     "assessment": "本文為醫療衛教及服務說明，適用項目依主管機關公告。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣孕產照護及醫療資源核對適用情境。",
+  "legal_temporal_checks": []
 }
