@@ -1,0 +1,87 @@
+{
+  "id": "TW-32-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch32/TW-32-002.md",
+  "target_sha256": "d3b83876b2815483038ad6b388b58aa31b1fea5fd838645bfe87fdab782126ac",
+  "source_reviewed_sha256": "d3b83876b2815483038ad6b388b58aa31b1fea5fd838645bfe87fdab782126ac",
+  "before_sha256": null,
+  "after_sha256": "d3b83876b2815483038ad6b388b58aa31b1fea5fd838645bfe87fdab782126ac",
+  "source_bundle_path": "localization/tw-edition/sources/study-entrepreneur-20261227.json",
+  "source_bundle_sha256": "c75cb3366f6931f992f6ee2f77897e5f8ec2b8d33542c9fea743532f76d29d6e",
+  "source_checks": [
+    {
+      "source_id": "tw32_f1_court_20261116",
+      "title": "美國麻薩諸塞州聯邦地方法院：固定停留期限規則判決",
+      "url": "https://www.govinfo.gov/app/details/USCOURTS-mad-1_26-cv-13799/USCOURTS-mad-1_26-cv-13799-1/context",
+      "claim": "法院於2026年11月16日撤銷固定停留期限最終規則。",
+      "supporting_passage": "案號1:26-cv-13799，判決撤銷2026年7月17日公布之最終規則；後續上訴或新規仍可能改變狀態。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw32_us_visa_stay",
+      "title": "美國國務院：簽證效期與停留期限",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date.html",
+      "claim": "簽證效期與入境核定的停留期限不同，I-94記錄日期或D/S。",
+      "supporting_passage": "國務院說明入境由CBP決定，I-94的日期或D/S為核准停留紀錄。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw32_i20_notice",
+      "title": "美國國土安全部：I-20學生說明",
+      "url": "https://studyinthestates.dhs.gov/assets/sample_formi20.pdf",
+      "claim": "搬家後10天內通知學校指定人員，並注意延長修業須提前聯絡。",
+      "supporting_passage": "I-20的Notice of Address要求10天內通知DSO；延長修業說明建議結束日前至少15天聯絡DSO。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "tw32_f1_court_20261116",
+    "tw32_us_visa_stay",
+    "tw32_i20_notice"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "判決後仍可能有上訴或新規。完成學業、實習或身分終止後的處理期限依個案而異，先詢問DSO；不要自行認定可以再停留固定天數。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "09d519ae2fc83be5be2d996a6b0a9091ca5248f35479a514c7a94721cecb8733",
+  "frequency_assessment": "法規與法院判決決定適用程序，沒有以此推算個人停留風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "30261d6983c0ecf3d3d6829a98b6d1b3cf7168a16e871bc589ec54a4273ebb4f",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "盯住美國 F-1 新規的官司：「最長四年、讀完 30 天內走」原定 2026 年 9 月 15 日生效，前一天被法院暫停，眼下仍是「讀完為止」",
+    "reader_content_decision": "赴美留學留意停留身分與規則變動",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "2026年7月17日公布之規則原訂9月15日生效，9月14日法院延期，11月16日判決撤銷；持續追蹤上訴及新規。",
+    "promulgated_at": "2026-07-17",
+    "effective_at": null
+  }
+}
