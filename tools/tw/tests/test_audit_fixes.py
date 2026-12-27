@@ -23,7 +23,7 @@ class ReviewTests(unittest.TestCase):
         path=root/target;path.parent.mkdir(parents=True);path.write_text('<!-- TW-ID: TW-01-001 -->\n測試正文。',encoding='utf-8')
         (root/'localization/reviews').mkdir(parents=True)
         e={'id':'TW-01-001','status':'verified','target_path':target,'verified_at':'2026-10-15'}
-        review={'id':e['id'],'reviewer':'test-fixture','jurisdiction':'TW','reviewed_at':'2026-10-15','review_due_at':'2099-01-01','target_path':target,'target_sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'source_checks':[{'url':'https://example.org/source','claim':'測試用主張','supporting_passage':'測試用支持段落，不是實際查核','accessed_at':'2026-10-15'}]}
+        review={'id':e['id'],'reviewer':'test-fixture','professional_review':{'obtained':True,'status':'approved'},'jurisdiction':'TW','reviewed_at':'2026-10-15','review_due_at':'2099-01-01','target_path':target,'target_sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'source_checks':[{'url':'https://example.org/source','claim':'測試用主張','supporting_passage':'測試用支持段落，不是實際查核','accessed_at':'2026-10-15'}]}
         (root/'localization/reviews/TW-01-001.json').write_text(json.dumps(review),encoding='utf-8')
         return root,e,review
     def test_draft_target_is_allowed(self):
