@@ -3,6 +3,7 @@ import hashlib
 
 
 ADDITIVE_CHAPTER_CATALOG_LINKS = (
+    "[第4章：時間安排與工作決策](book/ch04/README.md) · ".encode("utf-8"),
     "[第10章：人際關係與家庭生活](book/ch10/README.md) · ".encode("utf-8"),
     "[第11章：工作交接與資訊安全](book/ch11/README.md) · ".encode("utf-8"),
     "[第9章：生活中的法律與財產風險](book/ch09/README.md) · ".encode("utf-8"),
