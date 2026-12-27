@@ -1,16 +1,19 @@
 {
   "id": "TW-33-003",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch33/TW-33-003.md",
-  "target_sha256": "3ee8a1b9c4df81834c7c1fbe4b87c1bf37fe5430075714ff2f4492bc3b5842a5",
-  "source_reviewed_sha256": "3ee8a1b9c4df81834c7c1fbe4b87c1bf37fe5430075714ff2f4492bc3b5842a5",
-  "before_sha256": null,
-  "after_sha256": "3ee8a1b9c4df81834c7c1fbe4b87c1bf37fe5430075714ff2f4492bc3b5842a5",
-  "source_bundle_path": "localization/tw-edition/sources/mental-child-protection-20261218.json",
-  "source_bundle_sha256": "73d23acea8e9997f42cfaf0d88a33e2fb5e44707c1d296be973b07bf768a8180",
+  "target_sha256": "72a4885e4ed5c514f86e763e448a9f24eb6d942182db165a00362df14927adde",
+  "source_reviewed_sha256": "72a4885e4ed5c514f86e763e448a9f24eb6d942182db165a00362df14927adde",
+  "source_ids": [
+    "tw_mcp_mental_law",
+    "tw_mcp_mohw_mental",
+    "tw_mcp_laf_mental",
+    "tw33_court_stop_admission",
+    "crisis_mental_effective"
+  ],
   "source_checks": [
     {
       "source_id": "tw_mcp_mental_law",
@@ -38,50 +41,62 @@
       "supporting_passage": "編者摘要：說明強制住院改由法院裁定及病人權益。",
       "accessed_at": "2026-12-18",
       "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+    },
+    {
+      "source_id": "tw33_court_stop_admission",
+      "title": "司法院：聲請停止緊急安置或強制住院書狀",
+      "url": "https://www.judicial.gov.tw/tw/cp-1369-4255-47e39-1.html",
+      "claim": "本人或保護人可依精神衛生法第66條向法院聲請停止緊急安置或強制住院；司法院提供書狀範例。",
+      "supporting_passage": "司法院頁面提供本人或保護人書狀，列精神衛生法第66條及家事事件法第185條。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方資料相關段落。"
+    },
+    {
+      "source_id": "crisis_mental_effective",
+      "title": "衛福部：強制住院新制施行",
+      "url": "https://mohw.gov.tw/cp-16-87291-1.html",
+      "claim": "精神衛生法第五章強制住院新制自115年8月1日施行，由法院裁定。",
+      "supporting_passage": "衛福部公告一般條文於2024年12月14日施行，第五章於2026年8月1日施行。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方資料相關段落。"
     }
   ],
-  "localization_changes": "依臺灣精神醫療、兒少保護與產後照護制度獨立撰寫。",
-  "review_method": "重讀原題，核對法規、主管機關公告及服務說明，尚未取得獨立專業審閱。",
+  "localization_changes": "本人或保護人可依第66條向法院聲請停止緊急安置或強制住院，聲請及抗告免徵裁判費。可向院方詢問法律扶助，並使用司法院提供的家事聲請狀範例；是否準許由法院裁定。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對來源、適用條件與求援程序。",
   "limits": [
-    "法定程序適用於符合法定條件的嚴重病人；診斷本身不能推定危險或強制住院。"
+    "強制住院程序的法律條件不能用診斷人數推算；未找到可比的全國符合條件者分母，無法推估個人被強制住院機率。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "cb2e103bec699a236c1621801947e08e98c31ec4728d7442b5fbfdce1ec10114",
-  "source_ids": [
-    "tw_mcp_mental_law",
-    "tw_mcp_mohw_mental",
-    "tw_mcp_laf_mental"
-  ],
-  "frequency_assessment": "法定程序適用於符合法定條件的嚴重病人；診斷本身不能推定危險或強制住院。",
+  "source_bundle_path": "localization/tw-edition/sources/medical-rights-20261227.json",
+  "source_bundle_sha256": "7f1f5805266be069dbfd788a0e786f428d2898d54ecbd41d724c6e2fcd4633c4",
+  "taiwan_context": "依臺灣就醫與法定程序分流。",
+  "frequency_assessment": "強制住院程序的法律條件不能用診斷人數推算；未找到可比的全國符合條件者分母，無法推估個人被強制住院機率。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待相關臨床及法律或兒少保護專業人員獨立審閱。"
+  "legal_temporal_checks": [
+    {
+      "law": "《精神衛生法》第59至66條、第91條",
+      "announced_at": "2022-12-14",
+      "effective_at": "2026-08-01",
+      "checked_at": "2026-12-27",
+      "status": "current",
+      "source_ids": [
+        "tw_mcp_mental_law",
+        "crisis_mental_effective",
+        "tw33_court_stop_admission"
+      ],
+      "method": "一般條文2024-12-14施行；第五章及相關規定依衛福部公告2026-08-01施行。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "精神醫療、兒少保護、婦產照護或法律專業，依條目適用"
+      "精神醫療",
+      "法律"
     ],
     "status": "pending",
     "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "精神障礙住院以自願為原則，只有兩種情形可以不經本人同意",
-    "reader_content_decision": "精神醫療住院先尊重本人意願，緊急安置與強制住院有法定程序",
-    "excluded_original_content": "不套用外地法規或未經查證的情況。",
-    "reason": "依臺灣實際服務與風險調整。"
-  },
-  "cost_time_benefit_assessment": "服務時間、費用與資格依各條所列制度或向服務機構確認；急迫情況先求援。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "精神衛生法2022年12月14日修正公布，主要條文2024年12月14日施行，第五章2026年8月1日施行。",
-    "promulgated_at": "2022-12-14",
-    "effective_at": "2026-08-01"
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

@@ -1,26 +1,18 @@
 {
   "id": "TW-30-006",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch30/TW-30-006.md",
-  "target_sha256": "94528d559e84529c91c6fdc7270e333a51f55a535f207b4f4fa1df8bd524bb3b",
-  "source_reviewed_sha256": "94528d559e84529c91c6fdc7270e333a51f55a535f207b4f4fa1df8bd524bb3b",
-  "before_sha256": null,
-  "after_sha256": "94528d559e84529c91c6fdc7270e333a51f55a535f207b4f4fa1df8bd524bb3b",
-  "source_bundle_path": "localization/tw-edition/sources/child-vision-support-20261219.json",
-  "source_bundle_sha256": "7cac9422cbc9170c835041e0f6e6d20e1b85c52bc477618817674fab7c5c8afa",
+  "target_sha256": "fdd4f51583bf143efc01d95c2f1b0499cf462840ad333363a0d397b744823470",
+  "source_reviewed_sha256": "fdd4f51583bf143efc01d95c2f1b0499cf462840ad333363a0d397b744823470",
+  "source_ids": [
+    "child_myopia_risk",
+    "vision_wanfang_floaters",
+    "tw30_ntuh_retinal_faq"
+  ],
   "source_checks": [
-    {
-      "source_id": "vision_risk_ntuh",
-      "title": "臺大醫院：青少年視力保健與高度近視防治",
-      "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf",
-      "claim": "眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。",
-      "supporting_passage": "編者摘要：眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
-    },
     {
       "source_id": "child_myopia_risk",
       "title": "國民健康署：視力保健基本功",
@@ -38,50 +30,39 @@
       "supporting_passage": "編者摘要：飛蚊突增、閃光或視野缺損應立即就醫。",
       "accessed_at": "2026-12-19",
       "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+    },
+    {
+      "source_id": "tw30_ntuh_retinal_faq",
+      "title": "臺大醫院眼科部：視網膜裂孔與剝離",
+      "url": "https://www.ntuh.gov.tw/OPH/Faq.action",
+      "claim": "突然閃光、飛蚊增多或視野黑幕可能是視網膜裂孔或剝離，須接受眼科評估。",
+      "supporting_passage": "臺大眼科問答列出玻璃體牽扯、突然閃光、大量飛蚊及視野黑幕等警訊。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方資料相關段落。"
     }
   ],
-  "localization_changes": "依台灣生活情境與制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定來源。",
+  "localization_changes": "避免自行開車就醫；若無法迅速安全就醫或突然嚴重失明，請旁人協助並視情況撥119。即使閃光短暫消失，也不要等下次例行檢查。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對來源、適用條件與求援程序。",
   "limits": [
-    "個案醫療評估及治療需由眼科醫師決定。"
+    "眼科衛教說明警訊與風險因素，未找到可依近視程度及年齡估算臺灣個人視網膜剝離發生率的可比資料。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "feb5d8a65f25c3624427aa1f5acfcd622726a1261d1eaf3cda97d5ef52e1b405",
-  "source_ids": [
-    "vision_risk_ntuh",
-    "child_myopia_risk",
-    "vision_wanfang_floaters"
-  ],
-  "frequency_assessment": "研究為特定學校試驗，不代表台灣全國發生率。未以篩檢異常比例推估個人風險。",
+  "source_bundle_path": "localization/tw-edition/sources/medical-rights-20261227.json",
+  "source_bundle_sha256": "7f1f5805266be069dbfd788a0e786f428d2898d54ecbd41d724c6e2fcd4633c4",
+  "taiwan_context": "依臺灣就醫與法定程序分流。",
+  "frequency_assessment": "眼科衛教說明警訊與風險因素，未找到可依近視程度及年齡估算臺灣個人視網膜剝離發生率的可比資料。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待眼科及相關專業人員獨立審閱。"
-  ],
+  "legal_temporal_checks": [],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
+      "眼科",
       "兒童眼科"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題核心問題並核對台灣適用範圍。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "把近視當成會留下的損傷：度數越深，將來視網膜脫離、黃斑病變、青光眼越多",
-    "reader_content_decision": "近視加深時留意眼底風險與警訊",
-    "excluded_original_content": "不採用沒有證據支持的絕對化建議。",
-    "reason": "依台灣制度及安全證據調整。"
-  },
-  "cost_time_benefit_assessment": "檢查及療程費用、時程依院所及個別情況確認。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "適用法規與施行日依來源核對。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

@@ -79235,6 +79235,298 @@
       "source_bundle_path": "localization/tw-edition/sources/mountain-stream-flash-flood-20261227.json",
       "source_bundle_sha256": "667daff3c66ff2607ff6c47f3da916e859ec1cfc9d4a32aa7181fcb97dfde356",
       "source_reviewed_sha256": "ea6842a66d8ddbd152c73e0057922d9a2e838d6d70876b0d74face9e6f24093f"
+    },
+    {
+      "id": "TW-28-003",
+      "title": "臉部填充有血管阻塞風險，視力改變立即就醫",
+      "before_sha256": "2c2afccba10d3c1a16106b69b66c25fcba4225082651e0f0d11741465534bc78",
+      "after_sha256": "280bfb5657a7ef4e46c91b2e57a2ffd901701e7c1adaec20f47954993ec408eb",
+      "prior_revision": "c76a81910c99a4c43a17bacd17ecf31d308077e3",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "31a1df821c916af06afdc67ff1dde4af0ba86edb2184b9af65173d9b66251bde",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "2c2afccba10d3c1a16106b69b66c25fcba4225082651e0f0d11741465534bc78",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就醫與法定程序分流。",
+      "frequency_assessment": "食藥署說明書列出罕見但嚴重的血管相關傷害，未提供臺灣施作人次與事件分母，不能估算個人發生率。",
+      "changes": "若局部異常疼痛、皮膚變白、灰藍或呈紫斑，立即聯絡施作院所並就醫，不要等待回電才就醫；若合併視力變化或中風徵兆，立即撥119。",
+      "source_ids": [
+        "tw28_fda_filler",
+        "tw28_cosmetic_law",
+        "tw28_us_fda_filler_warning"
+      ],
+      "previous_source_ids": [
+        "tw28_fda_filler",
+        "tw28_cosmetic_law"
+      ],
+      "new_source_ids": [
+        "tw28_us_fda_filler_warning"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw28_fda_filler",
+        "tw28_cosmetic_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw28_fda_filler",
+          "title": "食藥署：玻尿酸皮下注入劑說明書注意事項",
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552241948936781#page=4",
+          "claim": "注入血管可能造成缺血、皮膚壞死、失明或中風，需及時處理。",
+          "supporting_passage": "編者摘要：注入血管可能造成缺血、皮膚壞死、失明或中風，需及時處理。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱官方法規、衛教及研究資料。"
+        },
+        {
+          "source_id": "tw28_cosmetic_law",
+          "title": "全國法規資料庫：特定醫療技術管理辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075",
+          "claim": "第4、4-1、23至27-3條規範登記、說明同意與醫師資格，並有過渡規定。",
+          "supporting_passage": "編者摘要：第4、4-1、23至27-3條規範登記、說明同意與醫師資格，並有過渡規定。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱官方法規、衛教及研究資料。"
+        },
+        {
+          "source_id": "tw28_us_fda_filler_warning",
+          "title": "美國 FDA：皮膚填充劑風險與警訊",
+          "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers?board=8",
+          "claim": "注射期間或之後出現異常疼痛、皮膚變白灰藍、視力變化或中風徵兆，應立即就醫；美國許可範圍不適用臺灣。",
+          "supporting_passage": "美國FDA列出異常疼痛、皮膚色澤變化、視覺及中風徵兆，提醒立即就醫。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀官方資料相關段落。"
+        }
+      ],
+      "statistics_assessed": [],
+      "limits": [
+        "食藥署說明書列出罕見但嚴重的血管相關傷害，未提供臺灣施作人次與事件分母，不能估算個人發生率。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "皮膚科",
+          "整形外科",
+          "急診醫學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-28-003 -->\n\n# 臉部填充有血管阻塞風險，視力改變立即就醫\n\n## 注射後突然視力改變要立即求援\n\n臉部填充後若突然視力模糊、看不見、說話不清或單側無力，立即撥119，告知剛接受注射的時間與部位。若局部劇痛、皮膚變白或呈紫斑，也應立即聯絡施作院所並就醫。不要自行按摩、注射或等待症狀消失。\n\n## 治療前詢問風險\n\n玻尿酸若誤入血管，可能造成組織缺血、壞死，嚴重時會失明或中風。各部位風險不同，避開某一部位仍不能保證安全。食藥署的說明列出嚴重但少見的併發症，無法據此估算臺灣個人發生機率。\n\n確認由合格醫師評估，詢問產品許可證、處置部位、費用及緊急轉診方式。保留產品與施作紀錄，方便就醫時提供。\n\n## 參考資料\n\n- [食藥署：玻尿酸皮下注入劑說明書注意事項](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552241948936781#page=4)\n- [全國法規資料庫：特定醫療技術管理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075)\n",
+      "body": "<!-- TW-ID: TW-28-003 -->\n\n# 臉部填充有血管阻塞風險，視力改變立即就醫\n\n## 注射後突然視力改變要立即求援\n\n臉部填充後若突然視力模糊、看不見、說話不清或單側無力，立即撥119，告知剛接受注射的時間與部位。若局部異常疼痛、皮膚變白、灰藍或呈紫斑，立即聯絡施作院所並就醫，不要等待回電才就醫；若合併視力變化或中風徵兆，立即撥119。不要自行按摩、注射或等待症狀消失。\n\n## 治療前詢問風險\n\n玻尿酸若誤入血管，可能造成組織缺血、壞死，嚴重時會失明或中風。各部位風險不同，避開某一部位仍不能保證安全。食藥署的說明列出嚴重但少見的併發症，無法據此估算臺灣個人發生機率。\n\n確認由合格醫師評估，詢問產品許可證、處置部位、費用及緊急轉診方式。保留產品與施作紀錄，方便就醫時提供。\n\n## 參考資料\n\n- [食藥署：玻尿酸皮下注入劑說明書注意事項](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637552241948936781#page=4)\n- [全國法規資料庫：特定醫療技術管理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075)\n\n- [美國 FDA：皮膚填充劑風險與警訊](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers?board=8)：注射期間或之後出現異常疼痛、皮膚變白灰藍、視力變化或中風徵兆，應立即就醫；美國許可範圍不適用臺灣。\n",
+      "review_path": "localization/reviews/TW-28-003.json",
+      "review_sha256": "18ce6f5e111697cf5e053867efe70be649a92d40b6b5be27d9d6e5bb16489ff6",
+      "source_bundle_path": "localization/tw-edition/sources/medical-rights-20261227.json",
+      "source_bundle_sha256": "7f1f5805266be069dbfd788a0e786f428d2898d54ecbd41d724c6e2fcd4633c4",
+      "source_reviewed_sha256": "280bfb5657a7ef4e46c91b2e57a2ffd901701e7c1adaec20f47954993ec408eb"
+    },
+    {
+      "id": "TW-30-006",
+      "title": "近視加深時留意眼底風險與警訊",
+      "before_sha256": "94528d559e84529c91c6fdc7270e333a51f55a535f207b4f4fa1df8bd524bb3b",
+      "after_sha256": "fdd4f51583bf143efc01d95c2f1b0499cf462840ad333363a0d397b744823470",
+      "prior_revision": "c76a81910c99a4c43a17bacd17ecf31d308077e3",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ff43b591d1e3c7b7937e775011de00ebf61eb115da151706097f05b6201f6e6d",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "94528d559e84529c91c6fdc7270e333a51f55a535f207b4f4fa1df8bd524bb3b",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就醫與法定程序分流。",
+      "frequency_assessment": "眼科衛教說明警訊與風險因素，未找到可依近視程度及年齡估算臺灣個人視網膜剝離發生率的可比資料。",
+      "changes": "避免自行開車就醫；若無法迅速安全就醫或突然嚴重失明，請旁人協助並視情況撥119。即使閃光短暫消失，也不要等下次例行檢查。",
+      "source_ids": [
+        "child_myopia_risk",
+        "vision_wanfang_floaters",
+        "tw30_ntuh_retinal_faq"
+      ],
+      "previous_source_ids": [
+        "vision_risk_ntuh",
+        "child_myopia_risk",
+        "vision_wanfang_floaters"
+      ],
+      "new_source_ids": [
+        "tw30_ntuh_retinal_faq"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "vision_risk_ntuh",
+          "replacement_ids": [
+            "tw30_ntuh_retinal_faq"
+          ],
+          "reason": "原臺大電子報連結回傳404，改以可讀取的臺大眼科問答核對視網膜警訊；保留舊來源及歷史。",
+          "prior_source_sha256": "a81ae373b86220b4a16f8dfb165737fc5c4d9033109fcfbf2d416b84105aab25"
+        }
+      ],
+      "source_records_reused": [
+        "child_myopia_risk",
+        "vision_wanfang_floaters"
+      ],
+      "source_checks": [
+        {
+          "source_id": "child_myopia_risk",
+          "title": "國民健康署：視力保健基本功",
+          "url": "https://mammy.hpa.gov.tw/Articles/1015/1868",
+          "claim": "高度近視與視網膜剝離、黃斑病變及青光眼等風險相關。",
+          "supporting_passage": "編者摘要：高度近視與視網膜剝離、黃斑病變及青光眼等風險相關。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+        },
+        {
+          "source_id": "vision_wanfang_floaters",
+          "title": "萬芳醫院：認識飛蚊症",
+          "url": "https://www.wanfang.gov.tw/departments/education/post/20adcfb7c635750e",
+          "claim": "飛蚊突增、閃光或視野缺損應立即就醫。",
+          "supporting_passage": "編者摘要：飛蚊突增、閃光或視野缺損應立即就醫。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+        },
+        {
+          "source_id": "tw30_ntuh_retinal_faq",
+          "title": "臺大醫院眼科部：視網膜裂孔與剝離",
+          "url": "https://www.ntuh.gov.tw/OPH/Faq.action",
+          "claim": "突然閃光、飛蚊增多或視野黑幕可能是視網膜裂孔或剝離，須接受眼科評估。",
+          "supporting_passage": "臺大眼科問答列出玻璃體牽扯、突然閃光、大量飛蚊及視野黑幕等警訊。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀官方資料相關段落。"
+        }
+      ],
+      "statistics_assessed": [],
+      "limits": [
+        "眼科衛教說明警訊與風險因素，未找到可依近視程度及年齡估算臺灣個人視網膜剝離發生率的可比資料。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "眼科",
+          "兒童眼科"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-006 -->\n\n# 近視加深時留意眼底風險與警訊\n\n## 視力突然改變立即就醫\n\n若突然出現大量飛蚊、閃光、黑幕遮住視野或視力明顯下降，立即至眼科或急診評估。避免自行開車就醫。\n\n## 依眼科建議追蹤\n\n眼軸較長的近視眼可能有視網膜裂孔、剝離或黃斑部病變等問題，也與青光眼風險相關。度數較深不代表一定會發病，度數較淺也不能排除眼底問題。請眼科醫師依度數、眼底及病史安排追蹤。\n\n## 參考資料\n\n- [臺大醫院：青少年視力保健與高度近視防治](https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf)\n- [國民健康署：視力保健基本功](https://mammy.hpa.gov.tw/Articles/1015/1868)\n- [萬芳醫院：認識飛蚊症](https://www.wanfang.gov.tw/departments/education/post/20adcfb7c635750e)\n",
+      "body": "<!-- TW-ID: TW-30-006 -->\n\n# 近視加深時留意眼底風險與警訊\n\n## 視力突然改變立即就醫\n\n若突然出現大量飛蚊、閃光、黑幕遮住視野或視力明顯下降，立即至眼科或急診評估。避免自行開車就醫；若無法迅速安全就醫或突然嚴重失明，請旁人協助並視情況撥119。即使閃光短暫消失，也不要等下次例行檢查。\n\n## 依眼科建議追蹤\n\n眼軸較長的近視眼可能有視網膜裂孔、剝離或黃斑部病變等問題，也與青光眼風險相關。度數較深不代表一定會發病，度數較淺也不能排除眼底問題。請眼科醫師依度數、眼底及病史安排追蹤。\n\n## 參考資料\n\n- [國民健康署：視力保健基本功](https://mammy.hpa.gov.tw/Articles/1015/1868)\n- [萬芳醫院：認識飛蚊症](https://www.wanfang.gov.tw/departments/education/post/20adcfb7c635750e)\n\n- [臺大醫院眼科部：視網膜裂孔與剝離](https://www.ntuh.gov.tw/OPH/Faq.action)：突然閃光、飛蚊增多或視野黑幕可能是視網膜裂孔或剝離，須接受眼科評估。\n",
+      "review_path": "localization/reviews/TW-30-006.json",
+      "review_sha256": "506558e56817d62c2ac71fdada7bd218cd17a9b94e27b59ea402c2f647640bee",
+      "source_bundle_path": "localization/tw-edition/sources/medical-rights-20261227.json",
+      "source_bundle_sha256": "7f1f5805266be069dbfd788a0e786f428d2898d54ecbd41d724c6e2fcd4633c4",
+      "source_reviewed_sha256": "fdd4f51583bf143efc01d95c2f1b0499cf462840ad333363a0d397b744823470"
+    },
+    {
+      "id": "TW-33-003",
+      "title": "精神醫療住院先尊重本人意願，緊急安置與強制住院有法定程序",
+      "before_sha256": "3ee8a1b9c4df81834c7c1fbe4b87c1bf37fe5430075714ff2f4492bc3b5842a5",
+      "after_sha256": "72a4885e4ed5c514f86e763e448a9f24eb6d942182db165a00362df14927adde",
+      "prior_revision": "c76a81910c99a4c43a17bacd17ecf31d308077e3",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2a1df3c91facbf726633c3d5c1e04a13fa157748b05ea8ba5d6266c29157cffe",
+      "prior_reviewed_at": "2026-12-18",
+      "prior_review_due_at": "2027-03-18",
+      "prior_source_reviewed_sha256": "3ee8a1b9c4df81834c7c1fbe4b87c1bf37fe5430075714ff2f4492bc3b5842a5",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就醫與法定程序分流。",
+      "frequency_assessment": "強制住院程序的法律條件不能用診斷人數推算；未找到可比的全國符合條件者分母，無法推估個人被強制住院機率。",
+      "changes": "本人或保護人可依第66條向法院聲請停止緊急安置或強制住院，聲請及抗告免徵裁判費。可向院方詢問法律扶助，並使用司法院提供的家事聲請狀範例；是否準許由法院裁定。",
+      "source_ids": [
+        "tw_mcp_mental_law",
+        "tw_mcp_mohw_mental",
+        "tw_mcp_laf_mental",
+        "tw33_court_stop_admission",
+        "crisis_mental_effective"
+      ],
+      "previous_source_ids": [
+        "tw_mcp_mental_law",
+        "tw_mcp_mohw_mental",
+        "tw_mcp_laf_mental"
+      ],
+      "new_source_ids": [
+        "tw33_court_stop_admission",
+        "crisis_mental_effective"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw_mcp_mental_law",
+        "tw_mcp_mohw_mental",
+        "tw_mcp_laf_mental"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw_mcp_mental_law",
+          "title": "全國法規資料庫：精神衛生法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020030",
+          "claim": "第3、30、33及59至66條規範病人權益、緊急安置、法院裁定及法律扶助。",
+          "supporting_passage": "編者摘要：第3、30、33及59至66條規範病人權益、緊急安置、法院裁定及法律扶助。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+        },
+        {
+          "source_id": "tw_mcp_mohw_mental",
+          "title": "衛福部：強制住院新制施行",
+          "url": "https://dep.mohw.gov.tw/domhaoh/fp-502-87291-107.html",
+          "claim": "說明2026年8月1日法院裁定強制住院新制施行。",
+          "supporting_passage": "編者摘要：說明2026年8月1日法院裁定強制住院新制施行。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+        },
+        {
+          "source_id": "tw_mcp_laf_mental",
+          "title": "法律扶助基金會：強制住院與病人權利",
+          "url": "https://www.laf.org.tw/edu-detail/579",
+          "claim": "說明強制住院改由法院裁定及病人權益。",
+          "supporting_passage": "編者摘要：說明強制住院改由法院裁定及病人權益。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
+        },
+        {
+          "source_id": "tw33_court_stop_admission",
+          "title": "司法院：聲請停止緊急安置或強制住院書狀",
+          "url": "https://www.judicial.gov.tw/tw/cp-1369-4255-47e39-1.html",
+          "claim": "本人或保護人可依精神衛生法第66條向法院聲請停止緊急安置或強制住院；司法院提供書狀範例。",
+          "supporting_passage": "司法院頁面提供本人或保護人書狀，列精神衛生法第66條及家事事件法第185條。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀官方資料相關段落。"
+        },
+        {
+          "source_id": "crisis_mental_effective",
+          "title": "衛福部：強制住院新制施行",
+          "url": "https://mohw.gov.tw/cp-16-87291-1.html",
+          "claim": "精神衛生法第五章強制住院新制自115年8月1日施行，由法院裁定。",
+          "supporting_passage": "衛福部公告一般條文於2024年12月14日施行，第五章於2026年8月1日施行。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀官方資料相關段落。"
+        }
+      ],
+      "statistics_assessed": [],
+      "limits": [
+        "強制住院程序的法律條件不能用診斷人數推算；未找到可比的全國符合條件者分母，無法推估個人被強制住院機率。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "精神醫療",
+          "法律"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-003 -->\n\n# 精神醫療住院先尊重本人意願，緊急安置與強制住院有法定程序\n\n## 有立即危險時先求援\n\n若有人正要傷害自己或他人、已受傷，或無法安全送醫，撥119請求救護。現場有人身安全威脅時先離開危險位置，撥110報警。告知接線員所在地、目前行為、受傷情況及是否有危險物品。不要自行壓制、綑綁或強迫載送。\n\n## 住院如何決定\n\n可以先陪本人到身心科或急診評估，討論住院、門診及社區支持。家屬可提供近期睡眠、用藥及行為變化，並讓本人參與討論。精神科診斷本身不等於符合強制住院條件。\n\n依臺灣《精神衛生法》，嚴重病人有傷害自己或他人或有傷害之虞，經專科醫師診斷有全日住院必要時，保護人應協助就醫。拒絕住院時，地方主管機關得指定精神醫療機構緊急安置並進行強制鑑定。鑑定原則上由兩位以上指定專科醫師進行，離島或偏遠地區得由一位進行。仍有住院必要且本人拒絕或無法表達時，機構須向法院聲請裁定。\n\n## 如何瞭解權利與後續照護\n\n緊急安置期間為七日，強制鑑定應自安置次日起三日內完成。法院每次裁定強制住院不得逾六十日，依法聲請延長以一次為限，延長不得逾六十日。情況改善而無繼續強制住院必要時，機構應停止。新制自2026年8月1日起由法院裁定。\n\n本人或保護人可向法院聲請停止緊急安置或強制住院。緊急安置期間未委任律師者，機構應通報提供必要法律扶助。可請院方說明理由、權利及聯絡方式，並與醫療團隊討論出院計畫及所在地社區心理衛生中心的協助。就醫費用及健保給付依實際診療向院方確認。\n\n## 參考資料\n\n- [全國法規資料庫：精神衛生法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020030)\n- [衛福部：強制住院新制施行](https://dep.mohw.gov.tw/domhaoh/fp-502-87291-107.html)\n- [法律扶助基金會：強制住院與病人權利](https://www.laf.org.tw/edu-detail/579)\n",
+      "body": "<!-- TW-ID: TW-33-003 -->\n\n# 精神醫療住院先尊重本人意願，緊急安置與強制住院有法定程序\n\n## 有立即危險時先求援\n\n若有人正要傷害自己或他人、已受傷，或無法安全送醫，撥119請求救護。現場有人身安全威脅時先離開危險位置，撥110報警。告知接線員所在地、目前行為、受傷情況及是否有危險物品。不要自行壓制、綑綁或強迫載送。\n\n## 住院如何決定\n\n可以先陪本人到身心科或急診評估，討論住院、門診及社區支持。家屬可提供近期睡眠、用藥及行為變化，並讓本人參與討論。精神科診斷本身不等於符合強制住院條件。\n\n依臺灣《精神衛生法》，嚴重病人有傷害自己或他人或有傷害之虞，經專科醫師診斷有全日住院必要時，保護人應協助就醫。拒絕住院時，地方主管機關得指定精神醫療機構緊急安置並進行強制鑑定。鑑定原則上由兩位以上指定專科醫師進行，離島或偏遠地區得由一位進行。仍有住院必要且本人拒絕或無法表達時，機構須向法院聲請裁定。\n\n## 如何瞭解權利與後續照護\n\n緊急安置期間為七日，強制鑑定應自安置次日起三日內完成。法院每次裁定強制住院不得逾六十日，依法聲請延長以一次為限，延長不得逾六十日。情況改善而無繼續強制住院必要時，機構應停止。新制自2026年8月1日起由法院裁定。\n\n本人或保護人可依第66條向法院聲請停止緊急安置或強制住院，聲請及抗告免徵裁判費。可向院方詢問法律扶助，並使用司法院提供的家事聲請狀範例；是否準許由法院裁定。緊急安置期間未委任律師者，機構應通報提供必要法律扶助。可請院方說明理由、權利及聯絡方式，並與醫療團隊討論出院計畫及所在地社區心理衛生中心的協助。就醫費用及健保給付依實際診療向院方確認。\n\n## 參考資料\n\n- [全國法規資料庫：精神衛生法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020030)\n- [衛福部：強制住院新制施行](https://dep.mohw.gov.tw/domhaoh/fp-502-87291-107.html)\n- [法律扶助基金會：強制住院與病人權利](https://www.laf.org.tw/edu-detail/579)\n\n- [司法院：聲請停止緊急安置或強制住院書狀](https://www.judicial.gov.tw/tw/cp-1369-4255-47e39-1.html)：本人或保護人可依精神衛生法第66條向法院聲請停止緊急安置或強制住院；司法院提供書狀範例。\n\n- [衛福部：強制住院新制施行](https://mohw.gov.tw/cp-16-87291-1.html)：精神衛生法第五章強制住院新制自115年8月1日施行，由法院裁定。\n",
+      "review_path": "localization/reviews/TW-33-003.json",
+      "review_sha256": "336e7e05dff856dfcc7554192c61bccd1a647295338a6009b20a3444237dae07",
+      "source_bundle_path": "localization/tw-edition/sources/medical-rights-20261227.json",
+      "source_bundle_sha256": "7f1f5805266be069dbfd788a0e786f428d2898d54ecbd41d724c6e2fcd4633c4",
+      "source_reviewed_sha256": "72a4885e4ed5c514f86e763e448a9f24eb6d942182db165a00362df14927adde"
     }
   ],
   "reader_copy_cleanups": [
