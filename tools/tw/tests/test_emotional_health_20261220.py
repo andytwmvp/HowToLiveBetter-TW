@@ -28,7 +28,7 @@ class EmotionalHealthTests(unittest.TestCase):
                 body = (ROOT / item["target_path"]).read_text()
                 self.assertEqual(entries[key]["status"], "verified")
                 self.assertEqual(body, item["body"])
-                self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["after_sha256"])
+                self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["target_sha256"])
                 self.assertEqual(item["source_ids"], entries[key]["sources"])
                 self.assertEqual(item["source_ids"], review["source_ids"])
                 self.assertFalse(review["professional_review"]["obtained"])
