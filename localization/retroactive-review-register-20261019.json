@@ -79959,6 +79959,448 @@
       "source_bundle_path": "localization/tw-edition/sources/child-care-safety-20261227.json",
       "source_bundle_sha256": "4c48467bb855a7c0abd83cafcb5812a17a96da942b5d38594f5b0578accbfd02",
       "source_reviewed_sha256": "6fec83cb83b8444acedcc8120a560bd9521cc9cbb6298180ef90410cb2f97cb7"
+    },
+    {
+      "id": "TW-33-017",
+      "title": "聽力下降時先就醫，再評估助聽器",
+      "before_sha256": "55fb4a1e64582187b78c1d6f58de84b60242ae0c9f49e1a0f7c15a9e2630aaf6",
+      "after_sha256": "64b42ec5c34de98d5ab631178a805b391dc669ef495125ffad1593aa2fe02fea",
+      "prior_revision": "90795e8730a923d0e1f20c52617fc10a26907f0e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "422feb417544163f73a86ff34ba889e6ca110f68694bc0177f3ac8cc8a154683",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "55fb4a1e64582187b78c1d6f58de84b60242ae0c9f49e1a0f7c15a9e2630aaf6",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就醫與篩檢制度分流。",
+      "frequency_assessment": "ACHIEVE為美國試驗的認知測驗結果，非臺灣失智發生率；不能將子群結果當成所有人預防失智的效果。",
+      "changes": "應立即至耳鼻喉科或急診評估，不要等待自行恢復。",
+      "source_ids": [
+        "disability_aid",
+        "disability_achieve",
+        "tw33_tph_sudden_hearing",
+        "tw33_achieve_full"
+      ],
+      "previous_source_ids": [
+        "disability_hearing",
+        "disability_aid",
+        "disability_achieve"
+      ],
+      "new_source_ids": [
+        "tw33_tph_sudden_hearing",
+        "tw33_achieve_full"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "disability_hearing",
+          "replacement_ids": [
+            "tw33_tph_sudden_hearing",
+            "tw33_achieve_full"
+          ],
+          "reason": "原連結在本次環境無法直接讀取，改用可查核資料；保留歷史來源。",
+          "prior_source_sha256": "7455e9be7cda46871ba9a1b3e93881355c1a98bfdb7ce537c81bba2a5a70934e"
+        }
+      ],
+      "source_records_reused": [
+        "disability_aid",
+        "disability_achieve"
+      ],
+      "source_checks": [
+        {
+          "source_id": "disability_aid",
+          "title": "食藥署：助聽器使用與選配",
+          "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=24865",
+          "claim": "依聽力檢查與耳形選配並由專業人員調整。",
+          "supporting_passage": "編者摘要：依聽力檢查與耳形選配並由專業人員調整。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+        },
+        {
+          "source_id": "disability_achieve",
+          "title": "ACHIEVE：美國聽力介入隨機試驗",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37478886/",
+          "claim": "美國四地70至84歲未有重大認知障礙者三年主要分析未顯示整體認知衰退改善。",
+          "supporting_passage": "編者摘要：美國四地70至84歲未有重大認知障礙者三年主要分析未顯示整體認知衰退改善。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+        },
+        {
+          "source_id": "tw33_tph_sudden_hearing",
+          "title": "衛福部臺北醫院：突發聽力下降警訊",
+          "url": "https://www.tph.mohw.gov.tw/?aid=801&iid=2320&page_name=detail&pid=4&textStyle=f_normal",
+          "claim": "突發聽力下降可能為耳科急症，須儘速接受耳科評估。",
+          "supporting_passage": "來源相關段落摘要：突發聽力下降可能為耳科急症，須儘速接受耳科評估。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀原始研究、官方或醫院資料。"
+        },
+        {
+          "source_id": "tw33_achieve_full",
+          "title": "ACHIEVE：聽力介入隨機試驗全文",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10529382/",
+          "claim": "977名美國成人的三年主要分析未見整體認知變化顯著差異，兩世代的結果不同。",
+          "supporting_passage": "來源相關段落摘要：977名美國成人的三年主要分析未見整體認知變化顯著差異，兩世代的結果不同。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀原始研究、官方或醫院資料。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "ACHIEVE聽力介入與認知變化",
+          "value": {
+            "participants": 977,
+            "difference_sd": 0.002,
+            "95ci": [
+              -0.077,
+              0.081
+            ]
+          },
+          "unit": "標準差單位的認知變化差異",
+          "period": "三年",
+          "geographic_scope": "美國四地",
+          "population": "70至84歲有聽力損失且無重大認知障礙之成人",
+          "numerator": "介入與健康教育組平均認知變化差",
+          "denominator": "隨機分派977人，介入490人、對照487人",
+          "event_definition": "三年整體認知測驗變化",
+          "data_type": "隨機對照試驗",
+          "source_ids": [
+            "tw33_achieve_full"
+          ],
+          "accessed_at": "2026-12-27",
+          "limitations": "整體主要分析無顯著差異；世代子群結果不同，不能推算臺灣個人失智風險。"
+        }
+      ],
+      "limits": [
+        "ACHIEVE為美國試驗的認知測驗結果，非臺灣失智發生率；不能將子群結果當成所有人預防失智的效果。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "耳鼻喉科",
+          "聽力學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-017 -->\n\n# 聽力下降時先就醫，再評估助聽器\n\n## 突然聽不清楚時立即就醫\n\n突然單側或雙側聽力下降，尤其合併耳鳴或暈眩，應儘速至耳鼻喉科或急診評估。若同時有臉歪、肢體無力或說話不清，立即撥119。\n\n## 選配與效果\n\n逐漸聽不清楚可先做耳科及聽力檢查，再討論助聽器選配、試戴與調整。助聽器可協助溝通。美國一項三年試驗的整體主要分析未發現認知衰退顯著減少，部分族群結果不同，不能保證預防失智。\n\n## 參考資料\n\n- [臺北榮總：聽力保健](https://ihealth.vghtpe.gov.tw/media/759)\n- [食藥署：助聽器使用與選配](https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=24865)\n- [ACHIEVE：美國聽力介入隨機試驗](https://pubmed.ncbi.nlm.nih.gov/37478886/)\n",
+      "body": "<!-- TW-ID: TW-33-017 -->\n\n# 聽力下降時先就醫，再評估助聽器\n\n## 突然聽不清楚時立即就醫\n\n突然單側或雙側聽力下降，尤其合併耳鳴或暈眩，應立即至耳鼻喉科或急診評估，不要等待自行恢復。若同時有臉歪、肢體無力或說話不清，立即撥119。\n\n## 選配與效果\n\n逐漸聽不清楚可先做耳科及聽力檢查，再討論助聽器選配、試戴與調整。助聽器可協助溝通。美國一項三年試驗的整體主要分析未發現認知衰退顯著減少，部分族群結果不同，不能保證預防失智。\n\n## 參考資料\n\n- [食藥署：助聽器使用與選配](https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=24865)\n- [ACHIEVE：美國聽力介入隨機試驗](https://pubmed.ncbi.nlm.nih.gov/37478886/)\n\n- [衛福部臺北醫院：突發聽力下降警訊](https://www.tph.mohw.gov.tw/?aid=801&iid=2320&page_name=detail&pid=4&textStyle=f_normal)：突發聽力下降可能為耳科急症，須儘速接受耳科評估。\n\n- [ACHIEVE：聽力介入隨機試驗全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10529382/)：977名美國成人的三年主要分析未見整體認知變化顯著差異，兩世代的結果不同。\n",
+      "review_path": "localization/reviews/TW-33-017.json",
+      "review_sha256": "dff073c5b0d8db90fb5d0296655acc9ae69e426f57a9b7e79fa2c7196d63bcb2",
+      "source_bundle_path": "localization/tw-edition/sources/hearing-child-medicine-20261227.json",
+      "source_bundle_sha256": "4a81ef8fbd13c9f371a8b13015e1bd83ce0d2c5ebd76b28918f7ba58287cc5a1",
+      "source_reviewed_sha256": "64b42ec5c34de98d5ab631178a805b391dc669ef495125ffad1593aa2fe02fea"
+    },
+    {
+      "id": "TW-33-008",
+      "title": "孩子疑似發展遲緩時及早評估",
+      "before_sha256": "ab5e16cb525dfe919df9f9756bfe4a753465994a689245ebd384bcbc84e47e99",
+      "after_sha256": "aa41631c82ffce7d97120d42042c33752994c60abc62671803c45497d015b0ae",
+      "prior_revision": "90795e8730a923d0e1f20c52617fc10a26907f0e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "63623262ea623726c21b5f8cf9a519990a798960963157808efae60aac29e7ad",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "ab5e16cb525dfe919df9f9756bfe4a753465994a689245ebd384bcbc84e47e99",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就醫與篩檢制度分流。",
+      "frequency_assessment": "服務統計為篩檢人次與疑似異常比例，無法推算兒童發展遲緩盛行率。",
+      "changes": "篩檢疑似異常需要進一步評估。符合健保身分的未滿7歲兒童可依年齡接受6次補助篩檢，先電話確認院所服務時間，帶健保卡及兒童健康手冊。可從兒童就醫地圖查詢院所。療育方式依孩子及家庭需求討論。；部分補助不得重複領取。2024年7月至2025年6月底共完成402,594人次篩檢，其中6.3%結果疑似異常；同一孩子可能接受多次篩檢，這不是全國兒童確診比例。",
+      "source_ids": [
+        "access_early_law",
+        "tw33_hpa_development",
+        "tw33_hpa_screening_report"
+      ],
+      "previous_source_ids": [
+        "access_early",
+        "access_early_law"
+      ],
+      "new_source_ids": [
+        "tw33_hpa_development",
+        "tw33_hpa_screening_report"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "access_early",
+          "replacement_ids": [
+            "tw33_hpa_development",
+            "tw33_hpa_screening_report"
+          ],
+          "reason": "原連結在本次環境無法直接讀取，改用可查核資料；保留歷史來源。",
+          "prior_source_sha256": "dbf42037305ae707847ab816808454a7ced39a244def240d9b02e37de072ed1a"
+        }
+      ],
+      "source_records_reused": [
+        "access_early_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "access_early_law",
+          "title": "兒童及少年福利與權益保障法施行細則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050010",
+          "claim": "早期療育依未滿六歲發展遲緩兒童及家庭個別需求提供服務。",
+          "supporting_passage": "編者摘要：早期療育依未滿六歲發展遲緩兒童及家庭個別需求提供服務。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關及正式法規。"
+        },
+        {
+          "source_id": "tw33_hpa_development",
+          "title": "國健署：兒童發展篩檢服務",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=18221",
+          "claim": "自2024年7月1日起，符合條件的未滿7歲兒童可依年齡接受6次補助篩檢。",
+          "supporting_passage": "來源相關段落摘要：自2024年7月1日起，符合條件的未滿7歲兒童可依年齡接受6次補助篩檢。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀原始研究、官方或醫院資料。"
+        },
+        {
+          "source_id": "tw33_hpa_screening_report",
+          "title": "衛福部：兒童發展篩檢服務週年統計",
+          "url": "https://mohw.gov.tw/cp-7176-83078-1.html",
+          "claim": "2024年7月至2025年6月底完成402,594人次篩檢，6.3%結果疑似異常，需進一步評估。",
+          "supporting_passage": "來源相關段落摘要：2024年7月至2025年6月底完成402,594人次篩檢，6.3%結果疑似異常，需進一步評估。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀原始研究、官方或醫院資料。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "兒童發展篩檢服務利用與疑似異常",
+          "value": {
+            "screenings": 402594,
+            "suspected_percent": 6.3
+          },
+          "unit": "篩檢人次及篩檢結果百分比",
+          "period": "2024年7月至2025年6月底",
+          "geographic_scope": "臺灣全國",
+          "population": "接受兒童發展篩檢服務的未滿7歲兒童之篩檢人次",
+          "numerator": "疑似異常篩檢結果占6.3%，公告未列確切件數",
+          "denominator": "402,594篩檢人次，非不重複兒童人數",
+          "event_definition": "篩檢結果疑似發展異常，需進一步評估",
+          "data_type": "行政服務統計",
+          "source_ids": [
+            "tw33_hpa_screening_report"
+          ],
+          "accessed_at": "2026-12-27",
+          "limitations": "可能重複篩檢，非確診或全國兒童盛行率。"
+        }
+      ],
+      "limits": [
+        "服務統計為篩檢人次與疑似異常比例，無法推算兒童發展遲緩盛行率。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒童發展",
+          "復健醫學",
+          "社會福利"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-008 -->\n\n# 孩子疑似發展遲緩時及早評估\n\n## 聯絡醫院或聯合評估中心\n\n若發現孩子在動作、語言或互動方面與同齡發展有差異，可記下觀察並聯絡兒科或兒童發展聯合評估中心。篩檢結果需要專業評估，療育方式依孩子及家庭需求討論。\n\n## 確認療育費用補助\n\n可向所在地縣市社會局詢問早期療育費用與交通補助。資格、單據及申請期限依地方規定，部分補助不得重複領取。\n\n## 參考資料\n\n- [我的E政府：發展遲緩及早期療育補助](https://www.gov.tw/News_Content_26_578611)\n- [兒童及少年福利與權益保障法施行細則](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050010)\n",
+      "body": "<!-- TW-ID: TW-33-008 -->\n\n# 孩子疑似發展遲緩時及早評估\n\n## 聯絡醫院或聯合評估中心\n\n若發現孩子在動作、語言或互動方面與同齡發展有差異，可記下觀察並聯絡兒科或兒童發展聯合評估中心。篩檢疑似異常需要進一步評估。符合健保身分的未滿7歲兒童可依年齡接受6次補助篩檢，先電話確認院所服務時間，帶健保卡及兒童健康手冊。可從兒童就醫地圖查詢院所。療育方式依孩子及家庭需求討論。\n\n## 確認療育費用補助\n\n可向所在地縣市社會局詢問早期療育費用與交通補助。資格、單據及申請期限依地方規定，部分補助不得重複領取。2024年7月至2025年6月底共完成402,594人次篩檢，其中6.3%結果疑似異常；同一孩子可能接受多次篩檢，這不是全國兒童確診比例。\n\n## 參考資料\n\n- [兒童及少年福利與權益保障法施行細則](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050010)\n\n- [國健署：兒童發展篩檢服務](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=18221)：自2024年7月1日起，符合條件的未滿7歲兒童可依年齡接受6次補助篩檢。\n\n- [衛福部：兒童發展篩檢服務週年統計](https://mohw.gov.tw/cp-7176-83078-1.html)：2024年7月至2025年6月底完成402,594人次篩檢，6.3%結果疑似異常，需進一步評估。\n",
+      "review_path": "localization/reviews/TW-33-008.json",
+      "review_sha256": "a5f507e7e212ee390c37e31f598c484a4c4de714dfc67a80930964bde930f84a",
+      "source_bundle_path": "localization/tw-edition/sources/hearing-child-medicine-20261227.json",
+      "source_bundle_sha256": "4a81ef8fbd13c9f371a8b13015e1bd83ce0d2c5ebd76b28918f7ba58287cc5a1",
+      "source_reviewed_sha256": "aa41631c82ffce7d97120d42042c33752994c60abc62671803c45497d015b0ae"
+    },
+    {
+      "id": "TW-30-001",
+      "title": "孩子突然劇痛或疼痛持續加重，立即就醫",
+      "before_sha256": "04eb2861decf0d8971b09041429802496dbcfc2f11854977f9868ef786378a7c",
+      "after_sha256": "87ed6c74df3e7ec473b860c2f5e3ec151ed6b52c47cc205eeeef63e19935fa96",
+      "prior_revision": "90795e8730a923d0e1f20c52617fc10a26907f0e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "5a7b49102ca10c2de0abe42e11caf7574aa5a936599479c6a1dc27fd4eaf2b9f",
+      "prior_reviewed_at": "2026-12-18",
+      "prior_review_due_at": "2027-03-18",
+      "prior_source_reviewed_sha256": "04eb2861decf0d8971b09041429802496dbcfc2f11854977f9868ef786378a7c",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就醫與篩檢制度分流。",
+      "frequency_assessment": "兒童腹痛原因及年齡不同，沒有可用於推估臺灣個人急症機率的可靠分母。",
+      "changes": "男童突然陰囊疼痛或腫脹，可能是睪丸扭轉，應立即到急診。若只有下腹痛，或合併噁心嘔吐，也請告知醫護，讓醫師評估是否有睪丸扭轉。不要自行扳動或等待疼痛消失。",
+      "source_ids": [
+        "tw_child_edah_abdominal",
+        "tw_child_sem_abdominal",
+        "tw30_ncku_torsion"
+      ],
+      "previous_source_ids": [
+        "tw_child_edah_abdominal",
+        "tw_child_sem_abdominal"
+      ],
+      "new_source_ids": [
+        "tw30_ncku_torsion"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw_child_edah_abdominal",
+        "tw_child_sem_abdominal"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw_child_edah_abdominal",
+          "title": "亞東紀念醫院：急性腹痛",
+          "url": "https://exdep.edah.org.tw/ped/index.php/2017-07-20-03-38-52/66-2017-07-20-03-54-14",
+          "claim": "說明兒童腹痛警訊、扭轉及應儘速就醫的情況。",
+          "supporting_passage": "編者摘要：說明兒童腹痛警訊、扭轉及應儘速就醫的情況。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+        },
+        {
+          "source_id": "tw_child_sem_abdominal",
+          "title": "台灣急診醫學會：兒科腹痛評估",
+          "url": "https://www.sem.org.tw/Ejournal/Detail/758",
+          "claim": "列出持續惡化疼痛、膽汁性嘔吐、血便及嗜睡等警訊與重複評估。",
+          "supporting_passage": "編者摘要：列出持續惡化疼痛、膽汁性嘔吐、血便及嗜睡等警訊與重複評估。",
+          "accessed_at": "2026-12-18",
+          "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+        },
+        {
+          "source_id": "tw30_ncku_torsion",
+          "title": "成大醫院：睪丸扭轉警訊",
+          "url": "https://newsletter.hosp.ncku.edu.tw/p/404-1049-259535.php?Lang=zh-tw",
+          "claim": "突然睪丸疼痛可能合併噁心、嘔吐及下腹痛，須及早就醫。",
+          "supporting_passage": "來源相關段落摘要：突然睪丸疼痛可能合併噁心、嘔吐及下腹痛，須及早就醫。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀原始研究、官方或醫院資料。"
+        }
+      ],
+      "statistics_assessed": [],
+      "limits": [
+        "兒童腹痛原因及年齡不同，沒有可用於推估臺灣個人急症機率的可靠分母。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒科急診",
+          "泌尿科"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-001 -->\n\n# 孩子突然劇痛或疼痛持續加重，立即就醫\n\n## 先判斷是否需要急診\n\n孩子突然出現劇烈疼痛、疼痛越來越重，或痛到無法正常活動，請立即到急診評估，不要等放學或考完。若有意識不清、呼吸困難、昏厥或無法安全送醫，撥119並依派遣員指示處理。\n\n腹痛合併持續嘔吐、綠色嘔吐物、血便、腹部僵硬或明顯嗜睡，也應立即就醫。男童突然陰囊疼痛或腫脹，可能是睪丸扭轉，即使同時只有下腹痛也要告知醫護。青少女突然單側下腹劇痛也需急診評估。即使疼痛已持續一段時間或暫時減輕，仍應就醫。\n\n## 就醫前與就醫時\n\n讓孩子停止活動，採舒服且安全的姿勢。記下開始時間、位置、變化、發燒或嘔吐等情況，以及已用藥物。疑似腹部急症時先不要強迫進食，飲水與用藥依急診人員指示。不要自行按摩疼痛部位、灌腸或使用瀉藥，也不要因等待藥效而延誤就醫。\n\n## 後續觀察\n\n腹痛原因很多，初次評估有時仍無法確定原因。若醫師安排返家觀察，確認回診時間及警訊；疼痛加重、持續嘔吐、出血或活動力明顯下降時立即返回急診。反覆輕微腹痛可預約兒科門診評估。\n\n## 資料限制\n\n不同年齡與病因的風險不同，急診就醫病例不能直接代表全臺兒童的發生率。是否需要檢查或手術須由醫師判斷。\n\n## 參考資料\n\n- [亞東紀念醫院：兒童急性腹痛](https://exdep.edah.org.tw/ped/index.php/2017-07-20-03-38-52/66-2017-07-20-03-54-14)\n- [台灣急診醫學會：兒科腹痛評估](https://www.sem.org.tw/Ejournal/Detail/758)\n",
+      "body": "<!-- TW-ID: TW-30-001 -->\n\n# 孩子突然劇痛或疼痛持續加重，立即就醫\n\n## 先判斷是否需要急診\n\n孩子突然出現劇烈疼痛、疼痛越來越重，或痛到無法正常活動，請立即到急診評估，不要等放學或考完。若有意識不清、呼吸困難、昏厥或無法安全送醫，撥119並依派遣員指示處理。\n\n腹痛合併持續嘔吐、綠色嘔吐物、血便、腹部僵硬或明顯嗜睡，也應立即就醫。男童突然陰囊疼痛或腫脹，可能是睪丸扭轉，應立即到急診。若只有下腹痛，或合併噁心嘔吐，也請告知醫護，讓醫師評估是否有睪丸扭轉。不要自行扳動或等待疼痛消失。青少女突然單側下腹劇痛也需急診評估。即使疼痛已持續一段時間或暫時減輕，仍應就醫。\n\n## 就醫前與就醫時\n\n讓孩子停止活動，採舒服且安全的姿勢。記下開始時間、位置、變化、發燒或嘔吐等情況，以及已用藥物。疑似腹部急症時先不要強迫進食，飲水與用藥依急診人員指示。不要自行按摩疼痛部位、灌腸或使用瀉藥，也不要因等待藥效而延誤就醫。\n\n## 後續觀察\n\n腹痛原因很多，初次評估有時仍無法確定原因。若醫師安排返家觀察，確認回診時間及警訊；疼痛加重、持續嘔吐、出血或活動力明顯下降時立即返回急診。反覆輕微腹痛可預約兒科門診評估。\n\n## 資料限制\n\n不同年齡與病因的風險不同，急診就醫病例不能直接代表全臺兒童的發生率。是否需要檢查或手術須由醫師判斷。\n\n## 參考資料\n\n- [亞東紀念醫院：兒童急性腹痛](https://exdep.edah.org.tw/ped/index.php/2017-07-20-03-38-52/66-2017-07-20-03-54-14)\n- [台灣急診醫學會：兒科腹痛評估](https://www.sem.org.tw/Ejournal/Detail/758)\n\n- [成大醫院：睪丸扭轉警訊](https://newsletter.hosp.ncku.edu.tw/p/404-1049-259535.php?Lang=zh-tw)：突然睪丸疼痛可能合併噁心、嘔吐及下腹痛，須及早就醫。\n",
+      "review_path": "localization/reviews/TW-30-001.json",
+      "review_sha256": "4bf4fe81c288bd0712cb569cd3b66c71d0978d3f0cad776d7190b2733f7ababc",
+      "source_bundle_path": "localization/tw-edition/sources/hearing-child-medicine-20261227.json",
+      "source_bundle_sha256": "4a81ef8fbd13c9f371a8b13015e1bd83ce0d2c5ebd76b28918f7ba58287cc5a1",
+      "source_reviewed_sha256": "87ed6c74df3e7ec473b860c2f5e3ec151ed6b52c47cc205eeeef63e19935fa96"
+    },
+    {
+      "id": "TW-28-006",
+      "title": "減重藥物須經醫師評估，避免網購與自行加量",
+      "before_sha256": "2d0a4cdd935e671d17ef948a02626835b3f6e0ec29c97f0cfd82c9d3a749e477",
+      "after_sha256": "897ab5eaa7c3962f255008dfb9c7acf14377a6a7198bcc783af68e0d966504aa",
+      "prior_revision": "90795e8730a923d0e1f20c52617fc10a26907f0e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b8931e52079ea49afbcff8b9ccdac343a36372971d44f0d9fa3937d57b71be48",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "2d0a4cdd935e671d17ef948a02626835b3f6e0ec29c97f0cfd82c9d3a749e477",
+      "reviewed_at": "2026-12-27",
+      "review_due_at": "2027-03-27",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就醫與篩檢制度分流。",
+      "frequency_assessment": "21件為疑似不良反應通報，缺乏用藥人數分母，可能漏報且不能確認因果。",
+      "changes": "若持續劇烈腹痛，立即到急診；皮膚或眼白變黃合併右上腹痛、突然視力改變或反覆嘔吐無法喝水，也應儘速就醫。若有立即自傷危險，撥119或請可信任的人陪同到急診。",
+      "source_ids": [
+        "tw28_fda_weight",
+        "tw28_ntuh_weight",
+        "tw28_fda_weight_warning"
+      ],
+      "previous_source_ids": [
+        "tw28_fda_weight",
+        "tw28_ntuh_weight"
+      ],
+      "new_source_ids": [
+        "tw28_fda_weight_warning"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw28_fda_weight",
+        "tw28_ntuh_weight"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw28_fda_weight",
+          "title": "食藥署：減重針須由醫師評估",
+          "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t624106",
+          "claim": "減重針屬處方藥，不宜網購；疑似不良反應通報不能當作發生率。",
+          "supporting_passage": "編者摘要：減重針屬處方藥，不宜網購；疑似不良反應通報不能當作發生率。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱官方法規、衛教及研究資料。"
+        },
+        {
+          "source_id": "tw28_ntuh_weight",
+          "title": "臺大醫院：減重藥物介紹",
+          "url": "https://epaper.ntuh.gov.tw/health/202605/project_3.html",
+          "claim": "藥物作為生活型態調整的輔助，需評估禁忌及追蹤副作用。",
+          "supporting_passage": "編者摘要：藥物作為生活型態調整的輔助，需評估禁忌及追蹤副作用。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱官方法規、衛教及研究資料。"
+        },
+        {
+          "source_id": "tw28_fda_weight_warning",
+          "title": "食藥署：瘦瘦筆用藥警訊",
+          "url": "https://www.fda.gov.tw/tc/PublishOtherEpaperContent.aspx?id=1620&r=615295851&tid=5626",
+          "claim": "持續劇烈腹痛、黃疸合併右上腹痛或突然視力改變應儘速就醫。",
+          "supporting_passage": "來源相關段落摘要：持續劇烈腹痛、黃疸合併右上腹痛或突然視力改變應儘速就醫。",
+          "accessed_at": "2026-12-27",
+          "retrieval_method": "直接閱讀原始研究、官方或醫院資料。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "減重針疑似不良反應通報",
+          "value": "21件",
+          "unit": "通報件數",
+          "period": "2023年1月1日至2025年12月31日",
+          "geographic_scope": "臺灣全國藥物不良反應通報系統",
+          "population": "系統收到的疑似不良反應通報",
+          "numerator": "21件疑似通報",
+          "denominator": "使用人數不明",
+          "event_definition": "疑似相關不良反應通報，非確定因果",
+          "data_type": "行政通報",
+          "source_ids": [
+            "tw28_fda_weight"
+          ],
+          "accessed_at": "2026-12-19",
+          "limitations": "可能漏報或重複，無暴露人數，不能推算發生率。"
+        }
+      ],
+      "limits": [
+        "21件為疑似不良反應通報，缺乏用藥人數分母，可能漏報且不能確認因果。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "新陳代謝科",
+          "藥學",
+          "急診醫學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-28-006 -->\n\n# 減重藥物須經醫師評估，避免網購與自行加量\n\n## 先由醫師評估\n\n俗稱瘦瘦針的藥物屬處方藥。可至家醫科或新陳代謝科評估，討論體重、共病、用藥、懷孕計畫及生活型態。不同藥品核准的適應症不同。懷孕或哺乳期間應告知醫師。不要向網路賣家購買，也不要自行加量或與其他減重藥併用。\n\n## 追蹤效果與不良反應\n\n藥物可能造成噁心、嘔吐等腸胃不適。若持續劇烈腹痛，立即到急診；反覆嘔吐或無法喝水也應儘速就醫。請醫師說明回診時程、停藥評估與費用。藥品種類、劑量及療程會影響自費金額，先確認每次費用與追蹤成本。\n\n食藥署在2023至2025年接獲21件疑似相關藥物不良反應通報。通報數沒有完整使用人數分母，也無法確認每件因果，不能當成副作用發生率。\n\n## 參考資料\n\n- [食藥署：減重針須由醫師評估](https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t624106)\n- [臺大醫院：減重藥物介紹](https://epaper.ntuh.gov.tw/health/202605/project_3.html)\n",
+      "body": "<!-- TW-ID: TW-28-006 -->\n\n# 減重藥物須經醫師評估，避免網購與自行加量\n\n## 先由醫師評估\n\n俗稱瘦瘦針的藥物屬處方藥。可至家醫科或新陳代謝科評估，討論體重、共病、用藥、懷孕計畫及生活型態。不同藥品核准的適應症不同。懷孕或哺乳期間應告知醫師。不要向網路賣家購買，也不要自行加量或與其他減重藥併用。\n\n## 追蹤效果與不良反應\n\n藥物可能造成噁心、嘔吐等腸胃不適。若持續劇烈腹痛，立即到急診；皮膚或眼白變黃合併右上腹痛、突然視力改變或反覆嘔吐無法喝水，也應儘速就醫。若有立即自傷危險，撥119或請可信任的人陪同到急診。請醫師說明回診時程、停藥評估與費用。藥品種類、劑量及療程會影響自費金額，先確認每次費用與追蹤成本。\n\n食藥署在2023至2025年接獲21件疑似相關藥物不良反應通報。通報數沒有完整使用人數分母，也無法確認每件因果，不能當成副作用發生率。\n\n## 參考資料\n\n- [食藥署：減重針須由醫師評估](https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t624106)\n- [臺大醫院：減重藥物介紹](https://epaper.ntuh.gov.tw/health/202605/project_3.html)\n\n- [食藥署：瘦瘦筆用藥警訊](https://www.fda.gov.tw/tc/PublishOtherEpaperContent.aspx?id=1620&r=615295851&tid=5626)：持續劇烈腹痛、黃疸合併右上腹痛或突然視力改變應儘速就醫。\n",
+      "review_path": "localization/reviews/TW-28-006.json",
+      "review_sha256": "b577b99f6e8584a6ba82d25525b16340b064bdb3ceb806089c3a8bd3f4c5c7e7",
+      "source_bundle_path": "localization/tw-edition/sources/hearing-child-medicine-20261227.json",
+      "source_bundle_sha256": "4a81ef8fbd13c9f371a8b13015e1bd83ce0d2c5ebd76b28918f7ba58287cc5a1",
+      "source_reviewed_sha256": "897ab5eaa7c3962f255008dfb9c7acf14377a6a7198bcc783af68e0d966504aa"
     }
   ],
   "reader_copy_cleanups": [
