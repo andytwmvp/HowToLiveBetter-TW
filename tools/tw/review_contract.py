@@ -155,7 +155,7 @@ def publication_report(root: Path = ROOT, manifest: dict | None = None) -> dict:
         'publication_completed_entries': complete,
         'publication_total_entries': len(entries),
         'publication_blockers': blockers,
-        'publication_scope': ('驗證資料結構、審閱紀錄、閱讀一致性及獨立專業審閱狀態；工具不代替專業簽證。' if entries and complete == len(entries) else '驗證資料結構、審閱紀錄與閱讀一致性；不代表獨立事實查核或醫療法律專業簽證。'),
+        'publication_scope': '驗證資料結構、審閱紀錄與閱讀一致性；不代表獨立事實查核或醫療法律專業簽證。',
     }
 
 
