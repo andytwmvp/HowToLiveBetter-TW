@@ -8,7 +8,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import (
+    assert_body_version_matches_review_or_cleanup,
+    historical_review_snapshot,
+)
 from ci_language_policy import audit_drafts
 from retroactive_audit import assert_preserved_or_rechecked, validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
@@ -51,6 +54,20 @@ class CrossBorderRecheckTests(unittest.TestCase):
                 item = self.items[key]
                 review = read(f"localization/reviews/{key}.json")
                 record = self.records[key]
+                if key == "TW-01-035":
+                    record = next(r for r in self.register["substantive_rechecks"]
+                                  if r["id"] == key and r["reviewed_at"] == "2026-10-28")
+                    snapshot = historical_review_snapshot(self, key, "2026-10-28", record)
+                    item, review, entry = (snapshot[k] for k in ("item", "review", "manifest"))
+                    body = item["body"]
+                    self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), record["after_sha256"])
+                    self.assertEqual(review["target_sha256"], record["after_sha256"])
+                    self.assertEqual(review["source_checks"], record["source_checks"])
+                    self.assertEqual(review["limits"], record["limits"])
+                    self.assertEqual(entry["sources"], [self.sources[s]["url"] for s in item["source_ids"]])
+                    self.assertTrue(all(self.sources[s]["url"] in body for s in item["source_ids"]))
+                    self.assertIn("第16條", record["taiwan_context_assessment"]["legal_status"])
+                    continue
                 body = (ROOT / item["target_path"]).read_text(encoding="utf-8")
                 digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
                 self.assertEqual(body, item["body"])
@@ -145,7 +162,9 @@ class CrossBorderRecheckTests(unittest.TestCase):
         body = item["body"]
         for phrase in ("第12條", "無償", "第16條", "刑事責任", "不以案件多寡為條件"):
             self.assertIn(phrase, body)
-        review = read("localization/reviews/TW-01-035.json")
+        record = next(r for r in self.register["substantive_rechecks"]
+                      if r["id"] == "TW-01-035" and r["reviewed_at"] == "2026-11-12")
+        review = historical_review_snapshot(self, "TW-01-035", "2026-11-12", record)["review"]
         assessment = review["taiwan_context_assessment"]
         self.assertIn("法律禁止不依發生率而變", assessment["legal_status"])
         self.assertIn("無償", assessment["legal_status"])
@@ -154,7 +173,7 @@ class CrossBorderRecheckTests(unittest.TestCase):
         self.assertIn(source_id, item["source_ids"])
         self.assertIn("第12條", self.sources[source_id]["supports"])
         stat = next(
-            row for row in self.records["TW-01-035"]["statistics_assessed"]
+            row for row in record["statistics_assessed"]
             if row["value"] is None
         )
         self.assertIsNone(stat["value"])

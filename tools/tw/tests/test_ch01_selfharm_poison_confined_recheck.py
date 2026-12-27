@@ -8,7 +8,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import (
+    assert_body_version_matches_review_or_cleanup, prior_review_snapshot,
+)
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -92,6 +94,10 @@ class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
                     self.assertIn("非逐字引文", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
+                if item_id == "TW-01-033":
+                    prior = prior_review_snapshot(self, item_id, "2026-12-28")
+                    self.assertEqual(prior["review"]["source_checks"], historic["source_checks"])
+                    continue
                 if latest["reviewed_at"] != historic["reviewed_at"]:
                     audit.validate_recheck_history(ROOT, latest, item)
                 else:
@@ -107,7 +113,8 @@ class Ch01SelfharmPoisonConfinedRecheckTests(unittest.TestCase):
         self.assertIn("死亡3,951人", selfharm)
         self.assertIn("不能當個人危機機率", selfharm)
 
-        poison = items["TW-01-033"]["body"]
+        # This test describes the 2026-11-21 review. Later rechecks may update its statistics.
+        poison = prior_review_snapshot(self, "TW-01-033", "2026-12-28")["item"]["body"]
         self.assertIn("先撥119", poison)
         self.assertIn("02-2871-7121", poison)
         self.assertIn("02-2875-7525分機85500", poison)

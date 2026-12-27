@@ -8,7 +8,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, historical_review_snapshot
 from ci_language_policy import audit_drafts
 from content_validation import load_json
 from retroactive_audit import validate_recheck_history
@@ -168,6 +168,10 @@ class Ch01GamblingHivPrepRecheckTests(unittest.TestCase):
             self.assertIn("資料更新時間2026-10-27 07:16", stat["method"])
             self.assertTrue(stat["limitations"])
         bodies = {key: self.items[key]["body"] for key in IDS}
+        prior_hiv = next(r for r in self.rows if r["id"] == "TW-01-031"
+                         and r["reviewed_at"] == "2026-10-27")
+        hiv_snapshot = historical_review_snapshot(self, "TW-01-031", "2026-10-27", prior_hiv)
+        bodies["TW-01-031"] = hiv_snapshot["item"]["body"]
         self.assertIn("72小時內", bodies["TW-01-030"])
         self.assertIn("24小時內最佳", bodies["TW-01-030"])
         self.assertIn("2019-08-13", bodies["TW-01-030"])
@@ -182,7 +186,8 @@ class Ch01GamblingHivPrepRecheckTests(unittest.TestCase):
         self.assertIn("35歲（含）以下", bodies["TW-01-038"])
         self.assertNotIn("約七成", bodies["TW-01-038"])
         for key in IDS:
-            review = read(f"localization/reviews/{key}.json")
+            review = (hiv_snapshot["review"] if key == "TW-01-031"
+                      else read(f"localization/reviews/{key}.json"))
             if "professional_review" in review:
                 self.assertFalse(review["professional_review"]["obtained"])
                 self.assertTrue(review["professional_review"]["required"])
