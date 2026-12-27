@@ -52,3 +52,39 @@ class DatingResearchTests(unittest.TestCase):
                     self.assertIn(sources[sid]["url"], item["body"])
                 for phrase in phrases:
                     self.assertIn(phrase, item["body"])
+
+    def test_coverage_counts_distinct_topics(self):
+        coverage = read("localization/tw-edition/coverage.json")
+        manifest = read("localization/manifest.json")["entries"]
+        all_ids = {entry["id"] for entry in manifest}
+        reviewed = {entry["id"] for entry in manifest if entry["status"] == "verified"}
+        structured = set()
+        for path in (ROOT / "localization/tw-edition/chapters").glob("*.json"):
+            chapter = json.loads(path.read_text(encoding="utf-8"))
+            structured.update(f"TW-{chapter['chapter']:02}-{row[0]:03}" for row in chapter["entries"])
+        markdown = {path.stem for path in (ROOT / "locales/zh-TW/book").glob("ch*/TW-*.md")}
+        topics = structured | markdown
+        self.assertEqual(coverage["legacy_markdown_draft_entries"], len(markdown))
+        self.assertEqual(coverage["unique_draft_entries"], len(topics))
+        self.assertEqual(coverage["topics_with_any_content"], len(topics))
+        self.assertEqual(coverage["topics_with_unreviewed_content"], len(topics - reviewed))
+        self.assertEqual(coverage["entries_without_any_draft"], len(all_ids - topics))
+        self.assertEqual(coverage["topics_without_content"], len(all_ids - topics))
+
+    def test_coverage_counts_distinct_topics(self):
+        coverage = read("localization/tw-edition/coverage.json")
+        manifest = read("localization/manifest.json")["entries"]
+        all_ids = {entry["id"] for entry in manifest}
+        reviewed = {entry["id"] for entry in manifest if entry["status"] == "verified"}
+        structured = set()
+        for path in (ROOT / "localization/tw-edition/chapters").glob("*.json"):
+            chapter = json.loads(path.read_text(encoding="utf-8"))
+            structured.update(f"TW-{chapter['chapter']:02}-{row[0]:03}" for row in chapter["entries"])
+        markdown = {path.stem for path in (ROOT / "locales/zh-TW/book").glob("ch*/TW-*.md")}
+        topics = structured | markdown
+        self.assertEqual(coverage["legacy_markdown_draft_entries"], len(markdown))
+        self.assertEqual(coverage["unique_draft_entries"], len(topics))
+        self.assertEqual(coverage["topics_with_any_content"], len(topics))
+        self.assertEqual(coverage["topics_with_unreviewed_content"], len(topics - reviewed))
+        self.assertEqual(coverage["entries_without_any_draft"], len(all_ids - topics))
+        self.assertEqual(coverage["topics_without_content"], len(all_ids - topics))
