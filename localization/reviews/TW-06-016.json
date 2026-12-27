@@ -1,16 +1,16 @@
 {
   "id": "TW-06-016",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch06/TW-06-016.md",
-  "target_sha256": "716ea37c2b4806d20cc719fb2709c5006b226b68408c3e66439de36e1ea9c2ca",
-  "source_reviewed_sha256": "716ea37c2b4806d20cc719fb2709c5006b226b68408c3e66439de36e1ea9c2ca",
-  "before_sha256": null,
-  "after_sha256": "716ea37c2b4806d20cc719fb2709c5006b226b68408c3e66439de36e1ea9c2ca",
-  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
-  "source_bundle_sha256": "747dfd8a04278b3140d59d0e63beb70e0e3ac0d164a09edb54fea9813b467421",
+  "target_sha256": "a827bcf3558dad572e985c5ea9108681fbfd64d0d0eec54cbfe7673dacc57f21",
+  "source_reviewed_sha256": "a827bcf3558dad572e985c5ea9108681fbfd64d0d0eec54cbfe7673dacc57f21",
+  "before_sha256": "716ea37c2b4806d20cc719fb2709c5006b226b68408c3e66439de36e1ea9c2ca",
+  "after_sha256": "a827bcf3558dad572e985c5ea9108681fbfd64d0d0eec54cbfe7673dacc57f21",
+  "source_bundle_path": "localization/tw-edition/sources/ortho-gall-eye-20261227.json",
+  "source_bundle_sha256": "3bfe8346a90f42ba328067b762e1a92bc485c9c6489368cc08deb964b84c855d",
   "source_checks": [
     {
       "source_id": "eh_blue",
@@ -22,36 +22,58 @@
       "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
     },
     {
-      "source_id": "eh_eye",
-      "title": "臺北榮總：青光眼衛教",
-      "url": "https://wd.vghtpe.gov.tw/oph/oph/wd.vghtpe.gov.tw/oph/Fpage.action?fid=1140&muid=6",
-      "claim": "急性隅角閉鎖型青光眼可能有劇烈眼痛、視力模糊、噁心，須即時就診。",
-      "supporting_passage": "編者摘要：急性隅角閉鎖型青光眼可能有劇烈眼痛、視力模糊、噁心，須即時就診。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "source_id": "tw_eye_acute",
+      "title": "新北市立聯合醫院：青光眼的注意事項",
+      "url": "https://www.ntch.ntpc.gov.tw/uploaddowndoc?file=ntch03%2F201808021528020.pdf&filedisplay=%E9%9D%92%E5%85%89%E7%9C%BC%E7%9A%84%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85106_070.pdf&flag=doc",
+      "claim": "眼痛、視力模糊、光暈及噁心嘔吐可能為急性青光眼警訊。",
+      "supporting_passage": "編者摘要：眼痛、視力模糊、光暈及噁心嘔吐可能為急性青光眼警訊。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接查閱研究或醫療衛教的相關段落。"
     }
   ],
-  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
-  "review_method": "核對來源與適用範圍。",
+  "localization_changes": "考科藍回顧納入六國17項隨機試驗、共619名成人，短期使用濾藍光鏡片可能無法減輕電腦造成的眼疲勞。納入試驗未評估黃斑部健康，無法據此判定保護效果。",
+  "review_method": "重讀原題、正文與前次審閱，核對醫療衛教、研究及適用界線。",
   "limits": [
-    "個人醫療需求須由醫療人員評估。"
+    "試驗比較鏡片效果，無法估計臺灣眼科急症發生率；急性眼痛仍須依警訊就醫。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "dd9732f2a863a4bd6fd8da858c9c698b39ab0607ba21c47782bbeb60f1b87343",
   "source_ids": [
     "eh_blue",
-    "eh_eye"
+    "tw_eye_acute"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
-  "statistics_assessed": [],
+  "frequency_assessment": "試驗比較鏡片效果，無法估計臺灣眼科急症發生率；急性眼痛仍須依警訊就醫。",
+  "statistics_assessed": [
+    {
+      "topic": "濾藍光鏡片隨機試驗回顧",
+      "value": {
+        "studies": 17,
+        "participants": 619,
+        "countries": 6
+      },
+      "unit": "試驗數、成人數、國家數",
+      "period": "檢索至2022年3月22日，2023年發表",
+      "geographic_scope": "六國研究",
+      "population": "成人隨機試驗參與者",
+      "numerator": "17項試驗共619名成人",
+      "denominator": "研究納入總數，並非臺灣人口或個人發生率分母",
+      "event_definition": "比較濾藍光與一般鏡片對視覺疲勞等結果",
+      "data_type": "隨機試驗系統性回顧",
+      "source_ids": [
+        "eh_blue"
+      ],
+      "accessed_at": "2026-12-27",
+      "limitations": "研究規模與追蹤時間有限，未評估黃斑健康；不能推算臺灣人口發生率。"
+    }
+  ],
   "unresolved_questions": [
-    "尚待醫療專業審閱。"
+    "尚待具名獨立醫療專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "臨床醫療"
+      "眼科醫療"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -69,9 +91,11 @@
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
+    "checked_at": "2026-12-27",
     "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣就醫流程與可取得的醫療證據核對警訊及照護。",
+  "legal_temporal_checks": []
 }

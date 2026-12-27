@@ -372,6 +372,17 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                 item = self.items[row["id"]]
                 review = load_json(f"localization/reviews/{row['id']}.json")
                 review_bytes = (ROOT / f"localization/reviews/{row['id']}.json").read_bytes()
+                if row["id"] == "TW-13-027" and row.get("review_sha256") != sha256(review_bytes):
+                    # Check the original review and bundle at the commit that
+                    # recorded this row; later reviews have their own evidence.
+                    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+                    revision = audit._history_register_revision_index(ROOT, head).get(
+                        audit._register_record_signature("substantive_rechecks", row)
+                    )
+                    self.assertIsNotNone(revision)
+                    review_bytes = git_bytes(revision, f"localization/reviews/{row['id']}.json")
+                    self.assertEqual(sha256(review_bytes), row["review_sha256"])
+                    review = json.loads(review_bytes)
                 body_sha = sha256(item["body"].encode("utf-8"))
                 prior_item = base_items[row["id"]]
                 prior_review = json.loads(git_bytes(
@@ -384,8 +395,8 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                 self.assertEqual(article, item["body"])
                 self.assertEqual(row["previous_body"], prior_item["body"])
                 self.assertEqual(row["before_sha256"], sha256(prior_item["body"].encode("utf-8")))
-                self.assertEqual(review["target_sha256"], body_sha)
-                if row["id"] == "TW-NAV-011":
+                self.assertEqual(review["target_sha256"], row["after_sha256"] if row["id"] == "TW-13-027" else body_sha)
+                if row["id"] in {"TW-13-027", "TW-NAV-011"}:
                     _historical_before, historical_reviewed = assert_historical_recheck_record(
                         self, row["id"], row
                     )
@@ -397,11 +408,12 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                     assert_body_version_matches_review_or_cleanup(
                         self, row["id"], row["after_sha256"], body_sha
                     )
-                    cleanup = review["reader_copy_cleanup"]
-                    self.assertEqual(cleanup["after_sha256"], body_sha)
-                    self.assertEqual(
-                        review["source_reviewed_sha256"], cleanup["before_sha256"]
-                    )
+                    if row["id"] == "TW-NAV-011":
+                        cleanup = review["reader_copy_cleanup"]
+                        self.assertEqual(cleanup["after_sha256"], body_sha)
+                        self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
+                    else:
+                        audit.assert_preserved_or_rechecked(self, historical_reviewed, item)
                 else:
                     self.assertEqual(row["body"], item["body"])
                     self.assertEqual(row["after_sha256"], body_sha)

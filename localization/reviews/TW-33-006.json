@@ -1,16 +1,21 @@
 {
   "id": "TW-33-006",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch33/TW-33-006.md",
-  "target_sha256": "ba0d5896a19930dac3f9343375f1d05a1b1af32ce6eed1be70a6a1f67010521c",
-  "source_reviewed_sha256": "ba0d5896a19930dac3f9343375f1d05a1b1af32ce6eed1be70a6a1f67010521c",
-  "before_sha256": null,
-  "after_sha256": "ba0d5896a19930dac3f9343375f1d05a1b1af32ce6eed1be70a6a1f67010521c",
-  "source_bundle_path": "localization/tw-edition/sources/spinal-care-safety-20261218.json",
-  "source_bundle_sha256": "a156e7d9d1ec243d8686da1401f3fef66fe60ef3f34aae672ccc9d7d48d72fb2",
+  "target_sha256": "29d8c7ecb84b214173fb469ce5df42274c64e12ce5b88211929432e537016eb2",
+  "source_reviewed_sha256": "29d8c7ecb84b214173fb469ce5df42274c64e12ce5b88211929432e537016eb2",
+  "source_ids": [
+    "tw_spinal_mohw_medical",
+    "tw_spinal_fda_udid",
+    "tw_spinal_fda_fake",
+    "ch17_165",
+    "tw33_regen_law",
+    "tw33_regen_registry",
+    "tw33_regen_effective"
+  ],
   "source_checks": [
     {
       "source_id": "tw_spinal_mohw_medical",
@@ -47,51 +52,72 @@
       "supporting_passage": "編者摘要：遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
       "accessed_at": "2026-12-18",
       "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw33_regen_law",
+      "title": "全國法規資料庫：再生醫療法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020238",
+      "claim": "第11至13條規範執行機構、核准登記與醫師資格。",
+      "supporting_passage": "第11條禁止非醫療機構執行；第12條規範核准及地方登記，第13條規範專科醫師資格。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方或醫院資料相關段落。"
+    },
+    {
+      "source_id": "tw33_regen_registry",
+      "title": "衛福部：再生醫療技術資訊專區",
+      "url": "https://celltherapy.mohw.gov.tw/cellregistry.htm",
+      "claim": "提供再生醫療核准及登錄相關資訊；實際適應症與收費應核對核准資料。",
+      "supporting_passage": "衛福部說明第12條核准及登記制度，並提供再生醫療技術資訊入口。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方或醫院資料相關段落。"
+    },
+    {
+      "source_id": "tw33_regen_effective",
+      "title": "行政院：再生醫療法施行日期",
+      "url": "https://www.ey.gov.tw/File/45251A8ECF9D75F2/c6bf984a-0dce-4f1b-bac4-2efff23eed13?A=C#page=151",
+      "claim": "再生醫療法於2024年6月19日公布，2026年1月1日施行。",
+      "supporting_passage": "行政院施政報告記載公布日及施行日。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方或醫院資料相關段落。"
     }
   ],
-  "localization_changes": "依臺灣身心障礙照護、心理支持與就醫服務獨立撰寫。",
-  "review_method": "重讀原題，核對醫療衛教、服務入口及原始研究，尚未取得獨立專業審閱。",
+  "localization_changes": "若宣稱使用細胞或基因的再生醫療，另查衛福部再生醫療技術資訊及核准項目，核對院所、適應症與收費。依2026年1月1日施行的《再生醫療法》，醫療機構執行再生技術或使用指定製劑須經中央核准並向地方登記。查得到登錄資料不代表能治癒個人的疾病。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對來源、適用界線與台灣求援程序。",
   "limits": [
-    "廣告宣稱與個別療效須分別評估，許可證登錄不代表可治癒疾病。"
+    "廣告與檢舉數無法代表受騙機率；未取得具代表性的臺灣療程詐騙發生率。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "19a7fbb866898d54fb41f9b23e1c6dfe46da0328c8e9dc855bc2f05ba1a08dc3",
-  "source_ids": [
-    "tw_spinal_mohw_medical",
-    "tw_spinal_fda_udid",
-    "tw_spinal_fda_fake",
-    "ch17_165"
-  ],
-  "frequency_assessment": "廣告宣稱與個別療效須分別評估，許可證登錄不代表可治癒疾病。",
+  "source_bundle_path": "localization/tw-edition/sources/child-care-safety-20261227.json",
+  "source_bundle_sha256": "4c48467bb855a7c0abd83cafcb5812a17a96da942b5d38594f5b0578accbfd02",
+  "taiwan_context": "依臺灣就醫、保護及求援制度分流。",
+  "frequency_assessment": "廣告與檢舉數無法代表受騙機率；未取得具代表性的臺灣療程詐騙發生率。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待相關臨床專科與護理專業人員獨立審閱。"
+  "legal_temporal_checks": [
+    {
+      "law": "再生醫療法第11至13條",
+      "announced_at": "2024-06-19",
+      "effective_at": "2026-01-01",
+      "checked_at": "2026-12-27",
+      "status": "current",
+      "source_ids": [
+        "tw33_regen_law",
+        "tw33_regen_registry",
+        "tw33_regen_effective"
+      ],
+      "method": "法規資料庫核對公布日期，行政院施政報告核對施行日期。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "復健、泌尿、心理健康或社會照護專業，依條目適用"
+      "再生醫療",
+      "醫療法律",
+      "防詐"
     ],
     "status": "pending",
     "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "別買「能治好癱瘓、失明、耳聾」的療法和器械",
-    "reader_content_decision": "遇到宣稱能治好癱瘓或失明的療法，先查證再決定",
-    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
-    "reason": "依臺灣實際服務與臨床風險調整。"
-  },
-  "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

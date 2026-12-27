@@ -1,77 +1,103 @@
 {
   "id": "TW-09-018",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch09/TW-09-018.md",
-  "target_sha256": "9921ed8d5b17d612ff8ca07344e8abfee172754298f7550ca8f0a7081a289d31",
-  "source_reviewed_sha256": "9921ed8d5b17d612ff8ca07344e8abfee172754298f7550ca8f0a7081a289d31",
-  "before_sha256": null,
-  "after_sha256": "9921ed8d5b17d612ff8ca07344e8abfee172754298f7550ca8f0a7081a289d31",
-  "source_bundle_path": "localization/tw-edition/sources/child-protection-rights-20261220.json",
-  "source_bundle_sha256": "7c9d23de49891b782acee6e5d2b23970d56398971850cd19231bee5b780fe5b6",
+  "target_sha256": "642ee98402848df8d558abedcb32617c2b6e5b022102ef24fc332e0d30d7cc75",
+  "source_reviewed_sha256": "642ee98402848df8d558abedcb32617c2b6e5b022102ef24fc332e0d30d7cc75",
+  "source_ids": [
+    "tw09_protection",
+    "criminal_227",
+    "criminal_227a",
+    "tw09_criminal_228",
+    "tw09_criminal_229a"
+  ],
   "source_checks": [
-    {
-      "source_id": "criminal",
-      "title": "中華民國刑法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
-      "claim": "第137、227、227條之1、228、277、302、304、305條分別規範考試、性自主、傷害與自由。",
-      "supporting_passage": "編者摘要：第137、227、227條之1、228、277、302、304、305條分別規範考試、性自主、傷害與自由。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
-    },
     {
       "source_id": "tw09_protection",
       "title": "衛福部：113保護專線介紹",
       "url": "https://dep.mohw.gov.tw/DOPS/fp-1183-6499-105.html",
       "claim": "113提供全年無休的保護通報及諮詢，立即人身危險先撥110。",
       "supporting_passage": "編者摘要：113提供全年無休的保護通報及諮詢，立即人身危險先撥110。",
-      "accessed_at": "2026-12-20",
+      "accessed_at": "2026-12-27",
       "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+    },
+    {
+      "source_id": "criminal_227",
+      "title": "刑法第227條：未滿十六歲者",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=227&pcode=C0000001",
+      "claim": "對未滿十四歲及十四歲以上未滿十六歲者的性交或猥褻行為分別有處罰規定。",
+      "supporting_passage": "來源相關段落摘要：對未滿十四歲及十四歲以上未滿十六歲者的性交或猥褻行為分別有處罰規定。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方統計、法規或服務說明。"
+    },
+    {
+      "source_id": "criminal_227a",
+      "title": "刑法第227條之1：十八歲以下行為人",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=227-1&pcode=C0000001",
+      "claim": "十八歲以下之人犯前條之罪者，減輕或免除其刑。",
+      "supporting_passage": "來源相關段落摘要：十八歲以下之人犯前條之罪者，減輕或免除其刑。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方統計、法規或服務說明。"
+    },
+    {
+      "source_id": "tw09_criminal_228",
+      "title": "刑法第228條：利用權勢或機會",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=228&pcode=C0000001",
+      "claim": "對受自己監督、扶助、照護之人利用權勢或機會為性交或猥褻，另有刑事規定。",
+      "supporting_passage": "來源相關段落摘要：對受自己監督、扶助、照護之人利用權勢或機會為性交或猥褻，另有刑事規定。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方統計、法規或服務說明。"
+    },
+    {
+      "source_id": "tw09_criminal_229a",
+      "title": "刑法第229條之1：告訴規定",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=229-1&pcode=C0000001",
+      "claim": "未滿十八歲之人犯第227條之罪須告訴乃論，另有配偶案件規定。",
+      "supporting_passage": "來源相關段落摘要：未滿十八歲之人犯第227條之罪須告訴乃論，另有配偶案件規定。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方統計、法規或服務說明。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "第227條之1規定18歲以下行為人犯前條之罪者減輕或免除其刑。第229條之1規定未滿18歲之人犯第227條之罪須告訴乃論。是否適用須依行為人與被害人的年齡及具體事實判斷。",
+  "review_method": "重讀原題、現行正文與前次審閱，核對官方統計、法規與服務流程。",
   "limits": [
-    "個案法律及醫療情境須由相關專業人員確認。"
+    "性侵害通報或刑案數受通報及偵查情況影響，沒有可估算個人風險的暴露分母。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "a63a0ae9ca7c7ae4c4007a8f5e910c2320edbb922553494879f5d08fe2c99d0a",
-  "source_ids": [
-    "criminal",
-    "tw09_protection"
-  ],
-  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "source_bundle_path": "localization/tw-edition/sources/traffic-child-rights-20261227.json",
+  "source_bundle_sha256": "7294bc30ec25fe76f52318925b48cfbea3642d6b68a9c83733085afe548348e3",
+  "taiwan_context": "依臺灣事故救援、防詐與兒少保護制度查核適用流程。",
+  "frequency_assessment": "性侵害通報或刑案數受通報及偵查情況影響，沒有可估算個人風險的暴露分母。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待相關專業審閱。"
+  "legal_temporal_checks": [
+    {
+      "law": "刑法第227、227條之1、228、229條之1",
+      "announced_at": null,
+      "effective_at": null,
+      "checked_at": "2026-12-27",
+      "status": "current",
+      "source_ids": [
+        "criminal_227",
+        "criminal_227a",
+        "tw09_criminal_228",
+        "tw09_criminal_229a"
+      ],
+      "method": "核對現行條文；未確認各條歷次修正及施行日期。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "相關法律、兒少保護或醫療專業"
+      "兒少保護",
+      "刑事法律"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
-  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "對方不滿 14 歲就不能發生關係，「她同意」不是理由",
-    "reader_content_decision": "未滿16歲的性行為涉及刑事法律界線",
-    "excluded_original_content": "不沿用外地法律制度及概括犯罪認定。",
-    "reason": "保留原題需求並釐清適用範圍。"
-  },
-  "cost_time_benefit_assessment": "費用、時間與服務依個人需求及受理單位確認。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

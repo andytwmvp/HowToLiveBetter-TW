@@ -1,16 +1,16 @@
 {
   "id": "TW-06-030",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch06/TW-06-030.md",
-  "target_sha256": "e2fe2f10217ad1acde51f2c36c0f896f947e8e6bc5f521f8acadea0fafe769e1",
-  "source_reviewed_sha256": "e2fe2f10217ad1acde51f2c36c0f896f947e8e6bc5f521f8acadea0fafe769e1",
-  "before_sha256": null,
-  "after_sha256": "e2fe2f10217ad1acde51f2c36c0f896f947e8e6bc5f521f8acadea0fafe769e1",
-  "source_bundle_path": "localization/tw-edition/sources/prevention-and-sleep-20261220.json",
-  "source_bundle_sha256": "e2d4d8dbd150d4ec9aa411000c60fecef040b9d9463d06fcbbe61e7419d1cf32",
+  "target_sha256": "d0b5f2c81d09216c6673df4e8030157e830bc045c16512bc6415f39869e14b7f",
+  "source_reviewed_sha256": "d0b5f2c81d09216c6673df4e8030157e830bc045c16512bc6415f39869e14b7f",
+  "before_sha256": "e2fe2f10217ad1acde51f2c36c0f896f947e8e6bc5f521f8acadea0fafe769e1",
+  "after_sha256": "d0b5f2c81d09216c6673df4e8030157e830bc045c16512bc6415f39869e14b7f",
+  "source_bundle_path": "localization/tw-edition/sources/ortho-gall-eye-20261227.json",
+  "source_bundle_sha256": "3bfe8346a90f42ba328067b762e1a92bc485c9c6489368cc08deb964b84c855d",
   "source_checks": [
     {
       "source_id": "prev_broth",
@@ -22,36 +22,57 @@
       "retrieval_method": "查閱所列來源並核對適用範圍。"
     },
     {
-      "source_id": "prev_fracture",
-      "title": "臺大醫院：骨裂與骨折評估",
-      "url": "https://www.ntuh.gov.tw/orth/Faq.action?agroup=a&fid=2138&q_type=-1",
-      "claim": "臺大醫院指出骨裂仍須骨科評估，依治療計畫照護與復健。",
-      "supporting_passage": "編者摘要：臺大醫院指出骨裂仍須骨科評估，依治療計畫照護與復健。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "source_id": "tw_cast_care",
+      "title": "臺中榮總：石膏固定病人須知",
+      "url": "https://ihealth.vghtc.gov.tw/media/662",
+      "claim": "石膏需保持乾燥，不可伸物搔癢；疼痛腫脹增加、持續麻木或指甲發藍應聯絡醫療人員。",
+      "supporting_passage": "編者摘要：石膏需保持乾燥，不可伸物搔癢；疼痛腫脹增加、持續麻木或指甲發藍應聯絡醫療人員。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接查閱研究或醫療衛教的相關段落。"
+    },
+    {
+      "source_id": "tw_fracture_cast",
+      "title": "臺大醫院：上石膏之骨折病人的護理指導",
+      "url": "https://epaper.ntuh.gov.tw/health/201508/health_2.html",
+      "claim": "石膏固定時若劇痛、指趾變紫或麻木、滲液增加，應儘快聯絡醫護人員。",
+      "supporting_passage": "編者摘要：石膏固定時若劇痛、指趾變紫或麻木、滲液增加，應儘快聯絡醫護人員。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接查閱研究或醫療衛教的相關段落。"
+    },
+    {
+      "source_id": "tw_bone_calcium",
+      "title": "臺大醫院：讀者Q&A",
+      "url": "https://epaper.ntuh.gov.tw/health/202207/health_3.html",
+      "claim": "大骨湯鈣含量有限，可從乳品、豆腐、小魚乾等食物取得鈣質。",
+      "supporting_passage": "編者摘要：大骨湯鈣含量有限，可從乳品、豆腐、小魚乾等食物取得鈣質。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接查閱研究或醫療衛教的相關段落。"
     }
   ],
-  "localization_changes": "依台灣健檢、就醫與生活情境獨立撰寫。",
-  "review_method": "核對主管機關與專業來源及適用範圍。",
+  "localization_changes": "疼痛突然加劇、手腳末端發麻、冰冷、變白或發紫時，立即到急診評估。石膏可能壓迫神經或血管。；大量補鈣不保證骨折加速癒合，補充劑用量應詢問醫師。石膏應保持乾燥，不要自行拆除或伸物品進去抓癢。是否能踩地負重及何時復健，依骨科醫師指示。",
+  "review_method": "重讀原題、正文與前次審閱，核對醫療衛教、研究及適用界線。",
   "limits": [
-    "個案診療與法律判斷須由相關專業人員進行。"
+    "未取得臺灣各類骨折固定後神經血管併發症的適當發生率；警訊需立即處理。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "19545a28c830943e5cac2cb6add9b69965df95c8c1f9d791a6f6173bfda4957d",
   "source_ids": [
     "prev_broth",
-    "prev_fracture"
+    "tw_cast_care",
+    "tw_fracture_cast",
+    "tw_bone_calcium"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得臺灣各類骨折固定後神經血管併發症的適當發生率；警訊需立即處理。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待具名獨立醫療專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "臨床醫療"
+      "骨科醫療",
+      "營養"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -69,9 +90,11 @@
   },
   "cost_time_benefit_assessment": "費用與時間依院所、給付及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
+    "checked_at": "2026-12-27",
     "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣就醫流程與可取得的醫療證據核對警訊及照護。",
+  "legal_temporal_checks": []
 }

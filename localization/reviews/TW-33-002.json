@@ -1,16 +1,16 @@
 {
   "id": "TW-33-002",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch33/TW-33-002.md",
-  "target_sha256": "683933ebe675386d7949b26b4c27a4853afaf17273da8ec64bb39912c25ecd43",
-  "source_reviewed_sha256": "683933ebe675386d7949b26b4c27a4853afaf17273da8ec64bb39912c25ecd43",
-  "before_sha256": null,
-  "after_sha256": "683933ebe675386d7949b26b4c27a4853afaf17273da8ec64bb39912c25ecd43",
-  "source_bundle_path": "localization/tw-edition/sources/spinal-care-safety-20261218.json",
-  "source_bundle_sha256": "a156e7d9d1ec243d8686da1401f3fef66fe60ef3f34aae672ccc9d7d48d72fb2",
+  "target_sha256": "c260731607f830bd660574c4b0f5bef69c6908db833b6d49b5366fd1c65931c7",
+  "source_reviewed_sha256": "c260731607f830bd660574c4b0f5bef69c6908db833b6d49b5366fd1c65931c7",
+  "source_ids": [
+    "tw_spinal_savic_suicide",
+    "tw_spinal_mohw_1925"
+  ],
   "source_checks": [
     {
       "source_id": "tw_spinal_savic_suicide",
@@ -31,18 +31,15 @@
       "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
     }
   ],
-  "localization_changes": "依臺灣身心障礙照護、心理支持與就醫服務獨立撰寫。",
-  "review_method": "重讀原題，核對醫療衛教、服務入口及原始研究，尚未取得獨立專業審閱。",
+  "localization_changes": "研究只納入存活至傷後一年且出院時有神經功能缺損者。這是特定世代的死因比例，無法推算臺灣個人的自殺機率，也不表示十年後就無須關心。；請撥119或陪同到急診。若現場有人身安全威脅，先離開危險位置並撥110。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對來源、適用界線與台灣求援程序。",
   "limits": [
-    "英國特定世代的死因比例與標準化死亡率不能當作臺灣個人風險；十年後仍需留意。"
+    "英國兩中心觀察研究為特定世代的死因比例，無臺灣可比暴露分母，不能推算個人機率。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "972b5403c3d64664ac04919b2c5f352f9aa0bfe3a55bb39c6f75812fe84a9dd9",
-  "source_ids": [
-    "tw_spinal_savic_suicide",
-    "tw_spinal_mohw_1925"
-  ],
-  "frequency_assessment": "英國特定世代的死因比例與標準化死亡率不能當作臺灣個人風險；十年後仍需留意。",
+  "source_bundle_path": "localization/tw-edition/sources/child-care-safety-20261227.json",
+  "source_bundle_sha256": "4c48467bb855a7c0abd83cafcb5812a17a96da942b5d38594f5b0578accbfd02",
+  "taiwan_context": "依臺灣就醫、保護及求援制度分流。",
+  "frequency_assessment": "英國兩中心觀察研究為特定世代的死因比例，無臺灣可比暴露分母，不能推算個人機率。",
   "statistics_assessed": [
     {
       "topic": "英國外傷性脊髓損傷後自殺死亡",
@@ -54,42 +51,26 @@
       "numerator": "死因為自殺者占533名死亡者的4.2%；其中91%於傷後十年內",
       "denominator": "533名死亡者；十年比例的分母為自殺死亡者",
       "event_definition": "追蹤期間記錄的自殺死亡",
-      "data_type": "回溯性世代研究",
+      "data_type": "觀察性世代研究，包含回溯與前瞻追蹤。",
       "source_ids": [
         "tw_spinal_savic_suicide"
       ],
-      "accessed_at": "2026-12-18",
+      "accessed_at": "2026-12-27",
       "limitations": "死因比例不等同發生率，排除傷後一年內死亡者，無法推估臺灣個人風險。"
     }
   ],
-  "unresolved_questions": [
-    "尚待相關臨床專科與護理專業人員獨立審閱。"
-  ],
+  "legal_temporal_checks": [],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "復健、泌尿、心理健康或社會照護專業，依條目適用"
+      "復健醫學",
+      "精神醫療"
     ],
     "status": "pending",
     "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "脊髓損傷致殘之後的頭十年是自殺的高風險期，別當成「想開點」就行的事",
-    "reader_content_decision": "脊髓損傷後持續留意心理健康，有立即危險時求救",
-    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
-    "reason": "依臺灣實際服務與臨床風險調整。"
-  },
-  "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

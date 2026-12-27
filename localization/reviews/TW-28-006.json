@@ -1,16 +1,17 @@
 {
   "id": "TW-28-006",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch28/TW-28-006.md",
-  "target_sha256": "2d0a4cdd935e671d17ef948a02626835b3f6e0ec29c97f0cfd82c9d3a749e477",
-  "source_reviewed_sha256": "2d0a4cdd935e671d17ef948a02626835b3f6e0ec29c97f0cfd82c9d3a749e477",
-  "before_sha256": null,
-  "after_sha256": "2d0a4cdd935e671d17ef948a02626835b3f6e0ec29c97f0cfd82c9d3a749e477",
-  "source_bundle_path": "localization/tw-edition/sources/weight-aesthetics-20261219.json",
-  "source_bundle_sha256": "f2d873f60c212a634d70a6f3298f5d6160dd469ba73831a3724b2843983f5af3",
+  "target_sha256": "897ab5eaa7c3962f255008dfb9c7acf14377a6a7198bcc783af68e0d966504aa",
+  "source_reviewed_sha256": "897ab5eaa7c3962f255008dfb9c7acf14377a6a7198bcc783af68e0d966504aa",
+  "source_ids": [
+    "tw28_fda_weight",
+    "tw28_ntuh_weight",
+    "tw28_fda_weight_warning"
+  ],
   "source_checks": [
     {
       "source_id": "tw28_fda_weight",
@@ -29,20 +30,26 @@
       "supporting_passage": "編者摘要：藥物作為生活型態調整的輔助，需評估禁忌及追蹤副作用。",
       "accessed_at": "2026-12-19",
       "retrieval_method": "查閱官方法規、衛教及研究資料。"
+    },
+    {
+      "source_id": "tw28_fda_weight_warning",
+      "title": "食藥署：瘦瘦筆用藥警訊",
+      "url": "https://www.fda.gov.tw/tc/PublishOtherEpaperContent.aspx?id=1620&r=615295851&tid=5626",
+      "claim": "持續劇烈腹痛、黃疸合併右上腹痛或突然視力改變應儘速就醫。",
+      "supporting_passage": "來源相關段落摘要：持續劇烈腹痛、黃疸合併右上腹痛或突然視力改變應儘速就醫。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀原始研究、官方或醫院資料。"
     }
   ],
-  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
-  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "localization_changes": "若持續劇烈腹痛，立即到急診；皮膚或眼白變黃合併右上腹痛、突然視力改變或反覆嘔吐無法喝水，也應儘速就醫。若有立即自傷危險，撥119或請可信任的人陪同到急診。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對來源、適用界線與臺灣就醫流程。",
   "limits": [
-    "疑似不良反應通報缺乏使用人數分母。"
+    "21件為疑似不良反應通報，缺乏用藥人數分母，可能漏報且不能確認因果。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "53f537fbf599560965b9d0fd6abcdcb949a416929bfa04fefdd0511db1657204",
-  "source_ids": [
-    "tw28_fda_weight",
-    "tw28_ntuh_weight"
-  ],
-  "frequency_assessment": "疑似不良反應通報缺乏使用人數分母。",
+  "source_bundle_path": "localization/tw-edition/sources/hearing-child-medicine-20261227.json",
+  "source_bundle_sha256": "4a81ef8fbd13c9f371a8b13015e1bd83ce0d2c5ebd76b28918f7ba58287cc5a1",
+  "taiwan_context": "依臺灣就醫與篩檢制度分流。",
+  "frequency_assessment": "21件為疑似不良反應通報，缺乏用藥人數分母，可能漏報且不能確認因果。",
   "statistics_assessed": [
     {
       "topic": "減重針疑似不良反應通報",
@@ -62,34 +69,19 @@
       "limitations": "可能漏報或重複，無暴露人數，不能推算發生率。"
     }
   ],
-  "unresolved_questions": [
-    "尚待相關醫療與法規專業人員獨立審閱。"
-  ],
+  "legal_temporal_checks": [],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "相關醫療與法規"
+      "新陳代謝科",
+      "藥學",
+      "急診醫學"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題核心問題，依臺灣情境調整。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "要吃減肥藥、打司美格魯肽這類減重針，就去醫院拿處方、按醫生安排加量和複查，別在不用處方就發貨的網店買，也別去美容院打",
-    "reader_content_decision": "減重藥物須經醫師評估，避免網購與自行加量",
-    "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
-    "reason": "依臺灣制度與安全證據調整。"
-  },
-  "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "本文為醫療衛教。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

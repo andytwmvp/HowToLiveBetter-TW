@@ -1,16 +1,22 @@
 {
   "id": "TW-08-043",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch08/TW-08-043.md",
-  "target_sha256": "1fb4c439a94001d921a45e6b10137be869253ac94ceef3adeffe79b38d5cf761",
-  "source_reviewed_sha256": "1fb4c439a94001d921a45e6b10137be869253ac94ceef3adeffe79b38d5cf761",
-  "before_sha256": null,
-  "after_sha256": "1fb4c439a94001d921a45e6b10137be869253ac94ceef3adeffe79b38d5cf761",
-  "source_bundle_path": "localization/tw-edition/sources/justice-road-safety-20261219.json",
-  "source_bundle_sha256": "f0904640bbd6e8969dc3c42a5fa101789dd80a649aaa9befe40d3c7361d11863",
+  "target_sha256": "0ddd1d21d559c56f92b4f1f74de198206f3812fe2946fb0638e02543e2f54bcd",
+  "source_reviewed_sha256": "0ddd1d21d559c56f92b4f1f74de198206f3812fe2946fb0638e02543e2f54bcd",
+  "source_ids": [
+    "justice_113",
+    "justice_dv10",
+    "justice_dv12",
+    "justice_dv14",
+    "justice_dv16",
+    "justice_court_dv",
+    "tw08_court_protection_fees",
+    "tw08_mohw_protection"
+  ],
   "source_checks": [
     {
       "source_id": "justice_113",
@@ -34,10 +40,10 @@
       "source_id": "justice_dv12",
       "title": "家庭暴力防治法第12條：緊急聲請及住居所保密",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=D0050071",
-      "claim": "急迫危險時由檢察官、警察或地方主管機關聲請緊急保護令。",
-      "supporting_passage": "編者摘要：急迫危險時由檢察官、警察或地方主管機關聲請緊急保護令。",
+      "claim": "第12條規定得僅記載送達處所，並可要求住居所保密。緊急保護令聲請人依第10條及第16條確認。",
+      "supporting_passage": "第12條允許僅記載送達處所，法院就住居所保密採秘密訊問及密封措施。",
       "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關服務說明。"
+      "retrieval_method": "直接核對全國法規資料庫第12條，並與第10、16條交叉核對。"
     },
     {
       "source_id": "justice_dv14",
@@ -65,53 +71,63 @@
       "supporting_passage": "編者摘要：提供聲請管道、管轄法院、應備文件及裁判費與其他費用說明。",
       "accessed_at": "2026-12-19",
       "retrieval_method": "查閱法規及主管機關服務說明。"
+    },
+    {
+      "source_id": "tw08_court_protection_fees",
+      "title": "司法院：聲請民事保護令費用",
+      "url": "https://www.judicial.gov.tw/tw/cp-1654-57394-ee867-1.html",
+      "claim": "保護令聲請等免繳裁判費，影印、鑑定及證人等必要費用不在免繳範圍。",
+      "supporting_passage": "來源相關段落摘要：保護令聲請等免繳裁判費，影印、鑑定及證人等必要費用不在免繳範圍。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方法規或服務說明。"
+    },
+    {
+      "source_id": "tw08_mohw_protection",
+      "title": "衛福部：保護令種類與聲請",
+      "url": "https://dep.mohw.gov.tw/dops/cp-1160-8001-105.html",
+      "claim": "被害人可聲請通常或暫時保護令，急迫危險時由檢察官、警察或地方主管機關聲請緊急保護令。",
+      "supporting_passage": "來源相關段落摘要：被害人可聲請通常或暫時保護令，急迫危險時由檢察官、警察或地方主管機關聲請緊急保護令。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀官方法規或服務說明。"
     }
   ],
-  "localization_changes": "依台灣刑事程序、交通、民事及家暴保護制度獨立撰寫。",
-  "review_method": "核對原題、現行條文與主管機關服務說明。",
+  "localization_changes": "有急迫危險可請警察協助，由警察、檢察官或地方主管機關聲請緊急保護令。可向法院提出住居所保密需求，討論安全的送達處所。；聲請免徵裁判費，影印或鑑定等費用可能另計。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對求援、法律程序及服務界線。",
   "limits": [
-    "個案適用及服務資格須另行確認。"
+    "保護令聲請及核發統計受求助與審理情況影響，不能視為家庭暴力發生率。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "0f567aa720bee4c68eedbebc8aaa10ac4a5f4b92ed9ce4181e48f06faf20e156",
-  "source_ids": [
-    "justice_113",
-    "justice_dv10",
-    "justice_dv12",
-    "justice_dv14",
-    "justice_dv16",
-    "justice_court_dv"
-  ],
-  "frequency_assessment": "未取得適用的個人風險發生率，不自行推估。",
+  "source_bundle_path": "localization/tw-edition/sources/crisis-protection-20261227.json",
+  "source_bundle_sha256": "235c2c805f77b5a0cff4ad0af831d93a76379d812ddc9ae43267b0161fa2f996",
+  "taiwan_context": "依臺灣危機求援及被害人保護制度分流。",
+  "frequency_assessment": "保護令聲請及核發統計受求助與審理情況影響，不能視為家庭暴力發生率。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待法律及相關專業實務審閱。"
+  "legal_temporal_checks": [
+    {
+      "law": "家庭暴力防治法第10、12、14、16條",
+      "announced_at": null,
+      "effective_at": null,
+      "checked_at": "2026-12-27",
+      "status": "current",
+      "source_ids": [
+        "justice_dv10",
+        "justice_dv12",
+        "justice_dv14",
+        "justice_dv16"
+      ],
+      "method": "核對現行條文及主管機關說明；未確認各條歷次修正日期。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "法律及相關專業實務"
+      "家庭暴力防治",
+      "家事法律"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題的求助、安全與權益需求，修正不適用台灣的制度及期限。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "被家暴了：先報警留下出警記錄，再去法院申請人身安全保護令，不用先離婚，也不收費",
-    "reader_content_decision": "遭遇家庭暴力先求援並認識保護令",
-    "excluded_original_content": "不套用外地法律期限及程序。",
-    "reason": "依台灣現行制度調整。"
-  },
-  "cost_time_benefit_assessment": "急迫危險立即求援，法律服務費用與資格依個案確認。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文；道交條例部分條文另定施行日。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

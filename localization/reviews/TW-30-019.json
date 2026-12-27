@@ -1,16 +1,19 @@
 {
   "id": "TW-30-019",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch30/TW-30-019.md",
-  "target_sha256": "24061e15daadfcca99a552ff25da2e7b2f43125e398d05a4ccef0898fa3c6bd1",
-  "source_reviewed_sha256": "24061e15daadfcca99a552ff25da2e7b2f43125e398d05a4ccef0898fa3c6bd1",
-  "before_sha256": null,
-  "after_sha256": "24061e15daadfcca99a552ff25da2e7b2f43125e398d05a4ccef0898fa3c6bd1",
-  "source_bundle_path": "localization/tw-edition/sources/mental-child-protection-20261218.json",
-  "source_bundle_sha256": "73d23acea8e9997f42cfaf0d88a33e2fb5e44707c1d296be973b07bf768a8180",
+  "target_sha256": "e62e774f2124ed42154d559ef80706afcdf066c3a5876ad481764871f8312fb2",
+  "source_reviewed_sha256": "e62e774f2124ed42154d559ef80706afcdf066c3a5876ad481764871f8312fb2",
+  "source_ids": [
+    "tw_mcp_child_law",
+    "tw_mcp_sexual_law",
+    "assault_113_dops",
+    "tw_mcp_taipei_police",
+    "tw_mcp_mohw_assault"
+  ],
   "source_checks": [
     {
       "source_id": "tw_mcp_child_law",
@@ -58,50 +61,42 @@
       "retrieval_method": "直接閱讀主管機關法規、公告及服務說明相關章節。"
     }
   ],
-  "localization_changes": "依臺灣精神醫療、兒少保護與產後照護制度獨立撰寫。",
-  "review_method": "重讀原題，核對法規、主管機關公告及服務說明，尚未取得獨立專業審閱。",
+  "localization_changes": "疑似性侵害可撥113保護專線，或直接到醫院就醫。可請院方協助聯絡社工並說明驗傷採證流程。；依《兒童及少年福利與權益保障法》第53條及《性侵害犯罪防治法》第11條，特定人員執行職務時知悉法定情形，應立即通報，至遲不得超過24小時。一般民眾也可向地方主管機關通報。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對來源、適用界線與台灣求援程序。",
   "limits": [
-    "通報資料受通報意願及制度影響，無法據此推算個別孩子遭受侵害的機率。"
+    "通報案件不等於所有受害事件；未取得可推算個人風險的完整分母，不以通報數估算發生率。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "3feb15a61f01351015bc0f7fe9941dded2497cdc30affcc2337d85de3733553a",
-  "source_ids": [
-    "tw_mcp_child_law",
-    "tw_mcp_sexual_law",
-    "assault_113_dops",
-    "tw_mcp_taipei_police",
-    "tw_mcp_mohw_assault"
-  ],
-  "frequency_assessment": "通報資料受通報意願及制度影響，無法據此推算個別孩子遭受侵害的機率。",
+  "source_bundle_path": "localization/tw-edition/sources/child-care-safety-20261227.json",
+  "source_bundle_sha256": "4c48467bb855a7c0abd83cafcb5812a17a96da942b5d38594f5b0578accbfd02",
+  "taiwan_context": "依臺灣就醫、保護及求援制度分流。",
+  "frequency_assessment": "通報案件不等於所有受害事件；未取得可推算個人風險的完整分母，不以通報數估算發生率。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待相關臨床及法律或兒少保護專業人員獨立審閱。"
+  "legal_temporal_checks": [
+    {
+      "law": "兒童及少年福利與權益保障法第53條、性侵害犯罪防治法第11條",
+      "announced_at": null,
+      "effective_at": null,
+      "checked_at": "2026-12-27",
+      "status": "current",
+      "source_ids": [
+        "tw_mcp_child_law",
+        "tw_mcp_sexual_law"
+      ],
+      "method": "核對法規資料庫現行條文；本次未確認各條歷次修正施行日期。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "精神醫療、兒少保護、婦產照護或法律專業，依條目適用"
+      "兒少保護",
+      "法律",
+      "急診醫學"
     ],
     "status": "pending",
     "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "教孩子認識身體的隱私部位，被人碰了、被要求保密都要回家說；孩子說了先信、別罵，帶去報警和就醫",
-    "reader_content_decision": "孩子說遭到不當碰觸時先聆聽，協助求助與就醫",
-    "excluded_original_content": "不套用外地法規或未經查證的情況。",
-    "reason": "依臺灣實際服務與風險調整。"
-  },
-  "cost_time_benefit_assessment": "服務時間、費用與資格依各條所列制度或向服務機構確認；急迫情況先求援。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "兒少法第49、53條於2019年4月24日修正公布，2019年4月26日生效。性侵害犯罪防治法第11條於2023年2月15日修正公布，2023年2月17日生效。",
-    "promulgated_at": "2019-04-24",
-    "effective_at": "2019-04-26"
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

@@ -1,16 +1,17 @@
 {
   "id": "TW-30-001",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch30/TW-30-001.md",
-  "target_sha256": "04eb2861decf0d8971b09041429802496dbcfc2f11854977f9868ef786378a7c",
-  "source_reviewed_sha256": "04eb2861decf0d8971b09041429802496dbcfc2f11854977f9868ef786378a7c",
-  "before_sha256": null,
-  "after_sha256": "04eb2861decf0d8971b09041429802496dbcfc2f11854977f9868ef786378a7c",
-  "source_bundle_path": "localization/tw-edition/sources/child-pregnancy-safety-20261218.json",
-  "source_bundle_sha256": "7204d62f68c55d21d4d32f4eea18542c5f298a3e328a42e9ebdf699dc3389867",
+  "target_sha256": "87ed6c74df3e7ec473b860c2f5e3ec151ed6b52c47cc205eeeef63e19935fa96",
+  "source_reviewed_sha256": "87ed6c74df3e7ec473b860c2f5e3ec151ed6b52c47cc205eeeef63e19935fa96",
+  "source_ids": [
+    "tw_child_edah_abdominal",
+    "tw_child_sem_abdominal",
+    "tw30_ncku_torsion"
+  ],
   "source_checks": [
     {
       "source_id": "tw_child_edah_abdominal",
@@ -29,49 +30,39 @@
       "supporting_passage": "編者摘要：列出持續惡化疼痛、膽汁性嘔吐、血便及嗜睡等警訊與重複評估。",
       "accessed_at": "2026-12-18",
       "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+    },
+    {
+      "source_id": "tw30_ncku_torsion",
+      "title": "成大醫院：睪丸扭轉警訊",
+      "url": "https://newsletter.hosp.ncku.edu.tw/p/404-1049-259535.php?Lang=zh-tw",
+      "claim": "突然睪丸疼痛可能合併噁心、嘔吐及下腹痛，須及早就醫。",
+      "supporting_passage": "來源相關段落摘要：突然睪丸疼痛可能合併噁心、嘔吐及下腹痛，須及早就醫。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀原始研究、官方或醫院資料。"
     }
   ],
-  "localization_changes": "依臺灣孕期與兒童照護、醫療轉介方式獨立撰寫。",
-  "review_method": "重讀原題，核對主管機關與醫療衛教及相關試驗，尚未取得獨立專業審閱。",
+  "localization_changes": "男童突然陰囊疼痛或腫脹，可能是睪丸扭轉，應立即到急診。若只有下腹痛，或合併噁心嘔吐，也請告知醫護，讓醫師評估是否有睪丸扭轉。不要自行扳動或等待疼痛消失。",
+  "review_method": "重讀原題、現行正文及先前審閱，核對來源、適用界線與臺灣就醫流程。",
   "limits": [
-    "兒童急診病例不能代表全臺兒童發生率；病因與年齡不同，無法提供單一個人機率。"
+    "兒童腹痛原因及年齡不同，沒有可用於推估臺灣個人急症機率的可靠分母。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "660b77b3c5c878348612261c741552d616022d109f2d65d0c682ab60a832c0d8",
-  "source_ids": [
-    "tw_child_edah_abdominal",
-    "tw_child_sem_abdominal"
-  ],
-  "frequency_assessment": "兒童急診病例不能代表全臺兒童發生率；病因與年齡不同，無法提供單一個人機率。",
+  "source_bundle_path": "localization/tw-edition/sources/hearing-child-medicine-20261227.json",
+  "source_bundle_sha256": "4a81ef8fbd13c9f371a8b13015e1bd83ce0d2c5ebd76b28918f7ba58287cc5a1",
+  "taiwan_context": "依臺灣就醫與篩檢制度分流。",
+  "frequency_assessment": "兒童腹痛原因及年齡不同，沒有可用於推估臺灣個人急症機率的可靠分母。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待相關臨床專科與護理專業人員獨立審閱。"
-  ],
+  "legal_temporal_checks": [],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "婦產科、兒科或骨科專業，依條目適用"
+      "兒科急診",
+      "泌尿科"
     ],
     "status": "pending",
     "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題目的，按臺灣制度及個別適用情況改寫。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "孩子說突然劇痛、而且越來越重，立刻去醫院，不要讓他忍到放學",
-    "reader_content_decision": "孩子突然劇痛或疼痛持續加重，立即就醫",
-    "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
-    "reason": "依臺灣實際服務與臨床風險調整。"
-  },
-  "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ]
 }

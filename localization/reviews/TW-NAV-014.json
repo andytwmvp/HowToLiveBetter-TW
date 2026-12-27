@@ -1,0 +1,113 @@
+{
+  "id": "TW-NAV-014",
+  "reviewer": "ChatGPT（AI輔助來源核對；獨立專業審閱尚待取得）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/guides/搭機亂流與緊急撤離安全.md",
+  "target_sha256": "27e88f34ada90a753dc11ad84efc0e9f62afb7b97d2952a808fac7a4f258c200",
+  "source_reviewed_sha256": "27e88f34ada90a753dc11ad84efc0e9f62afb7b97d2952a808fac7a4f258c200",
+  "prior_review_sha256": null,
+  "source_ids": [
+    "nav14_caa_boarding",
+    "nav14_caa_emergency",
+    "nav14_faa_evacuation",
+    "nav14_faa_seatbelt",
+    "nav14_faa_oxygen"
+  ],
+  "source_checks": [
+    {
+      "source_id": "nav14_caa_boarding",
+      "title": "民航局：登機後需注意的安全事項",
+      "url": "https://www.caa.gov.tw/Article.aspx?a=402",
+      "claim": "就座時繫妥安全帶、辨認前後出口、閱讀安全卡，依組員指示。",
+      "supporting_passage": "就座時繫妥安全帶、辨認前後出口、閱讀安全卡，依組員指示。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀主管機關網頁或報告相關段落；依機型及航空公司指示調整。"
+    },
+    {
+      "source_id": "nav14_caa_emergency",
+      "title": "民航局：緊急情況時您應該知道的事情",
+      "url": "https://www.caa.gov.tw/Article.aspx?a=403&lang=1",
+      "claim": "失壓時使用氧氣面罩，依組員指示撤離並空手離機；兒童安全座椅需確認航空公司政策與安裝方式。",
+      "supporting_passage": "失壓時使用氧氣面罩，依組員指示撤離並空手離機；兒童安全座椅需確認航空公司政策與安裝方式。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀主管機關網頁或報告相關段落；依機型及航空公司指示調整。"
+    },
+    {
+      "source_id": "nav14_faa_evacuation",
+      "title": "美國 FAA：Passenger Evacuations",
+      "url": "https://www.faa.gov/evacuations",
+      "claim": "緊急撤離留下行李，依組員指示前往可用出口，不停留拍攝。",
+      "supporting_passage": "緊急撤離留下行李，依組員指示前往可用出口，不停留拍攝。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀主管機關網頁或報告相關段落；依機型及航空公司指示調整。"
+    },
+    {
+      "source_id": "nav14_faa_seatbelt",
+      "title": "美國 FAA：Passenger Safety Tips",
+      "url": "https://www.faa.gov/travelers/fly_safe/safety_tips",
+      "claim": "就座時繫安全帶，位置低而貼近髖部；依航空公司規定收妥行李。",
+      "supporting_passage": "就座時繫安全帶，位置低而貼近髖部；依航空公司規定收妥行李。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀主管機關網頁或報告相關段落；依機型及航空公司指示調整。"
+    },
+    {
+      "source_id": "nav14_faa_oxygen",
+      "title": "美國 FAA：航空生理與失壓研究報告",
+      "url": "https://www.faa.gov/sites/faa.gov/files/data_research/research/med_humanfacs/oamtechreports/202111.pdf#page=45",
+      "claim": "失壓時先戴好自己的氧氣面罩再協助他人，正常呼吸並依組員指示維持使用。",
+      "supporting_passage": "失壓時先戴好自己的氧氣面罩再協助他人，正常呼吸並依組員指示維持使用。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀主管機關網頁或報告相關段落；依機型及航空公司指示調整。"
+    }
+  ],
+  "statistics_assessed": [
+    {
+      "indicator": "民用航空運輸業非致命飛航事故調查",
+      "period": "1998-05至2009-12",
+      "scope": "臺灣行政院飛航安全委員會調查",
+      "population": "非致命民用航空運輸業飛航事故",
+      "numerator": {
+        "turbulence_investigations": 4,
+        "injured_passengers_and_crew": 127
+      },
+      "denominator": null,
+      "total_investigations": 33,
+      "event_definition": "與亂流有關的非致命飛航事故調查",
+      "data_type": "行政調查",
+      "source_ids": [
+        "nav14_caa_boarding"
+      ],
+      "accessed_at": "2026-12-27",
+      "limitations": "歷史調查不涵蓋所有亂流，未提供乘客暴露分母。"
+    }
+  ],
+  "limits": [
+    "歷史事故調查不含乘客搭乘人次分母，不能估算目前個人受傷機率；實際撤離依組員指示。"
+  ],
+  "review_status": "source_checked",
+  "eligibility": {},
+  "question": "我是否知道搭機時如何預防亂流受傷並依指示撤離？",
+  "source_bundle_path": "localization/tw-edition/sources/aircraft-passenger-safety-20261227.json",
+  "source_bundle_sha256": "45b15cd1f1fa4fc70c282356bfc4a2b43451a2b9b24af6e8240c819ec5ff0acf",
+  "target_kind": "markdown",
+  "legal_temporal_checks": [],
+  "taiwan_context": "臺灣民航局乘客安全資訊；美國 FAA 資料僅補充安全操作，不作臺灣法規。",
+  "frequency_assessment": "歷史事故調查不含乘客搭乘人次分母，不能估算目前個人受傷機率；實際撤離依組員指示。",
+  "localization_changes": "依臺灣民航局及 FAA 乘客指引撰寫安全行動，保留歷史調查適用限制。",
+  "review_method": "直接核對官方資料及歷史調查範圍。",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "scope": [
+      "飛航安全",
+      "航空醫學"
+    ],
+    "reason": "尚未取得獨立專業審閱。"
+  },
+  "unresolved_questions": [
+    "航空安全專業審閱尚待取得。"
+  ]
+}
