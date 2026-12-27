@@ -1,16 +1,20 @@
 {
   "id": "TW-03-025",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch03/TW-03-025.md",
-  "target_sha256": "2c5548e8873a1f3b9a5ea45f3b29ee7b02f50b8df4c17c07263d489401f816fd",
-  "source_reviewed_sha256": "2c5548e8873a1f3b9a5ea45f3b29ee7b02f50b8df4c17c07263d489401f816fd",
-  "before_sha256": null,
-  "after_sha256": "2c5548e8873a1f3b9a5ea45f3b29ee7b02f50b8df4c17c07263d489401f816fd",
-  "source_bundle_path": "localization/tw-edition/sources/sleep-and-pain-20261219.json",
-  "source_bundle_sha256": "a3848a2d07c122f3d150cb389394cdcca82905eb7658fe974d6be3b8275e069c",
+  "target_sha256": "dc1749864c2600f5e95d90626f342129a9fd00bd5442702e3164bb3cdf6d1865",
+  "source_reviewed_sha256": "dc1749864c2600f5e95d90626f342129a9fd00bd5442702e3164bb3cdf6d1865",
+  "source_ids": [
+    "sleep_menstrual",
+    "sleep_endo",
+    "sleep_fda",
+    "sleep_ectopic",
+    "tw03_nurse_dysmenorrhea_2017",
+    "tw03_vghtpe_period_pain_2022"
+  ],
   "source_checks": [
     {
       "source_id": "sleep_menstrual",
@@ -18,8 +22,8 @@
       "url": "https://ihealth.vghtpe.gov.tw/media/1190",
       "claim": "經痛可分原發性與續發性，續發性可能涉及婦科疾病。",
       "supporting_passage": "編者摘要：經痛可分原發性與續發性，續發性可能涉及婦科疾病。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     },
     {
       "source_id": "sleep_endo",
@@ -27,8 +31,8 @@
       "url": "https://ihealth.vghtc.gov.tw/media/612",
       "claim": "經痛與慢性骨盆疼痛可能是子宮內膜異位症表現，嚴重疼痛或異常出血應就醫。",
       "supporting_passage": "編者摘要：經痛與慢性骨盆疼痛可能是子宮內膜異位症表現，嚴重疼痛或異常出血應就醫。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     },
     {
       "source_id": "sleep_fda",
@@ -36,8 +40,8 @@
       "url": "https://www.fda.gov.tw/TC/newsContent.aspx?id=27172",
       "claim": "止痛藥依仿單使用仍無效或出現新症狀時應就醫，並詢問藥師交互作用。",
       "supporting_passage": "編者摘要：止痛藥依仿單使用仍無效或出現新症狀時應就醫，並詢問藥師交互作用。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
     },
     {
       "source_id": "sleep_ectopic",
@@ -45,53 +49,66 @@
       "url": "https://ihealth.vghtpe.gov.tw/media/589",
       "claim": "懷孕早期突然劇烈腹痛、肩痛、頭暈或昏厥可能有內出血，應急診。",
       "supporting_passage": "編者摘要：懷孕早期突然劇烈腹痛、肩痛、頭暈或昏厥可能有內出血，應急診。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱公立醫院衛教及主管機關資料。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+    },
+    {
+      "source_id": "tw03_nurse_dysmenorrhea_2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29259057/",
+      "claim": "420名護理師中297名在過去6個月有經痛經驗；單一職業及兩院樣本，不能代表全臺。",
+      "supporting_passage": "420名護理師中297名在過去6個月有經痛經驗；單一職業及兩院樣本，不能代表全臺。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次直接核對來源。"
+    },
+    {
+      "source_id": "tw03_vghtpe_period_pain_2022",
+      "url": "https://wd.vghtpe.gov.tw/pharm/files/6.3/%E4%B8%80%E8%88%AC/%E7%B7%A9%E8%A7%A3%E7%B6%93%E7%97%9B%E7%9A%84%E8%97%A5%E7%89%A9%E9%81%B8%E6%93%87.pdf",
+      "claim": "原發性及續發性經痛與止痛藥注意事項，包含腸胃及腎臟風險。",
+      "supporting_passage": "原發性及續發性經痛與止痛藥注意事項，包含腸胃及腎臟風險。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次直接核對來源。"
     }
   ],
-  "localization_changes": "依台灣醫療情境及服務獨立撰寫。",
-  "review_method": "核對症狀分流、用藥限制及醫療機構資訊。",
+  "localization_changes": "補強可能懷孕時的急診分流、藥物風險及臺灣護理師經痛研究限制。",
+  "review_method": "重讀原題、正文及先前審閱，核對主管機關、研究與實際求助流程。",
   "limits": [
-    "診斷及治療須由醫療人員依個別情況評估。"
+    "南臺灣兩院420名護理師，297名過去6個月曾經痛，70.7%；橫斷問卷，職業樣本與回憶偏差限制外推。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "25e4e3e9ac6da307b9eec1f89b2e1dc26bee71ded159c5d95a3bfe50e7708449",
-  "source_ids": [
-    "sleep_menstrual",
-    "sleep_endo",
-    "sleep_fda",
-    "sleep_ectopic"
-  ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
-  "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待醫療專業審閱。"
+  "source_bundle_path": "localization/tw-edition/sources/ch03-ch22-followup-20261227.json",
+  "source_bundle_sha256": "3ec10a27f238dc894f57191c74a0201669f08378637572af5018a8a39e6c0643",
+  "taiwan_context": "臺灣醫療、公共場所與求助情境。",
+  "frequency_assessment": "南臺灣兩院420名護理師，297名過去6個月曾經痛，70.7%；橫斷問卷，職業樣本與回憶偏差限制外推。",
+  "statistics_assessed": [
+    {
+      "kind": "cross_sectional_survey",
+      "topic": "護理師經痛經驗",
+      "value": 70.7,
+      "unit": "%",
+      "period": "2017年發表，回溯6個月",
+      "scope": "臺灣南部兩院",
+      "population": "參與問卷的成年護理師",
+      "numerator": 297,
+      "denominator": 420,
+      "event_definition": "過去6個月自述經痛",
+      "data_type": "橫斷問卷",
+      "source_ids": [
+        "tw03_nurse_dysmenorrhea_2017"
+      ],
+      "accessed_at": "2026-12-27",
+      "limitations": "兩院護理師樣本，回憶偏差，非全國代表。"
+    }
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "醫療"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "婦產科",
+      "藥事"
+    ],
+    "reason": "尚未取得具名獨立專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": null,
-  "topic_fidelity_assessment": "保留原題健康需求，依台灣醫療資訊調整。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "痛經就吃布洛芬這類止痛藥，別硬扛；痛到耽誤上班上學、吃三個月藥也壓不住，就去婦科查",
-    "reader_content_decision": "經痛影響生活時及早就醫",
-    "excluded_original_content": "不將單一條件當成診斷或必然治療。",
-    "reason": "依症狀及個別評估分流。"
-  },
-  "cost_time_benefit_assessment": "記錄症狀有助門診評估，費用依院所及給付條件確認。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "本篇為醫療衛教，未引用法律規定。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待獨立專業審閱。"
+  ]
 }
