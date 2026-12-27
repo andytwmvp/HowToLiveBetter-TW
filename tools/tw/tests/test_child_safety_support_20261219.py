@@ -26,7 +26,7 @@ class ChildSafetySupportTests(unittest.TestCase):
         for key, phrases in CASES.items():
             with self.subTest(id=key):
                 item, entry = items[key], entries[key]
-                if key in {"TW-30-003", "TW-30-008"} and item["reviewed_at"] != "2026-12-19":
+                if key in {"TW-30-003", "TW-30-008", "TW-30-017"} and item["reviewed_at"] != "2026-12-19":
                     snapshot = prior_review_snapshot(self, key, "2026-12-28")
                     item, entry, review = (snapshot[k] for k in ("item", "manifest", "review"))
                     body = item["body"]

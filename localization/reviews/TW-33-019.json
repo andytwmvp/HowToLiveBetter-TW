@@ -1,16 +1,16 @@
 {
   "id": "TW-33-019",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch33/TW-33-019.md",
-  "target_sha256": "d9dbb010f3fdad7a0b3eb71734e9dacfe13fcde3338e292e99b15750192a2236",
-  "source_reviewed_sha256": "d9dbb010f3fdad7a0b3eb71734e9dacfe13fcde3338e292e99b15750192a2236",
-  "before_sha256": null,
-  "after_sha256": "d9dbb010f3fdad7a0b3eb71734e9dacfe13fcde3338e292e99b15750192a2236",
-  "source_bundle_path": "localization/tw-edition/sources/disability-care-support-20261219.json",
-  "source_bundle_sha256": "d831a987f5b7e3d4625b6d769d6b9990d7aab10c08a5c13690f5512b300eaf95",
+  "target_sha256": "c4fc25b4eaa94feb04365f0ba69e8a00e3b099630d279f3e5a7062b4bc2ea9f3",
+  "source_reviewed_sha256": "c4fc25b4eaa94feb04365f0ba69e8a00e3b099630d279f3e5a7062b4bc2ea9f3",
+  "before_sha256": "d9dbb010f3fdad7a0b3eb71734e9dacfe13fcde3338e292e99b15750192a2236",
+  "after_sha256": "c4fc25b4eaa94feb04365f0ba69e8a00e3b099630d279f3e5a7062b4bc2ea9f3",
+  "source_bundle_path": "localization/tw-edition/sources/child-protection-disability-20261228.json",
+  "source_bundle_sha256": "f631080c6b9fc1baae9e76f329599cc684ddf34e5979462d331f0f23ca18b3e3",
   "source_checks": [
     {
       "source_id": "disability_civil_damage",
@@ -18,8 +18,8 @@
       "url": "https://mojlaw.moj.gov.tw/lawcontentextent.aspx?lawno=187&lsid=fl001351",
       "claim": "識別能力及法定代理人監督情形影響賠償責任，另有法院酌定規定。",
       "supporting_passage": "編者摘要：識別能力及法定代理人監督情形影響賠償責任，另有法院酌定規定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "disability_court",
@@ -27,31 +27,42 @@
       "url": "https://www.judicial.gov.tw/tw/cp-107-58173-364a9-1.html",
       "claim": "法院審理並委請鑑定，分別依能力狀況決定監護或輔助。",
       "supporting_passage": "編者摘要：法院審理並委請鑑定，分別依能力狀況決定監護或輔助。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+    },
+    {
+      "source_id": "civil_obligations_effect_20261228",
+      "title": "法務部：民法債編施行法第36條",
+      "url": "https://mojlaw.moj.gov.tw/LawContentExtent.aspx?LSID=FL001353&LawNo=36",
+      "claim": "民國88年4月21日修正公布之民法債編，依第36條自民國89年5月5日施行，第166條之1另定。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：民國88年4月21日修正公布之民法債編，依第36條自民國89年5月5日施行，第166條之1另定。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文與沿革，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依台灣醫療與法律制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定來源。",
+  "localization_changes": "核對臺灣保護服務與法律界線，補充求援、個案判斷及適用限制。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "個案醫療與法律判斷須由專業人員確認。"
+    "醫療與法律事項須依個人狀況由專業人員確認。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "5e230a0a7db3bfc714ff6bc06057265138b11bc7760598e28ed4e51c4dfbdeaf",
   "source_ids": [
     "disability_civil_damage",
-    "disability_court"
+    "disability_court",
+    "civil_obligations_effect_20261228"
   ],
-  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "frequency_assessment": "責任取決於行為當時的識別能力與監督事實；宣告人數不能當作侵權或賠償發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療及法律等相關專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "醫療、法律與勞動"
+      "民事法律",
+      "成年監護"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -73,5 +84,14 @@
     "assessment": "依現行民法及家事事件法核對。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣兒少保護、就業及民事制度核對適用情境。",
+  "legal_temporal_checks": [
+    {
+      "source_id": "civil_obligations_effect_20261228",
+      "published_at": "1999-04-21",
+      "effective_at": "2000-05-05",
+      "scope": "民法債編第187條，依債編施行法第36條"
+    }
+  ]
 }

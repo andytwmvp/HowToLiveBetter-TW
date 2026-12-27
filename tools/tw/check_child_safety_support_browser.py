@@ -10,7 +10,7 @@ def check_child_safety_support_browser(page, context, url, review):
     queries = {
         "TW-30-003": "孩子遭疑似霸凌", "TW-30-008": "孩子情緒或上學狀況",
         "TW-30-015": "孩子談到喜歡同性", "TW-30-016": "教養遇到衝突",
-        "TW-30-017": "照顧者常忍不住打罵", "TW-30-020": "孩子騎自行車前",
+        "TW-30-017": "照顧者快要動手", "TW-30-020": "孩子騎自行車前",
     }
     for width, height in ((1440, 1000), (390, 844)):
         page.set_viewport_size({"width": width, "height": height})
