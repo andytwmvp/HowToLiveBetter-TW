@@ -1,16 +1,16 @@
 {
   "id": "TW-22-001",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
   "target_path": "locales/zh-TW/book/ch22/TW-22-001.md",
-  "target_sha256": "df629941fe1ca500322eab17cc516c998dc84f99c6ffa98adc5a702079e7757a",
-  "source_reviewed_sha256": "df629941fe1ca500322eab17cc516c998dc84f99c6ffa98adc5a702079e7757a",
-  "before_sha256": null,
-  "after_sha256": "df629941fe1ca500322eab17cc516c998dc84f99c6ffa98adc5a702079e7757a",
-  "source_bundle_path": "localization/tw-edition/sources/venue-mental-health-20261220.json",
-  "source_bundle_sha256": "9aab126f9b60aec3823ddaab00b3963f199b7574930db6d21ab0b52935bd4205",
+  "target_sha256": "cc16243a32e3a6b477dfe6db70a456bd994c0e60e166be9ba5942e29a9322244",
+  "source_reviewed_sha256": "cc16243a32e3a6b477dfe6db70a456bd994c0e60e166be9ba5942e29a9322244",
+  "source_ids": [
+    "ch13_fire_nfa2",
+    "tw22_moi_fire_20260103"
+  ],
   "source_checks": [
     {
       "source_id": "ch13_fire_nfa2",
@@ -18,50 +18,38 @@
       "url": "https://www.nfa.gov.tw/cht/index.php?article_id=21677&code=list&flag=detail&ids=1468",
       "claim": "進入公共場所先看避難圖、兩方向出口與通道；濃煙不可硬闖，兩路受阻時關門避難並打119。",
       "supporting_passage": "編者摘要：進入公共場所先看避難圖、兩方向出口與通道；濃煙不可硬闖，兩路受阻時關門避難並打119。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱原始研究或主管機關資料，核對適用範圍。"
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次核對既有來源與適用範圍；原查閱方式見先前版本。"
+    },
+    {
+      "source_id": "tw22_moi_fire_20260103",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=335768",
+      "claim": "火場往下往外，濃煙阻路時至相對安全空間關門並打119，不搭電梯、不躲浴廁。",
+      "supporting_passage": "火場往下往外，濃煙阻路時至相對安全空間關門並打119，不搭電梯、不躲浴廁。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "本次直接核對來源。"
     }
   ],
-  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "核對消防署火場避難原則，補強不為尋找物品延誤撤離。",
+  "review_method": "重讀原題、正文及先前審閱，核對主管機關、研究與實際求助流程。",
   "limits": [
-    "個別醫療需求及場所合法性須由專業人員或主管機關確認。"
+    "沒有可用場地使用人次作分母的公共場所火災個人發生率；消防通報件數不能推算個人風險。"
   ],
-  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
-  "upstream_text_sha256": "3cbd675d13e8817c7132de7b71d17e4fe634f21bcb1bdae544579c47b7035ff8",
-  "source_ids": [
-    "ch13_fire_nfa2"
-  ],
-  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "source_bundle_path": "localization/tw-edition/sources/ch03-ch22-followup-20261227.json",
+  "source_bundle_sha256": "3ec10a27f238dc894f57191c74a0201669f08378637572af5018a8a39e6c0643",
+  "taiwan_context": "臺灣醫療、公共場所與求助情境。",
+  "frequency_assessment": "沒有可用場地使用人次作分母的公共場所火災個人發生率；消防通報件數不能推算個人風險。",
   "statistics_assessed": [],
-  "unresolved_questions": [
-    "尚待相關專業審閱。"
-  ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "醫療或公共安全專業"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "消防安全"
+    ],
+    "reason": "尚未取得具名獨立專業審閱。"
   },
-  "prior_chapter_draft_sha256": null,
-  "prior_structured_draft_sha256": null,
-  "prior_structured_draft_review": "本章無既有結構化草稿，依原題與來源獨立撰寫。",
-  "topic_fidelity_assessment": "保留原題核心需求，依台灣情境與證據調整。",
-  "topic_fidelity_review": {
-    "decision": "retain_and_correct_taiwan_safety",
-    "original_question": "進 KTV、酒吧、密室之前先看一眼安全出口在哪，被鎖被堵就換一家",
-    "reader_content_decision": "進入公共場所先找兩個逃生方向",
-    "excluded_original_content": "避免將外國制度、研究結果或場所特徵直接套用個案。",
-    "reason": "保留原題需求並釐清適用範圍。"
-  },
-  "cost_time_benefit_assessment": "費用與時間依實際需求、業者或院所確認。",
-  "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未作特定法規施行日期主張。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+  "unresolved_questions": [
+    "尚待獨立專業審閱。"
+  ]
 }
