@@ -13,6 +13,7 @@ import git_history
 
 from retroactive_audit import validate_recheck_history
 from review_contract import validate_runtime
+from recheck_history_assertions import assert_historical_recheck_record, assert_recheck_history_reaches_current
 
 BASE = "8325283d59f7e4778b980a96be32f9ad7dea482e"
 STAGE_SNAPSHOT = "a2a67de4ba40d345e239c7ca48656cb13a1986e5"
@@ -61,6 +62,11 @@ class Chapter1TopicFidelityRecheckTests(unittest.TestCase):
                 self.assertEqual(record["previous_body"], prior_body.decode("utf-8"))
                 self.assertEqual(record["prior_review_sha256"], sha(prior_review))
                 self.assertEqual(record["prior_reviewed_at"], json.loads(prior_review)["reviewed_at"])
+                if item_id == "TW-01-035" and record["after_sha256"] != sha(body):
+                    _, historical = assert_historical_recheck_record(self, item_id, record)
+                    self.assertEqual(historical["reviewed_at"], "2026-11-12")
+                    assert_recheck_history_reaches_current(self, item_id, record, sha(body))
+                    continue
                 self.assertEqual(record["after_sha256"], sha(body))
                 self.assertEqual(review["target_sha256"], sha(body))
                 self.assertEqual(review["source_reviewed_sha256"], sha(body))
@@ -97,11 +103,11 @@ class Chapter1TopicFidelityRecheckTests(unittest.TestCase):
         self.assertIn("摘要沒有列出各項結果的有效答題人數", body)
         self.assertIn("不能據此證明因果", body)
         self.assertIn("ch01_organ_india_jama_2002", self.items["TW-01-035"]["source_ids"])
-        stat = self.reviews["TW-01-035"]["statistics_assessed"][0]
+        stat = next(row for row in read(REGISTER)["substantive_rechecks"] if row["id"] == "TW-01-035" and row["reviewed_at"] == "2026-11-12")["statistics_assessed"][0]
         self.assertEqual(stat["value"]["self_reported_health_decline_percent"], 86)
         self.assertEqual(stat["geographic_scope"], "印度清奈單一地區")
         self.assertIn("未列各題有效答題分母", stat["denominator"])
-        self.assertIsNone(self.reviews["TW-01-035"]["statistics_assessed"][1]["value"])
+        self.assertIsNone(next(row for row in read(REGISTER)["substantive_rechecks"] if row["id"] == "TW-01-035" and row["reviewed_at"] == "2026-11-12")["statistics_assessed"][1]["value"])
         self.assertTrue(self.reviews["TW-01-035"]["taiwan_context_assessment"]["legal_status"])
 
     def test_rare_ice_topic_stays_replaced_by_taiwan_mountain_guidance(self):

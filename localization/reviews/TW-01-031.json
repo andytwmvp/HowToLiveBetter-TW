@@ -1,42 +1,44 @@
 {
   "id": "TW-01-031",
-  "reviewer": "ChatGPT（AI輔助疾管署篩檢服務與HIV統計來源核對，非感染科／檢驗醫學簽證）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-27",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch01/TW-01-031.md",
-  "target_sha256": "0ab046b7174396fcf4940fee3249c42cbe57c1f2fea7de5cee08c623e37710da",
+  "target_sha256": "5506d13516f9d3b539870c9c5cde58a6dd0ecb7c0038aefdb5815b5f65cc95e2",
   "source_checks": [
     {
       "url": "https://www.cdc.gov.tw/Category/MPage/uo89XT3izngK6IY0wv8BNg",
       "claim": "疑似感染暴露先就醫評估PEP；有感染風險者72小時內開始、24小時內最佳，療程一般28天。",
       "supporting_passage": "AI輔助摘要，非逐字引文：官方說明時間窗與療程，初篩不應延誤PEP評估。",
       "accessed_at": "2026-10-27",
-      "retrieval_method": "重新核對疾管署官方PEP頁；個別是否需要投藥交由醫療人員評估。"
+      "retrieval_method": "沿用前次查閱證據（2026-10-27）：重新核對疾管署官方PEP頁；個別是否需要投藥交由醫療人員評估。",
+      "source_id": "hiv_pep_cdc_2026",
+      "title": "衛生福利部疾管署：暴露愛滋病毒「後」預防性投藥"
     },
     {
       "url": "https://www.cdc.gov.tw/Category/MPage/gH7NyWhq3ulASakaq5DDIQ",
       "claim": "匿名HIV篩檢免費且注重隱私；初篩陽性須轉介確認，於當次（3日內）轉介就醫完成可補助該次就醫掛號費及部分負擔；組合型快速初步檢驗空窗約3-12週；建議依風險頻率追蹤。HIV院所總表2026-10-16更新、衛生局（所）名冊2026-07-22更新。",
       "supporting_passage": "AI輔助摘要，非逐字引文：官方頁面列服務條件、轉介費用說明、篩檢頻率與方法空窗期，並分別標示附件版本日期。此費用補助限該次轉介就醫，不代表後續治療全免費。",
       "accessed_at": "2026-10-27",
-      "retrieval_method": "直接讀取疾管署匿名諮詢與篩檢頁第176-220行對應正文及附件標題；未逐院閱讀名冊或電話核實即時服務。"
+      "retrieval_method": "沿用前次查閱證據（2026-10-27）：直接讀取疾管署匿名諮詢與篩檢頁第176-220行對應正文及附件標題；未逐院閱讀名冊或電話核實即時服務。",
+      "source_id": "ch01_hiv_anonymous_2026",
+      "title": "疾管署：匿名篩檢及2026服務名冊入口"
     },
     {
       "url": "https://nidss.cdc.gov.tw/nndss/disease?id=044",
       "claim": "疾管署NIDSS依診斷日統計HIV病例，項目名稱涵蓋本國籍及非本國籍與母子垂直感染、孕產婦疑似個案；資料更新2026-10-27時列2026年837例、2025全年1,027例。",
       "supporting_passage": "官方頁面第402行標明統計表範圍及診斷日；第404-409行列病例數；第417-423行列查詢期間、資料更新時間及數據可修正說明。頁面未提供暴露人次、全人口風險或匿名篩檢分母。",
       "accessed_at": "2026-10-27",
-      "retrieval_method": "直接讀取疾管署NIDSS官方查詢頁第402-423行，確認病例表標題、數值、診斷日口徑、2026-10-27 07:16更新時間及資料可能修正限制。"
+      "retrieval_method": "沿用前次查閱證據（2026-10-27）：直接讀取疾管署NIDSS官方查詢頁第402-423行，確認病例表標題、數值、診斷日口徑、2026-10-27 07:16更新時間及資料可能修正限制。",
+      "source_id": "ch01_hiv_nidss_20261027",
+      "title": "疾管署傳染病統計查詢系統：HIV感染依診斷日病例統計"
     }
   ],
-  "localization_changes": "核清愛滋匿名檢驗、衛生局名冊與梅毒服務附件各自版本日期；加入初篩陽性3日內轉介只補助該次就醫的規則；區分篩檢服務頻率、空窗期與診斷通報病例數。；改用疾管署NIDSS 2026-10-27診斷日病例資料快照，更新數值、表列對象與可修正限制。",
-  "review_method": "直接閱讀疾管署匿名篩檢頁的服務、陽性轉介、篩檢頻率、空窗期與附件標題，並以NIDSS動態查詢頁作現行病例快照；未逐院核實名額和流程細節。另於2026-10-27讀取疾管署NIDSS動態查詢頁，記錄2026-10-27 07:16更新快照及其分母和修訂限制。",
+  "localization_changes": "補充超過72小時就醫與職業暴露通報，區分初篩與急性醫療評估。",
+  "review_method": "重讀原題、現行正文與前次審閱；本次重核可取得的官方主張，其他來源保留前次查閱證據及日期。",
   "limits": [
-    "**臺灣頻率資料限制：**疾管署NIDSS依診斷日的HIV病例資料於2026-10-27更新，列2026年截至更新日837例；項目名稱涵蓋本國籍及非本國籍，並含母子垂直感染及孕產婦疑似個案。這不是匿名篩檢陽性數或感染發生率，沒有暴露／受檢分母，不能換算個人風險或篩檢陽性率；系統資料可修正。空窗期間可能已有傳染力；是否排除感染取決於方法、暴露與醫療追蹤。本文不承諾絕對匿名的所有行政流程，需向據點確認資料與轉介保密方式，也不以外觀、職業或族群標籤作判斷。",
-    "初篩陽性不是確診；3日內免掛號費及部分負擔僅指官方列明的該次轉介就醫。",
-    "HIV匿名篩檢醫療院所總表與衛生局（所）名冊分別標示2026-10-16及2026-07-22更新；未逐院核實當日時段、等候或實際名額。",
-    "NIDSS頁依診斷日列病例數，項目名稱涵蓋本國籍及非本國籍與母子垂直感染、孕產婦疑似個案；數據可修正，沒有個人暴露或篩檢分母。",
-    "AI來源再核不等於感染科、檢驗醫學或公共衛生專業獨立審閱。"
+    "**臺灣頻率資料限制：**疾管署NIDSS依診斷日的HIV病例資料於2026-10-27更新，列2026年截至更新日837例；項目名稱涵蓋本國籍及非本國籍，並含母子垂直感染及孕產婦疑似個案。這不是匿名篩檢陽性數或感染發生率，沒有暴露／受檢分母，不能換算個人風險或篩檢陽性率；系統資料可修正。空窗期間可能已有傳染力；是否排除感染取決於方法、暴露與醫療追蹤。本文不承諾絕對匿名的所有行政流程，需向據點確認資料與轉介保密方式，也不以外觀、職業或族群標籤作判斷。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "391b1e3e82e821044624ffa24804580246967215404798947b4b1ae61da9944f",
@@ -45,12 +47,26 @@
     "ch01_hiv_anonymous_2026",
     "ch01_hiv_nidss_20261027"
   ],
-  "source_reviewed_sha256": "c4f2b20f43cc7c690f1029acdb9168474d02aae8ad17ca2126b1b3fd5aa04320",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "c4f2b20f43cc7c690f1029acdb9168474d02aae8ad17ca2126b1b3fd5aa04320",
-    "after_sha256": "0ab046b7174396fcf4940fee3249c42cbe57c1f2fea7de5cee08c623e37710da",
-    "before_reader_sha256": "8d7922381da2c8df9ec75ec5095ced7b011102605869c9bb45f08cc6615a4c59",
-    "after_reader_sha256": "36303385d2a3cc7a51013d95d6dc033b04cc2117e608a28f22b3e0f4db712b69"
-  }
+  "source_reviewed_sha256": "5506d13516f9d3b539870c9c5cde58a6dd0ecb7c0038aefdb5815b5f65cc95e2",
+  "source_bundle_path": "localization/tw-edition/sources/poison-fall-organ-hiv-20261228.json",
+  "source_bundle_sha256": "ca4501112076ee54abbdfb0c431253285704e0b9eb9803fd0c4e619072240cff",
+  "taiwan_context": "依臺灣求援、就醫及法律制度核對適用情境。",
+  "frequency_assessment": "疾管署病例數為診斷日行政統計，不能推算暴露後個人風險；檢驗空窗依方法與用藥而異。",
+  "statistics_assessed": [],
+  "legal_temporal_checks": [],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "感染醫學",
+      "檢驗與公共衛生"
+    ],
+    "status": "pending"
+  },
+  "unresolved_questions": [
+    "尚待具名獨立專業審閱。"
+  ],
+  "before_sha256": "0ab046b7174396fcf4940fee3249c42cbe57c1f2fea7de5cee08c623e37710da",
+  "after_sha256": "5506d13516f9d3b539870c9c5cde58a6dd0ecb7c0038aefdb5815b5f65cc95e2",
+  "prior_review_sha256": "a15e5e65a25ec4bf8ad1920774ad80c812dc385e2b175d0e2a9c740c00eb1569"
 }
