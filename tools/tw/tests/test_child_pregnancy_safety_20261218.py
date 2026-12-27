@@ -2,6 +2,7 @@ import hashlib
 import json
 import unittest
 from pathlib import Path
+from reader_copy_test_support import prior_review_snapshot
 
 ROOT = Path(__file__).resolve().parents[3]
 IDS = ("TW-27-001", "TW-27-004", "TW-30-001", "TW-30-002")
@@ -18,10 +19,16 @@ class ChildPregnancySafetyTests(unittest.TestCase):
             with self.subTest(id=key):
                 item = items[key]
                 entry = entries[key]
-                review = json.loads((ROOT / f"localization/reviews/{key}.json").read_text())
-                body = (ROOT / item["target_path"]).read_text()
+                if key == "TW-27-004" and item["reviewed_at"] != "2026-12-18":
+                    snapshot = prior_review_snapshot(self, key, "2026-12-28")
+                    item, entry = snapshot["item"], snapshot["manifest"]
+                    review = snapshot["review"]
+                else:
+                    review = json.loads((ROOT / f"localization/reviews/{key}.json").read_text())
+                body = item["body"]
                 self.assertEqual(entry["status"], "verified")
-                self.assertEqual(body, item["body"])
+                if key != "TW-27-004" or items[key]["reviewed_at"] == "2026-12-18":
+                    self.assertEqual((ROOT / item["target_path"]).read_text(), body)
                 self.assertEqual(hashlib.sha256(body.encode()).hexdigest(), review["source_reviewed_sha256"])
                 self.assertFalse(review["professional_review"]["obtained"])
                 self.assertEqual(set(item["source_ids"]), set(entry["sources"]))
@@ -39,6 +46,8 @@ class ChildPregnancySafetyTests(unittest.TestCase):
             "TW-30-001": ("急診", "119", "睪丸扭轉", "不要自行按摩"),
             "TW-30-002": ("骨骼成熟", "75%", "42%", "不能直接", "背架"),
         }.items():
+            if key == "TW-27-004":
+                bodies[key] = prior_review_snapshot(self, key, "2026-12-28")["item"]["body"]
             with self.subTest(id=key):
                 for phrase in phrases:
                     self.assertIn(phrase, bodies[key])

@@ -1,16 +1,16 @@
 {
   "id": "TW-30-008",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch30/TW-30-008.md",
-  "target_sha256": "5d37a1928cf2297b09c39ccbcefe2c0d641b2139d54bc675f81802b97057a7e3",
-  "source_reviewed_sha256": "5d37a1928cf2297b09c39ccbcefe2c0d641b2139d54bc675f81802b97057a7e3",
-  "before_sha256": null,
-  "after_sha256": "5d37a1928cf2297b09c39ccbcefe2c0d641b2139d54bc675f81802b97057a7e3",
-  "source_bundle_path": "localization/tw-edition/sources/child-safety-support-20261219.json",
-  "source_bundle_sha256": "fec70792f038438e1e8805ae8142c01020fa025b01b3cf22487e592669353cb6",
+  "target_sha256": "349855f97e86896c170b496118cb1b142c36b23b68b2f87bddb8be273a3e2a6f",
+  "source_reviewed_sha256": "349855f97e86896c170b496118cb1b142c36b23b68b2f87bddb8be273a3e2a6f",
+  "before_sha256": "5d37a1928cf2297b09c39ccbcefe2c0d641b2139d54bc675f81802b97057a7e3",
+  "after_sha256": "349855f97e86896c170b496118cb1b142c36b23b68b2f87bddb8be273a3e2a6f",
+  "source_bundle_path": "localization/tw-edition/sources/pregnancy-weight-school-guardianship-20261228.json",
+  "source_bundle_sha256": "b86552bf7783352f3a02446543dac622b5666f4a92a9c4fc3bb70860ca351adc",
   "source_checks": [
     {
       "source_id": "child_screen_nthu",
@@ -18,8 +18,8 @@
       "url": "https://counsel.site.nthu.edu.tw/p/406-1250-218098,r9409.php",
       "claim": "篩檢量表用於檢視情緒，不能代替診斷，應選適齡量表。",
       "supporting_passage": "編者摘要：篩檢量表用於檢視情緒，不能代替診斷，應選適齡量表。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "child_depression_hch",
@@ -27,8 +27,8 @@
       "url": "https://www.hch.gov.tw/?aid=503&iid=469&page_name=detail",
       "claim": "拒學、情緒低落或自傷可能需要精神科評估，單一行為不能確診。",
       "supporting_passage": "編者摘要：拒學、情緒低落或自傷可能需要精神科評估，單一行為不能確診。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "child_gate_mohw",
@@ -36,8 +36,8 @@
       "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4903-78843-107.html",
       "claim": "可直接詢問自殺意圖，傾聽並協助聯絡可立即提供支援的人員。",
       "supporting_passage": "編者摘要：可直接詢問自殺意圖，傾聽並協助聯絡可立即提供支援的人員。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw28_mohw_1925",
@@ -45,14 +45,14 @@
       "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
       "claim": "1925安心專線提供全天心理支持。",
       "supporting_passage": "編者摘要：1925安心專線提供全天心理支持。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或醫療衛教。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定來源。",
+  "localization_changes": "核對臺灣情境、求援與制度，補充具體行動及適用界線。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "個案風險、法律與服務資格須由專業人員或主管機關確認。"
+    "個案醫療、學校調查及法律責任依專業與主管機關認定。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "aa887c1ef5c0ef9409e76861265bb9dea41df5411e62336347dc4714733229a3",
@@ -62,16 +62,17 @@
     "child_gate_mohw",
     "tw28_mohw_1925"
   ],
-  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "frequency_assessment": "篩檢結果受工具與對象影響，不能用單次量表分數估算個人自殺風險；本次未採用不具代表性的盛行率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療、教育或法律專業人員依適用範圍獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "兒少醫療、教育與法律"
+      "兒童青少年精神醫學",
+      "心理健康"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -93,5 +94,7 @@
     "assessment": "適用法規與施行日依來源核對。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣就醫、求援與法律制度核對適用情境。",
+  "legal_temporal_checks": []
 }

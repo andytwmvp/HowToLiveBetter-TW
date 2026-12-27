@@ -152,3 +152,36 @@ def historical_review_snapshot(testcase, item_id: str, reviewed_at: str, evidenc
     testcase.assertEqual(record["before_sha256"], evidence["before_sha256"])
     audit.assert_preserved_or_rechecked(testcase, reviewed, items[item_id])
     return {"item": reviewed, "review": review, "manifest": manifest, "record": record}
+
+
+def prior_review_snapshot(testcase, item_id: str, rechecked_at: str) -> dict:
+    """Read the exact previously published review before a subsequent recheck."""
+    import json
+    import subprocess
+    import git_history
+
+    items, _ = _current_reader_state()
+    register = load_json(ROOT / "localization/retroactive-review-register-20261019.json")
+    rows = [r for r in register["substantive_rechecks"]
+            if r["id"] == item_id and r["reviewed_at"] == rechecked_at]
+    testcase.assertEqual(len(rows), 1, item_id)
+    row = rows[0]
+    revision = row["prior_revision"]
+
+    def raw(path):
+        return subprocess.check_output(
+            ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{path}")], cwd=ROOT
+        )
+
+    runtime = json.loads(raw("localization/tw-edition/runtime.json"))
+    item = next(i for i in runtime["items"] if i["id"] == item_id)
+    review_bytes = raw(f"localization/reviews/{item_id}.json")
+    review = json.loads(review_bytes)
+    manifest = next(e for e in json.loads(raw("localization/manifest.json"))["entries"]
+                    if e["id"] == item_id)
+    testcase.assertEqual(hashlib.sha256(review_bytes).hexdigest(), row["prior_review_sha256"])
+    testcase.assertEqual(hashlib.sha256(item["body"].encode()).hexdigest(), row["before_sha256"])
+    testcase.assertEqual(review["target_sha256"], row["before_sha256"])
+    testcase.assertEqual(raw(item["target_path"]).decode(), item["body"])
+    audit.assert_preserved_or_rechecked(testcase, item, items[item_id])
+    return {"item": item, "review": review, "manifest": manifest, "record": row}
