@@ -301,21 +301,26 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                     expected = expected.replace(old, new, occurrences)
                 actual = (ROOT / path).read_text(encoding="utf-8")
                 if path == "locales/zh-TW/book/ch05/README.md":
-                    # Later publications add these exact links in ID order.
-                    # Verify their titles and targets independently before
-                    # replaying the older reader-copy snapshot.
-                    additions = {
-                        "TW-05-007": "信用卡只繳最低金額前先看循環利息與還款方案",
-                        "TW-05-013": "家人看病先確認健保投保身分與給付範圍",
-                        "TW-05-026": "投保車險先分清強制險與第三人責任險",
-                        "TW-05-041": "收到人身保單後先確認契約撤銷期限",
-                        "TW-05-043": "想終止保單先向保險公司確認程序與損失",
-                        "TW-05-044": "確認保單受益人並及早查詢理賠期限",
-                    }
-                    for key, title in additions.items():
-                        line = f"- [{title}]({key}.md)\n"
-                        self.assertEqual(actual.count(line), 1)
-                        actual = actual.replace(line, "", 1)
+                    # Verify later additions against the published runtime before
+                    # replaying the older navigation snapshot.
+                    import re
+                    runtime = json.loads((ROOT / "localization/tw-edition/runtime.json").read_text(encoding="utf-8"))
+                    published = {item["id"]: item for item in runtime["items"]}
+                    old_links = {line for line in expected.splitlines(keepends=True) if line.startswith("- [")}
+                    live_links = [line for line in actual.splitlines(keepends=True) if line.startswith("- [")]
+                    self.assertEqual(len(live_links), len(set(live_links)))
+                    ids = []
+                    for line in live_links:
+                        match = re.fullmatch(r"- \[.+\]\((TW-05-\d{3})\.md\)\n", line)
+                        self.assertIsNotNone(match, line)
+                        item_id = match.group(1)
+                        ids.append(item_id)
+                        if line not in old_links:
+                            self.assertIn(item_id, published)
+                            self.assertEqual(line, f'- [{published[item_id]["title"]}]({item_id}.md)\n')
+                            self.assertEqual(published[item_id]["target_path"], f"locales/zh-TW/book/ch05/{item_id}.md")
+                            actual = actual.replace(line, "", 1)
+                    self.assertEqual(ids, sorted(set(ids)))
                     # Sorting publications may also move historical links.
                     # Restore their original order using the snapshot itself.
                     lines = actual.splitlines(keepends=True)
