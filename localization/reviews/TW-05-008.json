@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-008.md",
+  "target_sha256": "e71099b88c509da08c7b3e87e56f59eefbcc059b358a5a1be981cff266f2942a",
+  "source_reviewed_sha256": "e71099b88c509da08c7b3e87e56f59eefbcc059b358a5a1be981cff266f2942a",
+  "before_sha256": null,
+  "after_sha256": "e71099b88c509da08c7b3e87e56f59eefbcc059b358a5a1be981cff266f2942a",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-health-20261227.json",
+  "source_bundle_sha256": "5377f494b8705524ce0ed6f24c2e80b300fa2df37683628eaeccab3aa79f1673",
+  "source_checks": [
+    {
+      "source_id": "tw05_game_fraud_20261227",
+      "title": "數位產業署：假活動送福利遊戲詐騙",
+      "url": "https://moda.gov.tw/ADI/antifraud/af-third-case/20128",
+      "claim": "假冒遊戲活動可能騙取帳密、驗證碼及點數序號，應透過官方管道確認。",
+      "supporting_passage": "案例說明假冒活動要求帳密、驗證碼及遊戲點數序號，並提供165查證管道。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_complaint_20261227",
+      "title": "行政院消費者保護會：消費爭議處理程序",
+      "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+      "claim": "消費爭議可向業者申訴或於上班時間撥1950諮詢，未妥處可再申訴及申請調解。",
+      "supporting_passage": "頁面列1950服務時段、線上申訴、業者15日內妥處及第二次申訴與調解。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分適用範圍與限制。",
+  "limits": [
+    "退款須看交易事實及適用規則。未成年人付款另須核對法定代理人同意與例外；若支出已影響食宿或還款，先停止消費並尋求協助。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "af0953e0986b23e4ff1465f372917d7dd4b55f0119bc43518ce4182ad4e9f642",
+  "source_ids": [
+    "tw05_game_fraud_20261227",
+    "tw05_complaint_20261227"
+  ],
+  "frequency_assessment": "防詐案例不能代表打賞或遊戲消費失控的發生率，本篇未取得可比的台灣全體調查。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待相應專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "消費法律／公共衛生／藥事依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "5db7bcb627afc6509507b07597711ab5686770af8285a4e8de015c598215e55a",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依臺灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，補充臺灣適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "不給主播打賞、不給遊戲充值、不衝動下單",
+    "reader_content_decision": "打賞與遊戲消費先設界線，付款前核對",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依臺灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求、契約及適用條件評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "查閱現行法規或主管機關說明；適用時點依正式規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

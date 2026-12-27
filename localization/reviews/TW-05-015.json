@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-015",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-015.md",
+  "target_sha256": "b0485d30649bca2b28511f59ef7513a132a0a595de45dc241318a035b4c00199",
+  "source_reviewed_sha256": "b0485d30649bca2b28511f59ef7513a132a0a595de45dc241318a035b4c00199",
+  "before_sha256": null,
+  "after_sha256": "b0485d30649bca2b28511f59ef7513a132a0a595de45dc241318a035b4c00199",
+  "source_bundle_path": "localization/tw-edition/sources/investment-risk-20261220.json",
+  "source_bundle_sha256": "46560a469aac02655db8300ed6d19b5eb22419a52cad73bf956c86c815dc4e6c",
+  "source_checks": [
+    {
+      "source_id": "ir_etf",
+      "title": "證交所：ETF投資風險",
+      "url": "https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2",
+      "claim": "ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
+      "supporting_passage": "編者摘要：ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱交易所與公會資料。"
+    },
+    {
+      "source_id": "ir_cost",
+      "title": "投信投顧公會：基金費用問答",
+      "url": "https://www.sitca.org.tw/ROC/Retire/m/faq.html",
+      "claim": "經理費及保管費通常由基金資產扣除，通路費用另依契約。",
+      "supporting_passage": "編者摘要：經理費及保管費通常由基金資產扣除，通路費用另依契約。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱交易所與公會資料。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "投資損益與適合度依個人及商品條件而異。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "e612e79e209caa48de5cc290edf02fdbc939acece163bb7ef0e5d904179ae3df",
+  "source_ids": [
+    "ir_etf",
+    "ir_cost"
+  ],
+  "frequency_assessment": "本篇為風險與決策說明，未使用個人發生率推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "金融實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "5176cad4a62e70b08683b8b72357140e4616c6234c7b2725f751c8131e5efd1c",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "不頻繁交易股票，行情暴漲暴跌的時候更要少動手",
+    "reader_content_decision": "交易前寫下理由，避免頻繁換手",
+    "excluded_original_content": "不套用原作制度或保證收益。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個人需求與商品費用評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "交易與費用依商品契約及現行規定確認。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

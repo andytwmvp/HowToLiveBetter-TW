@@ -104,6 +104,7 @@ def validate_review_source_ids(review: dict, item: dict) -> None:
 
 def publication_report(root: Path = ROOT, manifest: dict | None = None) -> dict:
     complete, blockers, entries = 0, [], []
+    professional_pending = []
     today = taipei_today()
     try:
         manifest = load_json(root / 'localization/manifest.json') if manifest is None else object_value(manifest, '原作清單')
@@ -126,6 +127,7 @@ def publication_report(root: Path = ROOT, manifest: dict | None = None) -> dict:
             if not validate_entry(entry, root, today):
                 blockers.append(str(key) + ':尚未完成來源審閱')
                 continue
+            review = load_json(safe_path(root, f'localization/reviews/{key}.json', 'localization/reviews/'))
             if entry['status'] == 'verified':
                 if key not in published:
                     raise ValueError('尚未整合有效的閱讀輸出')
@@ -133,16 +135,21 @@ def publication_report(root: Path = ROOT, manifest: dict | None = None) -> dict:
                 item = published[key]
                 if item.get('target_path') != entry['target_path'] or item['body'] != target.read_text(encoding='utf-8') or item['reviewed_at'] != entry['verified_at']:
                     raise ValueError('閱讀內容、路徑或日期與審閱正文不一致')
-                review = load_json(safe_path(root, f'localization/reviews/{key}.json', 'localization/reviews/'))
                 validate_review_source_ids(review, item)
                 reviewed_urls = {source['url'] for source in review['source_checks']}
                 if not {sources[ref]['url'] for ref in item['source_ids']}.issubset(reviewed_urls):
                     raise ValueError('閱讀輸出引用尚未納入條目審閱的來源')
             elif key in published:
                 raise ValueError('不適用條目不能同時當作已核對閱讀建議')
+            professional = review.get('professional_review')
+            if not isinstance(professional, dict) or professional.get('obtained') is not True or professional.get('status') != 'approved':
+                professional_pending.append(str(key))
             complete += 1
         except (ValueError, KeyError, TypeError, OSError, UnicodeError) as error:
             blockers.append(str(key) + ':' + str(error))
+    # 結構與來源核對完成後，仍須有明確的獨立專業審閱紀錄才能宣告出版就緒。
+    if entries and not blockers and professional_pending:
+        blockers.append('全書：獨立專業審閱尚未完成')
     return {
         'publication_ready': bool(entries) and not blockers,
         'publication_completed_entries': complete,

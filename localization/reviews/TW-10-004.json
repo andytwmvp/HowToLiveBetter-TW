@@ -1,0 +1,77 @@
+{
+  "id": "TW-10-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-004.md",
+  "target_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
+  "source_reviewed_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
+  "before_sha256": null,
+  "after_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
+  "source_bundle_path": "localization/tw-edition/sources/dating-20261227.json",
+  "source_bundle_sha256": "123b6c5d35752945a90e6fc6d402b6c0b642b0a703148c964a7c1b6149ff95a5",
+  "source_checks": [
+    {
+      "source_id": "tw10_quality_predictors_2020",
+      "title": "Joel等：伴侶關係品質追蹤研究",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32719123/",
+      "claim": "自評的伴侶投入、感謝與衝突等和當下關係品質相關，變化較難預測。",
+      "supporting_passage": "43組伴侶縱貫資料；關係特定預測因子包含感受到的伴侶承諾、感謝及衝突；品質變化難由基線自評預測。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "justice_113",
+      "title": "衛福部：113保護專線介紹",
+      "url": "https://dep.mohw.gov.tw/DOPS/cp-1183-6499-105.html",
+      "claim": "立即危險先撥110，家暴等可撥113求助。",
+      "supporting_passage": "113全年提供保護諮詢，立即人身危險先撥110。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "tw10_quality_predictors_2020",
+    "justice_113"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "研究發現感受到的伴侶承諾、感謝與衝突和關係品質有關。單次感受或問卷不能保證關係未來如何，也無須忍受暴力。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f39b453c3c03a5d1c2d736262bee34ba5d6c3073d84ddd98584d972f7899010b",
+  "frequency_assessment": "43組縱貫資料的自陳結果主要用於關聯分析，不能預測個人關係變化。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "98271609e47d5da1d217dbe371e6dbd772b507fdcb1fdd22457aaf4785caf5f5",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "關係好不好，主要看你自己在這段關係裡的感受，不是看對方條件",
+    "reader_content_decision": "評估關係時留意安全與相處感受",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

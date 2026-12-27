@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-021",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-021.md",
+  "target_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
+  "source_reviewed_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
+  "before_sha256": null,
+  "after_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-time-20261220.json",
+  "source_bundle_sha256": "ff25e468fa6f2aaaefe398b21c68a5d4d5057e406c1cd68739c6ffe1a058f75f",
+  "source_checks": [
+    {
+      "source_id": "ct_fitness_law",
+      "title": "運動部：健身中心定型化契約規範",
+      "url": "https://law.sports.gov.tw/LawContent.aspx?id=FL042360",
+      "claim": "健身中心契約規定三日以上審閱期，並規範費用、期限及終止退費。",
+      "supporting_passage": "編者摘要：健身中心契約規定三日以上審閱期，並規範費用、期限及終止退費。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    },
+    {
+      "source_id": "ct_fitness_guide",
+      "title": "教育部：健身會籍與教練課程契約提醒",
+      "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=9F235CDE85B2EDA3&sms=169B8E91BB75571F",
+      "claim": "會籍與教練課程應先閱讀契約，注意期限與退費。",
+      "supporting_passage": "編者摘要：會籍與教練課程應先閱讀契約，注意期限與退費。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "研究及個案不能直接推論所有人的效果或法律結果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "7d1091d9504359717a5a8205a71eb4b19da6046e7ae38e6cf231e2677e0c5461",
+  "source_ids": [
+    "ct_fitness_law",
+    "ct_fitness_guide"
+  ],
+  "frequency_assessment": "無可信台灣個人發生率可供推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "醫療、法律及生活實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之醫療、法律與生活實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "a3a53cbc5edbcd84cf08ee01478a5d7bfe8a67b67e61fec5a33a0ba056b7e357",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "健身房按次付費或短週期付費，除非有一年以上的穩定記錄",
+    "reader_content_decision": "健身會籍先試用，再比較長期預付",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個別費用、時間與需求評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "健身中心規範於2021年11月1日修正發布，2022年1月1日生效。教練服務另有規範。",
+    "promulgated_at": "2021-11-01",
+    "effective_at": "2022-01-01"
+  }
+}

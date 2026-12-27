@@ -1,0 +1,88 @@
+{
+  "id": "TW-10-008",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-008.md",
+  "target_sha256": "e91756d09951ff062ff1dca19116c14ec0d8a7befbe234f664ad6afec2dcb891",
+  "source_reviewed_sha256": "e91756d09951ff062ff1dca19116c14ec0d8a7befbe234f664ad6afec2dcb891",
+  "before_sha256": null,
+  "after_sha256": "e91756d09951ff062ff1dca19116c14ec0d8a7befbe234f664ad6afec2dcb891",
+  "source_bundle_path": "localization/tw-edition/sources/relationships-20261227.json",
+  "source_bundle_sha256": "a2707aee9165545b526cf373a412161da36913798648655fa2c5c19c38801438",
+  "source_checks": [
+    {
+      "source_id": "tw10_marriage_mortality_2011",
+      "title": "Roelfs等：未婚者死亡風險統合分析",
+      "url": "https://academic.oup.com/aje/article-abstract/174/4/379/137060",
+      "claim": "研究發現從未結婚與死亡風險有統計關聯，無法據此推論結婚能延壽。",
+      "supporting_passage": "95篇出版物的641項估計；較高品質多變項調整HR平均1.24，95%信賴區間1.19至1.30，差異隨年齡下降。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "tw10_marriage_mortality_2011"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "國際統合分析的追蹤期間與族群不同，不能把相對風險直接換成台灣個人的死亡機率。尚無可據此估計個人延壽年數的資料。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6d0e0a019f67edaeb06f77359c6264ac308b8c0d1fe68b5f2230e9fb2f042817",
+  "frequency_assessment": "95篇出版物的多變項調整HR品質較高估計為1.24（95%信賴區間1.19至1.30），比較從未結婚與目前已婚；為國際觀察研究，並非台灣發生率，仍有選擇與殘餘混雜。",
+  "statistics_assessed": [
+    {
+      "kind": "meta_analysis_hr",
+      "topic": "從未結婚與目前已婚者死亡風險比",
+      "value": 1.24,
+      "unit": "HR",
+      "period": "2011年發表",
+      "scope": "國際研究",
+      "population": "95篇出版物，641項風險估計",
+      "numerator": null,
+      "denominator": null,
+      "numerator_definition": "追蹤期間死亡事件及時間",
+      "denominator_definition": "各研究相應追蹤風險集",
+      "event_definition": "全因死亡",
+      "data_type": "觀察研究統合分析",
+      "source_ids": [
+        "tw10_marriage_mortality_2011"
+      ],
+      "accessed_at": "2026-12-27",
+      "limitations": "多變項調整且主觀品質較高的估計，95%信賴區間1.19至1.30；研究族群與追蹤不同，不能估計台灣個人壽命。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "f517e0faaa0d2ce878df8e6c30cf3f427eca5075441926e88dc21f3611110e35",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "把結婚的健康收益算進去，但按觀察性數據打折",
+    "reader_content_decision": "婚姻與健康研究要看關聯和限制",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

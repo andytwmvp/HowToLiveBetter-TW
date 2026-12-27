@@ -1,0 +1,112 @@
+{
+  "id": "TW-10-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-009.md",
+  "target_sha256": "73a9cdd3a35454507e30a7dcb4999a264aa50075c64e2981101c18a792e8b5c3",
+  "source_reviewed_sha256": "73a9cdd3a35454507e30a7dcb4999a264aa50075c64e2981101c18a792e8b5c3",
+  "before_sha256": null,
+  "after_sha256": "73a9cdd3a35454507e30a7dcb4999a264aa50075c64e2981101c18a792e8b5c3",
+  "source_bundle_path": "localization/tw-edition/sources/relationships-20261227.json",
+  "source_bundle_sha256": "a2707aee9165545b526cf373a412161da36913798648655fa2c5c19c38801438",
+  "source_checks": [
+    {
+      "source_id": "tw10_unpaid_care_2024",
+      "title": "衛福部：113年15至64歲婦女生活狀況調查",
+      "url": "https://www.mohw.gov.tw/dl-96609-c79fe586-f992-49e1-8ab8-add082022198.html",
+      "claim": "有配偶或同居伴侶婦女與其伴侶的無酬照顧時間可用來檢視分工，不能套用每個家庭。",
+      "supporting_passage": "113年婦女生活狀況調查，按婚姻狀況列無酬照顧時間；平均包含未從事者。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "rights_family10031",
+      "title": "民法第1003條之1",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1003-1&pcode=B0000001",
+      "claim": "家庭生活費用原則依經濟能力、家事勞動等分擔，相關債務夫妻負連帶責任。",
+      "supporting_passage": "第1003條之1列費用分擔與連帶責任，法律或契約另有約定者除外。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw10_gender_time_2024",
+      "title": "行政院性別圖像：無酬照顧時間",
+      "url": "https://www.bip.gov.tw/ws/Download.ashx?n=MjAyNuaAp%2BWIpeWcluWDj%2BWHuueJiOWTgS5wZGY%3D&u=L2JpcC9iaXAvNDMvcmVsbGZpbGVzLzgzMC85MDc2Ni82ZDE1MDE4Ni00NTlkLTRmYTAtYjI2Mi00NTYwOTMzNzY2ZDIucGRm",
+      "claim": "2024年有偶婦女與其配偶平均每日無酬照顧時間分別為4.41與1.72小時。",
+      "supporting_passage": "2024年有偶婦女平均4.41小時，配偶或同居伴侶1.72小時，包含未從事者。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀政府統計圖表與調查說明。"
+    }
+  ],
+  "source_ids": [
+    "tw10_unpaid_care_2024",
+    "rights_family10031",
+    "tw10_gender_time_2024"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "衛福部2024年調查顯示，有配偶或同居伴侶婦女與其伴侶平均每日無酬照顧時間為4.41與1.72小時。這是群體平均，包含未從事者，不能當成每戶應分配的時數。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a5e23302423c340fdcc0323e3b31b4cda087e90dce5a423e130ab94c54e4920d",
+  "frequency_assessment": "2024年台灣15至64歲婦女生活狀況抽樣調查，觀察有配偶或同居伴侶婦女與其伴侶；每日平均無酬照顧時間含零值，分子為加權時間，分母為相應調查對象，非全體居民或個人應負時數。",
+  "statistics_assessed": [
+    {
+      "kind": "sample_survey_mean",
+      "topic": "有偶婦女與伴侶無酬照顧時間",
+      "value": {
+        "women": 4.41,
+        "partners": 1.72
+      },
+      "unit": "小時／日",
+      "period": "2024年",
+      "scope": "臺灣",
+      "population": "15至64歲有配偶或同居伴侶婦女及其伴侶",
+      "numerator": null,
+      "denominator": null,
+      "numerator_definition": "加權每日無酬照顧時間",
+      "denominator_definition": "相應調查對象，包含零值",
+      "event_definition": "家務、照顧與志願服務等無酬照顧",
+      "data_type": "抽樣調查及官方彙整",
+      "source_ids": [
+        "tw10_unpaid_care_2024",
+        "tw10_gender_time_2024"
+      ],
+      "accessed_at": "2026-12-27",
+      "limitations": "群體平均不代表個別家庭，伴侶資料依調查蒐集方式；不同年份須核對問項。"
+    }
+  ],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "d0d3aee0afa05ae7576919807c39eb79fa99847c9ad8d5bc3d50d09d4a9ef6ad",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "時間賬按「無酬勞動」算，談清分工再領證",
+    "reader_content_decision": "婚前一起盤點家務與照顧時間",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

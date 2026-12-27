@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-025",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-025.md",
+  "target_sha256": "946c5a874d682742d328297503ce59ec4441c2c1bb36c9380a3733f32f69745c",
+  "source_reviewed_sha256": "946c5a874d682742d328297503ce59ec4441c2c1bb36c9380a3733f32f69745c",
+  "before_sha256": null,
+  "after_sha256": "946c5a874d682742d328297503ce59ec4441c2c1bb36c9380a3733f32f69745c",
+  "source_bundle_path": "localization/tw-edition/sources/household-finance-20261220.json",
+  "source_bundle_sha256": "f556fe906522946ff5a32f5d73f1004e101a3d430d608296cb78b31542e926b8",
+  "source_checks": [
+    {
+      "source_id": "hf_insurance",
+      "title": "金管會：保險法",
+      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL006746",
+      "claim": "保險契約的要保人、被保險人與受益人有不同角色，給付須依契約與法律。",
+      "supporting_passage": "編者摘要：保險契約的要保人、被保險人與受益人有不同角色，給付須依契約與法律。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關與專業資料。"
+    },
+    {
+      "source_id": "hf_insurance_guide",
+      "title": "保險事業發展中心：保障型保險",
+      "url": "https://www.tii.org.tw/tii/insurance/insurance7/index.html",
+      "claim": "保障型保險以個人及家庭風險管理為目的，包含壽險、傷害與醫療保障等。",
+      "supporting_passage": "編者摘要：保障型保險以個人及家庭風險管理為目的，包含壽險、傷害與醫療保障等。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關與專業資料。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "個人資格、稅負及契約給付需依實際資料確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "c2d9f7c8cfcdf54212935b464f6a9673b165617defedd5bcd13872094191a827",
+  "source_ids": [
+    "hf_insurance",
+    "hf_insurance_guide"
+  ],
+  "frequency_assessment": "本篇為制度與決策說明，未使用個人發生率推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "稅務、法律及金融實務仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之稅務、法律與金融實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "a5e895e8ebf6188116c2931dfa518e463dd1f30991ad569109997f053d865db9",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "保險優先買消費型，把「返還」「分紅」當作不保證的部分",
+    "reader_content_decision": "保險先評估保障缺口再比較儲蓄需求",
+    "excluded_original_content": "不套用原作制度或固定收益假設。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個人資格、預算與實際費用評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行規定及個案適用條件查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

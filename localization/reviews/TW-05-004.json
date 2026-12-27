@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-004",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-004.md",
+  "target_sha256": "1d91c2ef710ebdb61330b192b4178eb92000b243b09a053d94a555587f15b7d9",
+  "source_reviewed_sha256": "1d91c2ef710ebdb61330b192b4178eb92000b243b09a053d94a555587f15b7d9",
+  "before_sha256": null,
+  "after_sha256": "1d91c2ef710ebdb61330b192b4178eb92000b243b09a053d94a555587f15b7d9",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-time-20261220.json",
+  "source_bundle_sha256": "ff25e468fa6f2aaaefe398b21c68a5d4d5057e406c1cd68739c6ffe1a058f75f",
+  "source_checks": [
+    {
+      "source_id": "ct_telecom_ncc",
+      "title": "NCC：電信消費爭議申訴流程",
+      "url": "https://api.ncc.gov.tw/chncc/app/artwebsite?id=450&module=artwebsite&serno=null",
+      "claim": "先向業者申訴，未獲妥處可向電消中心申訴及依條件申請調處。",
+      "supporting_passage": "編者摘要：先向業者申訴，未獲妥處可向電消中心申訴及依條件申請調處。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    },
+    {
+      "source_id": "ct_telecom_case",
+      "title": "彰化地院114年度小上字第26號",
+      "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=CHDV%2C114%2C%E5%B0%8F%E4%B8%8A%2C26%2C20260407%2C1",
+      "claim": "個案契約約定設備及優惠補貼款按剩餘日數計算，個案認定不能套用所有合約。",
+      "supporting_passage": "編者摘要：個案契約約定設備及優惠補貼款按剩餘日數計算，個案認定不能套用所有合約。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "研究及個案不能直接推論所有人的效果或法律結果。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3442bff837894411c0e50b3c4d4d540a55205a9ff4994a6a1f585a32a1d06f3c",
+  "source_ids": [
+    "ct_telecom_ncc",
+    "ct_telecom_case"
+  ],
+  "frequency_assessment": "無可信台灣個人發生率可供推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "醫療、法律及生活實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之醫療、法律與生活實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "2f33c721a4526dbf56a96c751f0a8585ee538667e81eb1e58510f2829b79dfa7",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "每年重算一次手機和寬帶套餐，用不上的降檔，運營商不給轉就投訴",
+    "reader_content_decision": "電信方案先比較用量與合約總成本",
+    "excluded_original_content": "避免將方法描述為普遍有效。",
+    "reason": "依研究與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個別費用、時間與需求評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行來源及個案適用條件查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "TW-11-019",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-019.md",
+  "target_sha256": "7b59ce92b7c827fe68f0e024fb99cc1ebb509df24ae25b0e0b0ff7dc05ee430a",
+  "source_reviewed_sha256": "7b59ce92b7c827fe68f0e024fb99cc1ebb509df24ae25b0e0b0ff7dc05ee430a",
+  "before_sha256": null,
+  "after_sha256": "7b59ce92b7c827fe68f0e024fb99cc1ebb509df24ae25b0e0b0ff7dc05ee430a",
+  "source_bundle_path": "localization/tw-edition/sources/speech-digital-law-20261227.json",
+  "source_bundle_sha256": "d182939d7a053a026ca2cb2e7b4d7f45a79908d8a3a86ce6892109711617509e",
+  "source_checks": [
+    {
+      "source_id": "law11_api_terms",
+      "title": "OpenAI Services Agreement（供應商契約例）",
+      "url": "https://openai.com/policies/services-agreement/",
+      "claim": "供應商對帳號、API金鑰及應用整合的允許範圍須依契約核對。",
+      "supporting_passage": "服務協議區分客戶應用程式與帳號憑證，並限制向第三方買賣或移轉API金鑰。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "production_privacy19",
+      "title": "個人資料保護法第19條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=I0050021",
+      "claim": "非公務機關蒐集或處理個資須有特定目的並符合規定情形。",
+      "supporting_passage": "第19條列舉合法蒐集或處理事由，一般可得來源仍有當事人重大利益例外。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "production_privacy20",
+      "title": "個人資料保護法第20條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=I0050021",
+      "claim": "非公務機關利用個資原則須在特定目的必要範圍內。",
+      "supporting_passage": "第20條規範特定目的利用及目的外利用的例外，並有行銷拒絕規定。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "law09_copyright261",
+      "title": "著作權法第26條之一",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=26-1&pcode=J0070017",
+      "claim": "著作人原則上專有公開傳輸其著作之權利。",
+      "supporting_passage": "第26條之一規定著作人之公開傳輸權，另有表演人之規範。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "law09_copyright65",
+      "title": "著作權法第65條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=65&pcode=J0070017",
+      "claim": "合理使用須依利用目的、著作性質、比例及市場影響等判斷。",
+      "supporting_passage": "第65條列出合理使用判斷的四項基準，並規定合理使用不構成著作財產權侵害。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "law11_api_terms",
+    "production_privacy19",
+    "production_privacy20",
+    "law09_copyright261",
+    "law09_copyright65"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分法律要件及個案限制。",
+  "limits": [
+    "不同供應商條款各異。以 OpenAI 為例，服務協議限制向第三方買賣或移轉 API 金鑰。未取得授權勿宣稱官方代理；侵權、詐欺與違反個資規定須依各自要件判斷。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "a1809e618c4fab5fdfccd1ce4c26717e0e414bae0dcf91f32011445ecb991e96",
+  "frequency_assessment": "供應商條款及法律規定不能推算轉售業務遭查處的機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待法律或資安專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及資安依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "6ca7ec8f32e79d6bc4a0001dd1dd4d9a9baf1c9a0edf8c1dee21a950e68d1365",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依台灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣法律與服務條件調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "不搭「AI 中轉站」低價轉賣境外大模型接口：上海已有站長被刑事拘留",
+    "reader_content_decision": "提供 AI 服務前確認供應商授權與資料責任",
+    "excluded_original_content": "不套用外地刑責或將所有行為一概認定違法。",
+    "reason": "依台灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個案、服務契約及法律扶助資格評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "查閱現行條文；個資法部分修正尚未施行，應以適用時點之規定為準。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

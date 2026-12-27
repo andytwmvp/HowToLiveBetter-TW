@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-027",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-027.md",
+  "target_sha256": "ce1e43f59bbc84757d7052a857024b6fb9952e3bf20ba520a1cf50b1437a4386",
+  "source_reviewed_sha256": "ce1e43f59bbc84757d7052a857024b6fb9952e3bf20ba520a1cf50b1437a4386",
+  "before_sha256": null,
+  "after_sha256": "ce1e43f59bbc84757d7052a857024b6fb9952e3bf20ba520a1cf50b1437a4386",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-savings-20261220.json",
+  "source_bundle_sha256": "9b338b1e0d03181967923da4a6b9a2d1519cbe71833f0fced7f76b6da7bf017c",
+  "source_checks": [
+    {
+      "source_id": "cs_cdic",
+      "title": "中央存保公司：保額試算與保障範圍",
+      "url": "https://www.cdic.gov.tw/main_estimate/index.aspx",
+      "claim": "同一存款人在同一要保機構的受保存款本金及利息合計最高新臺幣300萬元，非存款商品不在此限額內保障。",
+      "supporting_passage": "編者摘要：同一存款人在同一要保機構的受保存款本金及利息合計最高新臺幣300萬元，非存款商品不在此限額內保障。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或研究證據整理。"
+    },
+    {
+      "source_id": "cs_cdic_policy",
+      "title": "中央存保公司：最高保額政策",
+      "url": "https://www.cdic.gov.tw/main_ch/docDetail.aspx?docid=57&pid=40&uid=40",
+      "claim": "最高保額自2011年1月1日起為新臺幣300萬元。",
+      "supporting_passage": "編者摘要：最高保額自2011年1月1日起為新臺幣300萬元。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關或研究證據整理。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "個別契約及研究範圍不同，不能推算個人風險。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "b21dcc4ab61706e570275d15387305e0c2bdd12f340adb39f043c7b149d5ec24",
+  "source_ids": [
+    "cs_cdic",
+    "cs_cdic_policy"
+  ],
+  "frequency_assessment": "未取得可推算台灣個人發生率的資料。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "金融及法律實務適用性仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之金融與法律實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "ca3a41d4d4eadbcde31d609f6d294a5c43ff7c3d7f12a7a5cfe9c251785dcf14",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "先存出 3 到 6 個月生活費的應急金，放在隨時能取的地方",
+    "reader_content_decision": "急用金先看支出與可隨時動用的金額",
+    "excluded_original_content": "不將原作個案或制度直接套用。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個別費用、時間與需求評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行來源及個案適用條件查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

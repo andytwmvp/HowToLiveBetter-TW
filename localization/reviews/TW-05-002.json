@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-002",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-20",
+  "review_due_at": "2027-03-20",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-002.md",
+  "target_sha256": "f10d733d218c328cfbeb66a0cf5fa66a91c2be0cd5cc07add7227a1025b33442",
+  "source_reviewed_sha256": "f10d733d218c328cfbeb66a0cf5fa66a91c2be0cd5cc07add7227a1025b33442",
+  "before_sha256": null,
+  "after_sha256": "f10d733d218c328cfbeb66a0cf5fa66a91c2be0cd5cc07add7227a1025b33442",
+  "source_bundle_path": "localization/tw-edition/sources/household-finance-20261220.json",
+  "source_bundle_sha256": "f556fe906522946ff5a32f5d73f1004e101a3d430d608296cb78b31542e926b8",
+  "source_checks": [
+    {
+      "source_id": "hf_tax",
+      "title": "財政部：綜所稅申報時間及方式",
+      "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/file-procedure/jR3zAG1",
+      "claim": "通常五月申報上一年度所得，截止日依法展延時以公告為準，試算資料仍須自行核對。",
+      "supporting_passage": "編者摘要：通常五月申報上一年度所得，截止日依法展延時以公告為準，試算資料仍須自行核對。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關與專業資料。"
+    },
+    {
+      "source_id": "hf_taxdate",
+      "title": "北區國稅局：114年度結算申報服務",
+      "url": "https://www.ntbna.gov.tw/singlehtml/374fe8c4b18e48c691a6806ac02b9984?cntId=baab5ebb8d2440bca00469010d0d69ce",
+      "claim": "114年度所得於115年5月1日至6月1日申報。",
+      "supporting_passage": "編者摘要：114年度所得於115年5月1日至6月1日申報。",
+      "accessed_at": "2026-12-20",
+      "retrieval_method": "查閱主管機關與專業資料。"
+    }
+  ],
+  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "review_method": "核對原題、來源與適用限制。",
+  "limits": [
+    "個人資格、稅負及契約給付需依實際資料確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "021952330c89c2f79c0a8bc8e8eb49c59f4a0adc6f60ee3b16dfdb79933a0efd",
+  "source_ids": [
+    "hf_tax",
+    "hf_taxdate"
+  ],
+  "frequency_assessment": "本篇為制度與決策說明，未使用個人發生率推估。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "稅務、法律及金融實務仍待相應專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "依主題之稅務、法律與金融實務"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "f1a4f14cc683f56ad195258e1fe9da5e7bc30c6de37257900e97ece1b0ea675f",
+  "prior_structured_draft_review": "已核對結構化草稿，依來源獨立撰寫，保留舊草稿。",
+  "topic_fidelity_assessment": "保留原題核心並補充適用限制。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "每年三月到六月做一次個稅彙算，專項附加扣除該填的填",
+    "reader_content_decision": "五月報稅先核對所得與扣除資料",
+    "excluded_original_content": "不套用原作制度或固定收益假設。",
+    "reason": "依來源與台灣生活情境獨立說明。"
+  },
+  "cost_time_benefit_assessment": "依個人資格、預算與實際費用評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-20",
+    "assessment": "依所列現行規定及個案適用條件查核。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

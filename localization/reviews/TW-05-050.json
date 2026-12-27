@@ -1,0 +1,87 @@
+{
+  "id": "TW-05-050",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-050.md",
+  "target_sha256": "80a1877f53f550cef90b9ce34ddb07edbb7d068ce44dd13b8aeace8629313c02",
+  "source_reviewed_sha256": "80a1877f53f550cef90b9ce34ddb07edbb7d068ce44dd13b8aeace8629313c02",
+  "before_sha256": null,
+  "after_sha256": "80a1877f53f550cef90b9ce34ddb07edbb7d068ce44dd13b8aeace8629313c02",
+  "source_bundle_path": "localization/tw-edition/sources/vehicle-investment-20261227.json",
+  "source_bundle_sha256": "3fb2dd5ca834a5e6bc3dc89680ddb1f7d4cd4fcbb5a742dfbf1bea15732a670f",
+  "source_checks": [
+    {
+      "source_id": "tw05_travel_contract_20261227",
+      "title": "交通部觀光署：國外旅遊定型化契約範本",
+      "url": "https://admin.taiwan.net.tw/fapi/ArtFile?c=2&id=2756&type=Regulation",
+      "claim": "購物行程應預先載明，特定購物品價格與品質不相當或有瑕疵時，可於受領後一個月內請求協助。",
+      "supporting_passage": "2023年9月8日修正、9月15日生效；第三十二條列購物與瑕疵處理。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_travel_civil_20261227",
+      "title": "民法第514條之11",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=514-11&pcode=B0000001",
+      "claim": "旅遊營業人安排特定場所購物且物品有瑕疵，旅客得於受領後一個月內請求協助處理。",
+      "supporting_passage": "第514條之11規定請求協助的條件與期限。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_complaint_20261227",
+      "title": "行政院消費者保護會：消費爭議處理程序",
+      "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+      "claim": "消費爭議可向業者申訴或撥1950諮詢，未妥處可再申訴及調解。",
+      "supporting_passage": "頁面列1950服務時段、業者15日內妥處及第二次申訴與調解。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分適用範圍與限制。",
+  "limits": [
+    "民法對旅行業安排特定場所購物且商品有瑕疵另有一個月內請求協助的規定。協助不等於保證退貨或旅行社墊款，境外店家責任及運費須另確認。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "6798a917c62b579d134249eed56a838eab37294e0d160c35ba87afbf04e9c90d",
+  "source_ids": [
+    "tw05_travel_contract_20261227",
+    "tw05_travel_civil_20261227",
+    "tw05_complaint_20261227"
+  ],
+  "frequency_assessment": "申訴案件數不能代表跟團購物糾紛的個人發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待相應專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融／法律／交通依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "58322685cecabab231c01a2e05d947b592a34078bf826e01b281910d452f3a90",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依臺灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，補充臺灣適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "跟團遊被導遊帶進沒約定的購物店買了東西，回來 30 天內找旅行社退貨，貨款讓旅行社先墊",
+    "reader_content_decision": "跟團購物有爭議先保存行程與收據",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依臺灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求、契約及適用條件評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "國外旅遊定型化契約範本於2023-09-08修正，2023-09-15生效。",
+    "promulgated_at": "2023-09-08",
+    "effective_at": "2023-09-15"
+  }
+}

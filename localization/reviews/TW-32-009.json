@@ -1,0 +1,97 @@
+{
+  "id": "TW-32-009",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch32/TW-32-009.md",
+  "target_sha256": "da17542008f5ba869d4b9a5aa084ce267fb3e0c0757815b06442b05fa6b78e75",
+  "source_reviewed_sha256": "da17542008f5ba869d4b9a5aa084ce267fb3e0c0757815b06442b05fa6b78e75",
+  "before_sha256": null,
+  "after_sha256": "da17542008f5ba869d4b9a5aa084ce267fb3e0c0757815b06442b05fa6b78e75",
+  "source_bundle_path": "localization/tw-edition/sources/study-entrepreneur-20261227.json",
+  "source_bundle_sha256": "c75cb3366f6931f992f6ee2f77897e5f8ec2b8d33542c9fea743532f76d29d6e",
+  "source_checks": [
+    {
+      "source_id": "tw32_degree_law",
+      "title": "教育部：大學辦理國外學歷採認辦法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0030039",
+      "claim": "國外學歷採認由受理學校依規定審查，驗證、查證與採認各有不同用途。",
+      "supporting_passage": "第3至5、8至12條定義程序、學校審查及用人或考試機構得參照辦理；第13條自發布日施行。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw32_boca_degree",
+      "title": "外交部領事事務局：返台後辦理學歷驗證",
+      "url": "https://www.boca.gov.tw/cp-43-331-ab371-1.html",
+      "claim": "文件需用機關要求驗證時，原則向管轄駐外館處申請，部分館處有返台後影本辦法。",
+      "supporting_passage": "領務局說明原則持正本申辦；部分館處在可受理前提下接受經領務局註記之影本。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw32_boca_copy",
+      "title": "外交部領事事務局：學歷正影本相符應備資料",
+      "url": "https://www.boca.gov.tw/cp-175-358-0dce7-1.html",
+      "claim": "申辦學歷正影本相符須備學歷正本、影本及身分證件。",
+      "supporting_passage": "2026年7月8日更新之應備資料列學歷正本、影本二份及身分證件正影本，另有姓名佐證情形。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw32_school_reference",
+      "title": "教育部：外國大學校院參考名冊",
+      "url": "https://depart.moe.edu.tw/ed2500/News_Content.aspx?n=E8380E03A0E16960&s=28895A49A0DCF336&sms=D2E10027BB4EC183",
+      "claim": "外國大學參考名冊供選校參考，並非學歷認可名冊。",
+      "supporting_passage": "教育部2026年12月3日公告名冊用途，原則每年更新一次，採認由各主管機關依規定個案辦理。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "tw32_degree_law",
+    "tw32_boca_degree",
+    "tw32_boca_copy",
+    "tw32_school_reference"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "各館處文件、費用與時間不同，查證可能延長。教育部參考名冊供選校參考，學歷仍須由受理單位依用途與規定認定。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3fc6a81418028c1cbe8b5579aeb8f0451f7139d0c3b8482f6a7f72953264b2b4",
+  "frequency_assessment": "無全國統一的個案處理天數；應向實際受理單位確認，不能套用其他地區的工作天數。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "57a7a93a981b6825391ca50a19792846826f1964db183f169bc1607f36e8be18",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "回國前留出認證時間：留服認證要 10 到 20 個工作日",
+    "reader_content_decision": "返台使用國外學歷前先確認驗證與採認",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "2014年8月5日修正；第13條規定自發布日施行。個案依受理用途及其他適用規定確認。",
+    "promulgated_at": "2014-08-05",
+    "effective_at": null
+  }
+}
