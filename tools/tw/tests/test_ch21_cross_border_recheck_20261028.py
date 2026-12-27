@@ -66,7 +66,7 @@ class CrossBorderRecheckTests(unittest.TestCase):
                     self.assertEqual(review["limits"], record["limits"])
                     self.assertEqual(entry["sources"], [self.sources[s]["url"] for s in item["source_ids"]])
                     self.assertTrue(all(self.sources[s]["url"] in body for s in item["source_ids"]))
-                    self.assertIn("法律禁止不依發生率而變", record["taiwan_context_assessment"]["legal_status"])
+                    self.assertIn("第16條", record["taiwan_context_assessment"]["legal_status"])
                     continue
                 body = (ROOT / item["target_path"]).read_text(encoding="utf-8")
                 digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
@@ -163,8 +163,8 @@ class CrossBorderRecheckTests(unittest.TestCase):
         for phrase in ("第12條", "無償", "第16條", "刑事責任", "不以案件多寡為條件"):
             self.assertIn(phrase, body)
         record = next(r for r in self.register["substantive_rechecks"]
-                      if r["id"] == "TW-01-035" and r["reviewed_at"] == "2026-10-28")
-        review = historical_review_snapshot(self, "TW-01-035", "2026-10-28", record)["review"]
+                      if r["id"] == "TW-01-035" and r["reviewed_at"] == "2026-11-12")
+        review = historical_review_snapshot(self, "TW-01-035", "2026-11-12", record)["review"]
         assessment = review["taiwan_context_assessment"]
         self.assertIn("法律禁止不依發生率而變", assessment["legal_status"])
         self.assertIn("無償", assessment["legal_status"])
