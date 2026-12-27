@@ -1,0 +1,97 @@
+{
+  "id": "TW-11-001",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-001.md",
+  "target_sha256": "4bda6f1c90d99e7fe54470cc108fdbe74c4f5d1f6484d9652cfedb333b750e50",
+  "source_reviewed_sha256": "4bda6f1c90d99e7fe54470cc108fdbe74c4f5d1f6484d9652cfedb333b750e50",
+  "before_sha256": null,
+  "after_sha256": "4bda6f1c90d99e7fe54470cc108fdbe74c4f5d1f6484d9652cfedb333b750e50",
+  "source_bundle_path": "localization/tw-edition/sources/speech-digital-law-20261227.json",
+  "source_bundle_sha256": "d182939d7a053a026ca2cb2e7b4d7f45a79908d8a3a86ce6892109711617509e",
+  "source_checks": [
+    {
+      "source_id": "law11_criminal358",
+      "title": "刑法第358條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=358&pcode=C0000001",
+      "claim": "無故入侵他人電腦或相關設備有刑事規定。",
+      "supporting_passage": "第358條規定無故入侵的構成要件。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "law11_criminal359",
+      "title": "刑法第359條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=359&pcode=C0000001",
+      "claim": "無故取得、刪除或變更電磁紀錄致生損害有刑事規定。",
+      "supporting_passage": "第359條要求無故取得、刪除或變更及致生損害。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "justice_crim95",
+      "title": "刑事訴訟法第95條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=95&pcode=C0010001",
+      "claim": "訊問被告前應告知緘默、選任辯護人等權利。",
+      "supporting_passage": "第95條列出告知事項及表示已選任辯護人時停止訊問的原則與例外。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "law11_laf",
+      "title": "法律扶助基金會：檢警訊問律師到場陪同",
+      "url": "https://www.laf.org.tw/service-project-detail/19",
+      "claim": "符合專案資格者可撥02-2559-2119申請檢警訊問律師陪同。",
+      "supporting_passage": "服務頁說明24小時專線、申請資格與須提供的案件及聯絡資訊。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "law11_criminal358",
+    "law11_criminal359",
+    "justice_crim95",
+    "law11_laf"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分法律要件及個案限制。",
+  "limits": [
+    "客戶不提告或保證賠償不能排除所有責任。符合檢警陪訊專案資格者可撥法扶02-2559-2119，服務資格依專案規定；私人委任律師費用先詢問。不要自行登入客戶系統蒐證。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "b3ea479b8b06363c68b697e21e02dddc40444568cdf3f497209fc9df2b894738",
+  "frequency_assessment": "是否涉刑責取決於行為、授權及證據，無法據接案件數推算個人風險。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待法律或資安專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及資安依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "bc2b67686dbf69695936e7fbab2e5d4a6e8a9a4f810c41407da7cdb962c79d9e",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依台灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣法律與服務條件調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "動手前先問一句：廠商、平臺、公司會不會去報案；被追究後馬上找刑事律師",
+    "reader_content_decision": "接案前核對用途與授權，遇偵查先確認權利",
+    "excluded_original_content": "不套用外地刑責或將所有行為一概認定違法。",
+    "reason": "依台灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個案、服務契約及法律扶助資格評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "查閱現行條文；個資法部分修正尚未施行，應以適用時點之規定為準。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

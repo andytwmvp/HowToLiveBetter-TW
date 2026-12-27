@@ -1,0 +1,97 @@
+{
+  "id": "TW-11-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch11/TW-11-011.md",
+  "target_sha256": "e63184a32c60607b4235ceba3485ade9c9e720d9b804aeb5b353b06be595a291",
+  "source_reviewed_sha256": "e63184a32c60607b4235ceba3485ade9c9e720d9b804aeb5b353b06be595a291",
+  "before_sha256": null,
+  "after_sha256": "e63184a32c60607b4235ceba3485ade9c9e720d9b804aeb5b353b06be595a291",
+  "source_bundle_path": "localization/tw-edition/sources/speech-digital-law-20261227.json",
+  "source_bundle_sha256": "d182939d7a053a026ca2cb2e7b4d7f45a79908d8a3a86ce6892109711617509e",
+  "source_checks": [
+    {
+      "source_id": "law11_telecom",
+      "title": "電信管理法第5條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=K0060111",
+      "claim": "經營電信服務是否須登記及負擔義務須依服務型態判斷。",
+      "supporting_passage": "第5條規定電信事業登記情形；其他業務與網路設置另有規定。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "law11_criminal358",
+      "title": "刑法第358條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=358&pcode=C0000001",
+      "claim": "無故入侵他人電腦或相關設備有刑事規定。",
+      "supporting_passage": "第358條規定無故入侵的構成要件。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "production_privacy20",
+      "title": "個人資料保護法第20條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=I0050021",
+      "claim": "非公務機關利用個資原則須在特定目的必要範圍內。",
+      "supporting_passage": "第20條規範特定目的利用及目的外利用的例外，並有行銷拒絕規定。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "law11_security",
+      "title": "資通安全署：個資與資安防護提醒",
+      "url": "https://moda.gov.tw/ACS/press/news/press/21422",
+      "claim": "降低個資暴露並維持系統安全可減少資安風險。",
+      "supporting_passage": "資安署新聞稿提醒更新修補、通知及個資最小化。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "law11_telecom",
+    "law11_criminal358",
+    "production_privacy20",
+    "law11_security"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分法律要件及個案限制。",
+  "limits": [
+    "VPN 不保證匿名，也不讓詐欺、侵權或越權存取合法。若經營對外服務，須依實際服務型態確認電信登記及其他義務；台灣並無一律禁止使用 VPN 的規定。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "4bffe5590f9fa263155d83d566f0aade56eda8d50976658cca84cd62b713e5f6",
+  "frequency_assessment": "法規及服務說明無法估算使用 VPN 遭遇資安事件的個人機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待法律或資安專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "法律及資安依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "a0b5ff1ed6e4d8296e95b1c9b9c47a975f213b5c19342300db93843ef82e9108",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依台灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣法律與服務條件調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "不賣翻牆工具、VPN 賬號，不替人搭這類節點",
+    "reader_content_decision": "使用 VPN 前確認服務、資料與所在地規範",
+    "excluded_original_content": "不套用外地刑責或將所有行為一概認定違法。",
+    "reason": "依台灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個案、服務契約及法律扶助資格評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "查閱現行條文；個資法部分修正尚未施行，應以適用時點之規定為準。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
