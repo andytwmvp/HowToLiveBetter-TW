@@ -395,7 +395,7 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                 self.assertEqual(article, item["body"])
                 self.assertEqual(row["previous_body"], prior_item["body"])
                 self.assertEqual(row["before_sha256"], sha256(prior_item["body"].encode("utf-8")))
-                self.assertEqual(review["target_sha256"], body_sha)
+                self.assertEqual(review["target_sha256"], row["after_sha256"] if row["id"] == "TW-13-027" else body_sha)
                 if row["id"] in {"TW-13-027", "TW-NAV-011"}:
                     _historical_before, historical_reviewed = assert_historical_recheck_record(
                         self, row["id"], row
