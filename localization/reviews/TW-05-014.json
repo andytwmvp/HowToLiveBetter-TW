@@ -1,0 +1,87 @@
+{
+  "id": "TW-05-014",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-014.md",
+  "target_sha256": "7138b90e87fc326f505c9ae7d995889e415819c1604d5f5f10d17f52db94f6a2",
+  "source_reviewed_sha256": "7138b90e87fc326f505c9ae7d995889e415819c1604d5f5f10d17f52db94f6a2",
+  "before_sha256": null,
+  "after_sha256": "7138b90e87fc326f505c9ae7d995889e415819c1604d5f5f10d17f52db94f6a2",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-health-20261227.json",
+  "source_bundle_sha256": "5377f494b8705524ce0ed6f24c2e80b300fa2df37683628eaeccab3aa79f1673",
+  "source_checks": [
+    {
+      "source_id": "tw05_water_taipei_20261227",
+      "title": "臺北自來水事業處：水龍頭的自來水可以直接喝嗎",
+      "url": "https://www.water.gov.taipei/News_Content.aspx?n=20FD034365D9809C&s=ACBB0EB7E20A1653&sms=87415A8B9CE81B16",
+      "claim": "臺北供水處說明供水監測及建築物水池水塔維護對水質的影響；此說明限其供水範圍。",
+      "supporting_passage": "頁面說明北水處供水監測、水塔清潔及家用濾水器維護。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_water_storm_20261227",
+      "title": "環境部：颱風豪雨後飲水安全",
+      "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14042",
+      "claim": "豪雨後水黃濁有異味先停飲，改用包裝水並洽供水事業；浸水設備須清潔消毒確認安全。",
+      "supporting_passage": "環境部列停復水後觀察、暫停飲用與受汙染設備清潔，以及井水山泉水停用。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_water_chem_20261227",
+      "title": "美國CDC：自來水化學汙染",
+      "url": "https://www.cdc.gov/drinking-water/causes/chemicals-that-can-contaminate-tap-water.html",
+      "claim": "煮沸不能去除水中化學汙染物；疑似汙染應洽供水或衛生單位。",
+      "supporting_passage": "CDC化學汙染說明明列煮沸不能去除化學物質，並建議聯絡供水單位。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分適用範圍與限制。",
+  "limits": [
+    "依主管機關指示煮沸飲水；煮沸不能去除化學汙染或重金屬。井水與山泉水災後先停飲，確認安全再用。比較自來水、瓶裝水及濾芯清洗更換的成本，避免為省錢飲用不明水源。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "7cd09d35a53318c748b31d1979f03c8b988ed26a45cd512348fabf7a8f8de500",
+  "source_ids": [
+    "tw05_water_taipei_20261227",
+    "tw05_water_storm_20261227",
+    "tw05_water_chem_20261227"
+  ],
+  "frequency_assessment": "供水說明限臺北供水範圍，災後風險隨地點與設備而異，不能以單一地區推估全台汙染率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待相應專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "消費法律／公共衛生／藥事依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "ad42ac6ad8ea561b9d3d1890982df9f0e6783fc1c91c6dca01c266d941954128",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依臺灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，補充臺灣適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "喝燒開的自來水，不常年訂飲水機用的桶裝水、買瓶裝水",
+    "reader_content_decision": "飲水先看水源與設備，災後異常改用安全水",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依臺灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求、契約及適用條件評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "查閱現行法規或主管機關說明；適用時點依正式規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

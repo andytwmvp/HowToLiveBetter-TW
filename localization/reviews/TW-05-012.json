@@ -1,0 +1,87 @@
+{
+  "id": "TW-05-012",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-012.md",
+  "target_sha256": "2da8c53834512a24fee1b033ff2df292a74231f12776ac693e9d6f1b69668274",
+  "source_reviewed_sha256": "2da8c53834512a24fee1b033ff2df292a74231f12776ac693e9d6f1b69668274",
+  "before_sha256": null,
+  "after_sha256": "2da8c53834512a24fee1b033ff2df292a74231f12776ac693e9d6f1b69668274",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-health-20261227.json",
+  "source_bundle_sha256": "5377f494b8705524ce0ed6f24c2e80b300fa2df37683628eaeccab3aa79f1673",
+  "source_checks": [
+    {
+      "source_id": "tw05_generic_fda_20261227",
+      "title": "食藥署：學名藥，一樣有效",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t622783",
+      "claim": "臺灣核准學名藥有品質、安全與療效審查，生體相等性支持與原廠藥比較；用藥疑問請醫師藥師評估。",
+      "supporting_passage": "食藥署說明主成分、劑量、劑型及生體相等性，並提醒依醫囑與藥袋使用。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_be_rule_20261227",
+      "title": "藥品生體可用率及生體相等性試驗作業準則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030065",
+      "claim": "生體相等性是在適當研究設計與相同條件下比較生體可用率；試驗要求依藥品規定。",
+      "supporting_passage": "定義藥劑相等品、替代品及生體相等性，並列部分試驗免除條件。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_drug_lookup_20261227",
+      "title": "食藥署：如何查詢藥品許可證",
+      "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=3995&sid=2161",
+      "claim": "食藥署提供藥品許可證查詢入口；藥品替換仍須詢問醫師藥師。",
+      "supporting_passage": "頁面指引至食藥署藥品許可證查詢系統。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分適用範圍與限制。",
+  "limits": [
+    "不可自行換藥或因價格停藥。特殊劑型、個人病況或需密切監測的藥物，應由醫療團隊評估。中國集採中選與一致性評價不能代替臺灣核准資料。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "eebb20ea62d7180c1915837924cabbbeab0067b2d7b063645ba9bd318fca8370",
+  "source_ids": [
+    "tw05_generic_fda_20261227",
+    "tw05_be_rule_20261227",
+    "tw05_drug_lookup_20261227"
+  ],
+  "frequency_assessment": "生體相等性是特定試驗與審查標準，不能把統計信賴區間解讀成每位患者的療效百分比。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待相應專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "消費法律／公共衛生／藥事依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "fa44e006d3d4869ab54992dc4a7ead8a57e8b9b5972cde670587699c210033cd",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依臺灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，補充臺灣適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "優先選通過一致性評價的仿製藥和集採中選藥",
+    "reader_content_decision": "學名藥先確認核准資料，換藥請醫師藥師評估",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依臺灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求、契約及適用條件評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "查閱現行法規或主管機關說明；適用時點依正式規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

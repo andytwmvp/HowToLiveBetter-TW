@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-011",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-011.md",
+  "target_sha256": "68ec070c765b779ac671b9280f2a4d1fa1cd265a957a0b89fba55b3954c28989",
+  "source_reviewed_sha256": "68ec070c765b779ac671b9280f2a4d1fa1cd265a957a0b89fba55b3954c28989",
+  "before_sha256": null,
+  "after_sha256": "68ec070c765b779ac671b9280f2a4d1fa1cd265a957a0b89fba55b3954c28989",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-health-20261227.json",
+  "source_bundle_sha256": "5377f494b8705524ce0ed6f24c2e80b300fa2df37683628eaeccab3aa79f1673",
+  "source_checks": [
+    {
+      "source_id": "tw05_consumer_law_20261227",
+      "title": "消費者保護法第25條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0170001",
+      "claim": "企業經營者保證商品或服務品質時須主動出具書面保證書，載明內容與期間等事項。",
+      "supporting_passage": "第25條列出保證書的內容、期間起算、製造商及交易日期等；全法修正日期2015-06-17。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_complaint_20261227",
+      "title": "行政院消費者保護會：消費爭議處理程序",
+      "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+      "claim": "消費爭議可向業者申訴或於上班時間撥1950諮詢，未妥處可再申訴及申請調解。",
+      "supporting_passage": "頁面列1950服務時段、線上申訴、業者15日內妥處及第二次申訴與調解。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分適用範圍與限制。",
+  "limits": [
+    "保障與費用依商品及契約而異；若可自行承擔維修費或與既有保障重疊，可以不買。不要只憑年限判斷價值。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "42df91a3176d7e91b19ca7c1bee526a413254e6de8dad9ec5dbca1c956d42323",
+  "source_ids": [
+    "tw05_consumer_law_20261227",
+    "tw05_complaint_20261227"
+  ],
+  "frequency_assessment": "延保條款依業者與商品而異，沒有足以推估個別設備故障率的台灣資料。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待相應專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "消費法律／公共衛生／藥事依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "9749c555b4ae3ec57c7cf7be0ba3a060c5d2d208230c36e6bccb055747596359",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依臺灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，補充臺灣適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "拒絕電子產品的延長保修（延保）",
+    "reader_content_decision": "延長保固先比保障範圍與維修成本",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依臺灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求、契約及適用條件評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "法規頁列2015-06-17修正；第25條為現行規定，個別施行日期未另確認。",
+    "promulgated_at": "2015-06-17",
+    "effective_at": null
+  }
+}
