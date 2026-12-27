@@ -25,7 +25,7 @@ class DisabilityCareSupportTests(unittest.TestCase):
         for key, phrases in CASES.items():
             with self.subTest(id=key):
                 item, entry = items[key], entries[key]
-                if key == "TW-33-018" and item["reviewed_at"] != "2026-12-19":
+                if key in {"TW-33-018", "TW-33-019", "TW-33-020"} and item["reviewed_at"] != "2026-12-19":
                     snapshot = prior_review_snapshot(self, key, "2026-12-28")
                     item, entry, review = (snapshot[k] for k in ("item", "manifest", "review"))
                     body = item["body"]

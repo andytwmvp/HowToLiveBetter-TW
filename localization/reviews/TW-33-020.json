@@ -1,16 +1,16 @@
 {
   "id": "TW-33-020",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch33/TW-33-020.md",
-  "target_sha256": "7d9dbe2cd5f924ce76cabe59ca85c7bbcce81cae5f91a6743bfc33a93e4278c2",
-  "source_reviewed_sha256": "7d9dbe2cd5f924ce76cabe59ca85c7bbcce81cae5f91a6743bfc33a93e4278c2",
-  "before_sha256": null,
-  "after_sha256": "7d9dbe2cd5f924ce76cabe59ca85c7bbcce81cae5f91a6743bfc33a93e4278c2",
-  "source_bundle_path": "localization/tw-edition/sources/disability-care-support-20261219.json",
-  "source_bundle_sha256": "d831a987f5b7e3d4625b6d769d6b9990d7aab10c08a5c13690f5512b300eaf95",
+  "target_sha256": "23bc3efdf3cb37f8df3d3a86a4ed351c17f92b71bd1d251bfb5b3ff7c09c5ed0",
+  "source_reviewed_sha256": "23bc3efdf3cb37f8df3d3a86a4ed351c17f92b71bd1d251bfb5b3ff7c09c5ed0",
+  "before_sha256": "7d9dbe2cd5f924ce76cabe59ca85c7bbcce81cae5f91a6743bfc33a93e4278c2",
+  "after_sha256": "23bc3efdf3cb37f8df3d3a86a4ed351c17f92b71bd1d251bfb5b3ff7c09c5ed0",
+  "source_bundle_path": "localization/tw-edition/sources/child-protection-disability-20261228.json",
+  "source_bundle_sha256": "cc3750044d8af8147ade3eb7720270d74bd2a341c2b1982f0011990fb6c4d52d",
   "source_checks": [
     {
       "source_id": "disability_work",
@@ -18,8 +18,8 @@
       "url": "https://www.mol.gov.tw/1607/28690/2282/2284/81410/81413/",
       "claim": "合理調整可依需求提出，歧視由地方政府依個案認定。",
       "supporting_passage": "編者摘要：合理調整可依需求提出，歧視由地方政府依個案認定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "disability_complaint",
@@ -27,8 +27,8 @@
       "url": "https://www.mol.gov.tw/1607/28162/28166/28276/28280/29108?forward=Y",
       "claim": "疑似就業歧視可向地方主管機關申訴。",
       "supporting_passage": "編者摘要：疑似就業歧視可向地方主管機關申訴。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "disability_employment_law",
@@ -36,32 +36,43 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001",
       "claim": "第5條禁止雇主以身心障礙等為由歧視求職人或員工。",
       "supporting_passage": "編者摘要：第5條禁止雇主以身心障礙等為由歧視求職人或員工。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關、醫院衛教及原始試驗。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+    },
+    {
+      "source_id": "employment_law_history_20261228",
+      "title": "全國法規資料庫：就業服務法沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0090001",
+      "claim": "2018年11月28日修正公布第5條；依第83條與中央法規標準法第13條，該次修正於11月30日生效。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：2018年11月28日修正公布第5條；依第83條與中央法規標準法第13條，該次修正於11月30日生效。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文與沿革，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依台灣醫療與法律制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定來源。",
+  "localization_changes": "核對臺灣保護服務與法律界線，補充求援、個案判斷及適用限制。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "個案醫療與法律判斷須由專業人員確認。"
+    "醫療與法律事項須依個人狀況由專業人員確認。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "f6a632a7e34779efd8f96d19079849f46a9a3eff63f7ef0b4f5e856851bbd4ef",
   "source_ids": [
     "disability_work",
     "disability_complaint",
-    "disability_employment_law"
+    "disability_employment_law",
+    "employment_law_history_20261228"
   ],
-  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "frequency_assessment": "申訴案件與實際遭歧視人數不同；不能由申訴件數推算個人求職遭歧視的機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療及法律等相關專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "醫療、法律與勞動"
+      "勞動法律",
+      "身心障礙者就業"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -83,5 +94,14 @@
     "assessment": "依現行民法及家事事件法核對。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣兒少保護、就業及民事制度核對適用情境。",
+  "legal_temporal_checks": [
+    {
+      "source_id": "employment_law_history_20261228",
+      "published_at": "2018-11-28",
+      "effective_at": "2018-11-30",
+      "scope": "就業服務法第5條，依第83條與中央法規標準法第13條計算"
+    }
+  ]
 }

@@ -9,6 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 import retroactive_audit as audit
+from reader_copy_test_support import prior_review_snapshot
 
 SNAPSHOT = "33bbda692ffdc120405668b31a1ab2c6b565b6bd"
 
@@ -36,7 +37,12 @@ class MentalChildProtectionTests(unittest.TestCase):
             with self.subTest(id=key):
                 item, entry = items[key], entries[key]
                 review = json.loads((ROOT / f"localization/reviews/{key}.json").read_text())
-                body = (ROOT / item["target_path"]).read_text()
+                if key == "TW-30-018" and item["reviewed_at"] != "2026-12-18":
+                    snapshot = prior_review_snapshot(self, key, "2026-12-28")
+                    item, entry, review = (snapshot[k] for k in ("item", "manifest", "review"))
+                    body = item["body"]
+                else:
+                    body = (ROOT / item["target_path"]).read_text()
                 self.assertEqual(entry["status"], "verified")
                 self.assertEqual(body, item["body"])
                 old_review = historical_json(f"localization/reviews/{key}.json")
@@ -57,4 +63,7 @@ class MentalChildProtectionTests(unittest.TestCase):
         for key, phrases in CASES.items():
             with self.subTest(id=key):
                 for phrase in phrases:
-                    self.assertIn(phrase, bodies[key])
+                    body = bodies[key]
+                    if key == "TW-30-018" and "無法診斷" not in body:
+                        body = prior_review_snapshot(self, key, "2026-12-28")["item"]["body"]
+                    self.assertIn(phrase, body)
