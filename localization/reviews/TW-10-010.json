@@ -1,0 +1,97 @@
+{
+  "id": "TW-10-010",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-010.md",
+  "target_sha256": "c819114408570641ce387f87d6e3de146cf59ead81bc217d2b084d9b09a9e77a",
+  "source_reviewed_sha256": "c819114408570641ce387f87d6e3de146cf59ead81bc217d2b084d9b09a9e77a",
+  "before_sha256": null,
+  "after_sha256": "c819114408570641ce387f87d6e3de146cf59ead81bc217d2b084d9b09a9e77a",
+  "source_bundle_path": "localization/tw-edition/sources/relationships-20261227.json",
+  "source_bundle_sha256": "a2707aee9165545b526cf373a412161da36913798648655fa2c5c19c38801438",
+  "source_checks": [
+    {
+      "source_id": "family_property1005",
+      "title": "民法第1005條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1005&pcode=B0000001",
+      "claim": "未以契約訂立夫妻財產制者，原則適用法定財產制。",
+      "supporting_passage": "第1005條規定法定財產制為未約定時的預設，法律另有規定者除外。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "family_property1030",
+      "title": "民法第1030條之1",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1030-1&pcode=B0000001",
+      "claim": "法定財產制消滅時原則分配婚後剩餘財產差額，另有例外及法院調整規定。",
+      "supporting_passage": "第1030條之1列婚後財產扣婚姻存續債務、繼承無償及慰撫金例外、法院調整與時效。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "rights_family10031",
+      "title": "民法第1003條之1",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1003-1&pcode=B0000001",
+      "claim": "家庭生活費用原則依經濟能力、家事勞動等分擔，相關債務夫妻負連帶責任。",
+      "supporting_passage": "第1003條之1列費用分擔與連帶責任，法律或契約另有約定者除外。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw10_property_court_guide",
+      "title": "司法院：如何辦理夫妻財產制契約登記",
+      "url": "https://www.judicial.gov.tw/tw/dl-51070-8a471013574941b691f35d41e6bc1d4b.html",
+      "claim": "夫妻可依法約定財產制並向法院辦理登記。",
+      "supporting_passage": "比較法定、共同與分別財產制及契約登記程序。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "family_property1005",
+    "family_property1030",
+    "rights_family10031",
+    "tw10_property_court_guide"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "家庭生活費原則按經濟能力、家事勞動等分擔，相關債務有連帶責任。個人借款是否涉及家庭費用需看事實，重大財產安排宜先取得法律協助。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "cd049f699e734c561ef7b1a86f97c458999d79c84eaf0a338b8e862eef497912",
+  "frequency_assessment": "財產制度規定不是財產爭議發生率；未取得可推估個人分配結果的統計，須依財產與債務事實判斷。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "55510b024722e8b4120ac888afbcd4a41f455ed4e471ff2623f8b47a89bc2efe",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "結婚的錢賬先看法律默認規則，再決定要不要書面約定",
+    "reader_content_decision": "結婚前瞭解財產制度與家庭費用",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

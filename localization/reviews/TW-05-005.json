@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-005",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-005.md",
+  "target_sha256": "7c8bf5757163ac9e7bb61b1fac277ee39e79b8f7f8ad3ed591d2585896f6b1f9",
+  "source_reviewed_sha256": "7c8bf5757163ac9e7bb61b1fac277ee39e79b8f7f8ad3ed591d2585896f6b1f9",
+  "before_sha256": null,
+  "after_sha256": "7c8bf5757163ac9e7bb61b1fac277ee39e79b8f7f8ad3ed591d2585896f6b1f9",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-health-20261227.json",
+  "source_bundle_sha256": "5377f494b8705524ce0ed6f24c2e80b300fa2df37683628eaeccab3aa79f1673",
+  "source_checks": [
+    {
+      "source_id": "tw05_lottery_law_20261227",
+      "title": "公益彩券發行條例第9條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380187",
+      "claim": "第9條禁止發行及銷售相關人員售予或支付獎金予未滿18歲者。",
+      "supporting_passage": "現行第9條載明販售及支付獎金對象限制；全條文頁列修正日期2016-11-09。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_lottery_info_20261227",
+      "title": "台灣彩券：立即型彩券介紹",
+      "url": "https://www.taiwanlottery.com/instant/info/",
+      "claim": "各期立即型彩券的中獎機率及獎項數量於上市前設定，應依該期玩法核對。",
+      "supporting_passage": "立即型彩券介紹說明各期中獎機率及獎項數量於上市前設定。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分適用範圍與限制。",
+  "limits": [
+    "購買不保證收入。運動彩券另有適用規範，不能直接套用公益彩券的條文。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "f90ab621b7ea85be73971131d74a6ed63b9e09413ab25ff6bf5ca03cabe72226",
+  "source_ids": [
+    "tw05_lottery_law_20261227",
+    "tw05_lottery_info_20261227"
+  ],
+  "frequency_assessment": "公益彩券購買與中獎是不同事件；本篇未以銷售額推估個人中獎或成癮機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待相應專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "消費法律／公共衛生／藥事依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "15a6f9eaeb4da36878c4ed304ca82cb4428db6667b3aa772457c1519793e5e3b",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依臺灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，補充臺灣適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "不買彩票",
+    "reader_content_decision": "彩券只當娛樂，先設可全數花掉的上限",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依臺灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求、契約及適用條件評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "法規頁列2016-11-09修正；第9條為現行規定，個別施行日期未另確認。",
+    "promulgated_at": "2016-11-09",
+    "effective_at": null
+  }
+}

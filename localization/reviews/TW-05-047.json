@@ -1,0 +1,77 @@
+{
+  "id": "TW-05-047",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-047.md",
+  "target_sha256": "752fc4e971bd6c41f2646974bf926027321ed321b6ab8b3c6368160d19652412",
+  "source_reviewed_sha256": "752fc4e971bd6c41f2646974bf926027321ed321b6ab8b3c6368160d19652412",
+  "before_sha256": null,
+  "after_sha256": "752fc4e971bd6c41f2646974bf926027321ed321b6ab8b3c6368160d19652412",
+  "source_bundle_path": "localization/tw-edition/sources/vehicle-investment-20261227.json",
+  "source_bundle_sha256": "3fb2dd5ca834a5e6bc3dc89680ddb1f7d4cd4fcbb5a742dfbf1bea15732a670f",
+  "source_checks": [
+    {
+      "source_id": "tw05_car_rules_20261227",
+      "title": "汽車買賣定型化契約應記載及不得記載事項",
+      "url": "https://www.ey.gov.tw/File/18259B1AAF9EB537",
+      "claim": "汽車買賣規範列重大瑕疵、屢修不復及召回處理，須符合各項條件。",
+      "supporting_passage": "2021年1月28日修正、7月1日生效；第七、八點列重大瑕疵與屢修不復條件，第三點區分現金與分期價金。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    },
+    {
+      "source_id": "tw05_car_template_20261227",
+      "title": "汽車買賣定型化契約範本",
+      "url": "https://www.ey.gov.tw/File/DB43F72773B2390",
+      "claim": "範本列交車、價金、保證書與維修條款，應逐項填妥。",
+      "supporting_passage": "第二條列價金及分期利率，第四至八條列說明書、召回、瑕疵與保固。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分適用範圍與限制。",
+  "limits": [
+    "汽車買賣公告列重大瑕疵與屢修不復的條件。例如重大瑕疵條款所定期間不得少於交付後180日，里程不得少於12,000公里，以先到者為準。公告列有交付後日數與里程條件，部分項目須送修仍未修復；請核對實際契約及法定權利，不可自行危險路測。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "3338edf450829a90925f70243837327ce03a56098869e5e158674386a514ccbb",
+  "source_ids": [
+    "tw05_car_rules_20261227",
+    "tw05_car_template_20261227"
+  ],
+  "frequency_assessment": "契約救濟條件不是故障發生率，未取得可推算個人新車故障機率的資料。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待相應專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融／法律／交通依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "b47af0e9fdaece5754662616622a85f63c4c19f8f00edd91f8374349162be86f",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依臺灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，補充臺灣適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "買新車提車時當場驗車，收好發票和三包憑證；頭 7 天、頭 60 天裡出大毛病，可以要求換車或退車",
+    "reader_content_decision": "新車交付時驗車並核對瑕疵處理條款",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依臺灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求、契約及適用條件評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "汽車買賣定型化契約應記載及不得記載事項於2021-01-28修正，2021-07-01生效。",
+    "promulgated_at": "2021-01-28",
+    "effective_at": "2021-07-01"
+  }
+}

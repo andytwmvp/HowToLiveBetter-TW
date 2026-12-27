@@ -1,0 +1,87 @@
+{
+  "id": "TW-10-017",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch10/TW-10-017.md",
+  "target_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
+  "source_reviewed_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
+  "before_sha256": null,
+  "after_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
+  "source_bundle_path": "localization/tw-edition/sources/relationships-20261227.json",
+  "source_bundle_sha256": "a2707aee9165545b526cf373a412161da36913798648655fa2c5c19c38801438",
+  "source_checks": [
+    {
+      "source_id": "tw10_quality_health_2014",
+      "title": "Robles等：婚姻品質與身體健康統合分析",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23527470/",
+      "claim": "婚姻品質與部分身體健康指標有小幅關聯，研究不能證明因果。",
+      "supporting_passage": "126篇實證文章、逾72,000人；健康結果的平均相關係數約0.07至0.21，結果依指標不同。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw10_wound_conflict_2005",
+      "title": "Kiecolt-Glaser等：伴侶衝突與傷口癒合",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16330726/",
+      "claim": "小型實驗觀察到衝突後實驗傷口癒合較慢，不能推論每次爭吵的健康後果。",
+      "supporting_passage": "42對健康已婚志願夫妻，分別進行支持與衝突討論，測量實驗傷口及發炎指標。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "justice_113",
+      "title": "衛福部：113保護專線介紹",
+      "url": "https://dep.mohw.gov.tw/DOPS/cp-1183-6499-105.html",
+      "claim": "遇家庭暴力可撥113求助，立即人身危險先撥110。",
+      "supporting_passage": "113全年24小時提供家暴等諮詢通報，立即危險先撥110。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "tw10_quality_health_2014",
+    "tw10_wound_conflict_2005",
+    "justice_113"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "若有恐嚇、控制或暴力，先尋求個別保護與協助，共同諮商可能不適合。研究未證明只靠改變說話方式就能避免疾病。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "300f435877a1450f4414a9819f1efbe6c98f3fdb6e25b4edcc66806e8b585435",
+  "frequency_assessment": "126篇研究逾72000人之統合分析中，健康指標平均相關約0.07至0.21；42對健康夫妻實驗測量短期傷口。非台灣個人發生率，研究設計及結果不同。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "a22a53112e7b3d357a43f074923ec51c38e371fe13fd4d6726b7f6038392a4fe",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "把關係好壞當成一筆健康賬：吵架對事不對人，別罵人、別挖苦",
+    "reader_content_decision": "伴侶衝突先顧安全再談溝通",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

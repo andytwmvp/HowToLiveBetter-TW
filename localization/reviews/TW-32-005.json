@@ -1,0 +1,77 @@
+{
+  "id": "TW-32-005",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch32/TW-32-005.md",
+  "target_sha256": "8660fed29a3d5cda69b24d17e5226df7d550d181bf0c26226c9c5e7367cf9900",
+  "source_reviewed_sha256": "8660fed29a3d5cda69b24d17e5226df7d550d181bf0c26226c9c5e7367cf9900",
+  "before_sha256": null,
+  "after_sha256": "8660fed29a3d5cda69b24d17e5226df7d550d181bf0c26226c9c5e7367cf9900",
+  "source_bundle_path": "localization/tw-edition/sources/study-entrepreneur-20261227.json",
+  "source_bundle_sha256": "c75cb3366f6931f992f6ee2f77897e5f8ec2b8d33542c9fea743532f76d29d6e",
+  "source_checks": [
+    {
+      "source_id": "tw32_f1_address",
+      "title": "8 CFR 214.2：學生地址變更規定",
+      "url": "https://www.law.cornell.edu/cfr/text/8/214.2",
+      "claim": "F-1學生應依學校方式在變更後10天內通知，向DSO提供地址可滿足相應通知要求。",
+      "supporting_passage": "第(f)(17)款規定學生10天內通知DHS與DSO；DSO接獲通知後21天內輸入SEVIS，實際居住地址與郵寄地址應區分。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    },
+    {
+      "source_id": "tw32_i20_notice",
+      "title": "美國國土安全部：I-20學生說明",
+      "url": "https://studyinthestates.dhs.gov/assets/sample_formi20.pdf",
+      "claim": "搬家後10天內通知學校指定人員，並注意延長修業須提前聯絡。",
+      "supporting_passage": "I-20的Notice of Address要求10天內通知DSO；延長修業說明建議結束日前至少15天聯絡DSO。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開來源相關段落。"
+    }
+  ],
+  "source_ids": [
+    "tw32_f1_address",
+    "tw32_i20_notice"
+  ],
+  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "limits": [
+    "10天是學生通知期限，DSO另有更新SEVIS的期限。其他簽證身分及國家規定可能不同；不要只改郵局或帳單地址。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "eec522aa346d5b98c28522a30108519f4230766a9889c346ee4388497d82f0b0",
+  "frequency_assessment": "法規期限不是事件發生率，不適用於所有國家及簽證類別。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待相關專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "心理、法律或統計依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": "9566b10954fa20f28a81efc2d7c19dff88a525237e62d6cb3b051b9759e940c0",
+  "prior_structured_draft_sha256": null,
+  "prior_structured_draft_review": "無結構化草稿，已核對原作段落。",
+  "topic_fidelity_assessment": "保留原題的實際需求，依台灣來源及證據調整。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "美國：搬家後 10 天內必須報新地址",
+    "reader_content_decision": "美國留學生搬家後儘速報告地址",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依台灣來源及讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "TW-05-037",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "jurisdiction": "TW",
+  "reviewed_at": "2026-12-27",
+  "review_due_at": "2027-03-27",
+  "target_path": "locales/zh-TW/book/ch05/TW-05-037.md",
+  "target_sha256": "905ad4eb4fffa644bdef17e2f2388991401bb64fada873361bba06db159920ec",
+  "source_reviewed_sha256": "905ad4eb4fffa644bdef17e2f2388991401bb64fada873361bba06db159920ec",
+  "before_sha256": null,
+  "after_sha256": "905ad4eb4fffa644bdef17e2f2388991401bb64fada873361bba06db159920ec",
+  "source_bundle_path": "localization/tw-edition/sources/vehicle-investment-20261227.json",
+  "source_bundle_sha256": "3fb2dd5ca834a5e6bc3dc89680ddb1f7d4cd4fcbb5a742dfbf1bea15732a670f",
+  "source_checks": [
+    {
+      "source_id": "tw05_market_risk_20261227",
+      "title": "臺灣證券交易所：投資風險在哪裡",
+      "url": "https://academy.twse.com.tw/article/4028e4f68c677ebf018c67c2f6a0001e",
+      "claim": "股票有市場及個別公司風險，投資前應評估風險承受度與交易流動性。",
+      "supporting_passage": "證交所區分市場及個別公司風險，提醒評估風險承受度與流動性。",
+      "accessed_at": "2026-12-27",
+      "retrieval_method": "直接閱讀公開頁面相關段落。"
+    }
+  ],
+  "localization_changes": "依臺灣生活情境、制度及公開來源獨立撰寫。",
+  "review_method": "核對原題、結構化草稿與來源主張，區分適用範圍與限制。",
+  "limits": [
+    "股價快速變動時，實際成交價可能偏離預期，委託也可能未成交。長期投資與短線交易的時間尺度不同，本篇不提供個股買賣建議。"
+  ],
+  "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
+  "upstream_text_sha256": "77e30c5de8383dd628c0c1bc1d004ee65ad0f716cbcb9d6cc261ccd27cb64a70",
+  "source_ids": [
+    "tw05_market_risk_20261227"
+  ],
+  "frequency_assessment": "市場波動與個人損失不同，無法由指數漲跌推估個人虧損機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "仍待相應專業人士獨立審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "金融／法律／交通依主題"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業審閱。"
+  },
+  "prior_chapter_draft_sha256": null,
+  "prior_structured_draft_sha256": "51b26db597f88c89e0e63f0699c8efcbddce38220bf01b6dc31bcd149faab3e3",
+  "prior_structured_draft_review": "已核對結構化草稿，保留原稿並依臺灣來源獨立撰寫。",
+  "topic_fidelity_assessment": "保留原題的實際需求，補充臺灣適用界線。",
+  "topic_fidelity_review": {
+    "decision": "retain_and_correct",
+    "original_question": "虧了的股票也要按事先定好的規則賣掉，不靠往下補倉攤平成本翻身",
+    "reader_content_decision": "虧損後重新評估投資理由",
+    "excluded_original_content": "不套用外地制度或無證據的絕對結論。",
+    "reason": "依臺灣來源與讀者行動需求調整。"
+  },
+  "cost_time_benefit_assessment": "依個人需求、契約及適用條件評估。",
+  "legal_date_assessment": {
+    "checked_at": "2026-12-27",
+    "assessment": "查閱現行法規及主管機關說明；適用時點依正式規定。",
+    "promulgated_at": null,
+    "effective_at": null
+  }
+}
