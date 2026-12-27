@@ -10,8 +10,15 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 import retroactive_audit as audit
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
-from recheck_history_assertions import assert_historical_recheck_edge
+from reader_copy_test_support import (
+    assert_body_version_matches_review_or_cleanup,
+    historical_review_snapshot,
+)
+from recheck_history_assertions import (
+    assert_historical_recheck_edge,
+    assert_historical_recheck_record,
+    assert_recheck_history_reaches_current,
+)
 from review_contract import ROOT, publication_report, validate_runtime
 
 BASE = "f2f96ecc2ee41f92885de9508a3f979f30d22c26"
@@ -79,7 +86,10 @@ class Ch01HighriskRecheck20261121Tests(unittest.TestCase):
         self.assertIn("34,612人次", selfharm)
         self.assertIn("死亡3,951人", selfharm)
 
-        poison = self.items["TW-01-033"]["body"]
+        _, reviewed_poison = assert_historical_recheck_record(
+            self, "TW-01-033", self.batch_rows["TW-01-033"]
+        )
+        poison = reviewed_poison["body"]
         self.assertLess(poison.index("先撥119"), poison.index("臺灣事件頻率"))
         self.assertIn("截至11月19日，全臺通報一氧化碳中毒事故12起、死亡1人、送醫48人", poison)
         self.assertIn("其中10起與屋外式熱水器裝在通風不足處有關", poison)
@@ -120,6 +130,30 @@ class Ch01HighriskRecheck20261121Tests(unittest.TestCase):
 
         for item_id in IDS:
             with self.subTest(item_id=item_id):
+                if item_id == "TW-01-033":
+                    row = self.batch_rows[item_id]
+                    snapshot = historical_review_snapshot(self, item_id, DATE, row)
+                    item, review, manifest = (snapshot[k] for k in ("item", "review", "manifest"))
+                    self.assertEqual(row["before_sha256"], digest(baseline_items[item_id]["body"].encode()))
+                    self.assertEqual(row["prior_review_sha256"], digest(baseline_reviews[item_id]))
+                    self.assertEqual(manifest["sources"], item["source_ids"])
+                    self.assertEqual(review["source_checks"], row["source_checks"])
+                    self.assertEqual(review["limits"], row["limits"])
+                    self.assertEqual(row["source_bundle_sha256"], digest((ROOT / BUNDLE).read_bytes()))
+                    self.assertEqual(row["statistics_assessed"], review["statistics_assessed"])
+                    self.assertFalse(review["professional_review"]["obtained"])
+                    self.assertTrue(review["professional_review"]["required"])
+                    urls = {self.sources[s]["url"] for s in item["source_ids"]}
+                    self.assertEqual(urls, {c["url"] for c in review["source_checks"]})
+                    for check in review["source_checks"]:
+                        self.assertGreaterEqual(len(check["supporting_passage"]), 50)
+                        self.assertIn("非逐字引文", check["supporting_passage"])
+                        self.assertNotIn(check["claim"], check["supporting_passage"])
+                        self.assertLessEqual(check["accessed_at"], DATE)
+                        self.assertTrue(check["retrieval_method"])
+                    current_sha = digest(self.items[item_id]["body"].encode())
+                    assert_recheck_history_reaches_current(self, item_id, row, current_sha)
+                    continue
                 if item_id == "TW-01-046":
                     assert_historical_recheck_edge(
                         self, ROOT, self.batch_rows[item_id],

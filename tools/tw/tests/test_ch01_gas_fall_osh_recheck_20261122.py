@@ -167,6 +167,13 @@ class Ch01GasFallOshRecheck20261122Tests(unittest.TestCase):
                     )
                     continue
 
+                if key == "TW-01-034" and row["after_sha256"] != digest(raw):
+                    _, historical = assert_historical_recheck_record(self, key, row)
+                    self.assertEqual(historical["reviewed_at"], DATE)
+                    self.assertEqual(historical["source_ids"], row["source_ids"])
+                    assert_recheck_history_reaches_current(self, key, row, digest(raw))
+                    continue
+
                 self.assertEqual(row["after_sha256"], digest(raw))
                 self.assertEqual(row["review_sha256"], digest(
                     (ROOT / f"localization/reviews/{key}.json").read_bytes()
@@ -253,13 +260,13 @@ class Ch01GasFallOshRecheck20261122Tests(unittest.TestCase):
         self.assertIn("中國新疆南部一所創傷加護病房", fall)
         self.assertIn("不是台灣所有墜落者的發生率", fall)
         rtw = next(
-            stat for stat in self.reviews["TW-01-034"]["statistics_assessed"]
+            stat for stat in self.batch_rows["TW-01-034"]["statistics_assessed"]
             if stat["indicator"] == "重大創傷後重返工作"
         )
         self.assertEqual(rtw["numerator"], {"returned_to_work": 4741, "not_returned_to_work": 1224})
         self.assertEqual(rtw["denominator"], 5965)
         germany = next(
-            stat for stat in self.reviews["TW-01-034"]["statistics_assessed"]
+            stat for stat in self.batch_rows["TW-01-034"]["statistics_assessed"]
             if stat["indicator"] == "重度多重創傷患者重返工作"
         )
         self.assertEqual(germany["numerator"], {"reported_proportion_percent": 58})
