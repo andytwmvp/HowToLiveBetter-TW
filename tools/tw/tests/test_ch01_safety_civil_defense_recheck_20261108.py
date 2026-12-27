@@ -116,7 +116,7 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
                 review = self.reviews[item_id]
                 body = (ROOT / item["target_path"]).read_text(encoding="utf-8")
                 body_sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
-                if item_id == "TW-01-009":
+                if item_id in {"TW-01-009", "TW-NAV-010"}:
                     current_record = next(
                         row for row in reversed(self.register["substantive_rechecks"])
                         if row["id"] == item_id
@@ -128,17 +128,20 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
                     self.assertEqual(
                         current_record["before_sha256"], hashlib.sha256(base_body).hexdigest()
                     )
-                    self.assertEqual(
-                        current_record["prior_revision"],
-                        '1e5c80b1aafe69149b2c12332f8f53052e67590a',
-                    )
-                    bridge = [
-                        row for row in self.register["reader_copy_cleanups"]
-                        if row["id"] == item_id
-                        and row["before_sha256"] == historical["after_sha256"]
-                        and row["after_sha256"] == current_record["before_sha256"]
-                    ]
-                    self.assertEqual(len(bridge), 1)
+                    if item_id == "TW-01-009":
+                        self.assertEqual(
+                            current_record["prior_revision"],
+                            '1e5c80b1aafe69149b2c12332f8f53052e67590a',
+                        )
+                        bridge = [
+                            row for row in self.register["reader_copy_cleanups"]
+                            if row["id"] == item_id
+                            and row["before_sha256"] == historical["after_sha256"]
+                            and row["after_sha256"] == current_record["before_sha256"]
+                        ]
+                        self.assertEqual(len(bridge), 1)
+                    else:
+                        self.assertEqual(current_record["before_sha256"], historical["after_sha256"])
                     self.assertEqual(item["body"], body)
                     self.assertEqual(review["target_sha256"], body_sha)
                     self.assertEqual(review["source_reviewed_sha256"], body_sha)
@@ -165,7 +168,7 @@ class Chapter01SafetyCivilDefenseRecheckTests(unittest.TestCase):
                 review_urls = {check["url"] for check in review["source_checks"]}
                 self.assertEqual(body_urls, source_urls)
                 self.assertEqual(review_urls, source_urls)
-                if item_id != "TW-01-009":
+                if item_id not in {"TW-01-009", "TW-NAV-010"}:
                     self.assertEqual(historical["source_ids"], item["source_ids"])
 
                 if not item_id.startswith("TW-NAV-"):
