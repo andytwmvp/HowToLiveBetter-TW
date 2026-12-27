@@ -1,16 +1,16 @@
 {
   "id": "TW-33-004",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch33/TW-33-004.md",
-  "target_sha256": "b6ad9a34b74936d7a345d10fb7a7fabe415c905099e65cc366dc71d9167f710a",
-  "source_reviewed_sha256": "b6ad9a34b74936d7a345d10fb7a7fabe415c905099e65cc366dc71d9167f710a",
-  "before_sha256": null,
-  "after_sha256": "b6ad9a34b74936d7a345d10fb7a7fabe415c905099e65cc366dc71d9167f710a",
-  "source_bundle_path": "localization/tw-edition/sources/spinal-care-safety-20261218.json",
-  "source_bundle_sha256": "a156e7d9d1ec243d8686da1401f3fef66fe60ef3f34aae672ccc9d7d48d72fb2",
+  "target_sha256": "c0832f4bbefe83737aaba671b826f850e569ed1bd189bcb23250f77818ef8076",
+  "source_reviewed_sha256": "c0832f4bbefe83737aaba671b826f850e569ed1bd189bcb23250f77818ef8076",
+  "before_sha256": "b6ad9a34b74936d7a345d10fb7a7fabe415c905099e65cc366dc71d9167f710a",
+  "after_sha256": "c0832f4bbefe83737aaba671b826f850e569ed1bd189bcb23250f77818ef8076",
+  "source_bundle_path": "localization/tw-edition/sources/toxo-body-care-gaming-20261228.json",
+  "source_bundle_sha256": "833222557b6ae9ca9ba225b72c58b680a8f477550b400650c2830fc653b02226",
   "source_checks": [
     {
       "source_id": "tw_spinal_schulz_caregiver",
@@ -18,8 +18,8 @@
       "url": "https://jamanetwork.com/journals/jama/fullarticle/192209?facet=app&mode=dark",
       "claim": "報告與失能配偶同住且自述照護負荷者之調整後死亡相對風險及信賴區間。",
       "supporting_passage": "編者摘要：報告與失能配偶同住且自述照護負荷者之調整後死亡相對風險及信賴區間。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw_spinal_mohw_lines",
@@ -27,8 +27,8 @@
       "url": "https://www.mohw.gov.tw/chtm/cp-23-135-1.html",
       "claim": "列出家庭照顧者關懷專線0800-507-272及長照1966。",
       "supporting_passage": "編者摘要：列出家庭照顧者關懷專線0800-507-272及長照1966。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw_spinal_ltc_respite",
@@ -36,12 +36,21 @@
       "url": "https://1966.gov.tw/LTC/cp-6454-70075-207.html",
       "claim": "說明居住地申請、訪視評估及照顧計畫流程。",
       "supporting_passage": "編者摘要：說明居住地申請、訪視評估及照顧計畫流程。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+    },
+    {
+      "source_id": "pubmed_caregiver_20261228",
+      "title": "Schulz 與 Beach：Caregiving as a risk factor for mortality",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10605972/",
+      "claim": "美國高齡配偶世代研究中，自述照顧負荷者與死亡風險有關聯，不能證明因果。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：美國高齡配偶世代研究中，自述照顧負荷者與死亡風險有關聯，不能證明因果。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依臺灣身心障礙照護、心理支持與就醫服務獨立撰寫。",
-  "review_method": "重讀原題，核對醫療衛教、服務入口及原始研究，尚未取得獨立專業審閱。",
+  "localization_changes": "核對臺灣生活與就醫情境、求援及服務入口，補充研究適用範圍與限制。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
     "美國高齡配偶觀察研究無法證明因果，也不能直接套用臺灣照顧者。"
   ],
@@ -50,9 +59,10 @@
   "source_ids": [
     "tw_spinal_schulz_caregiver",
     "tw_spinal_mohw_lines",
-    "tw_spinal_ltc_respite"
+    "tw_spinal_ltc_respite",
+    "pubmed_caregiver_20261228"
   ],
-  "frequency_assessment": "美國高齡配偶觀察研究無法證明因果，也不能直接套用臺灣照顧者。",
+  "frequency_assessment": "美國高齡配偶世代研究不能推算臺灣照顧者死亡風險。",
   "statistics_assessed": [
     {
       "topic": "配偶照顧者身心負荷與死亡",
@@ -61,25 +71,26 @@
       "period": "1993至1998年，平均追蹤約4.5年",
       "geographic_scope": "美國四個社區",
       "population": "819名66至96歲與配偶同住者",
-      "numerator": "自述照顧失能配偶且感到負荷組之死亡；相對風險為調整模型估計",
-      "denominator": "與配偶無失能的對照組比較，非臺灣照顧者人口",
+      "numerator": "照顧且自述負荷組的死亡事件，為調整模型估計",
+      "denominator": "配偶無失能的對照組，非臺灣照顧者人口",
       "event_definition": "追蹤期間全因死亡",
       "data_type": "前瞻性觀察世代",
       "source_ids": [
-        "tw_spinal_schulz_caregiver"
+        "pubmed_caregiver_20261228"
       ],
-      "accessed_at": "2026-12-18",
-      "limitations": "信賴區間下限為1.00，可能有殘餘混雜，無法推論因果或套用臺灣所有照顧者。"
+      "accessed_at": "2026-12-28",
+      "limitations": "信賴區間下限1.00，可能有殘餘混雜，無法確認因果或推估臺灣風險。"
     }
   ],
   "unresolved_questions": [
-    "尚待相關臨床專科與護理專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "復健、泌尿、心理健康或社會照護專業，依條目適用"
+      "家庭醫學",
+      "長期照護"
     ],
     "status": "pending",
     "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
@@ -101,5 +112,7 @@
     "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣家庭照護、醫療與公共服務情境核對適用方式。",
+  "legal_temporal_checks": []
 }
