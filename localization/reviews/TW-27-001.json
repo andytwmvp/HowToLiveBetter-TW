@@ -2,36 +2,45 @@
   "id": "TW-27-001",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch27/TW-27-001.md",
-  "target_sha256": "dff3f13a10716263af3e164469586f5afd0b5d90c76b07d56bf0d50a079e35e9",
-  "source_reviewed_sha256": "dff3f13a10716263af3e164469586f5afd0b5d90c76b07d56bf0d50a079e35e9",
-  "before_sha256": null,
-  "after_sha256": "dff3f13a10716263af3e164469586f5afd0b5d90c76b07d56bf0d50a079e35e9",
-  "source_bundle_path": "localization/tw-edition/sources/child-pregnancy-safety-20261218.json",
-  "source_bundle_sha256": "7204d62f68c55d21d4d32f4eea18542c5f298a3e328a42e9ebdf699dc3389867",
+  "target_sha256": "a56355ab845e7d1bbab59885b554b40543da4743b1ad3a1be108739920ef742f",
+  "source_reviewed_sha256": "a56355ab845e7d1bbab59885b554b40543da4743b1ad3a1be108739920ef742f",
+  "before_sha256": "dff3f13a10716263af3e164469586f5afd0b5d90c76b07d56bf0d50a079e35e9",
+  "after_sha256": "a56355ab845e7d1bbab59885b554b40543da4743b1ad3a1be108739920ef742f",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-child-safety-20261229.json",
+  "source_bundle_sha256": "8b7d7d4031e574d2772756528b4b5aca6aa8fef4d51ac1463284a6c6a2b98ca2",
   "source_checks": [
     {
       "source_id": "tw_child_hpa_folate",
       "title": "國民健康署：葉酸與懷孕",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=15068",
       "claim": "說明育齡及孕期葉酸攝取建議與食物來源。",
-      "supporting_passage": "編者摘要：說明育齡及孕期葉酸攝取建議與食物來源。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：說明育齡及孕期葉酸攝取建議與食物來源。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "tw_child_cdc_folic",
       "title": "美國疾病管制與預防中心：葉酸臨床資訊",
       "url": "https://www.cdc.gov/folic-acid/hcp/clinical-overview/",
       "claim": "說明孕前補充合成葉酸、神經管缺陷預防及高風險個別評估。",
-      "supporting_passage": "編者摘要：說明孕前補充合成葉酸、神經管缺陷預防及高風險個別評估。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關、醫院衛教或指引相關章節。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：說明孕前補充合成葉酸、神經管缺陷預防及高風險個別評估。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "folate_hpa_20261229",
+      "title": "國民健康署：葉酸攝取4要訣",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18952",
+      "claim": "育齡婦女每日攝取400微克葉酸，備孕前一個月至孕期每日600微克；額外補充宜諮詢專業人員。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：育齡婦女每日攝取400微克葉酸，備孕前一個月至孕期每日600微克；額外補充宜諮詢專業人員。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣孕期與兒童照護、醫療轉介方式獨立撰寫。",
+  "localization_changes": "釐清備孕期間營養攝取量與合成葉酸補充建議的不同目的，保留高風險用藥分流。",
   "review_method": "重讀原題，核對主管機關與醫療衛教及相關試驗，尚未取得獨立專業審閱。",
   "limits": [
     "臺灣營養攝取建議與美國合成葉酸補充建議的單位及目的不同；研究相對效果不能當作個人機率。"
@@ -40,9 +49,10 @@
   "upstream_text_sha256": "5152082fcdf845c2e8fdd254fff0a18ab625e64d99890f6b56771bdb471a7505",
   "source_ids": [
     "tw_child_hpa_folate",
-    "tw_child_cdc_folic"
+    "tw_child_cdc_folic",
+    "folate_hpa_20261229"
   ],
-  "frequency_assessment": "臺灣營養攝取建議與美國合成葉酸補充建議的單位及目的不同；研究相對效果不能當作個人機率。",
+  "frequency_assessment": "葉酸攝取建議並非神經管缺陷發生率；無法用個別補充劑量推算個人妊娠風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關臨床專科與護理專業人員獨立審閱。"
@@ -65,13 +75,14 @@
     "original_question": "準備懷孕就開始每天補 0.4 毫克葉酸，一直吃到孕早期滿 3 個月",
     "reader_content_decision": "備孕前開始補充葉酸，懷孕後持續注意攝取",
     "excluded_original_content": "不套用外地制度或把處方藥當作自行服用建議。",
-    "reason": "依臺灣實際服務與臨床風險調整。"
+    "reason": "依臺灣國健署營養建議及美國臨床資料區分總攝取與合成葉酸。"
   },
   "cost_time_benefit_assessment": "就醫及補充品或背架費用依個案詢問；及早評估可降低延誤風險。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "本文為臨床衛教與研究資訊，無特定法規施行日主張。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

@@ -2,45 +2,45 @@
   "id": "TW-30-004",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch30/TW-30-004.md",
-  "target_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
-  "source_reviewed_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
-  "before_sha256": null,
-  "after_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
-  "source_bundle_path": "localization/tw-edition/sources/child-vision-support-20261219.json",
-  "source_bundle_sha256": "7cac9422cbc9170c835041e0f6e6d20e1b85c52bc477618817674fab7c5c8afa",
+  "target_sha256": "b231264822da0fc9d4a6e1f814929a899641890e44a63218d0f74ba7dbbb6f90",
+  "source_reviewed_sha256": "b231264822da0fc9d4a6e1f814929a899641890e44a63218d0f74ba7dbbb6f90",
+  "before_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
+  "after_sha256": "b231264822da0fc9d4a6e1f814929a899641890e44a63218d0f74ba7dbbb6f90",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-child-safety-20261229.json",
+  "source_bundle_sha256": "8b7d7d4031e574d2772756528b4b5aca6aa8fef4d51ac1463284a6c6a2b98ca2",
   "source_checks": [
     {
       "source_id": "child_health_outdoor",
       "title": "國民健康署：戶外活動與近視防治",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14626",
       "claim": "國健署鼓勵每日戶外活動120分鐘以上並定時休息，屬保健建議。",
-      "supporting_passage": "編者摘要：國健署鼓勵每日戶外活動120分鐘以上並定時休息，屬保健建議。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：國健署鼓勵每日戶外活動120分鐘以上並定時休息，屬保健建議。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "vision_taiwan_trial",
       "title": "Wu等：台灣學校戶外活動與近視群集隨機試驗",
       "url": "https://doi.org/10.1016/j.ophtha.2017.12.011",
       "claim": "2018年研究追蹤16校693名一年級學童一年，介入組近視位移與眼軸增長較少。",
-      "supporting_passage": "編者摘要：2018年研究追蹤16校693名一年級學童一年，介入組近視位移與眼軸增長較少。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：2018年研究追蹤16校693名一年級學童一年，介入組近視位移與眼軸增長較少。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "vision_screen_hpa",
       "title": "國民健康署：兒童視力保健建議",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18759&sid=18751",
       "claim": "國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
-      "supporting_passage": "編者摘要：國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境與制度獨立撰寫。",
+  "localization_changes": "釐清試驗分析人數、校正後平均位移及退出學校的限制，補充眼科追蹤。",
   "review_method": "重讀原題並核對指定來源。",
   "limits": [
     "個案醫療評估及治療需由眼科醫師決定。"
@@ -52,7 +52,7 @@
     "vision_taiwan_trial",
     "vision_screen_hpa"
   ],
-  "frequency_assessment": "研究為特定學校試驗，不代表台灣全國發生率。未以篩檢異常比例推估個人風險。",
+  "frequency_assessment": "2018年發表的臺灣學校群集試驗，分析16校693名一年級學童一年屈光度變化；非全國近視發生率。",
   "statistics_assessed": [
     {
       "value": "0.35 vs 0.47",
@@ -90,13 +90,14 @@
     "original_question": "讓孩子每天在戶外待夠 2 小時，這是目前不花錢、不用藥的辦法裡，唯一有隨機試驗支持的防近視辦法",
     "reader_content_decision": "讓孩子每天有戶外活動時間，留意近視變化",
     "excluded_original_content": "不採用沒有證據支持的絕對化建議。",
-    "reason": "依台灣制度及安全證據調整。"
+    "reason": "以國健署戶外活動建議配合臺灣學校試驗，區分保健與治療。"
   },
   "cost_time_benefit_assessment": "檢查及療程費用、時程依院所及個別情況確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "適用法規與施行日依來源核對。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

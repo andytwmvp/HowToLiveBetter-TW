@@ -89155,6 +89155,508 @@
       "source_bundle_path": "localization/tw-edition/sources/child-school-safety-20261229.json",
       "source_bundle_sha256": "56b026722e28449e079a3c509e4d978ff5b7c460eeefa81d01f56f3438e2432e",
       "source_reviewed_sha256": "ece41c5cdb1b9a2a74b8bbc5dccaee33a6dda0f254e5f10a5323a3bc5b8aa393"
+    },
+    {
+      "id": "TW-27-001",
+      "title": "備孕前開始補充葉酸，懷孕後持續注意攝取",
+      "before_sha256": "dff3f13a10716263af3e164469586f5afd0b5d90c76b07d56bf0d50a079e35e9",
+      "after_sha256": "a56355ab845e7d1bbab59885b554b40543da4743b1ad3a1be108739920ef742f",
+      "prior_revision": "86d3eeb266ee6ce224a93eeeb71609dc623ef94a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0a2c0def0360c826220dbe0ca551bc48971357cf72d08c72852e4da75e67f191",
+      "prior_reviewed_at": "2026-12-18",
+      "prior_review_due_at": "2027-03-18",
+      "prior_source_reviewed_sha256": "dff3f13a10716263af3e164469586f5afd0b5d90c76b07d56bf0d50a079e35e9",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣國健署營養建議及美國臨床資料區分總攝取與合成葉酸。",
+      "frequency_assessment": "葉酸攝取建議並非神經管缺陷發生率；無法用個別補充劑量推算個人妊娠風險。",
+      "changes": "釐清備孕期間營養攝取量與合成葉酸補充建議的不同目的，保留高風險用藥分流。",
+      "source_ids": [
+        "tw_child_hpa_folate",
+        "tw_child_cdc_folic",
+        "folate_hpa_20261229"
+      ],
+      "previous_source_ids": [
+        "tw_child_hpa_folate",
+        "tw_child_cdc_folic"
+      ],
+      "new_source_ids": [
+        "folate_hpa_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw_child_hpa_folate",
+        "tw_child_cdc_folic"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw_child_hpa_folate",
+          "title": "國民健康署：葉酸與懷孕",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=15068",
+          "claim": "說明育齡及孕期葉酸攝取建議與食物來源。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明育齡及孕期葉酸攝取建議與食物來源。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw_child_cdc_folic",
+          "title": "美國疾病管制與預防中心：葉酸臨床資訊",
+          "url": "https://www.cdc.gov/folic-acid/hcp/clinical-overview/",
+          "claim": "說明孕前補充合成葉酸、神經管缺陷預防及高風險個別評估。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明孕前補充合成葉酸、神經管缺陷預防及高風險個別評估。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "folate_hpa_20261229",
+          "title": "國民健康署：葉酸攝取4要訣",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18952",
+          "claim": "育齡婦女每日攝取400微克葉酸，備孕前一個月至孕期每日600微克；額外補充宜諮詢專業人員。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：育齡婦女每日攝取400微克葉酸，備孕前一個月至孕期每日600微克；額外補充宜諮詢專業人員。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "臺灣營養攝取建議與美國合成葉酸補充建議的單位及目的不同；研究相對效果不能當作個人機率。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "婦產科、兒科或骨科專業，依條目適用"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-27-001 -->\n\n# 備孕前開始補充葉酸，懷孕後持續注意攝取\n\n## 何時開始\n\n有懷孕計畫時，建議至少在預計懷孕前一個月開始補充葉酸。胎兒的神經管在懷孕很早期形成，可能在知道懷孕前就已開始發育。若已懷孕才想到，仍可儘早詢問產檢醫師並調整攝取。\n\n## 怎麼補充\n\n國民健康署建議育齡婦女每日攝取400微克葉酸，懷孕期間每日600微克。這是營養攝取建議，包含飲食及補充品的攝取。可選擇深綠色蔬菜、豆類、全穀雜糧與堅果。美國疾病管制與預防中心建議可能懷孕者每日補充400微克合成葉酸（folic acid），此形式有預防神經管缺陷的證據。購買前查看標示的成分、單位與每日份量，避免重複服用多種孕婦綜合維生素。\n\n曾有神經管缺陷妊娠、正在使用抗癲癇藥物，或有其他慢性病者，應在孕前與醫師討論個別補充劑量及用藥。不要自行停藥或自行服用高劑量。\n\n## 效益與限制\n\n孕前及孕早期補充葉酸可降低部分神經管缺陷風險，無法保證胎兒不會發生異常。補充品價格依品牌與份量不同，先詢問醫師或藥師是否需要額外補充。相關試驗結果不能直接當作臺灣個人的發生機率。\n\n## 參考資料\n\n- [國民健康署：葉酸與懷孕](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=15068)\n- [美國疾病管制與預防中心：葉酸臨床資訊](https://www.cdc.gov/folic-acid/hcp/clinical-overview/)\n",
+      "body": "<!-- TW-ID: TW-27-001 -->\n\n# 備孕前開始補充葉酸，懷孕後持續注意攝取\n\n## 何時開始\n\n有懷孕計畫時，至少在預計懷孕前一個月開始補充葉酸。胎兒的神經管在懷孕很早期形成，可能在知道懷孕前就已開始發育。若已懷孕才想到，仍可儘早詢問產檢醫師並調整攝取。\n\n## 怎麼補充\n\n國民健康署建議育齡婦女每日攝取400微克葉酸，備孕前一個月至懷孕期間每日攝取600微克。這是營養攝取建議，包含飲食及補充品。深綠色蔬菜、豆類、全穀雜糧及堅果都可提供葉酸。\n\n美國疾病管制與預防中心建議可能懷孕者每日取得400微克合成葉酸（folic acid）。葉酸是多種維生素B9形式的總稱，合成葉酸有預防神經管缺陷的證據。查看補充品標示的成分、單位與每日份量，避免重複服用多種孕婦綜合維生素。\n\n## 需要個別評估時\n\n曾有神經管缺陷妊娠、正在使用抗癲癇藥物，或有其他慢性病者，應在孕前與醫師討論劑量及用藥。不要自行停藥或服用高劑量。補充葉酸可降低部分神經管缺陷風險，無法保證胎兒不會發生異常。補充品價格依品牌與份量不同，可先請醫師或藥師協助確認。\n\n## 參考資料\n\n- [國民健康署：葉酸與懷孕](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=15068)\n- [美國疾病管制與預防中心：葉酸臨床資訊](https://www.cdc.gov/folic-acid/hcp/clinical-overview/)\n- [國民健康署：葉酸攝取4要訣](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18952)\n",
+      "review_path": "localization/reviews/TW-27-001.json",
+      "review_sha256": "9bd6959cb98556c660ba1efb0aefb3187eccd00883cff8774b1a89113e881c66",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-child-safety-20261229.json",
+      "source_bundle_sha256": "8b7d7d4031e574d2772756528b4b5aca6aa8fef4d51ac1463284a6c6a2b98ca2",
+      "source_reviewed_sha256": "a56355ab845e7d1bbab59885b554b40543da4743b1ad3a1be108739920ef742f"
+    },
+    {
+      "id": "TW-30-004",
+      "title": "讓孩子每天有戶外活動時間，留意近視變化",
+      "before_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
+      "after_sha256": "b231264822da0fc9d4a6e1f814929a899641890e44a63218d0f74ba7dbbb6f90",
+      "prior_revision": "86d3eeb266ee6ce224a93eeeb71609dc623ef94a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "dfe4c17e167837c86a4a551a132d6fbe6f50c977dfb743a403ba08539364a2ed",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "af6fe7602ad539aff368adc1f5c5b5dfba75cf69b900b60d1da3f35bc13fa936",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "以國健署戶外活動建議配合臺灣學校試驗，區分保健與治療。",
+      "frequency_assessment": "2018年發表的臺灣學校群集試驗，分析16校693名一年級學童一年屈光度變化；非全國近視發生率。",
+      "changes": "釐清試驗分析人數、校正後平均位移及退出學校的限制，補充眼科追蹤。",
+      "source_ids": [
+        "child_health_outdoor",
+        "vision_taiwan_trial",
+        "vision_screen_hpa"
+      ],
+      "previous_source_ids": [
+        "child_health_outdoor",
+        "vision_taiwan_trial",
+        "vision_screen_hpa"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "child_health_outdoor",
+        "vision_taiwan_trial",
+        "vision_screen_hpa"
+      ],
+      "source_checks": [
+        {
+          "source_id": "child_health_outdoor",
+          "title": "國民健康署：戶外活動與近視防治",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14626",
+          "claim": "國健署鼓勵每日戶外活動120分鐘以上並定時休息，屬保健建議。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：國健署鼓勵每日戶外活動120分鐘以上並定時休息，屬保健建議。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "vision_taiwan_trial",
+          "title": "Wu等：台灣學校戶外活動與近視群集隨機試驗",
+          "url": "https://doi.org/10.1016/j.ophtha.2017.12.011",
+          "claim": "2018年研究追蹤16校693名一年級學童一年，介入組近視位移與眼軸增長較少。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2018年研究追蹤16校693名一年級學童一年，介入組近視位移與眼軸增長較少。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "vision_screen_hpa",
+          "title": "國民健康署：兒童視力保健建議",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18759&sid=18751",
+          "claim": "國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "value": "0.35 vs 0.47",
+          "unit": "屈光度D，一年平均近視位移",
+          "period": "研究介入後一年，2018年發表",
+          "geographic_scope": "台灣16所學校",
+          "population": "一年級學童693名，介入267名、對照426名",
+          "numerator": null,
+          "denominator": "各組參與學童；非全國人口分母",
+          "event_definition": "一年屈光度變化，非個人近視發生率",
+          "data_type": "學校群集隨機試驗",
+          "source_id": "vision_taiwan_trial",
+          "accessed_at": "2026-12-19",
+          "limitations": "原24校隨機分派後8校於收案前退出，可能造成選擇偏差；不能推估全國發生率或兩小時唯一門檻。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案醫療評估及治療需由眼科醫師決定。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒童眼科"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-004 -->\n\n# 讓孩子每天有戶外活動時間，留意近視變化\n\n## 把戶外時間排進生活\n\n可以在下課、放學後或週末安排戶外活動，國健署建議每天累積至少120分鐘。注意防曬、補水及交通安全，天氣不佳時調整安排。已近視的孩子仍需眼科追蹤。\n\n## 證據能說明什麼\n\n台灣一項學校群集隨機試驗追蹤16校693名一年級學童一年，戶外活動介入組平均近視位移0.35屈光度，對照組0.47屈光度。研究有學校在收案前退出，結果不能保證每個孩子都不近視，也無法證明兩小時是唯一有效門檻。\n\n## 參考資料\n\n- [國民健康署：戶外活動與近視防治](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14626)\n- [Wu等：台灣學校戶外活動與近視群集隨機試驗](https://doi.org/10.1016/j.ophtha.2017.12.011)\n- [國民健康署：兒童視力保健建議](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18759&sid=18751)\n",
+      "body": "<!-- TW-ID: TW-30-004 -->\n\n# 讓孩子每天有戶外活動時間，留意近視變化\n\n## 把戶外時間排進生活\n\n可以在下課、放學後或週末安排戶外活動，國健署建議每天累積至少120分鐘。注意防曬、補水及交通安全，天氣不佳時調整安排。已近視的孩子仍需眼科追蹤，戶外活動不能取代治療。\n\n## 證據能說明什麼\n\n台灣一項學校群集隨機試驗分析16校693名一年級學童一年資料，介入組267名、對照組426名。校正後平均近視位移分別為0.35屈光度及0.47屈光度，兩組相差0.12屈光度。原先24校分組後有8校在收案前退出，可能影響比較。結果不能保證每個孩子都不近視，也無法證明兩小時是唯一有效門檻。\n\n## 參考資料\n\n- [國民健康署：戶外活動與近視防治](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14626)\n- [Wu等：台灣學校戶外活動與近視群集隨機試驗](https://doi.org/10.1016/j.ophtha.2017.12.011)\n- [國民健康署：兒童視力保健建議](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18759&sid=18751)\n",
+      "review_path": "localization/reviews/TW-30-004.json",
+      "review_sha256": "d2daec983ca076d13e2a145cadcd16fa6b8fd4f9197a8fa35617a185539930ae",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-child-safety-20261229.json",
+      "source_bundle_sha256": "8b7d7d4031e574d2772756528b4b5aca6aa8fef4d51ac1463284a6c6a2b98ca2",
+      "source_reviewed_sha256": "b231264822da0fc9d4a6e1f814929a899641890e44a63218d0f74ba7dbbb6f90"
+    },
+    {
+      "id": "TW-30-007",
+      "title": "收到學校視力檢查通知後安排複查",
+      "before_sha256": "f1283010f368e78401289681569488503d2fa60743c4ba4487fa8c3c0c24fe03",
+      "after_sha256": "36258e4d2f47fcede45d18cc77d9b6447120aeb82acfc9d90e5abb00fc629b4d",
+      "prior_revision": "86d3eeb266ee6ce224a93eeeb71609dc623ef94a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0881e424ce1378a3b571a42c2f017e68e9eccb68fbbf0fa2504dcec0110d79af",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "f1283010f368e78401289681569488503d2fa60743c4ba4487fa8c3c0c24fe03",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣學生健康檢查制度及醫院眼科衛教區分篩檢與急症。",
+      "frequency_assessment": "學校篩檢異常不等於確診；突發眼部症狀需依臨床評估，無法以篩檢結果推算個人風險。",
+      "changes": "新增視力突降、黑幕、飛蚊及閃光的急症分流，避免等待學校複查。",
+      "source_ids": [
+        "vision_school_law",
+        "vision_school_act",
+        "vision_risk_ntuh",
+        "retina_wanfang_20261229"
+      ],
+      "previous_source_ids": [
+        "vision_school_law",
+        "vision_school_act",
+        "vision_risk_ntuh"
+      ],
+      "new_source_ids": [
+        "retina_wanfang_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "vision_school_law",
+        "vision_school_act",
+        "vision_risk_ntuh"
+      ],
+      "source_checks": [
+        {
+          "source_id": "vision_school_law",
+          "title": "學生健康檢查實施辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020052",
+          "claim": "第2條依附表辦理，第3條規範執行人員，第7條規範異常轉介複查及追蹤。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第2條依附表辦理，第3條規範執行人員，第7條規範異常轉介複查及追蹤。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "vision_school_act",
+          "title": "學校衛生法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020050",
+          "claim": "第8及10條規定學校健康檢查及異常指導、轉介。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第8及10條規定學校健康檢查及異常指導、轉介。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "vision_risk_ntuh",
+          "title": "臺大醫院：青少年視力保健與高度近視防治",
+          "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf",
+          "claim": "眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。兒童可由醫師評估散瞳驗光。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。兒童可由醫師評估散瞳驗光。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "retina_wanfang_20261229",
+          "title": "臺北市立萬芳醫院：飛蚊症衛教",
+          "url": "https://www.wanfang.gov.tw/departments/education/post/20adcfb7c635750e",
+          "claim": "飛蚊突然增加、閃光或視野缺損可能為視網膜病變警訊，應立即就醫。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：飛蚊突然增加、閃光或視野缺損可能為視網膜病變警訊，應立即就醫。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案醫療評估及治療需由眼科醫師決定。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒童眼科"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-007 -->\n\n# 收到學校視力檢查通知後安排複查\n\n## 看懂通知並安排眼科\n\n收到學校通知後，確認哪一眼及檢查日期，詢問學校複查回覆方式，安排眼科檢查。學校視力檢查是篩檢，無法單憑結果確診近視或排除其他眼疾。\n\n## 帶資料回報\n\n帶健保卡、既有眼鏡及檢查單，告知醫師視力變化。依醫師建議複查，並將必要結果回覆學校。檢查項目與時程依學生年級及法規附表，地方可有補充規定。\n\n## 參考資料\n\n- [學生健康檢查實施辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020052)\n- [學校衛生法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020050)\n- [臺大醫院：兒童近視與散瞳驗光](https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf)\n",
+      "body": "<!-- TW-ID: TW-30-007 -->\n\n# 收到學校視力檢查通知後安排複查\n\n## 先看有沒有急症警訊\n\n孩子若突然視力下降、看到黑幕或視野缺損，或飛蚊突然大量增加、出現閃光，應立即就醫，尋求眼科評估；無法及時看眼科時可至急診。這些症狀可能涉及視網膜病變，不要等學校複查。\n\n## 看懂通知並安排眼科\n\n收到學校通知後，確認哪一眼及檢查日期，詢問學校複查回覆方式，安排眼科檢查。學校視力檢查是篩檢，無法單憑結果確診近視或排除其他眼疾。\n\n帶健保卡、既有眼鏡及檢查單，告知醫師視力變化。醫師可依情況評估是否需要散瞳驗光或眼底檢查。依醫師建議複查，並將必要結果回覆學校。檢查項目與時程依學生年級及法規附表，地方可有補充規定。\n\n## 參考資料\n\n- [學生健康檢查實施辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020052)\n- [學校衛生法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020050)\n- [臺大醫院：青少年視力保健與高度近視防治](https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf)\n- [臺北市立萬芳醫院：飛蚊症衛教](https://www.wanfang.gov.tw/departments/education/post/20adcfb7c635750e)\n",
+      "review_path": "localization/reviews/TW-30-007.json",
+      "review_sha256": "e3c7fd5cd59d0607ef44d8373dcc83d79422e26a904c5d4e7623c45df6820d2c",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-child-safety-20261229.json",
+      "source_bundle_sha256": "8b7d7d4031e574d2772756528b4b5aca6aa8fef4d51ac1463284a6c6a2b98ca2",
+      "source_reviewed_sha256": "36258e4d2f47fcede45d18cc77d9b6447120aeb82acfc9d90e5abb00fc629b4d"
+    },
+    {
+      "id": "TW-30-013",
+      "title": "第一大臼齒長出後，詢問牙醫是否適合窩溝封填",
+      "before_sha256": "32c49e7af2f4069a13daad6be450a2b1b9d59e02283a75b8423468dbd162e397",
+      "after_sha256": "7ecbae50574b2f78fd590049cd93fa2520734da64f874512a08ee152195089fd",
+      "prior_revision": "86d3eeb266ee6ce224a93eeeb71609dc623ef94a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7036a1387b1f6e02d52c8763f35357ac9244dd29ba4d86c996dfb4f5d8be3947",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "32c49e7af2f4069a13daad6be450a2b1b9d59e02283a75b8423468dbd162e397",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "以2026年9月生效的衛福部注意事項核對封填補助及追蹤。",
+      "frequency_assessment": "補助年齡與申報次數為行政資格，不能推算兒童蛀牙發生率或個人治療效果。",
+      "changes": "更新現行口腔預防保健注意事項及公告日期，釐清同牙位申報與追蹤。",
+      "source_ids": [
+        "oral_service_20260901",
+        "oral_notice_20260901"
+      ],
+      "previous_source_ids": [
+        "school_oral_service",
+        "school_oral_date"
+      ],
+      "new_source_ids": [
+        "oral_service_20260901",
+        "oral_notice_20260901"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "school_oral_service",
+          "replacement_ids": [
+            "oral_service_20260901",
+            "oral_notice_20260901"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "60144ee772a7ef80d7c82b8a1689db61917abbbe40b7ef95f2642d3d94e13bdb"
+        },
+        {
+          "id": "school_oral_date",
+          "replacement_ids": [
+            "oral_service_20260901",
+            "oral_notice_20260901"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "dfc598e31eda3613361ca3918ae54f5f0a1217494fcc62a422aeba35fd3eb18b"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "oral_service_20260901",
+          "title": "衛福部：醫事服務機構辦理口腔預防保健服務注意事項",
+          "url": "https://www.mohw.gov.tw/dl-100667-d8085d50-2cd4-4692-9dbe-fa2d6c42482e.html",
+          "claim": "第三點及第四點列出第一大臼齒封填年齡、同牙位申報及六個月、十二個月評估或補施作。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第三點及第四點列出第一大臼齒封填年齡、同牙位申報及六個月、十二個月評估或補施作。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "oral_notice_20260901",
+          "title": "衛福部：口腔預防保健服務注意事項修正公告",
+          "url": "https://dep.mohw.gov.tw/DOOH/fp-6718-86490-124.html",
+          "claim": "2026年5月14日公告修正，自2026年9月1日生效；本次修正重點為兒童塗氟年齡等事項。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年5月14日公告修正，自2026年9月1日生效；本次修正重點為兒童塗氟年齡等事項。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "oral_notice_20260901",
+          "published_at": "2026-05-14",
+          "effective_at": "2026-09-01",
+          "scope": "口腔預防保健服務注意事項第三點、第四點及相關附件；本次修正重點為塗氟等"
+        }
+      ],
+      "limits": [
+        "醫療、學籍與補助資格須個別確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "教育、兒童醫療與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-013 -->\n\n# 第一大臼齒長出後，詢問牙醫是否適合窩溝封填\n\n## 讓牙醫確認牙齒狀況\n\n第一大臼齒完全萌出後，可請牙醫評估咬合面窩溝是否適合封填。已有蛀牙的部位可能需要其他處置。封填能協助預防咬合面蛀牙，仍需刷牙與定期檢查。\n\n## 確認補助與追蹤\n\n衛福部方案以就醫年月與出生年月相差72至144個月為年齡條件，最多四顆第一大臼齒。先向牙科院所確認資格與預約，攜帶健保卡。封填後6個月及12個月回診評估，若有不適可提早聯絡牙醫。\n\n## 參考資料\n\n- [衛福部：國小學童窩溝封填補助服務方案](https://www.mohw.gov.tw/dl-103177-0c494a8b-c86c-4533-aea2-9532a3b9fbc8.html#page=23)\n- [衛福部：窩溝封填補助年齡調整](https://dep.mohw.gov.tw/pro/fp-2731-74036-120.html)\n",
+      "body": "<!-- TW-ID: TW-30-013 -->\n\n# 第一大臼齒長出後，詢問牙醫是否適合窩溝封填\n\n## 讓牙醫確認牙齒狀況\n\n第一大臼齒完全萌出後，可請牙醫評估咬合面窩溝是否適合封填。已有蛀牙的部位可能需要其他處置。封填協助預防咬合面蛀牙，仍需刷牙與定期檢查。\n\n## 確認補助與追蹤\n\n衛福部方案以就醫年月與出生年月相差72至144個月為年齡條件，適用恆牙第一大臼齒，每人同一牙位限申報一次。先向辦理服務的牙科院所確認資格與預約，攜帶健保卡。封填後6個月及12個月可回診評估或依需要補施作；有疼痛或其他不適時提早聯絡牙醫。\n\n## 參考資料\n\n- [衛福部：醫事服務機構辦理口腔預防保健服務注意事項](https://www.mohw.gov.tw/dl-100667-d8085d50-2cd4-4692-9dbe-fa2d6c42482e.html)\n- [衛福部：口腔預防保健服務注意事項修正公告](https://dep.mohw.gov.tw/DOOH/fp-6718-86490-124.html)\n",
+      "review_path": "localization/reviews/TW-30-013.json",
+      "review_sha256": "0c46cfb5ca23f5ff5f17b2f9cc341be0399ca5838c0e1e182c6da7d166e1ee3c",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-child-safety-20261229.json",
+      "source_bundle_sha256": "8b7d7d4031e574d2772756528b4b5aca6aa8fef4d51ac1463284a6c6a2b98ca2",
+      "source_reviewed_sha256": "7ecbae50574b2f78fd590049cd93fa2520734da64f874512a08ee152195089fd"
+    },
+    {
+      "id": "TW-30-020",
+      "title": "孩子騎自行車前先評估路況與車種規定",
+      "before_sha256": "3945a7db5effefb1e8c81770385337711ac14c37442590a6db50b1b698ed02fe",
+      "after_sha256": "d876a575371ba166495dfa7281d3cdaeb1cf5a51f1f133988f5584ca6464ac2e",
+      "prior_revision": "86d3eeb266ee6ce224a93eeeb71609dc623ef94a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "166fc9d374e7a9309c63a073dcd893cbc08c16ff4f094c2d352284532fcfeb5d",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "3945a7db5effefb1e8c81770385337711ac14c37442590a6db50b1b698ed02fe",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣車種規定與民法識別能力界線說明，避免套用原作年齡門檻。",
+      "frequency_assessment": "年齡限制與責任規定屬法律條件，不能據此推算兒童個人事故機率。",
+      "changes": "區分車種、通學路線與事故求援，核對未滿14歲限制及施行日期。",
+      "source_ids": [
+        "child_traffic_age",
+        "child_ebike_rules",
+        "child_civil187",
+        "violence_npa_110",
+        "traffic_history_20261130"
+      ],
+      "previous_source_ids": [
+        "child_traffic_age",
+        "child_ebike_rules",
+        "child_civil187",
+        "violence_npa_110"
+      ],
+      "new_source_ids": [
+        "traffic_history_20261130"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "child_traffic_age",
+        "child_ebike_rules",
+        "child_civil187",
+        "violence_npa_110"
+      ],
+      "source_checks": [
+        {
+          "source_id": "child_traffic_age",
+          "title": "道路交通管理處罰條例第72條之2",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=72-2&pcode=K0040012",
+          "claim": "未滿14歲駕駛微型電動二輪車或個人行動器具受罰並禁止駕駛。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：未滿14歲駕駛微型電動二輪車或個人行動器具受罰並禁止駕駛。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_ebike_rules",
+          "title": "交通部：微型電動二輪車掛牌規定",
+          "url": "https://168.motc.gov.tw/theme/ebike/post/2412241624153",
+          "claim": "微型電動二輪車須掛牌、投保，駕駛年滿14歲、戴安全帽且不得載人。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：微型電動二輪車須掛牌、投保，駕駛年滿14歲、戴安全帽且不得載人。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_civil187",
+          "title": "民法第187條：法定代理人責任",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=187&pcode=B0000001",
+          "claim": "責任依行為時識別能力及法定代理人監督情形判斷，另有法院酌定規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：責任依行為時識別能力及法定代理人監督情形判斷，另有法院酌定規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "violence_npa_110",
+          "title": "內政部警政署110報案服務",
+          "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1048&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950",
+          "claim": "發現治安事件、影響治安與需警察處理急難，可立即110報案。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：發現治安事件、影響治安與需警察處理急難，可立即110報案。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "traffic_history_20261130",
+          "title": "全國法規資料庫：道路交通管理處罰條例沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0040012",
+          "claim": "第72條之2於2022年5月4日增訂公布，依行政院命令自2022年11月30日施行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第72條之2於2022年5月4日增訂公布，依行政院命令自2022年11月30日施行。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "traffic_history_20261130",
+          "published_at": "2022-05-04",
+          "effective_at": "2022-11-30",
+          "scope": "道路交通管理處罰條例第72條之2增訂"
+        }
+      ],
+      "limits": [
+        "個案風險、法律與服務資格須由專業人員或主管機關確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒少醫療、教育與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-020 -->\n\n# 孩子騎自行車前先評估路況與車種規定\n\n## 先辨認車種與安全路線\n\n一般腳踏自行車與微型電動二輪車適用規定不同。先確認孩子能安全煞車、觀察路口並戴合適安全帽。可先在安全且允許騎乘的場所練習，避免車流頻繁路段。\n\n## 微型電動二輪車有年齡限制\n\n未滿14歲不得駕駛微型電動二輪車。上路須符合領牌、投保及安全帽等規定，不得載人。事故先確保安全，有傷病撥119並向110報案。民事賠償須依孩子行為時的識別能力及法定代理人的監督情形判斷，不能一概認定由父母負責。\n\n## 參考資料\n\n- [道路交通管理處罰條例第72條之2](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=72-2&pcode=K0040012)\n- [交通部：微型電動二輪車掛牌規定](https://168.motc.gov.tw/theme/ebike/post/2412241624153)\n- [民法第187條：法定代理人責任](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=187&pcode=B0000001)\n- [內政部警政署110報案服務](https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1048&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950)\n",
+      "body": "<!-- TW-ID: TW-30-020 -->\n\n# 孩子騎自行車前先評估路況與車種規定\n\n## 先辨認車種與安全路線\n\n一般腳踏自行車、電動輔助自行車與微型電動二輪車的構造及適用規定不同。先確認車種，再讓孩子在安全且允許騎乘的場所練習煞車、觀察路口及轉彎，戴合適安全帽。通學前由大人陪同確認路線，避開大型車轉彎處及車流頻繁路段。\n\n## 微型電動二輪車有年齡限制\n\n未滿14歲不得駕駛微型電動二輪車。上路須符合領牌、投保及戴安全帽等規定，不得載人。勿把有電力輔助的車輛一概當成微型電動二輪車，購買前可向監理機關確認車輛分類。\n\n發生事故先確保現場安全，有傷病撥119並向110報案。民事賠償須依孩子行為時的識別能力及法定代理人的監督情形判斷，不能一概認定由父母負責。\n\n## 參考資料\n\n- [道路交通管理處罰條例第72條之2](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=72-2&pcode=K0040012)\n- [交通部：微型電動二輪車掛牌規定](https://168.motc.gov.tw/theme/ebike/post/2412241624153)\n- [民法第187條：法定代理人責任](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=187&pcode=B0000001)\n- [內政部警政署110報案服務](https://www.npa.gov.tw/ch/app/artwebsite/view?module=artwebsite&id=1048&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950)\n- [全國法規資料庫：道路交通管理處罰條例沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0040012)\n",
+      "review_path": "localization/reviews/TW-30-020.json",
+      "review_sha256": "b2d836ded6ea5e4aa2b9a3ea5ce3408274d3250b2d9fb66c323a96f9ef7f62c2",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-child-safety-20261229.json",
+      "source_bundle_sha256": "8b7d7d4031e574d2772756528b4b5aca6aa8fef4d51ac1463284a6c6a2b98ca2",
+      "source_reviewed_sha256": "d876a575371ba166495dfa7281d3cdaeb1cf5a51f1f133988f5584ca6464ac2e"
     }
   ],
   "reader_copy_cleanups": [
