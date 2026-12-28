@@ -1,16 +1,16 @@
 {
   "id": "TW-29-012",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch29/TW-29-012.md",
-  "target_sha256": "eff1ff49bf72e78ff1435a1ea6703264133c2f2c4dff1cc9dfb55e27bc01a4a7",
-  "source_reviewed_sha256": "eff1ff49bf72e78ff1435a1ea6703264133c2f2c4dff1cc9dfb55e27bc01a4a7",
-  "before_sha256": null,
-  "after_sha256": "eff1ff49bf72e78ff1435a1ea6703264133c2f2c4dff1cc9dfb55e27bc01a4a7",
-  "source_bundle_path": "localization/tw-edition/sources/loss-family-support-20261219.json",
-  "source_bundle_sha256": "718536d390e659359d2f9a78968c8cdf54caa7b8c14362eff1b94ba528356890",
+  "target_sha256": "43845a9177697c73bdcefe1d0341de88b02d5d9dd306349ccf4edafdd3876c6c",
+  "source_reviewed_sha256": "43845a9177697c73bdcefe1d0341de88b02d5d9dd306349ccf4edafdd3876c6c",
+  "before_sha256": "eff1ff49bf72e78ff1435a1ea6703264133c2f2c4dff1cc9dfb55e27bc01a4a7",
+  "after_sha256": "43845a9177697c73bdcefe1d0341de88b02d5d9dd306349ccf4edafdd3876c6c",
+  "source_bundle_path": "localization/tw-edition/sources/estate-disability-benefits-20261228.json",
+  "source_bundle_sha256": "7a9665c1fe94495fd51f1886a6d387b5d662419f5583abb6c078bfed3f3f48d3",
   "source_checks": [
     {
       "source_id": "loss_palliative",
@@ -18,8 +18,8 @@
       "url": "https://www.chshb.gov.tw/sites/default/files/2024-06/%E6%9C%AB%E6%9C%9F%E7%97%85%E4%BA%BA%E7%85%A7%E8%AD%B7%E6%89%8B%E5%86%8A.pdf",
       "claim": "第15至16頁說明哀傷期間生活支持、兒少溝通與重大決策注意事項；屬照護建議。",
       "supporting_passage": "編者摘要：第15至16頁說明哀傷期間生活支持、兒少溝通與重大決策注意事項；屬照護建議。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "ch25_inventory",
@@ -27,8 +27,8 @@
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1156&pcode=B0000001",
       "claim": "知悉得繼承起3個月內開具遺產清冊陳報法院；必要時法院得依聲請延展；一人陳報視為其他繼承人已陳報。",
       "supporting_passage": "編者摘要：知悉得繼承起3個月內開具遺產清冊陳報法院；必要時法院得依聲請延展；一人陳報視為其他繼承人已陳報。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "civil1174",
@@ -36,14 +36,14 @@
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1174&pcode=B0000001",
       "claim": "知悉得繼承起3個月內以書面向法院聲明；原則須書面通知因拋棄而應繼承之人，不能通知者除外。",
       "supporting_passage": "編者摘要：知悉得繼承起3個月內以書面向法院聲明；原則須書面通知因拋棄而應繼承之人，不能通知者除外。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定官方來源。",
+  "localization_changes": "核對臺灣繼承、保險及身障補助程序，釐清期限、資格與給付界線。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "個案資格與服務須由主管機關或專業人員確認。"
+    "資格、服務及個案認定依主管機關或專業人員評估。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "18af48851fe10012f07c5d76761544f79564fbbdd3a567c68e2ea893e708f7d8",
@@ -52,16 +52,16 @@
     "ch25_inventory",
     "civil1174"
   ],
-  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "frequency_assessment": "本篇為法定期間與生活安排，無須以事件發生率判斷期限。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關醫療、心理或法律專業人員依適用範圍獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "相關醫療、心理或法律"
+      "繼承法律"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -79,9 +79,18 @@
   },
   "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "適用法規及施行日依來源核對；未來修法另行標示。",
+    "checked_at": "2026-12-28",
+    "assessment": "依各條法規及沿革核對。適用範圍及公布、施行日期見 legal_temporal_checks；個案仍須由主管機關或法律專業人員確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣法規與地方申辦情境核對。",
+  "legal_temporal_checks": [
+    {
+      "source_id": "ch25_inventory",
+      "published_at": "2009-06-10",
+      "effective_at": "2009-06-12",
+      "scope": "民法第1156條"
+    }
+  ]
 }
