@@ -84182,6 +84182,479 @@
       "source_bundle_path": "localization/tw-edition/sources/child-protection-disability-20261228.json",
       "source_bundle_sha256": "f631080c6b9fc1baae9e76f329599cc684ddf34e5979462d331f0f23ca18b3e3",
       "source_reviewed_sha256": "23bc3efdf3cb37f8df3d3a86a4ed351c17f92b71bd1d251bfb5b3ff7c09c5ed0"
+    },
+    {
+      "id": "TW-27-010",
+      "title": "依母胎狀況選擇生產方式，討論剖腹產的適應症與風險",
+      "before_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
+      "after_sha256": "e874163b4481d36320b0f4887f307cc1a6e158dbbc1fd457908c3218e0b661f4",
+      "prior_revision": "1fee5f5ca401fdc1d37d52a8c07941eb5ba9495a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9c7cafcc3d5cc2d50b3a3c18a8f5f6421f8799bc482120561e95023037cf61c3",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "70f4b6c3004437f3b0378b0ecdb281a359daf4a114884d5dc080b33e2b352835",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣孕產照護及醫療資源核對適用情境。",
+      "frequency_assessment": "國際觀察研究勝算比無法推算臺灣個人風險；臨床適應症須個別評估。",
+      "changes": "核對臺灣就醫與照護情境，補充急症分流、研究適用界線及個別評估。",
+      "source_ids": [
+        "tw27_hpa_cesarean",
+        "tw27_nhi_cesarean",
+        "tw27_plos_cesarean",
+        "tw27_who_cesarean",
+        "tw27_hpa_warning_20250424"
+      ],
+      "previous_source_ids": [
+        "tw27_hpa_cesarean",
+        "tw27_nhi_cesarean",
+        "tw27_plos_cesarean",
+        "tw27_who_cesarean"
+      ],
+      "new_source_ids": [
+        "tw27_hpa_warning_20250424"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw27_hpa_cesarean",
+        "tw27_nhi_cesarean",
+        "tw27_plos_cesarean",
+        "tw27_who_cesarean"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw27_hpa_cesarean",
+          "title": "國民健康署：生產方式的選擇－剖腹產",
+          "url": "https://mammy.hpa.gov.tw/Articles/20/2514",
+          "claim": "剖腹產為腹部手術，適應症及風險需由醫師依母胎情況評估。",
+          "supporting_passage": "編者摘要：剖腹產為腹部手術，適應症及風險需由醫師依母胎情況評估。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_nhi_cesarean",
+          "title": "健保署：自行要求剖腹產的差額費用",
+          "url": "https://www.nhi.gov.tw/ch/cp-7055-c8cc7-2858-1.html",
+          "claim": "無醫療適應症自行要求剖腹產，健保支付基本自然生產費用，差額由產婦負擔。",
+          "supporting_passage": "編者摘要：無醫療適應症自行要求剖腹產，健保支付基本自然生產費用，差額由產婦負擔。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "本次連線受限，保留前次查閱紀錄；相關主張另核對可讀取來源。"
+        },
+        {
+          "source_id": "tw27_plos_cesarean",
+          "title": "Keag等：剖腹產長期結果系統性回顧",
+          "url": "https://doi.org/10.1371/journal.pmed.1002494",
+          "claim": "觀察研究顯示後續妊娠前置胎盤及胎盤植入勝算較高，尿失禁較少；無法確認因果。",
+          "supporting_passage": "編者摘要：觀察研究顯示後續妊娠前置胎盤及胎盤植入勝算較高，尿失禁較少；無法確認因果。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_who_cesarean",
+          "title": "WHO：剖腹產率聲明",
+          "url": "https://www.who.int/publications/i/item/WHO-RHR-15.02",
+          "claim": "群體剖腹產率與死亡率的關係不能作為個人或院所決策門檻。",
+          "supporting_passage": "編者摘要：群體剖腹產率與死亡率的關係不能作為個人或院所決策門檻。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_hpa_warning_20250424",
+          "title": "國民健康署：注意懷孕期危險徵兆",
+          "url": "https://mammy.hpa.gov.tw/Articles/17/3549",
+          "claim": "列出出血、頭痛、視力模糊、腹痛及胎動改變等懷孕危險徵兆，應立即就醫。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：列出出血、頭痛、視力模糊、腹痛及胎動改變等懷孕危險徵兆，應立即就醫。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關正文與沿革，核對主張及適用限制。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "後續妊娠前置胎盤",
+          "value": "OR 1.74（95% CI 1.62–1.87）",
+          "unit": "勝算比",
+          "period": "2018年發表",
+          "geographic_scope": "國際研究",
+          "population": "10項研究共7,101,692人",
+          "numerator": "後續妊娠前置胎盤事件",
+          "denominator": "各研究後續妊娠對象；非臺灣人口分母",
+          "event_definition": "前次剖腹產與陰道生產後之前置胎盤",
+          "data_type": "以觀察研究為主之統合分析",
+          "source_ids": [
+            "tw27_plos_cesarean"
+          ],
+          "accessed_at": "2026-12-28",
+          "limitations": "可能有混雜及研究異質性，勝算比不能直接解讀為個人風險。"
+        },
+        {
+          "topic": "後續妊娠胎盤植入",
+          "value": "OR 2.95（95% CI 1.32–6.60）",
+          "unit": "勝算比",
+          "period": "2018年發表",
+          "geographic_scope": "國際研究",
+          "population": "3項研究共705,108人",
+          "numerator": "後續妊娠胎盤植入事件",
+          "denominator": "各研究後續妊娠對象；非臺灣人口分母",
+          "event_definition": "前次剖腹產與陰道生產後之胎盤植入",
+          "data_type": "以觀察研究為主之統合分析",
+          "source_ids": [
+            "tw27_plos_cesarean"
+          ],
+          "accessed_at": "2026-12-28",
+          "limitations": "研究數少、信賴區間寬，不能確認因果。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "觀察研究無法確認手術與後續風險的因果關係。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "婦產科",
+          "健保制度"
+        ],
+        "status": "pending",
+        "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-27-010 -->\n\n# 依母胎狀況選擇生產方式，討論剖腹產的適應症與風險\n\n## 與產科討論生產方式\n\n若出現大量出血、持續劇烈腹痛或胎動明顯減少，立即聯絡產科或前往急診，必要時撥119。胎位、胎兒狀況、前次子宮手術及孕婦病況都會影響生產方式。醫師判斷有剖腹產適應症時，手術可能是保障母胎安全的重要處置。\n\n若因怕痛、過去生產經驗或其他原因考慮剖腹產，可說明顧慮，詢問減痛選項、手術與陰道生產的風險及恢復情形。生產計畫可能因臨床變化而調整。\n\n## 手術風險與費用\n\n剖腹產可能有出血、感染、血栓及麻醉相關風險，恢復通常需要時間。2018年系統性回顧中，曾剖腹產者下一次懷孕的前置胎盤勝算比為1.74，胎盤植入為2.95。這些主要來自觀察研究，可能受原先手術原因等因素影響，無法證明因果或換算成個人機率。陰道生產也有骨盆底與會陰傷害的可能。\n\n健保特約院所依適應症及給付規定申報。沒有醫療適應症而自行要求剖腹產時，健保署說明基本自然生產費用由健保支付，差額由產婦負擔。請院所提供費用明細，並區分其他自費項目。\n\n## 參考資料\n\n- [國民健康署：生產方式的選擇－剖腹產](https://mammy.hpa.gov.tw/Articles/20/2514)\n- [健保署：自行要求剖腹產的差額費用](https://www.nhi.gov.tw/ch/cp-7055-c8cc7-2858-1.html)\n- [Keag等：剖腹產長期結果系統性回顧](https://doi.org/10.1371/journal.pmed.1002494)\n- [WHO：剖腹產率聲明](https://www.who.int/publications/i/item/WHO-RHR-15.02)\n",
+      "body": "<!-- TW-ID: TW-27-010 -->\n\n# 依母胎狀況選擇生產方式，討論剖腹產的適應症與風險\n\n## 有危險徵兆先就醫\n\n大量陰道出血、持續劇烈腹痛或胎動明顯減少時，立即聯絡產科或前往急診。情況緊急、無法安全自行就醫時撥119。不要等下次產檢。\n\n## 與產科討論生產方式\n\n胎位、胎兒狀況、前次子宮手術及孕婦病況都會影響生產方式。若有剖腹產適應症，手術可能是保障母胎安全的重要處置。若因怕痛或過去生產經驗考慮剖腹產，可詢問減痛選項、兩種生產方式的風險及恢復情形。生產計畫可能因臨床變化而調整。\n\n## 生產方式的風險與費用\n\n剖腹產可能有出血、感染、血栓及麻醉相關風險。陰道生產也可能造成骨盆底與會陰傷害。2018年系統性回顧中，曾剖腹產者後續妊娠的前置胎盤勝算比為1.74，胎盤植入為2.95。研究主要來自高收入國家的觀察資料，可能受原先手術原因等因素影響，無法證明因果或換算個人機率。\n\n健保特約院所依適應症及給付規定申報。沒有醫療適應症而自行要求剖腹產時，健保署說明基本自然生產費用由健保支付，差額由產婦負擔。請院所提供費用明細，區分其他自費項目。\n\n## 參考資料\n\n- [國民健康署：生產方式的選擇－剖腹產](https://mammy.hpa.gov.tw/Articles/20/2514)\n- [健保署：自行要求剖腹產的差額費用](https://www.nhi.gov.tw/ch/cp-7055-c8cc7-2858-1.html)\n- [Keag等：剖腹產長期結果系統性回顧](https://doi.org/10.1371/journal.pmed.1002494)\n- [WHO：剖腹產率聲明](https://www.who.int/publications/i/item/WHO-RHR-15.02)\n- [國民健康署：注意懷孕期危險徵兆](https://mammy.hpa.gov.tw/Articles/17/3549)\n",
+      "review_path": "localization/reviews/TW-27-010.json",
+      "review_sha256": "a991c94e36c2bc71fe8e4e850d4d42ca57cee79b7d82c081b7d93b1e2894df36",
+      "source_bundle_path": "localization/tw-edition/sources/pregnancy-birth-urgent-20261228.json",
+      "source_bundle_sha256": "59ffd4a23ef290fbf3e7ee6b255fa080e6ca46e32929d53e3de10e96b3399b7f",
+      "source_reviewed_sha256": "e874163b4481d36320b0f4887f307cc1a6e158dbbc1fd457908c3218e0b661f4"
+    },
+    {
+      "id": "TW-27-019",
+      "title": "懷孕滿28週以側躺入睡，醒來仰躺可再翻身",
+      "before_sha256": "f343d76523d72bdc831a77cba124e8917e0b5a0d883496434d80d4475ed453ab",
+      "after_sha256": "33ce45ffc7fb36cb645af288c2bcda6e005b525950b132ef29eae9bf7f04fd12",
+      "prior_revision": "1fee5f5ca401fdc1d37d52a8c07941eb5ba9495a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9139b18b79c2aded1cf42813c07b24262c36e8f128269d9891401d0fa89b629a",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "f343d76523d72bdc831a77cba124e8917e0b5a0d883496434d80d4475ed453ab",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣孕產照護及醫療資源核對適用情境。",
+      "frequency_assessment": "五項病例對照研究無人口發生率分母；不能將勝算比視為臺灣個人風險。",
+      "changes": "核對臺灣就醫與照護情境，補充急症分流、研究適用界線及個別評估。",
+      "source_ids": [
+        "tw27_hpa_sleep",
+        "tw27_crbss_sleep_2019",
+        "tw27_nhs_stillbirth",
+        "tw27_hpa_warning_20250424"
+      ],
+      "previous_source_ids": [
+        "tw27_hpa_sleep",
+        "tw27_crbss_sleep_2019",
+        "tw27_nhs_stillbirth"
+      ],
+      "new_source_ids": [
+        "tw27_hpa_warning_20250424"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw27_hpa_sleep",
+        "tw27_crbss_sleep_2019",
+        "tw27_nhs_stillbirth"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw27_hpa_sleep",
+          "title": "國民健康署：懷孕期間的睡眠姿勢",
+          "url": "https://mammy.hpa.gov.tw/Articles/17/2544",
+          "claim": "左右側睡皆可，睡醒發現仰睡不必擔心。",
+          "supporting_passage": "編者摘要：左右側睡皆可，睡醒發現仰睡不必擔心。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_crbss_sleep_2019",
+          "title": "Cronin等：入睡姿勢與晚期死產個別資料統合分析",
+          "url": "https://doi.org/10.1016/j.eclinm.2019.03.014",
+          "claim": "五項病例對照研究851例與2257名對照，孕28週以上仰睡入睡相對左側的調整勝算比2.63，右側1.04；回憶偏差及混雜限制因果推論。",
+          "supporting_passage": "編者摘要：五項病例對照研究851例與2257名對照，孕28週以上仰睡入睡相對左側的調整勝算比2.63，右側1.04；回憶偏差及混雜限制因果推論。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_nhs_stillbirth",
+          "title": "NHS：降低死產風險",
+          "url": "https://www.nhs.uk/conditions/stillbirth/prevention/",
+          "claim": "建議28週後以側躺入睡，醒來仰躺可翻身，胎動減少須立即聯絡產科。",
+          "supporting_passage": "編者摘要：建議28週後以側躺入睡，醒來仰躺可翻身，胎動減少須立即聯絡產科。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_hpa_warning_20250424",
+          "title": "國民健康署：注意懷孕期危險徵兆",
+          "url": "https://mammy.hpa.gov.tw/Articles/17/3549",
+          "claim": "列出出血、頭痛、視力模糊、腹痛及胎動改變等懷孕危險徵兆，應立即就醫。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：列出出血、頭痛、視力模糊、腹痛及胎動改變等懷孕危險徵兆，應立即就醫。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關正文與沿革，核對主張及適用限制。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "孕晚期入睡姿勢與死產",
+          "value": "仰躺相對左側調整勝算比2.63（95% CI 1.72–4.04），右側1.04（0.83–1.31）",
+          "unit": "調整勝算比",
+          "period": "2019年發表，納入截至2018年1月研究",
+          "geographic_scope": "五項病例對照研究",
+          "population": "孕28週以上單胎，851名晚期死產個案及2257名對照",
+          "numerator": "851名病例，按入睡姿勢比較",
+          "denominator": "2257名對照；病例對照抽樣無人口發生率分母",
+          "event_definition": "孕28週以上死產，暴露為自陳入睡姿勢",
+          "data_type": "個別參與者資料統合分析，病例對照研究",
+          "source_ids": [
+            "tw27_crbss_sleep_2019"
+          ],
+          "accessed_at": "2026-12-28",
+          "limitations": "回憶偏差、殘餘混雜與研究地區限制，勝算比非個人風險。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "病例對照研究可能有回憶偏差，無法推算個人絕對風險。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "婦產科",
+          "流行病學"
+        ],
+        "status": "pending",
+        "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-27-019 -->\n\n# 懷孕滿28週以側躺入睡，醒來仰躺可再翻身\n\n## 入睡時選擇舒服的一側\n\n懷孕滿28週後，可在夜間或午睡時選擇左側或右側入睡。可用枕頭支撐腹部或雙膝。若醒來發現自己仰躺，不必驚慌，翻回側面再休息即可。若感到暈眩或不適，先改變姿勢並聯絡醫療人員。\n\n## 研究能告訴我們什麼\n\n五項病例對照研究的統合分析發現，孕28週以上仰躺入睡與晚期死產有關，左右側的結果相近。研究共納入851名晚期死產個案及2,257名對照。仰躺入睡相較左側的調整勝算比為2.63，這是病例對照研究的相對勝算，無法據以推算個人發生機率。研究以回憶的入睡姿勢為主，可能有回憶偏差及其他混雜因素，不能證明仰睡造成死產，也無法換算成臺灣個人的風險。\n\n若感覺胎動明顯比平常少或改變，立即聯絡產檢院所或前往產科急診評估，不要等下次產檢。\n\n## 參考資料\n\n- [國民健康署：懷孕期間的睡眠姿勢](https://mammy.hpa.gov.tw/Articles/17/2544)\n- [Cronin等：入睡姿勢與晚期死產個別資料統合分析](https://doi.org/10.1016/j.eclinm.2019.03.014)\n- [NHS：降低死產風險](https://www.nhs.uk/conditions/stillbirth/prevention/)\n",
+      "body": "<!-- TW-ID: TW-27-019 -->\n\n# 懷孕滿28週以側躺入睡，醒來仰躺可再翻身\n\n## 入睡時選擇舒服的一側\n\n懷孕滿28週後，可在夜間或午睡時選擇左側或右側入睡。可用枕頭支撐腹部或雙膝。若醒來發現自己仰躺，不必驚慌，翻回側面再休息即可。若暈眩或不適，先改變姿勢並聯絡醫療人員。\n\n若胎動明顯比平常少或改變，立即聯絡產檢院所或前往產科急診評估，不要等下次產檢。\n\n## 研究能告訴我們什麼\n\n2019年發表的五項病例對照研究統合分析，納入851名晚期死產個案及2,257名對照。仰躺入睡相較左側的調整勝算比為2.63。這是相對勝算，無法據以推算個人發生機率。研究依回憶的入睡姿勢分析，可能有回憶偏差及其他混雜因素，無法證明仰睡造成死產。\n\n## 參考資料\n\n- [國民健康署：懷孕期間的睡眠姿勢](https://mammy.hpa.gov.tw/Articles/17/2544)\n- [Cronin等：入睡姿勢與晚期死產個別資料統合分析](https://doi.org/10.1016/j.eclinm.2019.03.014)\n- [NHS：降低死產風險](https://www.nhs.uk/conditions/stillbirth/prevention/)\n- [國民健康署：注意懷孕期危險徵兆](https://mammy.hpa.gov.tw/Articles/17/3549)\n",
+      "review_path": "localization/reviews/TW-27-019.json",
+      "review_sha256": "56f9d1344b5413fab29adcb6372f126306e1b6bcc1e8b536de08c319aad86dee",
+      "source_bundle_path": "localization/tw-edition/sources/pregnancy-birth-urgent-20261228.json",
+      "source_bundle_sha256": "59ffd4a23ef290fbf3e7ee6b255fa080e6ca46e32929d53e3de10e96b3399b7f",
+      "source_reviewed_sha256": "33ce45ffc7fb36cb645af288c2bcda6e005b525950b132ef29eae9bf7f04fd12"
+    },
+    {
+      "id": "TW-27-020",
+      "title": "產後可能在月經恢復前懷孕，提早討論避孕與生育間隔",
+      "before_sha256": "39ccdbee5cf5a7e42ff4b5ae76d13cab69cb1f581e013c9b9a2281b65ac4db89",
+      "after_sha256": "e6e0f962754cac52a4a38f32cb546ca486c89a446994fa0a2e4845e540eb7a7a",
+      "prior_revision": "1fee5f5ca401fdc1d37d52a8c07941eb5ba9495a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "fd095189283a993f4660d0e265b7f5e56dfe89af7e718c535cab9d340d1de915",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "39ccdbee5cf5a7e42ff4b5ae76d13cab69cb1f581e013c9b9a2281b65ac4db89",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣孕產照護及醫療資源核對適用情境。",
+      "frequency_assessment": "生育間隔研究有殘餘混雜，不能用群體關聯推算個人結果。",
+      "changes": "核對臺灣就醫與照護情境，補充急症分流、研究適用界線及個別評估。",
+      "source_ids": [
+        "tw27_hpa_contraception",
+        "tw27_uscdc_lam",
+        "tw27_hpa_spacing",
+        "tw27_acog_spacing",
+        "tw27_fda_contraception",
+        "tw27_nhs_postnatal_contr"
+      ],
+      "previous_source_ids": [
+        "tw27_hpa_contraception",
+        "tw27_uscdc_lam",
+        "tw27_hpa_spacing",
+        "tw27_acog_spacing",
+        "tw27_fda_contraception",
+        "tw27_nhs_postnatal_contr"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw27_hpa_contraception",
+        "tw27_uscdc_lam",
+        "tw27_hpa_spacing",
+        "tw27_acog_spacing",
+        "tw27_fda_contraception",
+        "tw27_nhs_postnatal_contr"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw27_hpa_contraception",
+          "title": "國民健康署：避孕方法簡介",
+          "url": "https://mammy.hpa.gov.tw/Articles/21/2046",
+          "claim": "產後月經恢復前可能排卵；泌乳無月經法須同時符合未恢復月經、嬰兒未滿六個月及完全哺乳等條件。",
+          "supporting_passage": "編者摘要：產後月經恢復前可能排卵；泌乳無月經法須同時符合未恢復月經、嬰兒未滿六個月及完全哺乳等條件。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_uscdc_lam",
+          "title": "美國CDC：泌乳無月經法",
+          "url": "https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html",
+          "claim": "須同時未恢復月經、完全或近乎完全哺乳且日間間隔不超過4小時夜間6小時、產後未滿6個月。",
+          "supporting_passage": "編者摘要：須同時未恢復月經、完全或近乎完全哺乳且日間間隔不超過4小時夜間6小時、產後未滿6個月。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_hpa_spacing",
+          "title": "國民健康署：準備好再次當爸爸了嗎",
+          "url": "https://mammy.hpa.gov.tw/Articles/1029/2406",
+          "claim": "一般建議產後間隔一年以上再受孕，未滿6個月與早產及低出生體重風險較高有關。",
+          "supporting_passage": "編者摘要：一般建議產後間隔一年以上再受孕，未滿6個月與早產及低出生體重風險較高有關。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_acog_spacing",
+          "title": "ACOG：產後避孕與生育間隔",
+          "url": "https://pcainitiative.acog.org/wp-content/uploads/Contraceptive-Counseling.pdf",
+          "claim": "引述避免短於6個月再孕並就18個月內再孕的風險與效益諮詢。",
+          "supporting_passage": "編者摘要：引述避免短於6個月再孕並就18個月內再孕的風險與效益諮詢。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_fda_contraception",
+          "title": "食藥署：事前避孕藥與事後避孕藥",
+          "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=51212",
+          "claim": "事前與事後口服避孕藥屬處方藥，需醫師評估開立；事後藥應儘早使用。",
+          "supporting_passage": "編者摘要：事前與事後口服避孕藥屬處方藥，需醫師評估開立；事後藥應儘早使用。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_nhs_postnatal_contr",
+          "title": "NHS：產後性生活與避孕",
+          "url": "https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/",
+          "claim": "產後21日可能再孕；哺乳時避孕選擇與複方荷爾蒙使用時機須個別評估。",
+          "supporting_passage": "編者摘要：產後21日可能再孕；哺乳時避孕選擇與複方荷爾蒙使用時機須個別評估。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "生育間隔研究可能有殘餘混雜，避孕方法須個別評估。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "婦產科",
+          "藥事"
+        ],
+        "status": "pending",
+        "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-27-020 -->\n\n# 產後可能在月經恢復前懷孕，提早討論避孕與生育間隔\n\n## 先安排產後避孕\n\n產後可能在第一次月經前排卵，即使哺乳也可能懷孕。若暫時不想再懷孕，可在產檢或產後照護時與婦產科討論，恢復性行為時使用合適的避孕方式。產後約三週起就可能再懷孕，若不打算懷孕，應事先安排避孕。保險套可降低性傳染病風險。子宮內避孕器、植入劑或藥物的適用性、時機與費用需由醫師依哺乳狀況、血栓風險及病史評估。\n\n## 哺乳與下一胎\n\n泌乳無月經法須同時符合產後未滿6個月、月經尚未恢復及完全或近乎完全哺乳等條件。依美國疾管機關的定義，白天哺乳間隔不超過4小時，夜間不超過6小時。若餵奶間隔拉長、開始添加副食品或不確定條件是否符合，請另採避孕方式並諮詢醫療人員。\n\n下一胎的間隔從生產到再次受孕計算。間隔很短與早產、低出生體重等風險增加有關，研究也可能受年齡、健康及社會因素影響。國民健康署一般建議產後一年以上再受孕。若考慮在18個月內再懷孕，或曾剖腹產、有慢性病或生育方面的考量，可先與婦產科討論個別風險。未避孕或避孕失敗時儘快洽婦產科評估緊急避孕，勿自行購買來路不明的藥品。\n\n## 參考資料\n\n- [國民健康署：避孕方法簡介](https://mammy.hpa.gov.tw/Articles/21/2046)\n- [美國CDC：泌乳無月經法](https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html)\n- [國民健康署：準備好再次當爸爸了嗎](https://mammy.hpa.gov.tw/Articles/1029/2406)\n- [ACOG：產後避孕與生育間隔](https://pcainitiative.acog.org/wp-content/uploads/Contraceptive-Counseling.pdf)\n- [食藥署：事前避孕藥與事後避孕藥](https://www.fda.gov.tw/TC/siteListContent.aspx?id=51212)\n- [NHS：產後性生活與避孕](https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/)\n",
+      "body": "<!-- TW-ID: TW-27-020 -->\n\n# 產後可能在月經恢復前懷孕，提早討論避孕與生育間隔\n\n## 先安排產後避孕\n\n產後可能在第一次月經前排卵，即使哺乳也可能懷孕。產後約三週起就可能再懷孕，若暫時不想再懷孕，可在產檢或產後照護時與婦產科討論，恢復性行為時使用合適的避孕方式。保險套可降低性傳染病風險。\n\n子宮內避孕器、植入劑或藥物的適用性、時機與費用，須由醫師依哺乳狀況、血栓風險及病史評估。未避孕或避孕失敗時，儘快洽婦產科評估緊急避孕。臺灣的口服事後避孕藥屬處方藥，須經醫師評估開立。\n\n## 哺乳與下一胎\n\n泌乳無月經法須同時符合產後未滿6個月、月經尚未恢復及完全或近乎完全哺乳等條件。依美國疾管機關的定義，白天哺乳間隔不超過4小時，夜間不超過6小時。若餵奶間隔拉長、開始添加副食品或不確定條件是否符合，請另採避孕方式並諮詢醫療人員。\n\n國民健康署一般建議產後一年以上再受孕。間隔很短與早產、低出生體重等風險增加有關，研究也可能受年齡、健康及社會因素影響。若考慮在18個月內再懷孕，或曾剖腹產、有慢性病或生育方面的考量，可先與婦產科討論個別風險。\n\n## 參考資料\n\n- [國民健康署：避孕方法簡介](https://mammy.hpa.gov.tw/Articles/21/2046)\n- [美國CDC：泌乳無月經法](https://www.cdc.gov/contraception/hcp/usmec/lactational-amenorrhea-method.html)\n- [國民健康署：準備好再次當爸爸了嗎](https://mammy.hpa.gov.tw/Articles/1029/2406)\n- [ACOG：產後避孕與生育間隔](https://pcainitiative.acog.org/wp-content/uploads/Contraceptive-Counseling.pdf)\n- [食藥署：事前避孕藥與事後避孕藥](https://www.fda.gov.tw/TC/siteListContent.aspx?id=51212)\n- [NHS：產後性生活與避孕](https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/)\n",
+      "review_path": "localization/reviews/TW-27-020.json",
+      "review_sha256": "07e99dacc2a6a6b4fdc3f24d9c5eae37423b99aaef89b3aaa43f90e8bf54bc6e",
+      "source_bundle_path": "localization/tw-edition/sources/pregnancy-birth-urgent-20261228.json",
+      "source_bundle_sha256": "59ffd4a23ef290fbf3e7ee6b255fa080e6ca46e32929d53e3de10e96b3399b7f",
+      "source_reviewed_sha256": "e6e0f962754cac52a4a38f32cb546ca486c89a446994fa0a2e4845e540eb7a7a"
+    },
+    {
+      "id": "TW-28-005",
+      "title": "避免自行使用增肌類固醇，已使用者尋求醫療協助",
+      "before_sha256": "11ab619c4e5cd8e988221dadab0f9074ff98dde08b1f8457d06dfd450d1f8520",
+      "after_sha256": "d7827c37f2132ab208b3803195e1a42589f71b4eec42946cf843eadbf824ac61",
+      "prior_revision": "1fee5f5ca401fdc1d37d52a8c07941eb5ba9495a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c09c4f124544955161a6916c6ed8ba55f0e8d77c907c29e243b5d3805f55e944",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "11ab619c4e5cd8e988221dadab0f9074ff98dde08b1f8457d06dfd450d1f8520",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣孕產照護及醫療資源核對適用情境。",
+      "frequency_assessment": "不同藥物與使用情境風險不同；沒有可直接推算臺灣使用者個人風險的代表性資料。",
+      "changes": "核對臺灣就醫與照護情境，補充急症分流、研究適用界線及個別評估。",
+      "source_ids": [
+        "tw28_vgh_aas",
+        "tw28_nida_aas",
+        "nhs_anabolic_misuse_20261228"
+      ],
+      "previous_source_ids": [
+        "tw28_vgh_aas",
+        "tw28_nida_aas"
+      ],
+      "new_source_ids": [
+        "nhs_anabolic_misuse_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw28_vgh_aas",
+        "tw28_nida_aas"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw28_vgh_aas",
+          "title": "臺北榮總藥學部：美國FDA用藥警訊",
+          "url": "https://www.vghtpe.gov.tw/pharm/Fpage.action?muid=6057",
+          "claim": "濫用同化性類固醇可能造成心、肝、內分泌與精神不良反應。",
+          "supporting_passage": "編者摘要：濫用同化性類固醇可能造成心、肝、內分泌與精神不良反應。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "本次連線受限，保留前次查閱紀錄；相關主張另核對可讀取來源。"
+        },
+        {
+          "source_id": "tw28_nida_aas",
+          "title": "美國NIDA：合成代謝類固醇與其他增能藥物",
+          "url": "https://nida.nih.gov/sites/default/files/815-steroids-and-other-appearance-and-performance-enhancing-drugs-apeds.pdf",
+          "claim": "停用後可能有戒斷與憂鬱，需尋求醫療協助。",
+          "supporting_passage": "編者摘要：停用後可能有戒斷與憂鬱，需尋求醫療協助。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhs_anabolic_misuse_20261228",
+          "title": "NHS：Anabolic steroid misuse",
+          "url": "https://www.nhs.uk/conditions/anabolic-steroid-misuse/",
+          "claim": "合成代謝類固醇濫用可能造成心血管、肝腎及情緒問題；停用後可能憂鬱與疲倦，應尋求醫療協助。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：合成代謝類固醇濫用可能造成心血管、肝腎及情緒問題；停用後可能憂鬱與疲倦，應尋求醫療協助。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關正文與沿革，核對主張及適用限制。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "不同藥物與使用情境風險不同。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "成癮醫學",
+          "臨床藥學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-28-005 -->\n\n# 避免自行使用增肌類固醇，已使用者尋求醫療協助\n\n## 出現急症先求援\n\n使用增肌用合成代謝類固醇後若有胸痛、呼吸困難、單側無力或意識改變，立即撥119。若情緒低落到有立即傷害自己的危險，也應立即求援。\n\n## 由醫師協助評估\n\n自行使用高劑量或併用多種藥物，可能影響心血管、肝臟、荷爾蒙及情緒。停用後也可能出現不適或憂鬱。已使用者可至家醫科或新陳代謝科就醫，告知藥名、劑量與使用時間，請醫師協助安排後續處理。不要自行加量或用其他藥物抵消副作用。\n\n醫師會依情況安排檢查與追蹤，費用視檢查及就醫資格而定。醫療用途的類固醇種類與用途不同，處方藥調整請先詢問開藥醫師。\n\n## 參考資料\n\n- [臺北榮總藥學部：美國FDA用藥警訊](https://www.vghtpe.gov.tw/pharm/Fpage.action?muid=6057)\n- [美國NIDA：合成代謝類固醇與其他增能藥物](https://nida.nih.gov/sites/default/files/815-steroids-and-other-appearance-and-performance-enhancing-drugs-apeds.pdf)\n",
+      "body": "<!-- TW-ID: TW-28-005 -->\n\n# 避免自行使用增肌類固醇，已使用者尋求醫療協助\n\n## 出現急症先求援\n\n使用增肌用合成代謝類固醇後若有胸痛、呼吸困難、單側無力或意識改變，立即撥119。若情緒低落到有立即傷害自己的危險，也應立即求援，請可信任的人陪伴。\n\n## 由醫師協助評估\n\n自行使用高劑量或併用多種藥物，可能影響心血管、肝臟、荷爾蒙及情緒。停用後可能疲倦、失眠或憂鬱。已使用者可至家醫科或新陳代謝科就醫，告知藥名、劑量與使用時間，請醫師協助安排後續處理。不要自行加量或用其他藥物抵消副作用。\n\n醫師會依情況安排檢查與追蹤，費用視檢查及就醫資格而定。合成代謝類固醇與用於抗發炎的皮質類固醇用途不同；處方藥調整請先詢問開藥醫師。\n\n## 參考資料\n\n- [臺北榮總藥學部：美國FDA用藥警訊](https://www.vghtpe.gov.tw/pharm/Fpage.action?muid=6057)\n- [美國NIDA：合成代謝類固醇與其他增能藥物](https://nida.nih.gov/sites/default/files/815-steroids-and-other-appearance-and-performance-enhancing-drugs-apeds.pdf)\n- [NHS：Anabolic steroid misuse](https://www.nhs.uk/conditions/anabolic-steroid-misuse/)\n",
+      "review_path": "localization/reviews/TW-28-005.json",
+      "review_sha256": "67a5b2338ff704389a3ac8bffc23f87a42308e90050ebb6f9d83f6c44b359063",
+      "source_bundle_path": "localization/tw-edition/sources/pregnancy-birth-urgent-20261228.json",
+      "source_bundle_sha256": "59ffd4a23ef290fbf3e7ee6b255fa080e6ca46e32929d53e3de10e96b3399b7f",
+      "source_reviewed_sha256": "d7827c37f2132ab208b3803195e1a42589f71b4eec42946cf843eadbf824ac61"
     }
   ],
   "reader_copy_cleanups": [
