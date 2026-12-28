@@ -1,16 +1,16 @@
 {
   "id": "TW-29-014",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch29/TW-29-014.md",
-  "target_sha256": "093b71b27a52442a060886076e43aaa57a2a64957141d54d102ebe2f2efd38ae",
-  "source_reviewed_sha256": "093b71b27a52442a060886076e43aaa57a2a64957141d54d102ebe2f2efd38ae",
-  "before_sha256": null,
-  "after_sha256": "093b71b27a52442a060886076e43aaa57a2a64957141d54d102ebe2f2efd38ae",
-  "source_bundle_path": "localization/tw-edition/sources/major-loss-support-20261219.json",
-  "source_bundle_sha256": "bcc5f18fe03f373eca7a2c72bcba6ae89a1a962ea578466017797de6a5e72b47",
+  "target_sha256": "f0cc9780a614639cf54ed7c7e987dbc5b749769514c9bc0ac14ba64bf9bda39a",
+  "source_reviewed_sha256": "f0cc9780a614639cf54ed7c7e987dbc5b749769514c9bc0ac14ba64bf9bda39a",
+  "before_sha256": "093b71b27a52442a060886076e43aaa57a2a64957141d54d102ebe2f2efd38ae",
+  "after_sha256": "f0cc9780a614639cf54ed7c7e987dbc5b749769514c9bc0ac14ba64bf9bda39a",
+  "source_bundle_path": "localization/tw-edition/sources/grief-crisis-inheritance-20261228.json",
+  "source_bundle_sha256": "7e84bc3161aac3ea15d5bdbb1bc0fc0e7737216230dea67a45d0c12351fd909f",
   "source_checks": [
     {
       "source_id": "tw29_mohw_grief",
@@ -18,8 +18,8 @@
       "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html",
       "claim": "創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
       "supporting_passage": "編者摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw29_vgh_ptsd",
@@ -28,7 +28,7 @@
       "claim": "創傷後壓力症狀影響生活且持續時應接受評估。",
       "supporting_passage": "編者摘要：創傷後壓力症狀影響生活且持續時應接受評估。",
       "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "retrieval_method": "本次無法完整讀取原頁，保留前次查閱紀錄；相關主張另核對可讀取來源。"
     },
     {
       "source_id": "tw29_nice_ptsd",
@@ -37,11 +37,20 @@
       "claim": "不建議以心理晤談作為預防創傷後壓力症的常規介入。",
       "supporting_passage": "編者摘要：不建議以心理晤談作為預防創傷後壓力症的常規介入。",
       "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "retrieval_method": "本次無法完整讀取原頁，保留前次查閱紀錄；相關主張另核對可讀取來源。"
+    },
+    {
+      "source_id": "nice_ptsd_recs_20261228",
+      "title": "NICE：創傷後壓力症指引建議",
+      "url": "https://www.nice.org.uk/guidance/ng116/chapter/recommendations",
+      "claim": "對創傷後一個月內未達診斷門檻的症狀可考慮主動追蹤，不建議以心理晤談預防或治療創傷後壓力症。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：對創傷後一個月內未達診斷門檻的症狀可考慮主動追蹤，不建議以心理晤談預防或治療創傷後壓力症。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
-  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "localization_changes": "核對臺灣就醫情境、醫療風險及服務入口，區分個別評估與研究適用範圍。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
     "早期症狀嚴重時也可求助。"
   ],
@@ -50,18 +59,20 @@
   "source_ids": [
     "tw29_mohw_grief",
     "tw29_vgh_ptsd",
-    "tw29_nice_ptsd"
+    "tw29_nice_ptsd",
+    "nice_ptsd_recs_20261228"
   ],
-  "frequency_assessment": "早期症狀嚴重時也可求助。",
+  "frequency_assessment": "創傷後反應與持續時間因人而異，未取得可推算臺灣個人創傷後壓力症風險的資料。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關醫療與法規專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "相關醫療與法規"
+      "精神醫學",
+      "臨床心理"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -83,5 +94,7 @@
     "assessment": "本文為醫療衛教。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣醫療服務及生活情境核對。",
+  "legal_temporal_checks": []
 }
