@@ -94901,6 +94901,427 @@
       "source_bundle_path": "localization/tw-edition/sources/family-property-rights-20261229.json",
       "source_bundle_sha256": "6ebade3de1fbfd3491074fb30a31ef5fce3e07f6e1ebeab4f555a18729c6ffa4",
       "source_reviewed_sha256": "c6d76abf00981d67d2e3e0410ffe0f125010ae72f141832b7d98201edfab3bd5"
+    },
+    {
+      "id": "TW-06-007",
+      "title": "無症狀時依風險選擇癌症篩檢",
+      "before_sha256": "09a8c2fd13987821dd5f9580c5d390313484cef4d3fdf253416242afce147927",
+      "after_sha256": "8f4e9259a52dde2c86424c20059ef994a3cc1439a61a9bf0bb975b05caf9ff9e",
+      "prior_revision": "28407b3c8ad7de8509e75630492a64639c3c74a5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "984dd2bba4e654b1c8f6a0a82ed96c3b24bfdfb819a6398a5ab423f794cc76f9",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "09a8c2fd13987821dd5f9580c5d390313484cef4d3fdf253416242afce147927",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依健保署正子造影說明、國健署篩檢與美國國家癌症研究所腫瘤標記資料核對。",
+      "frequency_assessment": "檢查結果與癌症風險依檢查項目及受檢族群而異，無法推算一般台灣居民的個人機率。",
+      "changes": "區分篩檢與臨床正子造影，補充偽陰性及後續檢查風險。",
+      "source_ids": [
+        "prev_marker_article",
+        "prev_nci",
+        "prev_pet",
+        "prev_hpa",
+        "pet_nhi_20261229"
+      ],
+      "previous_source_ids": [
+        "prev_marker_article",
+        "prev_nci",
+        "prev_pet",
+        "prev_hpa"
+      ],
+      "new_source_ids": [
+        "pet_nhi_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "prev_marker_article",
+        "prev_nci",
+        "prev_pet",
+        "prev_hpa"
+      ],
+      "source_checks": [
+        {
+          "source_id": "prev_marker_article",
+          "title": "臺大醫院：健檢迷思，全做了就不會有事嗎？",
+          "url": "https://epaper.ntuh.gov.tw/health/202002/project_1.html",
+          "claim": "腫瘤標記可能偽陽性或偽陰性，異常須由醫師評估，不能單獨確診癌症。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：腫瘤標記可能偽陽性或偽陰性，異常須由醫師評估，不能單獨確診癌症。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "prev_nci",
+          "title": "美國國家癌症研究所：腫瘤標記",
+          "url": "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet?cid=eb_govdel&type=click",
+          "claim": "循環腫瘤標記通常不適合一般無症狀者的癌症篩檢，可能漏診或誤報。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：循環腫瘤標記通常不適合一般無症狀者的癌症篩檢，可能漏診或誤報。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "prev_pet",
+          "title": "臺大醫院：健檢數據無異常真的無異常？",
+          "url": "https://epaper.ntuh.gov.tw/health/202501/project_2.html",
+          "claim": "全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "prev_hpa",
+          "title": "國健署：癌症篩檢訊息",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=612&pid=1102&sid=11389",
+          "claim": "國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "pet_nhi_20261229",
+          "title": "健保署：正子斷層造影適應症說明",
+          "url": "https://www.nhi.gov.tw/ch/dl-18965-4379120973164be98add7d9c5a511d96-1.pdf",
+          "claim": "正子造影有偽陽性及偽陰性，主要供特定臨床評估，作一般健檢須考量效益與費用。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：正子造影有偽陽性及偽陰性，主要供特定臨床評估，作一般健檢須考量效益與費用。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案診療與法律判斷須由相關專業人員進行。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-06-007 -->\n\n# 沒有症狀時，先評估是否需要癌症篩檢\n\n## 先確認檢查目的\n\n全身正子掃描與腫瘤標記套餐不適合作為一般無症狀者的常規防癌檢查。腫瘤標記可能誤報或漏掉疾病。已確診癌症或有特定臨床疑慮時，醫師可能為分期或追蹤安排檢查。\n\n## 選擇適合的篩檢\n\n依年齡、家族史與吸菸等風險，查國健署癌症篩檢訊息或洽衛生所。若有不明原因體重下降、持續出血或新出現腫塊，應就醫評估。自費檢查可能衍生額外影像、切片與費用。\n\n## 參考資料\n\n- [臺大醫院：健檢迷思，全做了就不會有事嗎？](https://epaper.ntuh.gov.tw/health/202002/project_1.html)\n- [美國國家癌症研究所：腫瘤標記](https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet?cid=eb_govdel&type=click)\n- [臺大醫院：健檢數據無異常真的無異常？](https://epaper.ntuh.gov.tw/health/202501/project_2.html)\n- [國健署：癌症篩檢訊息](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=612&pid=1102&sid=11389)\n",
+      "body": "<!-- TW-ID: TW-06-007 -->\n\n# 無症狀時依風險選擇癌症篩檢\n\n## 先確認檢查目的\n\n一般無症狀者不宜以全身正子掃描或腫瘤標記套餐當作常規防癌檢查。腫瘤標記可能偽陽性或偽陰性，正子造影也有輻射及誤判風險。已確診癌症或有特定臨床疑慮時，醫師可能為分期或追蹤安排檢查。\n\n## 選擇適合的篩檢\n\n依年齡、家族史與吸菸等風險，查國健署癌症篩檢訊息或洽衛生所。若有不明原因體重下降、持續出血或新出現腫塊，應就醫評估。自費檢查可能衍生額外影像、切片與費用。篩檢結果正常仍須留意新症狀。\n\n## 參考資料\n\n- [臺大醫院：健檢迷思，全做了就不會有事嗎？](https://epaper.ntuh.gov.tw/health/202002/project_1.html)\n- [美國國家癌症研究所：腫瘤標記](https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-fact-sheet?cid=eb_govdel&type=click)\n- [臺大醫院：健檢數據無異常真的無異常？](https://epaper.ntuh.gov.tw/health/202501/project_2.html)\n- [國健署：癌症篩檢訊息](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=612&pid=1102&sid=11389)\n- [健保署：正子斷層造影適應症說明](https://www.nhi.gov.tw/ch/dl-18965-4379120973164be98add7d9c5a511d96-1.pdf)\n",
+      "review_path": "localization/reviews/TW-06-007.json",
+      "review_sha256": "e70f7caff5c99755c6830173273caa8f6e2a570fc8b955a74c87873d40726492",
+      "source_bundle_path": "localization/tw-edition/sources/screening-treatment-evidence-20261229.json",
+      "source_bundle_sha256": "fd50ab51380659e8d779bc853ac62b5b4158fe9d1f3cea3455b892788fc19229",
+      "source_reviewed_sha256": "8f4e9259a52dde2c86424c20059ef994a3cc1439a61a9bf0bb975b05caf9ff9e"
+    },
+    {
+      "id": "TW-06-019",
+      "title": "健檢尿酸偏高，先確認是否需要治療",
+      "before_sha256": "9e165bde061e80f2fb83cdf36584b2b86649393bb5815ef4bc62b1920c5c4e89",
+      "after_sha256": "e0f7cebec4dc0f61e13542faba18f10f315dfe02ad8b0bfd2aafe4ca8fa23358",
+      "prior_revision": "28407b3c8ad7de8509e75630492a64639c3c74a5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "651cf21a6dacd76c5d941ee7e9f4d35b3a30428565ff9bc89bce3a0d5345da40",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "9e165bde061e80f2fb83cdf36584b2b86649393bb5815ef4bc62b1920c5c4e89",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依藥害救濟基金會及KDIGO慢性腎臟病指引核對，特殊情況須由醫師判斷。",
+      "frequency_assessment": "血尿酸偏高不代表一定會痛風；本次未取得可用來推算個人發病率的台灣追蹤資料。",
+      "changes": "補充用藥過敏警訊及慢性腎病指引的適用範圍。",
+      "source_ids": [
+        "urate_tdrf_20261229",
+        "urate_kdigo_20261229"
+      ],
+      "previous_source_ids": [
+        "med_urate_fda"
+      ],
+      "new_source_ids": [
+        "urate_tdrf_20261229",
+        "urate_kdigo_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "med_urate_fda",
+          "replacement_ids": [
+            "urate_tdrf_20261229",
+            "urate_kdigo_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "a726a163d4a813b83f2d0147121e09225d773f31668b3e15ccb966dc154a4025"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "urate_tdrf_20261229",
+          "title": "藥害救濟基金會：痛風用藥與無症狀高尿酸",
+          "url": "https://www.tdrf.org.tw/2020/01/20/knowledge01-1-48/",
+          "claim": "無症狀高尿酸通常不需降尿酸藥；用藥後出現皮疹、發燒或黏膜症狀應立即就醫。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：無症狀高尿酸通常不需降尿酸藥；用藥後出現皮疹、發燒或黏膜症狀應立即就醫。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "urate_kdigo_20261229",
+          "title": "KDIGO：2024慢性腎臟病指引第3.14.2節",
+          "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf#page=115",
+          "claim": "不建議為延緩慢性腎臟病進展而對無症狀高尿酸患者使用降尿酸藥，證據等級2D。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：不建議為延緩慢性腎臟病進展而對無症狀高尿酸患者使用降尿酸藥，證據等級2D。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案處置及專業判斷須由相關專業人員評估。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-06-019 -->\n\n# 健檢尿酸偏高，先和醫師確認是否需要治療\n\n## 帶著報告評估\n\n血尿酸偏高但沒有痛風症狀時通常不需自行服用降尿酸藥。帶健檢報告、用藥清單到家醫科或風濕免疫科，討論腎功能、結石與過去關節腫痛紀錄。\n\n## 注意突然紅腫熱痛\n\n關節突然劇痛、紅腫或合併發燒，應儘速就醫排除感染等原因。已有痛風或正在服藥的人，依醫囑持續追蹤，不自行停藥或調整劑量。\n\n抽血複驗與追蹤間隔由醫師依數值、病史及用藥決定。一般門診費用依院所及健保身分而異。\n\n## 參考資料\n\n- [食藥署：痛風了，是不是一定要吃藥？](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638284085191459729#page=3)\n",
+      "body": "<!-- TW-ID: TW-06-019 -->\n\n# 健檢尿酸偏高，先確認是否需要治療\n\n## 帶著報告評估\n\n沒有痛風症狀的高尿酸血症通常不需使用降尿酸藥。帶健檢報告和用藥清單到家醫科或風濕免疫科，討論腎功能、結石及過去關節腫痛紀錄。部分疾病或特殊治療情況須由醫師個別判斷。\n\n## 留意急性症狀\n\n關節突然劇痛、紅腫或合併發燒，應儘速就醫排除感染等原因。已有痛風者依醫囑追蹤，不自行停藥或調整劑量。服藥後若出現皮疹、發燒或口眼黏膜不適，應立即就醫並告知用藥史。\n\n複驗與追蹤間隔由醫師依病史及數值決定。門診費用依院所及健保身分而異。\n\n## 參考資料\n\n- [藥害救濟基金會：痛風用藥與無症狀高尿酸](https://www.tdrf.org.tw/2020/01/20/knowledge01-1-48/)\n- [KDIGO：2024慢性腎臟病指引第3.14.2節](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2024-CKD-Guideline.pdf#page=115)\n",
+      "review_path": "localization/reviews/TW-06-019.json",
+      "review_sha256": "a2698679e3a4450a01d9ca8e8861ae95891a12a3062fa58397c29fecdb04395b",
+      "source_bundle_path": "localization/tw-edition/sources/screening-treatment-evidence-20261229.json",
+      "source_bundle_sha256": "fd50ab51380659e8d779bc853ac62b5b4158fe9d1f3cea3455b892788fc19229",
+      "source_reviewed_sha256": "e0f7cebec4dc0f61e13542faba18f10f315dfe02ad8b0bfd2aafe4ca8fa23358"
+    },
+    {
+      "id": "TW-06-033",
+      "title": "膝蓋逐漸疼痛，先評估復健與非手術選項",
+      "before_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
+      "after_sha256": "5a0d4afe6007b3e159c8a084c8d207d8fc1e6dad91076b9f5cfc4bbd82cfd4dd",
+      "prior_revision": "28407b3c8ad7de8509e75630492a64639c3c74a5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3ae31b8c5d1fed82e2680fe15cb630bc4cfe938db2311c20f37e7dadbbd32c0e",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依Cochrane退化性膝病回顧與台灣醫院復健衛教核對。",
+      "frequency_assessment": "試驗參與者不是台灣膝痛人口的代表樣本，不能推算發生率。",
+      "changes": "保留非手術選項，補充試驗規模及急性外傷的適用界線。",
+      "source_ids": [
+        "med_knee_cochrane",
+        "med_knee_tw",
+        "med_knee_exercise"
+      ],
+      "previous_source_ids": [
+        "med_knee_cochrane",
+        "med_knee_tw",
+        "med_knee_exercise"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "med_knee_cochrane",
+        "med_knee_tw",
+        "med_knee_exercise"
+      ],
+      "source_checks": [
+        {
+          "source_id": "med_knee_cochrane",
+          "title": "Cochrane：退化性膝關節病的關節鏡手術",
+          "url": "https://www.cochrane.org/evidence/CD014328_arthroscopic-surgery-degenerative-knee-disease",
+          "claim": "16項隨機試驗共2,105人；退化性膝病關節鏡對疼痛或功能幾乎沒有具臨床重要性的效益。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：16項隨機試驗共2,105人；退化性膝病關節鏡對疼痛或功能幾乎沒有具臨床重要性的效益。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "med_knee_tw",
+          "title": "臺中榮總：退化性膝關節炎",
+          "url": "https://ihealth.vghtc.gov.tw/media/489",
+          "claim": "膝退化可能疼痛、僵硬與活動受限，運動與治療須依個別狀況評估。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：膝退化可能疼痛、僵硬與活動受限，運動與治療須依個別狀況評估。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "med_knee_exercise",
+          "title": "萬芳醫院：怎麼預防退化性膝關節炎",
+          "url": "https://www.wanfang.gov.tw/departments/education/post/8120f5e5c5840d97",
+          "claim": "退化性膝關節炎可依狀況調整體重、加強膝周肌力並接受復健評估。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：退化性膝關節炎可依狀況調整體重、加強膝周肌力並接受復健評估。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "退化性膝病關節鏡與疼痛及功能",
+          "value": "16項隨機試驗，共2,105人",
+          "unit": "試驗數及參與者人數",
+          "period": "2022年系統性回顧",
+          "geographic_scope": "國際研究",
+          "population": "納入試驗的退化性膝病患者",
+          "numerator": "16項試驗",
+          "denominator": "2,105名參與者，並非事件率分母",
+          "event_definition": "退化性膝病關節鏡與疼痛及功能",
+          "data_type": "系統性回顧",
+          "limitations": "研究結果不能換算為台灣發生率，各試驗介入及證據確定性不同。",
+          "source_ids": [
+            "med_knee_cochrane"
+          ]
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案處置及專業判斷須由相關專業人員評估。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-06-033 -->\n\n# 膝蓋逐漸疼痛，先評估復健與非手術選項\n\n## 先排除需要急診的情況\n\n膝蓋突然紅腫熱痛合併發燒、外傷後不能承重或明顯變形時，儘速就醫。持續疼痛可至骨科或復健科評估。\n\n## 討論運動與手術的適用範圍\n\n退化性膝病可先討論肌力訓練、活動調整及體重管理。研究顯示關節鏡對多數退化性膝病的疼痛與功能幫助有限。急性外傷或關節真正卡住無法伸直時，須另由醫師評估。手術有感染及麻醉等風險。\n\n體重過重者可討論循序減重，運動量依疼痛與功能調整。復健安排及費用依院所與給付條件確認。\n\n## 參考資料\n\n- [Cochrane：退化性膝關節病的關節鏡手術](https://www.cochrane.org/evidence/CD014328_arthroscopic-surgery-degenerative-knee-disease)\n- [臺中榮總：退化性膝關節炎](https://ihealth.vghtc.gov.tw/media/489)\n- [萬芳醫院：怎麼預防退化性膝關節炎](https://www.wanfang.gov.tw/departments/education/post/8120f5e5c5840d97)\n",
+      "body": "<!-- TW-ID: TW-06-033 -->\n\n# 膝蓋逐漸疼痛，先評估復健與非手術選項\n\n## 先排除需要急診的情況\n\n膝蓋突然紅腫熱痛合併發燒、外傷後不能承重或明顯變形時，儘速就醫。持續疼痛可至骨科或復健科評估。\n\n## 討論運動與手術的適用範圍\n\n退化性膝病可先討論肌力訓練、活動調整及體重管理。涵蓋16項隨機試驗、2,105人的回顧發現，關節鏡對多數退化性膝病的疼痛與功能幫助有限。急性外傷或關節真正卡住無法伸直時，須另由醫師評估。手術有感染及麻醉等風險。\n\n體重過重者可討論循序減重，運動量依疼痛與功能調整。復健安排及費用依院所與給付條件確認。\n\n## 參考資料\n\n- [Cochrane：退化性膝關節病的關節鏡手術](https://www.cochrane.org/evidence/CD014328_arthroscopic-surgery-degenerative-knee-disease)\n- [臺中榮總：退化性膝關節炎](https://ihealth.vghtc.gov.tw/media/489)\n- [萬芳醫院：怎麼預防退化性膝關節炎](https://www.wanfang.gov.tw/departments/education/post/8120f5e5c5840d97)\n",
+      "review_path": "localization/reviews/TW-06-033.json",
+      "review_sha256": "362bab52964cec4b24cb003517f7004d36f0011447af4c64ec1056ca1496d118",
+      "source_bundle_path": "localization/tw-edition/sources/screening-treatment-evidence-20261229.json",
+      "source_bundle_sha256": "fd50ab51380659e8d779bc853ac62b5b4158fe9d1f3cea3455b892788fc19229",
+      "source_reviewed_sha256": "5a0d4afe6007b3e159c8a084c8d207d8fc1e6dad91076b9f5cfc4bbd82cfd4dd"
+    },
+    {
+      "id": "TW-06-034",
+      "title": "長期失眠先評估原因，討論失眠認知行為治療",
+      "before_sha256": "06d2d9e90d7ae953745e02ca72f4abf8d69d0416bd0f306d1700e96991c7db60",
+      "after_sha256": "62902130a50de198ba2d16fdb4484d09410bafb629b552d04f6f71497b4ba02d",
+      "prior_revision": "28407b3c8ad7de8509e75630492a64639c3c74a5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "da930eb8b90d8483589d97315e150bb1f5c87b36217074d5b723d37bf54d3180",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "06d2d9e90d7ae953745e02ca72f4abf8d69d0416bd0f306d1700e96991c7db60",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依食藥署、安南醫院、ACP與褪黑激素統合分析核對。",
+      "frequency_assessment": "研究的平均入睡時間差不是失眠發生率；不同對象與療程的效果可能不同。",
+      "changes": "補充成人慢性失眠治療建議及統合分析的適用限制。",
+      "source_ids": [
+        "prev_melatonin",
+        "prev_fda_sleep",
+        "prev_annan",
+        "cbti_acp_20261229"
+      ],
+      "previous_source_ids": [
+        "prev_melatonin",
+        "prev_fda_sleep",
+        "prev_cbt_tw",
+        "prev_annan"
+      ],
+      "new_source_ids": [
+        "cbti_acp_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "prev_cbt_tw",
+          "replacement_ids": [
+            "cbti_acp_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "1286f13f5873d0feaed265525237bfac759f3074a54ac784b92d8ed25899cb23"
+        }
+      ],
+      "source_records_reused": [
+        "prev_melatonin",
+        "prev_fda_sleep",
+        "prev_annan"
+      ],
+      "source_checks": [
+        {
+          "source_id": "prev_melatonin",
+          "title": "褪黑激素治療原發性睡眠障礙統合分析",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3656905/",
+          "claim": "2013年19項試驗共1683人，入睡時間平均縮短7.06分鐘，研究涵蓋不同年齡與原發性睡眠障礙。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2013年19項試驗共1683人，入睡時間平均縮短7.06分鐘，研究涵蓋不同年齡與原發性睡眠障礙。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "prev_fda_sleep",
+          "title": "食藥署：吃褪黑激素能幫助睡眠嗎？",
+          "url": "https://www.fda.gov.tw/TC/newsContent.aspx?id=28747",
+          "claim": "褪黑激素療效仍需更多研究，在台灣屬藥品管理，勿自行購買來路不明產品。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：褪黑激素療效仍需更多研究，在台灣屬藥品管理，勿自行購買來路不明產品。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "prev_annan",
+          "title": "台南市立安南醫院：失眠非藥物治療的原則",
+          "url": "https://www.tmanh.org.tw/HealthEdus/Detail?no=5234",
+          "claim": "認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：認知行為治療可協助處理持續失眠的行為與認知因素，部分技巧需由受訓人員執行。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "cbti_acp_20261229",
+          "title": "美國內科醫學會：成人慢性失眠治療",
+          "url": "https://www.acponline.org/acp-newsroom/acp-recommends-cognitive-behavioral-therapy-as-initial-treatment-for-chronic-insomnia",
+          "claim": "成人慢性失眠以失眠認知行為治療為第一線，效果不足時討論短期藥物的利弊。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：成人慢性失眠以失眠認知行為治療為第一線，效果不足時討論短期藥物的利弊。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "褪黑激素與入睡時間",
+          "value": "平均縮短7.06分鐘，95%信賴區間4.37至9.75分鐘",
+          "unit": "分鐘",
+          "period": "2013年統合分析",
+          "geographic_scope": "國際試驗",
+          "population": "原發性睡眠障礙成人與兒童，19項試驗共1683人",
+          "numerator": "不適用，連續變數的加權平均差",
+          "denominator": "納入研究參與者1683人，非發生率分母",
+          "event_definition": "褪黑激素與安慰劑相比的入睡潛伏時間",
+          "data_type": "隨機安慰劑對照試驗統合分析",
+          "limitations": "研究對象及療程不同，平均差不代表個人療效，也非台灣發生率。",
+          "source_ids": [
+            "prev_melatonin"
+          ]
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案診療與法律判斷須由相關專業人員進行。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-06-034 -->\n\n# 長期失眠先評估原因，討論睡眠認知行為治療\n\n## 先記錄睡眠並就醫\n\n失眠持續影響白天生活時，可記錄就寢、起床及夜間醒來時間，至家醫科、身心科或睡眠門診評估。白天嗜睡時避免騎車或開車。\n\n## 討論治療選擇\n\n睡眠認知行為治療可協助調整睡眠習慣與想法。2013年一項納入19項試驗、1683人的統合分析，發現褪黑激素比安慰劑平均提早約7分鐘入睡。研究對象包含成人與兒童，無法保證個人效果。\n\n在台灣褪黑激素屬藥品管理，勿自行購買來路不明產品。可向院所詢問治療安排、費用及給付條件。正在用藥者先與醫師或藥師討論。\n\n## 參考資料\n\n- [褪黑激素治療原發性睡眠障礙統合分析](https://pmc.ncbi.nlm.nih.gov/articles/PMC3656905/)\n- [食藥署：吃褪黑激素能幫助睡眠嗎？](https://www.fda.gov.tw/TC/newsContent.aspx?id=28747)\n- [彰化縣衛生局：睡眠認知行為治療](https://www.chshb.gov.tw/node/219115824)\n- [台南市立安南醫院：失眠非藥物治療的原則](https://www.tmanh.org.tw/HealthEdus/Detail?no=5234)\n",
+      "body": "<!-- TW-ID: TW-06-034 -->\n\n# 長期失眠先評估原因，討論失眠認知行為治療\n\n## 先記錄睡眠並就醫\n\n失眠持續影響白天生活時，可記錄就寢、起床及夜間醒來時間，至家醫科、身心科或睡眠門診評估。白天嗜睡時避免騎車或開車。\n\n## 討論治療選擇\n\n成人慢性失眠可先討論失眠認知行為治療，包括調整睡眠想法及刺激控制。2013年一項納入19項試驗、1,683人的統合分析，發現褪黑激素比安慰劑平均提早約7分鐘入睡。研究對象包含成人與兒童，無法保證個人效果。\n\n在台灣褪黑激素屬藥品管理，勿自行購買來路不明產品。可向院所詢問治療安排、費用及給付條件。正在用藥者先與醫師或藥師討論。\n\n## 參考資料\n\n- [褪黑激素治療原發性睡眠障礙統合分析](https://pmc.ncbi.nlm.nih.gov/articles/PMC3656905/)\n- [食藥署：吃褪黑激素能幫助睡眠嗎？](https://www.fda.gov.tw/TC/newsContent.aspx?id=28747)\n- [台南市立安南醫院：失眠非藥物治療的原則](https://www.tmanh.org.tw/HealthEdus/Detail?no=5234)\n- [美國內科醫學會：成人慢性失眠治療](https://www.acponline.org/acp-newsroom/acp-recommends-cognitive-behavioral-therapy-as-initial-treatment-for-chronic-insomnia)\n",
+      "review_path": "localization/reviews/TW-06-034.json",
+      "review_sha256": "2fe88ff8cc20d79eddf03b2b562a4790d072ebd47a934c5ce23ac99401bfd823",
+      "source_bundle_path": "localization/tw-edition/sources/screening-treatment-evidence-20261229.json",
+      "source_bundle_sha256": "fd50ab51380659e8d779bc853ac62b5b4158fe9d1f3cea3455b892788fc19229",
+      "source_reviewed_sha256": "62902130a50de198ba2d16fdb4484d09410bafb629b552d04f6f71497b4ba02d"
     }
   ],
   "reader_copy_cleanups": [
