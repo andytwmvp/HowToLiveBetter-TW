@@ -1,16 +1,16 @@
 {
   "id": "TW-29-011",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch29/TW-29-011.md",
-  "target_sha256": "813d0f28542d2cad772612610f88ad0844d11cf3840d7538097b59be41b7ed37",
-  "source_reviewed_sha256": "813d0f28542d2cad772612610f88ad0844d11cf3840d7538097b59be41b7ed37",
-  "before_sha256": null,
-  "after_sha256": "813d0f28542d2cad772612610f88ad0844d11cf3840d7538097b59be41b7ed37",
-  "source_bundle_path": "localization/tw-edition/sources/loss-family-support-20261219.json",
-  "source_bundle_sha256": "718536d390e659359d2f9a78968c8cdf54caa7b8c14362eff1b94ba528356890",
+  "target_sha256": "80f464c3ac9479bf08910a2d8eba238532445dff4aa78dc6594eaa7f95007ac8",
+  "source_reviewed_sha256": "80f464c3ac9479bf08910a2d8eba238532445dff4aa78dc6594eaa7f95007ac8",
+  "before_sha256": "813d0f28542d2cad772612610f88ad0844d11cf3840d7538097b59be41b7ed37",
+  "after_sha256": "80f464c3ac9479bf08910a2d8eba238532445dff4aa78dc6594eaa7f95007ac8",
+  "source_bundle_path": "localization/tw-edition/sources/grief-crisis-inheritance-20261228.json",
+  "source_bundle_sha256": "ce1a4eb30acd564bc9f6d9054469aff6856bc24b1a65e8afac9683e76b440016",
   "source_checks": [
     {
       "source_id": "loss_helplines",
@@ -18,8 +18,8 @@
       "url": "https://dep.mohw.gov.tw/domhaoh/cp-327-8715-107.html",
       "claim": "列出1925、1995、1980、110、119及113等服務電話。",
       "supporting_passage": "編者摘要：列出1925、1995、1980、110、119及113等服務電話。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw28_mohw_1925",
@@ -27,14 +27,14 @@
       "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
       "claim": "1925安心專線提供全天心理支持。",
       "supporting_passage": "編者摘要：1925安心專線提供全天心理支持。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定官方來源。",
+  "localization_changes": "核對臺灣就醫情境、醫療風險及服務入口，區分個別評估與研究適用範圍。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "個案資格與服務須由主管機關或專業人員確認。"
+    "資格、服務及個案認定依主管機關或專業人員評估。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "8cfa9319a0707e337b6a55f9006c75c286d90d696118447cb9c996f7c4621f20",
@@ -42,16 +42,17 @@
     "loss_helplines",
     "tw28_mohw_1925"
   ],
-  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "frequency_assessment": "求助管道的服務時段不代表危機發生率；有立即危險時須由緊急救護處理。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關醫療、心理或法律專業人員依適用範圍獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "相關醫療、心理或法律"
+      "精神醫學",
+      "心理健康"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -73,5 +74,7 @@
     "assessment": "適用法規及施行日依來源核對；未來修法另行標示。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣醫療服務及生活情境核對。",
+  "legal_temporal_checks": []
 }

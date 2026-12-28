@@ -1,16 +1,16 @@
 {
   "id": "TW-29-001",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch29/TW-29-001.md",
-  "target_sha256": "aec7948371007812a7bffd2c1699b35da1de654ca717850330d38d441995348c",
-  "source_reviewed_sha256": "aec7948371007812a7bffd2c1699b35da1de654ca717850330d38d441995348c",
-  "before_sha256": null,
-  "after_sha256": "aec7948371007812a7bffd2c1699b35da1de654ca717850330d38d441995348c",
-  "source_bundle_path": "localization/tw-edition/sources/major-loss-support-20261219.json",
-  "source_bundle_sha256": "bcc5f18fe03f373eca7a2c72bcba6ae89a1a962ea578466017797de6a5e72b47",
+  "target_sha256": "87fb4e76ba7312ecd206019e181df9c9e355e5d422f1d1cef0a98e42184c2b6e",
+  "source_reviewed_sha256": "87fb4e76ba7312ecd206019e181df9c9e355e5d422f1d1cef0a98e42184c2b6e",
+  "before_sha256": "aec7948371007812a7bffd2c1699b35da1de654ca717850330d38d441995348c",
+  "after_sha256": "87fb4e76ba7312ecd206019e181df9c9e355e5d422f1d1cef0a98e42184c2b6e",
+  "source_bundle_path": "localization/tw-edition/sources/grief-crisis-inheritance-20261228.json",
+  "source_bundle_sha256": "ce1a4eb30acd564bc9f6d9054469aff6856bc24b1a65e8afac9683e76b440016",
   "source_checks": [
     {
       "source_id": "tw02_hpa_heart_emergency",
@@ -18,8 +18,8 @@
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
       "claim": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
       "supporting_passage": "編者摘要：疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw29_mohw_grief",
@@ -27,12 +27,12 @@
       "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html",
       "claim": "創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
       "supporting_passage": "編者摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
-  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "localization_changes": "核對臺灣就醫情境、醫療風險及服務入口，區分個別評估與研究適用範圍。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
     "心血管急症須立即求援，哀傷反應因人而異。"
   ],
@@ -42,16 +42,18 @@
     "tw02_hpa_heart_emergency",
     "tw29_mohw_grief"
   ],
-  "frequency_assessment": "心血管急症須立即求援，哀傷反應因人而異。",
+  "frequency_assessment": "喪親後的身體症狀不能單憑情緒判斷病因，未取得可推算個人急性心血管事件的臺灣資料。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關醫療與法規專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "相關醫療與法規"
+      "急診醫學",
+      "心臟內科",
+      "精神科"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -73,5 +75,7 @@
     "assessment": "本文為醫療衛教。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣醫療服務及生活情境核對。",
+  "legal_temporal_checks": []
 }
