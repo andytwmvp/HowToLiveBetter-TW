@@ -88240,6 +88240,463 @@
       "source_bundle_path": "localization/tw-edition/sources/disability-work-tax-education-20261228.json",
       "source_bundle_sha256": "c57ca53b067d0c190ff0990fc1e64bd9f5ce830745245d888bf6a3bfc7075f6a",
       "source_reviewed_sha256": "bfb58b4dd075776f44d3a71ceb89bede43086f2cfe46b3ac616c50ef4fc371d2"
+    },
+    {
+      "id": "TW-31-011",
+      "title": "接案或自營時，分別確認勞保、國保與健保",
+      "before_sha256": "9f8603959c1be1c92b8a63d53130b5699cff292d622adf272151c5ad81870857",
+      "after_sha256": "cab0b5713717bb88048edc119cf891d39109e5d07b24e69c378be7e47c90b00c",
+      "prior_revision": "c70c4e1f639e1dfb1b5e39acba69fe1854fb46f1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a2af55c8de4525a7034f8b7ff91154bd4c33c8e17e7f38313bf46777cc19b70e",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "9f8603959c1be1c92b8a63d53130b5699cff292d622adf272151c5ad81870857",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "接案身分與投保資格須依實際工作及其他保險判斷，不能以工會會員數推算未投保比例。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "platform_insurance_eligibility",
+        "union_enrollment_20261228",
+        "nhi_class_priority_2025",
+        "nhi_person_enrollment_order_2024",
+        "ch07_nationalpension"
+      ],
+      "previous_source_ids": [
+        "platform_insurance_eligibility",
+        "nhi_class_priority_2025",
+        "nhi_person_enrollment_order_2024",
+        "ch07_nationalpension"
+      ],
+      "new_source_ids": [
+        "union_enrollment_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "platform_insurance_eligibility",
+        "nhi_class_priority_2025",
+        "nhi_person_enrollment_order_2024",
+        "ch07_nationalpension"
+      ],
+      "source_checks": [
+        {
+          "source_id": "platform_insurance_eligibility",
+          "title": "勞保局：職業工會加保注意事項",
+          "url": "https://www.bli.gov.tw/0105268.html",
+          "claim": "職業工會加保須實際從事本業工作，並符合無一定雇主或自營作業資格。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：職業工會加保須實際從事本業工作，並符合無一定雇主或自營作業資格。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "union_enrollment_20261228",
+          "title": "勞保局：職業工會、漁會加退保規定",
+          "url": "https://www.bli.gov.tw/0105267.html",
+          "claim": "實際從事本業之無一定雇主或自營作業者，依規定由本業工會申報加保。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：實際從事本業之無一定雇主或自營作業者，依規定由本業工會申報加保。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhi_class_priority_2025",
+          "title": "健保署：投保身分、類別順位及眷屬資格",
+          "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+          "claim": "健保署頁面更新日期為2025-11-20，列投保類別與眷屬條件；離職後依實際身分及法定順位接續。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：健保署頁面更新日期為2025-11-20，列投保類別與眷屬條件；離職後依實際身分及法定順位接續。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhi_person_enrollment_order_2024",
+          "title": "健保署：人員投保申辦與投保身分順位（2024-01-19更新）",
+          "url": "https://www.nhi.gov.tw/ch/cp-7244-12ae4-2618-1.html",
+          "claim": "健保署官方頁面2024-01-19更新；轉換身分時應接續投保，依序核對受僱工作單位、符合資格的工會／農漁會、可依法依附之眷屬及戶籍地公所，不把待業視為免投保。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：健保署官方頁面2024-01-19更新；轉換身分時應接續投保，依序核對受僱工作單位、符合資格的工會／農漁會、可依法依附之眷屬及戶籍地公所，不把待業視為免投保。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ch07_nationalpension",
+          "title": "勞保局：國民年金納保對象",
+          "url": "https://www.bli.gov.tw/0013590.html",
+          "claim": "原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案投保、法律與稅務須由主管機關或專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、法律、稅務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-011 -->\n\n# 接案或自營時，分別確認勞保、國保與健保\n\n## 先確認實際工作身分\n\n有固定雇主的受僱者應由雇主依法辦理投保。無一定雇主或自營作業者，確實從事本業且符合資格時，可洽本業職業工會確認勞保及職災保險。接案名稱本身不能決定是否為受僱。\n\n## 確認健保與國保銜接\n\n健保依投保身分及順位辦理。無工作者可先確認是否能依附眷屬，符合地區人口資格時洽戶籍地公所。國保依年齡、戶籍、其他社會保險及已領給付判斷，可向勞保局確認。不同保險的資格與費用分別核對。\n\n## 參考資料\n\n- [勞保局：職業工會加保注意事項](https://www.bli.gov.tw/0105268.html)\n- [健保署：投保身分、類別順位及眷屬資格](https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html)\n- [健保署：人員投保申辦與投保身分順位（2024-01-19更新）](https://www.nhi.gov.tw/ch/cp-7244-12ae4-2618-1.html)\n- [勞保局：國民年金納保對象](https://www.bli.gov.tw/0013590.html)\n",
+      "body": "<!-- TW-ID: TW-31-011 -->\n\n# 接案或自營時，分別確認勞保、國保與健保\n\n## 先確認實際工作身分\n\n受僱者應由雇主依適用規定辦理投保。無一定雇主或自營作業者，須確實從事本業且符合資格，才由本業職業工會申報勞保及職災保險。接案名稱本身不能決定是否為受僱。沒有工作時不可只為延續年資而掛名工會。\n\n## 確認健保與國保銜接\n\n健保依投保身分及順位辦理。無工作者可先確認是否能依附眷屬，符合地區人口資格時洽戶籍地公所。國保原則適用年滿25歲、未滿65歲且在國內設戶籍，未參加其他相關社會保險者，另有已領老年給付等排除條件。可向勞保局查詢納保紀錄。各項保險的資格與費用分別核對。\n\n## 參考資料\n\n- [勞保局：職業工會加保注意事項](https://www.bli.gov.tw/0105268.html)\n- [勞保局：職業工會、漁會加退保規定](https://www.bli.gov.tw/0105267.html)\n- [健保署：投保身分、類別順位及眷屬資格](https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html)\n- [健保署：人員投保申辦與投保身分順位（2024-01-19更新）](https://www.nhi.gov.tw/ch/cp-7244-12ae4-2618-1.html)\n- [勞保局：國民年金納保對象](https://www.bli.gov.tw/0013590.html)\n",
+      "review_path": "localization/reviews/TW-31-011.json",
+      "review_sha256": "68a2306fd94f3680ce59bcb6ad638d04e5e99edf7dbf2c0d91882c847fd51924",
+      "source_bundle_path": "localization/tw-edition/sources/platform-work-tax-20261228.json",
+      "source_bundle_sha256": "94052c26f3213d297045746fd80169cf6b65b059ecfbac284606d666379faa0b",
+      "source_reviewed_sha256": "cab0b5713717bb88048edc119cf891d39109e5d07b24e69c378be7e47c90b00c"
+    },
+    {
+      "id": "TW-31-012",
+      "title": "外送接單前確認保險，停權時保留申訴資料",
+      "before_sha256": "3f938999f51775a327518e9dbb2849267293d1df121bbe6800d027e584618e71",
+      "after_sha256": "9de9a41eb64537cd180b0fe97d39d0491006bc680807620b743b5c73ac4ae7b2",
+      "prior_revision": "c70c4e1f639e1dfb1b5e39acba69fe1854fb46f1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "68394e743f861777d2f87596365a7c5d409fe696eb0b85c7f1f012c913ca6f16",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "3f938999f51775a327518e9dbb2849267293d1df121bbe6800d027e584618e71",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "申訴與保費申請件數不能推算每位外送員遭停權或發生職災的機率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "platform_delivery_law",
+        "platform_delivery_date",
+        "platform_insurance_receipt",
+        "platform_insurance_eligibility",
+        "platform_special",
+        "platform_delivery_rules",
+        "delivery_appeal_20261228",
+        "delivery_local_20261228"
+      ],
+      "previous_source_ids": [
+        "platform_delivery_law",
+        "platform_delivery_date",
+        "platform_insurance_receipt",
+        "platform_insurance_eligibility",
+        "platform_special",
+        "platform_delivery_rules"
+      ],
+      "new_source_ids": [
+        "delivery_appeal_20261228",
+        "delivery_local_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "platform_delivery_law",
+        "platform_delivery_date",
+        "platform_insurance_receipt",
+        "platform_insurance_eligibility",
+        "platform_special",
+        "platform_delivery_rules"
+      ],
+      "source_checks": [
+        {
+          "source_id": "platform_delivery_law",
+          "title": "外送員權益保障及外送平臺管理法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0020024",
+          "claim": "第1條區分僱傭關係，第10條規範團體傷害與責任保險，第12條規範職災保費。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第1條區分僱傭關係，第10條規範團體傷害與責任保險，第12條規範職災保費。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "platform_delivery_date",
+          "title": "勞動部：外送專法施行日期",
+          "url": "https://www.mol.gov.tw/1607/1632/1633/95651/post",
+          "claim": "外送專法及配套自2026年7月21日施行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：外送專法及配套自2026年7月21日施行。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "platform_insurance_receipt",
+          "title": "勞保局：外送員申請災保費繳費證明",
+          "url": "https://www.bli.gov.tw/0110172.html",
+          "claim": "承攬制外送員可依適用資格透過工會或特別加保參加災保，以繳費收據或交易明細證明。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：承攬制外送員可依適用資格透過工會或特別加保參加災保，以繳費收據或交易明細證明。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "platform_insurance_eligibility",
+          "title": "勞保局：職業工會加保注意事項",
+          "url": "https://www.bli.gov.tw/0105268.html",
+          "claim": "職業工會加保須實際從事本業工作，並符合無一定雇主或自營作業資格。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：職業工會加保須實際從事本業工作，並符合無一定雇主或自營作業資格。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "platform_special",
+          "title": "勞保局：特別加保保費繳納方式",
+          "url": "https://www.bli.gov.tw/0105939.html",
+          "claim": "特別加保效力自繳費完成時間或向後指定日期起算。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：特別加保效力自繳費完成時間或向後指定日期起算。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "platform_delivery_rules",
+          "title": "外送員權益保障及外送平臺管理法施行細則第14條",
+          "url": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=14&id=FL106719",
+          "claim": "已繳費且當月提供外送服務者，自服務月份次月一日起一年內申請；平臺自申請日起三十日內支付。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：已繳費且當月提供外送服務者，自服務月份次月一日起一年內申請；平臺自申請日起三十日內支付。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "delivery_appeal_20261228",
+          "title": "勞動部：申訴與爭議處理篇",
+          "url": "https://www.mol.gov.tw/1607/28162/28652/90651/90666/90711/post",
+          "claim": "外送平臺停權或終止契約須說明理由並提供申訴，終止契約爭議由獨立小組處理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：外送平臺停權或終止契約須說明理由並提供申訴，終止契約爭議由獨立小組處理。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "delivery_local_20261228",
+          "title": "勞動部：外送員如何提出申訴",
+          "url": "https://www.mol.gov.tw/1607/28162/28652/90651/99101/99149/?cprint=pt",
+          "claim": "外送報酬爭議可向地方勞工主管機關檢舉，個人權益申訴原則上須具名。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：外送報酬爭議可向地方勞工主管機關檢舉，個人權益申訴原則上須具名。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "platform_delivery_date",
+          "published_at": null,
+          "effective_at": "2026-07-21",
+          "scope": "勞動部公告外送專法施行日期"
+        }
+      ],
+      "limits": [
+        "個案投保、法律與稅務須由主管機關或專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、法律、稅務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-012 -->\n\n# 外送接單前確認職災與平台保險\n\n## 先確認契約與保障期間\n\n外送專法自2026年7月21日施行。團體傷害保險保障外送服務契約有效期間，責任保險保障上線期間。平臺應提供保險契約，確認承保範圍及理賠方式。具有僱傭關係者另依勞動法規處理。此法適用範圍須依實際外送服務判斷，網約載客不一定適用。\n\n## 職災保險費如何申請\n\n符合規定自行或由職業工會參加職災保險的外送員，已繳費且當月有提供外送服務時，可檢附繳費證明向平臺申請支付自行負擔的保費。同時使用多個平臺者僅能擇一申請。自服務月份次月一日起一年內提出，平臺應於申請日起三十日內支付。特別加保須先繳費，保障才會生效，亦可能自指定的未來日期起算。保留收據與訂單紀錄，向勞保局或地方勞工局詢問個案。\n\n## 參考資料\n\n- [外送員權益保障及外送平臺管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0020024)\n- [勞動部：外送專法施行日期](https://www.mol.gov.tw/1607/1632/1633/95651/post)\n- [勞保局：外送員申請災保費繳費證明](https://www.bli.gov.tw/0110172.html)\n- [勞保局：職業工會加保注意事項](https://www.bli.gov.tw/0105268.html)\n- [勞保局：特別加保保費繳納方式](https://www.bli.gov.tw/0105939.html)\n- [外送員權益保障及外送平臺管理法施行細則第14條](https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=14&id=FL106719)\n",
+      "body": "<!-- TW-ID: TW-31-012 -->\n\n# 外送接單前確認保險，停權時保留申訴資料\n\n## 先確認契約與保障期間\n\n外送專法自2026年7月21日施行。團體傷害保險保障外送服務契約有效期間，責任保險保障上線期間。向平臺索取保險契約，確認承保範圍及理賠方式。具有僱傭關係者依專法所列範圍及勞動法規處理。網約載客是否適用須另確認。\n\n## 職災保費與停權申訴\n\n符合規定自行或由職業工會參加職災保險的外送員，已繳費且當月有提供外送服務時，可檢附繳費證明向平臺申請支付自行負擔的保費。使用多個平臺者僅能擇一申請。自服務月份次月一日起一年內提出，平臺應於申請日起三十日內支付。特別加保須先繳費，保障也可能自指定的未來日期起算。\n\n平臺停權或終止契約時應說明理由並提供申訴機會。保留通知、訂單及繳費紀錄，依平臺公開流程申訴；終止契約爭議由獨立處理小組受理。仍有爭議可洽所在地勞工主管機關。\n\n## 參考資料\n\n- [外送員權益保障及外送平臺管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0020024)\n- [勞動部：外送專法施行日期](https://www.mol.gov.tw/1607/1632/1633/95651/post)\n- [勞保局：外送員申請災保費繳費證明](https://www.bli.gov.tw/0110172.html)\n- [勞保局：職業工會加保注意事項](https://www.bli.gov.tw/0105268.html)\n- [勞保局：特別加保保費繳納方式](https://www.bli.gov.tw/0105939.html)\n- [外送員權益保障及外送平臺管理法施行細則第14條](https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=14&id=FL106719)\n- [勞動部：申訴與爭議處理篇](https://www.mol.gov.tw/1607/28162/28652/90651/90666/90711/post)\n- [勞動部：外送員如何提出申訴](https://www.mol.gov.tw/1607/28162/28652/90651/99101/99149/?cprint=pt)\n",
+      "review_path": "localization/reviews/TW-31-012.json",
+      "review_sha256": "79caa504c1a7cd50db78acbbc18b2a5271fcaf1b5714ec7f44fc9cfe49ecfcfa",
+      "source_bundle_path": "localization/tw-edition/sources/platform-work-tax-20261228.json",
+      "source_bundle_sha256": "94052c26f3213d297045746fd80169cf6b65b059ecfbac284606d666379faa0b",
+      "source_reviewed_sha256": "9de9a41eb64537cd180b0fe97d39d0491006bc680807620b743b5c73ac4ae7b2"
+    },
+    {
+      "id": "TW-31-014",
+      "title": "透過仲介赴海外工作前查驗許可",
+      "before_sha256": "ae30cdb042faf4f7c148f35a82083c4f2ff837ddbb044fe5fdb55847db51fe00",
+      "after_sha256": "dc5a40fb8086fd822752eced63162ebaed2d572a7e325b51ed6286194c12f808",
+      "prior_revision": "c70c4e1f639e1dfb1b5e39acba69fe1854fb46f1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "42dac1ab577b038d6f1c81bf63c59419fe45fbe382f254e55df1557131fc00fe",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "ae30cdb042faf4f7c148f35a82083c4f2ff837ddbb044fe5fdb55847db51fe00",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "警方個案可說明詐騙手法，無法據以推算海外求職者受騙機率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "platform_agent",
+        "platform_boca",
+        "platform_overseas_fraud",
+        "agent_law34_20261228",
+        "agent_law35_20261228"
+      ],
+      "previous_source_ids": [
+        "platform_agent",
+        "platform_boca",
+        "platform_overseas_fraud"
+      ],
+      "new_source_ids": [
+        "agent_law34_20261228",
+        "agent_law35_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "platform_agent",
+        "platform_boca",
+        "platform_overseas_fraud"
+      ],
+      "source_checks": [
+        {
+          "source_id": "platform_agent",
+          "title": "勞動部：私立就業服務機構查詢系統",
+          "url": "https://agent.wda.gov.tw/agentext/MainMenuExt.jsp",
+          "claim": "可查詢經許可的私立就業服務機構。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：可查詢經許可的私立就業服務機構。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "platform_boca",
+          "title": "外交部領事事務局：海外度假打工指南",
+          "url": "https://www.boca.gov.tw/dl-4177-cd46edcf313f4bc298bb5fbd6ca74382.html#page=76",
+          "claim": "媒合國人海外工作應由合法私立就業服務機構辦理，並確認契約與勞動條件。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：媒合國人海外工作應由合法私立就業服務機構辦理，並確認契約與勞動條件。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "platform_overseas_fraud",
+          "title": "警政署：海外求職詐騙與165",
+          "url": "https://www.npa.gov.tw/ch/app/news/view?id=2139&module=news&serno=ac2042e1-5ff9-4eb7-b804-479b959d82a2",
+          "claim": "警方提醒海外求職有疑義可撥165，並可查閱外交部海外求職陷阱資訊。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：警方提醒海外求職有疑義可撥165，並可查閱外交部海外求職陷阱資訊。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "agent_law34_20261228",
+          "title": "全國法規資料庫：就業服務法第34條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=34&pcode=N0090001",
+          "claim": "私立就業服務機構須取得許可，法律另有例外規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：私立就業服務機構須取得許可，法律另有例外規定。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "agent_law35_20261228",
+          "title": "全國法規資料庫：就業服務法第35條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=35&pcode=N0090001",
+          "claim": "職業介紹等服務得依中央主管機關規定收費。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：職業介紹等服務得依中央主管機關規定收費。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案投保、法律與稅務須由主管機關或專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、法律、稅務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-014 -->\n\n# 透過仲介赴海外工作前查驗許可\n\n## 查驗仲介與職缺\n\n媒合國人赴海外工作應由合法私立就業服務機構辦理。先到勞動部私立就業服務機構查詢系統核對名稱與許可，再向雇主確認職缺、工作地點及簽證資格。\n\n## 確認契約與費用\n\n簽約前確認薪資、工時、住宿、服務費與退費方式，保留契約及付款證明。對要求交出護照、支付不明押金或保證高薪的要求提高警覺。疑似詐騙可洽165，人在海外可聯絡當地駐外館處。\n\n## 參考資料\n\n- [勞動部：私立就業服務機構查詢系統](https://agent.wda.gov.tw/agentext/MainMenuExt.jsp)\n- [外交部領事事務局：海外度假打工指南](https://www.boca.gov.tw/dl-4177-cd46edcf313f4bc298bb5fbd6ca74382.html#page=76)\n- [警政署：海外求職詐騙與165](https://www.npa.gov.tw/ch/app/news/view?id=2139&module=news&serno=ac2042e1-5ff9-4eb7-b804-479b959d82a2)\n",
+      "body": "<!-- TW-ID: TW-31-014 -->\n\n# 透過仲介赴海外工作前查驗許可\n\n## 查驗仲介與職缺\n\n可自行向海外雇主申請工作。委託仲介辦理職業介紹時，先到勞動部私立就業服務機構查詢系統核對名稱與許可。一般顧問或代辦公司能協助行政事項，辦理就業服務仍須符合許可規定。再向雇主確認職缺、工作地點及簽證資格。\n\n## 確認契約與費用\n\n簽約前確認薪資、工時、住宿、服務費與退費方式，保留契約及付款證明。對要求交出護照、支付不明押金或保證高薪的要求提高警覺。疑似詐騙可洽165，人在海外可聯絡當地駐外館處。\n\n## 參考資料\n\n- [勞動部：私立就業服務機構查詢系統](https://agent.wda.gov.tw/agentext/MainMenuExt.jsp)\n- [外交部領事事務局：海外度假打工指南](https://www.boca.gov.tw/dl-4177-cd46edcf313f4bc298bb5fbd6ca74382.html#page=76)\n- [警政署：海外求職詐騙與165](https://www.npa.gov.tw/ch/app/news/view?id=2139&module=news&serno=ac2042e1-5ff9-4eb7-b804-479b959d82a2)\n- [全國法規資料庫：就業服務法第34條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=34&pcode=N0090001)\n- [全國法規資料庫：就業服務法第35條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=35&pcode=N0090001)\n",
+      "review_path": "localization/reviews/TW-31-014.json",
+      "review_sha256": "2a02224e57053909ce9c8a9d2010b465110a4046d7f1baf888fcf01cd2893402",
+      "source_bundle_path": "localization/tw-edition/sources/platform-work-tax-20261228.json",
+      "source_bundle_sha256": "94052c26f3213d297045746fd80169cf6b65b059ecfbac284606d666379faa0b",
+      "source_reviewed_sha256": "dc5a40fb8086fd822752eced63162ebaed2d572a7e325b51ed6286194c12f808"
+    },
+    {
+      "id": "TW-31-015",
+      "title": "在台灣替境外公司遠距工作時確認所得申報",
+      "before_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
+      "after_sha256": "c9ddd3f49537c2641abb8d7209bb53b1ae13bfbf7176eb63ca5a61c638f7844e",
+      "prior_revision": "c70c4e1f639e1dfb1b5e39acba69fe1854fb46f1",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "547a1b7f96d5023d9a45e59b96a944ad1d7719aa2a8322f1afaee29bc908ec5d",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "跨境遠距工作型態與居留情況不同，無可由稅務問答推算的個人稅負機率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "platform_tax_source",
+        "platform_tax_filing",
+        "remote_company_20261228"
+      ],
+      "previous_source_ids": [
+        "platform_tax_source",
+        "platform_tax_filing"
+      ],
+      "new_source_ids": [
+        "remote_company_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "platform_tax_source",
+        "platform_tax_filing"
+      ],
+      "source_checks": [
+        {
+          "source_id": "platform_tax_source",
+          "title": "財政部：中華民國來源所得",
+          "url": "https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-individual-income-tax/wPKao9v",
+          "claim": "在境內提供勞務的報酬依所得及居留條件判斷來源，境外雇主另有90日規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：在境內提供勞務的報酬依所得及居留條件判斷來源，境外雇主另有90日規定。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "platform_tax_filing",
+          "title": "財政部：居住者與非居住者報繳方式",
+          "url": "https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/3rPz1Pw",
+          "claim": "居住者依規定結算申報，非居住者另依扣繳及自行申報條件辦理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：居住者依規定結算申報，非居住者另依扣繳及自行申報條件辦理。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remote_company_20261228",
+          "title": "臺灣就業金卡：境外公司遠距工作稅務",
+          "url": "https://goldcard.nat.gov.tw/zh/faq/if-i-work-remotely-in-taiwan-for-an-overseas-company-does-the-company-need-to-file-taxes-in-taiwan/",
+          "claim": "境外公司在臺無營業據點及營業收入，僅有薪資支出時，該問答說明公司不需申報所得稅；個人另行判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：境外公司在臺無營業據點及營業收入，僅有薪資支出時，該問答說明公司不需申報所得稅；個人另行判斷。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案投保、法律與稅務須由主管機關或專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、法律、稅務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-015 -->\n\n# 在台灣替境外公司遠距工作時確認所得申報\n\n## 先記錄工作地點與契約\n\n在台灣提供勞務取得的報酬可能屬台灣來源所得，不能只看匯款地。保留契約、工作地點與期間、薪資單及匯款紀錄。受僱薪資與獨立接案的所得類別可能不同。\n\n## 向國稅局確認申報方式\n\n居住者與非居住者的申報方式不同，境外雇主報酬也涉及居留天數等條件。可帶資料洽所在地國稅局，確認所得年度、類別、換算及申報期限。跨境雙重課稅或外國稅額問題可另洽稅務專業人員。\n\n## 參考資料\n\n- [財政部：中華民國來源所得](https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-individual-income-tax/wPKao9v)\n- [財政部：居住者與非居住者報繳方式](https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/3rPz1Pw)\n",
+      "body": "<!-- TW-ID: TW-31-015 -->\n\n# 在台灣替境外公司遠距工作時確認所得申報\n\n## 先記錄工作地點與契約\n\n在台灣提供勞務取得的報酬可能屬台灣來源所得，須依工作地點、所得性質及居留條件判斷。保留契約、工作期間、薪資單及匯款紀錄。受僱薪資與獨立接案的所得類別可能不同。\n\n## 向國稅局確認申報方式\n\n財政部對境外雇主給付的勞務報酬另列年度居留超過90日的來源所得規定。居住者與非居住者的申報方式不同，可帶資料洽國稅局確認所得年度、類別、換算及期限。境外公司沒有在台營業據點及營業收入、僅有薪資支出時，公司申報問題與個人所得仍須分別確認。跨境雙重課稅可洽稅務專業人員。\n\n## 參考資料\n\n- [財政部：中華民國來源所得](https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-individual-income-tax/wPKao9v)\n- [財政部：居住者與非居住者報繳方式](https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/3rPz1Pw)\n- [臺灣就業金卡：境外公司遠距工作稅務](https://goldcard.nat.gov.tw/zh/faq/if-i-work-remotely-in-taiwan-for-an-overseas-company-does-the-company-need-to-file-taxes-in-taiwan/)\n",
+      "review_path": "localization/reviews/TW-31-015.json",
+      "review_sha256": "293c5bb2b190758be78c0a960e27cfcd929bf700300e1f88d14ba37ee774092d",
+      "source_bundle_path": "localization/tw-edition/sources/platform-work-tax-20261228.json",
+      "source_bundle_sha256": "94052c26f3213d297045746fd80169cf6b65b059ecfbac284606d666379faa0b",
+      "source_reviewed_sha256": "c9ddd3f49537c2641abb8d7209bb53b1ae13bfbf7176eb63ca5a61c638f7844e"
     }
   ],
   "reader_copy_cleanups": [

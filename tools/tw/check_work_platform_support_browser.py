@@ -9,7 +9,7 @@ def check_work_platform_support_browser(page, context, url, review):
     sources = {source["id"]: source for source in runtime["sources"]}
     queries = {
         "TW-31-011": "接案或自營時，分別確認勞保",
-        "TW-31-012": "外送接單前確認職災與平台保險",
+        "TW-31-012": "外送接單前確認保險，停權時保留申訴資料",
         "TW-31-014": "透過仲介赴海外工作前查驗許可",
         "TW-31-015": "在台灣替境外公司遠距工作時確認所得申報",
     }
