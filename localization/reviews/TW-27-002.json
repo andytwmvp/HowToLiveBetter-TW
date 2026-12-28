@@ -1,16 +1,16 @@
 {
   "id": "TW-27-002",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch27/TW-27-002.md",
-  "target_sha256": "fd8df2bbf2d20fbf51f25ff946c7c971501c8d6874d72e89eed2e0adbbc1b29e",
-  "source_reviewed_sha256": "fd8df2bbf2d20fbf51f25ff946c7c971501c8d6874d72e89eed2e0adbbc1b29e",
-  "before_sha256": null,
-  "after_sha256": "fd8df2bbf2d20fbf51f25ff946c7c971501c8d6874d72e89eed2e0adbbc1b29e",
-  "source_bundle_path": "localization/tw-edition/sources/birth-choices-20261219.json",
-  "source_bundle_sha256": "9fda931da7caf8b3ce3baaa0eabd4ece08265fb50b3b99984c6565304c2d9cfa",
+  "target_sha256": "60bd78323e64dc7f7973b52805d0920d019515b7dab556b813fe94d795d01939",
+  "source_reviewed_sha256": "60bd78323e64dc7f7973b52805d0920d019515b7dab556b813fe94d795d01939",
+  "before_sha256": "fd8df2bbf2d20fbf51f25ff946c7c971501c8d6874d72e89eed2e0adbbc1b29e",
+  "after_sha256": "60bd78323e64dc7f7973b52805d0920d019515b7dab556b813fe94d795d01939",
+  "source_bundle_path": "localization/tw-edition/sources/prenatal-analgesia-aligners-20261228.json",
+  "source_bundle_sha256": "df6ecc648d480a002e22864b8fceb8729d2ba0f70c79d1f3b3f1a33c50a66f8d",
   "source_checks": [
     {
       "source_id": "tw27_hpa_visits",
@@ -18,8 +18,8 @@
       "url": "https://mammy.hpa.gov.tw/Articles/14/3547",
       "claim": "公費產檢14次，依孕週安排並評估血壓、體重、胎心音及檢驗。",
       "supporting_passage": "編者摘要：公費產檢14次，依孕週安排並評估血壓、體重、胎心音及檢驗。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw27_hpa_handbook",
@@ -27,8 +27,8 @@
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19370",
       "claim": "確認懷孕後院所發給健康手冊，攜手冊及健保卡至健保特約產檢院所。",
       "supporting_passage": "編者摘要：確認懷孕後院所發給健康手冊，攜手冊及健保卡至健保特約產檢院所。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw27_hpa_ultrasound",
@@ -36,12 +36,21 @@
       "url": "https://mammy.hpa.gov.tw/Articles/17/3583",
       "claim": "常規超音波3次，檢查範圍與時點依孕週，不能排除所有異常。",
       "supporting_passage": "編者摘要：常規超音波3次，檢查範圍與時點依孕週，不能排除所有異常。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+    },
+    {
+      "source_id": "hch_ectopic_20261228",
+      "title": "新竹臺大分院：子宮外孕",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=243&page_name=detail&pid=35",
+      "claim": "子宮外孕破裂可能造成急性腹痛與休克，需緊急評估。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：子宮外孕破裂可能造成急性腹痛與休克，需緊急評估。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依臺灣孕產照護與給付制度獨立撰寫。",
-  "review_method": "重讀原題並查閱官方資料與研究，尚未取得獨立專業審閱。",
+  "localization_changes": "核對臺灣就醫情境、醫療風險及服務入口，區分個別評估與研究適用範圍。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
     "公費項目不涵蓋所有檢查，額外檢查依孕況評估。"
   ],
@@ -50,18 +59,20 @@
   "source_ids": [
     "tw27_hpa_visits",
     "tw27_hpa_handbook",
-    "tw27_hpa_ultrasound"
+    "tw27_hpa_ultrasound",
+    "hch_ectopic_20261228"
   ],
-  "frequency_assessment": "公費項目不涵蓋所有檢查，額外檢查依孕況評估。",
+  "frequency_assessment": "產檢給付次數不是疾病發生率；本次未取得可用於推算臺灣個人子宮外孕風險的完整母數。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待婦產科、麻醉科或勞動法規相關專業人員依主題獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "婦產照護與相關專業"
+      "婦產科",
+      "急診醫學"
     ],
     "status": "pending",
     "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
@@ -83,5 +94,7 @@
     "assessment": "本文為醫療衛教及服務說明，適用項目依主管機關公告。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣醫療服務及生活情境核對。",
+  "legal_temporal_checks": []
 }

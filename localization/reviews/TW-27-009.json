@@ -1,16 +1,16 @@
 {
   "id": "TW-27-009",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch27/TW-27-009.md",
-  "target_sha256": "a5ff53bb9e40950675dacf467650bf150b58bc0561133f4ec7225e73eb04fe1a",
-  "source_reviewed_sha256": "a5ff53bb9e40950675dacf467650bf150b58bc0561133f4ec7225e73eb04fe1a",
-  "before_sha256": null,
-  "after_sha256": "a5ff53bb9e40950675dacf467650bf150b58bc0561133f4ec7225e73eb04fe1a",
-  "source_bundle_path": "localization/tw-edition/sources/birth-choices-20261219.json",
-  "source_bundle_sha256": "9fda931da7caf8b3ce3baaa0eabd4ece08265fb50b3b99984c6565304c2d9cfa",
+  "target_sha256": "14f6a78c8a32f637c83a6e2c75ddb563b17be1f34972f9a1343b14f956956290",
+  "source_reviewed_sha256": "14f6a78c8a32f637c83a6e2c75ddb563b17be1f34972f9a1343b14f956956290",
+  "before_sha256": "a5ff53bb9e40950675dacf467650bf150b58bc0561133f4ec7225e73eb04fe1a",
+  "after_sha256": "14f6a78c8a32f637c83a6e2c75ddb563b17be1f34972f9a1343b14f956956290",
+  "source_bundle_path": "localization/tw-edition/sources/prenatal-analgesia-aligners-20261228.json",
+  "source_bundle_sha256": "df6ecc648d480a002e22864b8fceb8729d2ba0f70c79d1f3b3f1a33c50a66f8d",
   "source_checks": [
     {
       "source_id": "tw27_hpa_epidural",
@@ -18,8 +18,8 @@
       "url": "https://mammy.hpa.gov.tw/Articles/20/2439",
       "claim": "硬膜外導管持續給藥減痛，可能血壓下降、排尿困難等，需醫師評估。",
       "supporting_passage": "編者摘要：硬膜外導管持續給藥減痛，可能血壓下降、排尿困難等，需醫師評估。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw27_cochrane_epidural",
@@ -27,8 +27,8 @@
       "url": "https://www.cochrane.org/evidence/CD000331_epidurals-pain-relief-labour",
       "claim": "隨機試驗回顧未發現剖腹產或長期腰痛有明確增加，器械助產結果受技術與研究年代影響。",
       "supporting_passage": "編者摘要：隨機試驗回顧未發現剖腹產或長期腰痛有明確增加，器械助產結果受技術與研究年代影響。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw27_aftygh_epidural",
@@ -37,11 +37,11 @@
       "claim": "該院衛教說明技術、藥品及耗材須自費，實際項目向院所確認。",
       "supporting_passage": "編者摘要：該院衛教說明技術、藥品及耗材須自費，實際項目向院所確認。",
       "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關說明或研究摘要及方法。"
+      "retrieval_method": "本次無法完整讀取原頁，保留前次查閱紀錄；相關主張另核對可讀取來源。"
     }
   ],
-  "localization_changes": "依臺灣孕產照護與給付制度獨立撰寫。",
-  "review_method": "重讀原題並查閱官方資料與研究，尚未取得獨立專業審閱。",
+  "localization_changes": "核對臺灣就醫情境、醫療風險及服務入口，區分個別評估與研究適用範圍。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
     "隨機試驗技術與年代不同，無法預測個人效果。"
   ],
@@ -52,34 +52,35 @@
     "tw27_cochrane_epidural",
     "tw27_aftygh_epidural"
   ],
-  "frequency_assessment": "隨機試驗技術與年代不同，無法預測個人效果。",
+  "frequency_assessment": "剖腹產結果為跨國試驗比較，不代表臺灣個人剖腹產機率；試驗年代與技術不同。",
   "statistics_assessed": [
     {
       "topic": "硬膜外鎮痛與剖腹產",
-      "value": "RR 1.07（95% CI 0.96–1.18）",
+      "value": "風險比1.07，95%信賴區間0.96至1.18",
       "unit": "風險比",
-      "period": "2018年回顧，檢索至2017年4月",
-      "geographic_scope": "國際試驗",
-      "population": "33項試驗10,350名產婦",
-      "numerator": "各組剖腹產人數，彙總事件風險",
-      "denominator": "各組參與者；非臺灣人口發生率",
-      "event_definition": "產程使用硬膜外與其他鎮痛比較之剖腹產",
+      "period": "2017年4月檢索，2018年發表",
+      "geographic_scope": "納入試驗研究地區",
+      "population": "33項試驗共10,350名產婦",
+      "numerator": "硬膜外鎮痛組剖腹產風險",
+      "denominator": "非硬膜外或未鎮痛比較組剖腹產風險",
+      "event_definition": "剖腹產",
       "data_type": "隨機試驗系統性回顧",
       "source_ids": [
         "tw27_cochrane_epidural"
       ],
-      "accessed_at": "2026-12-19",
-      "limitations": "技術、對照與年代不同；信賴區間包含無差異。"
+      "accessed_at": "2026-12-28",
+      "limitations": "技術與年代不同；區間包含1，不能推算個人風險。"
     }
   ],
   "unresolved_questions": [
-    "尚待婦產科、麻醉科或勞動法規相關專業人員依主題獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "婦產照護與相關專業"
+      "麻醉科",
+      "婦產科"
     ],
     "status": "pending",
     "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
@@ -101,5 +102,7 @@
     "assessment": "本文為醫療衛教及服務說明，適用項目依主管機關公告。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣醫療服務及生活情境核對。",
+  "legal_temporal_checks": []
 }
