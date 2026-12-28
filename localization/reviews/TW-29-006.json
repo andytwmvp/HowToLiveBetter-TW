@@ -2,36 +2,36 @@
   "id": "TW-29-006",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch29/TW-29-006.md",
-  "target_sha256": "99e9956166b32b406b5becb36a70fa6b0f36209bfe429e43a080ad4e8c4c4de3",
-  "source_reviewed_sha256": "99e9956166b32b406b5becb36a70fa6b0f36209bfe429e43a080ad4e8c4c4de3",
-  "before_sha256": null,
-  "after_sha256": "99e9956166b32b406b5becb36a70fa6b0f36209bfe429e43a080ad4e8c4c4de3",
-  "source_bundle_path": "localization/tw-edition/sources/loss-family-support-20261219.json",
-  "source_bundle_sha256": "718536d390e659359d2f9a78968c8cdf54caa7b8c14362eff1b94ba528356890",
+  "target_sha256": "d6a9ca1bd0b6d89b2ae758ad33826f7e7fd5395d4e85ae84b819390376aa322f",
+  "source_reviewed_sha256": "d6a9ca1bd0b6d89b2ae758ad33826f7e7fd5395d4e85ae84b819390376aa322f",
+  "before_sha256": "99e9956166b32b406b5becb36a70fa6b0f36209bfe429e43a080ad4e8c4c4de3",
+  "after_sha256": "d6a9ca1bd0b6d89b2ae758ad33826f7e7fd5395d4e85ae84b819390376aa322f",
+  "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
+  "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
   "source_checks": [
     {
-      "source_id": "loss_elders",
-      "title": "我的E政府：獨居長者服務",
+      "source_id": "elder_service_20261228",
+      "title": "我的E政府：獨居長者政府資源",
       "url": "https://www.gov.tw/News_Content_26_919668",
-      "claim": "地方訪查評估、電話問安與緊急救援裝置的服務及補助條件。",
-      "supporting_passage": "編者摘要：地方訪查評估、電話問安與緊急救援裝置的服務及補助條件。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "claim": "65歲以上獨居或符合相關情況之長者由地方評估，可洽社會局、公所或1957。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：65歲以上獨居或符合相關情況之長者由地方評估，可洽社會局、公所或1957。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "loss_tainan_rescue",
-      "title": "臺南市社會局：在宅緊急救援服務",
+      "source_id": "tainan_rescue_20261228",
+      "title": "臺南市社會局：在宅緊急救援",
       "url": "https://sab.tainan.gov.tw/News_Content.aspx?n=21372&s=4888859",
-      "claim": "臺南市申請與補助條件、連線裝置及費用為地方制度。",
-      "supporting_passage": "編者摘要：臺南市申請與補助條件、連線裝置及費用為地方制度。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "claim": "實居臺南且符合條件者向區公所申請，依資格與評估全額或部分補助。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：實居臺南且符合條件者向區公所申請，依資格與評估全額或部分補助。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
+  "localization_changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
   "review_method": "重讀原題並核對指定官方來源。",
   "limits": [
     "個案資格與服務須由主管機關或專業人員確認。"
@@ -39,10 +39,10 @@
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "5f20f670ea6aad40e675f709d209d9d19141ea630701aca48f0d88f5e48dc9f9",
   "source_ids": [
-    "loss_elders",
-    "loss_tainan_rescue"
+    "elder_service_20261228",
+    "tainan_rescue_20261228"
   ],
-  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "frequency_assessment": "服務對象由地方評估，服務人數不能用來推算獨居者發生意外的機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關醫療、心理或法律專業人員依適用範圍獨立審閱。"
@@ -65,13 +65,14 @@
     "original_question": "沒有親人也沒有朋友的，把「盯著你的那個人」換成三樣東西：能進你家門的鄰居、社區的探訪名單、手機裡的緊急聯絡",
     "reader_content_decision": "獨居或缺乏親友支持時，建立可求援的聯絡方式",
     "excluded_original_content": "不適用的制度或絕對化建議不採用。",
-    "reason": "依臺灣制度及安全證據調整。"
+    "reason": "保留原題需求，依可查證來源釐清個別差異與臺灣適用界線。"
   },
   "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "適用法規及施行日依來源核對；未來修法另行標示。",
+    "checked_at": "2026-12-28",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

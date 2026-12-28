@@ -2,36 +2,36 @@
   "id": "TW-29-007",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch29/TW-29-007.md",
-  "target_sha256": "0ed076e24205eb14081cf20673f23d10534c9a5ffe85d9e336076078315402b0",
-  "source_reviewed_sha256": "0ed076e24205eb14081cf20673f23d10534c9a5ffe85d9e336076078315402b0",
-  "before_sha256": null,
-  "after_sha256": "0ed076e24205eb14081cf20673f23d10534c9a5ffe85d9e336076078315402b0",
-  "source_bundle_path": "localization/tw-edition/sources/loss-family-support-20261219.json",
-  "source_bundle_sha256": "718536d390e659359d2f9a78968c8cdf54caa7b8c14362eff1b94ba528356890",
+  "target_sha256": "8dcc0a86d286613a7635e6502cca498b47407858d813307c9b3bf492c4fd9167",
+  "source_reviewed_sha256": "8dcc0a86d286613a7635e6502cca498b47407858d813307c9b3bf492c4fd9167",
+  "before_sha256": "0ed076e24205eb14081cf20673f23d10534c9a5ffe85d9e336076078315402b0",
+  "after_sha256": "8dcc0a86d286613a7635e6502cca498b47407858d813307c9b3bf492c4fd9167",
+  "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
+  "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
   "source_checks": [
     {
-      "source_id": "loss_palliative",
-      "title": "台灣安寧緩和醫學會：末期病人照護手冊",
-      "url": "https://www.chshb.gov.tw/sites/default/files/2024-06/%E6%9C%AB%E6%9C%9F%E7%97%85%E4%BA%BA%E7%85%A7%E8%AD%B7%E6%89%8B%E5%86%8A.pdf",
-      "claim": "第15至16頁說明哀傷期間生活支持、兒少溝通與重大決策注意事項；屬照護建議。",
-      "supporting_passage": "編者摘要：第15至16頁說明哀傷期間生活支持、兒少溝通與重大決策注意事項；屬照護建議。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "source_id": "child_grief_20261228",
+      "title": "Child Mind Institute：Helping Children Deal With Grief",
+      "url": "https://childmind.org/article/helping-children-deal-grief/",
+      "claim": "依發展程度直接說明死亡，維持作息，尊重孩子是否參加告別式。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：依發展程度直接說明死亡，維持作息，尊重孩子是否參加告別式。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "loss_hch_children",
-      "title": "新竹臺大分院：如何和孩子談癌症",
-      "url": "https://www.hch.gov.tw/?aid=626&iid=1447&page_name=detail&pid=108",
-      "claim": "依孩子理解程度說明病況、避免自責，並尊重是否參與喪禮的意願。",
-      "supporting_passage": "編者摘要：依孩子理解程度說明病況、避免自責，並尊重是否參與喪禮的意願。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱指定主管機關法規、服務說明或照護手冊。"
+      "source_id": "grief_nurse_20261228",
+      "title": "臺北榮總：親人離世後的哀傷調適",
+      "url": "https://ihealth.vghtpe.gov.tw/media/4971",
+      "claim": "哀傷反應因人而異，可能影響睡眠與食慾，可尋求支持。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：哀傷反應因人而異，可能影響睡眠與食慾，可尋求支持。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣生活情境與制度獨立撰寫。",
+  "localization_changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
   "review_method": "重讀原題並核對指定官方來源。",
   "limits": [
     "個案資格與服務須由主管機關或專業人員確認。"
@@ -39,10 +39,10 @@
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "d9776ec777e9933c4b78a2ddc620d19443e9d264d45a4c6a2a5055ece4463466",
   "source_ids": [
-    "loss_palliative",
-    "loss_hch_children"
+    "child_grief_20261228",
+    "grief_nurse_20261228"
   ],
-  "frequency_assessment": "未取得與本文情境一致的全國發生率及適用人口分母，故不推估個人風險。",
+  "frequency_assessment": "兒童哀傷反應隨發展與家庭情境而異，所引資料無臺灣代表性發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關醫療、心理或法律專業人員依適用範圍獨立審閱。"
@@ -65,13 +65,14 @@
     "original_question": "家長去世後，如實告訴孩子、讓他參加告別",
     "reader_content_decision": "家長離世後，用孩子能理解的話說明並尊重告別意願",
     "excluded_original_content": "不適用的制度或絕對化建議不採用。",
-    "reason": "依臺灣制度及安全證據調整。"
+    "reason": "保留原題需求，依可查證來源釐清個別差異與臺灣適用界線。"
   },
   "cost_time_benefit_assessment": "服務費用、資格與時程依實際受理機關或院所。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "適用法規及施行日依來源核對；未來修法另行標示。",
+    "checked_at": "2026-12-28",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

@@ -87204,6 +87204,590 @@
       "source_bundle_path": "localization/tw-edition/sources/grief-family-transport-20261228.json",
       "source_bundle_sha256": "9df0190eff9026a720fd4c281e75c5b97da6d23a829e821b169fbbe4baebd306",
       "source_reviewed_sha256": "8f5a9d6832a9c551e9a976f174079b6defe708a4454e0f0c2ea6506ce9a946e8"
+    },
+    {
+      "id": "TW-29-003",
+      "title": "失業後先確認生活開支、健保與失業給付",
+      "before_sha256": "b99d8f80d32977833b439c1186e0735099f05ff2a9955b95b6c6e889b6872520",
+      "after_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9",
+      "prior_revision": "6bd76f88c549b8d599020f8e03892579ad96afa4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "4735164c6758928d6c37c8d8fb724b5f57b07860e9ac1d3f650ff53392582788",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "b99d8f80d32977833b439c1186e0735099f05ff2a9955b95b6c6e889b6872520",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "失業給付資格依個人投保及離職情形審查，申請件數不能代表個人失業機率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "job_old_20261228",
+        "job_order_20261228",
+        "loss_job11",
+        "loss_job25",
+        "nhi_job_20261228"
+      ],
+      "previous_source_ids": [
+        "loss_job11",
+        "loss_job25",
+        "loss_job_order",
+        "loss_nhi_job",
+        "nhi_interruption"
+      ],
+      "new_source_ids": [
+        "job_old_20261228",
+        "job_order_20261228",
+        "nhi_job_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "loss_job_order",
+          "replacement_ids": [
+            "job_old_20261228",
+            "job_order_20261228",
+            "nhi_job_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "6146b17f844d3f003a1fd77b9011d83fa778c23730268fccf506ec2bac1bc362"
+        },
+        {
+          "id": "loss_nhi_job",
+          "replacement_ids": [
+            "job_old_20261228",
+            "job_order_20261228",
+            "nhi_job_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "e4376bd937d58bc3e2c1e38ef2675b13fbe7ff07209f57185e600ca816761a03"
+        },
+        {
+          "id": "nhi_interruption",
+          "replacement_ids": [
+            "job_old_20261228",
+            "job_order_20261228",
+            "nhi_job_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "0b54899c5305746f373732b783bd59224347031da38e673085827eb50434146a"
+        }
+      ],
+      "source_records_reused": [
+        "loss_job11",
+        "loss_job25"
+      ],
+      "source_checks": [
+        {
+          "source_id": "job_old_20261228",
+          "title": "就業保險法修正前條文",
+          "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021",
+          "claim": "修正前第11、25條規定非自願離職、年資、求職登記與十四日認定程序。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：修正前第11、25條規定非自願離職、年資、求職登記與十四日認定程序。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "job_order_20261228",
+          "title": "臺北市勞動局：就業保險法施行日期",
+          "url": "https://bola.gov.taipei/News_Content.aspx?n=F65A35B6C49FBD8A&s=9794A6B104353923&sms=08A9B80C1E219522",
+          "claim": "2026年12月2日修正之部分條文自2027年1月1日施行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年12月2日修正之部分條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "loss_job11",
+          "title": "就業保險法第11條：失業給付資格",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=N0050021",
+          "claim": "現行非自願離職、就保年資與求職條件；2027年修正施行前適用現行規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：現行非自願離職、就保年資與求職條件；2027年修正施行前適用現行規定。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "loss_job25",
+          "title": "就業保險法第25條：失業認定程序",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=25&pcode=N0050021",
+          "claim": "現行求職登記十四日及補件程序；修正條文自2027年1月1日施行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：現行求職登記十四日及補件程序；修正條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhi_job_20261228",
+          "title": "健保署：離職後健保投保方式",
+          "url": "https://www.nhi.gov.tw/ch/sp-qanda-form-1.html?QuestionNo=8089",
+          "claim": "離職後依適法身分投保，無其他適用身分或可依附對象時至戶籍地公所。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：離職後依適法身分投保，無其他適用身分或可依附對象時至戶籍地公所。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "loss_job11",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "第11條修正；現行十四日另見修正前條文"
+        },
+        {
+          "source_id": "loss_job25",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "第25條修正"
+        },
+        {
+          "source_id": "job_order_20261228",
+          "published_at": "2026-12-16",
+          "effective_at": "2027-01-01",
+          "scope": "行政院施行日期令"
+        }
+      ],
+      "limits": [
+        "個案資格與服務須由主管機關或專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療、心理或法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-29-003 -->\n\n# 失業後先安排基本生活、健保與求職登記\n\n## 先顧好生活與就醫\n\n收入中斷時先列出房租、餐食、藥費與可支用存款，保留離職及退保文件。每天可安排固定起床、吃飯及休息時間，把查職缺、投履歷和回覆面試分成可負擔的時段。若仍需慢性病用藥，提早聯絡原診所或醫院安排回診。\n\n## 求職與給付分開確認\n\n非自願離職者可洽公立就業服務機構。現行規定原則上須在退保前3年內就保年資滿1年、有工作能力及工作意願，求職登記後14日內仍無法推介就業或安排職訓。離職原因有爭議或證明難取得，請向就服機構說明。給付須審核，不能先當成已入帳收入。\n\n2026年12月2日公布的修法自2027年1月1日施行，求職登記後的等待期間由14日改為7日，未能推介就業或安排職訓時，依新規定於翌日完成失業認定。跨年度申請請向就服機構確認適用日期。待業期間也要確認自己與眷屬的健保投保身分。\n\n## 參考資料\n\n- [就業保險法第11條：失業給付資格](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=N0050021)\n- [就業保險法第25條：失業認定程序](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=25&pcode=N0050021)\n- [臺北市勞動局：就業保險法修正施行日](https://bola.gov.taipei/News_Content.aspx?n=F65A35B6C49FBD8A&s=9794A6B104353923&sms=08A9B80C1E219522)\n- [衛福部：轉職、待業辦健保](https://www.mohw.gov.tw/fp-16-67581-1.html)\n- [健保署：中斷投保處理與就醫費用](https://www.nhi.gov.tw/ch/cp-7255-9fa23-2624-1.html)\n",
+      "body": "<!-- TW-ID: TW-29-003 -->\n\n# 失業後先確認生活開支、健保與失業給付\n\n## 先維持就醫與基本生活\n\n列出房租、餐食、藥費及可支用存款，保留離職與退保文件。慢性病藥物快用完時提早聯絡院所。待業期間仍須依適法身分接續健保，沒有可適用的其他身分或可依附對象時，可洽戶籍地公所或健保署。\n\n## 向公立就業服務機構辦理求職登記\n\n非自願離職者原則上須在退保前3年內就保年資合計滿1年，具有工作能力及繼續工作意願。2026年底適用的規定為求職登記後14日內仍無法推介就業或安排職訓。離職退保後應於2年內提出申請，離職原因有爭議或證明難取得時，請向就服機構說明。給付須經審核。\n\n## 留意跨年度的施行日\n\n2026年12月2日公布的修法自2027年1月1日施行，將上述期間改為7日，未能推介就業或安排職訓時於翌日完成失業認定。跨年度申請請向就服機構確認適用日期。\n\n## 參考資料\n\n- [就業保險法修正前條文](https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021)\n- [臺北市勞動局：就業保險法施行日期](https://bola.gov.taipei/News_Content.aspx?n=F65A35B6C49FBD8A&s=9794A6B104353923&sms=08A9B80C1E219522)\n- [就業保險法第11條：失業給付資格](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=N0050021)\n- [就業保險法第25條：失業認定程序](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=25&pcode=N0050021)\n- [健保署：離職後健保投保方式](https://www.nhi.gov.tw/ch/sp-qanda-form-1.html?QuestionNo=8089)\n",
+      "review_path": "localization/reviews/TW-29-003.json",
+      "review_sha256": "259512d852ebc03405cdba32bcc53bc64128466aadfaeb4d6ad3bd981aa59329",
+      "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
+      "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
+      "source_reviewed_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9"
+    },
+    {
+      "id": "TW-29-005",
+      "title": "喪偶後維持用藥、飲食與回診，依意願安排支持",
+      "before_sha256": "6543e239efb87efb0b8bca2db626be6a5e7f61e8dc9da3ae375960e29edcd9cc",
+      "after_sha256": "053c936b4e88372eaa51ca61af6fe7782da266614e42b554c5b31368ff0165c2",
+      "prior_revision": "6bd76f88c549b8d599020f8e03892579ad96afa4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "58718ed12eb7f4cc9a060d6f92d37a8ae78e998eb00c5271cb78663aad8b1059",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "6543e239efb87efb0b8bca2db626be6a5e7f61e8dc9da3ae375960e29edcd9cc",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "醫院衛教描述可能的哀傷反應，未提供臺灣喪偶者的發生率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "grief_nurse_20261228",
+        "medication_20261228",
+        "tw02_hpa_heart_emergency",
+        "tw28_mohw_1925"
+      ],
+      "previous_source_ids": [
+        "loss_palliative",
+        "tw02_hpa_heart_emergency",
+        "tw28_mohw_1925",
+        "loss_medication"
+      ],
+      "new_source_ids": [
+        "grief_nurse_20261228",
+        "medication_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "loss_palliative",
+          "replacement_ids": [
+            "grief_nurse_20261228",
+            "medication_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "ed57febdecc0546064450848cc630059bf5b9f90ea2f9ac12bba9e3b643f6c04"
+        },
+        {
+          "id": "loss_medication",
+          "replacement_ids": [
+            "grief_nurse_20261228",
+            "medication_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "539bb1a9a04834ecbaa12e981cddfc06902829bd053a8152e9c9f952f176822a"
+        }
+      ],
+      "source_records_reused": [
+        "tw02_hpa_heart_emergency",
+        "tw28_mohw_1925"
+      ],
+      "source_checks": [
+        {
+          "source_id": "grief_nurse_20261228",
+          "title": "臺北榮總：親人離世後的哀傷調適",
+          "url": "https://ihealth.vghtpe.gov.tw/media/4971",
+          "claim": "哀傷反應因人而異，可能影響睡眠與食慾，可尋求支持。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：哀傷反應因人而異，可能影響睡眠與食慾，可尋求支持。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "medication_20261228",
+          "title": "臺大醫院藥劑部：常見用藥Q&A",
+          "url": "https://epaper.ntuh.gov.tw/health/202506/health_4.html",
+          "claim": "不同藥物漏服處理不同，若不確定可詢問醫師或藥師，並留意回診領藥時間。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：不同藥物漏服處理不同，若不確定可詢問醫師或藥師，並留意回診領藥時間。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_hpa_heart_emergency",
+          "title": "國健署：心血管疾病發作時的緊急處理",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946",
+          "claim": "疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：疑似心肌梗塞出現胸悶、喘不過氣、冒冷汗等症狀時，應立即撥119由救護人員送醫。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw28_mohw_1925",
+          "title": "衛福部：諮詢服務專線",
+          "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
+          "claim": "1925安心專線提供全天心理支持。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：1925安心專線提供全天心理支持。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案資格與服務須由主管機關或專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療、心理或法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-29-005 -->\n\n# 喪偶後維持用藥、飲食與回診，依意願安排支持\n\n## 先處理急症與用藥\n\n若有胸痛、呼吸困難或突然昏厥，立即撥119。慢性病藥物依醫囑使用，藥快用完時聯絡原院所；不要自行停藥或加倍補吃，漏服時詢問醫師或藥師。\n\n## 讓日常照顧接得上\n\n可與信任的人商量固定聯絡、備餐或陪診的方式，並依本人意願調整。盡量維持原有睡眠與飲食，若明顯影響生活，可向家醫科或身心科求助。沒有固定的半年恢復期限，也不必把決定權交給照顧者。\n\n## 參考資料\n\n- [台灣安寧緩和醫學會：末期病人照護手冊](https://www.chshb.gov.tw/sites/default/files/2024-06/%E6%9C%AB%E6%9C%9F%E7%97%85%E4%BA%BA%E7%85%A7%E8%AD%B7%E6%89%8B%E5%86%8A.pdf)\n- [國健署：心血管疾病發作時的緊急處理](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946)\n- [衛福部：諮詢服務專線](https://www.mohw.gov.tw/cp-23-135-1.html)\n- [臺大醫院：常見用藥Q&A](https://epaper.ntuh.gov.tw/health/201305/health_3.html)\n",
+      "body": "<!-- TW-ID: TW-29-005 -->\n\n# 喪偶後維持用藥、飲食與回診，依意願安排支持\n\n## 先處理急症與用藥\n\n若出現疑似心肌梗塞的胸悶、呼吸困難、冒冷汗等症狀，立即撥119。慢性病藥物依醫囑使用，藥快用完時聯絡原院所。不要因為心情或症狀改變就自行停藥，漏服時先詢問醫師或藥師。\n\n## 讓日常照顧接得上\n\n哀傷可能影響睡眠及食慾，反應和時間因人而異。可與信任的人商量固定聯絡、備餐或陪診方式，依本人意願調整。若難以照顧自己或生活明顯受影響，可向家醫科、身心科或心理師求助。1925安心專線提供全天免費心理支持，立即危險時撥119。\n\n## 參考資料\n\n- [臺北榮總：親人離世後的哀傷調適](https://ihealth.vghtpe.gov.tw/media/4971)\n- [臺大醫院藥劑部：常見用藥Q&A](https://epaper.ntuh.gov.tw/health/202506/health_4.html)\n- [國健署：心血管疾病發作時的緊急處理](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=11946)\n- [衛福部：諮詢服務專線](https://www.mohw.gov.tw/cp-23-135-1.html)\n",
+      "review_path": "localization/reviews/TW-29-005.json",
+      "review_sha256": "6b5486ae56c3f1cadfc9a02a69a6057108a37247b3eac3c98ec449514c253650",
+      "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
+      "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
+      "source_reviewed_sha256": "053c936b4e88372eaa51ca61af6fe7782da266614e42b554c5b31368ff0165c2"
+    },
+    {
+      "id": "TW-29-006",
+      "title": "獨居或缺乏親友支持時，建立可求援的聯絡方式",
+      "before_sha256": "99e9956166b32b406b5becb36a70fa6b0f36209bfe429e43a080ad4e8c4c4de3",
+      "after_sha256": "d6a9ca1bd0b6d89b2ae758ad33826f7e7fd5395d4e85ae84b819390376aa322f",
+      "prior_revision": "6bd76f88c549b8d599020f8e03892579ad96afa4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c8474906a4ccdd941f6eb507565ebcb2085414e008184cd3504d509b5aaeec65",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "99e9956166b32b406b5becb36a70fa6b0f36209bfe429e43a080ad4e8c4c4de3",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "服務對象由地方評估，服務人數不能用來推算獨居者發生意外的機率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "elder_service_20261228",
+        "tainan_rescue_20261228"
+      ],
+      "previous_source_ids": [
+        "loss_elders",
+        "loss_tainan_rescue"
+      ],
+      "new_source_ids": [
+        "elder_service_20261228",
+        "tainan_rescue_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "loss_elders",
+          "replacement_ids": [
+            "elder_service_20261228",
+            "tainan_rescue_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "09954e5c1963ef568ba5ebc0be61f7317a3c671ba63ac343fb7a53c17af49fc7"
+        },
+        {
+          "id": "loss_tainan_rescue",
+          "replacement_ids": [
+            "elder_service_20261228",
+            "tainan_rescue_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "81e0dabc5a18c6eb7bc418fd4b6b52fdab534cb5331e3e7cee9d717980b55e80"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "elder_service_20261228",
+          "title": "我的E政府：獨居長者政府資源",
+          "url": "https://www.gov.tw/News_Content_26_919668",
+          "claim": "65歲以上獨居或符合相關情況之長者由地方評估，可洽社會局、公所或1957。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：65歲以上獨居或符合相關情況之長者由地方評估，可洽社會局、公所或1957。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tainan_rescue_20261228",
+          "title": "臺南市社會局：在宅緊急救援",
+          "url": "https://sab.tainan.gov.tw/News_Content.aspx?n=21372&s=4888859",
+          "claim": "實居臺南且符合條件者向區公所申請，依資格與評估全額或部分補助。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：實居臺南且符合條件者向區公所申請，依資格與評估全額或部分補助。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案資格與服務須由主管機關或專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療、心理或法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-29-006 -->\n\n# 獨居或缺乏親友支持時，建立可求援的聯絡方式\n\n## 先確認緊急求援方式\n\n有立即傷病危險時撥119。平時將手機放在拿得到的地方，與可信任且同意協助的人約定聯絡時間及未回應時的處理方式。提供住家鑰匙前先確認對象、授權範圍及收回方式。\n\n## 洽詢地方關懷服務\n\n長者可向所在地社會局或公所詢問獨居關懷、電話問安與緊急救援服務，也可撥1957詢問福利資源。服務須依地方規定及需求評估。以臺南為例，部分對象有全額或部分補助，其他縣市條件與費用可能不同。裝置須確認供電、通訊及求救鈕是否能使用，不能取代緊急求救。\n\n## 參考資料\n\n- [我的E政府：獨居長者服務](https://www.gov.tw/News_Content_26_919668)\n- [臺南市社會局：在宅緊急救援服務](https://sab.tainan.gov.tw/News_Content.aspx?n=21372&s=4888859)\n",
+      "body": "<!-- TW-ID: TW-29-006 -->\n\n# 獨居或缺乏親友支持時，建立可求援的聯絡方式\n\n## 先確認緊急求援方式\n\n有立即傷病危險時撥119。平時將手機放在拿得到的地方，與可信任且同意協助的人約定聯絡時間及未回應時的處理方式。提供住家鑰匙前先確認授權範圍與收回方式。\n\n## 洽詢地方關懷服務\n\n65歲以上獨居或缺乏家庭照顧支持的長者，可向所在地社會局、區公所或撥1957詢問，由地方政府評估。服務可能包括電話問安、訪視與緊急救援裝置。以臺南為例，須實際居住當地並符合申請條件，補助依資格與評估而定。其他縣市規定可能不同。裝置使用前確認供電、通訊與求救鈕，遇急症仍應立即求救。\n\n## 參考資料\n\n- [我的E政府：獨居長者政府資源](https://www.gov.tw/News_Content_26_919668)\n- [臺南市社會局：在宅緊急救援](https://sab.tainan.gov.tw/News_Content.aspx?n=21372&s=4888859)\n",
+      "review_path": "localization/reviews/TW-29-006.json",
+      "review_sha256": "e5da897952031f7b424a80f90235535d74d197863ae24c502b348b96b8b1d412",
+      "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
+      "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
+      "source_reviewed_sha256": "d6a9ca1bd0b6d89b2ae758ad33826f7e7fd5395d4e85ae84b819390376aa322f"
+    },
+    {
+      "id": "TW-29-007",
+      "title": "家長離世後，用孩子能理解的話說明並尊重告別意願",
+      "before_sha256": "0ed076e24205eb14081cf20673f23d10534c9a5ffe85d9e336076078315402b0",
+      "after_sha256": "8dcc0a86d286613a7635e6502cca498b47407858d813307c9b3bf492c4fd9167",
+      "prior_revision": "6bd76f88c549b8d599020f8e03892579ad96afa4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "6202855b81e7c6fa7dc990d5939d00889fe406649788782c83bc159e3338f116",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "0ed076e24205eb14081cf20673f23d10534c9a5ffe85d9e336076078315402b0",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "兒童哀傷反應隨發展與家庭情境而異，所引資料無臺灣代表性發生率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "child_grief_20261228",
+        "grief_nurse_20261228"
+      ],
+      "previous_source_ids": [
+        "loss_palliative",
+        "loss_hch_children"
+      ],
+      "new_source_ids": [
+        "child_grief_20261228",
+        "grief_nurse_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "loss_palliative",
+          "replacement_ids": [
+            "child_grief_20261228",
+            "grief_nurse_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "ed57febdecc0546064450848cc630059bf5b9f90ea2f9ac12bba9e3b643f6c04"
+        },
+        {
+          "id": "loss_hch_children",
+          "replacement_ids": [
+            "child_grief_20261228",
+            "grief_nurse_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "d8cf1314d06e3a11686c1190f141659f2219059fcd1d7b0a1fee16b4c19d9e5a"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "child_grief_20261228",
+          "title": "Child Mind Institute：Helping Children Deal With Grief",
+          "url": "https://childmind.org/article/helping-children-deal-grief/",
+          "claim": "依發展程度直接說明死亡，維持作息，尊重孩子是否參加告別式。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：依發展程度直接說明死亡，維持作息，尊重孩子是否參加告別式。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "grief_nurse_20261228",
+          "title": "臺北榮總：親人離世後的哀傷調適",
+          "url": "https://ihealth.vghtpe.gov.tw/media/4971",
+          "claim": "哀傷反應因人而異，可能影響睡眠與食慾，可尋求支持。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：哀傷反應因人而異，可能影響睡眠與食慾，可尋求支持。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案資格與服務須由主管機關或專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療、心理或法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-29-007 -->\n\n# 家長離世後，用孩子能理解的話說明並尊重告別意願\n\n## 說明發生了什麼\n\n用簡單、符合年齡的話說明家長已經死亡，身體不會再呼吸或回家。先問孩子理解了什麼，允許重複提問。若孩子以為是自己說的話或做的事造成死亡，清楚告訴他這不是他的錯。\n\n## 讓照顧與告別有選擇\n\n說明接下來由誰照顧、住在哪裡，盡量維持作息。事先介紹告別式可能的情況，由孩子在可信任的大人陪同下決定是否參加，也可用其他方式道別。若睡眠、上學或生活持續受影響，可與學校輔導室、兒科或身心科討論。\n\n## 參考資料\n\n- [台灣安寧緩和醫學會：末期病人照護手冊](https://www.chshb.gov.tw/sites/default/files/2024-06/%E6%9C%AB%E6%9C%9F%E7%97%85%E4%BA%BA%E7%85%A7%E8%AD%B7%E6%89%8B%E5%86%8A.pdf)\n- [新竹臺大分院：如何和孩子談癌症](https://www.hch.gov.tw/?aid=626&iid=1447&page_name=detail&pid=108)\n",
+      "body": "<!-- TW-ID: TW-29-007 -->\n\n# 家長離世後，用孩子能理解的話說明並尊重告別意願\n\n## 說明發生了什麼\n\n用符合年齡的簡單話語說明家長已經死亡，身體不會再呼吸，也不會回家。先問孩子理解了什麼，允許重複提問。若孩子以為是自己做錯事造成死亡，清楚告訴他這不是他的錯。\n\n## 讓照顧與告別有選擇\n\n說明接下來由誰照顧、住在哪裡，盡量維持作息。事先介紹告別式可能的情況，尊重孩子是否參加的意願，也可用其他方式道別。若睡眠、上學或生活持續受影響，可與學校輔導室、兒科或身心科討論。\n\n## 參考資料\n\n- [Child Mind Institute：Helping Children Deal With Grief](https://childmind.org/article/helping-children-deal-grief/)\n- [臺北榮總：親人離世後的哀傷調適](https://ihealth.vghtpe.gov.tw/media/4971)\n",
+      "review_path": "localization/reviews/TW-29-007.json",
+      "review_sha256": "1074f4952b414cedeb7d51a70d95474e86994eed13887ce84a993a2e5b85bf33",
+      "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
+      "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
+      "source_reviewed_sha256": "8dcc0a86d286613a7635e6502cca498b47407858d813307c9b3bf492c4fd9167"
+    },
+    {
+      "id": "TW-33-015",
+      "title": "身心障礙者考照先向監理機關確認",
+      "before_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
+      "after_sha256": "bbf72f6e54521255751f9f81bcf88274f084548a740e05531d58a358a9c56bdf",
+      "prior_revision": "6bd76f88c549b8d599020f8e03892579ad96afa4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "99c84b3e19afee4a7b8ce369ee5bcd4ff2e2c389304c006b00d73798aa5e61f0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "考照方式取決於個別功能與車種，無適用所有身障者的考照結果機率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "drive_guide_20261228",
+        "drive_rule_20261228",
+        "drive_order_20261228"
+      ],
+      "previous_source_ids": [
+        "access_driving",
+        "access_driving_order"
+      ],
+      "new_source_ids": [
+        "drive_guide_20261228",
+        "drive_rule_20261228",
+        "drive_order_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "access_driving",
+          "replacement_ids": [
+            "drive_guide_20261228",
+            "drive_rule_20261228",
+            "drive_order_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "5480d82143c89d4ed5d8e35f38eab2b3ce75660d129af4f65d42983e21dfd23d"
+        },
+        {
+          "id": "access_driving_order",
+          "replacement_ids": [
+            "drive_guide_20261228",
+            "drive_rule_20261228",
+            "drive_order_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "6bf89c58cd222a2ba1ab0b789ce64942f8be0870165234c101c14f571b240713"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "drive_guide_20261228",
+          "title": "高雄市區監理所：身心障礙者考照須知",
+          "url": "https://khcmv.thb.gov.tw/cp.aspx?n=3001",
+          "claim": "說明體檢、鑑定、應備文件與考驗用車，地方站所提供服務依公告。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明體檢、鑑定、應備文件與考驗用車，地方站所提供服務依公告。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "drive_rule_20261228",
+          "title": "道路交通安全規則第64條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=64&pcode=K0040013",
+          "claim": "身心障礙者考照規定由交通部另定，應依適用規定辦理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：身心障礙者考照規定由交通部另定，應依適用規定辦理。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "drive_order_20261228",
+          "title": "行政院公報：身心障礙者報考汽車及機車駕駛執照處理要點",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030069/ch06/type2/gov50/num21/Eg.htm",
+          "claim": "2024年4月16日修正部分規定並即日生效，依功能與車輛狀況辦理鑑定及考照。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2024年4月16日修正部分規定並即日生效，依功能與車輛狀況辦理鑑定及考照。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "drive_order_20261228",
+          "published_at": "2024-04-16",
+          "effective_at": "2024-04-16",
+          "scope": "處理要點部分規定修正並自即日生效"
+        },
+        {
+          "source_id": "drive_rule_20261228",
+          "published_at": "2020-09-04",
+          "effective_at": "2020-09-04",
+          "scope": "第64條末項授權另定身障考照規定；本篇未以本條作個別資格判定"
+        }
+      ],
+      "limits": [
+        "服務資格及費用依個案與地方規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "社福、醫療與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-015 -->\n\n# 身心障礙者考照先向監理機關確認\n\n## 先確認體檢與車輛需求\n\n身體功能狀況與可操作的車輛種類會影響考照方式。先向公路監理機關詢問指定體檢、鑑定及考照文件，再確認駕訓班是否有合適車輛。\n\n## 考照與持照條件\n\n依審核結果，可能使用一般、自動排檔或特製車應考。以改裝車考取者須留意駕照註記的車輛限制。不要自行改裝後直接上路，車輛變更須依監理程序辦理。\n\n## 參考資料\n\n- [臺北區監理所：身心障礙者考照須知](https://tpmvo.thb.gov.tw/cp.aspx?Create=1&n=14406)\n- [交通部：身心障礙者報考汽機車駕照處理要點修正](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030069/ch06/type2/gov50/num21/Eg.htm)\n",
+      "body": "<!-- TW-ID: TW-33-015 -->\n\n# 身心障礙者考照先向監理機關確認\n\n## 先確認體檢與車輛需求\n\n身體功能與可操作的車輛種類會影響考照方式。先向公路監理機關詢問體檢、鑑定、應備文件及是否需要特製車。部分一般車輛或特定輔助設備情形免辦鑑定，依個案與現行規定確認。考照前可詢問駕訓班或監理站是否有合適車輛。\n\n## 考照與持照條件\n\n依審核結果可能使用一般、自動排檔或特製車應考。自備改裝車須先依規定完成檢驗及變更登記，並留意駕照註記的車輛限制。聽覺、聲音或語言功能障礙者可向監理機關詢問手語筆試服務及預約方式。\n\n## 參考資料\n\n- [高雄市區監理所：身心障礙者考照須知](https://khcmv.thb.gov.tw/cp.aspx?n=3001)\n- [道路交通安全規則第64條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=64&pcode=K0040013)\n- [行政院公報：身心障礙者報考汽車及機車駕駛執照處理要點](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030069/ch06/type2/gov50/num21/Eg.htm)\n",
+      "review_path": "localization/reviews/TW-33-015.json",
+      "review_sha256": "4a71e954ef4d4fe9d52b2560b2412ee992912fb230e780ddedf38faaeed49973",
+      "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
+      "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
+      "source_reviewed_sha256": "bbf72f6e54521255751f9f81bcf88274f084548a740e05531d58a358a9c56bdf"
     }
   ],
   "reader_copy_cleanups": [
