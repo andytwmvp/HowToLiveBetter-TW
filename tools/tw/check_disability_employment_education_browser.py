@@ -8,9 +8,9 @@ def check_disability_employment_education_browser(page, context, url, review):
     items = {item["id"]: item for item in runtime["items"]}
     sources = {source["id"]: source for source in runtime["sources"]}
     queries = {
-        "TW-33-010": "求職時如何提出合理調整需求",
+        "TW-33-010": "求職或工作遇到障礙，可以提出合理調整需求",
         "TW-33-011": "申報身心障礙特別扣除額先確認所得年度",
-        "TW-33-013": "身心障礙考生依考試簡章申請應考服務",
+        "TW-33-013": "身心障礙考生依簡章申請考試服務",
         "TW-33-014": "身心障礙學生入學與在家教育先洽學校",
     }
     for width, height in ((1440, 1000), (390, 844)):

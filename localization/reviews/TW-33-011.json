@@ -2,36 +2,45 @@
   "id": "TW-33-011",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch33/TW-33-011.md",
-  "target_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
-  "source_reviewed_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
-  "before_sha256": null,
-  "after_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
-  "source_bundle_path": "localization/tw-edition/sources/disability-employment-education-20261219.json",
-  "source_bundle_sha256": "d58f7aff6745c1acd7c72f8b0e5d5acba6e072f8ea1c20068aeccc7744f8070b",
+  "target_sha256": "537cd9ad4e2d6648763abcefc050bf06a8861c4699e6534b6f287980d53e4cb4",
+  "source_reviewed_sha256": "537cd9ad4e2d6648763abcefc050bf06a8861c4699e6534b6f287980d53e4cb4",
+  "before_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
+  "after_sha256": "537cd9ad4e2d6648763abcefc050bf06a8861c4699e6534b6f287980d53e4cb4",
+  "source_bundle_path": "localization/tw-edition/sources/disability-work-tax-education-20261228.json",
+  "source_bundle_sha256": "c57ca53b067d0c190ff0990fc1e64bd9f5ce830745245d888bf6a3bfc7075f6a",
   "source_checks": [
     {
       "source_id": "disability_tax",
       "title": "財政部：115年度綜合所得稅扣除額公告說明",
       "url": "https://www.dot.gov.tw/singlehtml/ch26?WT.mc_id=facebook_ownedsocial_organic&cntId=cf5db69f558d42409aa56c70838e8802",
       "claim": "115年度身心障礙特別扣除額每人22.7萬元，116年5月申報適用。",
-      "supporting_passage": "編者摘要：115年度身心障礙特別扣除額每人22.7萬元，116年5月申報適用。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：115年度身心障礙特別扣除額每人22.7萬元，116年5月申報適用。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "disability_tax_eligibility",
       "title": "財政部稅務入口網：身心障礙特別扣除額申報資格",
       "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/alien-tax-question/exemption/RPGMNvn",
       "claim": "本人、配偶或申報受扶養親屬持身心障礙證明或符合精神衛生法所定嚴重病人資格，須依規定檢附證明。",
-      "supporting_passage": "編者摘要：本人、配偶或申報受扶養親屬持身心障礙證明或符合精神衛生法所定嚴重病人資格，須依規定檢附證明。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱財政部稅務入口網問答。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：本人、配偶或申報受扶養親屬持身心障礙證明或符合精神衛生法所定嚴重病人資格，須依規定檢附證明。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "tax_law_history_20261228",
+      "title": "全國法規資料庫：所得稅法沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=G0340003",
+      "claim": "2026年9月11日修正第17及126條，自2026年1月1日施行；年度扣除金額另查財政部公告。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年9月11日修正第17及126條，自2026年1月1日施行；年度扣除金額另查財政部公告。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣制度獨立撰寫。",
+  "localization_changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
   "review_method": "重讀原題並核對指定來源。",
   "limits": [
     "資格與程序依年度及個案確認。"
@@ -40,9 +49,10 @@
   "upstream_text_sha256": "f9dafeb44f00e36784c09a8a22b306b3b124525e8a324def0a49a83930f74bf1",
   "source_ids": [
     "disability_tax",
-    "disability_tax_eligibility"
+    "disability_tax_eligibility",
+    "tax_law_history_20261228"
   ],
-  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "frequency_assessment": "扣除額為年度稅務規定，與身心障礙人口比例或個人節稅金額無直接對應。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待勞動、稅務或教育專業人員獨立審閱。"
@@ -65,13 +75,27 @@
     "original_question": "殘疾人的個人所得稅可以減徵，減多少打電話問省稅務局",
     "reader_content_decision": "申報身心障礙特別扣除額先確認所得年度",
     "excluded_original_content": "不套用外地制度及固定資格。",
-    "reason": "依台灣制度調整。"
+    "reason": "保留原題需求，依可查證來源釐清個別差異與臺灣適用界線。"
   },
   "cost_time_benefit_assessment": "費用、等待及申請依年度與個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依現行法規核對；115年度扣除額於114年11月27日公告，116年5月申報適用。",
-    "promulgated_at": "2025-11-27",
-    "effective_at": "2026-01-01"
-  }
+    "checked_at": "2026-12-28",
+    "assessment": "依相關法規及沿革核對；施行日期見 legal_temporal_checks。",
+    "promulgated_at": null,
+    "effective_at": null
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "tax_law_history_20261228",
+      "published_at": "2026-09-11",
+      "effective_at": "2026-01-01",
+      "scope": "所得稅法第17條修正之適用日期"
+    },
+    {
+      "source_id": "disability_tax",
+      "published_at": "2025-11-27",
+      "effective_at": "2026-01-01",
+      "scope": "115年度適用金額公告，116年5月申報"
+    }
+  ]
 }
