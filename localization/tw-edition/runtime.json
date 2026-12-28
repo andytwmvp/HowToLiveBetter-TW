@@ -22900,6 +22900,34 @@
       "url": "https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder",
       "accessed_at": "2026-12-28",
       "supports": "遊戲障礙須有顯著功能損害，行為通常持續至少12個月。"
+    },
+    {
+      "id": "mohw_cosmetic_lookup_20261228",
+      "title": "衛福部：美容醫學專區查詢",
+      "url": "https://ma.mohw.gov.tw/Accessibility/AESSearch/MASearchAES",
+      "accessed_at": "2026-12-28",
+      "supports": "依院所或醫師查詢美容醫學服務，資料由地方主管機關登記或備查。"
+    },
+    {
+      "id": "nhs_hrt_risks_20261228",
+      "title": "NHS：Benefits and risks of hormone replacement therapy",
+      "url": "https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/benefits-and-risks-of-hormone-replacement-therapy-hrt/",
+      "accessed_at": "2026-12-28",
+      "supports": "更年期荷爾蒙療法的效益與風險取決於個人因素、藥物種類及使用方式。"
+    },
+    {
+      "id": "hpa_myopia_sdm_20261228",
+      "title": "國健署：兒童及青少年控制近視度數惡化醫病共享決策輔助表",
+      "url": "https://health99.hpa.gov.tw/media/public/pdf/12349.pdf",
+      "accessed_at": "2026-12-28",
+      "supports": "atropine與角膜塑型片各有風險及追蹤需求；文件於2017年完成，費用與現行規定須另確認。"
+    },
+    {
+      "id": "nhs_myopia_20261228",
+      "title": "英國蘇塞克斯大學醫院：Myopia in children",
+      "url": "https://www.uhsussex.nhs.uk/resources/myopia-in-children/",
+      "accessed_at": "2026-12-28",
+      "supports": "近視控制選項旨在減緩進展，需由眼科評估並追蹤。"
     }
   ],
   "items": [
@@ -30773,14 +30801,15 @@
       "limits": "資格依項目與過渡規定判斷。",
       "source_ids": [
         "tw28_cosmetic_law",
-        "tw28_mohw_cosmetic"
+        "tw28_mohw_cosmetic",
+        "mohw_cosmetic_lookup_20261228"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
       "eligibility": {},
       "question": "如何確認美容醫學服務的合法性？",
-      "body": "<!-- TW-ID: TW-28-002 -->\n\n# 接受醫美前查詢院所與施行醫師資格\n\n## 先確認院所與醫師\n\n注射、雷射及手術可能涉及美容醫學處置。可透過衛福部美容醫學查詢系統查詢院所、服務項目與施行醫師。資料有疑問時，向所在地衛生局確認。預約時詢問實際施作醫師、相關訓練及緊急轉診安排。\n\n## 充分了解再決定\n\n依現行特管辦法，醫療機構應依規定登記或備查，並在處置前評估風險、說明效果與不良反應，取得同意並給予充分思考時間。不同手術及處置的資格要求與過渡規定不同。不要只看招牌或廣告認定資格。\n\n請院所列出項目、材料、總費用、回診及併發症處理方式。遇到限時催促付款，可先暫緩並另行諮詢。\n\n## 參考資料\n\n- [全國法規資料庫：特定醫療技術管理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075)\n- [臺中市衛生局：美容醫學資訊專區](https://www.health.taichung.gov.tw/26198/27065/1327490/1327491/1328322)\n",
+      "body": "<!-- TW-ID: TW-28-002 -->\n\n# 接受醫美前查詢院所與施行醫師資格\n\n## 先確認院所與醫師\n\n注射、雷射及手術可能涉及美容醫學處置。可透過[衛福部美容醫學查詢系統](https://ma.mohw.gov.tw/Accessibility/AESSearch/MASearchAES)依院所或醫師查詢。資料有疑問時，向所在地衛生局確認。預約時詢問實際施作醫師、相關訓練及緊急轉診安排。\n\n## 充分瞭解再決定\n\n特管辦法依手術與處置類型規定核准、登記或備查及醫師資格。2025年12月31日修正發布的條文自2026年1月1日施行，部分資格另有過渡規定。請院所說明項目、預期效果、風險、替代選項、費用及後續照護，確認理解後再決定。\n\n請院所列出材料、總費用、回診及併發症處理方式。遇到限時催促付款，可先暫緩並另行諮詢。\n\n## 參考資料\n\n- [全國法規資料庫：特定醫療技術管理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020075)\n- [臺中市衛生局：美容醫學資訊專區](https://www.health.taichung.gov.tw/26198/27065/1327490/1327491/1328322)\n- [衛福部：美容醫學專區查詢](https://ma.mohw.gov.tw/Accessibility/AESSearch/MASearchAES)\n",
       "target_path": "locales/zh-TW/book/ch28/TW-28-002.md"
     },
     {
@@ -31312,14 +31341,16 @@
       "source_ids": [
         "vision_ntuh_laser",
         "child_myopia_fda",
-        "vision_eye_choices"
+        "vision_eye_choices",
+        "hpa_myopia_sdm_20261228",
+        "nhs_myopia_20261228"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
       "eligibility": {},
       "question": "宣稱能治癒近視的產品可信嗎？",
-      "body": "<!-- TW-ID: TW-30-009 -->\n\n# 看到近視治癒廣告時先確認療效與風險\n\n## 分清矯正與控制\n\n眼鏡可協助看清楚，部分藥物或角膜塑型片可由眼科醫師評估用於控制度數增加。這些方式各有適用條件及風險，無法保證已形成的眼軸變化會恢復。\n\n## 購買前詢問眼科\n\n對保證永久降低度數、治癒近視的產品或療程保持警覺。先詢問醫師預期效果、追蹤、費用與副作用。屈光手術可改變角膜屈光，眼軸拉長相關的眼底風險仍需留意。\n\n## 參考資料\n\n- [臺大醫院：淺談近視](https://epaper.ntuh.gov.tw/health/201606/project_2.html)\n- [食藥署：散瞳劑與近視](https://www.fda.gov.tw/Tc/newsContent.aspx?cid=5049&id=26787)\n- [國健署：兒童及青少年近視控制醫病共享決策表](https://health99.hpa.gov.tw/storage/pdf/materials/12349.pdf)\n",
+      "body": "<!-- TW-ID: TW-30-009 -->\n\n# 看到近視治癒廣告時先確認療效與風險\n\n## 分清矯正與控制\n\n眼鏡可協助看清楚。atropine或角膜塑型片可由眼科醫師評估是否適合用於減緩近視進展。已形成的眼軸變化無法靠這些方式恢復。角膜塑型片需清潔保養並定期追蹤，有角膜感染風險。使用atropine可能畏光、看近模糊。\n\n## 購買前詢問眼科\n\n對保證永久降低度數、治癒近視的產品或療程保持警覺。先詢問醫師預期效果、追蹤、費用與副作用。屈光手術可改變角膜屈光，眼軸拉長相關的眼底風險仍需留意。國健署的共享決策資料完成於2017年，實際費用與適用條件請向眼科確認。\n\n## 參考資料\n\n- [臺大醫院：淺談近視](https://epaper.ntuh.gov.tw/health/201606/project_2.html)\n- [食藥署：散瞳劑與近視](https://www.fda.gov.tw/Tc/newsContent.aspx?cid=5049&id=26787)\n- [國健署：兒童及青少年近視控制醫病共享決策表](https://health99.hpa.gov.tw/storage/pdf/materials/12349.pdf)\n- [國健署：兒童及青少年控制近視度數惡化醫病共享決策輔助表](https://health99.hpa.gov.tw/media/public/pdf/12349.pdf)\n- [英國蘇塞克斯大學醫院：Myopia in children](https://www.uhsussex.nhs.uk/resources/myopia-in-children/)\n",
       "target_path": "locales/zh-TW/book/ch30/TW-30-009.md"
     },
     {
@@ -31329,14 +31360,16 @@
       "source_ids": [
         "vision_risk_ntuh",
         "vision_school_law",
-        "child_myopia_fda"
+        "child_myopia_fda",
+        "hpa_myopia_sdm_20261228",
+        "nhs_myopia_20261228"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
       "eligibility": {},
       "question": "視力篩檢後一定要散瞳嗎？",
-      "body": "<!-- TW-ID: TW-30-012 -->\n\n# 孩子視力不良時由眼科評估是否散瞳驗光\n\n## 安排眼科評估\n\n收到視力不良通知或發現孩子常瞇眼、看不清楚，可帶健保卡及既有眼鏡至眼科。醫師會依年齡、症狀與檢查結果判斷是否需要散瞳驗光，協助減少眼睛調節造成的測量誤差。\n\n## 檢查後確認追蹤\n\n點散瞳劑後可能畏光或看近模糊，可準備遮陽用品，遵循醫師指示。詢問何時複查及是否需要其他檢查。若突然視力下降、出現閃光或黑影，應立即就醫。\n\n## 參考資料\n\n- [臺大醫院：青少年視力保健與高度近視防治](https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf)\n- [學生健康檢查實施辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020052)\n- [食藥署：散瞳劑與近視](https://www.fda.gov.tw/Tc/newsContent.aspx?cid=5049&id=26787)\n",
+      "body": "<!-- TW-ID: TW-30-012 -->\n\n# 孩子視力不良時由眼科評估是否散瞳驗光\n\n## 安排眼科評估\n\n收到視力不良通知或發現孩子常瞇眼、看不清楚，可帶健保卡、既有眼鏡及檢查單至眼科。醫師會依年齡、症狀與檢查結果判斷是否需要散瞳驗光，協助減少眼睛調節造成的測量誤差。學校篩檢結果需要進一步評估。\n\n## 檢查後確認追蹤\n\n點散瞳劑後可能畏光或看近模糊，可準備遮陽用品，遵循醫師指示。詢問何時複查及是否需要其他檢查。若突然視力下降、出現閃光或黑影，應立即就醫。若有近視控制需求，可與醫師討論atropine、角膜塑型片的適用條件、費用及追蹤。\n\n## 參考資料\n\n- [臺大醫院：青少年視力保健與高度近視防治](https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no209/%E9%AB%98%E5%BA%A6%E8%BF%91%E8%A6%96%E9%98%B2%E6%B2%BB.pdf)\n- [學生健康檢查實施辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020052)\n- [食藥署：散瞳劑與近視](https://www.fda.gov.tw/Tc/newsContent.aspx?cid=5049&id=26787)\n- [國健署：兒童及青少年控制近視度數惡化醫病共享決策輔助表](https://health99.hpa.gov.tw/media/public/pdf/12349.pdf)\n- [英國蘇塞克斯大學醫院：Myopia in children](https://www.uhsussex.nhs.uk/resources/myopia-in-children/)\n",
       "target_path": "locales/zh-TW/book/ch30/TW-30-012.md"
     },
     {
@@ -34286,14 +34319,15 @@
       "limits": "個案須依醫療需求或主管機關規定確認。",
       "source_ids": [
         "hs_hormone",
-        "hs_drug"
+        "hs_drug",
+        "nhs_hrt_risks_20261228"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
       "eligibility": {},
       "question": "性激素類藥只在醫生開方並定期複查的前提下用，不要網購、不要自己加量",
-      "body": "<!-- TW-ID: TW-28-007 -->\n\n# 荷爾蒙藥物須經醫師評估並定期追蹤\n\n## 使用前先確認醫療需求\n\n荷爾蒙藥物可用於特定醫療需求，劑量與追蹤方式依藥品及個人狀況而異。不要為了改變外形自行網購或加量。可先至合適門診說明目的、病史及正在使用的藥品。\n\n## 留意追蹤與不適\n\n依醫囑回診及抽血，勿與他人共用藥品。若用藥後出現胸痛、呼吸困難或突然單側無力，立即撥打119。其他不適可聯絡開藥院所，勿自行調整處方。\n\n## 參考資料\n\n- [臺北榮總：更年期婦女荷爾蒙療法之照護](https://ihealth.vghtpe.gov.tw/media/652)\n- [食藥署：網路購買來源不明藥品風險](https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t622240)\n",
+      "body": "<!-- TW-ID: TW-28-007 -->\n\n# 荷爾蒙藥物須經醫師評估並定期追蹤\n\n## 使用前先確認醫療需求\n\n荷爾蒙藥物可用於不同醫療需求。更年期荷爾蒙療法可能緩解熱潮紅、盜汗等症狀，是否適合須考量病史、年齡、使用方式及個人需求。可至婦產科或合適門診說明症狀、病史與正在使用的藥品。\n\n## 追蹤與警訊\n\n不同製劑的風險不同。英國國民保健署指出，口服更年期荷爾蒙療法可能增加血栓風險，須與醫師討論個別風險及其他選項。依醫囑回診，勿自行加量或與他人共用藥品。若出現胸痛、呼吸困難或突然單側無力，立即撥119。其他不適可聯絡開藥院所，勿自行調整處方。\n\n## 參考資料\n\n- [臺北榮總：更年期婦女荷爾蒙療法之照護](https://ihealth.vghtpe.gov.tw/media/652)\n- [食藥署：網路購買來源不明藥品風險](https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t622240)\n- [NHS：Benefits and risks of hormone replacement therapy](https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/benefits-and-risks-of-hormone-replacement-therapy-hrt/)\n",
       "target_path": "locales/zh-TW/book/ch28/TW-28-007.md"
     },
     {
