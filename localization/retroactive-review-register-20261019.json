@@ -85947,7 +85947,7 @@
       "id": "TW-29-010",
       "title": "分居或離婚後確認健保身分，留意飲酒與戒斷風險",
       "before_sha256": "0608f056dbad46618343d26cde55165f27a646bf027fef59b3de2ca280f6cf26",
-      "after_sha256": "cf149af0fc8060bce59989048aeab45fe73ac3d63b9f9b6b81143dca23d593ac",
+      "after_sha256": "bd6c65ec2065cc9aa19a0bfe87ad43e89de3d0f47ad5cc471ea58e02e5ff056c",
       "prior_revision": "cb9c50a0c25b44e85cf0a3e74a3e8cf6993533c1",
       "prior_review_kind": "review_file",
       "prior_review_sha256": "86d9fbaa2f6e9c7ee227b6f475b03b3bbcc0146f7c03e32392bc8c413d46443d",
@@ -85964,7 +85964,6 @@
         "loss_nhi12",
         "loss_nhi_transfer",
         "loss_nhi_job",
-        "loss_alcohol",
         "loss_violence",
         "tw_child_tph_withdraw"
       ],
@@ -85979,12 +85978,20 @@
         "tw_child_tph_withdraw"
       ],
       "updated_source_ids": [],
-      "retired_sources": [],
+      "retired_sources": [
+        {
+          "id": "loss_alcohol",
+          "replacement_ids": [
+            "tw_child_tph_withdraw"
+          ],
+          "reason": "原頁自動連線回傳空白，改採可讀取的醫院戒斷衛教。",
+          "prior_source_sha256": "a6cf32190eaa1de6f4d33a81fb07ffd7940bed19df906b8fab6f3b3c079f5da9"
+        }
+      ],
       "source_records_reused": [
         "loss_nhi12",
         "loss_nhi_transfer",
         "loss_nhi_job",
-        "loss_alcohol",
         "loss_violence"
       ],
       "source_checks": [
@@ -86014,15 +86021,6 @@
           "supporting_passage": "編者摘要：待業期間依身分投保，無可依附對象可洽公所或健保快易通申辦。",
           "accessed_at": "2026-12-28",
           "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
-        },
-        {
-          "source_id": "loss_alcohol",
-          "title": "臺北榮民總醫院桃園分院：酒精成癮門診",
-          "url": "https://www.tyvh.gov.tw/dept/sn93/",
-          "claim": "長期大量飲酒者減量或停酒可能出現戒斷，嚴重時可抽搐、幻覺或意識混亂，應就醫評估。",
-          "supporting_passage": "編者摘要：長期大量飲酒者減量或停酒可能出現戒斷，嚴重時可抽搐、幻覺或意識混亂，應就醫評估。",
-          "accessed_at": "2026-12-19",
-          "retrieval_method": "本次無法完整讀取原頁，保留前次查閱紀錄；相關主張另核對可讀取來源。"
         },
         {
           "source_id": "loss_violence",
@@ -86060,12 +86058,12 @@
         "reason": "尚未取得具名專業審閱。"
       },
       "previous_body": "<!-- TW-ID: TW-29-010 -->\n\n# 分居或離婚後確認健保身分，留意飲酒與戒斷風險\n\n## 有暴力或立即危險先求援\n\n若遭受威脅或暴力，先到安全處並撥110，亦可撥113尋求保護與轉介。有急性傷病時撥119。若長期大量飲酒，減量或停酒可能出現戒斷，請先就醫評估；抽搐、意識混亂或嚴重不適時立即撥119。\n\n## 確認健保接續\n\n分居與離婚對眷屬資格的影響不同。若原以配偶眷屬身分投保，身分變更時向原投保單位及健保署確認轉出與接續方式。有工作者依適法身分投保，無工作者確認是否可依附其他合格眷屬，或洽戶籍地公所。遭受家暴而難以隨同投退保者，可向健保署詢問例外認定。不要因等待離婚程序而延誤就醫。\n\n## 參考資料\n\n- [全民健康保險法第12條：眷屬投退保](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=L0060001)\n- [健保署：退保與轉出](https://www.nhi.gov.tw/ch/cp-7246-42e2b-2619-1.html)\n- [衛福部：轉職、待業辦健保](https://www.mohw.gov.tw/fp-16-67581-1.html)\n- [臺北榮民總醫院桃園分院：酒精成癮門診](https://www.tyvh.gov.tw/dept/sn93/)\n- [衛福部：家暴防治](https://www.mohw.gov.tw/cp-190-231-1.html)\n",
-      "body": "<!-- TW-ID: TW-29-010 -->\n\n# 分居或離婚後確認健保身分，留意飲酒與戒斷風險\n\n## 有暴力或急性戒斷警訊先求援\n\n若遭受威脅或暴力，先到安全處並撥110，亦可撥113尋求保護與轉介。有急性傷病時撥119。長期大量飲酒者突然減量或停酒可能出現戒斷，先就醫評估，避免自行處理。若抽搐、意識混亂或出現嚴重不適，立即撥119。\n\n## 確認健保接續\n\n分居與離婚對眷屬資格的影響不同。若原以配偶眷屬身分投保，身分變更時向原投保單位及健保署確認轉出與接續方式。有工作者依適法身分投保，無工作者確認是否可依附其他合格眷屬，或洽戶籍地公所。遭受家暴而難以隨同投退保者，可向健保署詢問例外認定。不要因等待離婚程序而延誤就醫。\n\n## 參考資料\n\n- [全民健康保險法第12條：眷屬投退保](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=L0060001)\n- [健保署：退保與轉出](https://www.nhi.gov.tw/ch/cp-7246-42e2b-2619-1.html)\n- [衛福部：轉職、待業辦健保](https://www.mohw.gov.tw/fp-16-67581-1.html)\n- [臺北榮民總醫院桃園分院：酒精成癮門診](https://www.tyvh.gov.tw/dept/sn93/)\n- [衛福部：家暴防治](https://www.mohw.gov.tw/cp-190-231-1.html)\n- [衛福部臺北醫院：酗酒護理指導](https://www.tph.mohw.gov.tw/?aid=801&iid=1132&page_name=detail&pid=26)\n",
+      "body": "<!-- TW-ID: TW-29-010 -->\n\n# 分居或離婚後確認健保身分，留意飲酒與戒斷風險\n\n## 有暴力或急性戒斷警訊先求援\n\n若遭受威脅或暴力，先到安全處並撥110，亦可撥113尋求保護與轉介。有急性傷病時撥119。長期大量飲酒者突然減量或停酒可能出現戒斷，先就醫評估，避免自行處理。若抽搐、意識混亂或出現嚴重不適，立即撥119。\n\n## 確認健保接續\n\n分居與離婚對眷屬資格的影響不同。若原以配偶眷屬身分投保，身分變更時向原投保單位及健保署確認轉出與接續方式。有工作者依適法身分投保，無工作者確認是否可依附其他合格眷屬，或洽戶籍地公所。遭受家暴而難以隨同投退保者，可向健保署詢問例外認定。不要因等待離婚程序而延誤就醫。\n\n## 參考資料\n\n- [全民健康保險法第12條：眷屬投退保](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=L0060001)\n- [健保署：退保與轉出](https://www.nhi.gov.tw/ch/cp-7246-42e2b-2619-1.html)\n- [衛福部：轉職、待業辦健保](https://www.mohw.gov.tw/fp-16-67581-1.html)\n- [衛福部：家暴防治](https://www.mohw.gov.tw/cp-190-231-1.html)\n- [衛福部臺北醫院：酗酒護理指導](https://www.tph.mohw.gov.tw/?aid=801&iid=1132&page_name=detail&pid=26)\n",
       "review_path": "localization/reviews/TW-29-010.json",
-      "review_sha256": "42124387d2f18bfb54901dde0caa7f8b26426f5e732aebf848f05365c1cb9eed",
+      "review_sha256": "34b0d10a0225d3342c529519f09189397593dea5ab94a386875f8ef746e912a8",
       "source_bundle_path": "localization/tw-edition/sources/grief-crisis-inheritance-20261228.json",
       "source_bundle_sha256": "7e84bc3161aac3ea15d5bdbb1bc0fc0e7737216230dea67a45d0c12351fd909f",
-      "source_reviewed_sha256": "cf149af0fc8060bce59989048aeab45fe73ac3d63b9f9b6b81143dca23d593ac"
+      "source_reviewed_sha256": "bd6c65ec2065cc9aa19a0bfe87ad43e89de3d0f47ad5cc471ea58e02e5ff056c"
     },
     {
       "id": "TW-29-011",
@@ -86146,7 +86144,7 @@
       "id": "TW-29-014",
       "title": "經歷事故或災害後，創傷症狀影響生活可及早求助",
       "before_sha256": "093b71b27a52442a060886076e43aaa57a2a64957141d54d102ebe2f2efd38ae",
-      "after_sha256": "f0cc9780a614639cf54ed7c7e987dbc5b749769514c9bc0ac14ba64bf9bda39a",
+      "after_sha256": "aff240351d4ae6a3ab3981c9c839afdf98d9203dd51a6c498c51e2a3ebbdc3e6",
       "prior_revision": "cb9c50a0c25b44e85cf0a3e74a3e8cf6993533c1",
       "prior_review_kind": "review_file",
       "prior_review_sha256": "f5b2f8b72330ebbcb2ba33389dc91b632d440ea094332f5a56d2ceeb0d879d10",
@@ -86161,7 +86159,6 @@
       "changes": "核對臺灣就醫情境、醫療風險及服務入口，區分個別評估與研究適用範圍。",
       "source_ids": [
         "tw29_mohw_grief",
-        "tw29_vgh_ptsd",
         "tw29_nice_ptsd",
         "nice_ptsd_recs_20261228"
       ],
@@ -86174,10 +86171,18 @@
         "nice_ptsd_recs_20261228"
       ],
       "updated_source_ids": [],
-      "retired_sources": [],
+      "retired_sources": [
+        {
+          "id": "tw29_vgh_ptsd",
+          "replacement_ids": [
+            "nice_ptsd_recs_20261228"
+          ],
+          "reason": "原頁無法直接讀取，改採可讀取的創傷後壓力症指引。",
+          "prior_source_sha256": "38c821995cbe0906cdae81656d31fcf0f906131b6a1e6295011a693c422a75ab"
+        }
+      ],
       "source_records_reused": [
         "tw29_mohw_grief",
-        "tw29_vgh_ptsd",
         "tw29_nice_ptsd"
       ],
       "source_checks": [
@@ -86189,15 +86194,6 @@
           "supporting_passage": "編者摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
           "accessed_at": "2026-12-28",
           "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
-        },
-        {
-          "source_id": "tw29_vgh_ptsd",
-          "title": "臺北榮總：創傷後壓力症候群之照護",
-          "url": "https://ihealth.vghtpe.gov.tw/media/799",
-          "claim": "創傷後壓力症狀影響生活且持續時應接受評估。",
-          "supporting_passage": "編者摘要：創傷後壓力症狀影響生活且持續時應接受評估。",
-          "accessed_at": "2026-12-19",
-          "retrieval_method": "本次無法完整讀取原頁，保留前次查閱紀錄；相關主張另核對可讀取來源。"
         },
         {
           "source_id": "tw29_nice_ptsd",
@@ -86234,12 +86230,12 @@
         "reason": "尚未取得具名專業審閱。"
       },
       "previous_body": "<!-- TW-ID: TW-29-014 -->\n\n# 經歷事故或災害後，創傷症狀影響生活可及早求助\n\n## 先確保安全與基本需求\n\n事故或災害後可能反覆做惡夢、易受驚嚇或避開相關場所。先確認身體傷勢、安全住處及可聯絡的親友。若有急性傷勢或立即危險，撥119。\n\n## 症狀嚴重時儘早求助\n\n不必等滿一個月才就醫。若失眠、侵入性回憶或過度警覺已影響生活，可至身心科評估並詢問心理治療。持續超過一個月的症狀可能需要評估創傷後壓力症。\n\n尊重當事人是否願意談，不強迫立即完整回述事件。心理治療方式由專業人員依情況評估。\n\n## 參考資料\n\n- [衛福部：災難心理重建Q&A](https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html)\n- [臺北榮總：創傷後壓力症候群之照護](https://ihealth.vghtpe.gov.tw/media/799)\n- [NICE：創傷後壓力症指引](https://www.nice.org.uk/guidance/ng116/chapter/Rationale-and-impact)\n",
-      "body": "<!-- TW-ID: TW-29-014 -->\n\n# 經歷事故或災害後，創傷症狀影響生活可及早求助\n\n## 先確保安全與基本需求\n\n事故或災害後可能反覆做惡夢、易受驚嚇或避開相關場所。先確認身體傷勢、安全住處及可聯絡的親友。若有急性傷勢或立即危險，撥119。\n\n## 症狀嚴重時儘早求助\n\n不必等滿一個月才就醫。若失眠、侵入性回憶或過度警覺已影響生活，可至身心科評估並詢問心理治療。持續超過一個月的症狀可能需要評估創傷後壓力症。英國指引也建議，對早期較輕的症狀可考慮安排追蹤。\n\n尊重當事人是否願意談，不強迫立即完整回述事件。英國指引不建議以單次聚焦創傷的心理晤談預防或治療創傷後壓力症。心理治療方式由專業人員依情況評估。\n\n## 參考資料\n\n- [衛福部：災難心理重建Q&A](https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html)\n- [臺北榮總：創傷後壓力症候群之照護](https://ihealth.vghtpe.gov.tw/media/799)\n- [NICE：創傷後壓力症指引](https://www.nice.org.uk/guidance/ng116/chapter/Rationale-and-impact)\n- [NICE：創傷後壓力症指引建議](https://www.nice.org.uk/guidance/ng116/chapter/recommendations)\n",
+      "body": "<!-- TW-ID: TW-29-014 -->\n\n# 經歷事故或災害後，創傷症狀影響生活可及早求助\n\n## 先確保安全與基本需求\n\n事故或災害後可能反覆做惡夢、易受驚嚇或避開相關場所。先確認身體傷勢、安全住處及可聯絡的親友。若有急性傷勢或立即危險，撥119。\n\n## 症狀嚴重時儘早求助\n\n不必等滿一個月才就醫。若失眠、侵入性回憶或過度警覺已影響生活，可至身心科評估並詢問心理治療。持續超過一個月的症狀可能需要評估創傷後壓力症。英國指引也建議，對早期較輕的症狀可考慮安排追蹤。\n\n尊重當事人是否願意談，不強迫立即完整回述事件。英國指引不建議以單次聚焦創傷的心理晤談預防或治療創傷後壓力症。心理治療方式由專業人員依情況評估。\n\n## 參考資料\n\n- [衛福部：災難心理重建Q&A](https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html)\n- [NICE：創傷後壓力症指引](https://www.nice.org.uk/guidance/ng116/chapter/Rationale-and-impact)\n- [NICE：創傷後壓力症指引建議](https://www.nice.org.uk/guidance/ng116/chapter/recommendations)\n",
       "review_path": "localization/reviews/TW-29-014.json",
-      "review_sha256": "329ef9b689868d5439963806da1c09971ca32edfc583105cad92c79589f1913f",
+      "review_sha256": "8cf1d8fd910629b1611a1908edc511175da64b851ed7ad1d06d75a3c34904ed1",
       "source_bundle_path": "localization/tw-edition/sources/grief-crisis-inheritance-20261228.json",
       "source_bundle_sha256": "7e84bc3161aac3ea15d5bdbb1bc0fc0e7737216230dea67a45d0c12351fd909f",
-      "source_reviewed_sha256": "f0cc9780a614639cf54ed7c7e987dbc5b749769514c9bc0ac14ba64bf9bda39a"
+      "source_reviewed_sha256": "aff240351d4ae6a3ab3981c9c839afdf98d9203dd51a6c498c51e2a3ebbdc3e6"
     }
   ],
   "reader_copy_cleanups": [
