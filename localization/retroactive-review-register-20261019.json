@@ -90265,6 +90265,535 @@
       "source_bundle_path": "localization/tw-edition/sources/birth-registration-cosmetic-20261229.json",
       "source_bundle_sha256": "4b891fe739a6ccb61cea1c87d9907341f7fe64241b61787b6092b827f1999e9d",
       "source_reviewed_sha256": "f8e592743f31c2ac7379fb24e95109803b6479973e209e5fcfb2f2ca8b213689"
+    },
+    {
+      "id": "TW-31-002",
+      "title": "役男依年次與體位確認兵籍調查及役期",
+      "before_sha256": "f947495611d98d35c3e2cf3734f77133237beb7cbf99072b35aa6b0475df33e6",
+      "after_sha256": "4c351def4473f1b99e56a04f8af7cca27eb0ab5ca2306d9bbb86d3ab449ecc63",
+      "prior_revision": "62fc5063688d074f26f371b3a2efc18d7f0c5d30",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3584340bbfc1660532fc78f5b08643327c45bd4eb772ec7170eb5d214d6882b9",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "f947495611d98d35c3e2cf3734f77133237beb7cbf99072b35aa6b0475df33e6",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依兵役法、國防部公告與地方役政說明核對年次。",
+      "frequency_assessment": "年次及役期是法規與政策適用條件，不代表個人被徵集的時間或比例。",
+      "changes": "補充役齡終點與例外，區分年次、體位及實際徵集日期。",
+      "source_ids": [
+        "hs_service",
+        "hs_mnd",
+        "hs_draftlaw",
+        "hs_fourmonth"
+      ],
+      "previous_source_ids": [
+        "hs_service",
+        "hs_mnd",
+        "hs_draftlaw",
+        "hs_fourmonth"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "hs_service",
+        "hs_mnd",
+        "hs_draftlaw",
+        "hs_fourmonth"
+      ],
+      "source_checks": [
+        {
+          "source_id": "hs_service",
+          "title": "內政部役政司：服役須知",
+          "url": "https://dca.moi.gov.tw/chaspx/Faq_Detail.aspx?id=257&web=84",
+          "claim": "役男在19歲之年起役，兵籍調查及在學緩徵有各自程序。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：役男在19歲之年起役，兵籍調查及在學緩徵有各自程序。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "hs_mnd",
+          "title": "國防法規資料庫：回復徵集常備兵現役公告",
+          "url": "https://law.mnd.gov.tw/scp/Query2k.aspx?no=EF00000%2C%E5%9C%8B%E8%B3%87%E4%BA%BA%E5%8A%9B%2C1110346212%2C20221229",
+          "claim": "自113年起徵集94年次以後出生役男服一年義務役。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：自113年起徵集94年次以後出生役男服一年義務役。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "hs_draftlaw",
+          "title": "全國法規資料庫：兵役法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040001",
+          "claim": "第3條規定役齡期間，第35條規定在學等緩徵情形。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第3條規定役齡期間，第35條規定在學等緩徵情形。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "hs_fourmonth",
+          "title": "桃園市政府：現行役期",
+          "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=7956&s=1469741&sms=12221",
+          "claim": "83至93年次常備役體位役男接受四個月軍事訓練，實際依適用規定辦理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：83至93年次常備役體位役男接受四個月軍事訓練，實際依適用規定辦理。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "hs_mnd",
+          "published_at": "2022-12-29",
+          "effective_at": "2022-12-29",
+          "scope": "回復徵集公告即日生效，94年次以後自2024年1月1日起徵集一年"
+        }
+      ],
+      "limits": [
+        "個案須依醫療需求或主管機關規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "醫療或制度專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-002 -->\n\n# 役男依年次與體位確認兵籍調查及役期\n\n## 先確認兵籍調查通知\n\n依兵役法，男子年滿18歲的翌年1月1日起役。役政單位辦理兵籍調查時，依戶籍地公所通知或役政司公告方式申報。在學者仍須確認兵籍資料，並向學校確認緩徵是否核准。\n\n## 役期依年次及體位確認\n\n94年次以後出生、經判定常備役體位的役男，自113年起回復徵集服一年常備兵現役。83至93年次常備役體位通常接受四個月軍事訓練。實際徵集、替代役及特殊情形請向戶籍地公所役政單位確認。收到通知後依指定程序辦理。\n\n## 參考資料\n\n- [內政部役政司：服役須知](https://dca.moi.gov.tw/chaspx/Faq_Detail.aspx?id=257&web=84)\n- [國防法規資料庫：回復徵集常備兵現役公告](https://law.mnd.gov.tw/scp/Query2k.aspx?no=EF00000%2C%E5%9C%8B%E8%B3%87%E4%BA%BA%E5%8A%9B%2C1110346212%2C20221229)\n- [全國法規資料庫：兵役法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040001)\n- [桃園市政府：現行役期](https://cab.tycg.gov.tw/News_Content.aspx?n=7956&s=1469741&sms=12221)\n",
+      "body": "<!-- TW-ID: TW-31-002 -->\n\n# 役男依年次與體位確認兵籍調查及役期\n\n## 先確認兵籍調查通知\n\n依兵役法，男子年滿18歲的翌年1月1日起役，至屆滿36歲當年年底除役，法律另有例外。役政單位辦理兵籍調查時，依戶籍地公所通知或役政司公告方式申報。在學者仍須確認兵籍資料及緩徵是否核准。\n\n## 役期依年次及體位確認\n\n民國94年次（含）以後出生、判定常備役體位的役男，自113年起回復徵集服一年常備兵現役。83至93年次常備役體位通常接受四個月軍事訓練。替代役、補充兵及其他特殊情形另依適用規定辦理。\n\n收到通知後先核對年次、體位判定及報到資訊。有疑問可向戶籍地公所役政單位確認，勿僅依出生年自行推定徵集日期。\n\n## 參考資料\n\n- [內政部役政司：服役須知](https://dca.moi.gov.tw/chaspx/Faq_Detail.aspx?id=257&web=84)\n- [國防法規資料庫：回復徵集常備兵現役公告](https://law.mnd.gov.tw/scp/Query2k.aspx?no=EF00000%2C%E5%9C%8B%E8%B3%87%E4%BA%BA%E5%8A%9B%2C1110346212%2C20221229)\n- [全國法規資料庫：兵役法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040001)\n- [桃園市政府：現行役期](https://cab.tycg.gov.tw/News_Content.aspx?n=7956&s=1469741&sms=12221)\n",
+      "review_path": "localization/reviews/TW-31-002.json",
+      "review_sha256": "00a999891fcb29e2ea7e7018d8bb87ca4ee7e9f72557ae3fdf8ae201c8215ade",
+      "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
+      "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
+      "source_reviewed_sha256": "4c351def4473f1b99e56a04f8af7cca27eb0ab5ca2306d9bbb86d3ab449ecc63"
+    },
+    {
+      "id": "TW-31-003",
+      "title": "收到徵集令有疑問，先聯絡戶籍地役政單位",
+      "before_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
+      "after_sha256": "29d042373112a10f8bc835da7b66a2120562aecec8c234b4cf4e13293ec8c2d0",
+      "prior_revision": "62fc5063688d074f26f371b3a2efc18d7f0c5d30",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ba97a3dfd725fe001a7d17a62d7703012fc044ec73c80f319a572007edb44fa4",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依移民署申辦須知及兵役相關法規區分行政申請與刑事責任。",
+      "frequency_assessment": "申辦時間及刑責取決於個案條件，不能據此推算違規發生率。",
+      "changes": "補充赴國外就學的申辦窗口與文件，釐清核准及刑責界線。",
+      "source_ids": [
+        "ss_crime",
+        "ss_exit",
+        "ss_imm"
+      ],
+      "previous_source_ids": [
+        "ss_crime",
+        "ss_exit",
+        "ss_imm"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ss_crime",
+        "ss_exit",
+        "ss_imm"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ss_crime",
+          "title": "全國法規資料庫：妨害兵役治罪條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0120002",
+          "claim": "第3、4條以意圖避免徵兵處理或徵集及法定行為為要件，個案須依法認定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第3、4條以意圖避免徵兵處理或徵集及法定行為為要件，個案須依法認定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ss_exit",
+          "title": "全國法規資料庫：役男出境處理辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006",
+          "claim": "尚未履行兵役義務的役齡男子出境須依規定核准，依事由適用不同程序。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：尚未履行兵役義務的役齡男子出境須依規定核准，依事由適用不同程序。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ss_imm",
+          "title": "移民署：役男赴國外就學出境申請須知",
+          "url": "https://www.immigration.gov.tw/5385/7244/7250/7254/16054/16487/?ccms_cs=1",
+          "claim": "役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案須依醫療需求或主管機關規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "醫療或制度專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-003 -->\n\n# 收到徵集通知有疑問，先聯絡戶籍地役政單位\n\n## 先確認通知與申請狀態\n\n收到徵集令後若因疾病、就學或其他事由無法依期報到，儘速聯絡戶籍地公所役政單位，說明情況並詢問所需證明及申請期限。提出申請不代表已核准，應確認承辦單位的正式結果。\n\n## 出境與刑責須依個案判斷\n\n尚未履行兵役義務的役齡男子，出境須依規定辦理。妨害兵役治罪條例對意圖避免徵兵處理或徵集且符合特定行為者設有刑責。收到通知後不要自行認定出國或休學即可免除義務。涉及刑事疑慮時可尋求律師協助。\n\n## 參考資料\n\n- [全國法規資料庫：妨害兵役治罪條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0120002)\n- [全國法規資料庫：役男出境處理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006)\n- [移民署：役男赴國外就學出境申請須知](https://www.immigration.gov.tw/5385/7244/7250/7254/16054/16487/?ccms_cs=1)\n",
+      "body": "<!-- TW-ID: TW-31-003 -->\n\n# 收到徵集令有疑問，先聯絡戶籍地役政單位\n\n## 先確認通知與申請狀態\n\n收到徵集令後若因疾病、就學或其他事由無法依期報到，儘速聯絡戶籍地公所役政單位，說明情況並詢問所需證明及期限。提出申請不代表已核准，應確認承辦單位的正式結果。\n\n## 出境與刑責須依個案判斷\n\n尚未履行兵役義務的役齡男子，出境須依規定辦理。赴國外就學者可查移民署申辦須知，依情況備妥入學許可或經驗證的在學證明及護照，向移民署服務站申請。事先確認適用年齡與文件，避免出境受阻。\n\n妨害兵役治罪條例對意圖避免徵兵處理或徵集且符合特定行為者設有刑責。休學或出國不會自動免除義務。涉及刑事疑慮時可尋求律師協助。\n\n## 參考資料\n\n- [全國法規資料庫：妨害兵役治罪條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0120002)\n- [全國法規資料庫：役男出境處理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006)\n- [移民署：役男赴國外就學出境申請須知](https://www.immigration.gov.tw/5385/7244/7250/7254/16054/16487/?ccms_cs=1)\n",
+      "review_path": "localization/reviews/TW-31-003.json",
+      "review_sha256": "a5176660b9db147bbe315a14546353ee7fabd5fe79049406b936e59dd357894e",
+      "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
+      "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
+      "source_reviewed_sha256": "29d042373112a10f8bc835da7b66a2120562aecec8c234b4cf4e13293ec8c2d0"
+    },
+    {
+      "id": "TW-31-004",
+      "title": "大學生服義務役，先確認學籍與彈性修業安排",
+      "before_sha256": "13e7b423a666b8e60a66e0ad11fb390c20b11ec72a8b2ab013dbb1b584c2f1f9",
+      "after_sha256": "a0792030247210fac2e44932b9a215e03e2f88a819429a58b43e3447b1c3d38a",
+      "prior_revision": "62fc5063688d074f26f371b3a2efc18d7f0c5d30",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "41ed4a47fa4531444825557571987565ec664519fa232bb54cd400e8c56d3371",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "13e7b423a666b8e60a66e0ad11fb390c20b11ec72a8b2ab013dbb1b584c2f1f9",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依教育部彈性修業指引區分保留學籍及額外修業措施。",
+      "frequency_assessment": "修業與補助條件是行政措施，個人費用依學校及實際修課情形而異。",
+      "changes": "補充學士班及自願適用條件、復學輔導與差額計算基準。",
+      "source_ids": [
+        "ss_edu",
+        "hs_draftlaw"
+      ],
+      "previous_source_ids": [
+        "ss_edu",
+        "hs_draftlaw"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ss_edu",
+        "hs_draftlaw"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ss_edu",
+          "title": "教育部：彈性修業實施指引",
+          "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D9A0B19F683E43BE",
+          "claim": "一年期義務役適用對象得依學校措施彈性修業，超過原定修業期限學雜費額度的差額依措施補助。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：一年期義務役適用對象得依學校措施彈性修業，超過原定修業期限學雜費額度的差額依措施補助。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "hs_draftlaw",
+          "title": "全國法規資料庫：兵役法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040001",
+          "claim": "第3條規定役齡期間，第35條規定在學等緩徵情形。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第3條規定役齡期間，第35條規定在學等緩徵情形。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案須依醫療需求或主管機關規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "醫療或制度專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-004 -->\n\n# 大學生服義務役，先確認學籍與彈性修業安排\n\n## 入營前向學校確認學籍\n\n在營服役或接受常備兵役軍事訓練期間，依法保留學籍。入營前向教務處確認休學、保留學籍及復學程序，留存徵集令與學校通知。\n\n## 費用依適用措施核對\n\n教育部為一年期義務役規劃彈性修業措施。可詢問學校是否符合資格、如何選課及申請。適用措施期間的學雜費與學分費若超過原定修業期限應繳額度，依教育部措施辦理差額補助。各校安排與申請方式須向學校確認。\n\n## 參考資料\n\n- [教育部：彈性修業實施指引](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D9A0B19F683E43BE)\n- [全國法規資料庫：兵役法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040001)\n",
+      "body": "<!-- TW-ID: TW-31-004 -->\n\n# 大學生服義務役，先確認學籍與彈性修業安排\n\n## 入營前向學校確認學籍\n\n在營服役或接受常備兵役軍事訓練期間，依法保留學籍。入營前向教務處確認休學、保留學籍及復學程序，留存徵集令與學校通知。復學時可詢問課程銜接與選課輔導。\n\n## 費用依適用措施核對\n\n教育部的彈性修業指引適用於符合條件、有意願的學士班就學役男。可詢問學校是否符合資格、如何申請及跨校選課。依措施支出的學雜費與學分費若超過原定修業期限應繳的學雜費額度，差額補助依教育部措施辦理。各校安排與申請方式可向教務處確認。\n\n## 參考資料\n\n- [教育部：彈性修業實施指引](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=D9A0B19F683E43BE)\n- [全國法規資料庫：兵役法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040001)\n",
+      "review_path": "localization/reviews/TW-31-004.json",
+      "review_sha256": "cf8d91d89e4331217fe6e75ef91e4562f7f4dbc591820588c8af5c89d431354d",
+      "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
+      "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
+      "source_reviewed_sha256": "a0792030247210fac2e44932b9a215e03e2f88a819429a58b43e3447b1c3d38a"
+    },
+    {
+      "id": "TW-31-006",
+      "title": "服義務役期間的退休金提繳與退輔資格",
+      "before_sha256": "01e5819147ca5ae84ae5a10ac1cde0e07543b45218334f8d2e95dbe182aeb348",
+      "after_sha256": "01ea6ab2bcd87e1b07b94c249ba0735891ea4ee3f6edafeaf48bf1bdbb3b2b18",
+      "prior_revision": "62fc5063688d074f26f371b3a2efc18d7f0c5d30",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0e87e7cebfb4943e84293d5f6172b2d3e76971a96bdcd410ffff7b92d2379121",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "01e5819147ca5ae84ae5a10ac1cde0e07543b45218334f8d2e95dbe182aeb348",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依退休金條例與勞保局問答核對適用年次、提繳及請領。",
+      "frequency_assessment": "6%為法定提繳比例，非投資報酬率；請領資格依個人條件判斷。",
+      "changes": "補充自願提繳及請領年齡，區分政府提繳與退輔資格。",
+      "source_ids": [
+        "ss_pension",
+        "ss_vac",
+        "ss_bli"
+      ],
+      "previous_source_ids": [
+        "ss_pension",
+        "ss_vac",
+        "ss_bli"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ss_pension",
+        "ss_vac",
+        "ss_bli"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ss_pension",
+          "title": "全國法規資料庫：義務役服役期間提繳退休金條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030048",
+          "claim": "自113年1月1日施行，適用94年1月1日以後出生且符合第2條規定者，依第4條按月提繳。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：自113年1月1日施行，適用94年1月1日以後出生且符合第2條規定者，依第4條按月提繳。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ss_vac",
+          "title": "全國法規資料庫：國軍退除役官兵輔導條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0150001",
+          "claim": "第2條定義適用退除役官兵，單純服完義務役不當然符合各項退輔資格。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第2條定義適用退除役官兵，單純服完義務役不當然符合各項退輔資格。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ss_bli",
+          "title": "勞保局：義務役退休金提繳查詢",
+          "url": "https://www.bli.gov.tw/0108228.html",
+          "claim": "役男可透過勞保局查詢個人專戶及提繳情形。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：役男可透過勞保局查詢個人專戶及提繳情形。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "ss_pension",
+          "published_at": "2023-11-29",
+          "effective_at": "2024-01-01",
+          "scope": "義務役服役期間提繳退休金條例第2、4、8條"
+        }
+      ],
+      "limits": [
+        "個案須依醫療需求或主管機關規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "醫療或制度專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-006 -->\n\n# 服義務役期間的退休金提繳與退輔資格\n\n## 查核個人退休金專戶\n\n義務役服役期間提繳退休金條例適用於民國94年1月1日以後出生、符合條例第2條的義務役及替代役人員。主辦機關依薪額與加給，準用勞工退休金月提繳分級表按月提繳6%至個人專戶。可向勞保局查詢個人專戶紀錄，有疑問時洽服役機關確認。\n\n## 退輔資格另依規定確認\n\n退除役官兵輔導條例對適用對象有明確定義，服完一般義務役不當然取得所有退輔資格。涉及其他職域退休年資銜接時，應依該職域規定向主管機關查詢。\n\n## 參考資料\n\n- [全國法規資料庫：義務役服役期間提繳退休金條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030048)\n- [全國法規資料庫：國軍退除役官兵輔導條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0150001)\n- [勞保局：義務役退休金提繳查詢](https://www.bli.gov.tw/0108228.html)\n",
+      "body": "<!-- TW-ID: TW-31-006 -->\n\n# 服義務役期間的退休金提繳與退輔資格\n\n## 查核個人退休金專戶\n\n義務役服役期間提繳退休金條例適用於民國94年1月1日以後出生、符合條例第2條的義務役預備軍官、預備士官、常備兵役現役及替代役人員。主辦機關依薪額與加給，準用勞工退休金月提繳分級表按月提繳6%至個人專戶。役男另可在6%範圍內自願提繳。\n\n可透過勞保局查詢個人專戶，有疑問時洽服役機關確認。原則上年滿60歲才可依規定請領，符合法定提前請領條件者另依規定辦理。\n\n## 退輔資格另依規定確認\n\n退除役官兵輔導條例對適用對象有明確定義，服完一般義務役不當然取得所有退輔資格。涉及其他職域退休年資銜接時，應依該職域規定向主管機關查詢。\n\n## 參考資料\n\n- [全國法規資料庫：義務役服役期間提繳退休金條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030048)\n- [全國法規資料庫：國軍退除役官兵輔導條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0150001)\n- [勞保局：義務役退休金提繳查詢](https://www.bli.gov.tw/0108228.html)\n",
+      "review_path": "localization/reviews/TW-31-006.json",
+      "review_sha256": "2951cafe63d0c14e4dd8858979a4664f939f5576ab4e6ae907c9e6513123f58f",
+      "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
+      "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
+      "source_reviewed_sha256": "01ea6ab2bcd87e1b07b94c249ba0735891ea4ee3f6edafeaf48bf1bdbb3b2b18"
+    },
+    {
+      "id": "TW-31-013",
+      "title": "公費師培與醫學培育須確認服務契約",
+      "before_sha256": "6618973a318021425007b3b1c9766415bedfdb276fd7706ca075c48ebb5e78f9",
+      "after_sha256": "be0694c70d4bc434387ac04f46b34e895da647d6e6c090222554b3db656f3e57",
+      "prior_revision": "62fc5063688d074f26f371b3a2efc18d7f0c5d30",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "49fbf8d6f2e5b6dd90b22b4e103fb5002321d10ca6a7e07c5102bb7ba8633991",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "6618973a318021425007b3b1c9766415bedfdb276fd7706ca075c48ebb5e78f9",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依師培辦法及衛福部公費醫師專區區分不同培育制度。",
+      "frequency_assessment": "服務年限與契約責任依計畫及適用版本，不能用單一計畫推算所有公費生。",
+      "changes": "補充師培修正前後的具體過渡條文及醫師分發查詢入口。",
+      "source_ids": [
+        "ce_teacher",
+        "ce_doctor"
+      ],
+      "previous_source_ids": [
+        "ce_teacher",
+        "ce_doctor"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ce_teacher",
+        "ce_doctor"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ce_teacher",
+          "title": "全國法規資料庫：師資培育公費助學金及分發服務辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0050008",
+          "claim": "公費生須依規定履行分發服務義務，修正前招生者有過渡規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：公費生須依規定履行分發服務義務，修正前招生者有過渡規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ce_doctor",
+          "title": "衛福部：公費醫師制度",
+          "url": "https://dep.mohw.gov.tw/DOMA/cp-2713-46863-106.html",
+          "claim": "各公費醫師計畫有不同待遇、分發、訓練及服務規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：各公費醫師計畫有不同待遇、分發、訓練及服務規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "ce_teacher",
+          "published_at": "2026-07-21",
+          "effective_at": "2026-07-31",
+          "scope": "師資培育公費助學金及分發服務辦法第19、20條"
+        }
+      ],
+      "limits": [
+        "資格、聘任及契約以適用年度公告和個案規定為準。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "醫療或制度專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-013 -->\n\n# 公費師培與醫學培育須確認服務契約\n\n## 公費師培先查分發條件\n\n師資培育公費生須依適用規定完成培育及分發服務。公費生受領公費前須與師培大學簽訂行政契約。報名前確認名額、受領年限、服務地區與償還條件。師培辦法於2026年7月21日修正發布，7月31日施行。施行前已招生或甄選入學的公費生，得依規定適用修正前部分條文。簽約前應確認償還公費的條件與計算方式。\n\n## 公費醫師依計畫確認義務\n\n公費醫師的培育、訓練及服務依各計畫與契約辦理。先查衛福部或招生學校公告的服務年限、地點、專科安排及違約責任。取得入學資格不等於已取得教師或醫師執業資格。\n\n## 參考資料\n\n- [全國法規資料庫：師資培育公費助學金及分發服務辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0050008)\n- [衛福部：公費醫師制度](https://dep.mohw.gov.tw/DOMA/cp-2713-46863-106.html)\n",
+      "body": "<!-- TW-ID: TW-31-013 -->\n\n# 公費師培與醫學培育須確認服務契約\n\n## 公費師培先查分發條件\n\n師資培育公費生須依適用規定完成培育及分發服務。報名前確認招生簡章中的名額、公費受領年限、服務地區與違反義務的處理方式。簽約前請學校說明償還公費的條件與計算方式。\n\n師培辦法於2026年7月21日修正發布，7月31日施行。施行前已招生或甄選入學的公費生，得依第19條適用修正前第9條第1項及第2項規定，應向學校確認適用版本。\n\n## 公費醫師依計畫確認義務\n\n公費醫師的培育、訓練及服務依各計畫與契約辦理。先查衛福部或招生學校公告的服務年限、地點、專科安排及違約責任。衛福部醫事司提供分發、轉院及服務期滿相關資訊。取得入學資格不等於已取得教師或醫師執業資格。\n\n## 參考資料\n\n- [全國法規資料庫：師資培育公費助學金及分發服務辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0050008)\n- [衛福部：公費醫師制度](https://dep.mohw.gov.tw/DOMA/cp-2713-46863-106.html)\n",
+      "review_path": "localization/reviews/TW-31-013.json",
+      "review_sha256": "75844526b0881de2c27e63f27b15d66a4e19fe7967f229cf506f80ad756097a6",
+      "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
+      "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
+      "source_reviewed_sha256": "be0694c70d4bc434387ac04f46b34e895da647d6e6c090222554b3db656f3e57"
+    },
+    {
+      "id": "TW-31-016",
+      "title": "申請青年創業貸款前先評估還款能力",
+      "before_sha256": "4c17b63f7b2abe706fec1f42122d896198c766e73009f2f350d82a0ddc043ff9",
+      "after_sha256": "601fbcf9e99b799504aeea3585c4e12662fe3b2c8a2ac5a81b646555882319a0",
+      "prior_revision": "62fc5063688d074f26f371b3a2efc18d7f0c5d30",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "381bac1766ad99166b0c7abf3dbf631c49b0636c55979a9a2ee4873199f28da6",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "4c17b63f7b2abe706fec1f42122d896198c766e73009f2f350d82a0ddc043ff9",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依2026年修正之青年創業貸款要點核對資格與還款風險。",
+      "frequency_assessment": "貸款額度、利率計算式與資格屬制度條件，無法推算個人核貸機率或保證成本。",
+      "changes": "改用經濟部法規原文，補充出資、申請表門檻及資金用途限制。",
+      "source_ids": [
+        "youth_loan_moea_rules",
+        "youth_loan_moea_history"
+      ],
+      "previous_source_ids": [
+        "tw31_youth_loan_20260618"
+      ],
+      "new_source_ids": [
+        "youth_loan_moea_rules",
+        "youth_loan_moea_history"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw31_youth_loan_20260618",
+          "replacement_ids": [
+            "youth_loan_moea_rules",
+            "youth_loan_moea_history"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "8b8d1aa6cb230c0c66ded2dc3e7db339d6bf9f51949fcaaf84fdb4d69a5867d4"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "youth_loan_moea_rules",
+          "title": "經濟部：青年創業貸款要點",
+          "url": "https://law.moea.gov.tw/LawContent.aspx?id=FL068682",
+          "claim": "2026年6月18日修正要點，第三至九點規範申貸資格、用途、額度、期限、利率及銀行審核。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年6月18日修正要點，第三至九點規範申貸資格、用途、額度、期限、利率及銀行審核。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "youth_loan_moea_history",
+          "title": "經濟部：青年創業貸款要點沿革",
+          "url": "https://law.moea.gov.tw/LawContentSource.aspx?id=FL068682",
+          "claim": "2026年6月18日修正第八、九點，自2026年7月1日生效。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年6月18日修正第八、九點，自2026年7月1日生效。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "youth_loan_moea_history",
+          "published_at": "2026-06-18",
+          "effective_at": "2026-07-01",
+          "scope": "青年創業貸款要點修正，申貸及信用保證條件依第五至九點"
+        }
+      ],
+      "limits": [
+        "週轉金最高600萬元，資本支出最高為計畫經費八成且不超過1,200萬元。利率按郵政二年期定期儲金機動利率加0.575個百分點計算，信用保證也可能有手續費。不要把額度上限當成一定能借到的金額。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "心理、法律或統計依主題"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-31-016 -->\n\n# 申請青年創業貸款前先評估還款能力\n\n台灣已有營業登記的青年若需要週轉金或設備資金，可先向承貸銀行詢問青年創業貸款。符合資格仍須經銀行審核，借款本金與利息都要償還。\n\n## 先核對資格與資金用途\n\n現行要點適用設立登記未滿8年的符合條件中小企業，負責人須18至45歲，出資比例及課程或居留資格另有規定。先整理登記資料、資金計畫及還款現金流，向銀行確認文件與費用。\n\n## 適用限制與常見錯誤\n\n週轉金最高600萬元，資本支出最高為計畫經費八成且不超過1,200萬元。利率按郵政二年期定期儲金機動利率加0.575個百分點計算，信用保證也可能有手續費。不要把額度上限當成一定能借到的金額。\n\n## 參考資料\n\n- [經濟部中小及新創企業署：青年創業貸款要點](https://www.sme.gov.tw/files/4238/8484944C-3420-4006-83AA-1BD27112C1A8#page=1)：青年創業貸款須符合事業及負責人條件，由承貸金融機構審核。\n",
+      "body": "<!-- TW-ID: TW-31-016 -->\n\n# 申請青年創業貸款前先評估還款能力\n\n台灣已有營業登記的青年若需要週轉金或設備資金，可向承貸銀行詢問青年創業貸款。符合資格仍須經銀行審核，本金與利息都要償還。\n\n## 先核對資格與資金用途\n\n現行要點適用設立登記未滿8年的符合條件中小企業，排除金融及保險業、特殊娛樂業。負責人須18至45歲，以自然人出資額占實收資本額20%以上。本國設有戶籍者須有3年內政府認可的20小時課程或2學分證明，其他身分依要點檢附證件。\n\n先整理登記資料、資金計畫及還款現金流，向銀行確認文件與費用。2026年7月1日生效的規定允許申貸150萬元以下者以申請表代替計畫書。\n\n## 適用限制與常見錯誤\n\n週轉金最高600萬元，資本支出最高為計畫經費八成且不超過1,200萬元。利率按郵政二年期定期儲金機動利率加0.575個百分點計算，信用保證可能有手續費。額度由銀行核定，貸款須依核准用途使用，不得借新還舊。\n\n## 參考資料\n\n- [經濟部：青年創業貸款要點](https://law.moea.gov.tw/LawContent.aspx?id=FL068682)\n- [經濟部：青年創業貸款要點沿革](https://law.moea.gov.tw/LawContentSource.aspx?id=FL068682)\n",
+      "review_path": "localization/reviews/TW-31-016.json",
+      "review_sha256": "8507fef5fd1dde3a1f03214b709de048950e587abe120a89fb8f73e937fce5e2",
+      "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
+      "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
+      "source_reviewed_sha256": "601fbcf9e99b799504aeea3585c4e12662fe3b2c8a2ac5a81b646555882319a0"
     }
   ],
   "reader_copy_cleanups": [

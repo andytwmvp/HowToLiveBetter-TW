@@ -2,45 +2,45 @@
   "id": "TW-31-003",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch31/TW-31-003.md",
-  "target_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
-  "source_reviewed_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
-  "before_sha256": null,
-  "after_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
-  "source_bundle_path": "localization/tw-edition/sources/service-study-rights-20261220.json",
-  "source_bundle_sha256": "26db4be4d03869089cfe8a2d41de92f6067139b7effbe8a7286629d26a96193b",
+  "target_sha256": "29d042373112a10f8bc835da7b66a2120562aecec8c234b4cf4e13293ec8c2d0",
+  "source_reviewed_sha256": "29d042373112a10f8bc835da7b66a2120562aecec8c234b4cf4e13293ec8c2d0",
+  "before_sha256": "5a999b5da1c5ea345ffbc8a700fabbdb1bd4cac9b5e842193e8b6a7273ad768e",
+  "after_sha256": "29d042373112a10f8bc835da7b66a2120562aecec8c234b4cf4e13293ec8c2d0",
+  "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
+  "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
   "source_checks": [
     {
       "source_id": "ss_crime",
       "title": "全國法規資料庫：妨害兵役治罪條例",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0120002",
       "claim": "第3、4條以意圖避免徵兵處理或徵集及法定行為為要件，個案須依法認定。",
-      "supporting_passage": "編者摘要：第3、4條以意圖避免徵兵處理或徵集及法定行為為要件，個案須依法認定。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第3、4條以意圖避免徵兵處理或徵集及法定行為為要件，個案須依法認定。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "ss_exit",
       "title": "全國法規資料庫：役男出境處理辦法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006",
       "claim": "尚未履行兵役義務的役齡男子出境須依規定核准，依事由適用不同程序。",
-      "supporting_passage": "編者摘要：尚未履行兵役義務的役齡男子出境須依規定核准，依事由適用不同程序。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：尚未履行兵役義務的役齡男子出境須依規定核准，依事由適用不同程序。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "ss_imm",
       "title": "移民署：役男赴國外就學出境申請須知",
       "url": "https://www.immigration.gov.tw/5385/7244/7250/7254/16054/16487/?ccms_cs=1",
       "claim": "役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
-      "supporting_passage": "編者摘要：役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關或公立醫院資料，核對適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "localization_changes": "補充赴國外就學的申辦窗口與文件，釐清核准及刑責界線。",
   "review_method": "核對來源與適用範圍。",
   "limits": [
     "個案須依醫療需求或主管機關規定確認。"
@@ -52,7 +52,7 @@
     "ss_exit",
     "ss_imm"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "申辦時間及刑責取決於個案條件，不能據此推算違規發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業審閱。"
@@ -73,15 +73,16 @@
   "topic_fidelity_review": {
     "decision": "retain_and_correct_taiwan_safety",
     "original_question": "應徵之後拒服兵役，兩年內不準出境或升學復學，還進不了公務員和國企",
-    "reader_content_decision": "收到徵集通知有疑問，先聯絡戶籍地役政單位",
+    "reader_content_decision": "收到徵集令有疑問，先聯絡戶籍地役政單位",
     "excluded_original_content": "避免套用外地制度或自行判定個案。",
-    "reason": "依台灣適用規範與安全需求調整。"
+    "reason": "依移民署申辦須知及兵役相關法規區分行政申請與刑事責任。"
   },
   "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "役男出境處理辦法108年4月26日修正；妨害兵役治罪條例111年5月18日修正。",
-    "promulgated_at": "2022-05-18",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
+    "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
