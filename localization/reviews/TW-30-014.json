@@ -1,16 +1,16 @@
 {
   "id": "TW-30-014",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch30/TW-30-014.md",
-  "target_sha256": "14c3d8a9a32b801ffb666cb98ec6e2890c466062fa55996e47148ab934b6c21c",
-  "source_reviewed_sha256": "14c3d8a9a32b801ffb666cb98ec6e2890c466062fa55996e47148ab934b6c21c",
-  "before_sha256": null,
-  "after_sha256": "14c3d8a9a32b801ffb666cb98ec6e2890c466062fa55996e47148ab934b6c21c",
-  "source_bundle_path": "localization/tw-edition/sources/child-school-support-20261219.json",
-  "source_bundle_sha256": "36e99b1af1a62f2b94922642bb77de8c00e7373165ed2a764cd54afaaa4ebd1c",
+  "target_sha256": "ab368daf8fb7d35e670309eb91b588a91f4cba36b52cfa1a4f0f34f78d65b26f",
+  "source_reviewed_sha256": "ab368daf8fb7d35e670309eb91b588a91f4cba36b52cfa1a4f0f34f78d65b26f",
+  "before_sha256": "14c3d8a9a32b801ffb666cb98ec6e2890c466062fa55996e47148ab934b6c21c",
+  "after_sha256": "ab368daf8fb7d35e670309eb91b588a91f4cba36b52cfa1a4f0f34f78d65b26f",
+  "source_bundle_path": "localization/tw-edition/sources/toxo-body-care-gaming-20261228.json",
+  "source_bundle_sha256": "833222557b6ae9ca9ba225b72c58b680a8f477550b400650c2830fc653b02226",
   "source_checks": [
     {
       "source_id": "school_game_mohw",
@@ -18,8 +18,8 @@
       "url": "https://dep.mohw.gov.tw/DOMHAOH/cp-4104-87265-107.html",
       "claim": "遊戲障礙涉及控制受損、優先順序改變及重大功能損害，通常持續至少12個月。",
       "supporting_passage": "編者摘要：遊戲障礙涉及控制受損、優先順序改變及重大功能損害，通常持續至少12個月。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "school_game_support",
@@ -28,30 +28,41 @@
       "claim": "可與孩子討論使用情境與睡眠、課業及日常活動，培養自我調節。",
       "supporting_passage": "編者摘要：可與孩子討論使用情境與睡眠、課業及日常活動，培養自我調節。",
       "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+      "retrieval_method": "本次無法完整讀取正文，保留前次查閱紀錄；相關主張另核對可讀取來源。"
+    },
+    {
+      "source_id": "who_gaming_disorder_20261228",
+      "title": "WHO：Gaming disorder",
+      "url": "https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder",
+      "claim": "遊戲障礙須有顯著功能損害，行為通常持續至少12個月。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：遊戲障礙須有顯著功能損害，行為通常持續至少12個月。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依台灣制度及生活情境獨立撰寫。",
-  "review_method": "重讀原題並核對指定來源。",
+  "localization_changes": "核對臺灣生活與就醫情境、求援及服務入口，補充研究適用範圍與限制。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "醫療、學籍與補助資格須個別確認。"
+    "個案醫療與學籍事項須向專業人員及學校確認。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "c5865071415d7a5cd3bdc6b6e140dad41d9c6142a8c642e87b1705c04d6bf857",
   "source_ids": [
     "school_game_mohw",
-    "school_game_support"
+    "school_game_support",
+    "who_gaming_disorder_20261228"
   ],
-  "frequency_assessment": "未找到與本文個別情境一致的全國發生率，未推估個人風險。",
+  "frequency_assessment": "遊戲時間長不等於遊戲障礙；未找到可直接適用臺灣所有兒少的個人風險估計。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "教育、兒童醫療與法律"
+      "兒童青少年精神醫學",
+      "心理健康"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -73,5 +84,7 @@
     "assessment": "學籍及評量依現行法規；封填補助年齡自2022-09-01調整。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣家庭照護、醫療與公共服務情境核對適用方式。",
+  "legal_temporal_checks": []
 }

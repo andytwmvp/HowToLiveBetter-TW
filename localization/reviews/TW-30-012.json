@@ -1,16 +1,16 @@
 {
   "id": "TW-30-012",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch30/TW-30-012.md",
-  "target_sha256": "ce2c2e65dc4f00072c4b48756ac080dccd5e66fff46beeadb7556b4be67c8dbb",
-  "source_reviewed_sha256": "ce2c2e65dc4f00072c4b48756ac080dccd5e66fff46beeadb7556b4be67c8dbb",
-  "before_sha256": null,
-  "after_sha256": "ce2c2e65dc4f00072c4b48756ac080dccd5e66fff46beeadb7556b4be67c8dbb",
-  "source_bundle_path": "localization/tw-edition/sources/child-vision-support-20261219.json",
-  "source_bundle_sha256": "7cac9422cbc9170c835041e0f6e6d20e1b85c52bc477618817674fab7c5c8afa",
+  "target_sha256": "176a9a3920e7f16e90cfd03eabb05c9cefae20bd8e8cf57a38b99069990219d9",
+  "source_reviewed_sha256": "176a9a3920e7f16e90cfd03eabb05c9cefae20bd8e8cf57a38b99069990219d9",
+  "before_sha256": "ce2c2e65dc4f00072c4b48756ac080dccd5e66fff46beeadb7556b4be67c8dbb",
+  "after_sha256": "176a9a3920e7f16e90cfd03eabb05c9cefae20bd8e8cf57a38b99069990219d9",
+  "source_bundle_path": "localization/tw-edition/sources/hormone-myopia-services-20261228.json",
+  "source_bundle_sha256": "4cc0f59852efd553be79a13997d681d07614cf8cb71306ceead5e3c2d5836afa",
   "source_checks": [
     {
       "source_id": "vision_risk_ntuh",
@@ -19,7 +19,7 @@
       "claim": "眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。兒童可由醫師評估散瞳驗光。",
       "supporting_passage": "編者摘要：眼軸拉長與視網膜裂孔、剝離及黃斑部病變等風險相關。兒童可由醫師評估散瞳驗光。",
       "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+      "retrieval_method": "本次無法完整讀取原頁，保留前次查閱紀錄；相關主張另核對可讀取來源。"
     },
     {
       "source_id": "vision_school_law",
@@ -27,8 +27,8 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0020052",
       "claim": "第2條依附表辦理，第3條規範執行人員，第7條規範異常轉介複查及追蹤。",
       "supporting_passage": "編者摘要：第2條依附表辦理，第3條規範執行人員，第7條規範異常轉介複查及追蹤。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "child_myopia_fda",
@@ -36,31 +36,52 @@
       "url": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=5049&id=26787",
       "claim": "散瞳劑須依醫師指示使用，無法治癒已形成的近視。",
       "supporting_passage": "編者摘要：散瞳劑須依醫師指示使用，無法治癒已形成的近視。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、醫院衛教或原始研究摘要。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+    },
+    {
+      "source_id": "hpa_myopia_sdm_20261228",
+      "title": "國健署：兒童及青少年控制近視度數惡化醫病共享決策輔助表",
+      "url": "https://health99.hpa.gov.tw/media/public/pdf/12349.pdf",
+      "claim": "atropine與角膜塑型片各有風險及追蹤需求；文件於2017年完成，費用與現行規定須另確認。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：atropine與角膜塑型片各有風險及追蹤需求；文件於2017年完成，費用與現行規定須另確認。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
+    },
+    {
+      "source_id": "nhs_myopia_20261228",
+      "title": "英國蘇塞克斯大學醫院：Myopia in children",
+      "url": "https://www.uhsussex.nhs.uk/resources/myopia-in-children/",
+      "claim": "近視控制選項旨在減緩進展，需由眼科評估並追蹤。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：近視控制選項旨在減緩進展，需由眼科評估並追蹤。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依台灣生活情境與制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定來源。",
+  "localization_changes": "核對臺灣就醫情境、醫療風險及服務入口，區分個別評估與研究適用範圍。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "個案醫療評估及治療需由眼科醫師決定。"
+    "眼科檢查及治療方式須依個別情況由醫師評估。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "4e227178140ef39e077a11875ff0eb17a25c79bc2fbe1f4793a1ab4bb5064491",
   "source_ids": [
     "vision_risk_ntuh",
     "vision_school_law",
-    "child_myopia_fda"
+    "child_myopia_fda",
+    "hpa_myopia_sdm_20261228",
+    "nhs_myopia_20261228"
   ],
-  "frequency_assessment": "研究為特定學校試驗，不代表台灣全國發生率。未以篩檢異常比例推估個人風險。",
+  "frequency_assessment": "學校篩檢結果無法等同近視診斷或推算個人惡化機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待眼科及相關專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
+      "眼科",
       "兒童眼科"
     ],
     "status": "pending",
@@ -83,5 +104,7 @@
     "assessment": "適用法規與施行日依來源核對。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣醫療服務、用藥及生活情境核對。",
+  "legal_temporal_checks": []
 }
