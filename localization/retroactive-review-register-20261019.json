@@ -91858,6 +91858,385 @@
       "source_bundle_path": "localization/tw-edition/sources/violence-organ-safety-20261229.json",
       "source_bundle_sha256": "4f3333c11929c6f208894254c5faa685f0f8f2ff8a01d8273ad7f36cb3242d23",
       "source_reviewed_sha256": "2fffdb8eab7e6d9bdeb47aa08ae33829b6aa69caa2532a88343026293c41fe34"
+    },
+    {
+      "id": "TW-05-012",
+      "title": "學名藥先確認核准資料，換藥請醫師藥師評估",
+      "before_sha256": "2da8c53834512a24fee1b033ff2df292a74231f12776ac693e9d6f1b69668274",
+      "after_sha256": "7bc40218ae9e3234fc36420a14682ce79c4fa1528d0a77e621d8869d13b7f256",
+      "prior_revision": "b2b46c1bf308a65699bb445bceed8f2077a66d47",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "fe9cb15d1cbad7ad5d450740a20445c43a422245717187a3bac152facd8d851b",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "2da8c53834512a24fee1b033ff2df292a74231f12776ac693e9d6f1b69668274",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依食藥署學名藥說明與生體相等性試驗規範核對。",
+      "frequency_assessment": "生體相等性是藥品比較試驗的統計判準，不能當作個別病人療效或不良反應發生率。",
+      "changes": "補充生體相等性試驗比較目的，保留換藥接續與監測提醒。",
+      "source_ids": [
+        "tw05_generic_fda_20261227",
+        "tw05_be_rule_20261227",
+        "tw05_drug_lookup_20261227",
+        "generic_be_20261229"
+      ],
+      "previous_source_ids": [
+        "tw05_generic_fda_20261227",
+        "tw05_be_rule_20261227",
+        "tw05_drug_lookup_20261227"
+      ],
+      "new_source_ids": [
+        "generic_be_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw05_generic_fda_20261227",
+        "tw05_be_rule_20261227",
+        "tw05_drug_lookup_20261227"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw05_generic_fda_20261227",
+          "title": "食藥署：學名藥，一樣有效",
+          "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t622783",
+          "claim": "臺灣核准學名藥有品質、安全與療效審查，生體相等性支持與原廠藥比較；用藥疑問請醫師藥師評估。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：臺灣核准學名藥有品質、安全與療效審查，生體相等性支持與原廠藥比較；用藥疑問請醫師藥師評估。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw05_be_rule_20261227",
+          "title": "藥品生體可用率及生體相等性試驗作業準則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030065",
+          "claim": "生體相等性是在適當研究設計與相同條件下比較生體可用率；試驗要求依藥品規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：生體相等性是在適當研究設計與相同條件下比較生體可用率；試驗要求依藥品規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw05_drug_lookup_20261227",
+          "title": "食藥署：如何查詢藥品許可證",
+          "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=3995&sid=2161",
+          "claim": "食藥署提供藥品許可證查詢入口；藥品替換仍須詢問醫師藥師。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：食藥署提供藥品許可證查詢入口；藥品替換仍須詢問醫師藥師。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "generic_be_20261229",
+          "title": "食藥署：學名藥療效知多少？生體相等性試驗來確保",
+          "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t623239",
+          "claim": "生體相等性試驗比較主要成分吸收速率與程度，統計信賴區間支持療效及安全性推論。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：生體相等性試驗比較主要成分吸收速率與程度，統計信賴區間支持療效及安全性推論。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "不可自行換藥或因價格停藥。特殊劑型、個人病況或需密切監測的藥物，應由醫療團隊評估。中國集採中選與一致性評價不能代替臺灣核准資料。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "消費法律／公共衛生／藥事依主題"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-05-012 -->\n\n# 學名藥先確認核准資料，換藥請醫師藥師評估\n\n在診所或藥局遇到不同品牌的藥，先核對藥袋上的成分、劑量、劑型與用法。臺灣學名藥須依適用規定完成查驗登記，生體相等性等資料可支持與原廠藥比較。\n\n## 帶藥袋確認是否適合替換\n\n詢問醫師或藥師是否適合替換、健保給付及自費差異，可透過食藥署查藥品許可證。換藥時確認新舊藥是否停用或接續，避免重複服用；有不適或療效疑問儘速聯絡醫療人員。\n\n## 適用限制與常見錯誤\n\n不可自行換藥或因價格停藥。特殊劑型、個人病況或需密切監測的藥物，應由醫療團隊評估。中國集採中選與一致性評價不能代替臺灣核准資料。\n\n## 參考資料\n\n- [食藥署：學名藥，一樣有效](https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t622783)：臺灣核准學名藥有品質、安全與療效審查，生體相等性支持與原廠藥比較；用藥疑問請醫師藥師評估。\n- [藥品生體可用率及生體相等性試驗作業準則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030065)：生體相等性是在適當研究設計與相同條件下比較生體可用率；試驗要求依藥品規定。\n- [食藥署：如何查詢藥品許可證](https://www.fda.gov.tw/TC/siteListContent.aspx?id=3995&sid=2161)：食藥署提供藥品許可證查詢入口；藥品替換仍須詢問醫師藥師。\n",
+      "body": "<!-- TW-ID: TW-05-012 -->\n\n# 學名藥先確認核准資料，換藥請醫師藥師評估\n\n## 核對藥袋與許可證\n\n在診所或藥局遇到不同品牌的藥，先核對藥袋上的成分、劑量、劑型與用法。可透過食藥署查藥品許可證。臺灣核准學名藥有品質、安全與療效審查，生體相等性試驗比較適用藥品的主要成分吸收速率與程度。\n\n## 換藥前確認接續方式\n\n帶藥袋詢問醫師或藥師是否適合替換、健保給付及自費差異。確認新舊藥何時停用或接續，避免重複服用。有不適或療效疑問儘速聯絡醫療人員。\n\n特殊劑型、個人病況或需密切監測的藥物，應由醫療團隊評估。不可自行換藥或因價格停藥。中國集採中選與一致性評價不能代替臺灣核准資料。\n\n## 參考資料\n\n- [食藥署：學名藥，一樣有效](https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t622783)\n- [藥品生體可用率及生體相等性試驗作業準則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030065)\n- [食藥署：如何查詢藥品許可證](https://www.fda.gov.tw/TC/siteListContent.aspx?id=3995&sid=2161)\n- [食藥署：學名藥療效知多少？生體相等性試驗來確保](https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t623239)\n",
+      "review_path": "localization/reviews/TW-05-012.json",
+      "review_sha256": "399cef6eb0708d60f1b232c063540c3bc0b0e879085b2b62facb060e2343eb4f",
+      "source_bundle_path": "localization/tw-edition/sources/medication-food-water-20261229.json",
+      "source_bundle_sha256": "e32e9d3d1c44b21086c8e350100ecafc3ef72bbbca82c1f5850a293dcd3fbee3",
+      "source_reviewed_sha256": "7bc40218ae9e3234fc36420a14682ce79c4fa1528d0a77e621d8869d13b7f256"
+    },
+    {
+      "id": "TW-05-013",
+      "title": "家人看病先確認健保投保身分與給付範圍",
+      "before_sha256": "b8c94b29e5a662def34cc00059422727473a98a5a6b20f2bad0fc5b63de7e408",
+      "after_sha256": "46776794c4726237c7f4ba0e0221507d07df85480609e78f1b0b7ad8f61ccf3d",
+      "prior_revision": "b2b46c1bf308a65699bb445bceed8f2077a66d47",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3ab27fb5d6e155462f363234a73e955c717e9856b3940474fa3282bcb4b9858f",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "b8c94b29e5a662def34cc00059422727473a98a5a6b20f2bad0fc5b63de7e408",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對全民健康保險法第2、10至15條與健保署投保身分說明。",
+      "frequency_assessment": "投保順位與給付條件無法換算個人就醫費用；須依實際就醫項目與身分確認。",
+      "changes": "釐清具被保險人資格者不得以眷屬身分投保，補充就醫前費用確認。",
+      "source_ids": [
+        "nhiact",
+        "nhi_class_priority_2025",
+        "finance_nhi_counter_20261220",
+        "nhi_identity_20261229"
+      ],
+      "previous_source_ids": [
+        "nhiact",
+        "nhi_class_priority_2025",
+        "finance_nhi_counter_20261220"
+      ],
+      "new_source_ids": [
+        "nhi_identity_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "nhiact",
+        "nhi_class_priority_2025",
+        "finance_nhi_counter_20261220"
+      ],
+      "source_checks": [
+        {
+          "source_id": "nhiact",
+          "title": "全民健康保險法：投保身分與投保金額",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001",
+          "claim": "第10至15、20至21條：依身分與順位投保，受僱者以薪資所得申報；除已達最高級外不能低於適用的勞退提繳工資及其他社會保險投保薪資。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第10至15、20至21條：依身分與順位投保，受僱者以薪資所得申報；除已達最高級外不能低於適用的勞退提繳工資及其他社會保險投保薪資。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhi_class_priority_2025",
+          "title": "健保署：投保身分、類別順位及眷屬資格",
+          "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+          "claim": "健保署頁面更新日期為2025-11-20，列投保類別與眷屬條件；離職後依實際身分及法定順位接續。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：健保署頁面更新日期為2025-11-20，列投保類別與眷屬條件；離職後依實際身分及法定順位接續。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "finance_nhi_counter_20261220",
+          "title": "健保署：健保櫃檯介紹",
+          "url": "https://www.nhi.gov.tw/ch/np-4107-1.html",
+          "claim": "健保快易通提供投保紀錄與承保服務。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：健保快易通提供投保紀錄與承保服務。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhi_identity_20261229",
+          "title": "健保署：投保身分－被保險人及眷屬",
+          "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+          "claim": "列出投保類別、眷屬資格及第六類公所線上加保方式。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：列出投保類別、眷屬資格及第六類公所線上加保方式。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "金融及保險個案仍需專業確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融、保險及相關法律專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-05-013 -->\n\n# 家人看病先確認健保投保身分與給付範圍\n\n## 確認每位家人的投保身分\n\n台灣健保依投保身分及順位辦理，沒有可將某位家人的健保個人帳戶餘額轉給其他家人看病的制度。有工作且具被保險人資格者應依規定投保。無職業配偶、無職業直系血親尊親屬，以及未成年且無職業、成年無謀生能力或仍在學且無職業的二親等內直系血親卑親屬，符合資格時可依附投保。\n\n## 就醫前確認費用\n\n可透過健保快易通的健保櫃檯查投保紀錄，或洽投保單位及健保署。就醫時依給付規定及部分負擔辦理，部分項目可能須自費。家人轉職或成年後仍在學時，先確認是否需要變更投保身分。\n\n## 參考資料\n\n- [全民健康保險法：投保身分與投保金額](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001)\n- [健保署：投保身分、類別順位及眷屬資格](https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html)\n- [健保署：健保櫃檯介紹](https://www.nhi.gov.tw/ch/np-4107-1.html)\n",
+      "body": "<!-- TW-ID: TW-05-013 -->\n\n# 家人看病先確認健保投保身分與給付範圍\n\n## 確認每位家人的投保身分\n\n臺灣健保依投保身分及順位辦理，沒有將某位家人的健保個人帳戶餘額轉給其他家人看病的制度。具有被保險人資格者不得以眷屬身分投保。無職業配偶、無職業直系血親尊親屬，以及符合年齡、就學或無謀生能力等條件的二親等內直系血親卑親屬，依規定可依附投保。\n\n## 就醫前確認費用與投保紀錄\n\n可透過健保快易通的健保櫃檯查投保紀錄，或洽投保單位及健保署。就醫依給付規定及部分負擔辦理，部分項目可能須自費。可先請院所說明費用與健保給付範圍。家人轉職或成年後仍在學時，確認是否需要變更投保身分。\n\n## 參考資料\n\n- [全民健康保險法：投保身分與投保金額](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001)\n- [健保署：投保身分、類別順位及眷屬資格](https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html)\n- [健保署：健保櫃檯介紹](https://www.nhi.gov.tw/ch/np-4107-1.html)\n- [健保署：投保身分－被保險人及眷屬](https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html)\n",
+      "review_path": "localization/reviews/TW-05-013.json",
+      "review_sha256": "041e78db0b2089d1373fe2b1a312658a2b017bbcd64e2b82c5a433fdaf840d35",
+      "source_bundle_path": "localization/tw-edition/sources/medication-food-water-20261229.json",
+      "source_bundle_sha256": "e32e9d3d1c44b21086c8e350100ecafc3ef72bbbca82c1f5850a293dcd3fbee3",
+      "source_reviewed_sha256": "46776794c4726237c7f4ba0e0221507d07df85480609e78f1b0b7ad8f61ccf3d"
+    },
+    {
+      "id": "TW-05-014",
+      "title": "飲水先看水源與設備，災後異常改用安全水",
+      "before_sha256": "7138b90e87fc326f505c9ae7d995889e415819c1604d5f5f10d17f52db94f6a2",
+      "after_sha256": "e2fc3e7c180491ec9baa56c4df4f2f69205b52802e5773a44e9f9c72acb98c9b",
+      "prior_revision": "b2b46c1bf308a65699bb445bceed8f2077a66d47",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ff7dd87c02f84d793b181581f8ffcf9430821a0fa42dd2f531b6f95219f41aef",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "7138b90e87fc326f505c9ae7d995889e415819c1604d5f5f10d17f52db94f6a2",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依環境部、臺北供水處及美國CDC資料，區分供水範圍及煮沸限制。",
+      "frequency_assessment": "水質監測與個別住戶暴露不同；無法以單一供水區資料推算全臺家庭的汙染機率。",
+      "changes": "將災後停飲、設備清消及化學汙染限制分開說明。",
+      "source_ids": [
+        "tw05_water_taipei_20261227",
+        "tw05_water_storm_20261227",
+        "tw05_water_chem_20261227"
+      ],
+      "previous_source_ids": [
+        "tw05_water_taipei_20261227",
+        "tw05_water_storm_20261227",
+        "tw05_water_chem_20261227"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw05_water_taipei_20261227",
+        "tw05_water_storm_20261227",
+        "tw05_water_chem_20261227"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw05_water_taipei_20261227",
+          "title": "臺北自來水事業處：水龍頭的自來水可以直接喝嗎",
+          "url": "https://www.water.gov.taipei/News_Content.aspx?n=20FD034365D9809C&s=ACBB0EB7E20A1653&sms=87415A8B9CE81B16",
+          "claim": "臺北供水處說明供水監測及建築物水池水塔維護對水質的影響；此說明限其供水範圍。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：臺北供水處說明供水監測及建築物水池水塔維護對水質的影響；此說明限其供水範圍。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw05_water_storm_20261227",
+          "title": "環境部：颱風豪雨後飲水安全",
+          "url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14042",
+          "claim": "豪雨後水黃濁有異味先停飲，改用包裝水並洽供水事業；浸水設備須清潔消毒確認安全。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：豪雨後水黃濁有異味先停飲，改用包裝水並洽供水事業；浸水設備須清潔消毒確認安全。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw05_water_chem_20261227",
+          "title": "美國CDC：自來水化學汙染",
+          "url": "https://www.cdc.gov/drinking-water/causes/chemicals-that-can-contaminate-tap-water.html",
+          "claim": "煮沸不能去除水中化學汙染物；疑似汙染應洽供水或衛生單位。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：煮沸不能去除水中化學汙染物；疑似汙染應洽供水或衛生單位。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "依主管機關指示煮沸飲水；煮沸不能去除化學汙染或重金屬。井水與山泉水災後先停飲，確認安全再用。比較自來水、瓶裝水及濾芯清洗更換的成本，避免為省錢飲用不明水源。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "消費法律／公共衛生／藥事依主題"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-05-014 -->\n\n# 飲水先看水源與設備，災後異常改用安全水\n\n平日先查所在地供水與水質公告。臺北供水處說明其供水有監測，建築物蓄水池與水塔的清潔也會影響用水品質；其他地區須依當地供水資訊判斷。\n\n## 停復水或豪雨後先確認\n\n恢復供水後依供水單位公告放流並觀察。若水仍黃濁、有異味或疑似汙染，暫停飲用，改用包裝飲用水並聯絡供水單位。遭汙水浸泡的水塔、飲水機或濾水器先停用，清潔消毒並確認安全後再使用。\n\n## 適用限制與常見錯誤\n\n依主管機關指示煮沸飲水；煮沸不能去除化學汙染或重金屬。井水與山泉水災後先停飲，確認安全再用。比較自來水、瓶裝水及濾芯清洗更換的成本，避免為省錢飲用不明水源。\n\n## 參考資料\n\n- [臺北自來水事業處：水龍頭的自來水可以直接喝嗎](https://www.water.gov.taipei/News_Content.aspx?n=20FD034365D9809C&s=ACBB0EB7E20A1653&sms=87415A8B9CE81B16)：臺北供水處說明供水監測及建築物水池水塔維護對水質的影響；此說明限其供水範圍。\n- [環境部：颱風豪雨後飲水安全](https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14042)：豪雨後水黃濁有異味先停飲，改用包裝水並洽供水事業；浸水設備須清潔消毒確認安全。\n- [美國CDC：自來水化學汙染](https://www.cdc.gov/drinking-water/causes/chemicals-that-can-contaminate-tap-water.html)：煮沸不能去除水中化學汙染物；疑似汙染應洽供水或衛生單位。\n",
+      "body": "<!-- TW-ID: TW-05-014 -->\n\n# 飲水先看水源與設備，災後異常改用安全水\n\n## 平日確認供水與設備\n\n先查所在地供水與水質公告。臺北供水處說明其供水有監測，建築物蓄水池與水塔的清潔也會影響用水品質；其他地區依當地供水資訊判斷。定期確認水塔清洗及濾芯更換紀錄。\n\n## 停復水或豪雨後先確認\n\n恢復供水後依供水單位公告放流並觀察。水仍黃濁、有異味或疑似汙染時，暫停飲用，改用包裝飲用水並聯絡供水單位。遭汙水浸泡的水塔、飲水機或濾水器先停用，清潔消毒並確認安全後再使用。井水與山泉水災後先停飲。\n\n## 留意煮沸的限制\n\n依主管機關指示煮沸飲水；煮沸不能去除化學汙染或重金屬。疑似化學汙染時洽供水或衛生單位，勿自行添加漂白水到飲用水。\n\n## 參考資料\n\n- [臺北自來水事業處：水龍頭的自來水可以直接喝嗎](https://www.water.gov.taipei/News_Content.aspx?n=20FD034365D9809C&s=ACBB0EB7E20A1653&sms=87415A8B9CE81B16)\n- [環境部：颱風豪雨後飲水安全](https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14042)\n- [美國CDC：自來水化學汙染](https://www.cdc.gov/drinking-water/causes/chemicals-that-can-contaminate-tap-water.html)\n",
+      "review_path": "localization/reviews/TW-05-014.json",
+      "review_sha256": "5f4427c58c54a2a2161f00ea4703b98abd9579a1105763e64fbd8fd7fbcd0d96",
+      "source_bundle_path": "localization/tw-edition/sources/medication-food-water-20261229.json",
+      "source_bundle_sha256": "e32e9d3d1c44b21086c8e350100ecafc3ef72bbbca82c1f5850a293dcd3fbee3",
+      "source_reviewed_sha256": "e2fc3e7c180491ec9baa56c4df4f2f69205b52802e5773a44e9f9c72acb98c9b"
+    },
+    {
+      "id": "TW-05-031",
+      "title": "疑似食品中毒先就醫並保存證據",
+      "before_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
+      "after_sha256": "4470421a15862b6b9fd8a1c1168d8beb21c35324f036d83e21b1d3b8de7e2193",
+      "prior_revision": "b2b46c1bf308a65699bb445bceed8f2077a66d47",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "cee156b1958d5f140c9ff802e9a3e96d4b7b49d27fa43df67584b371827820db",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依食藥署食品中毒處理、健保署中毒提醒及食安法第56條核對。",
+      "frequency_assessment": "通報案件與就醫人數不等於所有食品中毒事件；沒有完整暴露人數時無法推算個人發生率。",
+      "changes": "補充共同用餐資訊、就醫優先及第56條免責界線。",
+      "source_ids": [
+        "tw02_tfda_food_safety_faq_20261106",
+        "tw02_tfda_food_act_labeling",
+        "food_response_20261229",
+        "poison_response_20261229"
+      ],
+      "previous_source_ids": [
+        "tw02_tfda_food_safety_faq_20261106",
+        "tw02_tfda_food_act_labeling"
+      ],
+      "new_source_ids": [
+        "food_response_20261229",
+        "poison_response_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw02_tfda_food_safety_faq_20261106",
+        "tw02_tfda_food_act_labeling"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw02_tfda_food_safety_faq_20261106",
+          "title": "衛生福利部食品藥物管理署：食品中毒常見問答（危險溫度帶與保存方式）",
+          "url": "https://www.fda.gov.tw/tc/siteContent.aspx?sid=2572",
+          "claim": "食藥署食品中毒常見問答說明7至60℃為危險溫度帶、食品加熱溫度需超過70℃、已烹調或易腐食品建議5℃以下冷藏，調製後室溫放置勿超過2小時；室溫超過32℃時勿超過1小時，並說明部分細菌毒素耐熱。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：食藥署食品中毒常見問答說明7至60℃為危險溫度帶、食品加熱溫度需超過70℃、已烹調或易腐食品建議5℃以下冷藏，調製後室溫放置勿超過2小時；室溫超過32℃時勿超過1小時，並說明部分細菌毒素耐熱。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw02_tfda_food_act_labeling",
+          "title": "全國法規資料庫：《食品安全衛生管理法》第 22、23、25 條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+          "claim": "現行第 22 條規範包裝食品依品類應標示的品名、成分、業者資訊、原產地、有效日期、營養標示等；第 23 條容許主管機關就特殊包裝公告部分免標或採替代標示；第 25 條只對公告特定散裝食品及直接供應飲食場所訂定中文標示或販售限制，不是所有散裝食品一律違法。頁首列最新修正日 2019-06-12。查閱日 2026-11-21。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：現行第 22 條規範包裝食品依品類應標示的品名、成分、業者資訊、原產地、有效日期、營養標示等；第 23 條容許主管機關就特殊包裝公告部分免標或採替代標示；第 25 條只對公告特定散裝食品及直接供應飲食場所訂定中文標示或販售限制，不是所有散裝食品一律違法。頁首列最新修正日 2019-06-12。查閱日 2026-11-21。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_response_20261229",
+          "title": "食藥署：發生食品中毒時應如何處理",
+          "url": "https://www.fda.gov.tw/TC/faqContent.aspx?id=129",
+          "claim": "食品中毒應迅速送醫，保留剩餘食品並通知衛生單位；醫療院所發現病患應於24小時內通知。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：食品中毒應迅速送醫，保留剩餘食品並通知衛生單位；醫療院所發現病患應於24小時內通知。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "poison_response_20261229",
+          "title": "健保署：意外中毒",
+          "url": "https://www.nhi.gov.tw/ch/cp-2765-532c8-2951-1.html",
+          "claim": "意外中毒不自行催吐，保留疑似物質及包裝供醫師判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：意外中毒不自行催吐，保留疑似物質及包裝供醫師判斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案適用條件及責任須依事實確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "依主題之醫療及法律實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-05-031 -->\n\n# 疑似食品中毒先就醫並保存證據\n\n## 先照顧身體\n\n停止食用可疑食品，疑似食品中毒儘速就醫。若有呼吸困難、意識不清或其他立即危險，打119求救。告知醫護吃過的食物、時間及症狀，不自行催吐。\n\n## 留存資料並通報\n\n在安全情況下將剩餘食品密封冷藏，保留收據、包裝與用餐紀錄，通知所在地衛生局。食安法第56條賠償須符合規定及損害等條件，實際責任與金額依證據判斷。\n\n## 參考資料\n\n- [食藥署：食品中毒常見問答](https://www.fda.gov.tw/tc/siteContent.aspx?sid=2572)\n- [食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n",
+      "body": "<!-- TW-ID: TW-05-031 -->\n\n# 疑似食品中毒先就醫並保存證據\n\n## 先照顧身體\n\n停止食用可疑食品，疑似食品中毒儘速就醫。若有呼吸困難、意識不清或其他立即危險，打119求救。告知醫護吃過的食物、時間及症狀，不自行催吐。多人同時不適時告知醫護共同用餐情況。\n\n## 留存資料並通報\n\n在安全情況下將剩餘食品密封冷藏，保留收據、包裝與用餐紀錄，通知所在地衛生局。不要為了採證延誤就醫。食安法第56條的賠償須符合條文所列違規及損害條件，業者也有法定免責事由。實際責任與金額依證據判斷。\n\n## 參考資料\n\n- [衛生福利部食品藥物管理署：食品中毒常見問答（危險溫度帶與保存方式）](https://www.fda.gov.tw/tc/siteContent.aspx?sid=2572)\n- [全國法規資料庫：《食品安全衛生管理法》第 22、23、25 條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n- [食藥署：發生食品中毒時應如何處理](https://www.fda.gov.tw/TC/faqContent.aspx?id=129)\n- [健保署：意外中毒](https://www.nhi.gov.tw/ch/cp-2765-532c8-2951-1.html)\n",
+      "review_path": "localization/reviews/TW-05-031.json",
+      "review_sha256": "3226c8e0de1095f1788bf9fbb6e580aa91db696ef0281118c07dd5ca550a81ec",
+      "source_bundle_path": "localization/tw-edition/sources/medication-food-water-20261229.json",
+      "source_bundle_sha256": "e32e9d3d1c44b21086c8e350100ecafc3ef72bbbca82c1f5850a293dcd3fbee3",
+      "source_reviewed_sha256": "4470421a15862b6b9fd8a1c1168d8beb21c35324f036d83e21b1d3b8de7e2193"
     }
   ],
   "reader_copy_cleanups": [

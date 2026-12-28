@@ -2,36 +2,54 @@
   "id": "TW-05-031",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch05/TW-05-031.md",
-  "target_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
-  "source_reviewed_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
-  "before_sha256": null,
-  "after_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
-  "source_bundle_path": "localization/tw-edition/sources/food-consumer-20261220.json",
-  "source_bundle_sha256": "d5c6927d83bb6143fee6e6ee337c35637123a9fdd76aa162c39603ae639f481f",
+  "target_sha256": "4470421a15862b6b9fd8a1c1168d8beb21c35324f036d83e21b1d3b8de7e2193",
+  "source_reviewed_sha256": "4470421a15862b6b9fd8a1c1168d8beb21c35324f036d83e21b1d3b8de7e2193",
+  "before_sha256": "210b24c9c3b2c1fd0576df2145e31237bb34cd7c9e8d41744d4ee4dfe3ce82a1",
+  "after_sha256": "4470421a15862b6b9fd8a1c1168d8beb21c35324f036d83e21b1d3b8de7e2193",
+  "source_bundle_path": "localization/tw-edition/sources/medication-food-water-20261229.json",
+  "source_bundle_sha256": "e32e9d3d1c44b21086c8e350100ecafc3ef72bbbca82c1f5850a293dcd3fbee3",
   "source_checks": [
     {
       "source_id": "tw02_tfda_food_safety_faq_20261106",
-      "title": "食藥署：食品中毒常見問答",
+      "title": "衛生福利部食品藥物管理署：食品中毒常見問答（危險溫度帶與保存方式）",
       "url": "https://www.fda.gov.tw/tc/siteContent.aspx?sid=2572",
-      "claim": "疑似食品中毒應迅速就醫，剩餘食品密封冷藏並通知衛生單位。",
-      "supporting_passage": "編者摘要：疑似食品中毒應迅速就醫，剩餘食品密封冷藏並通知衛生單位。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關正式資料。"
+      "claim": "食藥署食品中毒常見問答說明7至60℃為危險溫度帶、食品加熱溫度需超過70℃、已烹調或易腐食品建議5℃以下冷藏，調製後室溫放置勿超過2小時；室溫超過32℃時勿超過1小時，並說明部分細菌毒素耐熱。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：食藥署食品中毒常見問答說明7至60℃為危險溫度帶、食品加熱溫度需超過70℃、已烹調或易腐食品建議5℃以下冷藏，調製後室溫放置勿超過2小時；室溫超過32℃時勿超過1小時，並說明部分細菌毒素耐熱。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "tw02_tfda_food_act_labeling",
-      "title": "食品安全衛生管理法",
+      "title": "全國法規資料庫：《食品安全衛生管理法》第 22、23、25 條",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
-      "claim": "第22及25條分別規範包裝與散裝食品標示，第56條的賠償須依違反規定及損害等條件判斷。",
-      "supporting_passage": "編者摘要：第22及25條分別規範包裝與散裝食品標示，第56條的賠償須依違反規定及損害等條件判斷。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關正式資料。"
+      "claim": "現行第 22 條規範包裝食品依品類應標示的品名、成分、業者資訊、原產地、有效日期、營養標示等；第 23 條容許主管機關就特殊包裝公告部分免標或採替代標示；第 25 條只對公告特定散裝食品及直接供應飲食場所訂定中文標示或販售限制，不是所有散裝食品一律違法。頁首列最新修正日 2019-06-12。查閱日 2026-11-21。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：現行第 22 條規範包裝食品依品類應標示的品名、成分、業者資訊、原產地、有效日期、營養標示等；第 23 條容許主管機關就特殊包裝公告部分免標或採替代標示；第 25 條只對公告特定散裝食品及直接供應飲食場所訂定中文標示或販售限制，不是所有散裝食品一律違法。頁首列最新修正日 2019-06-12。查閱日 2026-11-21。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "food_response_20261229",
+      "title": "食藥署：發生食品中毒時應如何處理",
+      "url": "https://www.fda.gov.tw/TC/faqContent.aspx?id=129",
+      "claim": "食品中毒應迅速送醫，保留剩餘食品並通知衛生單位；醫療院所發現病患應於24小時內通知。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：食品中毒應迅速送醫，保留剩餘食品並通知衛生單位；醫療院所發現病患應於24小時內通知。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "poison_response_20261229",
+      "title": "健保署：意外中毒",
+      "url": "https://www.nhi.gov.tw/ch/cp-2765-532c8-2951-1.html",
+      "claim": "意外中毒不自行催吐，保留疑似物質及包裝供醫師判斷。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：意外中毒不自行催吐，保留疑似物質及包裝供醫師判斷。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "localization_changes": "補充共同用餐資訊、就醫優先及第56條免責界線。",
   "review_method": "核對原題、來源與適用限制。",
   "limits": [
     "個案適用條件及責任須依事實確認。"
@@ -40,9 +58,11 @@
   "upstream_text_sha256": "e5149887ca9776f863ea56116a7804215bc6d56461eee175eb2b85b67bc657d3",
   "source_ids": [
     "tw02_tfda_food_safety_faq_20261106",
-    "tw02_tfda_food_act_labeling"
+    "tw02_tfda_food_act_labeling",
+    "food_response_20261229",
+    "poison_response_20261229"
   ],
-  "frequency_assessment": "未取得可推算台灣個人發生率的資料。",
+  "frequency_assessment": "通報案件與就醫人數不等於所有食品中毒事件；沒有完整暴露人數時無法推算個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "醫療及法律實務適用性仍待相應專業審閱。"
@@ -65,13 +85,14 @@
     "original_question": "買到不安全的食品，除了退錢還能要十倍價款，增加賠償不足一千元的按一千元算",
     "reader_content_decision": "疑似食品中毒先就醫並保存證據",
     "excluded_original_content": "不套用原作制度或固定倍數賠償。",
-    "reason": "依來源與台灣生活情境獨立說明。"
+    "reason": "依食藥署食品中毒處理、健保署中毒提醒及食安法第56條核對。"
   },
   "cost_time_benefit_assessment": "先使用官方服務，費用及時間依個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行來源及個案適用條件查核。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
