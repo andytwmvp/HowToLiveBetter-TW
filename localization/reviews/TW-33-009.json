@@ -1,16 +1,16 @@
 {
   "id": "TW-33-009",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch33/TW-33-009.md",
-  "target_sha256": "a402148bad676a428161150ecf503c8538d1c25ac84f0d6f692260906489a98d",
-  "source_reviewed_sha256": "a402148bad676a428161150ecf503c8538d1c25ac84f0d6f692260906489a98d",
-  "before_sha256": null,
-  "after_sha256": "a402148bad676a428161150ecf503c8538d1c25ac84f0d6f692260906489a98d",
-  "source_bundle_path": "localization/tw-edition/sources/disability-access-support-20261219.json",
-  "source_bundle_sha256": "ede44a1a786f985e69640d828dd1fbe6c9c4037d0d59d4e2cb911a913a9632ed",
+  "target_sha256": "b3c7668cbf9dc5908906007d3b0eabd5be73518ba33265fda92d639963949dc6",
+  "source_reviewed_sha256": "b3c7668cbf9dc5908906007d3b0eabd5be73518ba33265fda92d639963949dc6",
+  "before_sha256": "a402148bad676a428161150ecf503c8538d1c25ac84f0d6f692260906489a98d",
+  "after_sha256": "b3c7668cbf9dc5908906007d3b0eabd5be73518ba33265fda92d639963949dc6",
+  "source_bundle_path": "localization/tw-edition/sources/estate-disability-benefits-20261228.json",
+  "source_bundle_sha256": "7a9665c1fe94495fd51f1886a6d387b5d662419f5583abb6c078bfed3f3f48d3",
   "source_checks": [
     {
       "source_id": "access_aid",
@@ -18,40 +18,61 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050060",
       "claim": "第16條規定未經核定先購買輔具不予補助，第14條規範核定後請款期限。",
       "supporting_passage": "編者摘要：第16條規定未經核定先購買輔具不予補助，第14條規範核定後請款期限。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
-      "source_id": "access_home",
-      "title": "臺東市公所：身心障礙生活輔具補助",
-      "url": "https://www.taitungcity.gov.tw/article/%E3%80%90%E8%BA%AB%E9%9A%9C%E6%89%B6%E5%8A%A9%E3%80%91%E8%BA%AB%E5%BF%83%E9%9A%9C%E7%A4%99%E8%80%85%EF%B9%9D%E7%94%9F%E6%B4%BB%EF%B9%9E%E8%BC%94%E5%85%B7%E8%A3%9C%E5%8A%A9",
-      "claim": "居家無障礙設施申請文件依房屋所有權及租賃情況而異。",
-      "supporting_passage": "編者摘要：居家無障礙設施申請文件依房屋所有權及租賃情況而異。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "source_id": "aid14_20261228",
+      "title": "身心障礙者輔具費用補助辦法第14條：核定後申請",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=D0050060",
+      "claim": "核定通知送達後六個月內依現金或實物給付方式辦理。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：核定通知送達後六個月內依現金或實物給付方式辦理。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
+    },
+    {
+      "source_id": "aid16_20261228",
+      "title": "身心障礙者輔具費用補助辦法第16條：先購買不補助",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=D0050060",
+      "claim": "未經主管機關核定前先行購買輔具者不予補助。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：未經主管機關核定前先行購買輔具者不予補助。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
+    },
+    {
+      "source_id": "changhua_aid_20261228",
+      "title": "彰化縣政府社會處：身心障礙者輔具費用補助",
+      "url": "https://www.chcg.gov.tw/DTO/social/06service/service01_con.aspx?data_id=25541&topsn=2434",
+      "claim": "彰化縣居家無障礙修繕申請須附施工前後照片及房屋證明，非自有房屋另附租約與屋主施工同意書；各縣市應確認。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：彰化縣居家無障礙修繕申請須附施工前後照片及房屋證明，非自有房屋另附租約與屋主施工同意書；各縣市應確認。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀彰化縣政府申辦說明，核對地方適用範圍。"
     }
   ],
-  "localization_changes": "依台灣制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定來源。",
+  "localization_changes": "核對臺灣繼承、保險及身障補助程序，釐清期限、資格與給付界線。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "服務資格及費用依個案與地方規定確認。"
+    "資格與服務依個案及地方政府核定，醫療事項由專業人員評估。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "51beb232937fac30972c529a28fd96bda951d5bdf44a6e967399a703a2c94912",
   "source_ids": [
     "access_aid",
-    "access_home"
+    "aid14_20261228",
+    "aid16_20261228",
+    "changhua_aid_20261228"
   ],
-  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "frequency_assessment": "輔具及居家改善需求因使用者與環境而異，補助件數不代表個人獲准機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待社福、醫療或法律專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "社福、醫療與法律"
+      "身心障礙福利",
+      "居家無障礙"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -69,9 +90,18 @@
   },
   "cost_time_benefit_assessment": "費用、等待及補助額度依項目和地方核定。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依現行法規及主管機關說明核對；駕照要點113年4月16日修正即日生效。",
+    "checked_at": "2026-12-28",
+    "assessment": "依各條法規及沿革核對。適用範圍及公布、施行日期見 legal_temporal_checks；個案仍須由主管機關或法律專業人員確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣法規與地方申辦情境核對。",
+  "legal_temporal_checks": [
+    {
+      "source_id": "aid14_20261228",
+      "published_at": "2022-10-20",
+      "effective_at": "2023-01-01",
+      "scope": "身心障礙者輔具費用補助辦法第14條及第16條"
+    }
+  ]
 }

@@ -1,34 +1,25 @@
 {
   "id": "TW-33-007",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch33/TW-33-007.md",
-  "target_sha256": "7d2362164d38358b1a954a3b0e22c39de6d2e5b323a5441c24a0ad5333869b8e",
-  "source_reviewed_sha256": "7d2362164d38358b1a954a3b0e22c39de6d2e5b323a5441c24a0ad5333869b8e",
-  "before_sha256": null,
-  "after_sha256": "7d2362164d38358b1a954a3b0e22c39de6d2e5b323a5441c24a0ad5333869b8e",
-  "source_bundle_path": "localization/tw-edition/sources/disability-access-support-20261219.json",
-  "source_bundle_sha256": "ede44a1a786f985e69640d828dd1fbe6c9c4037d0d59d4e2cb911a913a9632ed",
+  "target_sha256": "2daed7d8010743ef07799a530a2fc082683c26d55e9d86230a7b43fb293e5cca",
+  "source_reviewed_sha256": "2daed7d8010743ef07799a530a2fc082683c26d55e9d86230a7b43fb293e5cca",
+  "before_sha256": "7d2362164d38358b1a954a3b0e22c39de6d2e5b323a5441c24a0ad5333869b8e",
+  "after_sha256": "2daed7d8010743ef07799a530a2fc082683c26d55e9d86230a7b43fb293e5cca",
+  "source_bundle_path": "localization/tw-edition/sources/estate-disability-benefits-20261228.json",
+  "source_bundle_sha256": "7a9665c1fe94495fd51f1886a6d387b5d662419f5583abb6c078bfed3f3f48d3",
   "source_checks": [
-    {
-      "source_id": "ch24_disability",
-      "title": "我的E政府：身心障礙證明鑑定與需求評估",
-      "url": "https://www.gov.tw/News_Content_26_677435",
-      "claim": "依地方規定可由戶籍地公所或符合條件的線上管道提出鑑定需求；須經鑑定與需求評估，不是病名自動換證。",
-      "supporting_passage": "編者摘要：依地方規定可由戶籍地公所或符合條件的線上管道提出鑑定需求；須經鑑定與需求評估，不是病名自動換證。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
-    },
     {
       "source_id": "ch24_disability_process_law_20261121",
       "title": "全國法規資料庫：身心障礙者福利與服務需求評估及證明核發辦法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050050",
       "claim": "身心障礙證明申請、戶籍地公所受理、醫療鑑定、地方政府福利需求評估與核發的法定流程。",
       "supporting_passage": "編者摘要：身心障礙證明申請、戶籍地公所受理、醫療鑑定、地方政府福利需求評估與核發的法定流程。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "access_living",
@@ -36,32 +27,52 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050189",
       "claim": "生活補助須符合資格及財務審查，向戶籍地主管機關申請或轉介。",
       "supporting_passage": "編者摘要：生活補助須符合資格及財務審查，向戶籍地主管機關申請或轉介。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
+    },
+    {
+      "source_id": "disability7_20261228",
+      "title": "身心障礙者權益保障法第7條：需求評估",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=D0050046",
+      "claim": "地方主管機關依鑑定報告組成團隊，依障礙及生活需求等因素評估。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：地方主管機關依鑑定報告組成團隊，依障礙及生活需求等因素評估。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
+    },
+    {
+      "source_id": "disability14_20261228",
+      "title": "身心障礙者權益保障法第14條：證明效期與重新鑑定",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=D0050046",
+      "claim": "有期限證明於屆滿前九十日內申請；有正當理由須在屆滿前申請核可，得於屆滿後六十日內辦理。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：有期限證明於屆滿前九十日內申請；有正當理由須在屆滿前申請核可，得於屆滿後六十日內辦理。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依台灣制度獨立撰寫。",
-  "review_method": "重讀原題並核對指定來源。",
+  "localization_changes": "核對臺灣繼承、保險及身障補助程序，釐清期限、資格與給付界線。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
-    "服務資格及費用依個案與地方規定確認。"
+    "資格與服務依個案及地方政府核定，醫療事項由專業人員評估。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "44c192b5a12d1795b9aba10352f49df3a909abb1986d78d4056a3abb4f0f2b6c",
   "source_ids": [
-    "ch24_disability",
     "ch24_disability_process_law_20261121",
-    "access_living"
+    "access_living",
+    "disability7_20261228",
+    "disability14_20261228"
   ],
-  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "frequency_assessment": "證明效期及補助資格由法規與個別需求決定，申請件數不能代表個人獲准機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待社福、醫療或法律專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "社福、醫療與法律"
+      "身心障礙福利",
+      "行政程序"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -79,9 +90,18 @@
   },
   "cost_time_benefit_assessment": "費用、等待及補助額度依項目和地方核定。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依現行法規及主管機關說明核對；駕照要點113年4月16日修正即日生效。",
+    "checked_at": "2026-12-28",
+    "assessment": "依各條法規及沿革核對。適用範圍及公布、施行日期見 legal_temporal_checks；個案仍須由主管機關或法律專業人員確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣法規與地方申辦情境核對。",
+  "legal_temporal_checks": [
+    {
+      "source_id": "disability14_20261228",
+      "published_at": "2021-01-20",
+      "effective_at": "2021-01-22",
+      "scope": "身心障礙者權益保障法第14條"
+    }
+  ]
 }
