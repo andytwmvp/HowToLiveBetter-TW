@@ -93425,6 +93425,534 @@
       "source_bundle_path": "localization/tw-edition/sources/stalking-privacy-safety-20261229.json",
       "source_bundle_sha256": "3fe143e9524553049f6cdec201b9d37591f6a8de9eea46d2cad2e82b7c0af976",
       "source_reviewed_sha256": "63483a49cc08eb6be69e767f7bff59ea7e92dc0aebafe0aaad791c3a258d11d7"
+    },
+    {
+      "id": "TW-08-005",
+      "title": "收到刑事傳喚先確認身分並尋求法律協助",
+      "before_sha256": "d9ded51ba5374734123a46cf2d1668f3b1527c4cd3224bda0dd0be7e0576babe",
+      "after_sha256": "89dcc9915de796eb3af7fe2e52eba5aeda94be5757506f7328e83873dd044023",
+      "prior_revision": "995d4a18b8249c6a431936c247991c653aeaaffc",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2628aa916c69185d690532a4af933ff14f277034cc69995f6434a7c7c3fb5d81",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "d9ded51ba5374734123a46cf2d1668f3b1527c4cd3224bda0dd0be7e0576babe",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依刑事訴訟法及法扶檢警陪訊服務說明核對。",
+      "frequency_assessment": "通知或陪訊案件數無法推算個人涉案或受傳喚機率。",
+      "changes": "改用法扶申請服務頁，補充資格、電話及通知與傳票的區別。",
+      "source_ids": [
+        "justice_crim27",
+        "justice_crim95",
+        "justice_crim100_2",
+        "justice_crim71_1",
+        "laf_interrogation_service_20261229"
+      ],
+      "previous_source_ids": [
+        "justice_crim27",
+        "justice_crim95",
+        "justice_crim100_2",
+        "justice_laf",
+        "justice_crim71_1"
+      ],
+      "new_source_ids": [
+        "laf_interrogation_service_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "justice_laf",
+          "replacement_ids": [
+            "laf_interrogation_service_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "ed73f6b4fe7e9830564abad581ac1b5766c3bb539b8acf39688b63b8a685f807"
+        }
+      ],
+      "source_records_reused": [
+        "justice_crim27",
+        "justice_crim95",
+        "justice_crim100_2",
+        "justice_crim71_1"
+      ],
+      "source_checks": [
+        {
+          "source_id": "justice_crim27",
+          "title": "刑事訴訟法第27條：選任辯護人",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=C0010001",
+          "claim": "被告及受司法警察調查的犯罪嫌疑人得選任辯護人。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：被告及受司法警察調查的犯罪嫌疑人得選任辯護人。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_crim95",
+          "title": "刑事訴訟法第95條：訊問前告知事項",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=95&pcode=C0010001",
+          "claim": "告知罪名、緘默、選任辯護人及請求調查有利證據等權利。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：告知罪名、緘默、選任辯護人及請求調查有利證據等權利。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_crim100_2",
+          "title": "刑事訴訟法第100條之2：司法警察詢問",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=100-2&pcode=C0010001",
+          "claim": "本章規定於司法警察官或司法警察詢問犯罪嫌疑人時準用。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：本章規定於司法警察官或司法警察詢問犯罪嫌疑人時準用。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_crim71_1",
+          "title": "刑事訴訟法第71條之1：警察通知到場",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=71-1&pcode=C0010001",
+          "claim": "合法通知無正當理由不到場，司法警察得報請檢察官核發拘票。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：合法通知無正當理由不到場，司法警察得報請檢察官核發拘票。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "laf_interrogation_service_20261229",
+          "title": "法律扶助基金會：檢警訊問律師到場陪同服務",
+          "url": "https://www.laf.org.tw/service-project-detail/19",
+          "claim": "專案依身分及案件條件提供免費陪訊，電話02-2559-2119全天服務，部分地區有服務限制。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：專案依身分及案件條件提供免費陪訊，電話02-2559-2119全天服務，部分地區有服務限制。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案適用及服務資格須另行確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-005 -->\n\n# 收到刑事傳喚先確認身分並尋求法律協助\n\n## 確認傳喚並保留資料\n\n收到通知先透過機關公開電話確認承辦單位、案號、到場時間及身分。合法通知的犯罪嫌疑人無正當理由不到場，可能由警方報請檢察官核發拘票。有困難時及早聯絡承辦單位詢問改期方式。保留通知、對話與相關文件，不刪改資料，也不要私下施壓要求他人改口。\n\n## 詢問辯護人與陳述權利\n\n被告及受司法警察調查的犯罪嫌疑人可選任辯護人。可詢問法扶是否符合檢警偵訊律師陪同專案資格，專線為02-2559-2119。犯罪嫌疑人與被告接受詢問或訊問時，可詢問罪名、保持緘默及請求調查有利證據。筆錄確認無誤再簽名，有誤要求更正。\n\n## 參考資料\n\n- [刑事訴訟法第27條：選任辯護人](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=C0010001)\n- [刑事訴訟法第95條：訊問前告知事項](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=95&pcode=C0010001)\n- [刑事訴訟法第100條之2：司法警察詢問](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=100-2&pcode=C0010001)\n- [法律扶助基金會：檢警偵訊律師陪同專案](https://www.laf.org.tw/lawyer-hire-detail/3)\n- [刑事訴訟法第71條之1：警察通知到場](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=71-1&pcode=C0010001)\n",
+      "body": "<!-- TW-ID: TW-08-005 -->\n\n# 收到刑事傳喚先確認身分並尋求法律協助\n\n## 確認通知並保留資料\n\n收到通知先透過機關公開電話確認承辦單位、案號、到場時間及身分。法院或檢察官的傳票與警方通知書有不同程序。犯罪嫌疑人經合法通知，無正當理由不到場，警方可能報請檢察官核發拘票。有困難時及早聯絡承辦單位詢問改期方式。保留通知與相關文件。\n\n## 詢問辯護人與陳述權利\n\n被告及犯罪嫌疑人可依法選任辯護人。接受詢問時可詢問罪名、保持緘默並請求調查有利證據。筆錄確認符合自己的陳述再簽名，有誤可要求更正。\n\n法律扶助基金會檢警陪訊專線02-2559-2119全天受理申請。免費服務須符合身心障礙、原住民或特定案件等專案條件，部分地區服務範圍有限。可先電話詢問資格，準備所在機關、案由及承辦人聯絡方式。\n\n## 參考資料\n\n- [刑事訴訟法第27條：選任辯護人](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=C0010001)\n- [刑事訴訟法第95條：訊問前告知事項](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=95&pcode=C0010001)\n- [刑事訴訟法第100條之2：司法警察詢問](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=100-2&pcode=C0010001)\n- [刑事訴訟法第71條之1：警察通知到場](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=71-1&pcode=C0010001)\n- [法律扶助基金會：檢警訊問律師到場陪同服務](https://www.laf.org.tw/service-project-detail/19)\n",
+      "review_path": "localization/reviews/TW-08-005.json",
+      "review_sha256": "0efe31ca97ec7efde7b6953c8cd492fd98a924c5f52011d52763e03549b9c880",
+      "source_bundle_path": "localization/tw-edition/sources/criminal-civil-procedure-20261229.json",
+      "source_bundle_sha256": "7fba94eb0a19ec1e90c6bf1a0694d59837b3db03fad92bb05c3e08a6681c820a",
+      "source_reviewed_sha256": "89dcc9915de796eb3af7fe2e52eba5aeda94be5757506f7328e83873dd044023"
+    },
+    {
+      "id": "TW-08-006",
+      "title": "涉及刑事案件時認識自首與追訴期限",
+      "before_sha256": "6d021f6e3f5cc495ade09c431eb359c165ed55741af8d7700f465a843c60f640",
+      "after_sha256": "db68cf54ae148e5a588403b3acc2e6d4367688ddafe5f6339a230a933a493311",
+      "prior_revision": "995d4a18b8249c6a431936c247991c653aeaaffc",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f72396e44b101bb33e60f16b3668f45e2ae95fa83fc6efc6fb6d5fcb42800881",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "6d021f6e3f5cc495ade09c431eb359c165ed55741af8d7700f465a843c60f640",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依刑法第62、80、83條及司法院自首說明核對。",
+      "frequency_assessment": "追訴期間為法律規定，不能用刑案件數推算個人被追訴的機率。",
+      "changes": "補充時效停止與自首個案條件，保留緊急救護優先。",
+      "source_ids": [
+        "justice_crim62",
+        "justice_crim80",
+        "justice_crim27",
+        "justice_court_selfreport",
+        "justice_crim83"
+      ],
+      "previous_source_ids": [
+        "justice_crim62",
+        "justice_crim80",
+        "justice_crim27",
+        "justice_laf",
+        "justice_court_selfreport",
+        "justice_crim83"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "justice_laf",
+          "replacement_ids": [],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "ed73f6b4fe7e9830564abad581ac1b5766c3bb539b8acf39688b63b8a685f807"
+        }
+      ],
+      "source_records_reused": [
+        "justice_crim62",
+        "justice_crim80",
+        "justice_crim27",
+        "justice_court_selfreport",
+        "justice_crim83"
+      ],
+      "source_checks": [
+        {
+          "source_id": "justice_crim62",
+          "title": "中華民國刑法第62條：自首",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=62&pcode=C0000001",
+          "claim": "對未發覺之罪自首而受裁判者得減刑，特別規定另依其規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：對未發覺之罪自首而受裁判者得減刑，特別規定另依其規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_crim80",
+          "title": "中華民國刑法第80條：追訴權時效",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=80&pcode=C0000001",
+          "claim": "追訴權期間依最重本刑區分，起算及例外另有規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：追訴權期間依最重本刑區分，起算及例外另有規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_crim27",
+          "title": "刑事訴訟法第27條：選任辯護人",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=C0010001",
+          "claim": "被告及受司法警察調查的犯罪嫌疑人得選任辯護人。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：被告及受司法警察調查的犯罪嫌疑人得選任辯護人。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_court_selfreport",
+          "title": "司法院：刑事程序與自首",
+          "url": "https://www.judicial.gov.tw/tw/cp-81-57046-5ef7d-1.html",
+          "claim": "自首須在犯罪未發覺前向該管公務員申告犯罪事實並接受裁判。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：自首須在犯罪未發覺前向該管公務員申告犯罪事實並接受裁判。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_crim83",
+          "title": "中華民國刑法第83條：追訴權時效停止",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=83&pcode=C0000001",
+          "claim": "起訴、依法停止偵查或逃匿通緝等情形影響追訴權時效進行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：起訴、依法停止偵查或逃匿通緝等情形影響追訴權時效進行。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案適用及服務資格須另行確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-006 -->\n\n# 涉及刑事案件時認識自首與追訴期限\n\n## 先確保安全並尋求法律協助\n\n有人受傷先打119，現場有立即危險打110。保留相關資料，儘速詢問律師如何依法處理。向有偵查犯罪職權的機關或人員陳報尚未發覺的犯罪，並接受裁判，才可能符合自首條件。法院得減輕其刑，個案另有特別規定，沒有一律適用的減刑比例。\n\n## 期限依罪名及起算條件判斷\n\n追訴權期間依罪名最重本刑等條件而異，持續行為及特定犯罪另有起算或不計期間規定。不要自行推算已過期就不處理。律師可依行為時間與案件進度評估。\n\n## 參考資料\n\n- [中華民國刑法第62條：自首](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=62&pcode=C0000001)\n- [中華民國刑法第80條：追訴權時效](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=80&pcode=C0000001)\n- [刑事訴訟法第27條：選任辯護人](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=C0010001)\n- [法律扶助基金會：檢警偵訊律師陪同專案](https://www.laf.org.tw/lawyer-hire-detail/3)\n- [司法院：刑事程序與自首](https://www.judicial.gov.tw/tw/cp-81-57046-5ef7d-1.html)\n- [中華民國刑法第83條：追訴權時效停止](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=83&pcode=C0000001)\n",
+      "body": "<!-- TW-ID: TW-08-006 -->\n\n# 涉及刑事案件時認識自首與追訴期限\n\n## 先確保安全並尋求法律協助\n\n有人受傷需要緊急救護時打119，現場有立即危險打110。保留相關資料，儘速詢問律師如何依法處理。向有偵查犯罪職權的機關或人員陳報尚未發覺的犯罪並接受裁判，才可能符合自首條件。刑法規定得減輕其刑，特別規定另依其規定。\n\n## 期限依罪名與程序判斷\n\n追訴權期間依罪名最重本刑等條件而異，持續行為及特定犯罪另有起算或不計期間規定。起訴、依法停止偵查或通緝等也可能影響時效進行。請律師依行為時間、適用法律與案件進度確認，避免自行認定已過期。\n\n## 參考資料\n\n- [中華民國刑法第62條：自首](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=62&pcode=C0000001)\n- [中華民國刑法第80條：追訴權時效](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=80&pcode=C0000001)\n- [刑事訴訟法第27條：選任辯護人](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=C0010001)\n- [司法院：刑事程序與自首](https://www.judicial.gov.tw/tw/cp-81-57046-5ef7d-1.html)\n- [中華民國刑法第83條：追訴權時效停止](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=83&pcode=C0000001)\n",
+      "review_path": "localization/reviews/TW-08-006.json",
+      "review_sha256": "80dd46bf5a0facd222018c41bed339f086cdf4a243368bee43b3594fc580ffbc",
+      "source_bundle_path": "localization/tw-edition/sources/criminal-civil-procedure-20261229.json",
+      "source_bundle_sha256": "7fba94eb0a19ec1e90c6bf1a0694d59837b3db03fad92bb05c3e08a6681c820a",
+      "source_reviewed_sha256": "db68cf54ae148e5a588403b3acc2e6d4367688ddafe5f6339a230a933a493311"
+    },
+    {
+      "id": "TW-08-019",
+      "title": "確認民事請求權期限並及早求助",
+      "before_sha256": "58db42d7c72d34f11f26656db7184ef2ac52b197173ed0c8aa21a407532e5cac",
+      "after_sha256": "7d3a41cd0326553de62b0e1abc062cea03d51d64494dfc6e9281364b3ee6ed9d",
+      "prior_revision": "995d4a18b8249c6a431936c247991c653aeaaffc",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1a9e30aac8bc53261210f518b5651b683303cf087590d35a95c00c08c45bc024",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "58db42d7c72d34f11f26656db7184ef2ac52b197173ed0c8aa21a407532e5cac",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依民法第125至130、133、197條及勞動部調解資訊核對。",
+      "frequency_assessment": "法定時效期間不是民事爭議的發生率。",
+      "changes": "補充調解不成立的時效效果，避免誤以為申請調解即可永久保全權利。",
+      "source_ids": [
+        "justice_civil125",
+        "justice_civil126",
+        "justice_civil197",
+        "justice_civil128",
+        "justice_civil129",
+        "justice_civil130",
+        "lafphone",
+        "justice_mol_mediation",
+        "civil_mediation_limit_20261229"
+      ],
+      "previous_source_ids": [
+        "justice_civil125",
+        "justice_civil126",
+        "justice_civil197",
+        "justice_civil128",
+        "justice_civil129",
+        "justice_civil130",
+        "lafphone",
+        "justice_mol_mediation"
+      ],
+      "new_source_ids": [
+        "civil_mediation_limit_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "justice_civil125",
+        "justice_civil126",
+        "justice_civil197",
+        "justice_civil128",
+        "justice_civil129",
+        "justice_civil130",
+        "lafphone",
+        "justice_mol_mediation"
+      ],
+      "source_checks": [
+        {
+          "source_id": "justice_civil125",
+          "title": "民法第125條：一般消滅時效",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=125&pcode=B0000001",
+          "claim": "請求權一般為15年，法律另定較短期間者從其規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：請求權一般為15年，法律另定較短期間者從其規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_civil126",
+          "title": "民法第126條：定期給付時效",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=126&pcode=B0000001",
+          "claim": "一年或不及一年之定期給付債權各期請求權為5年。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：一年或不及一年之定期給付債權各期請求權為5年。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_civil197",
+          "title": "民法第197條：侵權損害賠償時效",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=197&pcode=B0000001",
+          "claim": "侵權賠償自知有損害及賠償義務人起2年，行為時起逾10年亦同。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：侵權賠償自知有損害及賠償義務人起2年，行為時起逾10年亦同。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_civil128",
+          "title": "民法第128條：時效起算",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=128&pcode=B0000001",
+          "claim": "消滅時效自請求權可行使時起算，另有不作為請求權規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：消滅時效自請求權可行使時起算，另有不作為請求權規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_civil129",
+          "title": "民法第129條：時效中斷",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=129&pcode=B0000001",
+          "claim": "請求、承認、起訴及法定同效事項可中斷時效。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：請求、承認、起訴及法定同效事項可中斷時效。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_civil130",
+          "title": "民法第130條：請求後起訴",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=130&pcode=B0000001",
+          "claim": "因請求中斷時效者，請求後六個月內不起訴視為不中斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：因請求中斷時效者，請求後六個月內不起訴視為不中斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "lafphone",
+          "title": "法律扶助基金會：全國專線分機",
+          "url": "https://www.laf.org.tw/tel-ext",
+          "claim": "412-8518手機加02；法律諮詢、分會申請與檢警訊問陪同有不同分機及時段，不將特定全天服務泛化成全部申請24小時有人受理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：412-8518手機加02；法律諮詢、分會申請與檢警訊問陪同有不同分機及時段，不將特定全天服務泛化成全部申請24小時有人受理。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "justice_mol_mediation",
+          "title": "勞動部：勞資爭議調解、仲裁與訴訟扶助",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/81778/81802/81951/post",
+          "claim": "勞工或雇主可向勞務提供地地方主管機關申請免費調解，須填申請書。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：勞工或雇主可向勞務提供地地方主管機關申請免費調解，須填申請書。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "civil_mediation_limit_20261229",
+          "title": "民法第133條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=133&pcode=B0000001",
+          "claim": "調解撤回、駁回或不成立等法定情形，時效視為不中斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：調解撤回、駁回或不成立等法定情形，時效視為不中斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案適用及服務資格須另行確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-019 -->\n\n# 確認民事請求權期限並及早求助\n\n## 先整理日期與請求內容\n\n保留契約、薪資紀錄、對話及損害證明，記下事件發生、得知損害及對方身分的日期。民法一般請求權時效為15年，法律另有較短規定時依其規定。定期給付各期請求權通常為5年，侵權賠償另有知悉損害及賠償義務人起2年、行為起10年的規定。\n\n## 不要等到期限將屆才處理\n\n起算通常從請求權可行使時起，個別請求及特別法可能不同。請求、承認或起訴等可能影響時效，因請求而中斷時效者，若請求後六個月內不起訴，視為不中斷。勞工或雇主可向勞務提供地的地方勞工主管機關申請免費調解。可先填調解申請書並檢附資料，另請律師確認各項期限。\n\n## 參考資料\n\n- [民法第125條：一般消滅時效](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=125&pcode=B0000001)\n- [民法第126條：定期給付時效](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=126&pcode=B0000001)\n- [民法第197條：侵權損害賠償時效](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=197&pcode=B0000001)\n- [民法第128條：時效起算](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=128&pcode=B0000001)\n- [民法第129條：時效中斷](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=129&pcode=B0000001)\n- [民法第130條：請求後起訴](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=130&pcode=B0000001)\n- [法律扶助基金會：全國專線分機](https://www.laf.org.tw/tel-ext)\n- [勞動部：勞資爭議調解、仲裁與訴訟扶助](https://www.mol.gov.tw/1607/28162/28296/81778/81802/81951/post)\n",
+      "body": "<!-- TW-ID: TW-08-019 -->\n\n# 確認民事請求權期限並及早求助\n\n## 先整理日期與請求內容\n\n保留契約、薪資紀錄、對話及損害證明，記下事件發生、得知損害及賠償義務人的日期。民法一般請求權時效為15年，法律另有較短規定時依其規定。定期給付各期請求權通常為5年，侵權賠償另有知悉損害及賠償義務人起2年、行為起10年的規定。\n\n## 不要等到期限將屆才處理\n\n起算通常從請求權可行使時起。請求、承認或起訴可能中斷時效，因請求而中斷者，若請求後六個月內不起訴，視為不中斷。調解撤回、駁回或不成立等情形也可能視為不中斷。個別請求與特別法可能有不同規定，及早請律師確認期限。\n\n勞資爭議可向勞務提供地的地方勞工主管機關申請調解。調解與其他程序對時效的影響需依個案確認。\n\n## 參考資料\n\n- [民法第125條：一般消滅時效](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=125&pcode=B0000001)\n- [民法第126條：定期給付時效](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=126&pcode=B0000001)\n- [民法第197條：侵權損害賠償時效](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=197&pcode=B0000001)\n- [民法第128條：時效起算](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=128&pcode=B0000001)\n- [民法第129條：時效中斷](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=129&pcode=B0000001)\n- [民法第130條：請求後起訴](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=130&pcode=B0000001)\n- [法律扶助基金會：全國專線分機](https://www.laf.org.tw/tel-ext)\n- [勞動部：勞資爭議調解、仲裁與訴訟扶助](https://www.mol.gov.tw/1607/28162/28296/81778/81802/81951/post)\n- [民法第133條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=133&pcode=B0000001)\n",
+      "review_path": "localization/reviews/TW-08-019.json",
+      "review_sha256": "6185eec8b75619a5144524292ea011f6ebb6def2b8d1e9202f63348a7821c997",
+      "source_bundle_path": "localization/tw-edition/sources/criminal-civil-procedure-20261229.json",
+      "source_bundle_sha256": "7fba94eb0a19ec1e90c6bf1a0694d59837b3db03fad92bb05c3e08a6681c820a",
+      "source_reviewed_sha256": "7d3a41cd0326553de62b0e1abc062cea03d51d64494dfc6e9281364b3ee6ed9d"
+    },
+    {
+      "id": "TW-09-015",
+      "title": "催討債務不可限制他人自由",
+      "before_sha256": "e5cbfbf5828dcee5ced2468f6292e1b1dda26e296b8298b985f701d96e697209",
+      "after_sha256": "2e6d611210ad61df4ce006f9cc443908dcb1a27adb7fc2f796be251f12b99a75",
+      "prior_revision": "995d4a18b8249c6a431936c247991c653aeaaffc",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "472f55f6ab4753a50318711da8062229d37c865b53176125a5f9c88436d6a5bb",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "e5cbfbf5828dcee5ced2468f6292e1b1dda26e296b8298b985f701d96e697209",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依刑法第302、304、305條及司法院支付命令說明核對。",
+      "frequency_assessment": "拘禁及恐嚇案件數不能推算債務糾紛演變為暴力的機率。",
+      "changes": "補充刑法具體條文及支付命令異議與合法求助。",
+      "source_ids": [
+        "tw09_paymentorder",
+        "criminal_liberty_20261229",
+        "criminal_coercion_20261229",
+        "criminal_threat_20261229",
+        "lafphone"
+      ],
+      "previous_source_ids": [
+        "criminal",
+        "tw09_protection",
+        "tw09_paymentorder"
+      ],
+      "new_source_ids": [
+        "criminal_liberty_20261229",
+        "criminal_coercion_20261229",
+        "criminal_threat_20261229",
+        "lafphone"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "criminal",
+          "replacement_ids": [
+            "criminal_liberty_20261229",
+            "criminal_coercion_20261229",
+            "criminal_threat_20261229",
+            "lafphone"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "1e13fc75f9e2d907fb564ac42f68f1f6e801363f4524929181ac67aa5c63a992"
+        },
+        {
+          "id": "tw09_protection",
+          "replacement_ids": [
+            "criminal_liberty_20261229",
+            "criminal_coercion_20261229",
+            "criminal_threat_20261229",
+            "lafphone"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "585b572eddb74654051af39b5cec9fb18f036ab098fb200b5d5a4db774ed5ca2"
+        }
+      ],
+      "source_records_reused": [
+        "tw09_paymentorder"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw09_paymentorder",
+          "title": "司法院：支付命令",
+          "url": "https://www.judicial.gov.tw/tw/cp-1450-1785-e18e0-1.html",
+          "claim": "債權人聲請支付命令須釋明原因事實並提出文件，債務人可依法異議。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：債權人聲請支付命令須釋明原因事實並提出文件，債務人可依法異議。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "criminal_liberty_20261229",
+          "title": "刑法第302條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=302&pcode=C0000001",
+          "claim": "私行拘禁或以其他非法方法剝奪行動自由有刑責。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：私行拘禁或以其他非法方法剝奪行動自由有刑責。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "criminal_coercion_20261229",
+          "title": "刑法第304條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=304&pcode=C0000001",
+          "claim": "以強暴脅迫使人行無義務之事或妨害權利行使有刑責。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：以強暴脅迫使人行無義務之事或妨害權利行使有刑責。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "criminal_threat_20261229",
+          "title": "刑法第305條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=305&pcode=C0000001",
+          "claim": "以加害生命、身體、自由、名譽或財產之事恐嚇致生危害於安全有刑責。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：以加害生命、身體、自由、名譽或財產之事恐嚇致生危害於安全有刑責。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "lafphone",
+          "title": "法律扶助基金會：全國專線分機",
+          "url": "https://www.laf.org.tw/tel-ext",
+          "claim": "412-8518手機加02；法律諮詢、分會申請與檢警訊問陪同有不同分機及時段，不將特定全天服務泛化成全部申請24小時有人受理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：412-8518手機加02；法律諮詢、分會申請與檢警訊問陪同有不同分機及時段，不將特定全天服務泛化成全部申請24小時有人受理。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案法律及醫療情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律、兒少保護或醫療專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-09-015 -->\n\n# 催討債務不可限制他人自由\n\n## 遇到威脅先求安全\n\n即使對方欠款，也不可把人扣在住處、限制離開或用威脅逼迫還款。若有人遭限制自由或有立即危險，先打110。安全時保留借據、對話及付款紀錄，不要自行對質。\n\n## 透過合法程序處理\n\n刑法第302條規範非法剝奪行動自由，第304、305條另涉及強制及恐嚇危害安全。是否成立犯罪須依具體行為判斷。債權人可整理契約及催告紀錄，向法律扶助基金會或律師詢問調解、支付命令或訴訟途徑。程序費用與時間依請求及案件而異。\n\n## 參考資料\n\n- [全國法規資料庫：中華民國刑法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n- [衛福部：113保護專線介紹](https://dep.mohw.gov.tw/DOPS/fp-1183-6499-105.html)\n\n- [司法院：支付命令](https://www.judicial.gov.tw/tw/cp-1450-1785-e18e0-1.html)\n",
+      "body": "<!-- TW-ID: TW-09-015 -->\n\n# 催討債務不可限制他人自由\n\n## 遇到威脅先求安全\n\n即使對方欠款，也不可把人扣在住處、限制離開或用威脅逼迫還款。若有人遭限制自由或有立即危險，先打110。安全時保留借據、對話及付款紀錄，避免自行對質。\n\n## 透過合法程序處理\n\n刑法第302條規範非法剝奪行動自由，第304、305條另涉及強制及恐嚇危害安全。是否成立犯罪須依具體行為判斷。\n\n債權人可整理契約與催告紀錄，向法律扶助基金會或律師詢問調解、支付命令或訴訟。支付命令須向法院聲請並說明請求原因；債務人收到後有法定異議期間。程序費用與時間依案件而異。\n\n## 參考資料\n\n- [司法院：支付命令](https://www.judicial.gov.tw/tw/cp-1450-1785-e18e0-1.html)\n- [刑法第302條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=302&pcode=C0000001)\n- [刑法第304條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=304&pcode=C0000001)\n- [刑法第305條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=305&pcode=C0000001)\n- [法律扶助基金會：全國專線分機](https://www.laf.org.tw/tel-ext)\n",
+      "review_path": "localization/reviews/TW-09-015.json",
+      "review_sha256": "52f3007e40e91da45e9a0f6de724b31647b12c3adca6122ad09a7c79e2e2752a",
+      "source_bundle_path": "localization/tw-edition/sources/criminal-civil-procedure-20261229.json",
+      "source_bundle_sha256": "7fba94eb0a19ec1e90c6bf1a0694d59837b3db03fad92bb05c3e08a6681c820a",
+      "source_reviewed_sha256": "2e6d611210ad61df4ce006f9cc443908dcb1a27adb7fc2f796be251f12b99a75"
     }
   ],
   "reader_copy_cleanups": [
