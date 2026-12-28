@@ -86738,6 +86738,472 @@
       "source_bundle_path": "localization/tw-edition/sources/estate-disability-benefits-20261228.json",
       "source_bundle_sha256": "7a9665c1fe94495fd51f1886a6d387b5d662419f5583abb6c078bfed3f3f48d3",
       "source_reviewed_sha256": "b3c7668cbf9dc5908906007d3b0eabd5be73518ba33265fda92d639963949dc6"
+    },
+    {
+      "id": "TW-29-002",
+      "title": "接獲重病診斷可邀信任的人陪診，先確認治療時程",
+      "before_sha256": "9e3b64ead5f5fd0b4fc3bebd609012cad7558da72fec52b24b53ddeab4fbaf20",
+      "after_sha256": "ab219094760f05476b9b916a01fb35571d28fc2b27f3808064a6e6f1c0a67c37",
+      "prior_revision": "8e32ee84bf3fcfe1f7dbad48da3ebb8ed8046c1b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2fe9f66600c6bfe3765122eaa3cce2f41b9ed518c8cadd758a066be06419a6dc",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "9e3b64ead5f5fd0b4fc3bebd609012cad7558da72fec52b24b53ddeab4fbaf20",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣醫療、心理支持或交通服務情境核對。",
+      "frequency_assessment": "各疾病與病況的急迫性不同，無適用所有重病診斷者的陪診發生率。",
+      "changes": "核對就醫、哀傷支持與身障交通權益，補強適用條件及實際求助流程。",
+      "source_ids": [
+        "cancer_quality3_20261228",
+        "tw29_mohw_family",
+        "patient5_20261228",
+        "med71_20261228"
+      ],
+      "previous_source_ids": [
+        "tw29_mohw_cancer",
+        "tw29_mohw_family"
+      ],
+      "new_source_ids": [
+        "cancer_quality3_20261228",
+        "patient5_20261228",
+        "med71_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw29_mohw_cancer",
+          "replacement_ids": [
+            "cancer_quality3_20261228",
+            "patient5_20261228",
+            "med71_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "c094a1456761d5fc1a7a3233fb7196c9a3ea72f550caa9fbc1dcb0e9f6a3e7cf"
+        }
+      ],
+      "source_records_reused": [
+        "tw29_mohw_family"
+      ],
+      "source_checks": [
+        {
+          "source_id": "cancer_quality3_20261228",
+          "title": "癌症診療品質保證措施準則第2、3條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070016",
+          "claim": "一百床以上且提供癌症篩檢、診斷及治療的醫院應提供病友支持等服務，未提供的服務應設轉介系統。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：一百床以上且提供癌症篩檢、診斷及治療的醫院應提供病友支持等服務，未提供的服務應設轉介系統。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw29_mohw_family",
+          "title": "衛福部：癌友家庭照護支持",
+          "url": "https://www.mohw.gov.tw/cp-6650-79129-1.html",
+          "claim": "癌症診療可結合心理需求與家庭支持。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：癌症診療可結合心理需求與家庭支持。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "patient5_20261228",
+          "title": "病人自主權利法第5條：病情告知",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=L0020189",
+          "claim": "醫療機構或醫師應以適當時機及方式告知本人病情、處置、用藥、預後等；本人未明示反對時得告知關係人。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：醫療機構或醫師應以適當時機及方式告知本人病情、處置、用藥、預後等；本人未明示反對時得告知關係人。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "med71_20261228",
+          "title": "醫療法第71條：病歷複製本",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=71&pcode=L0020021",
+          "claim": "病人要求病歷複製本或必要時中文摘要，費用由病人負擔。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：病人要求病歷複製本或必要時中文摘要，費用由病人負擔。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "cancer_quality3_20261228",
+          "published_at": "2005-03-10",
+          "effective_at": "2005-03-12",
+          "scope": "準則第2、3條，訂定發布全文並自發布日施行"
+        },
+        {
+          "source_id": "patient5_20261228",
+          "published_at": "2016-01-06",
+          "effective_at": "2019-01-06",
+          "scope": "病人自主權利法第5條"
+        },
+        {
+          "source_id": "med71_20261228",
+          "published_at": "2004-04-28",
+          "effective_at": "2004-04-30",
+          "scope": "醫療法第71條，全文修正公布施行"
+        }
+      ],
+      "limits": [
+        "急迫治療不可延誤，陪診依病人意願。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療與法規"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-29-002 -->\n\n# 接獲重病診斷可邀信任的人陪診，先確認治療時程\n\n## 先確認是否需要立即治療\n\n接獲重大疾病診斷時，請醫療團隊說明診斷、尚待確認的檢查、治療選項與急迫性。若需緊急處置，依醫療團隊安排，不要為等親友陪同而延誤。\n\n## 整理問題與支持\n\n可依本人意願邀請信任的人陪診，記下醫師說明及下次回診時間。癌症病人可詢問院內個案管理、心理支持或社工轉介。其他重大疾病的服務依院所及病況而異。\n\n非急迫的大額支出或不可逆決定可先了解選項，必要時詢問第二意見。\n\n## 參考資料\n\n- [衛福部：癌症診療品質保證措施準則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070016)\n- [衛福部：癌友家庭照護支持](https://www.mohw.gov.tw/cp-6650-79129-1.html)\n",
+      "body": "<!-- TW-ID: TW-29-002 -->\n\n# 接獲重病診斷可邀信任的人陪診，先確認治療時程\n\n## 先問清楚是否需要立即處置\n\n請醫療團隊說明已確定與尚待確認的診斷、下一步檢查、治療選項及何時必須決定。若醫師判斷需要緊急處置，先依安排就醫，不要為等陪診或第二意見延誤。\n\n## 依本人意願安排陪診\n\n可邀信任的人陪同、記下問題與回診日期。病情與治療資訊應依適當方式告知病人本人，未明示反對時也得告知關係人。若不想讓家人知道，可先向醫療團隊說明。\n\n## 需要第二意見時準備資料\n\n非急迫的治療選擇可詢問第二意見，先確認可等待多久。病人可向原院所要求病歷複製本，必要時提供中文摘要，費用由病人負擔。影像、病理資料如何申請及處理時間請洽院所。符合準則定義的一百床以上癌症防治醫院應提供病友支持等服務，未提供的項目應設轉介系統。\n\n## 參考資料\n\n- [癌症診療品質保證措施準則第2、3條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070016)\n- [衛福部：癌友家庭照護支持](https://www.mohw.gov.tw/cp-6650-79129-1.html)\n- [病人自主權利法第5條：病情告知](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=L0020189)\n- [醫療法第71條：病歷複製本](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=71&pcode=L0020021)\n",
+      "review_path": "localization/reviews/TW-29-002.json",
+      "review_sha256": "ce525ef1534c133e862445b1b496c81f04d46fe1574ff9e41b3a6ab9923ab3bd",
+      "source_bundle_path": "localization/tw-edition/sources/grief-family-transport-20261228.json",
+      "source_bundle_sha256": "9df0190eff9026a720fd4c281e75c5b97da6d23a829e821b169fbbe4baebd306",
+      "source_reviewed_sha256": "ab219094760f05476b9b916a01fb35571d28fc2b27f3808064a6e6f1c0a67c37"
+    },
+    {
+      "id": "TW-29-004",
+      "title": "親友因意外、暴力或自殺離世，可依需要尋求哀傷支持",
+      "before_sha256": "abe2a3cd75a220056ad378bc11d7d812b418c7f197f4c514a246fefc944c958b",
+      "after_sha256": "fc662a65c930bc09bd27ca3d36e8170ffb5cb68c23aba17b39be6392590ee111",
+      "prior_revision": "8e32ee84bf3fcfe1f7dbad48da3ebb8ed8046c1b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e6e0c422137b7deb713d049814d7ed48a93b36e95ff4a03cfd0e48f39e9180b1",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "abe2a3cd75a220056ad378bc11d7d812b418c7f197f4c514a246fefc944c958b",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣醫療、心理支持或交通服務情境核對。",
+      "frequency_assessment": "自殺親友關懷手冊描述可能反應，無可據以推算臺灣個人哀傷或自傷機率的分母。",
+      "changes": "核對就醫、哀傷支持與身障交通權益，補強適用條件及實際求助流程。",
+      "source_ids": [
+        "tw29_mohw_survivors",
+        "tw29_mohw_grief",
+        "tw28_mohw_1925",
+        "mental_resources_20261228",
+        "victim_support_20261228"
+      ],
+      "previous_source_ids": [
+        "tw29_mohw_survivors",
+        "tw29_mohw_grief",
+        "tw28_mohw_1925"
+      ],
+      "new_source_ids": [
+        "mental_resources_20261228",
+        "victim_support_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw29_mohw_survivors",
+        "tw29_mohw_grief",
+        "tw28_mohw_1925"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw29_mohw_survivors",
+          "title": "衛福部：自殺親友關懷手冊",
+          "url": "https://www.mohw.gov.tw/dl-61922-828dd436-becd-4dc3-9b13-e30d56e496a3.html",
+          "claim": "哀傷歷程因人而異，親友可依需求提供傾聽與實際協助。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：哀傷歷程因人而異，親友可依需求提供傾聽與實際協助。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw29_mohw_grief",
+          "title": "衛福部：災難心理重建Q&A",
+          "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html",
+          "claim": "創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw28_mohw_1925",
+          "title": "衛福部：諮詢服務專線",
+          "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
+          "claim": "1925安心專線提供全天心理支持。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：1925安心專線提供全天心理支持。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "mental_resources_20261228",
+          "title": "衛福部：心理健康資源彙整表",
+          "url": "https://dep.mohw.gov.tw/domhaoh/fp-328-88642-107.html",
+          "claim": "1925提供免費全天心理支持；社區心理衛生中心可提供諮商或轉介，服務時段洽所在地。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：1925提供免費全天心理支持；社區心理衛生中心可提供諮商或轉介，服務時段洽所在地。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "victim_support_20261228",
+          "title": "法務部：保護服務內容",
+          "url": "https://www.moj.gov.tw/2204/2498/2500/2502/11728/",
+          "claim": "犯罪被害人保護協會及分會依需求提供協助，服務專線0800-005-850，補助須經評估。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：犯罪被害人保護協會及分會依需求提供協助，服務專線0800-005-850，補助須經評估。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "支持需求與症狀因人而異。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療與法規"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-29-004 -->\n\n# 親友因意外或自殺離世，可依需要尋求哀傷支持\n\n## 先照顧眼前安全\n\n親友因意外或自殺離世後，可能出現震驚、自責、憤怒或失眠。若自己或身邊的人有立即傷害自己的危險，請陪伴並撥119或到急診。需要心理支持可撥1925安心專線。\n\n## 依需求找人協助\n\n可以請信任的人協助餐食、照顧孩子或處理必要事務。想談時找願意傾聽的人，不必勉強述說經過。若困擾明顯影響生活，可聯絡所在地衛生局或至身心科評估。心理諮商的費用及補助依服務方案而異。\n\n## 參考資料\n\n- [衛福部：自殺親友關懷手冊](https://www.mohw.gov.tw/dl-61922-828dd436-becd-4dc3-9b13-e30d56e496a3.html)\n- [衛福部：災難心理重建Q&A](https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html)\n- [衛福部：諮詢服務專線](https://www.mohw.gov.tw/cp-23-135-1.html)\n",
+      "body": "<!-- TW-ID: TW-29-004 -->\n\n# 親友因意外、暴力或自殺離世，可依需要尋求哀傷支持\n\n## 先確保眼前安全\n\n突然失去親友後，可能震驚、自責、憤怒或睡不好。若自己或身邊的人有立即傷害自己的危險，請在安全情況下陪伴，撥119或就近急診。1925安心專線提供全天免費心理支持，緊急時仍應直接求救。\n\n## 讓親友幫忙處理眼前的事\n\n可請信任的人協助備餐、照顧孩子或整理必要事務。想談時找願意傾聽的人，不必勉強說明死亡細節，也可以婉拒不舒服的詢問。若睡眠或日常生活明顯受影響，可洽所在地衛生局、社區心理衛生中心或至身心科評估。服務時段與費用依各單位而異。若涉及犯罪，可洽犯罪被害人保護協會 0800-005-850，詢問心理、法律與生活協助的適用方式。\n\n## 參考資料\n\n- [衛福部：自殺親友關懷手冊](https://www.mohw.gov.tw/dl-61922-828dd436-becd-4dc3-9b13-e30d56e496a3.html)\n- [衛福部：災難心理重建Q&A](https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html)\n- [衛福部：諮詢服務專線](https://www.mohw.gov.tw/cp-23-135-1.html)\n- [衛福部：心理健康資源彙整表](https://dep.mohw.gov.tw/domhaoh/fp-328-88642-107.html)\n- [法務部：保護服務內容](https://www.moj.gov.tw/2204/2498/2500/2502/11728/)\n",
+      "review_path": "localization/reviews/TW-29-004.json",
+      "review_sha256": "4a10d9ecbfffcd96cb7474099f6dce91aa9b92d5c2ca04d8b32ec50d6e499a79",
+      "source_bundle_path": "localization/tw-edition/sources/grief-family-transport-20261228.json",
+      "source_bundle_sha256": "9df0190eff9026a720fd4c281e75c5b97da6d23a829e821b169fbbe4baebd306",
+      "source_reviewed_sha256": "fc662a65c930bc09bd27ca3d36e8170ffb5cb68c23aba17b39be6392590ee111"
+    },
+    {
+      "id": "TW-29-008",
+      "title": "哀傷持續影響生活時可尋求專業協助",
+      "before_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
+      "after_sha256": "1ff78825d366d212f1aebe4fded37e986bff08189e422c8f70869aabcbc5d44e",
+      "prior_revision": "8e32ee84bf3fcfe1f7dbad48da3ebb8ed8046c1b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "16deb13a40d82b35502f317e3924138ee457e90e70af4e804ecbc6af47567f7f",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣醫療、心理支持或交通服務情境核對。",
+      "frequency_assessment": "診斷門檻與海外資料不能當成臺灣盛行率；未採用無代表性樣本推估。",
+      "changes": "核對就醫、哀傷支持與身障交通權益，補強適用條件及實際求助流程。",
+      "source_ids": [
+        "tw29_mohw_grief",
+        "tw28_mohw_1925",
+        "apa_grief_20261228",
+        "mental_resources_20261228"
+      ],
+      "previous_source_ids": [
+        "tw29_mohw_grief",
+        "tw28_mohw_1925"
+      ],
+      "new_source_ids": [
+        "apa_grief_20261228",
+        "mental_resources_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw29_mohw_grief",
+        "tw28_mohw_1925"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw29_mohw_grief",
+          "title": "衛福部：災難心理重建Q&A",
+          "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html",
+          "claim": "創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw28_mohw_1925",
+          "title": "衛福部：諮詢服務專線",
+          "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
+          "claim": "1925安心專線提供全天心理支持。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：1925安心專線提供全天心理支持。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "apa_grief_20261228",
+          "title": "美國精神醫學會：延長哀傷症",
+          "url": "https://www.psychiatry.org/patients-families/prolonged-grief-disorder",
+          "claim": "DSM-5-TR成人與兒少的時間門檻不同，診斷尚須評估症狀及功能；不能僅依時間判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：DSM-5-TR成人與兒少的時間門檻不同，診斷尚須評估症狀及功能；不能僅依時間判斷。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "mental_resources_20261228",
+          "title": "衛福部：心理健康資源彙整表",
+          "url": "https://dep.mohw.gov.tw/domhaoh/fp-328-88642-107.html",
+          "claim": "1925提供免費全天心理支持；社區心理衛生中心可提供諮商或轉介，服務時段洽所在地。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：1925提供免費全天心理支持；社區心理衛生中心可提供諮商或轉介，服務時段洽所在地。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "時間長短不能單獨用來診斷。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療與法規"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-29-008 -->\n\n# 哀傷持續影響生活時可尋求專業協助\n\n## 看生活是否受到影響\n\n哀傷沒有固定期限。若長時間強烈悲傷、自責、失眠或難以維持工作與生活，可以至身心科評估，也可尋求心理師協助。即使剛發生不久，症狀嚴重時也可以求助。\n\n## 瞭解可用資源\n\n可向所在地衛生局詢問社區心理衛生資源，或撥1925安心專線取得心理支持。若有立即傷害自己的危險，撥119或到急診。諮商前可詢問費用、次數及補助資格。\n\n## 參考資料\n\n- [衛福部：災難心理重建Q&A](https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html)\n- [衛福部：諮詢服務專線](https://www.mohw.gov.tw/cp-23-135-1.html)\n",
+      "body": "<!-- TW-ID: TW-29-008 -->\n\n# 哀傷持續影響生活時可尋求專業協助\n\n## 看生活與安全受到多少影響\n\n哀傷的時間及表現因人與文化而異。若已難以睡眠、進食、工作或照顧自己，或有強烈自責，可及早至身心科評估或找心理師。若有立即自傷危險，請撥119或到急診；1925可提供全天免費心理支持。\n\n## 理解評估的用途\n\n持續的強烈思念與生活功能受損可能需要進一步評估。美國精神醫學會的診斷標準要求成人喪親至少 12 個月，兒少至少 6 個月，還須考量症狀、功能及文化背景。求助不必等到符合診斷時間。可洽所在地衛生局或社區心理衛生中心詢問服務時段、費用與轉介。\n\n## 參考資料\n\n- [衛福部：災難心理重建Q&A](https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html)\n- [衛福部：諮詢服務專線](https://www.mohw.gov.tw/cp-23-135-1.html)\n- [美國精神醫學會：延長哀傷症](https://www.psychiatry.org/patients-families/prolonged-grief-disorder)\n- [衛福部：心理健康資源彙整表](https://dep.mohw.gov.tw/domhaoh/fp-328-88642-107.html)\n",
+      "review_path": "localization/reviews/TW-29-008.json",
+      "review_sha256": "6432274d3c1bcf9cc3508cdcb49c15eb0449f94ba57c4c994a8430bc54e9535f",
+      "source_bundle_path": "localization/tw-edition/sources/grief-family-transport-20261228.json",
+      "source_bundle_sha256": "9df0190eff9026a720fd4c281e75c5b97da6d23a829e821b169fbbe4baebd306",
+      "source_reviewed_sha256": "1ff78825d366d212f1aebe4fded37e986bff08189e422c8f70869aabcbc5d44e"
+    },
+    {
+      "id": "TW-33-012",
+      "title": "身障交通優待、復康巴士與輔助犬先確認適用方式",
+      "before_sha256": "e42287362d1e2339f3f17e55954786bb2f3dfce05f20be8d5ecfcf548f88a060",
+      "after_sha256": "8f5a9d6832a9c551e9a976f174079b6defe708a4454e0f0c2ea6506ce9a946e8",
+      "prior_revision": "8e32ee84bf3fcfe1f7dbad48da3ebb8ed8046c1b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c2e011c38b1310573fdfcccf6b69f59fe3f4c9dabfc9298e9e76c52ea58e21d5",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "e42287362d1e2339f3f17e55954786bb2f3dfce05f20be8d5ecfcf548f88a060",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣醫療、心理支持或交通服務情境核對。",
+      "frequency_assessment": "本篇說明法定優待與地方服務，無須以搭乘件數推估個人資格。",
+      "changes": "核對就醫、哀傷支持與身障交通權益，補強適用條件及實際求助流程。",
+      "source_ids": [
+        "access_transport_rule",
+        "disability58_20261228",
+        "disability58_1_20261228",
+        "disability60_20261228"
+      ],
+      "previous_source_ids": [
+        "ch07_disability_law_current_2026",
+        "access_transport_rule"
+      ],
+      "new_source_ids": [
+        "disability58_20261228",
+        "disability58_1_20261228",
+        "disability60_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch07_disability_law_current_2026",
+          "replacement_ids": [
+            "disability58_20261228",
+            "disability58_1_20261228",
+            "disability60_20261228"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "43effbe4a68d6f47cccb212ee86337b7ee8e634c70540d1552f1c8ba30999e83"
+        }
+      ],
+      "source_records_reused": [
+        "access_transport_rule"
+      ],
+      "source_checks": [
+        {
+          "source_id": "access_transport_rule",
+          "title": "身心障礙者搭乘國內大眾運輸工具優待實施辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050052",
+          "claim": "固定路航線班次票價及必要陪伴者依規定優待，購票時出示證明。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：固定路航線班次票價及必要陪伴者依規定優待，購票時出示證明。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability58_20261228",
+          "title": "身心障礙者權益保障法第58條：運輸優待",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=58&pcode=D0050046",
+          "claim": "國內大眾運輸身障者憑證半價，經需求評估認需陪伴者以一人為限。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：國內大眾運輸身障者憑證半價，經需求評估認需陪伴者以一人為限。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability58_1_20261228",
+          "title": "身心障礙者權益保障法：復康巴士",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046",
+          "claim": "第58-1條地方政府辦理復康巴士不得限制設籍。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第58-1條地方政府辦理復康巴士不得限制設籍。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability60_20261228",
+          "title": "身心障礙者權益保障法第60條：輔助犬",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=60&pcode=D0050046",
+          "claim": "合格導盲犬、導聾犬及肢體輔助犬可陪同進出公共場所及大眾運輸，不得加收費用或妨礙。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：合格導盲犬、導聾犬及肢體輔助犬可陪同進出公共場所及大眾運輸，不得加收費用或妨礙。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "access_transport_rule",
+          "published_at": "2015-10-08",
+          "effective_at": "2015-10-10",
+          "scope": "優待實施辦法第3條修正；第2、4、5條沿用"
+        },
+        {
+          "source_id": "disability58_20261228",
+          "published_at": "2011-02-01",
+          "effective_at": "2011-02-03",
+          "scope": "第58條"
+        },
+        {
+          "source_id": "disability58_1_20261228",
+          "published_at": "2011-06-29",
+          "effective_at": "2012-01-01",
+          "scope": "第58-1條自101年1月1日起不得設籍限制"
+        },
+        {
+          "source_id": "disability60_20261228",
+          "published_at": "2015-02-04",
+          "effective_at": "2015-02-06",
+          "scope": "第60條"
+        }
+      ],
+      "limits": [
+        "服務資格及費用依個案與地方規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "社福、醫療與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-012 -->\n\n# 搭乘大眾運輸與復康巴士先確認資格\n\n## 購票時確認優待\n\n身心障礙者搭乘適用的國內大眾運輸，憑證明可享半價。經需求評估認定需陪伴者，一名必要陪伴者可依規定享優待。訂票時告知身分並攜帶證明，向業者確認各運具方式。\n\n## 預約接送與輔助犬\n\n地方政府辦理復康巴士不得以設籍限制服務資格，但預約、路線及費用依當地服務規定。合格導盲犬、導聾犬及肢體輔助犬依法可陪同進出公共場所及搭乘大眾運輸，不應加收費用或任意妨礙。\n\n## 參考資料\n\n- [身心障礙者權益保障法：第5至7、71條現行條文](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046)\n- [身心障礙者搭乘國內大眾運輸工具優待實施辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050052)\n",
+      "body": "<!-- TW-ID: TW-33-012 -->\n\n# 身障交通優待、復康巴士與輔助犬先確認適用方式\n\n## 訂票時確認優待資格\n\n身心障礙者搭乘國內固定路線、固定班次的適用大眾運輸，憑身心障礙證明享半價。經需求評估認定需要陪伴者，必要陪伴者以一人為限。訂位或購票時告知並出示證明，搭乘時隨身攜帶。票證使用方式可向業者確認，優待不得限制設籍地。\n\n## 預約接送及攜帶輔助犬\n\n地方政府辦理復康巴士不得限制設籍，預約、服務範圍及費用仍依地方規定。可向所在地社會局確認。合格導盲犬、導聾犬及肢體輔助犬可陪同使用者進出公共場所及搭乘大眾運輸，不得另收費或拒絕進入。引導工作中請勿任意觸摸、餵食或影響其工作。\n\n## 參考資料\n\n- [身心障礙者搭乘國內大眾運輸工具優待實施辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050052)\n- [身心障礙者權益保障法第58條：運輸優待](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=58&pcode=D0050046)\n- [身心障礙者權益保障法：復康巴士](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046)\n- [身心障礙者權益保障法第60條：輔助犬](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=60&pcode=D0050046)\n",
+      "review_path": "localization/reviews/TW-33-012.json",
+      "review_sha256": "42b7d094e721afb85be09ea1927d2b1167f0f83fd0791827bf7cc16cecd9f247",
+      "source_bundle_path": "localization/tw-edition/sources/grief-family-transport-20261228.json",
+      "source_bundle_sha256": "9df0190eff9026a720fd4c281e75c5b97da6d23a829e821b169fbbe4baebd306",
+      "source_reviewed_sha256": "8f5a9d6832a9c551e9a976f174079b6defe708a4454e0f0c2ea6506ce9a946e8"
     }
   ],
   "reader_copy_cleanups": [
