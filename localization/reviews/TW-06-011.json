@@ -2,45 +2,45 @@
   "id": "TW-06-011",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch06/TW-06-011.md",
-  "target_sha256": "1723d70ba5492786dc3fbb99d4de4605df30edd9e357355ab0fd66f597984d93",
-  "source_reviewed_sha256": "1723d70ba5492786dc3fbb99d4de4605df30edd9e357355ab0fd66f597984d93",
-  "before_sha256": null,
-  "after_sha256": "1723d70ba5492786dc3fbb99d4de4605df30edd9e357355ab0fd66f597984d93",
-  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
-  "source_bundle_sha256": "747dfd8a04278b3140d59d0e63beb70e0e3ac0d164a09edb54fea9813b467421",
+  "target_sha256": "71e6630b70032e9a1be795a53c0b3e3702ba490038bd832e21cc66c6713910a3",
+  "source_reviewed_sha256": "71e6630b70032e9a1be795a53c0b3e3702ba490038bd832e21cc66c6713910a3",
+  "before_sha256": "1723d70ba5492786dc3fbb99d4de4605df30edd9e357355ab0fd66f597984d93",
+  "after_sha256": "71e6630b70032e9a1be795a53c0b3e3702ba490038bd832e21cc66c6713910a3",
+  "source_bundle_path": "localization/tw-edition/sources/joint-probiotic-donation-20261229.json",
+  "source_bundle_sha256": "4d1c2d93c7b2b25affa80ad7a931b8bf961ce48ccd5a9b1d7326c6ab3d7d4b79",
   "source_checks": [
     {
       "source_id": "eh_probiotics",
       "title": "美國NIH：益生菌專業資料",
       "url": "https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/",
       "claim": "益生菌效果與菌株及用途有關，重症或免疫功能低下者曾有嚴重感染報告。",
-      "supporting_passage": "編者摘要：益生菌效果與菌株及用途有關，重症或免疫功能低下者曾有嚴重感染報告。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：益生菌效果與菌株及用途有關，重症或免疫功能低下者曾有嚴重感染報告。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "eh_cdiff",
       "title": "Cochrane：抗生素使用者預防困難梭菌相關腹瀉",
       "url": "https://www.cochrane.org/evidence/CD006095_what-are-benefits-and-harms-probiotics-preventing-clostridioides-difficile-associated-diarrhea",
       "claim": "2025年回顧認為部分抗生素使用者可能受益，菌株與研究品質不同，不能確定最佳產品。",
-      "supporting_passage": "編者摘要：2025年回顧認為部分抗生素使用者可能受益，菌株與研究品質不同，不能確定最佳產品。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：2025年回顧認為部分抗生素使用者可能受益，菌株與研究品質不同，不能確定最佳產品。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "eh_tph",
-      "title": "衛福部臺北醫院：益生菌與化療用藥",
-      "url": "https://www.tph.mohw.gov.tw/?aid=801&iid=2380&page_name=detail&pid=8",
-      "claim": "白血球低下期間使用益生菌有菌血症風險，應告知醫療團隊。",
-      "supporting_passage": "編者摘要：白血球低下期間使用益生菌有菌血症風險，應告知醫療團隊。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "source_id": "joint_probiotic_cdc_20261229",
+      "title": "美國CDC期刊：益生菌與真菌血症",
+      "url": "https://wwwnc.cdc.gov/eid/article/27/8/21-0018_article",
+      "claim": "芬蘭醫院回溯研究發現使用布拉氏酵母菌與真菌血症有關，不能推算一般使用者發生率。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：芬蘭醫院回溯研究發現使用布拉氏酵母菌與真菌血症有關，不能推算一般使用者發生率。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "localization_changes": "區分可能效益與菌株限制，補充中心靜脈導管及重症感染風險。",
   "review_method": "核對來源與適用範圍。",
   "limits": [
     "個人醫療需求須由醫療人員評估。"
@@ -50,10 +50,27 @@
   "source_ids": [
     "eh_probiotics",
     "eh_cdiff",
-    "eh_tph"
+    "joint_probiotic_cdc_20261229"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
-  "statistics_assessed": [],
+  "frequency_assessment": "Cochrane回顧納入不同菌株及族群，低風險者效益仍不確定。芬蘭醫院病例研究無法推算台灣一般使用者感染率。",
+  "statistics_assessed": [
+    {
+      "topic": "益生菌預防困難梭菌相關腹瀉",
+      "value": "38項研究評估，可能小幅降低風險",
+      "unit": "研究與參與者數",
+      "period": "搜尋至2025年3月3日",
+      "geographic_scope": "多國研究",
+      "population": "接受抗生素的成人及兒童",
+      "numerator": "各試驗中發生困難梭菌相關腹瀉者",
+      "denominator": "38項研究共13179人，各試驗分組計算",
+      "event_definition": "困難梭菌相關腹瀉",
+      "data_type": "系統性回顧",
+      "limitations": "菌株與研究對象不同，兩項最大研究未見明確效益，不能推算台灣個人風險。",
+      "source_ids": [
+        "eh_cdiff"
+      ]
+    }
+  ],
   "unresolved_questions": [
     "尚待醫療專業審閱。"
   ],
@@ -75,13 +92,14 @@
     "original_question": "不要在沒有腸道問題時長期吃益生菌",
     "reader_content_decision": "益生菌的效果須依菌株與使用目的評估",
     "excluded_original_content": "避免將概括建議視為個人診療結論。",
-    "reason": "依證據與個別情況調整。"
+    "reason": "依Cochrane、NIH與CDC期刊核對效益及罕見傷害。"
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

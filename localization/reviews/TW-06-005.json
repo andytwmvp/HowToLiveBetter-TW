@@ -2,36 +2,27 @@
   "id": "TW-06-005",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch06/TW-06-005.md",
-  "target_sha256": "bbb5b3ad8fe9853165aca335f2e61f51eb374a1b57f8d9546081da3640a3d53a",
-  "source_reviewed_sha256": "bbb5b3ad8fe9853165aca335f2e61f51eb374a1b57f8d9546081da3640a3d53a",
-  "before_sha256": null,
-  "after_sha256": "bbb5b3ad8fe9853165aca335f2e61f51eb374a1b57f8d9546081da3640a3d53a",
-  "source_bundle_path": "localization/tw-edition/sources/supplements-20261220.json",
-  "source_bundle_sha256": "9b4e69602c4fd4908395b057621a58a041dabe28b0ebb9e0eda12b627dbda6f0",
+  "target_sha256": "593559941a94c93811496787ad5449f71c4584f5e736fdb15a545f26c7b610cf",
+  "source_reviewed_sha256": "593559941a94c93811496787ad5449f71c4584f5e736fdb15a545f26c7b610cf",
+  "before_sha256": "bbb5b3ad8fe9853165aca335f2e61f51eb374a1b57f8d9546081da3640a3d53a",
+  "after_sha256": "593559941a94c93811496787ad5449f71c4584f5e736fdb15a545f26c7b610cf",
+  "source_bundle_path": "localization/tw-edition/sources/joint-probiotic-donation-20261229.json",
+  "source_bundle_sha256": "4d1c2d93c7b2b25affa80ad7a931b8bf961ce48ccd5a9b1d7326c6ab3d7d4b79",
   "source_checks": [
     {
       "source_id": "supp_glucosamine",
       "title": "美國NCCIH：葡萄糖胺與軟骨素",
       "url": "https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know",
       "claim": "膝關節炎症狀研究結果不一致，產品及指引建議不同；與warfarin併用有出血疑慮。",
-      "supporting_passage": "編者摘要：膝關節炎症狀研究結果不一致，產品及指引建議不同；與warfarin併用有出血疑慮。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
-    },
-    {
-      "source_id": "supp_hch",
-      "title": "新竹臺大分院：認識保健品",
-      "url": "https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81",
-      "claim": "健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
-      "supporting_passage": "編者摘要：健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：膝關節炎症狀研究結果不一致，產品及指引建議不同；與warfarin併用有出血疑慮。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣就醫與營養補充情境獨立撰寫。",
+  "localization_changes": "補充不同配方與指引差異，保留華法林交互作用警示。",
   "review_method": "核對主管機關及專業研究，區分適用對象。",
   "limits": [
     "個人補充需求及藥物交互作用須由醫療人員評估。"
@@ -39,10 +30,9 @@
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "6d7840094f8377ad369a130383b3254cdc12aab0ebd40286d6bd613cbf5c416b",
   "source_ids": [
-    "supp_glucosamine",
-    "supp_hch"
+    "supp_glucosamine"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "試驗評估疼痛及關節功能，無法推算台灣使用者的個人受益機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待醫療及營養專業審閱。"
@@ -65,13 +55,14 @@
     "original_question": "不要指望氨糖（葡萄糖胺）/軟骨素治膝關節炎",
     "reader_content_decision": "葡萄糖胺與軟骨素對膝關節炎的效果仍不一致",
     "excluded_original_content": "避免將概括建議視為個人診療結論。",
-    "reason": "依證據與個別情況調整。"
+    "reason": "依NCCIH對膝骨關節炎研究與安全性整理核對。"
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
