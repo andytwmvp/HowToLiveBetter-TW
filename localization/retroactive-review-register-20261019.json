@@ -89657,6 +89657,614 @@
       "source_bundle_path": "localization/tw-edition/sources/prevention-child-safety-20261229.json",
       "source_bundle_sha256": "8b7d7d4031e574d2772756528b4b5aca6aa8fef4d51ac1463284a6c6a2b98ca2",
       "source_reviewed_sha256": "d876a575371ba166495dfa7281d3cdaeb1cf5a51f1f133988f5584ca6464ac2e"
+    },
+    {
+      "id": "TW-27-011",
+      "title": "生產前確認生育給付資格，分清醫療費用與職場請假",
+      "before_sha256": "e2537dc99a75e2f763439e91f8683d08116bce3e3a4e540a9c854472c13f9dc6",
+      "after_sha256": "44025c5401a5acc388a1ee230d71b481a7cb3d98ebf3cacf85664f5aee962cb6",
+      "prior_revision": "cf0b566877697f3b09dc7f5e10186a997dd290c5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "61bd685b490e81588ed3c79fbebece18f05df7be9f9e393efd2e236cd02d4eb0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "e2537dc99a75e2f763439e91f8683d08116bce3e3a4e540a9c854472c13f9dc6",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分台灣各社會保險與受僱者請假制度，明確標示修法施行日。",
+      "frequency_assessment": "給付金額與投保日數為行政資格，不能推算生育率或個人請領機率。",
+      "changes": "核對生育給付身分與新舊產假銜接，補充提前銷假條件。",
+      "source_ids": [
+        "tw27_bli_maternity",
+        "tw27_bli_uninsured",
+        "tw27_bli_farm",
+        "tw27_bli_national",
+        "tw27_mol_leave_2027",
+        "tw27_mol_wages",
+        "birth_leave_law_20261202"
+      ],
+      "previous_source_ids": [
+        "tw27_bli_maternity",
+        "tw27_bli_uninsured",
+        "tw27_bli_farm",
+        "tw27_bli_national",
+        "tw27_mol_leave_2027",
+        "tw27_exec_leave_order",
+        "tw27_mol_wages"
+      ],
+      "new_source_ids": [
+        "birth_leave_law_20261202"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw27_exec_leave_order",
+          "replacement_ids": [
+            "birth_leave_law_20261202"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "10a585939a4e966d81228d0bce32909a4d3fc1e5b184ca50d198097f367f6ca0"
+        }
+      ],
+      "source_records_reused": [
+        "tw27_bli_maternity",
+        "tw27_bli_uninsured",
+        "tw27_bli_farm",
+        "tw27_bli_national",
+        "tw27_mol_leave_2027",
+        "tw27_mol_wages"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw27_bli_maternity",
+          "title": "勞保局：勞保生育給付請領資格",
+          "url": "https://www.bli.gov.tw/0004844.html",
+          "claim": "勞保女性被保險人依投保日數及生產時點審核，另有符合資格的生育補助。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：勞保女性被保險人依投保日數及生產時點審核，另有符合資格的生育補助。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_bli_uninsured",
+          "title": "勞保局：無保別者生育補助問答",
+          "url": "https://www.bli.gov.tw/0109943.html",
+          "claim": "2026年起符合國內出生登記或初設戶籍等條件的無保別生母，每胎補助十萬元。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年起符合國內出生登記或初設戶籍等條件的無保別生母，每胎補助十萬元。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_bli_farm",
+          "title": "勞保局：農保生育給付",
+          "url": "https://www.bli.gov.tw/0109674.html",
+          "claim": "農保被保險人或符合資格的配偶生產可申請，與其他給付有擇一規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：農保被保險人或符合資格的配偶生產可申請，與其他給付有擇一規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_bli_national",
+          "title": "勞保局：國保生育給付與加給補助",
+          "url": "https://www.bli.gov.tw/0109942.html",
+          "claim": "符合條件者生育給付及補助合計每胎十萬元，欠費與其他保險資格影響核發。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：符合條件者生育給付及補助合計每胎十萬元，欠費與其他保險資格影響核發。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_mol_leave_2027",
+          "title": "勞動部：性別平等工作法修正新制問答",
+          "url": "https://www.mol.gov.tw/1607/28162/28166/90735/100097/post",
+          "claim": "產假與陪產檢及陪產假新制自2027年1月1日施行，跨日適用依是否尚未請畢判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：產假與陪產檢及陪產假新制自2027年1月1日施行，跨日適用依是否尚未請畢判斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw27_mol_wages",
+          "title": "勞動部：產假工資計算",
+          "url": "https://www.mol.gov.tw/1607/28690/2282/2284/2294/7269/post",
+          "claim": "勞基法產假工資依受僱滿六個月或未滿六個月區分，實際適用另依身分確認。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：勞基法產假工資依受僱滿六個月或未滿六個月區分，實際適用另依身分確認。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "birth_leave_law_20261202",
+          "title": "全國法規資料庫：性別平等工作法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030014",
+          "claim": "2026年12月2日修正條文自2027年1月1日施行；第15條規範分娩產假及陪產檢、陪產假。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年12月2日修正條文自2027年1月1日施行；第15條規範分娩產假及陪產檢、陪產假。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "birth_leave_law_20261202",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "性別平等工作法第15條分娩產假及陪產檢、陪產假修正"
+        }
+      ],
+      "limits": [
+        "給付與休假資格依投保、受僱身分及生產日期判斷。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "婦產照護與相關專業"
+        ],
+        "status": "pending",
+        "reason": "AI輔助來源查核，尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-27-011 -->\n\n# 生產前確認生育給付資格，分清醫療費用與職場請假\n\n## 先確認投保身分\n\n生育給付與健保產檢、生產醫療費用及雇主給的產假是不同制度。可先查詢自己的勞保、國保、農保或其他社會保險紀錄，再向勞保局或所屬保險機關確認資格。勞保生育給付以生產者的投保及生產條件審核，通常須參加保險滿280日後分娩，早產為滿181日。懷孕期間退保者如符合投保日數，且在退保後一年內因同一懷孕分娩或早產，仍可能請領。\n\n勞保男性被保險人的配偶不因配偶未就業就自動取得勞保生育給付。農保另有符合資格的配偶給付。2026年起，符合條件者的生育給付與補助可合計每胎新臺幣10萬元。沒有相關社會保險的生母，若新生兒在國內辦理出生登記或初設戶籍登記，也可依規定申請補助。同一生產事故符合多項給付時須確認擇一規定，國保欠費也可能影響核發。\n\n## 產假與申請\n\n可向勞保局查詢線上申辦及應備資料，或在辦理出生登記時詢問能否併案申請。受僱者另可向雇主確認產假及工資。2026年底前一般受僱者分娩產假為8週，產檢假及陪產檢與陪產假各為7日。2026年12月2日公布的修法自2027年1月1日起施行，產假增為14週，陪產檢及陪產假增為14日。施行日仍在原可請休期間且尚未請畢者，依勞動部說明可能適用新制。工資、適用身分與請假時點請向雇主或所在地勞工主管機關確認。\n\n## 參考資料\n\n- [勞保局：勞保生育給付請領資格](https://www.bli.gov.tw/0004844.html)\n- [勞保局：無保別者生育補助問答](https://www.bli.gov.tw/0109943.html)\n- [勞保局：農保生育給付](https://www.bli.gov.tw/0109674.html)\n- [勞保局：國保生育給付與加給補助](https://www.bli.gov.tw/0109942.html)\n- [勞動部：性別平等工作法修正新制問答](https://www.mol.gov.tw/1607/28162/28166/90735/100097/post)\n- [行政院公報：性別平等工作法施行令](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num2/Eg.htm)\n- [勞動部：產假工資計算](https://www.mol.gov.tw/1607/28690/2282/2284/2294/7269/post)\n",
+      "body": "<!-- TW-ID: TW-27-011 -->\n\n# 生產前確認生育給付資格，分清醫療費用與職場請假\n\n## 先確認投保身分\n\n生育給付、健保產檢與生產醫療費用，以及向雇主請產假，分屬不同制度。先查詢勞保、國保、農保或其他社會保險紀錄，再向勞保局或所屬保險機關確認資格。勞保生育給付通常須參加保險滿280日後分娩，早產為滿181日。懷孕期間退保者符合投保日數，且在退保後一年內因同一懷孕分娩或早產，仍可能請領。\n\n勞保男性被保險人的配偶不會因未就業就自動取得勞保生育給付。農保另有符合資格的配偶給付。2026年起，符合條件者的生育給付與補助可合計每胎新臺幣10萬元。未參加相關社會保險的本國籍新生兒生母，若新生兒在國內辦理出生登記或初設戶籍登記，也可依規定申請補助。同一生產事故符合多項給付時須確認擇一規定，國保欠費可能影響核發。\n\n## 產假與申請\n\n可向勞保局查詢線上申辦及應備資料，或在辦理出生登記時詢問能否併案申請。受僱者另可向雇主確認產假及工資。2026年底前一般受僱者分娩產假為8週，產檢假及陪產檢與陪產假各為7日。\n\n2026年12月2日公布的修法自2027年1月1日起施行，分娩產假增為14週，陪產檢及陪產假增為14日。新制分娩產假前8週仍須休假，第9至14週有工作意願者可申請提前銷假。施行日仍在原可請休期間且尚未請畢者，依勞動部說明可適用新制。陪產檢及陪產假另有請假期間限制，已請畢者不會自動再取得新額度。工資、適用身分與請假時點可向雇主或所在地勞工主管機關確認。\n\n## 參考資料\n\n- [勞保局：勞保生育給付請領資格](https://www.bli.gov.tw/0004844.html)\n- [勞保局：無保別者生育補助問答](https://www.bli.gov.tw/0109943.html)\n- [勞保局：農保生育給付](https://www.bli.gov.tw/0109674.html)\n- [勞保局：國保生育給付與加給補助](https://www.bli.gov.tw/0109942.html)\n- [勞動部：性別平等工作法修正新制問答](https://www.mol.gov.tw/1607/28162/28166/90735/100097/post)\n- [勞動部：產假工資計算](https://www.mol.gov.tw/1607/28690/2282/2284/2294/7269/post)\n- [全國法規資料庫：性別平等工作法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030014)\n",
+      "review_path": "localization/reviews/TW-27-011.json",
+      "review_sha256": "445812e0a72fead92896c6ca0cb0ea343ea773cfdd567f915c21ec46331c2e52",
+      "source_bundle_path": "localization/tw-edition/sources/birth-registration-cosmetic-20261229.json",
+      "source_bundle_sha256": "4b891fe739a6ccb61cea1c87d9907341f7fe64241b61787b6092b827f1999e9d",
+      "source_reviewed_sha256": "44025c5401a5acc388a1ee230d71b481a7cb3d98ebf3cacf85664f5aee962cb6"
+    },
+    {
+      "id": "TW-27-012",
+      "title": "領取出生證明書時核對資料，發現錯誤先聯絡開立院所",
+      "before_sha256": "2427967d51c49198fb9f5c8ade7976e7820365ebe98a46ec8fb13156fbaae8cb",
+      "after_sha256": "3f30f24cdabb4f4ffe643187cc0fbba0e0f59c16c625ffcbdf609dabd245b2ed",
+      "prior_revision": "cf0b566877697f3b09dc7f5e10186a997dd290c5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b9151029d7e461eaf9d4a1c6d8ab6c8b681f07a9f4d3b5f51413eeaec65d1689",
+      "prior_reviewed_at": "2026-12-18",
+      "prior_review_due_at": "2027-03-18",
+      "prior_source_reviewed_sha256": "2427967d51c49198fb9f5c8ade7976e7820365ebe98a46ec8fb13156fbaae8cb",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分院所開立證明與戶政登記更正，避免自行修改文件。",
+      "frequency_assessment": "更正登記所需文件為行政規定，沒有據此推算出生證明錯誤發生率。",
+      "changes": "補充已登記後更正出生年月日的證明限制，移除無法直接定位的舊網頁。",
+      "source_ids": [
+        "tw_nbc_ris",
+        "birth_hhr_correction"
+      ],
+      "previous_source_ids": [
+        "tw_nbc_ris",
+        "tw_nbc_moi"
+      ],
+      "new_source_ids": [
+        "birth_hhr_correction"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw_nbc_moi",
+          "replacement_ids": [
+            "birth_hhr_correction"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "41f29f2a9c8afd9f2f1bafd8c156b3baab2932290c033699e334159722fec0d1"
+        }
+      ],
+      "source_records_reused": [
+        "tw_nbc_ris"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw_nbc_ris",
+          "title": "內政部戶政司：出生登記申辦須知",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/1/379.html",
+          "claim": "列出申請人、出生證明書留存及應備文件。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：列出申請人、出生證明書留存及應備文件。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "birth_hhr_correction",
+          "title": "內政部戶政司：更正登記",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/6/393.html",
+          "claim": "戶籍申報錯誤更正須提出證明文件；出生年月日更正另有文件日期限制。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：戶籍申報錯誤更正須提出證明文件；出生年月日更正另有文件日期限制。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "出生證明書由接生院所開立，實際費用與補發時間須向院所確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "新生兒照護、戶籍與健保制度，依條目適用"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-27-012 -->\n\n# 領取出生證明書時核對資料，發現錯誤先聯絡開立院所\n\n## 領取時核對\n\n在醫院、診所或助產所生產後，向接生院所確認出生證明書的領取方式及份數。核對出生日期、時間、地點與生母資料。辦理出生登記前，再確認新生兒姓名及從姓約定的填寫與簽名。出生證明書由接生院所開立，出生登記則由戶政事務所受理。\n\n## 發現資料不符時\n\n尚未辦理登記，先向原開立院所說明錯誤並詢問更正所需文件、時間與費用。已完成登記時，同時聯絡戶政事務所，確認是否須先更正證明書及另辦戶籍更正。不要自行塗改或重填證明書。\n\n出生證明書正本辦理登記後由戶政事務所留存。需要留底可先自行影印，或向原開立院所洽詢補發；符合資格者也可向戶政事務所申請檔存影本。各院所的證明書費用與作業時間可能不同，領取前先詢問。\n\n## 參考資料\n\n- [內政部戶政司：出生登記申辦須知](https://www.ris.gov.tw/documents/html/2/3/1/379.html)\n- [內政部：如何申請出生證明書](https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&_CSN=1632&n=8360&page=5&sms=9015)\n",
+      "body": "<!-- TW-ID: TW-27-012 -->\n\n# 領取出生證明書時核對資料，發現錯誤先聯絡開立院所\n\n## 領取時核對\n\n在醫院、診所或助產所生產後，向接生院所確認出生證明書的領取方式及份數。核對出生日期、時間、地點與生母資料。辦理出生登記前，再確認新生兒姓名及從姓約定的填寫與簽名。出生證明書由接生院所開立，出生登記由戶政事務所受理。\n\n## 發現資料不符時\n\n尚未辦理登記，先向原開立院所說明錯誤，詢問更正所需文件、時間與費用。已完成登記時，聯絡戶籍地戶政事務所，確認是否須先更正證明書及另辦戶籍更正。不要自行塗改或重填證明書。\n\n戶籍資料因申報錯誤而須更正時，須提出足資證明的文件。更正出生年月日另有證明文件日期等限制，先請戶政事務所確認。出生證明書正本辦理登記後由戶政事務所留存，需要留底可先影印，或洽詢原開立院所及戶政事務所可提供的文件。各院所費用與作業時間可能不同。\n\n## 參考資料\n\n- [內政部戶政司：出生登記申辦須知](https://www.ris.gov.tw/documents/html/2/3/1/379.html)\n- [內政部戶政司：更正登記](https://www.ris.gov.tw/documents/html/2/3/6/393.html)\n",
+      "review_path": "localization/reviews/TW-27-012.json",
+      "review_sha256": "4e4f78462ede95fe4ecdea08b21e0894cfa3a361847bfd3fff97b1504555a43c",
+      "source_bundle_path": "localization/tw-edition/sources/birth-registration-cosmetic-20261229.json",
+      "source_bundle_sha256": "4b891fe739a6ccb61cea1c87d9907341f7fe64241b61787b6092b827f1999e9d",
+      "source_reviewed_sha256": "3f30f24cdabb4f4ffe643187cc0fbba0e0f59c16c625ffcbdf609dabd245b2ed"
+    },
+    {
+      "id": "TW-27-014",
+      "title": "辦出生登記時可併辦新生兒健保加保與首張健保卡",
+      "before_sha256": "bafbef43cb5183abac413c6c79c7be2a1dce8bb64e982c969be8b3729382d74d",
+      "after_sha256": "0258baf5be229d1c6dc8e104a9c2f9ba0bbc92344cb90c53291c567d0e8e350e",
+      "prior_revision": "cf0b566877697f3b09dc7f5e10186a997dd290c5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3305666d41282e16554f0b6d7ecbe017ad5f965a4c051fb58c7a8e336c023957",
+      "prior_reviewed_at": "2026-12-18",
+      "prior_review_due_at": "2027-03-18",
+      "prior_source_reviewed_sha256": "bafbef43cb5183abac413c6c79c7be2a1dce8bb64e982c969be8b3729382d74d",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依健保署服務說明區分加保、申卡與例外就醫。",
+      "frequency_assessment": "60天及14日為不同程序的期限，5至7個工作天為機關說明的寄送時間，並非就醫風險統計。",
+      "changes": "重核投保資格與併辦程序，保留未領卡期間的就醫及急症分流。",
+      "source_ids": [
+        "tw_nbc_nhi_office",
+        "tw_nbc_nhi_card",
+        "tw_nbc_nhi_elig"
+      ],
+      "previous_source_ids": [
+        "tw_nbc_nhi_office",
+        "tw_nbc_nhi_card",
+        "tw_nbc_nhi_elig"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw_nbc_nhi_office",
+        "tw_nbc_nhi_card",
+        "tw_nbc_nhi_elig"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw_nbc_nhi_office",
+          "title": "健保署：戶政事務所代辦新生兒健保卡",
+          "url": "https://www.nhi.gov.tw/ch/cp-4965-c5207-2669-1.html",
+          "claim": "說明出生登記併辦、60日內就醫、14日證明單及首張卡費與寄送時間。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明出生登記併辦、60日內就醫、14日證明單及首張卡費與寄送時間。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw_nbc_nhi_card",
+          "title": "健保署：新生兒健保卡申辦方法",
+          "url": "https://www.nhi.gov.tw/ch/cp-4963-899d7-2669-1.html",
+          "claim": "說明戶政事務所及投保單位等申辦管道。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明戶政事務所及投保單位等申辦管道。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw_nbc_nhi_elig",
+          "title": "健保署：投保資格",
+          "url": "https://www.nhi.gov.tw/ch/cp-3638-fc192-3249-1.html",
+          "claim": "說明在臺辦理戶籍出生登記新生兒自出生日起加保及其他投保資格。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明在臺辦理戶籍出生登記新生兒自出生日起加保及其他投保資格。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "在臺出生並辦妥戶籍出生登記之本國籍新生兒適用說明；其他身分須個別確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "新生兒照護、戶籍與健保制度，依條目適用"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-27-014 -->\n\n# 辦出生登記時可併辦新生兒健保加保與首張健保卡\n\n## 先確認投保資格\n\n在臺灣出生並辦妥戶籍出生登記的本國籍新生兒，健保自出生日起加保。可在戶政事務所辦出生登記時，一併辦理依附父親或母親投保及申請健保卡。若不適用併辦，請洽健保署或父母的投保單位確認辦法。境外出生、初設戶籍或外籍新生兒的資格與起保日可能不同，應個別確認。\n\n## 等卡期間就醫\n\n出生60天內可依健保署規定持父親或母親健保卡讓新生兒就醫。戶政事務所完成出生登記及健保依附通報後，會交付證明單，申請日起14日內可持證明單及戶口名簿影本，向院所填寫例外就醫名冊。就醫前可先詢問院所需攜帶的文件。若孩子有呼吸困難、抽搐或意識不清，立即撥119，不要等健保卡寄到。\n\n## 申請與查詢\n\n首張健保卡可選擇不貼照片，首次申請免製卡費。健保署收到戶政送件資料後以掛號寄送，網站說明約需5至7個工作天。逾時未收到，可使用健保署的戶政代辦健保卡進度查詢，或洽健保署業務組。加保與領卡是不同程序，未拿到卡片時可先確認投保及就醫方式。\n\n## 參考資料\n\n- [健保署：戶政事務所代辦新生兒健保卡](https://www.nhi.gov.tw/ch/cp-4965-c5207-2669-1.html)\n- [健保署：新生兒健保卡申辦方法](https://www.nhi.gov.tw/ch/cp-4963-899d7-2669-1.html)\n- [健保署：投保資格](https://www.nhi.gov.tw/ch/cp-3638-fc192-3249-1.html)\n",
+      "body": "<!-- TW-ID: TW-27-014 -->\n\n# 辦出生登記時可併辦新生兒健保加保與首張健保卡\n\n## 先確認投保資格\n\n在臺灣出生並辦妥戶籍出生登記的本國籍新生兒，健保自出生日起加保。可在戶政事務所辦出生登記時，一併辦理依附父親或母親投保及申請健保卡。境外出生、初設戶籍或外籍新生兒的資格與起保日可能不同，請洽健保署或投保單位確認。\n\n## 等卡期間就醫\n\n出生60天內可依健保署規定持父親或母親健保卡讓新生兒就醫。戶政事務所完成出生登記及健保依附通報後，會交付證明單，申請日起14日內可持證明單及戶口名簿影本，向院所填寫例外就醫名冊。就醫前可詢問院所需攜帶的文件。孩子若有呼吸困難、抽搐或意識不清，立即撥119，不要等健保卡寄到。\n\n## 申請與查詢\n\n首張健保卡可選擇不貼照片，首次申請免製卡費。健保署收到戶政送件資料後以掛號寄送，網站說明約需5至7個工作天。逾時未收到，可使用健保署的戶政代辦健保卡進度查詢，或洽健保署業務組。加保與領卡是不同程序，未拿到卡片時可先確認投保及就醫方式。\n\n## 參考資料\n\n- [健保署：戶政事務所代辦新生兒健保卡](https://www.nhi.gov.tw/ch/cp-4965-c5207-2669-1.html)\n- [健保署：新生兒健保卡申辦方法](https://www.nhi.gov.tw/ch/cp-4963-899d7-2669-1.html)\n- [健保署：投保資格](https://www.nhi.gov.tw/ch/cp-3638-fc192-3249-1.html)\n",
+      "review_path": "localization/reviews/TW-27-014.json",
+      "review_sha256": "abc264ae92503895b3096e994f0ee8b74525995df2220e78f164968630cb2f88",
+      "source_bundle_path": "localization/tw-edition/sources/birth-registration-cosmetic-20261229.json",
+      "source_bundle_sha256": "4b891fe739a6ccb61cea1c87d9907341f7fe64241b61787b6092b827f1999e9d",
+      "source_reviewed_sha256": "0258baf5be229d1c6dc8e104a9c2f9ba0bbc92344cb90c53291c567d0e8e350e"
+    },
+    {
+      "id": "TW-27-015",
+      "title": "新生兒出生後60日內向戶政事務所辦理出生登記",
+      "before_sha256": "7329ff61c39c08edfe02d2d44a51c5bbeb99190247478d5d7ef5b31f5abc3316",
+      "after_sha256": "33dde3951b15c2664ccebf72236dedb39ad49e8dfe4ecf988b9b355804164d88",
+      "prior_revision": "cf0b566877697f3b09dc7f5e10186a997dd290c5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e9087ae5a7896a19d163774d7278513d3dda82b1dad910203f4e01ae87b63ba4",
+      "prior_reviewed_at": "2026-12-18",
+      "prior_review_due_at": "2027-03-18",
+      "prior_source_reviewed_sha256": "7329ff61c39c08edfe02d2d44a51c5bbeb99190247478d5d7ef5b31f5abc3316",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依戶籍法及戶政申辦須知核對一般與例外程序。",
+      "frequency_assessment": "60日為法定申辦期限，並非出生登記逾期比例。",
+      "changes": "確認出生通報、登記與健保併辦的分工，保留非院所出生的分流。",
+      "source_ids": [
+        "tw_nbc_hhr_law",
+        "tw_nbc_ris",
+        "tw_nbc_nhi_office"
+      ],
+      "previous_source_ids": [
+        "tw_nbc_hhr_law",
+        "tw_nbc_ris",
+        "tw_nbc_nhi_office"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw_nbc_hhr_law",
+        "tw_nbc_ris",
+        "tw_nbc_nhi_office"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw_nbc_hhr_law",
+          "title": "全國法規資料庫：戶籍法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0030006",
+          "claim": "第48條規定出生登記最遲六十日內辦理，第48條之2規定催告後逕行登記。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第48條規定出生登記最遲六十日內辦理，第48條之2規定催告後逕行登記。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw_nbc_ris",
+          "title": "內政部戶政司：出生登記申辦須知",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/1/379.html",
+          "claim": "列出申請人、出生證明書留存及應備文件。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：列出申請人、出生證明書留存及應備文件。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw_nbc_nhi_office",
+          "title": "健保署：戶政事務所代辦新生兒健保卡",
+          "url": "https://www.nhi.gov.tw/ch/cp-4965-c5207-2669-1.html",
+          "claim": "說明出生登記併辦、60日內就醫、14日證明單及首張卡費與寄送時間。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明出生登記併辦、60日內就醫、14日證明單及首張卡費與寄送時間。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "出生登記適用設籍資格及法定申請人規定，特殊身分及境外文件須個別查核。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "新生兒照護、戶籍與健保制度，依條目適用"
+        ],
+        "status": "pending",
+        "reason": "本次為AI輔助來源核對，尚未取得具名專業人員審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-27-015 -->\n\n# 新生兒出生後60日內向戶政事務所辦理出生登記\n\n## 準備申請\n\n戶籍法規定出生登記至遲應於60日內辦理。一般在臺灣出生且符合設籍資格的孩子，可向戶政事務所詢問辦理方式。父母、祖父母、戶長、同居人或撫養人等可依規定申請。先確認出生證明書、戶口名簿、申請人身分證及簽名或印章，並依情況準備子女從姓約定書。委託他人或涉及認領、國籍及境外文件時，先向戶政事務所確認額外文件。\n\n## 辦理與後續\n\n出生證明書由接生院所開立，戶政事務所查驗後留存正本。辦理前可詢問是否能併辦健保依附投保、健保卡及其他服務。出生通報不等於已完成戶籍出生登記，辦妥後確認戶口名簿上的姓名與出生資料。\n\n若在醫院、診所或助產所之外出生，或無法提出出生證明書，應儘早聯絡戶政事務所確認可用的證明文件。逾期或文件有疑義仍應洽戶政事務所處理，不要自行填造證明。\n\n## 參考資料\n\n- [全國法規資料庫：戶籍法第48條](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0030006)\n- [內政部戶政司：出生登記申辦須知](https://www.ris.gov.tw/documents/html/2/3/1/379.html)\n- [健保署：戶政事務所代辦新生兒健保卡](https://www.nhi.gov.tw/ch/cp-4965-c5207-2669-1.html)\n",
+      "body": "<!-- TW-ID: TW-27-015 -->\n\n# 新生兒出生後60日內向戶政事務所辦理出生登記\n\n## 準備申請\n\n戶籍法規定出生登記至遲應於60日內辦理。一般在臺灣出生且符合設籍資格的孩子，可向戶政事務所詢問辦理方式。父母、祖父母、戶長、同居人或撫養人等可依規定申請。先確認出生證明書、戶口名簿、申請人身分證及簽名或印章，並依情況準備子女從姓約定書。委託他人或涉及認領、國籍及境外文件時，先向戶政事務所確認額外文件。\n\n## 辦理與後續\n\n出生證明書由接生院所開立，戶政事務所查驗後留存正本。辦理前可詢問是否能併辦健保依附投保及健保卡。出生通報不等於已完成戶籍出生登記，辦妥後確認戶口名簿上的姓名與出生資料。\n\n若在醫院、診所或助產所之外出生，或無法提出出生證明書，應儘早聯絡戶政事務所確認可用的證明文件。逾期或文件有疑義仍應洽戶政事務所處理，不要自行填造證明。\n\n## 參考資料\n\n- [全國法規資料庫：戶籍法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0030006)\n- [內政部戶政司：出生登記申辦須知](https://www.ris.gov.tw/documents/html/2/3/1/379.html)\n- [健保署：戶政事務所代辦新生兒健保卡](https://www.nhi.gov.tw/ch/cp-4965-c5207-2669-1.html)\n",
+      "review_path": "localization/reviews/TW-27-015.json",
+      "review_sha256": "460a57a215d8c0de20b88ce3a53ccb4507c2fd182e10b72745779fc46d77cb40",
+      "source_bundle_path": "localization/tw-edition/sources/birth-registration-cosmetic-20261229.json",
+      "source_bundle_sha256": "4b891fe739a6ccb61cea1c87d9907341f7fe64241b61787b6092b827f1999e9d",
+      "source_reviewed_sha256": "33dde3951b15c2664ccebf72236dedb39ad49e8dfe4ecf988b9b355804164d88"
+    },
+    {
+      "id": "TW-28-010",
+      "title": "選購美白化粧品查詢產品登錄，留意療效宣稱",
+      "before_sha256": "bbac44fccb0dd7cbf3a7639b39c936d74b53acb5ac7ed7d96248ece41f4f05c7",
+      "after_sha256": "4e41da3dcfd3c1b36715405c701ab4fd12544d4b63e135f6f6f0e89d4b9b7adc",
+      "prior_revision": "cf0b566877697f3b09dc7f5e10186a997dd290c5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3c1ea9d97466e241e07986c64be8069a79d86dd87826e87813a745648b646d08",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "bbac44fccb0dd7cbf3a7639b39c936d74b53acb5ac7ed7d96248ece41f4f05c7",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "以台灣化粧品管理法規與食藥署公告說明消費者可查資訊。",
+      "frequency_assessment": "登錄與產品資訊檔案要求屬管理制度，無法用登錄件數推算不良反應發生率。",
+      "changes": "改連食藥署民眾查詢入口，釐清登錄非審查及產品資訊檔案分階段規定。",
+      "source_ids": [
+        "tw28_fda_cos",
+        "tw28_cos_law",
+        "cos_public_lookup",
+        "cos_pif_notice",
+        "skin_mole_vghtc"
+      ],
+      "previous_source_ids": [
+        "tw28_fda_cos",
+        "tw28_cos_law",
+        "tw28_cos_lookup"
+      ],
+      "new_source_ids": [
+        "cos_public_lookup",
+        "cos_pif_notice",
+        "skin_mole_vghtc"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw28_cos_lookup",
+          "replacement_ids": [
+            "cos_public_lookup",
+            "cos_pif_notice",
+            "skin_mole_vghtc"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "a88daa3b21a5bf8e87aafa41581b2943bda019edf2eae97f9eeb877f6b254c99"
+        }
+      ],
+      "source_records_reused": [
+        "tw28_fda_cos",
+        "tw28_cos_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw28_fda_cos",
+          "title": "食藥署：化粧品不分類與產品登錄",
+          "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622930",
+          "claim": "2024年7月1日起採化粧品產品登錄制度。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2024年7月1日起採化粧品產品登錄制度。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw28_cos_law",
+          "title": "全國法規資料庫：化粧品衛生安全管理法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=l0030013",
+          "claim": "第4、5、10條規範登錄、舊查驗登記停止適用及廣告。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第4、5、10條規範登錄、舊查驗登記停止適用及廣告。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "cos_public_lookup",
+          "title": "食藥署：化粧品產品登錄平台民眾查詢",
+          "url": "https://cos.fda.gov.tw/TCAL/cospq/cospq0101f.jsp",
+          "claim": "民眾可查品名及登錄業者；資料由業者自行登錄，不是功效、安全或品質審查證明。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：民眾可查品名及登錄業者；資料由業者自行登錄，不是功效、安全或品質審查證明。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "cos_pif_notice",
+          "title": "衛福部：應建立產品資訊檔案之化粧品種類及實施日期",
+          "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=46948&sid=1894",
+          "claim": "產品資訊檔案分2024、2025、2026年7月1日實施，免辦工廠登記製造場所生產的固態手工香皂有例外。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：產品資訊檔案分2024、2025、2026年7月1日實施，免辦工廠登記製造場所生產的固態手工香皂有例外。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "skin_mole_vghtc",
+          "title": "臺中榮民總醫院：痣",
+          "url": "https://www.vghtc.gov.tw/CP/4874",
+          "claim": "痣的大小、形狀、顏色改變或出血等情況，應向皮膚科醫師諮詢。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：痣的大小、形狀、顏色改變或出血等情況，應向皮膚科醫師諮詢。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "cos_pif_notice",
+          "published_at": "2024-06-26",
+          "effective_at": "2024-07-01",
+          "scope": "產品資訊檔案公告分2024、2025及2026年7月1日實施，含固態手工香皂例外"
+        }
+      ],
+      "limits": [
+        "產品登錄不代表療效經政府認證。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療與法規"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-28-010 -->\n\n# 選購美白化粧品查詢產品登錄，留意療效宣稱\n\n## 查詢產品與業者\n\n購買美白化粧品前，先看品名、成分、效期及負責業者。可到食藥署化粧品產品登錄平台民眾查詢版輸入品名或業者。查到登錄資料不代表政府保證效果。\n\n## 留意療效宣稱\n\n臺灣自2024年7月1日起停止適用特定用途化粧品查驗登記規定，改採產品登錄制度。化粧品不得宣稱醫療效能。若斑點突然改變、出血或持續不癒，先看皮膚科。使用後出現紅腫或刺痛，停止使用並視情況就醫，保留包裝供查詢。\n\n## 參考資料\n\n- [食藥署：化粧品不分類與產品登錄](https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622930)\n- [全國法規資料庫：化粧品衛生安全管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=l0030013)\n- [彰化縣衛生局：化粧品登錄查詢入口](https://www.chshb.gov.tw/node/219115846)\n",
+      "body": "<!-- TW-ID: TW-28-010 -->\n\n# 選購美白化粧品查詢產品登錄，留意療效宣稱\n\n## 查詢產品與業者\n\n購買美白化粧品前，先看品名、成分、效期及負責業者。可到食藥署化粧品產品登錄平台民眾查詢版輸入品名或業者名稱。登錄資料由業者自行填報，查到資料不代表產品已通過功效、安全或品質審查。查不到時可向業者確認品名及登錄資訊，或洽地方衛生局。\n\n## 留意療效宣稱\n\n臺灣自2024年7月1日起停止適用特定用途化粧品查驗登記規定，改採產品登錄制度。化粧品不得宣稱醫療效能。產品資訊檔案由製造或輸入業者依品項分階段建立，2026年7月1日起涵蓋其餘一般化粧品，免辦工廠登記之製造場所生產的固態手工香皂屬公告例外。\n\n若斑點突然改變、出血或持續不癒，先看皮膚科。使用後出現紅腫或刺痛，停止使用並視情況就醫，保留包裝供查詢。\n\n## 參考資料\n\n- [食藥署：化粧品不分類與產品登錄](https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622930)\n- [全國法規資料庫：化粧品衛生安全管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=l0030013)\n- [食藥署：化粧品產品登錄平台民眾查詢](https://cos.fda.gov.tw/TCAL/cospq/cospq0101f.jsp)\n- [衛福部：應建立產品資訊檔案之化粧品種類及實施日期](https://www.fda.gov.tw/TC/siteListContent.aspx?id=46948&sid=1894)\n- [臺中榮民總醫院：痣](https://www.vghtc.gov.tw/CP/4874)\n",
+      "review_path": "localization/reviews/TW-28-010.json",
+      "review_sha256": "1ddb513f132c05545f60b0c38ddbd1648d488213941346fb3f42d98d62deea85",
+      "source_bundle_path": "localization/tw-edition/sources/birth-registration-cosmetic-20261229.json",
+      "source_bundle_sha256": "4b891fe739a6ccb61cea1c87d9907341f7fe64241b61787b6092b827f1999e9d",
+      "source_reviewed_sha256": "4e41da3dcfd3c1b36715405c701ab4fd12544d4b63e135f6f6f0e89d4b9b7adc"
+    },
+    {
+      "id": "TW-30-005",
+      "title": "依孩子年齡安排螢幕與休息時間",
+      "before_sha256": "9d7afd029e3cf2c57b937a49e71a9a493fa7e669be97838ef428d545f037480c",
+      "after_sha256": "f8e592743f31c2ac7379fb24e95109803b6479973e209e5fcfb2f2ca8b213689",
+      "prior_revision": "cf0b566877697f3b09dc7f5e10186a997dd290c5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "dbd07380237476ae407ccf717f1c246b56a6c7216d519543cea793be0b6e19df",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "9d7afd029e3cf2c57b937a49e71a9a493fa7e669be97838ef428d545f037480c",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依台灣兒童視力保健建議與法規區分健康建議和法律規範。",
+      "frequency_assessment": "保健建議時數與法定合理時間不同，不能據此推算個別孩子近視機率。",
+      "changes": "核對國健署保健建議與兒少法適用界線，保留用眼休息及就醫提醒。",
+      "source_ids": [
+        "vision_screen_hpa",
+        "vision_screen_law"
+      ],
+      "previous_source_ids": [
+        "vision_screen_hpa",
+        "vision_screen_law"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "vision_screen_hpa",
+        "vision_screen_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "vision_screen_hpa",
+          "title": "國民健康署：兒童視力保健建議",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18759&sid=18751",
+          "claim": "國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：國健署建議2歲以下避免螢幕，2歲以上每日不超過1小時，並安排戶外活動與用眼休息。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "vision_screen_law",
+          "title": "兒童及少年福利與權益保障法第43條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=43&pcode=D0050001",
+          "claim": "不得超過合理時間持續使用電子產品致有害身心健康，條文未訂統一小時數。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：不得超過合理時間持續使用電子產品致有害身心健康，條文未訂統一小時數。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案醫療評估及治療需由眼科醫師決定。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒童眼科"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-005 -->\n\n# 依孩子年齡安排螢幕與休息時間\n\n## 先看年齡與使用情境\n\n國健署建議2歲以下避免看螢幕，2歲以上每天不要超過1小時。這是兒童視力保健建議，學齡孩子還要一起考量課業、睡眠、活動與用眼負荷。可和孩子約定休息時間，用眼30分鐘休息10分鐘。\n\n## 留意持續使用的影響\n\n兒少法規禁止超過合理時間持續使用電子產品致有害身心健康，條文沒有訂每個年齡一律適用的時數。避免用螢幕取代互動、睡眠或戶外活動，若孩子看不清楚、常瞇眼，安排眼科評估。\n\n## 參考資料\n\n- [國民健康署：兒童視力保健建議](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18759&sid=18751)\n- [兒童及少年福利與權益保障法第43條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=43&pcode=D0050001)\n",
+      "body": "<!-- TW-ID: TW-30-005 -->\n\n# 依孩子年齡安排螢幕與休息時間\n\n## 先看年齡與使用情境\n\n國健署建議2歲以下兒童避免看螢幕，2歲以上每日不要超過1小時。這是兒童視力保健建議，學齡孩子還要一起考量課業、睡眠、活動與用眼負荷。可和孩子約定休息時間，每用眼30分鐘休息10分鐘，並安排每天的戶外活動。\n\n## 留意持續使用的影響\n\n兒少法規禁止超過合理時間持續使用電子產品致有害身心健康，條文沒有訂每個年齡一律適用的時數。避免用螢幕取代互動、睡眠或戶外活動。若孩子看不清楚、常瞇眼，安排眼科評估。\n\n## 參考資料\n\n- [國民健康署：兒童視力保健建議](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=18759&sid=18751)\n- [兒童及少年福利與權益保障法第43條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=43&pcode=D0050001)\n",
+      "review_path": "localization/reviews/TW-30-005.json",
+      "review_sha256": "c91d4ae8194912943c0aa976f6ccd1dae932491f5c5fe3da2216670132951e9b",
+      "source_bundle_path": "localization/tw-edition/sources/birth-registration-cosmetic-20261229.json",
+      "source_bundle_sha256": "4b891fe739a6ccb61cea1c87d9907341f7fe64241b61787b6092b827f1999e9d",
+      "source_reviewed_sha256": "f8e592743f31c2ac7379fb24e95109803b6479973e209e5fcfb2f2ca8b213689"
     }
   ],
   "reader_copy_cleanups": [
