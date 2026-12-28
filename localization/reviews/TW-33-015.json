@@ -2,36 +2,45 @@
   "id": "TW-33-015",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch33/TW-33-015.md",
-  "target_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
-  "source_reviewed_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
-  "before_sha256": null,
-  "after_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
-  "source_bundle_path": "localization/tw-edition/sources/disability-access-support-20261219.json",
-  "source_bundle_sha256": "ede44a1a786f985e69640d828dd1fbe6c9c4037d0d59d4e2cb911a913a9632ed",
+  "target_sha256": "bbf72f6e54521255751f9f81bcf88274f084548a740e05531d58a358a9c56bdf",
+  "source_reviewed_sha256": "bbf72f6e54521255751f9f81bcf88274f084548a740e05531d58a358a9c56bdf",
+  "before_sha256": "176d6cf8dfa5ec7487933acc75af4ddbeedb5f84d447539e285bfd0a723fbba4",
+  "after_sha256": "bbf72f6e54521255751f9f81bcf88274f084548a740e05531d58a358a9c56bdf",
+  "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
+  "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
   "source_checks": [
     {
-      "source_id": "access_driving",
-      "title": "臺北區監理所：身心障礙者考照須知",
-      "url": "https://tpmvo.thb.gov.tw/cp.aspx?Create=1&n=14406",
-      "claim": "依體檢及審核結果選擇一般、自動排檔或特製車考照。",
-      "supporting_passage": "編者摘要：依體檢及審核結果選擇一般、自動排檔或特製車考照。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "source_id": "drive_guide_20261228",
+      "title": "高雄市區監理所：身心障礙者考照須知",
+      "url": "https://khcmv.thb.gov.tw/cp.aspx?n=3001",
+      "claim": "說明體檢、鑑定、應備文件與考驗用車，地方站所提供服務依公告。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：說明體檢、鑑定、應備文件與考驗用車，地方站所提供服務依公告。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "access_driving_order",
-      "title": "交通部：身心障礙者報考汽機車駕照處理要點修正",
+      "source_id": "drive_rule_20261228",
+      "title": "道路交通安全規則第64條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=64&pcode=K0040013",
+      "claim": "身心障礙者考照規定由交通部另定，應依適用規定辦理。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：身心障礙者考照規定由交通部另定，應依適用規定辦理。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "drive_order_20261228",
+      "title": "行政院公報：身心障礙者報考汽車及機車駕駛執照處理要點",
       "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030069/ch06/type2/gov50/num21/Eg.htm",
-      "claim": "113年4月16日修正即日生效，依功能及車輛種類辦理考照鑑定。",
-      "supporting_passage": "編者摘要：113年4月16日修正即日生效，依功能及車輛種類辦理考照鑑定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "claim": "2024年4月16日修正部分規定並即日生效，依功能與車輛狀況辦理鑑定及考照。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：2024年4月16日修正部分規定並即日生效，依功能與車輛狀況辦理鑑定及考照。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣制度獨立撰寫。",
+  "localization_changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
   "review_method": "重讀原題並核對指定來源。",
   "limits": [
     "服務資格及費用依個案與地方規定確認。"
@@ -39,10 +48,11 @@
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "71306327ee766a5a4811910156de00029158f658062bc1408af7541d805869e4",
   "source_ids": [
-    "access_driving",
-    "access_driving_order"
+    "drive_guide_20261228",
+    "drive_rule_20261228",
+    "drive_order_20261228"
   ],
-  "frequency_assessment": "未取得可代表台灣個別情境的全國發生率，未推估個人風險。",
+  "frequency_assessment": "考照方式取決於個別功能與車種，無適用所有身障者的考照結果機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待社福、醫療或法律專業人員獨立審閱。"
@@ -65,13 +75,27 @@
     "original_question": "右下肢或者雙下肢沒了也能考駕照，準駕車型叫 C5",
     "reader_content_decision": "身心障礙者考照先向監理機關確認",
     "excluded_original_content": "不套用外地制度及固定資格。",
-    "reason": "依台灣制度調整。"
+    "reason": "保留原題需求，依可查證來源釐清個別差異與臺灣適用界線。"
   },
   "cost_time_benefit_assessment": "費用、等待及補助額度依項目和地方核定。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依現行法規及主管機關說明核對；駕照要點113年4月16日修正即日生效。",
+    "checked_at": "2026-12-28",
+    "assessment": "依相關法規及沿革核對；施行日期見 legal_temporal_checks。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "drive_order_20261228",
+      "published_at": "2024-04-16",
+      "effective_at": "2024-04-16",
+      "scope": "處理要點部分規定修正並自即日生效"
+    },
+    {
+      "source_id": "drive_rule_20261228",
+      "published_at": "2020-09-04",
+      "effective_at": "2020-09-04",
+      "scope": "第64條末項授權另定身障考照規定；本篇未以本條作個別資格判定"
+    }
+  ]
 }
