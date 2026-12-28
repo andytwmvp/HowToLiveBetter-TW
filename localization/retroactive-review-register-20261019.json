@@ -90794,6 +90794,636 @@
       "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
       "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
       "source_reviewed_sha256": "601fbcf9e99b799504aeea3585c4e12662fe3b2c8a2ac5a81b646555882319a0"
+    },
+    {
+      "id": "TW-05-041",
+      "title": "收到人身保單後先確認契約撤銷期限",
+      "before_sha256": "14b0ee4c3792f6cc59d3dd31a34a0b34fa3fcfc6c34613196e31131b44aaf018",
+      "after_sha256": "2f871603ef5393903f08260c1cb4e2c0a7b33a92cc5cb6099704bb7c988996af",
+      "prior_revision": "717c5aec75165edf0767b805f028604216e9bfea",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "5487df3321032de2048fe96a390be71eb5fe4d380390de73047b7a6ad6013500",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "14b0ee4c3792f6cc59d3dd31a34a0b34fa3fcfc6c34613196e31131b44aaf018",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對金管會商品審查規定與傳統型不分紅壽險範本。",
+      "frequency_assessment": "十日為範本撤銷期間，不能據此推算撤銷或損失發生率。",
+      "changes": "補上撤銷生效時點及保障界線，區分商品適用條件。",
+      "source_ids": [
+        "finance_revoke_rule_20261220",
+        "finance_life_contract_20261220"
+      ],
+      "previous_source_ids": [
+        "finance_revoke_rule_20261220",
+        "finance_life_contract_20261220"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "finance_revoke_rule_20261220",
+        "finance_life_contract_20261220"
+      ],
+      "source_checks": [
+        {
+          "source_id": "finance_revoke_rule_20261220",
+          "title": "金管會：人身保險商品審查應注意事項",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL040352",
+          "claim": "第15之2點規定個人二年期以上人身保險契約應提供撤銷權。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第15之2點規定個人二年期以上人身保險契約應提供撤銷權。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "finance_life_contract_20261220",
+          "title": "金管會：傳統型個人人壽保險定型化契約條款範本（不分紅保單）",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049895",
+          "claim": "第2條範本說明保單送達翌日起十日內撤銷、退費及生效時點。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第2條範本說明保單送達翌日起十日內撤銷、退費及生效時點。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "金融及保險個案仍需專業確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融、保險及相關法律專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-05-041 -->\n\n# 收到人身保單後先確認契約撤銷期限\n\n## 確認是否可撤銷\n\n個人二年期以上人身保險契約應提供契約撤銷權。傳統型個人人壽保險範本規定，保單送達翌日起算十日內，得依約以書面檢附保單向公司撤銷。先確認保單送達日、契約條款及受理方式，並保留送件證明。\n\n## 分清撤銷與解約\n\n依範本有效撤銷時，保險公司無息退還已繳保費。超過撤銷期限後終止契約，解約金可能低於已繳保費。若考慮終止，先詢問保障停止時間、可領金額及是否有其他選擇。\n\n## 參考資料\n\n- [金管會：人身保險商品審查應注意事項](https://law.fsc.gov.tw/LawContent.aspx?id=FL040352)\n- [金管會：傳統型個人人壽保險定型化契約條款範本（不分紅保單）](https://law.fsc.gov.tw/LawContent.aspx?id=FL049895)\n",
+      "body": "<!-- TW-ID: TW-05-041 -->\n\n# 收到人身保單後先確認契約撤銷期限\n\n## 確認送達日與適用條款\n\n個人二年期以上人身保險契約依商品審查規定應提供契約撤銷權。傳統型個人人壽保險不分紅保單範本規定，自保單送達翌日起算十日內，得以書面檢附保單向保險公司撤銷。確認保單送達日期、實際契約條款及公司受理方式，保留書面送達證明。\n\n## 留意生效時間與退款\n\n依該範本，撤銷意思表示到達翌日零時生效，契約自始無效，保險公司無息退還已繳保費；撤銷生效後發生事故不負保險責任。其他商品先查適用條款。超過期限後想終止契約，應詢問解約金及保障終止時間，提早解約可能拿回比已繳保費少的金額。\n\n## 參考資料\n\n- [金管會：人身保險商品審查應注意事項](https://law.fsc.gov.tw/LawContent.aspx?id=FL040352)\n- [金管會：傳統型個人人壽保險定型化契約條款範本（不分紅保單）](https://law.fsc.gov.tw/LawContent.aspx?id=FL049895)\n",
+      "review_path": "localization/reviews/TW-05-041.json",
+      "review_sha256": "c3bedbc3e8c900b923105d93e1f86644fd9bbb4bfc6747a992afd218869901c9",
+      "source_bundle_path": "localization/tw-edition/sources/insurance-execution-20261229.json",
+      "source_bundle_sha256": "85b3ff244596dee3b13d00fa90a99b118377fa236b14eb05dadbd5eb5c359eae",
+      "source_reviewed_sha256": "2f871603ef5393903f08260c1cb4e2c0a7b33a92cc5cb6099704bb7c988996af"
+    },
+    {
+      "id": "TW-05-043",
+      "title": "想終止保單先向保險公司確認程序與損失",
+      "before_sha256": "2f4c395eaa65aa428c731b1fec311b483a89f992e27a8cb1001e4a60e78c7b06",
+      "after_sha256": "fde6e0708fa7f577ad04de3f383600fa6654381d56740c87ea3fb34a87d6fa08",
+      "prior_revision": "717c5aec75165edf0767b805f028604216e9bfea",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "64581e40f89e11fb645a7bd838c57959b8f689c6c60864bc0651abdba1eba142",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "2f4c395eaa65aa428c731b1fec311b483a89f992e27a8cb1001e4a60e78c7b06",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依保險法第119、163條及金融消費者保護法第13條核對。",
+      "frequency_assessment": "法定處理期間與準備金比例不是解約損失率；沒有可據以推算個別保單損失的共同比例。",
+      "changes": "說明解約金法定計算基礎與給付期間，更新申訴法源。",
+      "source_ids": [
+        "finance_ins_law_20261220",
+        "finance_ins_agent_20261220",
+        "finance_consumer_moj_20261229"
+      ],
+      "previous_source_ids": [
+        "finance_ins_law_20261220",
+        "finance_ins_agent_20261220",
+        "finance_consumer_law_20261220"
+      ],
+      "new_source_ids": [
+        "finance_consumer_moj_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "finance_consumer_law_20261220",
+          "replacement_ids": [
+            "finance_consumer_moj_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "33a9122625199208744f1414deeed2c0e79be145140da01a6358ab65b4d35b98"
+        }
+      ],
+      "source_records_reused": [
+        "finance_ins_law_20261220",
+        "finance_ins_agent_20261220"
+      ],
+      "source_checks": [
+        {
+          "source_id": "finance_ins_law_20261220",
+          "title": "保險法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002",
+          "claim": "第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "finance_ins_agent_20261220",
+          "title": "全國法規資料庫：保險法第163條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=163&pcode=G0390002",
+          "claim": "保險代理人、經紀人及公證人執業須符合許可及證照規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：保險代理人、經紀人及公證人執業須符合許可及證照規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "finance_consumer_moj_20261229",
+          "title": "金融消費者保護法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226",
+          "claim": "第13條規定先向金融服務業申訴，業者收受後30日內處理；不接受結果或逾期未處理者，於收受結果或期限屆滿起60日內申請評議。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第13條規定先向金融服務業申訴，業者收受後30日內處理；不接受結果或逾期未處理者，於收受結果或期限屆滿起60日內申請評議。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "金融及保險個案仍需專業確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融、保險及相關法律專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-05-043 -->\n\n# 想終止保單先向保險公司確認程序與損失\n\n## 先向保險公司查詢\n\n透過保單上的官方客服確認契約狀態、解約金、保障終止時間及申請方式。提早解約可能拿回比已繳保費少的金額。對聲稱保證退回全部保費的代辦保持警覺，勿交付網銀密碼或空白簽名文件。\n\n## 有爭議時留下紀錄\n\n保留保單、招攬及申訴紀錄，先向金融服務業申訴。業者應於收到申訴起三十日內處理回覆。若不接受結果或逾期未處理，可於收到結果或期限屆滿起六十日內向金融消費評議中心申請評議。合法專業協助仍須確認資格及費用。\n\n## 參考資料\n\n- [保險法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002)\n- [全國法規資料庫：保險法第163條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=163&pcode=G0390002)\n- [金管會：金融消費者保護法](https://law.fsc.gov.tw/LawContent.aspx?id=GL000206)\n",
+      "body": "<!-- TW-ID: TW-05-043 -->\n\n# 想終止保單先向保險公司確認程序與損失\n\n## 查詢解約金及保障\n\n透過保單上的官方客服確認契約狀態、解約金、保障終止時間及申請方式。保險法第119條規定，保費已付足一年以上而由要保人終止契約時，保險人應於接到通知後一個月內償付解約金，金額不得少於應得保單價值準備金的四分之三。這個比例以保單價值準備金計算，並非已繳保費。實際金額及條件查看契約。\n\n## 申訴與評議\n\n保留保單、招攬及申訴紀錄，先向金融服務業申訴。業者應於收受申訴起三十日內處理並回覆。若不接受結果或業者逾期未處理，可於收到結果或期限屆滿起六十日內向金融消費評議中心申請評議。申訴不保證退回全部保費。\n\n## 留意代辦風險\n\n對聲稱保證退費的代辦保持警覺。查詢協助者資格、服務範圍及費用，不交付網銀密碼或空白簽名文件。\n\n## 參考資料\n\n- [保險法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002)\n- [全國法規資料庫：保險法第163條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=163&pcode=G0390002)\n- [金融消費者保護法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226)\n",
+      "review_path": "localization/reviews/TW-05-043.json",
+      "review_sha256": "2376419aace0668b30f77a40cfd811e78850c2ab6d68a5265c406d04e9956259",
+      "source_bundle_path": "localization/tw-edition/sources/insurance-execution-20261229.json",
+      "source_bundle_sha256": "85b3ff244596dee3b13d00fa90a99b118377fa236b14eb05dadbd5eb5c359eae",
+      "source_reviewed_sha256": "fde6e0708fa7f577ad04de3f383600fa6654381d56740c87ea3fb34a87d6fa08"
+    },
+    {
+      "id": "TW-05-044",
+      "title": "確認保單受益人並及早查詢理賠期限",
+      "before_sha256": "d245bb682f1fb21048e80478e0084c7910eb2a95143e70cce5a95e7401f24255",
+      "after_sha256": "989d74dfb7174cfcde9fb46a22dd40224eb4ec7d9115fb1ad77716789c5025b9",
+      "prior_revision": "717c5aec75165edf0767b805f028604216e9bfea",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "07af77592755c055eb4d0ce4ff12d6cf142d2863e7f6e36267bcac4f4b29109c",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "d245bb682f1fb21048e80478e0084c7910eb2a95143e70cce5a95e7401f24255",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依保險法第65、110至113條及評議中心案例說明。",
+      "frequency_assessment": "二年為法定時效原則，個案起算及中斷須依事實判斷，無法由評議案例推算逾期比例。",
+      "changes": "補充指定與未指定受益人差異、非因疏忽不知情的舉證限制。",
+      "source_ids": [
+        "finance_ins_law_20261220",
+        "finance_foi_time_20261220",
+        "finance_consumer_moj_20261229"
+      ],
+      "previous_source_ids": [
+        "finance_ins_law_20261220",
+        "finance_foi_time_20261220",
+        "finance_consumer_law_20261220"
+      ],
+      "new_source_ids": [
+        "finance_consumer_moj_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "finance_consumer_law_20261220",
+          "replacement_ids": [
+            "finance_consumer_moj_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "33a9122625199208744f1414deeed2c0e79be145140da01a6358ab65b4d35b98"
+        }
+      ],
+      "source_records_reused": [
+        "finance_ins_law_20261220",
+        "finance_foi_time_20261220"
+      ],
+      "source_checks": [
+        {
+          "source_id": "finance_ins_law_20261220",
+          "title": "保險法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002",
+          "claim": "第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "finance_foi_time_20261220",
+          "title": "金融消費評議中心：保險理賠爭議請求權時效",
+          "url": "https://www.foi.org.tw/Article.aspx?Arti=11281&ClassId=&Lang=1&k=&p=1",
+          "claim": "說明保險法第65條二年時效及非因疏忽不知情的起算例外。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明保險法第65條二年時效及非因疏忽不知情的起算例外。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "finance_consumer_moj_20261229",
+          "title": "金融消費者保護法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226",
+          "claim": "第13條規定先向金融服務業申訴，業者收受後30日內處理；不接受結果或逾期未處理者，於收受結果或期限屆滿起60日內申請評議。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第13條規定先向金融服務業申訴，業者收受後30日內處理；不接受結果或逾期未處理者，於收受結果或期限屆滿起60日內申請評議。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "金融及保險個案仍需專業確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融、保險及相關法律專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-05-044 -->\n\n# 確認保單受益人並及早查詢理賠期限\n\n## 核對受益人資料\n\n檢視保單指定的受益人或確定方式，家庭關係變動時向保險公司確認是否需要變更。指定受益人的死亡保險金與未指定受益人的情況，依保險法有不同處理方式。\n\n## 發生事故後儘早聯絡\n\n保險法第65條規定，契約所生權利原則上自得請求之日起兩年不行使而消滅，另有不同起算情形。不要套用所有壽險五年的說法。儘早向保險公司詢問文件及期限，若有爭議可先申訴並留存紀錄。\n\n## 參考資料\n\n- [保險法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002)\n- [金融消費評議中心：保險理賠爭議請求權時效](https://www.foi.org.tw/Article.aspx?Arti=11281&ClassId=&Lang=1&k=&p=1)\n- [金管會：金融消費者保護法](https://law.fsc.gov.tw/LawContent.aspx?id=GL000206)\n",
+      "body": "<!-- TW-ID: TW-05-044 -->\n\n# 確認保單受益人並及早查詢理賠期限\n\n## 核對受益人資料\n\n檢視保單指定的受益人或確定方式，家庭關係變動時向保險公司確認是否需要變更。依保險法，約定於被保險人死亡時給付指定受益人的保險金，不作為被保險人的遺產。死亡保險契約未指定受益人時，保險金作為被保險人的遺產。變更受益人須確認契約與通知程序。\n\n## 發生事故後儘早聯絡\n\n保險法第65條規定，契約所生權利原則上自得為請求之日起兩年不行使而消滅。條文另有起算例外，例如利害關係人能證明事故發生後非因疏忽而不知情者，自知情日起算。是否符合例外須依事實判斷。\n\n向保險公司詢問文件及期限，保留送件證明。有爭議先向業者申訴，留意申請評議的期限；不要假設申訴一定會延長所有請求權時效。\n\n## 參考資料\n\n- [保險法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002)\n- [金融消費評議中心：保險理賠爭議請求權時效](https://www.foi.org.tw/Article.aspx?Arti=11281&ClassId=&Lang=1&k=&p=1)\n- [金融消費者保護法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226)\n",
+      "review_path": "localization/reviews/TW-05-044.json",
+      "review_sha256": "6819152beccea16a4a6d318a434705c903db0daa8d6a3b6cb01dccb46e39ebd8",
+      "source_bundle_path": "localization/tw-edition/sources/insurance-execution-20261229.json",
+      "source_bundle_sha256": "85b3ff244596dee3b13d00fa90a99b118377fa236b14eb05dadbd5eb5c359eae",
+      "source_reviewed_sha256": "989d74dfb7174cfcde9fb46a22dd40224eb4ec7d9115fb1ad77716789c5025b9"
+    },
+    {
+      "id": "TW-05-046",
+      "title": "離職後分別確認勞保、國保與健保",
+      "before_sha256": "1f842b55632f0a724bc6e08401560e3609ec04fee7f84d0024c2550cf3b42241",
+      "after_sha256": "ce46dba8c78602806766a1e635170127e27e3c3c2eb9df917a7bb299a3dac2d3",
+      "prior_revision": "717c5aec75165edf0767b805f028604216e9bfea",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1e653fc95cb67ef01646709675a4d12bcb781fda8fb9a7abf8fb3cdfae4cb7b7",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "1f842b55632f0a724bc6e08401560e3609ec04fee7f84d0024c2550cf3b42241",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依勞保局與健保署資料確認離職後不同保險的銜接。",
+      "frequency_assessment": "投保資格與年齡為制度條件，不能推算離職者中斷投保比例。",
+      "changes": "區分勞保退保、國保排除條件及健保補辦程序，改用可查閱的健保署入口。",
+      "source_ids": [
+        "ch07_nationalpension",
+        "fc_labor",
+        "nhi_gap_20261229",
+        "nhi_identity_20261229"
+      ],
+      "previous_source_ids": [
+        "nhiunemployed",
+        "ch07_nationalpension",
+        "fc_labor"
+      ],
+      "new_source_ids": [
+        "nhi_gap_20261229",
+        "nhi_identity_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "nhiunemployed",
+          "replacement_ids": [
+            "nhi_gap_20261229",
+            "nhi_identity_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "6ca7cbe0f454abce7db4e6cf2f9b3720f38b03c27ec7e58ff4aa37228eae48e4"
+        }
+      ],
+      "source_records_reused": [
+        "ch07_nationalpension",
+        "fc_labor"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch07_nationalpension",
+          "title": "勞保局：國民年金納保對象",
+          "url": "https://www.bli.gov.tw/0013590.html",
+          "claim": "原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "fc_labor",
+          "title": "勞保局：勞工保險退保",
+          "url": "https://www.bli.gov.tw/0005465.html",
+          "claim": "投保單位應於勞工離職等當日申報退保。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：投保單位應於勞工離職等當日申報退保。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhi_gap_20261229",
+          "title": "健保署：中斷投保",
+          "url": "https://www.nhi.gov.tw/ch/cp-7255-9fa23-2624-1.html",
+          "claim": "離職無工作期間應依適當身分投保，無眷屬可依附者至戶籍地公所；中斷投保可補辦並補繳保費。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：離職無工作期間應依適當身分投保，無眷屬可依附者至戶籍地公所；中斷投保可補辦並補繳保費。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhi_identity_20261229",
+          "title": "健保署：投保身分－被保險人及眷屬",
+          "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+          "claim": "列出投保類別、眷屬資格及第六類公所線上加保方式。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：列出投保類別、眷屬資格及第六類公所線上加保方式。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案適用條件及責任須依事實確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "依主題之醫療及法律實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-05-046 -->\n\n# 離職後分別確認勞保、國保與健保\n\n## 分別查投保紀錄\n\n離職時確認原單位申報勞保退保日期，並查新工作是否已加保。國民年金由勞保局比對戶籍、年齡及其他社會保險等資格，是否納保依個人條件判斷。\n\n## 避免健保中斷\n\n無工作時先確認能否以眷屬身分投保。沒有其他適當投保身分者，可向戶籍地公所或用健保署提供的線上方式辦理。健保費可能追溯銜接，遇到紀錄不符先向健保署查詢，不為加保而掛名不具資格的職業工會。\n\n## 參考資料\n\n- [健保署：轉換職場後健保怎麼保](https://www.nhi.gov.tw/ch/cp-1438-8ae58-3255-1.html)\n- [勞保局：國民年金被保險人](https://www.bli.gov.tw/0013590.html)\n- [勞保局：勞工保險退保](https://www.bli.gov.tw/0005465.html)\n",
+      "body": "<!-- TW-ID: TW-05-046 -->\n\n# 離職後分別確認勞保、國保與健保\n\n## 分別查投保紀錄\n\n離職時確認原單位申報勞保退保日期，並查新工作是否已加保。國民年金原則適用年滿25歲、未滿65歲且在國內設有戶籍，未參加勞保、農保、公保或軍保的國民。已領相關老年給付者另有排除及例外條件，由勞保局依個人紀錄認定。\n\n## 避免健保中斷\n\n無工作時先確認能否以眷屬身分投保。無其他適當投保身分且不具眷屬資格者，可向戶籍地鄉鎮市區公所辦理，或依健保署提供的方式線上申辦。中斷期間可能須補辦投保及補繳保費，應向健保署確認期間與身分。不要為加保而掛名不具資格的職業工會。\n\n## 參考資料\n\n- [勞保局：國民年金納保對象](https://www.bli.gov.tw/0013590.html)\n- [勞保局：勞工保險退保](https://www.bli.gov.tw/0005465.html)\n- [健保署：中斷投保](https://www.nhi.gov.tw/ch/cp-7255-9fa23-2624-1.html)\n- [健保署：投保身分－被保險人及眷屬](https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html)\n",
+      "review_path": "localization/reviews/TW-05-046.json",
+      "review_sha256": "9a4effad0232ca5d6a57b6d9cf92c2cd4cde4cb076e5d4c35206e81ff74d94ff",
+      "source_bundle_path": "localization/tw-edition/sources/insurance-execution-20261229.json",
+      "source_bundle_sha256": "85b3ff244596dee3b13d00fa90a99b118377fa236b14eb05dadbd5eb5c359eae",
+      "source_reviewed_sha256": "ce46dba8c78602806766a1e635170127e27e3c3c2eb9df917a7bb299a3dac2d3"
+    },
+    {
+      "id": "TW-08-020",
+      "title": "收到強制執行通知時確認財產與救濟程序",
+      "before_sha256": "c33de3d8e8cc5a76b40a9d38a18bc5cbb4c75adbbf2eb92cb1ee2c2976b3c6e2",
+      "after_sha256": "3050707f147e42fcbbe8b8a1cbe32870a9eb26e3ae0f9fb4ed49a81cb5a14414",
+      "prior_revision": "717c5aec75165edf0767b805f028604216e9bfea",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "64c4f7e85b4aff6693edc3bb0672e8bc5b7ece87c7335a4b08a5d5f6743cdfc0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "c33de3d8e8cc5a76b40a9d38a18bc5cbb4c75adbbf2eb92cb1ee2c2976b3c6e2",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對強制執行法第12、14、18、20條、民法第244條及刑法第356條。",
+      "frequency_assessment": "執行及救濟條件因個案而異，不能由通知或案件數推算個人勝訴機率。",
+      "changes": "補充財產報告前提、撤銷與刑責界線及停止執行裁定。",
+      "source_ids": [
+        "remedy_exec20",
+        "remedy_exec12",
+        "remedy_exec14",
+        "remedy_civil244",
+        "remedy_crim356",
+        "exec_stay_20261229"
+      ],
+      "previous_source_ids": [
+        "remedy_exec20",
+        "remedy_exec12",
+        "remedy_exec14",
+        "remedy_civil244",
+        "remedy_crim356"
+      ],
+      "new_source_ids": [
+        "exec_stay_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "remedy_exec20",
+        "remedy_exec12",
+        "remedy_exec14",
+        "remedy_civil244",
+        "remedy_crim356"
+      ],
+      "source_checks": [
+        {
+          "source_id": "remedy_exec20",
+          "title": "強制執行法第20條：財產報告",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=B0010004",
+          "claim": "法院得依條件命債務人據實報告財產狀況。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：法院得依條件命債務人據實報告財產狀況。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_exec12",
+          "title": "強制執行法第12條：聲明異議",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=B0010004",
+          "claim": "對執行程序得在終結前聲明異議，執行不因而停止。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：對執行程序得在終結前聲明異議，執行不因而停止。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_exec14",
+          "title": "強制執行法第14條：債務人異議之訴",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=B0010004",
+          "claim": "債務人對執行名義之實體爭議得依條件提起異議之訴。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：債務人對執行名義之實體爭議得依條件提起異議之訴。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_civil244",
+          "title": "民法第244條：撤銷詐害債權行為",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=244&pcode=B0000001",
+          "claim": "有害債權的無償及特定有償行為得依法聲請撤銷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：有害債權的無償及特定有償行為得依法聲請撤銷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_crim356",
+          "title": "刑法第356條：損害債權",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=356&pcode=C0000001",
+          "claim": "將受強制執行時意圖損害債權而處分或隱匿財產可能涉刑責。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：將受強制執行時意圖損害債權而處分或隱匿財產可能涉刑責。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "exec_stay_20261229",
+          "title": "強制執行法第18條：停止執行",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=B0010004",
+          "claim": "執行開始後原則不停止；有法定聲請或訴訟等情形，法院得依必要情形或命提供擔保裁定停止。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：執行開始後原則不停止；有法定聲請或訴訟等情形，法院得依必要情形或命提供擔保裁定停止。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案程序及期限須另行確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-020 -->\n\n# 收到強制執行通知時確認財產與救濟程序\n\n## 查閱法院通知並及早處理\n\n確認執行法院、案號、期限及命令內容。法院依法命報告財產時須據實陳報。不要為損害債權而隱匿或移轉財產，相關行為可能遭撤銷或涉及刑責。\n\n## 分辨程序與債權爭議\n\n對執行程序有異議可依法聲明，執行不會因此自動停止。債權是否存在或已清償，可能須另循異議之訴等程序。保留付款證明，儘速請律師確認救濟方式及期限。\n\n## 參考資料\n\n- [強制執行法第20條：財產報告](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=B0010004)\n- [強制執行法第12條：聲明異議](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=B0010004)\n- [強制執行法第14條：債務人異議之訴](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=B0010004)\n- [民法第244條：撤銷詐害債權行為](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=244&pcode=B0000001)\n- [刑法第356條：損害債權](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=356&pcode=C0000001)\n",
+      "body": "<!-- TW-ID: TW-08-020 -->\n\n# 收到強制執行通知時確認財產與救濟程序\n\n## 查閱法院通知並及早處理\n\n確認執行法院、案號、期限及命令內容。已發現財產不足抵償或不能發現應交付財產時，法院得定期命債務人據實報告法定範圍內的財產狀況。依通知處理並保留資料。不要為損害債權而隱匿或移轉財產。\n\n民法第244條對有害債權的無償行為及符合雙方知情條件的有償行為，分別規定撤銷條件。將受強制執行時意圖損害債權而處分或隱匿財產，可能涉及刑法第356條。\n\n## 分辨程序與債權爭議\n\n對執行程序有異議，可在程序終結前依法聲明異議，執行不會因此自動停止。債務已清償等實體爭議，須依執行名義種類及事由發生時間評估是否提起債務人異議之訴。法院得於法定情形裁定停止執行，可能要求擔保。\n\n保留付款證明，儘速請律師確認救濟方式與期限。聲明異議或起訴後仍須確認是否已有停止執行裁定。\n\n## 參考資料\n\n- [強制執行法第20條：財產報告](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=B0010004)\n- [強制執行法第12條：聲明異議](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=B0010004)\n- [強制執行法第14條：債務人異議之訴](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=B0010004)\n- [民法第244條：撤銷詐害債權行為](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=244&pcode=B0000001)\n- [刑法第356條：損害債權](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=356&pcode=C0000001)\n- [強制執行法第18條：停止執行](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=B0010004)\n",
+      "review_path": "localization/reviews/TW-08-020.json",
+      "review_sha256": "538d55d6dfa0baeb176a11be328f9bcd7f3af6c119ac26ee9c5085ed2f88be11",
+      "source_bundle_path": "localization/tw-edition/sources/insurance-execution-20261229.json",
+      "source_bundle_sha256": "85b3ff244596dee3b13d00fa90a99b118377fa236b14eb05dadbd5eb5c359eae",
+      "source_reviewed_sha256": "3050707f147e42fcbbe8b8a1cbe32870a9eb26e3ae0f9fb4ed49a81cb5a14414"
+    },
+    {
+      "id": "TW-08-021",
+      "title": "收到執行限制通知時查明法律依據",
+      "before_sha256": "fb52f00cf419f4a02b2ac0ecb22def9d66cd6d93fe71bb9204816cf3ec66d441",
+      "after_sha256": "04f8fa287d1a5042aa3f10f6fc2a078a3f699791f9b8f5ed8861969b7903e1a8",
+      "prior_revision": "717c5aec75165edf0767b805f028604216e9bfea",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2601d28f34cf5f414e09653e648526ce65dc87072ee13415c387fe38294b1d50",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "fb52f00cf419f4a02b2ac0ecb22def9d66cd6d93fe71bb9204816cf3ec66d441",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對強制執行法第21、22條及行政執行法第17條之1。",
+      "frequency_assessment": "限制與拘提依個案法定條件判斷，通知件數不能作為個人遭限制的機率。",
+      "changes": "分清拘提、限制住居與管收要件，補充行政執行命令前陳述程序。",
+      "source_ids": [
+        "remedy_exec12",
+        "remedy_exec14",
+        "remedy_exec20",
+        "remedy_exec21",
+        "remedy_exec22",
+        "remedy_admin171",
+        "exec_stay_20261229"
+      ],
+      "previous_source_ids": [
+        "remedy_exec12",
+        "remedy_exec14",
+        "remedy_exec20",
+        "remedy_exec21",
+        "remedy_exec22",
+        "remedy_admin171"
+      ],
+      "new_source_ids": [
+        "exec_stay_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "remedy_exec12",
+        "remedy_exec14",
+        "remedy_exec20",
+        "remedy_exec21",
+        "remedy_exec22",
+        "remedy_admin171"
+      ],
+      "source_checks": [
+        {
+          "source_id": "remedy_exec12",
+          "title": "強制執行法第12條：聲明異議",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=B0010004",
+          "claim": "對執行程序得在終結前聲明異議，執行不因而停止。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：對執行程序得在終結前聲明異議，執行不因而停止。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_exec14",
+          "title": "強制執行法第14條：債務人異議之訴",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=B0010004",
+          "claim": "債務人對執行名義之實體爭議得依條件提起異議之訴。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：債務人對執行名義之實體爭議得依條件提起異議之訴。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_exec20",
+          "title": "強制執行法第20條：財產報告",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=B0010004",
+          "claim": "法院得依條件命債務人據實報告財產狀況。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：法院得依條件命債務人據實報告財產狀況。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_exec21",
+          "title": "強制執行法第21條：拘提",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=21&pcode=B0010004",
+          "claim": "合法通知不到場或有逃匿之虞且有強制到場必要時，法院得拘提。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：合法通知不到場或有逃匿之虞且有強制到場必要時，法院得拘提。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_exec22",
+          "title": "強制執行法第22條：限制住居",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=B0010004",
+          "claim": "有履行可能故不履行或隱匿處分財產，並符合逃匿之虞或其他必要事由時，法院得限制住居。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：有履行可能故不履行或隱匿處分財產，並符合逃匿之虞或其他必要事由時，法院得限制住居。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_admin171",
+          "title": "行政執行法第17條之1：禁止命令",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17-1&pcode=A0030023",
+          "claim": "行政執行對符合滯欠、財產不足及生活程度等條件的自然人，得依法核發特定禁止命令。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：行政執行對符合滯欠、財產不足及生活程度等條件的自然人，得依法核發特定禁止命令。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "exec_stay_20261229",
+          "title": "強制執行法第18條：停止執行",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=B0010004",
+          "claim": "執行開始後原則不停止；有法定聲請或訴訟等情形，法院得依必要情形或命提供擔保裁定停止。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：執行開始後原則不停止；有法定聲請或訴訟等情形，法院得依必要情形或命提供擔保裁定停止。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案程序及期限須另行確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-021 -->\n\n# 收到執行限制通知時查明法律依據\n\n## 確認通知與適用程序\n\n收到法院執行命令時，先核對案號、執行名義、限制內容及救濟期限。法院限制住居須符合法定條件，包括有履行可能故不履行或隱匿處分財產，並有逃匿之虞或其他必要事由。拘提另有條件。收到命令應儘速確認理由與救濟方式。\n\n行政執行的禁止消費命令另有條件，須確認行政執行分署所列的法律依據及限制範圍。收到通知可詢問分署如何陳述意見。\n\n## 有爭議時儘速詢問\n\n對執行程序可在程序終結前依法聲明異議，提出異議不會自動停止執行。若爭執債權內容，請律師評估是否須提起訴訟。可向執行法院詢問程序或洽法律扶助基金會。\n\n## 參考資料\n\n- [強制執行法第12條：聲明異議](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=B0010004)\n- [強制執行法第14條：債務人異議之訴](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=B0010004)\n- [強制執行法第20條：財產報告](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=B0010004)\n- [強制執行法第21條：拘提](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=21&pcode=B0010004)\n- [強制執行法第22條：限制住居](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=B0010004)\n- [行政執行法第17條之1：禁止命令](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17-1&pcode=A0030023)\n",
+      "body": "<!-- TW-ID: TW-08-021 -->\n\n# 收到執行限制通知時查明法律依據\n\n## 確認法院命令\n\n核對案號、執行名義、限制內容與救濟期限。強制執行法第21條的拘提須有合法通知無正當理由不到場或有事實足認逃匿之虞，且有強制到場必要。\n\n第22條所定限制住居，須有顯著履行可能卻故不履行，或隱匿、處分應供執行財產等情形，並有逃匿之虞或其他必要事由。提供相當擔保、原因消滅或執行完結時應解除限制。管收另有命令、訊問及必要性條件，收到通知可儘速洽律師確認。\n\n## 行政執行另有規定\n\n行政執行法第17條之1的禁止命令，須符合自然人滯欠達一定金額、已發現財產不足及生活逾通常程度等條件。核發前應書面通知到場陳述意見。收到通知可向行政執行分署詢問限制範圍及陳述方式。\n\n對法院執行程序依法聲明異議不會自動停止執行。若爭執債權，請律師評估異議之訴及停止執行的條件。可向執行法院詢問程序或洽法律扶助基金會。\n\n## 參考資料\n\n- [強制執行法第12條：聲明異議](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=B0010004)\n- [強制執行法第14條：債務人異議之訴](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14&pcode=B0010004)\n- [強制執行法第20條：財產報告](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=B0010004)\n- [強制執行法第21條：拘提](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=21&pcode=B0010004)\n- [強制執行法第22條：限制住居](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=B0010004)\n- [行政執行法第17條之1：禁止命令](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17-1&pcode=A0030023)\n- [強制執行法第18條：停止執行](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=B0010004)\n",
+      "review_path": "localization/reviews/TW-08-021.json",
+      "review_sha256": "00a3014855642660a18d528f266cb060455b27db9cec00df3094061e28f6c95b",
+      "source_bundle_path": "localization/tw-edition/sources/insurance-execution-20261229.json",
+      "source_bundle_sha256": "85b3ff244596dee3b13d00fa90a99b118377fa236b14eb05dadbd5eb5c359eae",
+      "source_reviewed_sha256": "04f8fa287d1a5042aa3f10f6fc2a078a3f699791f9b8f5ed8861969b7903e1a8"
     }
   ],
   "reader_copy_cleanups": [

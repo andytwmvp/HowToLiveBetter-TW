@@ -2,45 +2,45 @@
   "id": "TW-05-044",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch05/TW-05-044.md",
-  "target_sha256": "d245bb682f1fb21048e80478e0084c7910eb2a95143e70cce5a95e7401f24255",
-  "source_reviewed_sha256": "d245bb682f1fb21048e80478e0084c7910eb2a95143e70cce5a95e7401f24255",
-  "before_sha256": null,
-  "after_sha256": "d245bb682f1fb21048e80478e0084c7910eb2a95143e70cce5a95e7401f24255",
-  "source_bundle_path": "localization/tw-edition/sources/financial-insurance-20261220.json",
-  "source_bundle_sha256": "6787d9c01a49de0908d341da97b72d963dfa17513838a1376040c9c0e6c5455e",
+  "target_sha256": "989d74dfb7174cfcde9fb46a22dd40224eb4ec7d9115fb1ad77716789c5025b9",
+  "source_reviewed_sha256": "989d74dfb7174cfcde9fb46a22dd40224eb4ec7d9115fb1ad77716789c5025b9",
+  "before_sha256": "d245bb682f1fb21048e80478e0084c7910eb2a95143e70cce5a95e7401f24255",
+  "after_sha256": "989d74dfb7174cfcde9fb46a22dd40224eb4ec7d9115fb1ad77716789c5025b9",
+  "source_bundle_path": "localization/tw-edition/sources/insurance-execution-20261229.json",
+  "source_bundle_sha256": "85b3ff244596dee3b13d00fa90a99b118377fa236b14eb05dadbd5eb5c359eae",
   "source_checks": [
     {
       "source_id": "finance_ins_law_20261220",
       "title": "保險法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002",
       "claim": "第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
-      "supporting_passage": "編者摘要：第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第65條規定契約請求權時效及起算例外，第110至113條規範受益人。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "finance_foi_time_20261220",
       "title": "金融消費評議中心：保險理賠爭議請求權時效",
       "url": "https://www.foi.org.tw/Article.aspx?Arti=11281&ClassId=&Lang=1&k=&p=1",
       "claim": "說明保險法第65條二年時效及非因疏忽不知情的起算例外。",
-      "supporting_passage": "編者摘要：說明保險法第65條二年時效及非因疏忽不知情的起算例外。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：說明保險法第65條二年時效及非因疏忽不知情的起算例外。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "finance_consumer_law_20261220",
-      "title": "金管會：金融消費者保護法",
-      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000206",
-      "claim": "第13條規定先向業者申訴、三十日處理及六十日申請評議。",
-      "supporting_passage": "編者摘要：第13條規定先向業者申訴、三十日處理及六十日申請評議。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "source_id": "finance_consumer_moj_20261229",
+      "title": "金融消費者保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226",
+      "claim": "第13條規定先向金融服務業申訴，業者收受後30日內處理；不接受結果或逾期未處理者，於收受結果或期限屆滿起60日內申請評議。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第13條規定先向金融服務業申訴，業者收受後30日內處理；不接受結果或逾期未處理者，於收受結果或期限屆滿起60日內申請評議。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣金融與社會保險制度獨立撰寫。",
+  "localization_changes": "補充指定與未指定受益人差異、非因疏忽不知情的舉證限制。",
   "review_method": "核對原題、來源支持範圍與適用限制。",
   "limits": [
     "金融及保險個案仍需專業確認。"
@@ -50,9 +50,9 @@
   "source_ids": [
     "finance_ins_law_20261220",
     "finance_foi_time_20261220",
-    "finance_consumer_law_20261220"
+    "finance_consumer_moj_20261229"
   ],
-  "frequency_assessment": "本篇說明制度及決策流程，未找到可代表個人發生率的資料，不自行推估。",
+  "frequency_assessment": "二年為法定時效原則，個案起算及中斷須依事實判斷，無法由評議案例推算逾期比例。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業審閱。"
@@ -75,13 +75,14 @@
     "original_question": "保單上把受益人寫成具體的人，出了事記得去領錢：壽險 5 年、其他保險 2 年內要主張",
     "reader_content_decision": "確認保單受益人並及早查詢理賠期限",
     "excluded_original_content": "不沿用外地制度及期限。",
-    "reason": "保留原題需求並釐清適用範圍。"
+    "reason": "依保險法第65、110至113條及評議中心案例說明。"
   },
   "cost_time_benefit_assessment": "依契約與服務確認成本及期限。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
