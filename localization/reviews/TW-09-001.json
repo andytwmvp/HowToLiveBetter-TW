@@ -2,36 +2,36 @@
   "id": "TW-09-001",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch09/TW-09-001.md",
-  "target_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
-  "source_reviewed_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
-  "before_sha256": null,
-  "after_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
-  "source_bundle_path": "localization/tw-edition/sources/disaster-public-safety-20261220.json",
-  "source_bundle_sha256": "9c60b7bb5efbf1efae997d859fc469f6cc7ee907068a6385764135dfa9c9dc37",
+  "target_sha256": "01858d4eaedac014f0264bad540c72ca6cdd9adb199176d7c171430f7875b240",
+  "source_reviewed_sha256": "01858d4eaedac014f0264bad540c72ca6cdd9adb199176d7c171430f7875b240",
+  "before_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
+  "after_sha256": "01858d4eaedac014f0264bad540c72ca6cdd9adb199176d7c171430f7875b240",
+  "source_bundle_path": "localization/tw-edition/sources/online-disaster-rights-20261229.json",
+  "source_bundle_sha256": "04c542f67b182b1adfa4ffb05f3bfee3f720e3f0ba9f568171e91d1f6a699c44",
   "source_checks": [
     {
       "source_id": "tw09_disaster_law",
       "title": "全國法規資料庫：災害防救法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014",
       "claim": "第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
-      "supporting_passage": "編者摘要：第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "tw09_disaster_info",
-      "title": "我的E政府：防災資訊平臺",
-      "url": "https://www.gov.tw/News_Content_37_764076",
-      "claim": "彙整氣象署、消防署及地方政府的防災與交通資訊入口。",
-      "supporting_passage": "編者摘要：彙整氣象署、消防署及地方政府的防災與交通資訊入口。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+      "source_id": "online_disaster_history_20261229",
+      "title": "災害防救法修正沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0120014",
+      "claim": "2022年6月15日修正公布全文，規定自公布日施行；依中央法規標準法第13條自6月17日生效。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：2022年6月15日修正公布全文，規定自公布日施行；依中央法規標準法第13條自6月17日生效。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
+  "localization_changes": "核對不實通報與散播的不同法律條件，保留緊急求援優先。",
   "review_method": "核對原題、來源支持範圍與安全限制。",
   "limits": [
     "個案法律及安全情境須由相關專業人員確認。"
@@ -40,9 +40,9 @@
   "upstream_text_sha256": "d1dd4b0ebe0ee919ee4f6cbbeb3f12d46237093a47079b838941d4f2b6dd69ef",
   "source_ids": [
     "tw09_disaster_law",
-    "tw09_disaster_info"
+    "online_disaster_history_20261229"
   ],
-  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "frequency_assessment": "社群轉傳量無法代表台灣災情不實訊息的發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業審閱。"
@@ -65,13 +65,21 @@
     "original_question": "群裡不轉發不知真假的災情、疫情、警情消息，不 P 圖、不用 AI 造現場圖",
     "reader_content_decision": "災情訊息先查證，緊急求援不要等轉傳",
     "excluded_original_content": "不沿用外地制度及概括法律認定。",
-    "reason": "保留原題需求並釐清適用範圍。"
+    "reason": "核對災害防救法第53條及修正沿革。"
   },
   "cost_time_benefit_assessment": "費用與時間依申請及受理單位確認；安全處置應優先。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "第53條於2022-06-15全法修正公布時保留相關規定，依法自公布日起算第三日生效；2025年修正未變更第53條。",
-    "promulgated_at": "2022-06-15",
-    "effective_at": "2022-06-17"
-  }
+    "checked_at": "2026-12-29",
+    "assessment": "依相關法規及沿革核對；施行日期見 legal_temporal_checks。",
+    "promulgated_at": null,
+    "effective_at": null
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "online_disaster_history_20261229",
+      "published_at": "2022-06-15",
+      "effective_at": "2022-06-17",
+      "scope": "災害防救法全文修正"
+    }
+  ]
 }

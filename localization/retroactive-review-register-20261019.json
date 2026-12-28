@@ -96880,6 +96880,437 @@
       "source_bundle_path": "localization/tw-edition/sources/sexual-privacy-effective-20261229.json",
       "source_bundle_sha256": "710b9c538f4c7db49aee9872a1e68753e67208980a782f0c06748a696f0a046a",
       "source_reviewed_sha256": "2492fb3c1987302c091ce3925960e0a79b1282018a8a675b93bd59426f852dd2"
+    },
+    {
+      "id": "TW-08-016",
+      "title": "遭遇網路霸凌時保存證據並求助",
+      "before_sha256": "ce4774eec65ece2cabca792b44ba7e0acb862b69ca4e6daf50d3d92c406beee4",
+      "after_sha256": "52dc15098e68d14b2a204dba617515e4958235dbdad23b44fe16c6a0e974c124",
+      "prior_revision": "98df4954d81ee5f7fb1e4a539e9e13df82b32bb3",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c018886659366b9a6225b840fcd52ae68f8c868b33d790f10cbd24758b41f2ea",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "ce4774eec65ece2cabca792b44ba7e0acb862b69ca4e6daf50d3d92c406beee4",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對刑法第309、310條與113年憲判字第3號、112年憲判字第8號。",
+      "frequency_assessment": "網路霸凌通報不等於刑事案件或個人受害機率，本篇不以通報數估算風險。",
+      "changes": "補充憲法法庭對侮辱與誹謗的不同判斷及安全留證界線。",
+      "source_ids": [
+        "remedy_crim309",
+        "remedy_crim310",
+        "remedy_const309",
+        "remedy_const310",
+        "online_criminal_history_20261229"
+      ],
+      "previous_source_ids": [
+        "remedy_crim309",
+        "remedy_crim310",
+        "remedy_const309",
+        "remedy_const310",
+        "remedy_bully_gov"
+      ],
+      "new_source_ids": [
+        "online_criminal_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "remedy_bully_gov",
+          "replacement_ids": [
+            "online_criminal_history_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "3457876dd5998c864060a49a3db5a760dc55bcae36173484115e6db013822cbd"
+        }
+      ],
+      "source_records_reused": [
+        "remedy_crim309",
+        "remedy_crim310",
+        "remedy_const309",
+        "remedy_const310"
+      ],
+      "source_checks": [
+        {
+          "source_id": "remedy_crim309",
+          "title": "刑法第309條：公然侮辱",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=309&pcode=C0000001",
+          "claim": "公然侮辱須依憲法法庭判決及個案脈絡判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：公然侮辱須依憲法法庭判決及個案脈絡判斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_crim310",
+          "title": "刑法第310條：誹謗",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=310&pcode=C0000001",
+          "claim": "誹謗規定及真實性抗辯有法定條件。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：誹謗規定及真實性抗辯有法定條件。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_const309",
+          "title": "憲法法庭113年憲判字第3號",
+          "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340393",
+          "claim": "公然侮辱應衡量表意脈絡及名譽權與言論自由。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：公然侮辱應衡量表意脈絡及名譽權與言論自由。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "remedy_const310",
+          "title": "憲法法庭112年憲判字第8號",
+          "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=52&id=340775",
+          "claim": "涉及公共利益的事實性言論應依合理查證及個案情況判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：涉及公共利益的事實性言論應依合理查證及個案情況判斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "online_criminal_history_20261229",
+          "title": "刑法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0000001",
+          "claim": "2019年12月25日修正公布第309、310條，依中央法規標準法第13條計算生效日。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2019年12月25日修正公布第309、310條，依中央法規標準法第13條計算生效日。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "online_criminal_history_20261229",
+          "published_at": "2019-12-25",
+          "effective_at": "2019-12-27",
+          "scope": "刑法第309、310條"
+        }
+      ],
+      "limits": [
+        "個案程序及期限須另行確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-016 -->\n\n# 遭遇網路霸凌時保存證據並求助\n\n## 先確保安全並保存資料\n\n有人威脅人身安全時先離開危險處並打110。安全時保存網址、時間、帳號、完整對話與截圖，再使用平台封鎖或檢舉功能。避免轉傳未查證指控。\n\n## 依內容尋求協助\n\n公然侮辱與誹謗須依言論脈絡、查證情況及法律條件判斷。可向警察、律師或法律扶助基金會詢問，涉及民事求償或刑事告訴時留意期限。\n\n## 參考資料\n\n- [刑法第309條：公然侮辱](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=309&pcode=C0000001)\n- [刑法第310條：誹謗](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=310&pcode=C0000001)\n- [憲法法庭113年憲判字第3號](https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340393)\n- [憲法法庭112年憲判字第8號](https://cons.judicial.gov.tw/docdata.aspx?fid=52&id=340775)\n- [我的E政府：網路霸凌求助與蒐證](https://www.gov.tw/News_Content_26_914097)\n",
+      "body": "<!-- TW-ID: TW-08-016 -->\n\n# 遭遇網路霸凌時保存證據並求助\n\n## 先確保安全並保存資料\n\n有人威脅人身安全時先離開危險處並打110。安全時保存網址、時間、帳號、完整對話與截圖，再使用平台封鎖或檢舉功能。涉及兒少性影像時勿下載或轉傳，保留網址並報警。\n\n## 分辨言論內容與求助方式\n\n公然侮辱須依表意脈絡，衡量是否逾越一般人可合理忍受範圍，以及名譽權與言論自由。誹謗涉及具體事實指摘，涉及公共利益時，事前合理查證及證據是否足以合理相信為真很重要。可向警方、律師或法律扶助基金會詢問告訴及求償期限。刑法相關條文於2019年12月25日公布修正，依公布日起算第三日生效。\n\n## 參考資料\n\n- [刑法第309條：公然侮辱](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=309&pcode=C0000001)\n- [刑法第310條：誹謗](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=310&pcode=C0000001)\n- [憲法法庭113年憲判字第3號](https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=340393)\n- [憲法法庭112年憲判字第8號](https://cons.judicial.gov.tw/docdata.aspx?fid=52&id=340775)\n- [刑法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0000001)\n",
+      "review_path": "localization/reviews/TW-08-016.json",
+      "review_sha256": "a7482c4f00bd87952f2468c35b0cc7ad65e79d3da556b8f562bd91ce653b9d93",
+      "source_bundle_path": "localization/tw-edition/sources/online-disaster-rights-20261229.json",
+      "source_bundle_sha256": "04c542f67b182b1adfa4ffb05f3bfee3f720e3f0ba9f568171e91d1f6a699c44",
+      "source_reviewed_sha256": "52dc15098e68d14b2a204dba617515e4958235dbdad23b44fe16c6a0e974c124"
+    },
+    {
+      "id": "TW-08-022",
+      "title": "網購或二手交易受騙時分別求助",
+      "before_sha256": "37a490d8ce62909b881544db5ecca38b444639fa94e16e7d84a56017e58b0bc1",
+      "after_sha256": "819b44f2cbd822e8395235a19c6223681bf33fc2f020cac3841d782308554b4a",
+      "prior_revision": "98df4954d81ee5f7fb1e4a539e9e13df82b32bb3",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1b9c012b5b956fb7910c9cf2dedbcc2f2cffa1e80e7b82ac952a6d2d1e7d1491",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "37a490d8ce62909b881544db5ecca38b444639fa94e16e7d84a56017e58b0bc1",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對消費者保護法第43條及消保會、警政署服務資訊。",
+      "frequency_assessment": "詐騙受理件數與消費申訴件數的對象不同，不能推算個人網購受騙機率。",
+      "changes": "補充業者處理期限、再申訴與調解，區分私人交易及詐騙報案。",
+      "source_ids": [
+        "tw05_npa_165_reporting_faq",
+        "consumer",
+        "ch25_consumer_process",
+        "ch15_cpc_dispute_portal_20261028"
+      ],
+      "previous_source_ids": [
+        "tw05_npa_165_reporting_faq",
+        "consumer",
+        "ch25_consumer_process",
+        "ch15_cpc_dispute_portal_20261028"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw05_npa_165_reporting_faq",
+        "consumer",
+        "ch25_consumer_process",
+        "ch15_cpc_dispute_portal_20261028"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw05_npa_165_reporting_faq",
+          "title": "警政署：165反詐騙諮詢專線費用及報案方式常見問答",
+          "url": "https://www.npa.gov.tw/ch/app/faq/view?module=faq&id=2144&serno=A1078837",
+          "claim": "警政署說明可撥165諮詢，受騙後也可向鄰近警察機關報案，並提供網路報案或相關處理入口及費用說明；查閱官方常見問答並以當前頁面為準。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：警政署說明可撥165諮詢，受騙後也可向鄰近警察機關報案，並提供網路報案或相關處理入口及費用說明；查閱官方常見問答並以當前頁面為準。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "consumer",
+          "title": "消費者保護法第43條：申訴程序",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=43&pcode=J0170001",
+          "claim": "本批只核對向業者或消費者服務中心申訴、業者15日妥適處理及未妥處時向消保官申訴。其他草稿對消保法的引用仍須各自核對。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：本批只核對向業者或消費者服務中心申訴、業者15日妥適處理及未妥處時向消保官申訴。其他草稿對消保法的引用仍須各自核對。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ch25_consumer_process",
+          "title": "行政院消費者保護會：消費爭議處理程序與1950／線上申訴",
+          "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+          "claim": "說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ch15_cpc_dispute_portal_20261028",
+          "title": "行政院消保會：消費爭議線上申訴系統及案件階段",
+          "url": "https://appeal.cpc.ey.gov.tw/WWW/Default.aspx",
+          "claim": "行政院消保會提供消費爭議線上服務、案件進度與各地受理窗口；頁面說明曾經地方政府第一次申訴處理並結案者可再提出申訴，故不能將此再申訴頁面誤作所有案件的一般初次申訴入口。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：行政院消保會提供消費爭議線上服務、案件進度與各地受理窗口；頁面說明曾經地方政府第一次申訴處理並結案者可再提出申訴，故不能將此再申訴頁面誤作所有案件的一般初次申訴入口。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案程序及期限須另行確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-022 -->\n\n# 網購或二手交易受騙時分別求助\n\n## 疑似詐騙先聯絡金融機構\n\n停止匯款及提供驗證碼，立即聯絡銀行詢問處理方式，保留交易與對話紀錄。可撥165查證並向警察報案，無須等平台處理完畢。\n\n## 消費爭議另循申訴管道\n\n與企業經營者發生商品或服務爭議，可向業者或地方消費者服務中心申訴，或使用行政院消保會線上系統。私人間二手交易是否適用消保程序須看交易性質，可詢問法律協助。\n\n## 參考資料\n\n- [警政署：165反詐騙諮詢專線費用及報案方式常見問答](https://www.npa.gov.tw/ch/app/faq/view?module=faq&id=2144&serno=A1078837)\n- [消費者保護法第43條：申訴程序](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=43&pcode=J0170001)\n- [行政院消費者保護會：消費爭議處理程序與1950／線上申訴](https://cpc.ey.gov.tw/Page/71E988F034956960)\n- [行政院消保會：消費爭議線上申訴系統及案件階段](https://appeal.cpc.ey.gov.tw/WWW/Default.aspx)\n",
+      "body": "<!-- TW-ID: TW-08-022 -->\n\n# 網購或二手交易受騙時分別求助\n\n## 疑似詐騙先聯絡金融機構\n\n停止匯款及提供驗證碼，立即聯絡銀行詢問處理方式，保留交易與對話紀錄。可撥165查證並向警察報案，無須等平台處理完畢。\n\n## 消費爭議另循申訴管道\n\n與企業經營者發生商品或服務爭議，可向業者、消費者保護團體或地方消費者服務中心申訴。業者應在申訴日起十五日內妥適處理。未獲妥處可向地方消保官申訴，並可申請調解。上班時間可撥1950諮詢。私人間交易是否適用消保程序須看交易性質，可詢問法律協助。\n\n## 參考資料\n\n- [警政署：165反詐騙諮詢專線費用及報案方式常見問答](https://www.npa.gov.tw/ch/app/faq/view?module=faq&id=2144&serno=A1078837)\n- [消費者保護法第43條：申訴程序](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=43&pcode=J0170001)\n- [行政院消費者保護會：消費爭議處理程序與1950／線上申訴](https://cpc.ey.gov.tw/Page/71E988F034956960)\n- [行政院消保會：消費爭議線上申訴系統及案件階段](https://appeal.cpc.ey.gov.tw/WWW/Default.aspx)\n",
+      "review_path": "localization/reviews/TW-08-022.json",
+      "review_sha256": "9208fdbd9d1d2fe0b716fe25d0e965121bc510e68f209413ca6278d01687c072",
+      "source_bundle_path": "localization/tw-edition/sources/online-disaster-rights-20261229.json",
+      "source_bundle_sha256": "04c542f67b182b1adfa4ffb05f3bfee3f720e3f0ba9f568171e91d1f6a699c44",
+      "source_reviewed_sha256": "819b44f2cbd822e8395235a19c6223681bf33fc2f020cac3841d782308554b4a"
+    },
+    {
+      "id": "TW-09-001",
+      "title": "災情訊息先查證，緊急求援不要等轉傳",
+      "before_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
+      "after_sha256": "01858d4eaedac014f0264bad540c72ca6cdd9adb199176d7c171430f7875b240",
+      "prior_revision": "98df4954d81ee5f7fb1e4a539e9e13df82b32bb3",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "26a4ab9394f8c4bff2adaa94a95d98d105a19d5add000b7031d60d91f5a50c5c",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "bcb99f33d050c6875d01807ce0fef9cdbd5fe5979dcea1e30b82d2933c983711",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對災害防救法第53條及修正沿革。",
+      "frequency_assessment": "社群轉傳量無法代表台灣災情不實訊息的發生率。",
+      "changes": "核對不實通報與散播的不同法律條件，保留緊急求援優先。",
+      "source_ids": [
+        "tw09_disaster_law",
+        "online_disaster_history_20261229"
+      ],
+      "previous_source_ids": [
+        "tw09_disaster_law",
+        "tw09_disaster_info"
+      ],
+      "new_source_ids": [
+        "online_disaster_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw09_disaster_info",
+          "replacement_ids": [
+            "online_disaster_history_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "f6b04cc8472e23313147f85a9c76db97e673cea429672fe370d32b5084c1b6d5"
+        }
+      ],
+      "source_records_reused": [
+        "tw09_disaster_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw09_disaster_law",
+          "title": "全國法規資料庫：災害防救法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014",
+          "claim": "第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "online_disaster_history_20261229",
+          "title": "災害防救法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0120014",
+          "claim": "2022年6月15日修正公布全文，規定自公布日施行；依中央法規標準法第13條自6月17日生效。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2022年6月15日修正公布全文，規定自公布日施行；依中央法規標準法第13條自6月17日生效。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "online_disaster_history_20261229",
+          "published_at": "2022-06-15",
+          "effective_at": "2022-06-17",
+          "scope": "災害防救法全文修正"
+        }
+      ],
+      "limits": [
+        "個案法律及安全情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-09-001 -->\n\n# 災情訊息先查證，緊急求援不要等轉傳\n\n## 有人遇險先求援\n\n看見火災、淹水或有人受傷，先離開危險區域，打119求援並說明位置與現況。不要為了拍照或查證而接近危險地點。\n\n## 轉傳前核對時間與地點\n\n群組收到災情照片時，先看發布時間、地點及原始來源，再查中央氣象署、消防署或地方政府公告。舊照片、合成影像可能被誤認為現場。無法確認就先不轉傳，已轉傳可補上更正。\n\n災害防救法第53條分別規範明知不實的災害通報，以及散播足以損害公眾或他人的災害謠言或不實訊息。法律責任須依內容、行為及個案認定，善意求援時可清楚說明哪些情況尚未確認。\n\n## 參考資料\n\n- [全國法規資料庫：災害防救法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014)\n- [我的E政府：防災資訊平臺](https://www.gov.tw/News_Content_37_764076)\n",
+      "body": "<!-- TW-ID: TW-09-001 -->\n\n# 災情訊息先查證，緊急求援不要等轉傳\n\n## 有人遇險先求援\n\n看見火災、淹水或有人受傷，先離開危險區域，打119求援並說明位置與現況。不要為了拍照或查證而接近危險地點。無法確認的情況可明確告訴接線人員。\n\n## 轉傳前核對時間與地點\n\n群組收到災情照片時，先看發布時間、地點及原始來源，再查中央氣象署、消防署或地方政府公告。舊照片、合成影像可能被誤認為現場。無法確認就先不轉傳，已轉傳可補上更正。\n\n災害防救法第53條分別規範明知不實的災害通報，以及散播足以損害公眾或他人的災害謠言或不實訊息。法律責任須依內容、行為及個案認定。\n\n## 參考資料\n\n- [全國法規資料庫：災害防救法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014)\n- [災害防救法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0120014)\n",
+      "review_path": "localization/reviews/TW-09-001.json",
+      "review_sha256": "2dd49024a571d8dfba202052ae0a152ac2645f22cf8b670ed1e3744ccfc50686",
+      "source_bundle_path": "localization/tw-edition/sources/online-disaster-rights-20261229.json",
+      "source_bundle_sha256": "04c542f67b182b1adfa4ffb05f3bfee3f720e3f0ba9f568171e91d1f6a699c44",
+      "source_reviewed_sha256": "01858d4eaedac014f0264bad540c72ca6cdd9adb199176d7c171430f7875b240"
+    },
+    {
+      "id": "TW-09-009",
+      "title": "別從陽臺或窗戶丟東西，先處理墜物風險",
+      "before_sha256": "244a32115a4c7e15ca08e6005f94c134b6c96768876f142926a30d68816baba5",
+      "after_sha256": "be01e5eec25a03371fb54d6dba6594d9ea4f83c36820c05bcffabf71b88442d5",
+      "prior_revision": "98df4954d81ee5f7fb1e4a539e9e13df82b32bb3",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "56b2d4f1c6f28555f01d4d2d5b72edb7af0d6bef33aa3fc1115385861cad3ab1",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "244a32115a4c7e15ca08e6005f94c134b6c96768876f142926a30d68816baba5",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對廢棄物清理法第27、50條及刑法第284條。",
+      "frequency_assessment": "墜物通報與違規裁罰資料不能換算個人被砸傷機率。",
+      "changes": "補上指定清除地區與裁罰條文，區分墜物傷害及廢棄物責任。",
+      "source_ids": [
+        "tw09_criminal284",
+        "tw09_waste_law",
+        "online_waste_27_20261229",
+        "online_waste_50_20261229",
+        "online_waste_history_20261229"
+      ],
+      "previous_source_ids": [
+        "tw09_criminal284",
+        "tw09_waste_law"
+      ],
+      "new_source_ids": [
+        "online_waste_27_20261229",
+        "online_waste_50_20261229",
+        "online_waste_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw09_criminal284",
+        "tw09_waste_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw09_criminal284",
+          "title": "全國法規資料庫：刑法第284條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=284&pcode=C0000001",
+          "claim": "第284條規範過失傷害及致重傷之刑責。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第284條規範過失傷害及致重傷之刑責。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw09_waste_law",
+          "title": "環境部：廢棄物清理法",
+          "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=FL015604",
+          "claim": "第27條規範指定清除地區內拋棄菸蒂等行為，第50條規範罰鍰。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第27條規範指定清除地區內拋棄菸蒂等行為，第50條規範罰鍰。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "online_waste_27_20261229",
+          "title": "廢棄物清理法第27條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=O0050001",
+          "claim": "指定清除地區內禁止拋棄菸蒂等一般廢棄物。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：指定清除地區內禁止拋棄菸蒂等一般廢棄物。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "online_waste_50_20261229",
+          "title": "廢棄物清理法第50條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=50&pcode=O0050001",
+          "claim": "第50條第1項第3款規範違反第27條之罰鍰；2026年7月15日修正公布。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第50條第1項第3款規範違反第27條之罰鍰；2026年7月15日修正公布。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "online_waste_history_20261229",
+          "title": "廢棄物清理法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=O0050001",
+          "claim": "2026年7月15日公布修正，另定2028年施行部分不含第50條第1項第3款。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年7月15日公布修正，另定2028年施行部分不含第50條第1項第3款。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "online_waste_history_20261229",
+          "published_at": "2026-07-15",
+          "effective_at": "2026-07-17",
+          "scope": "廢棄物清理法第50條第1項第3款"
+        }
+      ],
+      "limits": [
+        "個案法律及安全情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-09-009 -->\n\n# 別從陽臺或窗戶丟東西，先處理墜物風險\n\n## 發現墜物先遠離\n\n若有人被砸傷，先避開上方仍可能掉落物品的位置，打119並說明傷者情況。持續有危險時可打110。不要站在落點仰頭查看或自行攀爬取物。\n\n## 安全丟棄並保留紀錄\n\n垃圾依地方清運方式交付，菸蒂確實熄滅後妥善收存。指定清除地區隨地拋棄菸蒂等廢棄物，可能違反廢棄物清理法第27條。若造成傷害、財損或火災，刑事與民事責任須依故意、過失及結果判斷。安全時記下時間、位置並通知管理員或地方環保局。\n\n## 參考資料\n\n- [全國法規資料庫：刑法第284條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=284&pcode=C0000001)\n- [環境部：廢棄物清理法](https://oaout.moenv.gov.tw/law/LawContent.aspx?id=FL015604)\n",
+      "body": "<!-- TW-ID: TW-09-009 -->\n\n# 別從陽臺或窗戶丟東西，先處理墜物風險\n\n## 發現墜物先遠離\n\n若有人被砸傷，先避開上方仍可能掉落物品的位置，打119並說明傷者情況。持續有危險時可打110。不要站在落點仰頭查看或自行攀爬取物。\n\n## 安全丟棄並保留紀錄\n\n垃圾依地方清運方式交付，菸蒂確實熄滅後妥善收存。指定清除地區內拋棄菸蒂等一般廢棄物，涉及廢棄物清理法第27條及第50條的裁罰規定。若造成傷害、財損或火災，責任須依故意、過失及結果判斷。安全時記下時間、位置並通知管理員或地方環保局。\n\n## 參考資料\n\n- [全國法規資料庫：刑法第284條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=284&pcode=C0000001)\n- [環境部：廢棄物清理法](https://oaout.moenv.gov.tw/law/LawContent.aspx?id=FL015604)\n- [廢棄物清理法第27條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=27&pcode=O0050001)\n- [廢棄物清理法第50條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=50&pcode=O0050001)\n- [廢棄物清理法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=O0050001)\n",
+      "review_path": "localization/reviews/TW-09-009.json",
+      "review_sha256": "0e237fcde96e1246a67233461d2d08866758a0a2645bdd6343713fe847b949f6",
+      "source_bundle_path": "localization/tw-edition/sources/online-disaster-rights-20261229.json",
+      "source_bundle_sha256": "04c542f67b182b1adfa4ffb05f3bfee3f720e3f0ba9f568171e91d1f6a699c44",
+      "source_reviewed_sha256": "be01e5eec25a03371fb54d6dba6594d9ea4f83c36820c05bcffabf71b88442d5"
     }
   ],
   "reader_copy_cleanups": [
