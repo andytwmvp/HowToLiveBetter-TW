@@ -92237,6 +92237,562 @@
       "source_bundle_path": "localization/tw-edition/sources/medication-food-water-20261229.json",
       "source_bundle_sha256": "e32e9d3d1c44b21086c8e350100ecafc3ef72bbbca82c1f5850a293dcd3fbee3",
       "source_reviewed_sha256": "4470421a15862b6b9fd8a1c1168d8beb21c35324f036d83e21b1d3b8de7e2193"
+    },
+    {
+      "id": "TW-08-003",
+      "title": "接到可疑訊息先停下並自行查證",
+      "before_sha256": "9b95f44b229932c3c393d0647b74c2cd0c46a94204eff81e1180caecb08c02f4",
+      "after_sha256": "d6daa1900c6474103b992dc5809f59a27ea480618e7cf216fe5cb0db80b79c1b",
+      "prior_revision": "38450dc15529ddab592a46fbd0159aeea83435e2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2bc1f5a53a1becb3e7d2be48e00bac672a56bba0378a7a9c6216d07ead3c0bf0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "9b95f44b229932c3c393d0647b74c2cd0c46a94204eff81e1180caecb08c02f4",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依警政署及臺北市警察局的諮詢、報案說明核對。",
+      "frequency_assessment": "報案件數不涵蓋所有詐騙，也不能直接推算接到可疑訊息者的受騙機率。",
+      "changes": "補充銀行止付詢問及警方報案所需資料。",
+      "source_ids": [
+        "ch17_165",
+        "fraud_report_tpe_20261229",
+        "fraud_voice_moi_20261229"
+      ],
+      "previous_source_ids": [
+        "ch17_165",
+        "fraud_report_tpe",
+        "fraud_voice_tainan"
+      ],
+      "new_source_ids": [
+        "fraud_report_tpe_20261229",
+        "fraud_voice_moi_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "fraud_report_tpe",
+          "replacement_ids": [
+            "fraud_report_tpe_20261229",
+            "fraud_voice_moi_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "8f6aeb480729619aef4a0f642c278631bb21dd256914f37bc6c739d973bf1fa7"
+        },
+        {
+          "id": "fraud_voice_tainan",
+          "replacement_ids": [
+            "fraud_report_tpe_20261229",
+            "fraud_voice_moi_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "65e011572d73edd70b83afe301e0da4c7bf9c390711409f48f4d32eb6ea72e98"
+        }
+      ],
+      "source_records_reused": [
+        "ch17_165"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch17_165",
+          "title": "內政部警政署：165全民防騙網",
+          "url": "https://165.npa.gov.tw/",
+          "claim": "遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "fraud_report_tpe_20261229",
+          "title": "臺北市警察局：報案、諮詢及檢舉",
+          "url": "https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1",
+          "claim": "已交付財物或帳密造成損失者可攜證據至警察機關報案，亦可由165或官方網站提出。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：已交付財物或帳密造成損失者可攜證據至警察機關報案，亦可由165或官方網站提出。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "fraud_voice_moi_20261229",
+          "title": "內政部：假冒親友與AI變聲詐騙",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=330123",
+          "claim": "親友換號碼、要求匯款時，應透過原有聯絡方式或其他親友確認，疑慮可撥165。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：親友換號碼、要求匯款時，應透過原有聯絡方式或其他親友確認，疑慮可撥165。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "服務資格、費用與個案處理須依當時規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-003 -->\n\n# 接到可疑訊息先停下並自行查證\n\n## 來電與訊息要求匯款時先停下\n\n不要提供密碼、驗證碼或依指示操作網銀。先掛斷電話，透過自己原有的電話或官方網站聯絡對方。不要直接使用訊息附上的電話與連結。\n\n## 已交付資料就立即處理\n\n若已轉帳，立刻聯絡銀行及165，並向警方報案。若交出帳密，從可信裝置聯絡服務業者、變更密碼並檢查交易紀錄。可疑訊息保留截圖供查證，避免轉傳給親友造成誤導。\n\n## 參考資料\n\n- [內政部警政署：165全民防騙網](https://165.npa.gov.tw/)\n- [臺北市警察局：報案、諮詢及檢舉](https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1)\n- [臺南市政府：辨識AI假冒親友](https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8627387)\n",
+      "body": "<!-- TW-ID: TW-08-003 -->\n\n# 接到可疑訊息先停下並自行查證\n\n## 來電與訊息要求匯款時先停下\n\n不要提供密碼、驗證碼或依指示操作網銀。先掛斷電話，透過自己原有的電話或官方網站聯絡對方。不要直接使用訊息附上的電話與連結。\n\n## 已交付資料就立即處理\n\n若已轉帳，立刻聯絡銀行詢問止付或帳戶保護方式，並打165查證及向警方報案。若交出帳密，從可信裝置聯絡服務業者、變更密碼並檢查交易紀錄。保留訊息、轉帳明細及截圖，避免轉傳給親友造成誤導。\n\n## 參考資料\n\n- [內政部警政署：165全民防騙網](https://165.npa.gov.tw/)\n- [臺北市警察局：報案、諮詢及檢舉](https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1)\n- [內政部：假冒親友與AI變聲詐騙](https://www.moi.gov.tw/News_Content.aspx?n=2&s=330123)\n",
+      "review_path": "localization/reviews/TW-08-003.json",
+      "review_sha256": "de09fd5d1bb44904505a12ba12338e0862b0cdf66c0f2bb79f2f04a813815a3f",
+      "source_bundle_path": "localization/tw-edition/sources/financial-identity-safety-20261229.json",
+      "source_bundle_sha256": "cb519bc4fdc433ab259986514fb646d1ec9e8ab904c2251dd3ef15adaa908589",
+      "source_reviewed_sha256": "d6daa1900c6474103b992dc5809f59a27ea480618e7cf216fe5cb0db80b79c1b"
+    },
+    {
+      "id": "TW-08-004",
+      "title": "親友視訊借錢也要換管道查證",
+      "before_sha256": "6ec3946f63d0271c5075017e6a69e1ec5ce384a399420007f07e8230f043d429",
+      "after_sha256": "a40dba2b44071ee33f7c29289429b1b7ca101616848313fbc5ccdb65f6cff730",
+      "prior_revision": "38450dc15529ddab592a46fbd0159aeea83435e2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "75752374c7e2329382a7e6657d259820fd8b2b3e0b4add671b062c257d1ffe48",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "6ec3946f63d0271c5075017e6a69e1ec5ce384a399420007f07e8230f043d429",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依內政部假冒親友及AI變聲詐騙提醒核對。",
+      "frequency_assessment": "個別假冒親友案例不能用來估計視訊或語音詐騙的全國發生率。",
+      "changes": "說明聲音及視訊不足以驗證身分，強化原管道回撥與已匯款處理。",
+      "source_ids": [
+        "ch17_165",
+        "fraud_voice_moi_20261229"
+      ],
+      "previous_source_ids": [
+        "fraud_voice_tainan",
+        "ch17_165"
+      ],
+      "new_source_ids": [
+        "fraud_voice_moi_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "fraud_voice_tainan",
+          "replacement_ids": [
+            "fraud_voice_moi_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "65e011572d73edd70b83afe301e0da4c7bf9c390711409f48f4d32eb6ea72e98"
+        }
+      ],
+      "source_records_reused": [
+        "ch17_165"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch17_165",
+          "title": "內政部警政署：165全民防騙網",
+          "url": "https://165.npa.gov.tw/",
+          "claim": "遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：遇到不明高獲利、匯款或陌生投資招攬可撥165查證；涉及正在發生的犯罪或人身危險另撥110。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "fraud_voice_moi_20261229",
+          "title": "內政部：假冒親友與AI變聲詐騙",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=330123",
+          "claim": "親友換號碼、要求匯款時，應透過原有聯絡方式或其他親友確認，疑慮可撥165。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：親友換號碼、要求匯款時，應透過原有聯絡方式或其他親友確認，疑慮可撥165。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "服務資格、費用與個案處理須依當時規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-004 -->\n\n# 親友視訊借錢也要換管道查證\n\n## 先掛斷再用原本號碼回撥\n\n聲音、照片或視訊都可能遭冒用。若親友突然要求匯款，先掛斷並用原本儲存的號碼聯絡本人。聯絡不上時，詢問可信任的家人或同事，確認前暫停付款。\n\n## 緊急求助也要核對收款人\n\n若對方要求匯到陌生帳戶或保密，先打165查證。已匯款就立即聯絡銀行並報警，保留對話與轉帳資料。若有人身危險，直接打110求援。\n\n## 參考資料\n\n- [臺南市政府：辨識AI假冒親友](https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8627387)\n- [內政部警政署：165全民防騙網](https://165.npa.gov.tw/)\n",
+      "body": "<!-- TW-ID: TW-08-004 -->\n\n# 親友視訊借錢也要換管道查證\n\n## 先掛斷再用原本號碼回撥\n\n聲音、照片或視訊都可能遭冒用。若親友突然要求匯款，先掛斷並用原本儲存的號碼聯絡本人。聯絡不上時，詢問可信任的家人或同事，確認前暫停付款。熟悉的聲音或影像不足以證明身分。\n\n## 緊急求助也要核對收款人\n\n若要求匯到陌生帳戶或保密，先打165查證。已匯款就立即聯絡銀行並報警，保留對話與轉帳資料。有人身危險直接打110求援。\n\n## 參考資料\n\n- [內政部警政署：165全民防騙網](https://165.npa.gov.tw/)\n- [內政部：假冒親友與AI變聲詐騙](https://www.moi.gov.tw/News_Content.aspx?n=2&s=330123)\n",
+      "review_path": "localization/reviews/TW-08-004.json",
+      "review_sha256": "ff94aafaa5988a2933056d1d2a74851c84fd136684c10d88e195f9f95cd2fc67",
+      "source_bundle_path": "localization/tw-edition/sources/financial-identity-safety-20261229.json",
+      "source_bundle_sha256": "cb519bc4fdc433ab259986514fb646d1ec9e8ab904c2251dd3ef15adaa908589",
+      "source_reviewed_sha256": "a40dba2b44071ee33f7c29289429b1b7ca101616848313fbc5ccdb65f6cff730"
+    },
+    {
+      "id": "TW-08-009",
+      "title": "查詢個人信用報告並處理異常",
+      "before_sha256": "e964f7830338f0eaa877e09c33a9faec0819da368b27bcfb3b744965f9f77073",
+      "after_sha256": "c331bce7758b2f59263eafae63013c19dcc364effe4d30c6203dad8d6b4c0b8b",
+      "prior_revision": "38450dc15529ddab592a46fbd0159aeea83435e2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "4d329841b85a743bda4bab414f1603764b3028f2923f3aab415911e23dfc9751",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "e964f7830338f0eaa877e09c33a9faec0819da368b27bcfb3b744965f9f77073",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對聯徵中心線上查閱問答、費用表及更正說明。",
+      "frequency_assessment": "查詢費用是服務收費，信用報告查詢量不能推算身分遭冒用的機率。",
+      "changes": "補充線上年齡與憑證、不同查詢方式免費次數及更正程序。",
+      "source_ids": [
+        "jcic_access_fee_faq_current",
+        "jcic_credit_report_fee_schedule_current",
+        "jcic_credit_data_correction_current",
+        "jcic_age_20261229"
+      ],
+      "previous_source_ids": [
+        "jcic_access_fee_faq_current",
+        "jcic_credit_report_fee_schedule_current",
+        "jcic_credit_data_correction_current"
+      ],
+      "new_source_ids": [
+        "jcic_age_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "jcic_access_fee_faq_current",
+        "jcic_credit_report_fee_schedule_current",
+        "jcic_credit_data_correction_current"
+      ],
+      "source_checks": [
+        {
+          "source_id": "jcic_access_fee_faq_current",
+          "title": "聯徵中心：信用報告申請方式、資格與處理時間常見問答",
+          "url": "https://www.jcic.org.tw/main_ch/faq.aspx",
+          "claim": "官方常見問答說明個人線上查閱年滿18歲及自然人或金融機構軟體金融憑證條件、郵局申請文件與處理時間，以及書面和線上查詢次數分開計算；各途徑費率以聯徵中心現行申請費用頁為準。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：官方常見問答說明個人線上查閱年滿18歲及自然人或金融機構軟體金融憑證條件、郵局申請文件與處理時間，以及書面和線上查詢次數分開計算；各途徑費率以聯徵中心現行申請費用頁為準。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "jcic_credit_report_fee_schedule_current",
+          "title": "聯徵中心：信用報告申請費用說明",
+          "url": "https://www.jcic.org.tw/main_ch/report_2_3.aspx?uid=1664",
+          "claim": "聯徵中心官方現行費用頁分別列出線上與書面中文個人信用報告每年各自首次免費；線上第2次起每份新臺幣80元，書面第2次起每份新臺幣100元，書面同次同版本加份每份50元；並列符合條件者免收查詢費及證明要求。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：聯徵中心官方現行費用頁分別列出線上與書面中文個人信用報告每年各自首次免費；線上第2次起每份新臺幣80元，書面第2次起每份新臺幣100元，書面同次同版本加份每份50元；並列符合條件者免收查詢費及證明要求。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "jcic_credit_data_correction_current",
+          "title": "聯徵中心：信用資料更正種類及說明",
+          "url": "https://www.jcic.org.tw/main_ch/docDetail.aspx?docid=368&pid=95&uid=527",
+          "claim": "聯徵中心於2025-03-13更新說明：信用資料有錯誤時，可向原報送金融機構反映，或附證據以書面向聯徵中心提出；中心聯繫報送機構，查明屬實後更正。資料是否可更正依事由與證據處理，不能承諾任意刪除正確資料。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：聯徵中心於2025-03-13更新說明：信用資料有錯誤時，可向原報送金融機構反映，或附證據以書面向聯徵中心提出；中心聯繫報送機構，查明屬實後更正。資料是否可更正依事由與證據處理，不能承諾任意刪除正確資料。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "jcic_age_20261229",
+          "title": "聯徵中心：個人線上查閱信用報告常見問答",
+          "url": "https://www.jcic.org.tw/main_ch/fileRename/fileRename.aspx?dWlkPTE3MCZmaWQ9MzIzNiZraWQ9Mg=",
+          "claim": "年滿18歲可使用自然人憑證或金融機構核發的軟體金融憑證線上查閱，依中心提供的方式辦理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：年滿18歲可使用自然人憑證或金融機構核發的軟體金融憑證線上查閱，依中心提供的方式辦理。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "服務資格、費用與個案處理須依當時規定確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-009 -->\n\n# 查詢個人信用報告並處理異常\n\n## 選擇正式管道查詢\n\n透過聯徵中心線上或書面申請個人信用報告。線上查閱須符合年齡及身分驗證條件。中文版線上與書面每年度各有首次免費，之後線上每份80元、書面每份100元。加份及特殊身分優惠依聯徵中心費用說明。\n\n## 發現不認識的授信先核對\n\n核對金融機構、貸款與信用卡資料，先向報送機構詢問。資料有誤時可向原報送機構反映，或附證據書面向聯徵中心申請查明更正。若疑遭冒名，立即通知金融機構並向警方報案。\n\n## 參考資料\n\n- [聯徵中心：信用報告申請方式、資格與處理時間常見問答](https://www.jcic.org.tw/main_ch/faq.aspx)\n- [聯徵中心：信用報告申請費用說明](https://www.jcic.org.tw/main_ch/report_2_3.aspx?uid=1664)\n- [聯徵中心：信用資料更正種類及說明](https://www.jcic.org.tw/main_ch/docDetail.aspx?docid=368&pid=95&uid=527)\n",
+      "body": "<!-- TW-ID: TW-08-009 -->\n\n# 查詢個人信用報告並處理異常\n\n## 選擇正式管道查詢\n\n透過聯徵中心線上或書面申請個人信用報告。線上查閱須年滿18歲並使用支援的憑證。中文版線上與書面每年首次各有一份免費，之後線上每次80元、書面每次一份100元。英文版、加份及特殊身分優惠依聯徵中心費用說明。\n\n## 發現不認識的授信先核對\n\n核對金融機構、貸款與信用卡資料，先向原報送機構詢問。資料有誤時可向該機構反映，或附證據書面向聯徵中心申請查明更正。若疑遭冒名，立即通知金融機構並向警方報案。\n\n## 參考資料\n\n- [聯徵中心：信用報告申請方式、資格與處理時間常見問答](https://www.jcic.org.tw/main_ch/faq.aspx)\n- [聯徵中心：信用報告申請費用說明](https://www.jcic.org.tw/main_ch/report_2_3.aspx?uid=1664)\n- [聯徵中心：信用資料更正種類及說明](https://www.jcic.org.tw/main_ch/docDetail.aspx?docid=368&pid=95&uid=527)\n- [聯徵中心：個人線上查閱信用報告常見問答](https://www.jcic.org.tw/main_ch/fileRename/fileRename.aspx?dWlkPTE3MCZmaWQ9MzIzNiZraWQ9Mg=)\n",
+      "review_path": "localization/reviews/TW-08-009.json",
+      "review_sha256": "adce1d7ac67e9082a67b35fa51e2bd202a532eb5fb871365b856d02f8980495e",
+      "source_bundle_path": "localization/tw-edition/sources/financial-identity-safety-20261229.json",
+      "source_bundle_sha256": "cb519bc4fdc433ab259986514fb646d1ec9e8ab904c2251dd3ef15adaa908589",
+      "source_reviewed_sha256": "c331bce7758b2f59263eafae63013c19dcc364effe4d30c6203dad8d6b4c0b8b"
+    },
+    {
+      "id": "TW-08-008",
+      "title": "保護金融帳戶與手機門號避免遭冒用",
+      "before_sha256": "bf9f8942d3f651688c26e49906d326afc87ae56bccf36f7251e94225dee48860",
+      "after_sha256": "b7646db37462d48fbe8eeb319cc44df0debaf188d092e4cea78d17d9e95574b8",
+      "prior_revision": "38450dc15529ddab592a46fbd0159aeea83435e2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "250be3c94c754fb9caabd029da9afc08e82a8ad4d44d05412f9adcf81cb3f4eb",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "bf9f8942d3f651688c26e49906d326afc87ae56bccf36f7251e94225dee48860",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對洗錢防制法第22條及警政署反詐求助管道。",
+      "frequency_assessment": "告誡及刑事案件數不能推算個人交付帳戶後遭冒用的機率。",
+      "changes": "補充第22條正當理由例外及告誡、刑責界線。",
+      "source_ids": [
+        "account_mlaunder22",
+        "account_immigration",
+        "ch24_npa_165_20261025"
+      ],
+      "previous_source_ids": [
+        "account_mlaunder22",
+        "account_immigration",
+        "ch24_npa_165_20261025"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "account_mlaunder22",
+        "account_immigration",
+        "ch24_npa_165_20261025"
+      ],
+      "source_checks": [
+        {
+          "source_id": "account_mlaunder22",
+          "title": "洗錢防制法第22條：交付帳戶與帳號",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0380131",
+          "claim": "禁止無正當理由交付帳戶或帳號，並定有告誡與刑事處罰條件。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：禁止無正當理由交付帳戶或帳號，並定有告誡與刑事處罰條件。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "account_immigration",
+          "title": "移民署：申辦貸款防詐提醒",
+          "url": "https://news.immigration.gov.tw/NewsSection/Detail/EAD74F8F-A31C-4100-B5AA-CFADA6371034?lang=TW",
+          "claim": "貸款詐騙可能索取SIM卡、網銀密碼及驗證碼，可撥165查證。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：貸款詐騙可能索取SIM卡、網銀密碼及驗證碼，可撥165查證。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ch24_npa_165_20261025",
+          "title": "警政署：165反詐騙諮詢及網路報案方式",
+          "url": "https://www.npa.gov.tw/ch/app/faq/view?id=2144&module=faq&serno=A1078837",
+          "claim": "警政署FAQ列明遭遇詐騙可撥165諮詢、檢舉或報案，並提供165官方網站預製筆錄及後續由警方接續處理的入口。頁面更新日期為2022-11-01，本輪不引用其中電話費率。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：警政署FAQ列明遭遇詐騙可撥165諮詢、檢舉或報案，並提供165官方網站預製筆錄及後續由警方接續處理的入口。頁面更新日期為2022-11-01，本輪不引用其中電話費率。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案責任及法律適用須另行確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律及相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-08-008 -->\n\n# 保護金融帳戶與手機門號避免遭冒用\n\n## 不交付帳戶控制權或驗證碼\n\n求職、貸款或網購時，對方若要求寄金融卡、提供網銀密碼、SIM卡或驗證碼，先停止操作。提供帳號供正常收款與交付帳戶供他人使用不同。無正當理由交付帳戶或帳號可能受告誡。期約或收受對價、交付合計三個以上帳戶或帳號，或受告誡後五年內再犯等情形，另有刑責，須依具體行為判斷。\n\n## 已提供資料時立即處理\n\n用自己查得的官方電話聯絡銀行或電信業者，詢問停用與變更密碼。保留對話及交易紀錄，撥165查證，疑遭詐騙可向警察報案。\n\n## 參考資料\n\n- [洗錢防制法第22條：交付帳戶與帳號](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0380131)\n- [移民署：申辦貸款防詐提醒](https://news.immigration.gov.tw/NewsSection/Detail/EAD74F8F-A31C-4100-B5AA-CFADA6371034?lang=TW)\n- [警政署：165反詐騙諮詢及網路報案方式](https://www.npa.gov.tw/ch/app/faq/view?id=2144&module=faq&serno=A1078837)\n",
+      "body": "<!-- TW-ID: TW-08-008 -->\n\n# 保護金融帳戶與手機門號避免遭冒用\n\n## 不交付帳戶控制權或驗證碼\n\n求職、貸款或網購時，對方若要求寄金融卡、提供網銀密碼、SIM卡或驗證碼，先停止操作。提供帳號供正常收款與交付帳戶供他人使用不同。洗錢防制法第22條對交付帳戶或帳號設有限制，並列有一般交易習慣、親友信賴或其他正當理由的例外。\n\n違反規定可能受警察機關告誡。期約或收受對價、交付合計三個以上帳戶或帳號，或受告誡後五年內再犯等情形，另有刑責，須依具體行為判斷。\n\n## 已提供資料時立即處理\n\n用自己查得的官方電話聯絡銀行或電信業者，詢問停用與變更密碼。保留對話及交易紀錄，撥165查證，疑遭詐騙可向警察報案。\n\n## 參考資料\n\n- [洗錢防制法第22條：交付帳戶與帳號](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0380131)\n- [移民署：申辦貸款防詐提醒](https://news.immigration.gov.tw/NewsSection/Detail/EAD74F8F-A31C-4100-B5AA-CFADA6371034?lang=TW)\n- [警政署：165反詐騙諮詢及網路報案方式](https://www.npa.gov.tw/ch/app/faq/view?id=2144&module=faq&serno=A1078837)\n",
+      "review_path": "localization/reviews/TW-08-008.json",
+      "review_sha256": "a89b910773357acec00dd932e22db37cf7363dcc5e2f9a054c7019fb369320b4",
+      "source_bundle_path": "localization/tw-edition/sources/financial-identity-safety-20261229.json",
+      "source_bundle_sha256": "cb519bc4fdc433ab259986514fb646d1ec9e8ab904c2251dd3ef15adaa908589",
+      "source_reviewed_sha256": "b7646db37462d48fbe8eeb319cc44df0debaf188d092e4cea78d17d9e95574b8"
+    },
+    {
+      "id": "TW-09-005",
+      "title": "求職時別把帳戶交給陌生人收款或轉帳",
+      "before_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
+      "after_sha256": "33f035b77522e7d1e5689e4633f69a2af1644d067331a87facf453dd6122ead0",
+      "prior_revision": "38450dc15529ddab592a46fbd0159aeea83435e2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7b50fcd5108b16321d31ebaacf43b36e88cf3686058f1ef8d618e9a094c84990",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依洗錢防制法第22條、台灣就業通及警政報案資訊核對。",
+      "frequency_assessment": "求職詐騙通報數不能視為所有求職者的受害率。",
+      "changes": "保留求職收款與轉帳風險，補充實際報案及不自行退回不明款項。",
+      "source_ids": [
+        "ch26_aml_act_20261030",
+        "tw09_jobfraud",
+        "fraud_report_tpe_20261229"
+      ],
+      "previous_source_ids": [
+        "ch26_aml_act_20261030",
+        "tw09_jobfraud"
+      ],
+      "new_source_ids": [
+        "fraud_report_tpe_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch26_aml_act_20261030",
+        "tw09_jobfraud"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch26_aml_act_20261030",
+          "title": "洗錢防制法第6條：第三方支付服務登記或登錄",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131",
+          "claim": "第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw09_jobfraud",
+          "title": "台灣就業通：什麼是人頭帳戶",
+          "url": "https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=39526&uk=2893",
+          "claim": "求職詐騙可能以設定薪轉為由取得帳戶及密碼，供詐騙款項匯入。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：求職詐騙可能以設定薪轉為由取得帳戶及密碼，供詐騙款項匯入。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "fraud_report_tpe_20261229",
+          "title": "臺北市警察局：報案、諮詢及檢舉",
+          "url": "https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1",
+          "claim": "已交付財物或帳密造成損失者可攜證據至警察機關報案，亦可由165或官方網站提出。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：已交付財物或帳密造成損失者可攜證據至警察機關報案，亦可由165或官方網站提出。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個別法律及醫療情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療、法律或公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-09-005 -->\n\n# 求職時別把帳戶交給陌生人收款或轉帳\n\n## 先停止可疑金流\n\n求職廣告若要求用自己的帳戶代收陌生款項、領現或轉給他人，先停止操作。領薪通常只需提供收款帳號，不需要交出提款卡、密碼或驗證碼。已提供資料時，立即聯絡銀行確認停卡及帳戶保護方式，並打165或110求助。保留招募訊息與交易紀錄，避免自行轉走或退回不明款項。\n\n## 法律責任看實際行為\n\n洗錢防制法第22條限制將帳戶或帳號交付、提供他人使用，並列有正當理由等例外。違反時可能受警察機關告誡，約定或收取對價、提供合計三個以上帳戶或帳號，或受告誡後五年內再犯等情況，另有刑事處罰。自己操作轉帳也可能涉及詐欺或洗錢，須依知情程度與具體行為判斷。遭騙或受脅迫者應向警方說明經過，必要時尋求律師協助。\n\n## 參考資料\n\n- [全國法規資料庫：洗錢防制法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [台灣就業通：什麼是人頭帳戶](https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=39526&uk=2893)\n",
+      "body": "<!-- TW-ID: TW-09-005 -->\n\n# 求職時別把帳戶交給陌生人收款或轉帳\n\n## 先停止可疑金流\n\n求職廣告若要求用自己的帳戶代收陌生款項、領現或轉給他人，先停止操作。領薪通常只需提供收款帳號，不需要交出提款卡、密碼或驗證碼。已提供資料時，立即聯絡銀行確認停卡及帳戶保護方式，並打165或110求助。保留招募訊息與交易紀錄，避免自行轉走或退回不明款項。\n\n## 法律責任看實際行為\n\n洗錢防制法第22條限制將帳戶或帳號交付、提供他人使用，並列有正當理由等例外。違反時可能受警察機關告誡，約定或收取對價、提供合計三個以上帳戶或帳號，或受告誡後五年內再犯等情況，另有刑事處罰。自己操作轉帳也可能涉及詐欺或洗錢，須依知情程度與具體行為判斷。遭騙或受脅迫者應向警方說明經過，必要時尋求律師協助。\n\n## 參考資料\n\n- [洗錢防制法第6條：第三方支付服務登記或登錄](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [台灣就業通：什麼是人頭帳戶](https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=39526&uk=2893)\n- [臺北市警察局：報案、諮詢及檢舉](https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1)\n",
+      "review_path": "localization/reviews/TW-09-005.json",
+      "review_sha256": "e6447a860205fb85c141d0803e9da868a1f8db5dba66a0e3668f7787625bf749",
+      "source_bundle_path": "localization/tw-edition/sources/financial-identity-safety-20261229.json",
+      "source_bundle_sha256": "cb519bc4fdc433ab259986514fb646d1ec9e8ab904c2251dd3ef15adaa908589",
+      "source_reviewed_sha256": "33f035b77522e7d1e5689e4633f69a2af1644d067331a87facf453dd6122ead0"
+    },
+    {
+      "id": "TW-09-006",
+      "title": "貸款資料造假可能涉及詐欺，先向銀行查證",
+      "before_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
+      "after_sha256": "f97094a76a2d56ecc61fede2358a2197834d42a1f7dfb87f9bf3484dfd6f6e70",
+      "prior_revision": "38450dc15529ddab592a46fbd0159aeea83435e2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7357d13ba48816d939965cb1dde242077e9b5122521834881efb0961bec50e61",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依刑法第339條、洗錢防制法與刑事警察局案例核對。",
+      "frequency_assessment": "刑案或銀行通報件數無法推算申貸者遭詐騙的個人機率。",
+      "changes": "更新美化帳戶的警方警示，補充借款契約與個資保護。",
+      "source_ids": [
+        "criminal",
+        "ch26_aml_act_20261030",
+        "fraud_loan_20261229"
+      ],
+      "previous_source_ids": [
+        "criminal",
+        "ch26_aml_act_20261030",
+        "tw09_loanfraud"
+      ],
+      "new_source_ids": [
+        "fraud_loan_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw09_loanfraud",
+          "replacement_ids": [
+            "fraud_loan_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "3b24ecafdaea14529ebcf90786375d3a5ede13a90d4d7d62bf7d01f12f9580d3"
+        }
+      ],
+      "source_records_reused": [
+        "criminal",
+        "ch26_aml_act_20261030"
+      ],
+      "source_checks": [
+        {
+          "source_id": "criminal",
+          "title": "中華民國刑法：本批核對第304至306條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+          "claim": "本批查閱強制、恐嚇危害安全及無故侵入住宅的法定要件；房屋所有權或債權不等於私人可以任意脅迫、侵入或剝奪他人使用權。是否成立犯罪由具體事證判斷，登錄本法不代表其他章節全部刑事主張已審閱。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：本批查閱強制、恐嚇危害安全及無故侵入住宅的法定要件；房屋所有權或債權不等於私人可以任意脅迫、侵入或剝奪他人使用權。是否成立犯罪由具體事證判斷，登錄本法不代表其他章節全部刑事主張已審閱。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ch26_aml_act_20261030",
+          "title": "洗錢防制法第6條：第三方支付服務登記或登錄",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131",
+          "claim": "第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "fraud_loan_20261229",
+          "title": "刑事警察局：網路找貸款美化帳戶風險",
+          "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d",
+          "claim": "以不明金流美化帳戶申貸可能涉及人頭帳戶及洗錢風險。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：以不明金流美化帳戶申貸可能涉及人頭帳戶及洗錢風險。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個別法律及醫療情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療、法律或公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-09-006 -->\n\n# 貸款資料造假可能涉及詐欺，先向銀行查證\n\n## 拒絕製造假財力\n\n代辦若要求製作不實在職證明、虛增收入或用不明款項製造存款紀錄，先停止交付資料。直接用銀行官網或帳單上的電話確認申貸方式，勿交付網銀密碼、提款卡或驗證碼。需要資金時，先確認利率、總費用、還款能力及契約內容。\n\n## 已簽約或交資料時\n\n刑法第339條規範以詐術取得財物或財產利益，未遂也可能受處罰。是否成立犯罪須看實際行為與意圖。借款若以自己名義成立，仍可能負還款義務。發現資料被冒用，立即聯絡銀行、保留契約與對話紀錄，並撥165求證或報警。對契約責任有爭議可尋求法律扶助。\n\n## 參考資料\n\n- [全國法規資料庫：中華民國刑法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n- [全國法規資料庫：洗錢防制法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [刑事警察局：網路找貸款？美化帳戶風險](https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d)\n",
+      "body": "<!-- TW-ID: TW-09-006 -->\n\n# 貸款資料造假可能涉及詐欺，先向銀行查證\n\n## 拒絕製造假財力\n\n代辦若要求製作不實在職證明、虛增收入或用不明款項製造存款紀錄，先停止交付資料。直接用銀行官網或帳單上的電話確認申貸方式，勿交付網銀密碼、提款卡或驗證碼。需要資金時，先確認利率、總費用、還款能力及契約內容。\n\n## 已簽約或交資料時\n\n刑法第339條規範以詐術取得財物或財產利益，未遂也可能受處罰。是否成立犯罪須看實際行為與意圖。借款若以自己名義成立，仍可能負還款義務。發現資料被冒用，立即聯絡銀行、保留契約與對話紀錄，並撥165求證或報警。對契約責任有爭議可尋求法律扶助。\n\n## 參考資料\n\n- [中華民國刑法：本批核對第304至306條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n- [洗錢防制法第6條：第三方支付服務登記或登錄](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [刑事警察局：網路找貸款美化帳戶風險](https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d)\n",
+      "review_path": "localization/reviews/TW-09-006.json",
+      "review_sha256": "a58d28e1deca9ab060b502e0b942ec88a9c6b04321bb24f053ec5f84a73b7227",
+      "source_bundle_path": "localization/tw-edition/sources/financial-identity-safety-20261229.json",
+      "source_bundle_sha256": "cb519bc4fdc433ab259986514fb646d1ec9e8ab904c2251dd3ef15adaa908589",
+      "source_reviewed_sha256": "f97094a76a2d56ecc61fede2358a2197834d42a1f7dfb87f9bf3484dfd6f6e70"
     }
   ],
   "reader_copy_cleanups": [

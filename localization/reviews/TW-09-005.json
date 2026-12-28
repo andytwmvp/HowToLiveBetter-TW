@@ -2,36 +2,45 @@
   "id": "TW-09-005",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch09/TW-09-005.md",
-  "target_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
-  "source_reviewed_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
-  "before_sha256": null,
-  "after_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
-  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
-  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "target_sha256": "33f035b77522e7d1e5689e4633f69a2af1644d067331a87facf453dd6122ead0",
+  "source_reviewed_sha256": "33f035b77522e7d1e5689e4633f69a2af1644d067331a87facf453dd6122ead0",
+  "before_sha256": "a18a53fe006ac6980cd2898be838723ecb604f723dc0900ec7349e3b14b4b7aa",
+  "after_sha256": "33f035b77522e7d1e5689e4633f69a2af1644d067331a87facf453dd6122ead0",
+  "source_bundle_path": "localization/tw-edition/sources/financial-identity-safety-20261229.json",
+  "source_bundle_sha256": "cb519bc4fdc433ab259986514fb646d1ec9e8ab904c2251dd3ef15adaa908589",
   "source_checks": [
     {
       "source_id": "ch26_aml_act_20261030",
-      "title": "全國法規資料庫：洗錢防制法",
+      "title": "洗錢防制法第6條：第三方支付服務登記或登錄",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131",
-      "claim": "第2、19條規範洗錢行為與刑責，第22條規範提供帳戶及例外與處罰。",
-      "supporting_passage": "編者摘要：第2、19條規範洗錢行為與刑責，第22條規範提供帳戶及例外與處罰。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "claim": "第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "tw09_jobfraud",
       "title": "台灣就業通：什麼是人頭帳戶",
       "url": "https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=39526&uk=2893",
       "claim": "求職詐騙可能以設定薪轉為由取得帳戶及密碼，供詐騙款項匯入。",
-      "supporting_passage": "編者摘要：求職詐騙可能以設定薪轉為由取得帳戶及密碼，供詐騙款項匯入。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：求職詐騙可能以設定薪轉為由取得帳戶及密碼，供詐騙款項匯入。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "fraud_report_tpe_20261229",
+      "title": "臺北市警察局：報案、諮詢及檢舉",
+      "url": "https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1",
+      "claim": "已交付財物或帳密造成損失者可攜證據至警察機關報案，亦可由165或官方網站提出。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：已交付財物或帳密造成損失者可攜證據至警察機關報案，亦可由165或官方網站提出。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "localization_changes": "保留求職收款與轉帳風險，補充實際報案及不自行退回不明款項。",
   "review_method": "核對原題、來源支持範圍與安全限制。",
   "limits": [
     "個別法律及醫療情境須由相關專業人員確認。"
@@ -40,9 +49,10 @@
   "upstream_text_sha256": "73ad4506b91c79bf38a0a7dd147ac536da941e0f2590b43cd8958349e883dcb7",
   "source_ids": [
     "ch26_aml_act_20261030",
-    "tw09_jobfraud"
+    "tw09_jobfraud",
+    "fraud_report_tpe_20261229"
   ],
-  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "frequency_assessment": "求職詐騙通報數不能視為所有求職者的受害率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業審閱。"
@@ -65,13 +75,14 @@
     "original_question": "「兼職」要你用自己的卡收錢、取現、轉賬，不管給多少好處費都不做",
     "reader_content_decision": "求職時別把帳戶交給陌生人收款或轉帳",
     "excluded_original_content": "不沿用未有可靠依據的金額、刑罰或概括犯罪認定。",
-    "reason": "保留原題需求並釐清適用範圍。"
+    "reason": "依洗錢防制法第22條、台灣就業通及警政報案資訊核對。"
   },
   "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "洗錢防制法2024年7月31日修正公布，第22條於2024年8月2日生效。第6、11條另定施行日。",
-    "promulgated_at": "2024-07-31",
-    "effective_at": "2024-08-02"
-  }
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
+    "promulgated_at": null,
+    "effective_at": null
+  },
+  "legal_temporal_checks": []
 }

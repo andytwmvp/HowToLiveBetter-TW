@@ -2,45 +2,45 @@
   "id": "TW-09-006",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch09/TW-09-006.md",
-  "target_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
-  "source_reviewed_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
-  "before_sha256": null,
-  "after_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
-  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
-  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "target_sha256": "f97094a76a2d56ecc61fede2358a2197834d42a1f7dfb87f9bf3484dfd6f6e70",
+  "source_reviewed_sha256": "f97094a76a2d56ecc61fede2358a2197834d42a1f7dfb87f9bf3484dfd6f6e70",
+  "before_sha256": "0496db3f8f95a861513ba9239cd3e823eab340d7342ef19ea7bb336946c06b3a",
+  "after_sha256": "f97094a76a2d56ecc61fede2358a2197834d42a1f7dfb87f9bf3484dfd6f6e70",
+  "source_bundle_path": "localization/tw-edition/sources/financial-identity-safety-20261229.json",
+  "source_bundle_sha256": "cb519bc4fdc433ab259986514fb646d1ec9e8ab904c2251dd3ef15adaa908589",
   "source_checks": [
     {
       "source_id": "criminal",
-      "title": "全國法規資料庫：中華民國刑法",
+      "title": "中華民國刑法：本批核對第304至306條",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
-      "claim": "第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
-      "supporting_passage": "編者摘要：第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "claim": "本批查閱強制、恐嚇危害安全及無故侵入住宅的法定要件；房屋所有權或債權不等於私人可以任意脅迫、侵入或剝奪他人使用權。是否成立犯罪由具體事證判斷，登錄本法不代表其他章節全部刑事主張已審閱。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：本批查閱強制、恐嚇危害安全及無故侵入住宅的法定要件；房屋所有權或債權不等於私人可以任意脅迫、侵入或剝奪他人使用權。是否成立犯罪由具體事證判斷，登錄本法不代表其他章節全部刑事主張已審閱。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "ch26_aml_act_20261030",
-      "title": "全國法規資料庫：洗錢防制法",
+      "title": "洗錢防制法第6條：第三方支付服務登記或登錄",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131",
-      "claim": "第2、19條規範洗錢行為與刑責，第22條規範提供帳戶及例外與處罰。",
-      "supporting_passage": "編者摘要：第2、19條規範洗錢行為與刑責，第22條規範提供帳戶及例外與處罰。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "claim": "第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "tw09_loanfraud",
-      "title": "刑事警察局：網路找貸款？美化帳戶風險",
+      "source_id": "fraud_loan_20261229",
+      "title": "刑事警察局：網路找貸款美化帳戶風險",
       "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d",
-      "claim": "假貸款以美化帳戶為由索取網銀密碼，可能使帳戶遭警示或管制。",
-      "supporting_passage": "編者摘要：假貸款以美化帳戶為由索取網銀密碼，可能使帳戶遭警示或管制。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "claim": "以不明金流美化帳戶申貸可能涉及人頭帳戶及洗錢風險。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：以不明金流美化帳戶申貸可能涉及人頭帳戶及洗錢風險。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "localization_changes": "更新美化帳戶的警方警示，補充借款契約與個資保護。",
   "review_method": "核對原題、來源支持範圍與安全限制。",
   "limits": [
     "個別法律及醫療情境須由相關專業人員確認。"
@@ -50,9 +50,9 @@
   "source_ids": [
     "criminal",
     "ch26_aml_act_20261030",
-    "tw09_loanfraud"
+    "fraud_loan_20261229"
   ],
-  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "frequency_assessment": "刑案或銀行通報件數無法推算申貸者遭詐騙的個人機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業審閱。"
@@ -75,13 +75,14 @@
     "original_question": "有人拉你去「包裝材料」貸款、按貸款額分你好處費，一個都不做",
     "reader_content_decision": "貸款資料造假可能涉及詐欺，先向銀行查證",
     "excluded_original_content": "不沿用未有可靠依據的金額、刑罰或概括犯罪認定。",
-    "reason": "保留原題需求並釐清適用範圍。"
+    "reason": "依刑法第339條、洗錢防制法與刑事警察局案例核對。"
   },
   "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "刑法第339條及洗錢防制法第22條須依行為時法規與事實判斷；未將所有代辦認定為犯罪。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

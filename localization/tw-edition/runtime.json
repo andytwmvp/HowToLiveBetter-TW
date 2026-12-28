@@ -23418,6 +23418,34 @@
       "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t623239",
       "accessed_at": "2026-12-29",
       "supports": "生體相等性試驗比較主要成分吸收速率與程度，統計信賴區間支持療效及安全性推論。"
+    },
+    {
+      "id": "fraud_voice_moi_20261229",
+      "title": "內政部：假冒親友與AI變聲詐騙",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=330123",
+      "accessed_at": "2026-12-29",
+      "supports": "親友換號碼、要求匯款時，應透過原有聯絡方式或其他親友確認，疑慮可撥165。"
+    },
+    {
+      "id": "fraud_report_tpe_20261229",
+      "title": "臺北市警察局：報案、諮詢及檢舉",
+      "url": "https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1",
+      "accessed_at": "2026-12-29",
+      "supports": "已交付財物或帳密造成損失者可攜證據至警察機關報案，亦可由165或官方網站提出。"
+    },
+    {
+      "id": "jcic_age_20261229",
+      "title": "聯徵中心：個人線上查閱信用報告常見問答",
+      "url": "https://www.jcic.org.tw/main_ch/fileRename/fileRename.aspx?dWlkPTE3MCZmaWQ9MzIzNiZraWQ9Mg=",
+      "accessed_at": "2026-12-29",
+      "supports": "年滿18歲可使用自然人憑證或金融機構核發的軟體金融憑證線上查閱，依中心提供的方式辦理。"
+    },
+    {
+      "id": "fraud_loan_20261229",
+      "title": "刑事警察局：網路找貸款美化帳戶風險",
+      "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d",
+      "accessed_at": "2026-12-29",
+      "supports": "以不明金流美化帳戶申貸可能涉及人頭帳戶及洗錢風險。"
     }
   ],
   "items": [
@@ -33025,15 +33053,15 @@
       "limits": "事故及信用資料處理依個案與服務資格確認。",
       "source_ids": [
         "ch17_165",
-        "fraud_report_tpe",
-        "fraud_voice_tainan"
+        "fraud_report_tpe_20261229",
+        "fraud_voice_moi_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "記住反詐硬規則：來電不輕信、信息不透露、鏈接不點擊、轉賬多核實，七種最常見的騙局都是這個形狀",
-      "body": "<!-- TW-ID: TW-08-003 -->\n\n# 接到可疑訊息先停下並自行查證\n\n## 來電與訊息要求匯款時先停下\n\n不要提供密碼、驗證碼或依指示操作網銀。先掛斷電話，透過自己原有的電話或官方網站聯絡對方。不要直接使用訊息附上的電話與連結。\n\n## 已交付資料就立即處理\n\n若已轉帳，立刻聯絡銀行及165，並向警方報案。若交出帳密，從可信裝置聯絡服務業者、變更密碼並檢查交易紀錄。可疑訊息保留截圖供查證，避免轉傳給親友造成誤導。\n\n## 參考資料\n\n- [內政部警政署：165全民防騙網](https://165.npa.gov.tw/)\n- [臺北市警察局：報案、諮詢及檢舉](https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1)\n- [臺南市政府：辨識AI假冒親友](https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8627387)\n",
+      "body": "<!-- TW-ID: TW-08-003 -->\n\n# 接到可疑訊息先停下並自行查證\n\n## 來電與訊息要求匯款時先停下\n\n不要提供密碼、驗證碼或依指示操作網銀。先掛斷電話，透過自己原有的電話或官方網站聯絡對方。不要直接使用訊息附上的電話與連結。\n\n## 已交付資料就立即處理\n\n若已轉帳，立刻聯絡銀行詢問止付或帳戶保護方式，並打165查證及向警方報案。若交出帳密，從可信裝置聯絡服務業者、變更密碼並檢查交易紀錄。保留訊息、轉帳明細及截圖，避免轉傳給親友造成誤導。\n\n## 參考資料\n\n- [內政部警政署：165全民防騙網](https://165.npa.gov.tw/)\n- [臺北市警察局：報案、諮詢及檢舉](https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1)\n- [內政部：假冒親友與AI變聲詐騙](https://www.moi.gov.tw/News_Content.aspx?n=2&s=330123)\n",
       "target_path": "locales/zh-TW/book/ch08/TW-08-003.md"
     },
     {
@@ -33041,15 +33069,15 @@
       "title": "親友視訊借錢也要換管道查證",
       "limits": "事故及信用資料處理依個案與服務資格確認。",
       "source_ids": [
-        "fraud_voice_tainan",
-        "ch17_165"
+        "ch17_165",
+        "fraud_voice_moi_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "視頻裡看見臉、電話裡聽見聲音都不算核實，涉及轉賬先掛斷，用自己通訊錄裡的舊號碼打回去",
-      "body": "<!-- TW-ID: TW-08-004 -->\n\n# 親友視訊借錢也要換管道查證\n\n## 先掛斷再用原本號碼回撥\n\n聲音、照片或視訊都可能遭冒用。若親友突然要求匯款，先掛斷並用原本儲存的號碼聯絡本人。聯絡不上時，詢問可信任的家人或同事，確認前暫停付款。\n\n## 緊急求助也要核對收款人\n\n若對方要求匯到陌生帳戶或保密，先打165查證。已匯款就立即聯絡銀行並報警，保留對話與轉帳資料。若有人身危險，直接打110求援。\n\n## 參考資料\n\n- [臺南市政府：辨識AI假冒親友](https://info.tainan.gov.tw/News_Content.aspx?n=25742&s=8627387)\n- [內政部警政署：165全民防騙網](https://165.npa.gov.tw/)\n",
+      "body": "<!-- TW-ID: TW-08-004 -->\n\n# 親友視訊借錢也要換管道查證\n\n## 先掛斷再用原本號碼回撥\n\n聲音、照片或視訊都可能遭冒用。若親友突然要求匯款，先掛斷並用原本儲存的號碼聯絡本人。聯絡不上時，詢問可信任的家人或同事，確認前暫停付款。熟悉的聲音或影像不足以證明身分。\n\n## 緊急求助也要核對收款人\n\n若要求匯到陌生帳戶或保密，先打165查證。已匯款就立即聯絡銀行並報警，保留對話與轉帳資料。有人身危險直接打110求援。\n\n## 參考資料\n\n- [內政部警政署：165全民防騙網](https://165.npa.gov.tw/)\n- [內政部：假冒親友與AI變聲詐騙](https://www.moi.gov.tw/News_Content.aspx?n=2&s=330123)\n",
       "target_path": "locales/zh-TW/book/ch08/TW-08-004.md"
     },
     {
@@ -33059,14 +33087,15 @@
       "source_ids": [
         "jcic_access_fee_faq_current",
         "jcic_credit_report_fee_schedule_current",
-        "jcic_credit_data_correction_current"
+        "jcic_credit_data_correction_current",
+        "jcic_age_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "每年免費查兩次自己的徵信報告，看有沒有不是自己辦的貸款和卡",
-      "body": "<!-- TW-ID: TW-08-009 -->\n\n# 查詢個人信用報告並處理異常\n\n## 選擇正式管道查詢\n\n透過聯徵中心線上或書面申請個人信用報告。線上查閱須符合年齡及身分驗證條件。中文版線上與書面每年度各有首次免費，之後線上每份80元、書面每份100元。加份及特殊身分優惠依聯徵中心費用說明。\n\n## 發現不認識的授信先核對\n\n核對金融機構、貸款與信用卡資料，先向報送機構詢問。資料有誤時可向原報送機構反映，或附證據書面向聯徵中心申請查明更正。若疑遭冒名，立即通知金融機構並向警方報案。\n\n## 參考資料\n\n- [聯徵中心：信用報告申請方式、資格與處理時間常見問答](https://www.jcic.org.tw/main_ch/faq.aspx)\n- [聯徵中心：信用報告申請費用說明](https://www.jcic.org.tw/main_ch/report_2_3.aspx?uid=1664)\n- [聯徵中心：信用資料更正種類及說明](https://www.jcic.org.tw/main_ch/docDetail.aspx?docid=368&pid=95&uid=527)\n",
+      "body": "<!-- TW-ID: TW-08-009 -->\n\n# 查詢個人信用報告並處理異常\n\n## 選擇正式管道查詢\n\n透過聯徵中心線上或書面申請個人信用報告。線上查閱須年滿18歲並使用支援的憑證。中文版線上與書面每年首次各有一份免費，之後線上每次80元、書面每次一份100元。英文版、加份及特殊身分優惠依聯徵中心費用說明。\n\n## 發現不認識的授信先核對\n\n核對金融機構、貸款與信用卡資料，先向原報送機構詢問。資料有誤時可向該機構反映，或附證據書面向聯徵中心申請查明更正。若疑遭冒名，立即通知金融機構並向警方報案。\n\n## 參考資料\n\n- [聯徵中心：信用報告申請方式、資格與處理時間常見問答](https://www.jcic.org.tw/main_ch/faq.aspx)\n- [聯徵中心：信用報告申請費用說明](https://www.jcic.org.tw/main_ch/report_2_3.aspx?uid=1664)\n- [聯徵中心：信用資料更正種類及說明](https://www.jcic.org.tw/main_ch/docDetail.aspx?docid=368&pid=95&uid=527)\n- [聯徵中心：個人線上查閱信用報告常見問答](https://www.jcic.org.tw/main_ch/fileRename/fileRename.aspx?dWlkPTE3MCZmaWQ9MzIzNiZraWQ9Mg=)\n",
       "target_path": "locales/zh-TW/book/ch08/TW-08-009.md"
     },
     {
@@ -33182,11 +33211,11 @@
         "ch24_npa_165_20261025"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "不把銀行卡、手機卡、支付賬號借給任何人，「跑分」不是兼職",
-      "body": "<!-- TW-ID: TW-08-008 -->\n\n# 保護金融帳戶與手機門號避免遭冒用\n\n## 不交付帳戶控制權或驗證碼\n\n求職、貸款或網購時，對方若要求寄金融卡、提供網銀密碼、SIM卡或驗證碼，先停止操作。提供帳號供正常收款與交付帳戶供他人使用不同。無正當理由交付帳戶或帳號可能受告誡。期約或收受對價、交付合計三個以上帳戶或帳號，或受告誡後五年內再犯等情形，另有刑責，須依具體行為判斷。\n\n## 已提供資料時立即處理\n\n用自己查得的官方電話聯絡銀行或電信業者，詢問停用與變更密碼。保留對話及交易紀錄，撥165查證，疑遭詐騙可向警察報案。\n\n## 參考資料\n\n- [洗錢防制法第22條：交付帳戶與帳號](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0380131)\n- [移民署：申辦貸款防詐提醒](https://news.immigration.gov.tw/NewsSection/Detail/EAD74F8F-A31C-4100-B5AA-CFADA6371034?lang=TW)\n- [警政署：165反詐騙諮詢及網路報案方式](https://www.npa.gov.tw/ch/app/faq/view?id=2144&module=faq&serno=A1078837)\n",
+      "body": "<!-- TW-ID: TW-08-008 -->\n\n# 保護金融帳戶與手機門號避免遭冒用\n\n## 不交付帳戶控制權或驗證碼\n\n求職、貸款或網購時，對方若要求寄金融卡、提供網銀密碼、SIM卡或驗證碼，先停止操作。提供帳號供正常收款與交付帳戶供他人使用不同。洗錢防制法第22條對交付帳戶或帳號設有限制，並列有一般交易習慣、親友信賴或其他正當理由的例外。\n\n違反規定可能受警察機關告誡。期約或收受對價、交付合計三個以上帳戶或帳號，或受告誡後五年內再犯等情形，另有刑責，須依具體行為判斷。\n\n## 已提供資料時立即處理\n\n用自己查得的官方電話聯絡銀行或電信業者，詢問停用與變更密碼。保留對話及交易紀錄，撥165查證，疑遭詐騙可向警察報案。\n\n## 參考資料\n\n- [洗錢防制法第22條：交付帳戶與帳號](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=G0380131)\n- [移民署：申辦貸款防詐提醒](https://news.immigration.gov.tw/NewsSection/Detail/EAD74F8F-A31C-4100-B5AA-CFADA6371034?lang=TW)\n- [警政署：165反詐騙諮詢及網路報案方式](https://www.npa.gov.tw/ch/app/faq/view?id=2144&module=faq&serno=A1078837)\n",
       "target_path": "locales/zh-TW/book/ch08/TW-08-008.md"
     },
     {
@@ -35318,14 +35347,15 @@
       "limits": "研究適用範圍與安全限制見正文。",
       "source_ids": [
         "ch26_aml_act_20261030",
-        "tw09_jobfraud"
+        "tw09_jobfraud",
+        "fraud_report_tpe_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "「兼職」要你用自己的卡收錢、取現、轉賬，不管給多少好處費都不做",
-      "body": "<!-- TW-ID: TW-09-005 -->\n\n# 求職時別把帳戶交給陌生人收款或轉帳\n\n## 先停止可疑金流\n\n求職廣告若要求用自己的帳戶代收陌生款項、領現或轉給他人，先停止操作。領薪通常只需提供收款帳號，不需要交出提款卡、密碼或驗證碼。已提供資料時，立即聯絡銀行確認停卡及帳戶保護方式，並打165或110求助。保留招募訊息與交易紀錄，避免自行轉走或退回不明款項。\n\n## 法律責任看實際行為\n\n洗錢防制法第22條限制將帳戶或帳號交付、提供他人使用，並列有正當理由等例外。違反時可能受警察機關告誡，約定或收取對價、提供合計三個以上帳戶或帳號，或受告誡後五年內再犯等情況，另有刑事處罰。自己操作轉帳也可能涉及詐欺或洗錢，須依知情程度與具體行為判斷。遭騙或受脅迫者應向警方說明經過，必要時尋求律師協助。\n\n## 參考資料\n\n- [全國法規資料庫：洗錢防制法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [台灣就業通：什麼是人頭帳戶](https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=39526&uk=2893)\n",
+      "body": "<!-- TW-ID: TW-09-005 -->\n\n# 求職時別把帳戶交給陌生人收款或轉帳\n\n## 先停止可疑金流\n\n求職廣告若要求用自己的帳戶代收陌生款項、領現或轉給他人，先停止操作。領薪通常只需提供收款帳號，不需要交出提款卡、密碼或驗證碼。已提供資料時，立即聯絡銀行確認停卡及帳戶保護方式，並打165或110求助。保留招募訊息與交易紀錄，避免自行轉走或退回不明款項。\n\n## 法律責任看實際行為\n\n洗錢防制法第22條限制將帳戶或帳號交付、提供他人使用，並列有正當理由等例外。違反時可能受警察機關告誡，約定或收取對價、提供合計三個以上帳戶或帳號，或受告誡後五年內再犯等情況，另有刑事處罰。自己操作轉帳也可能涉及詐欺或洗錢，須依知情程度與具體行為判斷。遭騙或受脅迫者應向警方說明經過，必要時尋求律師協助。\n\n## 參考資料\n\n- [洗錢防制法第6條：第三方支付服務登記或登錄](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [台灣就業通：什麼是人頭帳戶](https://job.taiwanjobs.gov.tw/Internet/Index/DocDetail.aspx?docid=39526&uk=2893)\n- [臺北市警察局：報案、諮詢及檢舉](https://md-fraud.police.gov.taipei/cp.aspx?n=CD9002B9355919D1)\n",
       "target_path": "locales/zh-TW/book/ch09/TW-09-005.md"
     },
     {
@@ -35335,14 +35365,14 @@
       "source_ids": [
         "criminal",
         "ch26_aml_act_20261030",
-        "tw09_loanfraud"
+        "fraud_loan_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "有人拉你去「包裝材料」貸款、按貸款額分你好處費，一個都不做",
-      "body": "<!-- TW-ID: TW-09-006 -->\n\n# 貸款資料造假可能涉及詐欺，先向銀行查證\n\n## 拒絕製造假財力\n\n代辦若要求製作不實在職證明、虛增收入或用不明款項製造存款紀錄，先停止交付資料。直接用銀行官網或帳單上的電話確認申貸方式，勿交付網銀密碼、提款卡或驗證碼。需要資金時，先確認利率、總費用、還款能力及契約內容。\n\n## 已簽約或交資料時\n\n刑法第339條規範以詐術取得財物或財產利益，未遂也可能受處罰。是否成立犯罪須看實際行為與意圖。借款若以自己名義成立，仍可能負還款義務。發現資料被冒用，立即聯絡銀行、保留契約與對話紀錄，並撥165求證或報警。對契約責任有爭議可尋求法律扶助。\n\n## 參考資料\n\n- [全國法規資料庫：中華民國刑法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n- [全國法規資料庫：洗錢防制法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [刑事警察局：網路找貸款？美化帳戶風險](https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d)\n",
+      "body": "<!-- TW-ID: TW-09-006 -->\n\n# 貸款資料造假可能涉及詐欺，先向銀行查證\n\n## 拒絕製造假財力\n\n代辦若要求製作不實在職證明、虛增收入或用不明款項製造存款紀錄，先停止交付資料。直接用銀行官網或帳單上的電話確認申貸方式，勿交付網銀密碼、提款卡或驗證碼。需要資金時，先確認利率、總費用、還款能力及契約內容。\n\n## 已簽約或交資料時\n\n刑法第339條規範以詐術取得財物或財產利益，未遂也可能受處罰。是否成立犯罪須看實際行為與意圖。借款若以自己名義成立，仍可能負還款義務。發現資料被冒用，立即聯絡銀行、保留契約與對話紀錄，並撥165求證或報警。對契約責任有爭議可尋求法律扶助。\n\n## 參考資料\n\n- [中華民國刑法：本批核對第304至306條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n- [洗錢防制法第6條：第三方支付服務登記或登錄](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [刑事警察局：網路找貸款美化帳戶風險](https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d)\n",
       "target_path": "locales/zh-TW/book/ch09/TW-09-006.md"
     },
     {
