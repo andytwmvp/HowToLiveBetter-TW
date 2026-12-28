@@ -87793,7 +87793,7 @@
       "id": "TW-33-010",
       "title": "求職或工作遇到障礙，可以提出合理調整需求",
       "before_sha256": "39a1f2da90e9a1f385effd3109d795a49316d4054df01660a38801ed3525041f",
-      "after_sha256": "af99e51fed51bc95d11fe20801e245827e745f236250e15f65bba9d363c13fdb",
+      "after_sha256": "287f5729c924033b7d172edcd52faad9ce78c07647e615af2926641bb82347c8",
       "prior_revision": "57f126481a55a43c21b319c1cbe75e38c14d5c27",
       "prior_review_kind": "review_file",
       "prior_review_sha256": "78113328b3ca6743310c9d6647624b9730df72de9ef54ccc48d110d6022c7ec8",
@@ -87807,13 +87807,13 @@
       "frequency_assessment": "調整需求依工作環境及個別情況而異，定額進用人數不能推算求職者遭歧視的機率。",
       "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
       "source_ids": [
+        "disability_quota",
+        "disability_hiring_support",
+        "employmentact",
         "disability_work",
         "work_guidance_20261228",
-        "employmentact",
         "employment_gazette_20261228",
-        "ch01_law_effective_day",
-        "disability_quota",
-        "disability_hiring_support"
+        "ch01_law_effective_day"
       ],
       "previous_source_ids": [
         "disability_quota",
@@ -87829,12 +87829,39 @@
       "updated_source_ids": [],
       "retired_sources": [],
       "source_records_reused": [
-        "disability_work",
-        "employmentact",
         "disability_quota",
-        "disability_hiring_support"
+        "disability_hiring_support",
+        "employmentact",
+        "disability_work"
       ],
       "source_checks": [
+        {
+          "source_id": "disability_quota",
+          "title": "勞動力發展署：身心障礙者定額進用",
+          "url": "https://orsd.wda.gov.tw/employer/detail/quota_consumption",
+          "claim": "定額進用為符合規模雇主的法定義務，未足額者依規定繳納差額補助費。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：定額進用為符合規模雇主的法定義務，未足額者依規定繳納差額補助費。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability_hiring_support",
+          "title": "勞動力發展署：聘用身心障礙者相關補助",
+          "url": "https://orsd.wda.gov.tw/employer/detail/related_subsidies",
+          "claim": "僱用獎助及超額進用獎勵各有條件，向公立就業服務機構或地方勞工主管機關確認。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：僱用獎助及超額進用獎勵各有條件，向公立就業服務機構或地方勞工主管機關確認。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "employmentact",
+          "title": "就業服務法：第5、13、24及34至40條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001",
+          "claim": "公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
         {
           "source_id": "disability_work",
           "title": "勞動部：身心障礙者職場合理調整問答",
@@ -87854,15 +87881,6 @@
           "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
         },
         {
-          "source_id": "employmentact",
-          "title": "就業服務法：第5、13、24及34至40條",
-          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001",
-          "claim": "公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
-          "supporting_passage": "編者依來源相關段落整理之語意摘要：公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
-          "accessed_at": "2026-12-28",
-          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
-        },
-        {
           "source_id": "employment_gazette_20261228",
           "title": "總統府公報：就業服務法修正",
           "url": "https://www.president.gov.tw/Page/294/46248?SearchBy=%E4%BF%AE%E6%AD%A3%E5%B0%B1%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%B3%95",
@@ -87877,24 +87895,6 @@
           "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133",
           "claim": "第13條自公布或發布日施行者起算第三日生效，第14條特定施行日依該日；配合器官條例25條，2015-07-01公布相關修正於2015-07-03生效。",
           "supporting_passage": "編者依來源相關段落整理之語意摘要：第13條自公布或發布日施行者起算第三日生效，第14條特定施行日依該日；配合器官條例25條，2015-07-01公布相關修正於2015-07-03生效。",
-          "accessed_at": "2026-12-28",
-          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
-        },
-        {
-          "source_id": "disability_quota",
-          "title": "勞動力發展署：身心障礙者定額進用",
-          "url": "https://orsd.wda.gov.tw/employer/detail/quota_consumption",
-          "claim": "定額進用為符合規模雇主的法定義務，未足額者依規定繳納差額補助費。",
-          "supporting_passage": "編者依來源相關段落整理之語意摘要：定額進用為符合規模雇主的法定義務，未足額者依規定繳納差額補助費。",
-          "accessed_at": "2026-12-28",
-          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
-        },
-        {
-          "source_id": "disability_hiring_support",
-          "title": "勞動力發展署：聘用身心障礙者相關補助",
-          "url": "https://orsd.wda.gov.tw/employer/detail/related_subsidies",
-          "claim": "僱用獎助及超額進用獎勵各有條件，向公立就業服務機構或地方勞工主管機關確認。",
-          "supporting_passage": "編者依來源相關段落整理之語意摘要：僱用獎助及超額進用獎勵各有條件，向公立就業服務機構或地方勞工主管機關確認。",
           "accessed_at": "2026-12-28",
           "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
         }
@@ -87927,12 +87927,12 @@
         "reason": "尚未取得具名專業審閱。"
       },
       "previous_body": "<!-- TW-ID: TW-33-010 -->\n\n# 求職時如何提出合理調整需求\n\n## 依需求決定揭露資訊\n\n求職者可說明面試或工作所需的協助，例如無障礙動線或溝通方式。雇主不得要求非屬就業所需的隱私資料。若調整需求不明顯，可能須提供與功能限制相關的合理資料。\n\n## 定額進用與求職權益\n\n一定規模的機關與事業有定額進用義務，未足額者依規定繳納差額補助費。符合條件的雇主可另申請僱用獎助或超額進用獎勵，並非每聘一人就能自動抵稅。可洽地方勞工主管機關詢問職場合理調整及補助。\n\n## 參考資料\n\n- [勞動力發展署：身心障礙者定額進用](https://orsd.wda.gov.tw/employer/detail/quota_consumption)\n- [勞動力發展署：聘用身心障礙者相關補助](https://orsd.wda.gov.tw/employer/detail/related_subsidies)\n- [就業服務法：第5、13、24及34至40條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001)\n- [勞動部：身心障礙者職場合理調整問答](https://www.mol.gov.tw/1607/28690/2282/2284/81410/81413/)\n",
-      "body": "<!-- TW-ID: TW-33-010 -->\n\n# 求職或工作遇到障礙，可以提出合理調整需求\n\n## 先說明工作上的困難\n\n求職者或員工可說明面試動線、溝通方式、工作設備或排班遇到的障礙，提出可行調整並與雇主討論。依勞動部說明，有實際需求者不以持有身心障礙證明為限。可提供與需求相關的資料，雇主不得要求非屬就業所需的隱私資料。\n\n## 協商與求助\n\n合理調整須考量個別需求及是否造成不成比例或過度負擔。雙方無共識時，可洽地方勞工主管機關的職場合理調整諮詢輔導窗口；涉及就業歧視時，可詢問申訴程序，由地方主管機關依個案認定。達一定規模的雇主另有定額進用規定，未足額者依規定繳納差額補助費。僱用獎助與超額進用獎勵各有條件，聘用身心障礙者不會自動抵稅。\n\n## 參考資料\n\n- [勞動部：身心障礙者職場合理調整問答](https://www.mol.gov.tw/1607/28690/2282/2284/81410/81413/)\n- [勞動力發展署：職場合理調整行政指導](https://orsd.wda.gov.tw/employmentResources/reasonably_adjust_area/reasonably_adjust_area_administrative_guidance)\n- [就業服務法：第5、13、24及34至40條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001)\n- [總統府公報：就業服務法修正](https://www.president.gov.tw/Page/294/46248?SearchBy=%E4%BF%AE%E6%AD%A3%E5%B0%B1%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%B3%95)\n- [全國法規資料庫：中央法規標準法施行日規則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133)\n- [勞動力發展署：身心障礙者定額進用](https://orsd.wda.gov.tw/employer/detail/quota_consumption)\n- [勞動力發展署：聘用身心障礙者相關補助](https://orsd.wda.gov.tw/employer/detail/related_subsidies)\n",
+      "body": "<!-- TW-ID: TW-33-010 -->\n\n# 求職或工作遇到障礙，可以提出合理調整需求\n\n## 先說明工作上的困難\n\n求職者或員工可說明面試動線、溝通方式、工作設備或排班遇到的障礙，提出可行調整並與雇主討論。依勞動部說明，有實際需求者不以持有身心障礙證明為限。可提供與需求相關的資料，雇主不得要求非屬就業所需的隱私資料。\n\n## 協商與求助\n\n合理調整須考量個別需求及是否造成不成比例或過度負擔。雙方無共識時，可洽地方勞工主管機關的職場合理調整諮詢輔導窗口；涉及就業歧視時，可詢問申訴程序，由地方主管機關依個案認定。達一定規模的雇主另有定額進用規定，未足額者依規定繳納差額補助費。僱用獎助與超額進用獎勵各有條件，聘用身心障礙者不會自動抵稅。\n\n## 參考資料\n\n- [勞動力發展署：身心障礙者定額進用](https://orsd.wda.gov.tw/employer/detail/quota_consumption)\n- [勞動力發展署：聘用身心障礙者相關補助](https://orsd.wda.gov.tw/employer/detail/related_subsidies)\n- [就業服務法：第5、13、24及34至40條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001)\n- [勞動部：身心障礙者職場合理調整問答](https://www.mol.gov.tw/1607/28690/2282/2284/81410/81413/)\n- [勞動力發展署：職場合理調整行政指導](https://orsd.wda.gov.tw/employmentResources/reasonably_adjust_area/reasonably_adjust_area_administrative_guidance)\n- [總統府公報：就業服務法修正](https://www.president.gov.tw/Page/294/46248?SearchBy=%E4%BF%AE%E6%AD%A3%E5%B0%B1%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%B3%95)\n- [全國法規資料庫：中央法規標準法施行日規則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133)\n",
       "review_path": "localization/reviews/TW-33-010.json",
-      "review_sha256": "acb6bbea50d06b7c3344709d0bd2966a33b343180d7ab4909bda569f67e6e026",
+      "review_sha256": "895467a79909f219e53bf13cfd80d9e0796802d4c97beb487019a48cb82fef3e",
       "source_bundle_path": "localization/tw-edition/sources/disability-work-tax-education-20261228.json",
       "source_bundle_sha256": "c57ca53b067d0c190ff0990fc1e64bd9f5ce830745245d888bf6a3bfc7075f6a",
-      "source_reviewed_sha256": "af99e51fed51bc95d11fe20801e245827e745f236250e15f65bba9d363c13fdb"
+      "source_reviewed_sha256": "287f5729c924033b7d172edcd52faad9ce78c07647e615af2926641bb82347c8"
     },
     {
       "id": "TW-33-011",
