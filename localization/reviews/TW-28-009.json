@@ -1,16 +1,16 @@
 {
   "id": "TW-28-009",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源核對，獨立專業審閱尚待取得）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch28/TW-28-009.md",
-  "target_sha256": "2808ed72eee8998dab40142785a1d5184336aeee0263f25865ddaae79653f5b9",
-  "source_reviewed_sha256": "2808ed72eee8998dab40142785a1d5184336aeee0263f25865ddaae79653f5b9",
-  "before_sha256": null,
-  "after_sha256": "2808ed72eee8998dab40142785a1d5184336aeee0263f25865ddaae79653f5b9",
-  "source_bundle_path": "localization/tw-edition/sources/appearance-safety-20261219.json",
-  "source_bundle_sha256": "0493f2d6f43a660c8ff78ee3d002d6d78f2406df8eae1ed9185a8a6dc0e66f04",
+  "target_sha256": "1017fcbe4f72ec0d8264e899801d72d86fbcf84cfdc798065a48df170bc2ee75",
+  "source_reviewed_sha256": "1017fcbe4f72ec0d8264e899801d72d86fbcf84cfdc798065a48df170bc2ee75",
+  "before_sha256": "2808ed72eee8998dab40142785a1d5184336aeee0263f25865ddaae79653f5b9",
+  "after_sha256": "1017fcbe4f72ec0d8264e899801d72d86fbcf84cfdc798065a48df170bc2ee75",
+  "source_bundle_path": "localization/tw-edition/sources/prenatal-analgesia-aligners-20261228.json",
+  "source_bundle_sha256": "df6ecc648d480a002e22864b8fceb8729d2ba0f70c79d1f3b3f1a33c50a66f8d",
   "source_checks": [
     {
       "source_id": "tw28_fda_aligners",
@@ -18,8 +18,8 @@
       "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t623463",
       "claim": "客製牙套由醫事專業人員訂製，應使用合法醫材。",
       "supporting_passage": "編者摘要：客製牙套由醫事專業人員訂製，應使用合法醫材。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw28_hch_ortho",
@@ -27,8 +27,8 @@
       "url": "https://www.hch.gov.tw/?aid=626&iid=1268&page_name=detail&pid=52",
       "claim": "矯正前須評估牙周及蛀牙，可能有牙根吸收，完成後需維持。",
       "supporting_passage": "編者摘要：矯正前須評估牙周及蛀牙，可能有牙根吸收，完成後需維持。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "重新讀取來源相關內容，核對本次具體主張及適用範圍。"
     },
     {
       "source_id": "tw28_vgh_ortho",
@@ -37,11 +37,20 @@
       "claim": "療程費用依情況而異，其他處置可能另計。",
       "supporting_passage": "編者摘要：療程費用依情況而異，其他處置可能另計。",
       "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "retrieval_method": "本次無法完整讀取原頁，保留前次查閱紀錄；相關主張另核對可讀取來源。"
+    },
+    {
+      "source_id": "ntuh_aligners_20261228",
+      "title": "臺大醫院：什麼是隱形牙套？",
+      "url": "https://epaper.ntuh.gov.tw/health/202308/project_2.html",
+      "claim": "透明牙套為矯正工具，實際移動可能與模擬不同，須由醫師評估輔助裝置及治療目標。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要，非逐字引文：透明牙套為矯正工具，實際移動可能與模擬不同，須由醫師評估輔助裝置及治療目標。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關正文，核對主張及適用限制。"
     }
   ],
-  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
-  "review_method": "重讀原題並核對主管機關與醫院資料。",
+  "localization_changes": "核對臺灣就醫情境、醫療風險及服務入口，區分個別評估與研究適用範圍。",
+  "review_method": "重讀原題、現行正文及前次審閱，核對來源支持主張與限制。",
   "limits": [
     "療程與費用依個別咬合及院所而異。"
   ],
@@ -50,18 +59,20 @@
   "source_ids": [
     "tw28_fda_aligners",
     "tw28_hch_ortho",
-    "tw28_vgh_ortho"
+    "tw28_vgh_ortho",
+    "ntuh_aligners_20261228"
   ],
-  "frequency_assessment": "療程與費用依個別咬合及院所而異。",
+  "frequency_assessment": "矯正結果及牙根吸收風險依個案與治療方式而異，不能由廣告推算個人結果。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關醫療與法規專業人員獨立審閱。"
+    "尚待具名獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
     "scope": [
-      "相關醫療與法規"
+      "牙科",
+      "齒顎矯正"
     ],
     "status": "pending",
     "reason": "尚未取得具名專業審閱。"
@@ -83,5 +94,7 @@
     "assessment": "本文為醫療衛教。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "依臺灣醫療服務及生活情境核對。",
+  "legal_temporal_checks": []
 }
