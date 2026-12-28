@@ -93584,8 +93584,9 @@
         {
           "id": "justice_laf",
           "replacement_ids": [],
-          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
-          "prior_source_sha256": "ed73f6b4fe7e9830564abad581ac1b5766c3bb539b8acf39688b63b8a685f807"
+          "reason": "移除與本篇自首及追訴期限無直接關係的檢警陪訊來源；原紀錄保留。",
+          "prior_source_sha256": "ed73f6b4fe7e9830564abad581ac1b5766c3bb539b8acf39688b63b8a685f807",
+          "disposition": "claim_removed_from_scope"
         }
       ],
       "source_records_reused": [
@@ -94455,6 +94456,451 @@
       "source_bundle_path": "localization/tw-edition/sources/road-injury-lostproperty-20261229.json",
       "source_bundle_sha256": "f89bfd240b29aa48ccf6412f069c80b9326599f1db7c6034d88ac32e7c6af40b",
       "source_reviewed_sha256": "d95c579069b55c34f601c31806d7e2c56676654a35d2baff3b514ede875f4d67"
+    },
+    {
+      "id": "TW-10-011",
+      "title": "父母協助買房先寫清楚贈與或借款",
+      "before_sha256": "a6e6fa954d480607f89c2af771a2ec4fa810ebd9deb6e3377651bc31d485b26e",
+      "after_sha256": "e120ce11ca9385691134f3e6000f697f5143304ac5b8e585c7a1e92393318a32",
+      "prior_revision": "d8e5f73593207f175c0d8c927eede59097bc6f8c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2807d1ec72f7b98d19551dbc84d6ce1f1b7b9000880e8a314f13f751ad052685",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "a6e6fa954d480607f89c2af771a2ec4fa810ebd9deb6e3377651bc31d485b26e",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依財政部贈與稅說明、民法消費借貸及法院個案核對；出資性質須個別判斷。",
+      "frequency_assessment": "免稅額為法定金額，不能用來推算親子購屋贈與的發生率。",
+      "changes": "補充贈與稅年度免稅額、申報期限及借款紀錄。",
+      "source_ids": [
+        "tw10_parent_funding",
+        "family_loan_20261229",
+        "gift_property_tax_20261229",
+        "gift_tax_manual_20261229"
+      ],
+      "previous_source_ids": [
+        "tw11_civil",
+        "tw10_parent_funding"
+      ],
+      "new_source_ids": [
+        "family_loan_20261229",
+        "gift_property_tax_20261229",
+        "gift_tax_manual_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw11_civil",
+          "replacement_ids": [
+            "family_loan_20261229",
+            "gift_property_tax_20261229",
+            "gift_tax_manual_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+        }
+      ],
+      "source_records_reused": [
+        "tw10_parent_funding"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_parent_funding",
+          "title": "臺灣臺南地方法院114年度訴字第348號民事判決",
+          "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TNDV%2C114%2C%E8%A8%B4%2C348%2C20250918%2C1",
+          "claim": "個案指出出資登記他人名下可能有贈與或借貸等原因，仍需證據認定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：個案指出出資登記他人名下可能有贈與或借貸等原因，仍需證據認定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "family_loan_20261229",
+          "title": "民法第474條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=474&pcode=B0000001",
+          "claim": "消費借貸須有移轉金錢等及約定返還的法律關係。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：消費借貸須有移轉金錢等及約定返還的法律關係。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "gift_property_tax_20261229",
+          "title": "財政部稅務入口網：父母出資購置不動產",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/gift-tax/calculation/gADlREw",
+          "claim": "父母出資為子女購置不動產應依法申報贈與稅，贈與價值依規定計算。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：父母出資為子女購置不動產應依法申報贈與稅，贈與價值依規定計算。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "gift_tax_manual_20261229",
+          "title": "財政部：贈與稅簡介",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/estate-and-gift-tax/Zk0M2Ba",
+          "claim": "自2022年起贈與稅免稅額244萬元；年度贈與總值超過免稅額原則於該次贈與後30日內申報。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：自2022年起贈與稅免稅額244萬元；年度贈與總值超過免稅額原則於該次贈與後30日內申報。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案法律責任須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與資訊安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-10-011 -->\n\n# 父母協助買房先寫清楚贈與或借款\n\n## 匯款前談清楚\n\n父母替子女支付頭期款，可能是贈與、借款或共同出資。先確認房屋登記人、貸款人、各自出資及是否須償還。若是借款，書面記下金額、還款方式與期限，保留匯款紀錄。\n\n## 留意稅務與產權\n\n匯款備註可協助釐清用途，單憑備註無法決定法律關係。贈與可能涉及申報，向國稅局確認當年度規定。出資與登記名義不同時，先請地政士或律師協助確認權利。\n\n## 參考資料\n\n- [全國法規資料庫：民法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001)\n- [臺灣臺南地方法院114年度訴字第348號民事判決](https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TNDV%2C114%2C%E8%A8%B4%2C348%2C20250918%2C1)\n",
+      "body": "<!-- TW-ID: TW-10-011 -->\n\n# 父母協助買房先寫清楚贈與或借款\n\n## 匯款前談清楚\n\n父母替子女支付頭期款，可能是贈與、借款或共同出資。先確認房屋登記人、貸款人、各自出資及是否須償還。若是借款，書面記下金額、還款方式與期限，保留匯款及還款紀錄。匯款備註有助釐清用途，法律關係仍須依雙方約定及事實判斷。\n\n## 留意稅務與產權\n\n父母以自己的資金替子女購置不動產，可能涉及贈與稅申報。贈與稅免稅額以每位贈與人每年合計計算，目前為244萬元。超過免稅額時，原則上應於該次贈與後30日內申報。房地贈與價值有法定計算方式，可向國稅局確認。出資與登記名義不同時，先請地政士或律師協助確認權利。\n\n## 參考資料\n\n- [臺灣臺南地方法院114年度訴字第348號民事判決](https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TNDV%2C114%2C%E8%A8%B4%2C348%2C20250918%2C1)\n- [民法第474條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=474&pcode=B0000001)\n- [財政部稅務入口網：父母出資購置不動產](https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/gift-tax/calculation/gADlREw)\n- [財政部：贈與稅簡介](https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/national/estate-and-gift-tax/Zk0M2Ba)\n",
+      "review_path": "localization/reviews/TW-10-011.json",
+      "review_sha256": "41cab08a073612255485ef20d56caa8271ada29455ae1c5c1aa63e1d99973a2c",
+      "source_bundle_path": "localization/tw-edition/sources/family-property-rights-20261229.json",
+      "source_bundle_sha256": "6ebade3de1fbfd3491074fb30a31ef5fce3e07f6e1ebeab4f555a18729c6ffa4",
+      "source_reviewed_sha256": "e120ce11ca9385691134f3e6000f697f5143304ac5b8e585c7a1e92393318a32"
+    },
+    {
+      "id": "TW-10-012",
+      "title": "配偶借款先分清個人債務與家庭生活費",
+      "before_sha256": "66911e6b6622fdcda506e8734ec85fa770aa82ed8a8e791019fe809947f63071",
+      "after_sha256": "d650fcfd1b8e44973c4f5ba1d464efe900bd73079bb1f5ab1398abe06c832598",
+      "prior_revision": "d8e5f73593207f175c0d8c927eede59097bc6f8c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7f35f570101de7da0aa9d2282a4993c63c825b8397a8cab026d1122e3d82ca83",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "66911e6b6622fdcda506e8734ec85fa770aa82ed8a8e791019fe809947f63071",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依民法第1003、1003條之1及1023條核對。",
+      "frequency_assessment": "家庭債務通報或訴訟件數無法推算配偶個人負責的機率。",
+      "changes": "明確區分個人債務、家庭生活費連帶責任與保證。",
+      "source_ids": [
+        "tw10_family_law",
+        "family_spouse_debt_20261229",
+        "family_household_debt_20261229"
+      ],
+      "previous_source_ids": [
+        "tw11_civil",
+        "tw10_family_law"
+      ],
+      "new_source_ids": [
+        "family_spouse_debt_20261229",
+        "family_household_debt_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw11_civil",
+          "replacement_ids": [
+            "family_spouse_debt_20261229",
+            "family_household_debt_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+        }
+      ],
+      "source_records_reused": [
+        "tw10_family_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_family_law",
+          "title": "全國法規資料庫：司法院釋字第七四八號解釋施行法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008",
+          "claim": "第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "family_spouse_debt_20261229",
+          "title": "民法第1023條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1023&pcode=B0000001",
+          "claim": "夫妻各自清償自己的債務，一方以自己財產清償他方債務得請求償還。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：夫妻各自清償自己的債務，一方以自己財產清償他方債務得請求償還。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "family_household_debt_20261229",
+          "title": "民法第1003條之1",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1003-1&pcode=B0000001",
+          "claim": "家庭生活費用原則依經濟能力、家事勞動等分擔，所生債務夫妻負連帶責任。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：家庭生活費用原則依經濟能力、家事勞動等分擔，所生債務夫妻負連帶責任。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案法律責任須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與資訊安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-10-012 -->\n\n# 配偶借款先分清個人債務與家庭生活費\n\n## 先確認借款用途\n\n民法第1023條規定夫妻各自對自己的債務負清償責任。配偶以自己名義借款，通常不會因結婚就讓另一方成為借款人。若共同簽約、擔任保證人或屬家庭生活費用，責任可能不同。\n\n## 收到催款通知時\n\n核對契約、簽名與款項用途，保留通知和往來紀錄。不要在不清楚內容時簽署承認債務的文件。涉及家務代理或家庭生活費用時，請律師依事實判斷。\n\n## 參考資料\n\n- [全國法規資料庫：民法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001)\n- [全國法規資料庫：司法院釋字第七四八號解釋施行法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008)\n",
+      "body": "<!-- TW-ID: TW-10-012 -->\n\n# 配偶借款先分清個人債務與家庭生活費\n\n## 先確認借款用途\n\n民法第1023條規定夫妻各自對自己的債務負清償責任。配偶以自己名義借款，另一方通常不會僅因結婚而成為借款人。若共同簽約或擔任保證人，責任可能不同。家庭生活費用原則依雙方經濟能力、家事勞動等情況分擔，因這些費用所生債務由夫妻負連帶責任。\n\n## 收到催款通知時\n\n核對契約、簽名與款項用途，保留通知和往來紀錄。不清楚內容時先不要簽署承認債務的文件。涉及日常家務代理、家庭生活費或保證責任時，請律師依事實判斷。\n\n## 參考資料\n\n- [全國法規資料庫：司法院釋字第七四八號解釋施行法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008)\n- [民法第1023條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1023&pcode=B0000001)\n- [民法第1003條之1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1003-1&pcode=B0000001)\n",
+      "review_path": "localization/reviews/TW-10-012.json",
+      "review_sha256": "63437eec61188bf9c14f6b1b009f462977e55f957987f899ae6cfa8f26a510f1",
+      "source_bundle_path": "localization/tw-edition/sources/family-property-rights-20261229.json",
+      "source_bundle_sha256": "6ebade3de1fbfd3491074fb30a31ef5fce3e07f6e1ebeab4f555a18729c6ffa4",
+      "source_reviewed_sha256": "d650fcfd1b8e44973c4f5ba1d464efe900bd73079bb1f5ab1398abe06c832598"
+    },
+    {
+      "id": "TW-10-013",
+      "title": "在台灣辦結婚登記先備妥書約與證件",
+      "before_sha256": "fa39579d03ee34d6d87c26c07c53cdebee408ce47b17cbec9becdc5f5b5f66de",
+      "after_sha256": "11eb52cbc75c6d6dfdaa2d36c850c07ac2e5cb4f889afea37be10e557827e5f7",
+      "prior_revision": "d8e5f73593207f175c0d8c927eede59097bc6f8c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9c173f97a9d764dea3a319d92966230f13c451cc328703d0aa9e78f91b00d245",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "fa39579d03ee34d6d87c26c07c53cdebee408ce47b17cbec9becdc5f5b5f66de",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依戶政司結婚登記須知與第748號解釋施行法核對。",
+      "frequency_assessment": "登記件數無法推算個別跨國婚姻文件補件的機率。",
+      "changes": "補充委託核准及照片免繳條件，確認登記與費用。",
+      "source_ids": [
+        "tw10_marriage_registration",
+        "tw10_marriage_fees",
+        "tw11_civil",
+        "tw10_family_law"
+      ],
+      "previous_source_ids": [
+        "tw10_marriage_registration",
+        "tw10_marriage_fees",
+        "tw11_civil",
+        "tw10_family_law"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw10_marriage_registration",
+        "tw10_marriage_fees",
+        "tw11_civil",
+        "tw10_family_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_marriage_registration",
+          "title": "內政部戶政司：結婚登記",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/1/383.html",
+          "claim": "列出結婚書約、證人、身分證、戶口名簿及照片等申辦文件，跨境另有驗證要求。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：列出結婚書約、證人、身分證、戶口名簿及照片等申辦文件，跨境另有驗證要求。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw10_marriage_fees",
+          "title": "臺中市政府民政局：結婚登記應備文件與規費",
+          "url": "https://www.civil.taichung.gov.tw/92720/post",
+          "claim": "列出換發身分證每張50元、戶口名簿30元及結婚證明書每張100元。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：列出換發身分證每張50元、戶口名簿30元及結婚證明書每張100元。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw11_civil",
+          "title": "全國法規資料庫：民法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+          "claim": "第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw10_family_law",
+          "title": "全國法規資料庫：司法院釋字第七四八號解釋施行法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008",
+          "claim": "第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案法律責任須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與資訊安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-10-013 -->\n\n# 在台灣辦結婚登記先備妥書約與證件\n\n## 先準備結婚書約\n\n台灣結婚須有書面、兩名以上證人簽名，並由雙方辦理戶政登記。同性伴侶依司法院釋字第748號解釋施行法辦理。婚宴本身無法代替登記。\n\n## 到戶政事務所辦理\n\n準備雙方身分證、戶口名簿、印章或簽名及符合規格的照片，照片符合免繳條件時可免附。換發身分證每張50元、戶口名簿30元。跨國婚姻須另查文件驗證及面談要求，先向戶政事務所確認。\n\n## 參考資料\n\n- [內政部戶政司：結婚登記](https://www.ris.gov.tw/documents/html/2/3/1/383.html)\n- [臺中市政府民政局：結婚登記應備文件與規費](https://www.civil.taichung.gov.tw/92720/post)\n- [全國法規資料庫：民法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001)\n- [全國法規資料庫：司法院釋字第七四八號解釋施行法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008)\n",
+      "body": "<!-- TW-ID: TW-10-013 -->\n\n# 在台灣辦結婚登記先備妥書約與證件\n\n## 先準備結婚書約\n\n在台灣辦理結婚登記，須有書面結婚書約、兩名以上證人簽名，並由雙方依規定向戶政事務所登記。同性伴侶依司法院釋字第748號解釋施行法辦理。婚宴無法代替登記。\n\n## 到戶政事務所辦理\n\n國內結婚可先準備雙方身分證、戶口名簿、印章或簽名及最近兩年符合規格的照片。戶政機關核對既有照片符合免繳條件時可免附。換發身分證每張50元、戶口名簿30元。委託他人辦理須有正當理由並經戶政事務所核准。跨國婚姻另有文件驗證等要求，先向戶政事務所確認。\n\n## 參考資料\n\n- [內政部戶政司：結婚登記](https://www.ris.gov.tw/documents/html/2/3/1/383.html)\n- [臺中市政府民政局：結婚登記應備文件與規費](https://www.civil.taichung.gov.tw/92720/post)\n- [全國法規資料庫：民法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001)\n- [全國法規資料庫：司法院釋字第七四八號解釋施行法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008)\n",
+      "review_path": "localization/reviews/TW-10-013.json",
+      "review_sha256": "a7308631b61175c8aac0189e22acaecf0f2f43cd73ebd113c6bb005ecd1c1a7e",
+      "source_bundle_path": "localization/tw-edition/sources/family-property-rights-20261229.json",
+      "source_bundle_sha256": "6ebade3de1fbfd3491074fb30a31ef5fce3e07f6e1ebeab4f555a18729c6ffa4",
+      "source_reviewed_sha256": "11eb52cbc75c6d6dfdaa2d36c850c07ac2e5cb4f889afea37be10e557827e5f7"
+    },
+    {
+      "id": "TW-10-018",
+      "title": "同性伴侶依登記狀態安排醫療與財產事務",
+      "before_sha256": "4a196ba0f5e72ca079df4d9d1df2b7c7284603aa81947e229004d7c18e90f97d",
+      "after_sha256": "c6d76abf00981d67d2e3e0410ffe0f125010ae72f141832b7d98201edfab3bd5",
+      "prior_revision": "d8e5f73593207f175c0d8c927eede59097bc6f8c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ab5bcdbcae4b501ec1e44907d20c758023be98236a7e74eb31f473e4f3fcdb26",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "4a196ba0f5e72ca079df4d9d1df2b7c7284603aa81947e229004d7c18e90f97d",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依第748號解釋施行法、民法及病人自主權利法第9、10條核對。",
+      "frequency_assessment": "伴侶登記件數不能推算個別醫療決策或繼承爭議的風險。",
+      "changes": "補充意定監護公證、醫療代理資格與預立醫療決定程序。",
+      "source_ids": [
+        "tw10_family_law",
+        "tw10_guardian",
+        "tw10_will",
+        "family_inherit_20261229",
+        "family_guardianship_20261229",
+        "family_medical_agent_20261229"
+      ],
+      "previous_source_ids": [
+        "tw10_family_law",
+        "tw11_civil",
+        "tw10_guardian",
+        "tw10_will",
+        "tw10_patient"
+      ],
+      "new_source_ids": [
+        "family_inherit_20261229",
+        "family_guardianship_20261229",
+        "family_medical_agent_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw11_civil",
+          "replacement_ids": [
+            "family_inherit_20261229",
+            "family_guardianship_20261229",
+            "family_medical_agent_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+        },
+        {
+          "id": "tw10_patient",
+          "replacement_ids": [
+            "family_inherit_20261229",
+            "family_guardianship_20261229",
+            "family_medical_agent_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "56214335c637d6f4037d80195233eb9148e9359a5f043912baf54c92b88a6456"
+        }
+      ],
+      "source_records_reused": [
+        "tw10_family_law",
+        "tw10_guardian",
+        "tw10_will"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_family_law",
+          "title": "全國法規資料庫：司法院釋字第七四八號解釋施行法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008",
+          "claim": "第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw10_guardian",
+          "title": "司法院：意定監護契約公證參考流程",
+          "url": "https://www.judicial.gov.tw/tw/dl-85355-e70472d6a3dd4ddbb7dd02f9f6aec66a.html",
+          "claim": "意定監護契約訂立或變更須由公證人作成公證書。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：意定監護契約訂立或變更須由公證人作成公證書。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw10_will",
+          "title": "司法院：公證遺囑常見問答",
+          "url": "https://www.judicial.gov.tw/tw/lp-1303-1-3-20.html",
+          "claim": "公證遺囑應由遺囑人及兩名適格見證人等依程序辦理，須注意特留分。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：公證遺囑應由遺囑人及兩名適格見證人等依程序辦理，須注意特留分。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "family_inherit_20261229",
+          "title": "民法第1144條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1144&pcode=B0000001",
+          "claim": "配偶有相互繼承權，應繼分依共同繼承人順序而定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：配偶有相互繼承權，應繼分依共同繼承人順序而定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "family_guardianship_20261229",
+          "title": "民法第1113條之3",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1113-3&pcode=B0000001",
+          "claim": "意定監護契約訂立或變更須本人及受任人到場公證，於本人受監護宣告時生效。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：意定監護契約訂立或變更須本人及受任人到場公證，於本人受監護宣告時生效。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "family_medical_agent_20261229",
+          "title": "病人自主權利法第10條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=L0020189",
+          "claim": "醫療委任代理人須成年具行為能力並書面同意，法定條件下代理表達醫療意願。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：醫療委任代理人須成年具行為能力並書面同意，法定條件下代理表達醫療意願。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案法律責任須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與資訊安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-10-018 -->\n\n# 同性伴侶依登記狀態安排醫療與財產事務\n\n## 確認法律身分與醫療意願\n\n在台灣依法登記的同性配偶有相互繼承權。未登記伴侶不會僅因同居而取得配偶的法定繼承權。醫療決定應尊重病人意願，無法表達時由醫療團隊依適用法規及關係確認同意程序。\n\n## 預先整理文件\n\n可與伴侶討論遺囑、財產安排及意定監護。意定監護契約須經公證，並於法院為監護宣告時依規定生效。醫療委任代理人另有法定條件及書面程序。向公證人或律師確認各文件的用途與限制。\n\n## 參考資料\n\n- [全國法規資料庫：司法院釋字第七四八號解釋施行法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008)\n- [全國法規資料庫：民法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001)\n- [司法院：意定監護契約公證參考流程](https://www.judicial.gov.tw/tw/dl-85355-e70472d6a3dd4ddbb7dd02f9f6aec66a.html)\n- [司法院：公證遺囑常見問答](https://www.judicial.gov.tw/tw/lp-1303-1-3-20.html)\n- [全國法規資料庫：病人自主權利法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020189)\n",
+      "body": "<!-- TW-ID: TW-10-018 -->\n\n# 同性伴侶依登記狀態安排醫療與財產事務\n\n## 確認法律身分與醫療意願\n\n在台灣依法登記的同性配偶有相互繼承權，應繼分依共同繼承人而定。未登記伴侶不會僅因同居而取得配偶的法定繼承權。醫療決定應尊重病人意願，無法表達時由醫療團隊依適用法規確認同意程序。\n\n## 預先整理文件\n\n可與伴侶討論遺囑、財產安排及意定監護。意定監護契約須由本人與受任人到場公證，於本人受監護宣告時生效。醫療委任代理人須成年、具行為能力並書面同意，另有資格限制。預立醫療決定須經醫療機構提供諮商、公證或兩名合格見證人見證，並註記於健保憑證。可向提供預立醫療照護諮商的醫療機構、公證人或律師詢問各文件用途。\n\n## 參考資料\n\n- [全國法規資料庫：司法院釋字第七四八號解釋施行法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008)\n- [司法院：意定監護契約公證參考流程](https://www.judicial.gov.tw/tw/dl-85355-e70472d6a3dd4ddbb7dd02f9f6aec66a.html)\n- [司法院：公證遺囑常見問答](https://www.judicial.gov.tw/tw/lp-1303-1-3-20.html)\n- [民法第1144條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1144&pcode=B0000001)\n- [民法第1113條之3](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1113-3&pcode=B0000001)\n- [病人自主權利法第10條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=L0020189)\n",
+      "review_path": "localization/reviews/TW-10-018.json",
+      "review_sha256": "56371c4e05c7e9c8a0e07b8d1ae57992f2c3af0db8e32208ec38718cbb4a88c1",
+      "source_bundle_path": "localization/tw-edition/sources/family-property-rights-20261229.json",
+      "source_bundle_sha256": "6ebade3de1fbfd3491074fb30a31ef5fce3e07f6e1ebeab4f555a18729c6ffa4",
+      "source_reviewed_sha256": "c6d76abf00981d67d2e3e0410ffe0f125010ae72f141832b7d98201edfab3bd5"
     }
   ],
   "reader_copy_cleanups": [
