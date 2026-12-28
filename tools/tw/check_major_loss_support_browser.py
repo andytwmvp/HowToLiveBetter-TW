@@ -28,7 +28,7 @@ def check_major_loss_support_browser(page, context, url, review):
         button = page.locator('#TW-29-001 .seg button.yes')
         button.click()
         assert button.get_attribute('aria-pressed') == 'true'
-        for key, query in zip(ids, ('胸口壓迫', '重大疾病診斷', '自殺離世', '哀傷持續', '創傷症狀')):
+        for key, query in zip(ids, ('胸口壓迫', '接獲重病診斷', '自殺離世', '哀傷持續', '創傷症狀')):
             page.locator('#q').fill(query)
             assert page.locator('#' + key).count() == 1, (key, query)
         page.locator('#reset').click()
