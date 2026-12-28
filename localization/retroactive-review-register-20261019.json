@@ -97311,6 +97311,403 @@
       "source_bundle_path": "localization/tw-edition/sources/online-disaster-rights-20261229.json",
       "source_bundle_sha256": "04c542f67b182b1adfa4ffb05f3bfee3f720e3f0ba9f568171e91d1f6a699c44",
       "source_reviewed_sha256": "be01e5eec25a03371fb54d6dba6594d9ea4f83c36820c05bcffabf71b88442d5"
+    },
+    {
+      "id": "TW-09-016",
+      "title": "身分證遺失立即掛失，遭冒用儘速處理",
+      "before_sha256": "63483a49cc08eb6be69e767f7bff59ea7e92dc0aebafe0aaad791c3a258d11d7",
+      "after_sha256": "475a438879b9aac7f3e84be275ef6f7fd9ba0bfa7be8bc8715b787ca42181c24",
+      "prior_revision": "9aa08f16bdceaef7426d2dbc523c129e67857ca7",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "5f2ddad6c12eac1c57f60950c7de2f321820003dbeb1578276de24b6ff033e68",
+      "prior_reviewed_at": "2026-12-29",
+      "prior_review_due_at": "2027-03-29",
+      "prior_source_reviewed_sha256": "63483a49cc08eb6be69e767f7bff59ea7e92dc0aebafe0aaad791c3a258d11d7",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對戶籍法第75條及戶政司掛失、補領資訊。",
+      "frequency_assessment": "掛失與冒用是不同事件，掛失件數無法推算個人遭冒用的機率。",
+      "changes": "明確說明合法代辦授權範圍與冒名使用的區別。",
+      "source_ids": [
+        "tw09_household",
+        "tw09_idloss",
+        "id_loss_process_20261229",
+        "id_misuse_law_20261229"
+      ],
+      "previous_source_ids": [
+        "tw09_household",
+        "tw09_idloss",
+        "id_loss_process_20261229",
+        "id_misuse_law_20261229"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw09_household",
+        "tw09_idloss",
+        "id_loss_process_20261229",
+        "id_misuse_law_20261229"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw09_household",
+          "title": "全國法規資料庫：戶籍法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030006",
+          "claim": "第75條規範偽變造與供冒名使用國民身分證的責任。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第75條規範偽變造與供冒名使用國民身分證的責任。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw09_idloss",
+          "title": "內政部戶政司：國民身分證掛失暨撤銷掛失辦理方式",
+          "url": "https://www.ris.gov.tw/documents/html/5/3/305.html",
+          "claim": "說明網路、電話及臨櫃掛失，遺失補領可向任一戶政事務所辦理。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：說明網路、電話及臨櫃掛失，遺失補領可向任一戶政事務所辦理。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "id_loss_process_20261229",
+          "title": "戶政司：請領國民身分證",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/5/388.html",
+          "claim": "國民身分證補領每張200元；申請人應依規定本人到戶政事務所並備妥照片及身分證明。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：國民身分證補領每張200元；申請人應依規定本人到戶政事務所並備妥照片及身分證明。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "id_misuse_law_20261229",
+          "title": "戶籍法第75條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=75&pcode=D0030006",
+          "claim": "交付國民身分證供冒名或冒用他人交付或遺失之證件，足以生損害於公眾或他人者有刑責。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：交付國民身分證供冒名或冒用他人交付或遺失之證件，足以生損害於公眾或他人者有刑責。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案法律及醫療情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律、兒少保護或醫療專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-09-016 -->\n\n# 身分證遺失立即掛失，遭冒用儘速處理\n\n## 掛失與補領\n\n國民身分證遺失可至戶政司網站辦理掛失，或於上班時間聯絡任一戶政事務所。非上班時間可打1996，留下聯絡方式供戶政事務所確認。掛失後尋獲可依規定撤銷掛失。請本人攜帶所需身分證明及照片，向任一戶政事務所申請補領，補領每張200元。照片及其他應備文件先查戶政司申辦說明。\n\n## 發現冒用時\n\n若收到陌生門號、帳戶或借款通知，直接聯絡業者查核申辦紀錄，保留通知與契約並報警。戶籍法第75條規範交付身分證供冒名或冒用他人身分證等足以生損害的行為。合法委託代辦前，先向受理機關確認授權及本人到場要求。\n\n## 參考資料\n\n- [全國法規資料庫：戶籍法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030006)\n- [內政部戶政司：國民身分證掛失暨撤銷掛失辦理方式](https://www.ris.gov.tw/documents/html/5/3/305.html)\n- [戶政司：請領國民身分證](https://www.ris.gov.tw/documents/html/2/3/5/388.html)\n- [戶籍法第75條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=75&pcode=D0030006)\n",
+      "body": "<!-- TW-ID: TW-09-016 -->\n\n# 身分證遺失立即掛失，遭冒用儘速處理\n\n## 掛失與補領\n\n國民身分證遺失可至戶政司網站辦理掛失，或於上班時間聯絡任一戶政事務所。非上班時間可打1996，留下聯絡方式供戶政事務所確認。掛失後尋獲可依規定撤銷掛失。請本人攜帶所需身分證明及照片，向任一戶政事務所申請補領，補領每張200元。照片及其他應備文件先查戶政司申辦說明。\n\n## 發現冒用時\n\n若收到陌生門號、帳戶或借款通知，直接聯絡業者查核申辦紀錄，保留通知與契約並報警。戶籍法第75條規範交付身分證供冒名或冒用他人身分證等足以生損害的行為。合法委託代辦前，先向受理機關確認授權範圍及本人到場要求。\n\n## 參考資料\n\n- [全國法規資料庫：戶籍法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030006)\n- [內政部戶政司：國民身分證掛失暨撤銷掛失辦理方式](https://www.ris.gov.tw/documents/html/5/3/305.html)\n- [戶政司：請領國民身分證](https://www.ris.gov.tw/documents/html/2/3/5/388.html)\n- [戶籍法第75條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=75&pcode=D0030006)\n",
+      "review_path": "localization/reviews/TW-09-016.json",
+      "review_sha256": "c077a892a460ddf19165fe1e0ac2b3e3f8d4945ef587c6592ff5ef98a539d3eb",
+      "source_bundle_path": "localization/tw-edition/sources/identity-stalking-reader-corrections-20261229.json",
+      "source_bundle_sha256": "4bf8b8d35ac252e5def42a25edef4f7bdeddbda106aa3e5c8ab3fd6d226946c0",
+      "source_reviewed_sha256": "475a438879b9aac7f3e84be275ef6f7fd9ba0bfa7be8bc8715b787ca42181c24"
+    },
+    {
+      "id": "TW-10-002",
+      "title": "對方拒絕邀約後停止追求，留意跟蹤騷擾",
+      "before_sha256": "d95c579069b55c34f601c31806d7e2c56676654a35d2baff3b514ede875f4d67",
+      "after_sha256": "6ac8ff39d2a74527f7907eb3d582aaf1c13fbd746364f380df311f4b7ada88b3",
+      "prior_revision": "9aa08f16bdceaef7426d2dbc523c129e67857ca7",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b58591f2e617bdd209d9846fa2213fab44b35fbaaaa91017a544f519e06cda95",
+      "prior_reviewed_at": "2026-12-29",
+      "prior_review_due_at": "2027-03-29",
+      "prior_source_reviewed_sha256": "d95c579069b55c34f601c31806d7e2c56676654a35d2baff3b514ede875f4d67",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對跟蹤騷擾防制法第3至5條及求助流程。",
+      "frequency_assessment": "受理案件數不能推算個人遭遇跟蹤騷擾的機率。",
+      "changes": "補充第3條對特定關係人的適用範圍。",
+      "source_ids": [
+        "tw11_stalk",
+        "tw11_stalk_help",
+        "stalk_procedure_20261229",
+        "stalk_order_20261229",
+        "safe09_110",
+        "stalk_definition_20261229"
+      ],
+      "previous_source_ids": [
+        "tw11_stalk",
+        "tw11_stalk_help",
+        "stalk_procedure_20261229",
+        "stalk_order_20261229",
+        "safe09_110"
+      ],
+      "new_source_ids": [
+        "stalk_definition_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw11_stalk",
+        "tw11_stalk_help",
+        "stalk_procedure_20261229",
+        "stalk_order_20261229",
+        "safe09_110"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw11_stalk",
+          "title": "全國法規資料庫：跟蹤騷擾防制法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080211",
+          "claim": "第3條定義跟蹤騷擾，第4條以下規範警察處理與保護措施。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第3條定義跟蹤騷擾，第4條以下規範警察處理與保護措施。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw11_stalk_help",
+          "title": "臺灣高等檢察署：跟蹤騷擾防制法之介紹",
+          "url": "https://www.tph.moj.gov.tw/4421/4475/632364/1386405/post",
+          "claim": "本法2022年6月1日施行，提供書面告誡及法院保護令等機制。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：本法2022年6月1日施行，提供書面告誡及法院保護令等機制。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "stalk_procedure_20261229",
+          "title": "跟蹤騷擾防制法第4條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=D0080211",
+          "claim": "警察受理後調查並告知權利；有犯罪嫌疑時核發書面告誡，對核發或不核發不服得於收受通知後十日內經原警察機關向上級異議。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：警察受理後調查並告知權利；有犯罪嫌疑時核發書面告誡，對核發或不核發不服得於收受通知後十日內經原警察機關向上級異議。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "stalk_order_20261229",
+          "title": "跟蹤騷擾防制法第5條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=D0080211",
+          "claim": "書面告誡後二年內再為跟蹤騷擾者，得依法聲請保護令；家庭成員及現有或曾有親密關係之未同居伴侶依家庭暴力防治法聲請。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：書面告誡後二年內再為跟蹤騷擾者，得依法聲請保護令；家庭成員及現有或曾有親密關係之未同居伴侶依家庭暴力防治法聲請。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "safe09_110",
+          "title": "警政署：110報案",
+          "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?fpid=fp_suigtuj2mvf9svm9&id=1048&module=artwebsite&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950",
+          "claim": "急難或影響治安時可撥110請求警方協助。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：急難或影響治安時可撥110請求警方協助。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "stalk_definition_20261229",
+          "title": "跟蹤騷擾防制法第3條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=D0080211",
+          "claim": "第3條規範反覆或持續、違反意願、與性或性別相關的行為及對特定關係人的適用情形。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第3條規範反覆或持續、違反意願、與性或性別相關的行為及對特定關係人的適用情形。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個案法律情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-10-002 -->\n\n# 對方拒絕邀約後停止追求，留意跟蹤騷擾\n\n## 尊重對方拒絕\n\n對方表示不想見面、聯絡或收禮時，停止追求。不要反覆傳訊、守候或透過朋友施壓。若你正被持續騷擾，先到安全處，緊急時打110。安全時保留訊息、時間與地點，請警方協助。\n\n## 認識保護程序\n\n跟蹤騷擾防制法主要規範反覆或持續、違反意願且與性或性別有關，令人畏怖並足以影響日常生活或社會活動的行為。單次邀約遭拒不當然構成犯罪。警方有犯罪嫌疑時依法核發書面告誡；告誡後二年內再發生跟蹤騷擾，得依法聲請保護令。家庭成員或現有、曾有親密關係的未同居伴侶，依家庭暴力防治法聲請民事保護令。即使尚未確認是否符合跟騷法，也可向警方求助。\n\n## 參考資料\n\n- [全國法規資料庫：跟蹤騷擾防制法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080211)\n- [臺灣高等檢察署：跟蹤騷擾防制法之介紹](https://www.tph.moj.gov.tw/4421/4475/632364/1386405/post)\n- [跟蹤騷擾防制法第4條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=D0080211)\n- [跟蹤騷擾防制法第5條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=D0080211)\n- [警政署：110報案](https://www.npa.gov.tw/ch/app/artwebsite/view?fpid=fp_suigtuj2mvf9svm9&id=1048&module=artwebsite&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950)\n",
+      "body": "<!-- TW-ID: TW-10-002 -->\n\n# 對方拒絕邀約後停止追求，留意跟蹤騷擾\n\n## 尊重對方拒絕\n\n對方表示不想見面、聯絡或收禮時，停止追求。不要反覆傳訊、守候或透過朋友施壓。若你正被持續騷擾，先到安全處，緊急時打110。安全時保留訊息、時間與地點，請警方協助。\n\n## 認識保護程序\n\n跟蹤騷擾防制法第3條主要規範反覆或持續、違反意願且與性或性別有關，令人畏怖並足以影響日常生活或社會活動的行為。對法定關係人為與性或性別無關的行為，符合條件時也適用。單次邀約遭拒不當然構成犯罪。警方有犯罪嫌疑時依法核發書面告誡；告誡後二年內再發生跟蹤騷擾，得依法聲請保護令。家庭成員或現有、曾有親密關係的未同居伴侶，依家庭暴力防治法聲請民事保護令。即使尚未確認是否符合跟騷法，也可向警方求助。\n\n## 參考資料\n\n- [全國法規資料庫：跟蹤騷擾防制法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080211)\n- [臺灣高等檢察署：跟蹤騷擾防制法之介紹](https://www.tph.moj.gov.tw/4421/4475/632364/1386405/post)\n- [跟蹤騷擾防制法第4條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=4&pcode=D0080211)\n- [跟蹤騷擾防制法第5條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5&pcode=D0080211)\n- [警政署：110報案](https://www.npa.gov.tw/ch/app/artwebsite/view?fpid=fp_suigtuj2mvf9svm9&id=1048&module=artwebsite&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950)\n- [跟蹤騷擾防制法第3條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=D0080211)\n",
+      "review_path": "localization/reviews/TW-10-002.json",
+      "review_sha256": "30d5bdaea5c5035f3efe8748679e21eec23bb1fe3ff5455411346d4a8451bc8b",
+      "source_bundle_path": "localization/tw-edition/sources/identity-stalking-reader-corrections-20261229.json",
+      "source_bundle_sha256": "4bf8b8d35ac252e5def42a25edef4f7bdeddbda106aa3e5c8ab3fd6d226946c0",
+      "source_reviewed_sha256": "6ac8ff39d2a74527f7907eb3d582aaf1c13fbd746364f380df311f4b7ada88b3"
+    },
+    {
+      "id": "TW-09-001",
+      "title": "災情訊息先查證，緊急求援不要等轉傳",
+      "before_sha256": "01858d4eaedac014f0264bad540c72ca6cdd9adb199176d7c171430f7875b240",
+      "after_sha256": "e6e1ce849000b517cfd5eaa5bd2ea096ec3cf8c6eeba90b09dab267a3f602286",
+      "prior_revision": "9aa08f16bdceaef7426d2dbc523c129e67857ca7",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2dd49024a571d8dfba202052ae0a152ac2645f22cf8b670ed1e3744ccfc50686",
+      "prior_reviewed_at": "2026-12-29",
+      "prior_review_due_at": "2027-03-29",
+      "prior_source_reviewed_sha256": "01858d4eaedac014f0264bad540c72ca6cdd9adb199176d7c171430f7875b240",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對災害防救法第53條及修正沿革。",
+      "frequency_assessment": "社群轉傳量無法代表台灣災情不實訊息的發生率。",
+      "changes": "明確區分求援時尚未確認的情況及轉傳查證。",
+      "source_ids": [
+        "tw09_disaster_law",
+        "online_disaster_history_20261229"
+      ],
+      "previous_source_ids": [
+        "tw09_disaster_law",
+        "online_disaster_history_20261229"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw09_disaster_law",
+        "online_disaster_history_20261229"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw09_disaster_law",
+          "title": "全國法規資料庫：災害防救法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014",
+          "claim": "第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第53條分別規範明知不實通報與散播足生損害之災害謠言或不實訊息。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "online_disaster_history_20261229",
+          "title": "災害防救法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0120014",
+          "claim": "2022年6月15日修正公布全文，規定自公布日施行；依中央法規標準法第13條自6月17日生效。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2022年6月15日修正公布全文，規定自公布日施行；依中央法規標準法第13條自6月17日生效。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "online_disaster_history_20261229",
+          "published_at": "2022-06-15",
+          "effective_at": "2022-06-17",
+          "scope": "災害防救法全文修正"
+        }
+      ],
+      "limits": [
+        "個案法律及安全情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-09-001 -->\n\n# 災情訊息先查證，緊急求援不要等轉傳\n\n## 有人遇險先求援\n\n看見火災、淹水或有人受傷，先離開危險區域，打119求援並說明位置與現況。不要為了拍照或查證而接近危險地點。無法確認的情況可明確告訴接線人員。\n\n## 轉傳前核對時間與地點\n\n群組收到災情照片時，先看發布時間、地點及原始來源，再查中央氣象署、消防署或地方政府公告。舊照片、合成影像可能被誤認為現場。無法確認就先不轉傳，已轉傳可補上更正。\n\n災害防救法第53條分別規範明知不實的災害通報，以及散播足以損害公眾或他人的災害謠言或不實訊息。法律責任須依內容、行為及個案認定。\n\n## 參考資料\n\n- [全國法規資料庫：災害防救法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014)\n- [災害防救法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0120014)\n",
+      "body": "<!-- TW-ID: TW-09-001 -->\n\n# 災情訊息先查證，緊急求援不要等轉傳\n\n## 有人遇險先求援\n\n看見火災、淹水或有人受傷，先離開危險區域，打119求援並說明位置與現況。不要為了拍照或查證而接近危險地點。尚未確認的情況可明確告訴接線人員。\n\n## 轉傳前核對時間與地點\n\n群組收到災情照片時，先看發布時間、地點及原始來源，再查中央氣象署、消防署或地方政府公告。舊照片、合成影像可能被誤認為現場。無法確認就先不轉傳，已轉傳可補上更正。\n\n災害防救法第53條分別規範明知不實的災害通報，以及散播足以損害公眾或他人的災害謠言或不實訊息。法律責任須依內容、行為及個案認定。\n\n## 參考資料\n\n- [全國法規資料庫：災害防救法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120014)\n- [災害防救法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0120014)\n",
+      "review_path": "localization/reviews/TW-09-001.json",
+      "review_sha256": "d34a28cb50e709244af00e3c01b0016ef3a4d9f4da5e195514700b0fde269f19",
+      "source_bundle_path": "localization/tw-edition/sources/identity-stalking-reader-corrections-20261229.json",
+      "source_bundle_sha256": "4bf8b8d35ac252e5def42a25edef4f7bdeddbda106aa3e5c8ab3fd6d226946c0",
+      "source_reviewed_sha256": "e6e1ce849000b517cfd5eaa5bd2ea096ec3cf8c6eeba90b09dab267a3f602286"
+    },
+    {
+      "id": "TW-09-006",
+      "title": "貸款資料造假可能涉及詐欺，先向銀行查證",
+      "before_sha256": "f97094a76a2d56ecc61fede2358a2197834d42a1f7dfb87f9bf3484dfd6f6e70",
+      "after_sha256": "12e158ffd9c93b0928a69c54b1e1cb003d49129dae8b980ff4ca110e4906f796",
+      "prior_revision": "9aa08f16bdceaef7426d2dbc523c129e67857ca7",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a58d28e1deca9ab060b502e0b942ec88a9c6b04321bb24f053ec5f84a73b7227",
+      "prior_reviewed_at": "2026-12-29",
+      "prior_review_due_at": "2027-03-29",
+      "prior_source_reviewed_sha256": "f97094a76a2d56ecc61fede2358a2197834d42a1f7dfb87f9bf3484dfd6f6e70",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對刑法第339條與銀行查證流程。",
+      "frequency_assessment": "貸款詐騙受理件數無法推算個人遇到代辦詐騙的機率。",
+      "changes": "將不相關的刑法第304至306條來源改為直接支持詐欺主張的第339條。",
+      "source_ids": [
+        "ch26_aml_act_20261030",
+        "fraud_loan_20261229",
+        "tw09_fraud339"
+      ],
+      "previous_source_ids": [
+        "criminal",
+        "ch26_aml_act_20261030",
+        "fraud_loan_20261229"
+      ],
+      "new_source_ids": [
+        "tw09_fraud339"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "criminal",
+          "replacement_ids": [
+            "tw09_fraud339"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "1e13fc75f9e2d907fb564ac42f68f1f6e801363f4524929181ac67aa5c63a992"
+        }
+      ],
+      "source_records_reused": [
+        "ch26_aml_act_20261030",
+        "fraud_loan_20261229"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch26_aml_act_20261030",
+          "title": "洗錢防制法第6條：第三方支付服務登記或登錄",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131",
+          "claim": "第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第6條規定，提供第三方支付服務之事業或人員須先完成洗錢防制及服務能量登記或登錄，始得提供服務；與電子支付機構許可制度分開判斷。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "fraud_loan_20261229",
+          "title": "刑事警察局：網路找貸款美化帳戶風險",
+          "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d",
+          "claim": "以不明金流美化帳戶申貸可能涉及人頭帳戶及洗錢風險。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：以不明金流美化帳戶申貸可能涉及人頭帳戶及洗錢風險。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tw09_fraud339",
+          "title": "全國法規資料庫：刑法第339條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001",
+          "claim": "以詐術使人交付財物或取得不法財產利益，須依構成要件認定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：以詐術使人交付財物或取得不法財產利益，須依構成要件認定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個別法律及醫療情境須由相關專業人員確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療、法律或公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-09-006 -->\n\n# 貸款資料造假可能涉及詐欺，先向銀行查證\n\n## 拒絕製造假財力\n\n代辦若要求製作不實在職證明、虛增收入或用不明款項製造存款紀錄，先停止交付資料。直接用銀行官網或帳單上的電話確認申貸方式，勿交付網銀密碼、提款卡或驗證碼。需要資金時，先確認利率、總費用、還款能力及契約內容。\n\n## 已簽約或交資料時\n\n刑法第339條規範以詐術取得財物或財產利益，未遂也可能受處罰。是否成立犯罪須看實際行為與意圖。借款若以自己名義成立，仍可能負還款義務。發現資料被冒用，立即聯絡銀行、保留契約與對話紀錄，並撥165求證或報警。對契約責任有爭議可尋求法律扶助。\n\n## 參考資料\n\n- [中華民國刑法：本批核對第304至306條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)\n- [洗錢防制法第6條：第三方支付服務登記或登錄](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [刑事警察局：網路找貸款美化帳戶風險](https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d)\n",
+      "body": "<!-- TW-ID: TW-09-006 -->\n\n# 貸款資料造假可能涉及詐欺，先向銀行查證\n\n## 拒絕製造假財力\n\n代辦若要求製作不實在職證明、虛增收入或用不明款項製造存款紀錄，先停止交付資料。直接用銀行官網或帳單上的電話確認申貸方式，勿交付網銀密碼、提款卡或驗證碼。需要資金時，先確認利率、總費用、還款能力及契約內容。\n\n## 已簽約或交資料時\n\n刑法第339條規範意圖不法所有，以詐術取得財物或財產利益的行為，未遂也可能受處罰。是否成立犯罪須看實際行為與意圖。借款若以自己名義成立，仍可能負還款義務。發現資料被冒用，立即聯絡銀行、保留契約與對話紀錄，並撥165求證或報警。對契約責任有爭議可尋求法律扶助。\n\n## 參考資料\n\n- [洗錢防制法第6條：第三方支付服務登記或登錄](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380131)\n- [刑事警察局：網路找貸款美化帳戶風險](https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=1812d90c-16f4-407c-acc2-047ef1514f2d)\n- [全國法規資料庫：刑法第339條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001)\n",
+      "review_path": "localization/reviews/TW-09-006.json",
+      "review_sha256": "274c40c71964d9544a5796946317b6aef1d046133ac80b533186fa8aaba8f2ca",
+      "source_bundle_path": "localization/tw-edition/sources/identity-stalking-reader-corrections-20261229.json",
+      "source_bundle_sha256": "4bf8b8d35ac252e5def42a25edef4f7bdeddbda106aa3e5c8ab3fd6d226946c0",
+      "source_reviewed_sha256": "12e158ffd9c93b0928a69c54b1e1cb003d49129dae8b980ff4ca110e4906f796"
     }
   ],
   "reader_copy_cleanups": [
