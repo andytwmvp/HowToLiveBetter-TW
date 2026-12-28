@@ -2,36 +2,54 @@
   "id": "TW-29-008",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch29/TW-29-008.md",
-  "target_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
-  "source_reviewed_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
-  "before_sha256": null,
-  "after_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
-  "source_bundle_path": "localization/tw-edition/sources/major-loss-support-20261219.json",
-  "source_bundle_sha256": "bcc5f18fe03f373eca7a2c72bcba6ae89a1a962ea578466017797de6a5e72b47",
+  "target_sha256": "1ff78825d366d212f1aebe4fded37e986bff08189e422c8f70869aabcbc5d44e",
+  "source_reviewed_sha256": "1ff78825d366d212f1aebe4fded37e986bff08189e422c8f70869aabcbc5d44e",
+  "before_sha256": "e3258b3512d6c32eee099fbeb561544f04d1428b26d61150f5ffcff87c72cffa",
+  "after_sha256": "1ff78825d366d212f1aebe4fded37e986bff08189e422c8f70869aabcbc5d44e",
+  "source_bundle_path": "localization/tw-edition/sources/grief-family-transport-20261228.json",
+  "source_bundle_sha256": "9df0190eff9026a720fd4c281e75c5b97da6d23a829e821b169fbbe4baebd306",
   "source_checks": [
     {
       "source_id": "tw29_mohw_grief",
       "title": "衛福部：災難心理重建Q&A",
       "url": "https://dep.mohw.gov.tw/DOMHAOH/fp-334-618-107.html",
       "claim": "創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
-      "supporting_passage": "編者摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：創傷與哀傷反應因人而異，影響生活時可尋求專業協助。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "tw28_mohw_1925",
       "title": "衛福部：諮詢服務專線",
       "url": "https://www.mohw.gov.tw/cp-23-135-1.html",
       "claim": "1925安心專線提供全天心理支持。",
-      "supporting_passage": "編者摘要：1925安心專線提供全天心理支持。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱官方法規、衛教及研究資料。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：1925安心專線提供全天心理支持。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "apa_grief_20261228",
+      "title": "美國精神醫學會：延長哀傷症",
+      "url": "https://www.psychiatry.org/patients-families/prolonged-grief-disorder",
+      "claim": "DSM-5-TR成人與兒少的時間門檻不同，診斷尚須評估症狀及功能；不能僅依時間判斷。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：DSM-5-TR成人與兒少的時間門檻不同，診斷尚須評估症狀及功能；不能僅依時間判斷。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "mental_resources_20261228",
+      "title": "衛福部：心理健康資源彙整表",
+      "url": "https://dep.mohw.gov.tw/domhaoh/fp-328-88642-107.html",
+      "claim": "1925提供免費全天心理支持；社區心理衛生中心可提供諮商或轉介，服務時段洽所在地。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：1925提供免費全天心理支持；社區心理衛生中心可提供諮商或轉介，服務時段洽所在地。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣醫療服務及用藥規範獨立撰寫。",
+  "localization_changes": "核對就醫、哀傷支持與身障交通權益，補強適用條件及實際求助流程。",
   "review_method": "重讀原題並核對主管機關與醫院資料。",
   "limits": [
     "時間長短不能單獨用來診斷。"
@@ -40,9 +58,11 @@
   "upstream_text_sha256": "72e2a6f36e4bfbe15d2868eadee7a3d4d027b9c216ba27e831ffe5da4c66e781",
   "source_ids": [
     "tw29_mohw_grief",
-    "tw28_mohw_1925"
+    "tw28_mohw_1925",
+    "apa_grief_20261228",
+    "mental_resources_20261228"
   ],
-  "frequency_assessment": "時間長短不能單獨用來診斷。",
+  "frequency_assessment": "診斷門檻與海外資料不能當成臺灣盛行率；未採用無代表性樣本推估。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關醫療與法規專業人員獨立審閱。"
@@ -65,13 +85,14 @@
     "original_question": "哀傷過了半年還在原地、日子過不下去，去精神科或臨床心理科掛號",
     "reader_content_decision": "哀傷持續影響生活時可尋求專業協助",
     "excluded_original_content": "外地制度與無證據絕對敘述不採用。",
-    "reason": "依臺灣制度與安全證據調整。"
+    "reason": "保留原題需求，依可查證來源釐清個別差異與臺灣適用界線。"
   },
   "cost_time_benefit_assessment": "費用與追蹤依個別服務及醫師評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "本文為醫療衛教。",
+    "checked_at": "2026-12-28",
+    "assessment": "本篇為心理支持衛教，無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
