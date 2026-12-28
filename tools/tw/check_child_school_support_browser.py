@@ -10,6 +10,7 @@ def check_child_school_support_browser(page, context, url, review):
     queries = {
         "TW-30-010": "孩子因課業壓力睡不好", "TW-30-011": "孩子需要暫停上課",
         "TW-30-013": "第一大臼齒長出後", "TW-30-014": "孩子打遊戲影響作息",
+        "TW-30-015": "孩子談到喜歡同性時", "TW-30-016": "教養遇到衝突時停止打罵",
     }
     for width, height in ((1440, 1000), (390, 844)):
         page.set_viewport_size({"width": width, "height": height})
@@ -33,4 +34,4 @@ def check_child_school_support_browser(page, context, url, review):
             assert page.locator("#" + key).count() == 1, (key, query)
         page.locator("#reset").click()
     page.set_viewport_size({"width": 1440, "height": 1000})
-    return ["四篇兒少學校與生活支持文章已核對桌機、手機、自查與離線正文及來源。"]
+    return ["兒少學校與生活支持文章已核對桌機、手機、自查與離線正文及來源。"]
