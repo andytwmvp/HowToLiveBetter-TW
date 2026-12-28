@@ -23677,6 +23677,27 @@
       "url": "https://www.acponline.org/acp-newsroom/acp-recommends-cognitive-behavioral-therapy-as-initial-treatment-for-chronic-insomnia",
       "accessed_at": "2026-12-29",
       "supports": "成人慢性失眠以失眠認知行為治療為第一線，效果不足時討論短期藥物的利弊。"
+    },
+    {
+      "id": "supp_fda_interaction_20261229",
+      "title": "食藥署：食品與藥品交互作用",
+      "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=51084",
+      "accessed_at": "2026-12-29",
+      "supports": "魚油等補充品可能與藥品交互作用，不可替代處方治療。"
+    },
+    {
+      "id": "supp_hpa_preg_20261229",
+      "title": "國健署：孕期補充維生素D的迷思",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4576&pid=15715",
+      "accessed_at": "2026-12-29",
+      "supports": "孕期須注意維生素D攝取，過量可能造成高血鈣，可諮詢營養師或醫師。"
+    },
+    {
+      "id": "supp_vital_nejm_20261229",
+      "title": "VITAL試驗：維生素D與癌症及心血管疾病預防",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMoa1809944",
+      "accessed_at": "2026-12-29",
+      "supports": "美國隨機試驗納入25,871名成人，中位追蹤5.3年，維生素D未顯著降低侵襲性癌症或主要心血管事件。"
     }
   ],
   "items": [
@@ -34742,67 +34763,72 @@
     },
     {
       "id": "TW-06-001",
-      "title": "綜合維生素不能保證長壽或預防心血管疾病",
+      "title": "綜合維生素能否延長壽命，先看補充目的",
       "limits": "適用對象與補充需求須依個人狀況評估。",
       "source_ids": [
         "supp_uspstf",
-        "supp_hch"
+        "supp_hch",
+        "supp_fda_interaction_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "不要為了長壽或防心血管病吃複合維生素",
-      "body": "<!-- TW-ID: TW-06-001 -->\n\n# 綜合維生素不能保證長壽或預防心血管疾病\n\n## 先確認是否有補充需求\n\n一般飲食均衡的成人不必為了長壽或預防心血管疾病自行購買綜合維生素。美國預防服務工作小組認為，綜合維生素預防心血管疾病及癌症的利弊證據不足。\n\n## 核對成分與個人需求\n\n懷孕或準備懷孕、飲食受限、吸收不良或已確認缺乏者，應與醫師或營養師討論所需營養素。帶產品標示及用藥清單詢問藥師，避免重複補充。保健品有持續支出，也可能與藥物交互作用。\n\n## 參考資料\n\n- [美國預防服務工作小組：維生素與心血管疾病及癌症預防](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication)\n- [新竹臺大分院：認識保健品](https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81)\n",
+      "body": "<!-- TW-ID: TW-06-001 -->\n\n# 綜合維生素能否延長壽命，先看補充目的\n\n## 一般成人先評估飲食\n\n美國預防服務工作小組認為，對社區居住、非孕成人，綜合維生素預防心血管疾病及癌症的利弊證據不足。不要把產品宣稱當成長壽保證。飲食均衡者可先從食物取得營養。\n\n## 有特殊需求時詢問專業人員\n\n懷孕或準備懷孕、飲食受限、吸收不良或已確認缺乏者，應與醫師或營養師討論所需營養素。帶產品標示及用藥清單詢問藥師，避免重複補充或藥物交互作用。比較每月費用，不自行停用處方藥。\n\n## 參考資料\n\n- [美國預防服務工作小組：維生素與心血管疾病及癌症預防](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication)\n- [新竹臺大分院：認識保健品](https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81)\n- [食藥署：食品與藥品交互作用](https://www.fda.gov.tw/TC/siteListContent.aspx?id=51084)\n",
       "target_path": "locales/zh-TW/book/ch06/TW-06-001.md"
     },
     {
       "id": "TW-06-002",
-      "title": "一般魚油不能取代心血管疾病預防與治療",
+      "title": "一般魚油無法取代心血管疾病治療",
       "limits": "適用對象與補充需求須依個人狀況評估。",
       "source_ids": [
         "supp_omega",
-        "supp_hch"
+        "supp_hch",
+        "supp_fda_interaction_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "不要為了預防心血管病吃普通魚油",
-      "body": "<!-- TW-ID: TW-06-002 -->\n\n# 一般魚油不能取代心血管疾病預防與治療\n\n## 先分清食品與處方治療\n\n一般魚油的成分與劑量不同。2020年系統性回顧發現，增加長鏈Omega-3可能小幅降低部分冠心病事件，證據確定性有限，無法據此保證市售產品對個人有效。處方藥品有特定適應症，應由醫師評估。\n\n## 檢查風險與費用\n\n已患心血管疾病或血脂偏高者，持健檢報告與用藥清單到家醫科或心臟科討論。不要自行停用降血脂藥。服用抗凝血藥者先詢問醫師或藥師，並核對產品的EPA、DHA含量與每月費用。\n\n## 參考資料\n\n- [Cochrane：Omega-3與心血管疾病](https://www.cochrane.org/evidence/CD003177_omega-3-intake-cardiovascular-disease)\n- [新竹臺大分院：認識保健品](https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81)\n",
+      "body": "<!-- TW-ID: TW-06-002 -->\n\n# 一般魚油無法取代心血管疾病治療\n\n## 分清食品與處方藥\n\n一般魚油的成分與劑量不同。2020年系統性回顧發現，增加長鏈Omega-3可能小幅降低部分冠心病事件，證據確定性有限。處方級產品有特定適應症，由醫師評估。保健食品不能取代降血脂或其他處方藥。\n\n## 帶標示到門診或藥局詢問\n\n已患心血管疾病或血脂偏高者，可帶健檢報告、產品標示及用藥清單到家醫科或心臟科。服用抗凝血藥者先詢問醫師或藥師，留意出血風險。比較EPA、DHA含量與每月費用，不自行停藥。\n\n## 參考資料\n\n- [Cochrane：Omega-3與心血管疾病](https://www.cochrane.org/evidence/CD003177_omega-3-intake-cardiovascular-disease)\n- [新竹臺大分院：認識保健品](https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81)\n- [食藥署：食品與藥品交互作用](https://www.fda.gov.tw/TC/siteListContent.aspx?id=51084)\n",
       "target_path": "locales/zh-TW/book/ch06/TW-06-002.md"
     },
     {
       "id": "TW-06-003",
-      "title": "維生素D補充應依缺乏風險與醫療需求評估",
+      "title": "維生素D依缺乏風險與醫療需求評估",
       "limits": "適用對象與補充需求須依個人狀況評估。",
       "source_ids": [
         "supp_vital",
         "supp_ods_d",
-        "supp_hch"
+        "supp_hch",
+        "supp_hpa_preg_20261229",
+        "supp_vital_nejm_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "不要為了長壽給不缺維生素 D 的人補維生素 D",
-      "body": "<!-- TW-ID: TW-06-003 -->\n\n# 維生素D補充應依缺乏風險與醫療需求評估\n\n## 一般成人先評估飲食與風險\n\n美國一項隨機試驗納入共25,871名成人，其中男性年滿50歲、女性年滿55歲，中位追蹤5.3年，多數起初維生素D濃度足夠。補充組的侵襲性癌症及主要心血管事件未顯著減少。結果無法直接套用到缺乏者或推算台灣個人風險。\n\n## 需要補充時先詢問\n\n骨質疏鬆、吸收不良或有腎臟疾病者，可帶檢驗與用藥資料到門診討論。維生素D過量可能造成高血鈣。避免同時使用多種含維生素D產品，檢驗與補充劑量依醫療評估決定。\n\n## 參考資料\n\n- [VITAL：維生素D與癌症及心血管疾病預防試驗](https://pubmed.ncbi.nlm.nih.gov/30415629/)\n- [美國NIH：維生素D專業資料](https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/)\n- [新竹臺大分院：認識保健品](https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81)\n",
+      "body": "<!-- TW-ID: TW-06-003 -->\n\n# 維生素D依缺乏風險與醫療需求評估\n\n## 一般成人先評估飲食與風險\n\n美國一項隨機試驗納入25,871名成人，男性年滿50歲、女性年滿55歲，中位追蹤5.3年。補充組的侵襲性癌症及主要心血管事件未顯著減少。這項結果無法直接套用到缺乏者或推算台灣個人風險。\n\n## 需要補充時先詢問\n\n懷孕、骨質疏鬆、吸收不良或有腎臟疾病者，可帶檢驗與用藥資料到門診討論。維生素D過量可能造成高血鈣。避免同時使用多種含維生素D產品，檢驗與補充劑量依醫療評估決定。魚類、蛋及強化乳品也是飲食來源。\n\n## 參考資料\n\n- [VITAL：維生素D與癌症及心血管疾病預防試驗](https://pubmed.ncbi.nlm.nih.gov/30415629/)\n- [美國NIH：維生素D專業資料](https://ods.od.nih.gov/factsheets/vitaminD-healthProfessional/)\n- [新竹臺大分院：認識保健品](https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81)\n- [國健署：孕期補充維生素D的迷思](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4576&pid=15715)\n- [VITAL試驗：維生素D與癌症及心血管疾病預防](https://www.nejm.org/doi/10.1056/NEJMoa1809944)\n",
       "target_path": "locales/zh-TW/book/ch06/TW-06-003.md"
     },
     {
       "id": "TW-06-004",
-      "title": "防癌補充品須留意維生素E與β胡蘿蔔素風險",
+      "title": "防癌補充品須留意維生素E與β-胡蘿蔔素風險",
       "limits": "適用對象與補充需求須依個人狀況評估。",
       "source_ids": [
         "supp_uspstf",
-        "supp_hch"
+        "supp_hch",
+        "supp_fda_interaction_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
       "eligibility": {},
       "question": "不要為了防癌吃抗氧化補劑（β 胡蘿蔔素、維生素 E、維生素 A）",
-      "body": "<!-- TW-ID: TW-06-004 -->\n\n# 防癌補充品須留意維生素E與β-胡蘿蔔素風險\n\n## 先看產品成分\n\n美國預防服務工作小組不建議用維生素E或β-胡蘿蔔素補充劑預防癌症或心血管疾病。吸菸者及曾因工作接觸石綿者使用β-胡蘿蔔素補充劑可能增加肺癌風險。這項建議不表示應避免蔬果中的營養素。\n\n## 避免自行高劑量補充\n\n檢查不同產品是否含相同成分，服用抗凝血藥者先詢問醫師或藥師。已確診疾病或醫師開立補充劑者依原醫療計畫討論調整。可向衛生所詢問適合自己的癌症篩檢。\n\n## 參考資料\n\n- [美國預防服務工作小組：維生素與心血管疾病及癌症預防](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication)\n- [新竹臺大分院：認識保健品](https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81)\n",
+      "body": "<!-- TW-ID: TW-06-004 -->\n\n# 防癌補充品須留意維生素E與β-胡蘿蔔素風險\n\n## 先看產品成分\n\n美國預防服務工作小組不建議社區居住、非孕成人用維生素E或β-胡蘿蔔素補充劑預防癌症或心血管疾病。吸菸者及曾因工作接觸石綿者使用β-胡蘿蔔素補充劑可能增加肺癌風險。蔬果中的營養素與高劑量補充劑不同。\n\n## 避免自行高劑量補充\n\n檢查不同產品是否含相同成分，服用抗凝血藥者先詢問醫師或藥師。已確診疾病或醫師開立補充劑者依原醫療計畫討論調整。可向衛生所詢問適合自己的癌症篩檢。\n\n## 參考資料\n\n- [美國預防服務工作小組：維生素與心血管疾病及癌症預防](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication)\n- [新竹臺大分院：認識保健品](https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81)\n- [食藥署：食品與藥品交互作用](https://www.fda.gov.tw/TC/siteListContent.aspx?id=51084)\n",
       "target_path": "locales/zh-TW/book/ch06/TW-06-004.md"
     },
     {

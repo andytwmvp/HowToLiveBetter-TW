@@ -2,36 +2,45 @@
   "id": "TW-06-002",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch06/TW-06-002.md",
-  "target_sha256": "6fa2a21668200f65c53191dfa56fe9ca72753dffa6f9648820b9a0c598029c6e",
-  "source_reviewed_sha256": "6fa2a21668200f65c53191dfa56fe9ca72753dffa6f9648820b9a0c598029c6e",
-  "before_sha256": null,
-  "after_sha256": "6fa2a21668200f65c53191dfa56fe9ca72753dffa6f9648820b9a0c598029c6e",
-  "source_bundle_path": "localization/tw-edition/sources/supplements-20261220.json",
-  "source_bundle_sha256": "9b4e69602c4fd4908395b057621a58a041dabe28b0ebb9e0eda12b627dbda6f0",
+  "target_sha256": "d3ecb40998004df58042bb7a80a60103f535ea3018fa151c3604d2f5eac30ea3",
+  "source_reviewed_sha256": "d3ecb40998004df58042bb7a80a60103f535ea3018fa151c3604d2f5eac30ea3",
+  "before_sha256": "6fa2a21668200f65c53191dfa56fe9ca72753dffa6f9648820b9a0c598029c6e",
+  "after_sha256": "d3ecb40998004df58042bb7a80a60103f535ea3018fa151c3604d2f5eac30ea3",
+  "source_bundle_path": "localization/tw-edition/sources/supplement-evidence-20261229.json",
+  "source_bundle_sha256": "4541a1b69a6f930220318a91a133016ebd3b2310d0868c6e08f80992c41c07bf",
   "source_checks": [
     {
       "source_id": "supp_omega",
       "title": "Cochrane：Omega-3與心血管疾病",
       "url": "https://www.cochrane.org/evidence/CD003177_omega-3-intake-cardiovascular-disease",
       "claim": "2020年系統性回顧指出長鏈Omega-3可能小幅降低冠心病事件及死亡，證據確定性有限，研究多為補充劑。",
-      "supporting_passage": "編者摘要：2020年系統性回顧指出長鏈Omega-3可能小幅降低冠心病事件及死亡，證據確定性有限，研究多為補充劑。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：2020年系統性回顧指出長鏈Omega-3可能小幅降低冠心病事件及死亡，證據確定性有限，研究多為補充劑。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "supp_hch",
       "title": "新竹臺大分院：認識保健品",
       "url": "https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81",
       "claim": "健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
-      "supporting_passage": "編者摘要：健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "supp_fda_interaction_20261229",
+      "title": "食藥署：食品與藥品交互作用",
+      "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=51084",
+      "claim": "魚油等補充品可能與藥品交互作用，不可替代處方治療。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：魚油等補充品可能與藥品交互作用，不可替代處方治療。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣就醫與營養補充情境獨立撰寫。",
+  "localization_changes": "區分一般魚油、處方治療及交互作用。",
   "review_method": "核對主管機關及專業研究，區分適用對象。",
   "limits": [
     "個人補充需求及藥物交互作用須由醫療人員評估。"
@@ -40,9 +49,10 @@
   "upstream_text_sha256": "9849cc619a6fea3ab357539936bbcda501db3774baa9a727f421e536ee1e9d8a",
   "source_ids": [
     "supp_omega",
-    "supp_hch"
+    "supp_hch",
+    "supp_fda_interaction_20261229"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "試驗結果不能用來推算台灣居民個人的心血管事件機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待醫療及營養專業審閱。"
@@ -63,15 +73,16 @@
   "topic_fidelity_review": {
     "decision": "retain_and_correct_taiwan_safety",
     "original_question": "不要為了預防心血管病吃普通魚油",
-    "reader_content_decision": "一般魚油不能取代心血管疾病預防與治療",
+    "reader_content_decision": "一般魚油無法取代心血管疾病治療",
     "excluded_original_content": "避免將概括建議視為個人診療結論。",
-    "reason": "依證據與個別情況調整。"
+    "reason": "依Cochrane回顧及食藥署交互作用說明核對。"
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
