@@ -87788,6 +87788,458 @@
       "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
       "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
       "source_reviewed_sha256": "bbf72f6e54521255751f9f81bcf88274f084548a740e05531d58a358a9c56bdf"
+    },
+    {
+      "id": "TW-33-010",
+      "title": "求職或工作遇到障礙，可以提出合理調整需求",
+      "before_sha256": "39a1f2da90e9a1f385effd3109d795a49316d4054df01660a38801ed3525041f",
+      "after_sha256": "af99e51fed51bc95d11fe20801e245827e745f236250e15f65bba9d363c13fdb",
+      "prior_revision": "57f126481a55a43c21b319c1cbe75e38c14d5c27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "78113328b3ca6743310c9d6647624b9730df72de9ef54ccc48d110d6022c7ec8",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "39a1f2da90e9a1f385effd3109d795a49316d4054df01660a38801ed3525041f",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "調整需求依工作環境及個別情況而異，定額進用人數不能推算求職者遭歧視的機率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "disability_work",
+        "work_guidance_20261228",
+        "employmentact",
+        "employment_gazette_20261228",
+        "ch01_law_effective_day",
+        "disability_quota",
+        "disability_hiring_support"
+      ],
+      "previous_source_ids": [
+        "disability_quota",
+        "disability_hiring_support",
+        "employmentact",
+        "disability_work"
+      ],
+      "new_source_ids": [
+        "work_guidance_20261228",
+        "employment_gazette_20261228",
+        "ch01_law_effective_day"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "disability_work",
+        "employmentact",
+        "disability_quota",
+        "disability_hiring_support"
+      ],
+      "source_checks": [
+        {
+          "source_id": "disability_work",
+          "title": "勞動部：身心障礙者職場合理調整問答",
+          "url": "https://www.mol.gov.tw/1607/28690/2282/2284/81410/81413/",
+          "claim": "合理調整可依需求提出，歧視由地方政府依個案認定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：合理調整可依需求提出，歧視由地方政府依個案認定。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "work_guidance_20261228",
+          "title": "勞動力發展署：職場合理調整行政指導",
+          "url": "https://orsd.wda.gov.tw/employmentResources/reasonably_adjust_area/reasonably_adjust_area_administrative_guidance",
+          "claim": "行政指導於2025年4月9日訂頒、7月1日生效，協商時可洽地方諮詢窗口。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：行政指導於2025年4月9日訂頒、7月1日生效，協商時可洽地方諮詢窗口。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "employmentact",
+          "title": "就業服務法：第5、13、24及34至40條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001",
+          "claim": "公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "employment_gazette_20261228",
+          "title": "總統府公報：就業服務法修正",
+          "url": "https://www.president.gov.tw/Page/294/46248?SearchBy=%E4%BF%AE%E6%AD%A3%E5%B0%B1%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%B3%95",
+          "claim": "2018年11月28日公布第5條修正，施行日依中央法規標準法計算。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2018年11月28日公布第5條修正，施行日依中央法規標準法計算。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ch01_law_effective_day",
+          "title": "全國法規資料庫：中央法規標準法施行日規則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133",
+          "claim": "第13條自公布或發布日施行者起算第三日生效，第14條特定施行日依該日；配合器官條例25條，2015-07-01公布相關修正於2015-07-03生效。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第13條自公布或發布日施行者起算第三日生效，第14條特定施行日依該日；配合器官條例25條，2015-07-01公布相關修正於2015-07-03生效。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability_quota",
+          "title": "勞動力發展署：身心障礙者定額進用",
+          "url": "https://orsd.wda.gov.tw/employer/detail/quota_consumption",
+          "claim": "定額進用為符合規模雇主的法定義務，未足額者依規定繳納差額補助費。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：定額進用為符合規模雇主的法定義務，未足額者依規定繳納差額補助費。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability_hiring_support",
+          "title": "勞動力發展署：聘用身心障礙者相關補助",
+          "url": "https://orsd.wda.gov.tw/employer/detail/related_subsidies",
+          "claim": "僱用獎助及超額進用獎勵各有條件，向公立就業服務機構或地方勞工主管機關確認。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：僱用獎助及超額進用獎勵各有條件，向公立就業服務機構或地方勞工主管機關確認。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "employment_gazette_20261228",
+          "published_at": "2018-11-28",
+          "effective_at": "2018-11-30",
+          "scope": "就業服務法第5條修正依中央法規標準法第13條生效"
+        },
+        {
+          "source_id": "work_guidance_20261228",
+          "published_at": "2025-04-09",
+          "effective_at": "2025-07-01",
+          "scope": "行政指導訂頒及生效日期；就業歧視依就業服務法個案認定"
+        }
+      ],
+      "limits": [
+        "資格與程序依年度及個案確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、稅務與教育"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-010 -->\n\n# 求職時如何提出合理調整需求\n\n## 依需求決定揭露資訊\n\n求職者可說明面試或工作所需的協助，例如無障礙動線或溝通方式。雇主不得要求非屬就業所需的隱私資料。若調整需求不明顯，可能須提供與功能限制相關的合理資料。\n\n## 定額進用與求職權益\n\n一定規模的機關與事業有定額進用義務，未足額者依規定繳納差額補助費。符合條件的雇主可另申請僱用獎助或超額進用獎勵，並非每聘一人就能自動抵稅。可洽地方勞工主管機關詢問職場合理調整及補助。\n\n## 參考資料\n\n- [勞動力發展署：身心障礙者定額進用](https://orsd.wda.gov.tw/employer/detail/quota_consumption)\n- [勞動力發展署：聘用身心障礙者相關補助](https://orsd.wda.gov.tw/employer/detail/related_subsidies)\n- [就業服務法：第5、13、24及34至40條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001)\n- [勞動部：身心障礙者職場合理調整問答](https://www.mol.gov.tw/1607/28690/2282/2284/81410/81413/)\n",
+      "body": "<!-- TW-ID: TW-33-010 -->\n\n# 求職或工作遇到障礙，可以提出合理調整需求\n\n## 先說明工作上的困難\n\n求職者或員工可說明面試動線、溝通方式、工作設備或排班遇到的障礙，提出可行調整並與雇主討論。依勞動部說明，有實際需求者不以持有身心障礙證明為限。可提供與需求相關的資料，雇主不得要求非屬就業所需的隱私資料。\n\n## 協商與求助\n\n合理調整須考量個別需求及是否造成不成比例或過度負擔。雙方無共識時，可洽地方勞工主管機關的職場合理調整諮詢輔導窗口；涉及就業歧視時，可詢問申訴程序，由地方主管機關依個案認定。達一定規模的雇主另有定額進用規定，未足額者依規定繳納差額補助費。僱用獎助與超額進用獎勵各有條件，聘用身心障礙者不會自動抵稅。\n\n## 參考資料\n\n- [勞動部：身心障礙者職場合理調整問答](https://www.mol.gov.tw/1607/28690/2282/2284/81410/81413/)\n- [勞動力發展署：職場合理調整行政指導](https://orsd.wda.gov.tw/employmentResources/reasonably_adjust_area/reasonably_adjust_area_administrative_guidance)\n- [就業服務法：第5、13、24及34至40條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001)\n- [總統府公報：就業服務法修正](https://www.president.gov.tw/Page/294/46248?SearchBy=%E4%BF%AE%E6%AD%A3%E5%B0%B1%E6%A5%AD%E6%9C%8D%E5%8B%99%E6%B3%95)\n- [全國法規資料庫：中央法規標準法施行日規則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133)\n- [勞動力發展署：身心障礙者定額進用](https://orsd.wda.gov.tw/employer/detail/quota_consumption)\n- [勞動力發展署：聘用身心障礙者相關補助](https://orsd.wda.gov.tw/employer/detail/related_subsidies)\n",
+      "review_path": "localization/reviews/TW-33-010.json",
+      "review_sha256": "acb6bbea50d06b7c3344709d0bd2966a33b343180d7ab4909bda569f67e6e026",
+      "source_bundle_path": "localization/tw-edition/sources/disability-work-tax-education-20261228.json",
+      "source_bundle_sha256": "c57ca53b067d0c190ff0990fc1e64bd9f5ce830745245d888bf6a3bfc7075f6a",
+      "source_reviewed_sha256": "af99e51fed51bc95d11fe20801e245827e745f236250e15f65bba9d363c13fdb"
+    },
+    {
+      "id": "TW-33-011",
+      "title": "申報身心障礙特別扣除額先確認所得年度",
+      "before_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
+      "after_sha256": "537cd9ad4e2d6648763abcefc050bf06a8861c4699e6534b6f287980d53e4cb4",
+      "prior_revision": "57f126481a55a43c21b319c1cbe75e38c14d5c27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "5429c383aa7358046ab34b555276c2a704a2a5e0fb7fe6a53a113fb00ff15f3f",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "bd93bf253c0467cdea43ac70d4e0d21f072cc758ab501c06cdf2db1be8e17d36",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "扣除額為年度稅務規定，與身心障礙人口比例或個人節稅金額無直接對應。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "disability_tax",
+        "disability_tax_eligibility",
+        "tax_law_history_20261228"
+      ],
+      "previous_source_ids": [
+        "disability_tax",
+        "disability_tax_eligibility"
+      ],
+      "new_source_ids": [
+        "tax_law_history_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "disability_tax",
+        "disability_tax_eligibility"
+      ],
+      "source_checks": [
+        {
+          "source_id": "disability_tax",
+          "title": "財政部：115年度綜合所得稅扣除額公告說明",
+          "url": "https://www.dot.gov.tw/singlehtml/ch26?WT.mc_id=facebook_ownedsocial_organic&cntId=cf5db69f558d42409aa56c70838e8802",
+          "claim": "115年度身心障礙特別扣除額每人22.7萬元，116年5月申報適用。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：115年度身心障礙特別扣除額每人22.7萬元，116年5月申報適用。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability_tax_eligibility",
+          "title": "財政部稅務入口網：身心障礙特別扣除額申報資格",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/alien-tax-question/exemption/RPGMNvn",
+          "claim": "本人、配偶或申報受扶養親屬持身心障礙證明或符合精神衛生法所定嚴重病人資格，須依規定檢附證明。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：本人、配偶或申報受扶養親屬持身心障礙證明或符合精神衛生法所定嚴重病人資格，須依規定檢附證明。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "tax_law_history_20261228",
+          "title": "全國法規資料庫：所得稅法沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=G0340003",
+          "claim": "2026年9月11日修正第17及126條，自2026年1月1日施行；年度扣除金額另查財政部公告。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年9月11日修正第17及126條，自2026年1月1日施行；年度扣除金額另查財政部公告。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tax_law_history_20261228",
+          "published_at": "2026-09-11",
+          "effective_at": "2026-01-01",
+          "scope": "所得稅法第17條修正之適用日期"
+        },
+        {
+          "source_id": "disability_tax",
+          "published_at": "2025-11-27",
+          "effective_at": "2026-01-01",
+          "scope": "115年度適用金額公告，116年5月申報"
+        }
+      ],
+      "limits": [
+        "資格與程序依年度及個案確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、稅務與教育"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-011 -->\n\n# 申報身心障礙特別扣除額先確認所得年度\n\n## 確認申報資格與文件\n\n納稅義務人、配偶或受扶養親屬領有身心障礙證明，或符合精神衛生法所定嚴重病人資格時，可依規定列報。嚴重病人須準備專科醫師診斷證明，不能只用重大傷病卡代替。向國稅局確認扶養及申報資料。\n\n## 留意年度與金額\n\n115年度每人身心障礙特別扣除額為新臺幣22萬7千元，適用於116年5月申報。扣除額是計算所得淨額時減除的金額，實際省稅額依個人稅率與申報情況而異。\n\n## 參考資料\n\n- [財政部：115年度綜合所得稅扣除額公告說明](https://www.dot.gov.tw/singlehtml/ch26?WT.mc_id=facebook_ownedsocial_organic&cntId=cf5db69f558d42409aa56c70838e8802)\n- [財政部稅務入口網：身心障礙特別扣除額申報資格](https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/alien-tax-question/exemption/RPGMNvn)\n",
+      "body": "<!-- TW-ID: TW-33-011 -->\n\n# 申報身心障礙特別扣除額先確認所得年度\n\n## 確認資格與文件\n\n納稅義務人、配偶或申報受扶養親屬持有身心障礙證明，或符合精神衛生法所定嚴重病人資格時，可依規定列報。嚴重病人須檢附專科醫師診斷證明，不能只用重大傷病卡代替。扶養及文件認定可洽國稅局。\n\n## 依所得年度確認金額\n\n115年度每人身心障礙特別扣除額為新臺幣22萬7千元，於116年5月申報時適用。扣除額用來計算所得淨額，實際省下的稅額依稅率及申報情況而異。申報其他年度時請查該年度公告。\n\n## 參考資料\n\n- [財政部：115年度綜合所得稅扣除額公告說明](https://www.dot.gov.tw/singlehtml/ch26?WT.mc_id=facebook_ownedsocial_organic&cntId=cf5db69f558d42409aa56c70838e8802)\n- [財政部稅務入口網：身心障礙特別扣除額申報資格](https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/alien-tax-question/exemption/RPGMNvn)\n- [全國法規資料庫：所得稅法沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=G0340003)\n",
+      "review_path": "localization/reviews/TW-33-011.json",
+      "review_sha256": "045648d8e7e1ad2aea41e8ec2cba6658076186341da4fc829df176636a41f2b8",
+      "source_bundle_path": "localization/tw-edition/sources/disability-work-tax-education-20261228.json",
+      "source_bundle_sha256": "c57ca53b067d0c190ff0990fc1e64bd9f5ce830745245d888bf6a3bfc7075f6a",
+      "source_reviewed_sha256": "537cd9ad4e2d6648763abcefc050bf06a8861c4699e6534b6f287980d53e4cb4"
+    },
+    {
+      "id": "TW-33-013",
+      "title": "身心障礙考生依簡章申請考試服務",
+      "before_sha256": "9de665738e0732191b957553f388dd69bbcca622e7bfd53606a6d75e41b4cb30",
+      "after_sha256": "a1b1ef125361a9be1531f5d08dbed6c89160b9d1a016f04b9770e4992d1ef054",
+      "prior_revision": "57f126481a55a43c21b319c1cbe75e38c14d5c27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "34b5dc3828a25d6479bdf4dc5d6fdc7744e63ee98665a4e7edb85efba416de6f",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "9de665738e0732191b957553f388dd69bbcca622e7bfd53606a6d75e41b4cb30",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "各考試的需求與核定方式不同，不能由單一考試的服務人數推估所有考生需求。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "disability_exam_law",
+        "exam_gazette_20261228",
+        "disability_exam",
+        "ch01_law_effective_day"
+      ],
+      "previous_source_ids": [
+        "disability_exam_law",
+        "disability_exam"
+      ],
+      "new_source_ids": [
+        "exam_gazette_20261228",
+        "ch01_law_effective_day"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "disability_exam_law",
+        "disability_exam"
+      ],
+      "source_checks": [
+        {
+          "source_id": "disability_exam_law",
+          "title": "教育部：身心障礙學生考試服務辦法",
+          "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000679&kw=%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E6%B3%95",
+          "claim": "依個別需求申請考試服務，包含延長作答時間、點字及輔具。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：依個別需求申請考試服務，包含延長作答時間、點字及輔具。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "exam_gazette_20261228",
+          "title": "行政院公報：身心障礙學生考試服務辦法修正",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029205/ch05/type1/gov40/num13/Eg.htm",
+          "claim": "2023年10月31日發布修正；辦法第12條規定自發布日施行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2023年10月31日發布修正；辦法第12條規定自發布日施行。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability_exam",
+          "title": "大考中心：特殊應考服務篇",
+          "url": "https://www.ceec.edu.tw/xcepaper/cont?qunit=0J066616271308361355&sid=0P261376608799952161&xsmsid=0J066588036013658199",
+          "claim": "115學年度範例依考試及身分申請，須查看當年度簡章與期限。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：115學年度範例依考試及身分申請，須查看當年度簡章與期限。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ch01_law_effective_day",
+          "title": "全國法規資料庫：中央法規標準法施行日規則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133",
+          "claim": "第13條自公布或發布日施行者起算第三日生效，第14條特定施行日依該日；配合器官條例25條，2015-07-01公布相關修正於2015-07-03生效。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第13條自公布或發布日施行者起算第三日生效，第14條特定施行日依該日；配合器官條例25條，2015-07-01公布相關修正於2015-07-03生效。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "exam_gazette_20261228",
+          "published_at": "2023-10-31",
+          "effective_at": "2023-11-02",
+          "scope": "修正發布日及依中央法規標準法第13條計算之生效日"
+        }
+      ],
+      "limits": [
+        "資格與程序依年度及個案確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、稅務與教育"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-013 -->\n\n# 身心障礙考生依考試簡章申請應考服務\n\n## 先確認報名與申請期限\n\n入學相關考試可依規定申請服務。報名前查看該項考試當年度簡章，依需求申請無障礙試場、點字試題、輔具或延長作答時間。備妥簡章要求的證明文件，向試務單位確認送件方式。\n\n## 時間依核定結果安排\n\n延長時間須依考試規定與個別需求審查，沒有所有點字考生一律加時一半的通則。不同考試與年度的服務項目及期限可能不同。對審查結果不服時，可依簡章所載程序申訴。\n\n## 參考資料\n\n- [教育部：身心障礙學生考試服務辦法](https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000679&kw=%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E6%B3%95)\n- [大考中心：特殊應考服務篇](https://www.ceec.edu.tw/xcepaper/cont?qunit=0J066616271308361355&sid=0P261376608799952161&xsmsid=0J066588036013658199)\n",
+      "body": "<!-- TW-ID: TW-33-013 -->\n\n# 身心障礙考生依簡章申請考試服務\n\n## 報名前確認資格與期限\n\n教育階段入學考試的考試服務，依考生障礙情形與需求申請。辦法所稱身心障礙學生包括經鑑定為身心障礙或領有身心障礙證明者。查看當年度簡章，確認申請期限、文件及送件方式，向學校或試務單位提出需求。\n\n## 依核定結果安排\n\n可申請的服務包括無障礙試場、點字試卷、輔具或延長作答時間。服務須依考試目的及個別需求審查，沒有所有點字考生一律加時一半的通則。對結果有疑義時，可依簡章所載程序申訴。其他類型考試須另查主辦單位規定。\n\n## 參考資料\n\n- [教育部：身心障礙學生考試服務辦法](https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000679&kw=%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2%E6%B3%95)\n- [行政院公報：身心障礙學生考試服務辦法修正](https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029205/ch05/type1/gov40/num13/Eg.htm)\n- [大考中心：特殊應考服務篇](https://www.ceec.edu.tw/xcepaper/cont?qunit=0J066616271308361355&sid=0P261376608799952161&xsmsid=0J066588036013658199)\n- [全國法規資料庫：中央法規標準法施行日規則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133)\n",
+      "review_path": "localization/reviews/TW-33-013.json",
+      "review_sha256": "84943f11f3143e9a10f2bc2db3b05fa3c91dda3c15d39bac053cc20c13dc22f2",
+      "source_bundle_path": "localization/tw-edition/sources/disability-work-tax-education-20261228.json",
+      "source_bundle_sha256": "c57ca53b067d0c190ff0990fc1e64bd9f5ce830745245d888bf6a3bfc7075f6a",
+      "source_reviewed_sha256": "a1b1ef125361a9be1531f5d08dbed6c89160b9d1a016f04b9770e4992d1ef054"
+    },
+    {
+      "id": "TW-33-014",
+      "title": "身心障礙學生入學與在家教育先洽學校",
+      "before_sha256": "ed1e24d39aaa984b703b8b64893fafb10d4d58b3cd5756d97b5a268562af532e",
+      "after_sha256": "bfb58b4dd075776f44d3a71ceb89bede43086f2cfe46b3ac616c50ef4fc371d2",
+      "prior_revision": "57f126481a55a43c21b319c1cbe75e38c14d5c27",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e22f12dca5f905888255779889e6dee711d978a8c4f5eda77e67cc8e9f294839",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "ed1e24d39aaa984b703b8b64893fafb10d4d58b3cd5756d97b5a268562af532e",
+      "reviewed_at": "2026-12-28",
+      "review_due_at": "2027-03-28",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣就業、照護或監理服務情境核對。",
+      "frequency_assessment": "在家教育需個案評估，臺北市計畫不能代表全台資格或學生發生率。",
+      "changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
+      "source_ids": [
+        "disability_education",
+        "special_law_history_20261228",
+        "disability_home_school",
+        "ch01_law_effective_day"
+      ],
+      "previous_source_ids": [
+        "disability_education",
+        "disability_home_school"
+      ],
+      "new_source_ids": [
+        "special_law_history_20261228",
+        "ch01_law_effective_day"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "disability_education",
+        "disability_home_school"
+      ],
+      "source_checks": [
+        {
+          "source_id": "disability_education",
+          "title": "教育部：特殊教育法",
+          "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009136",
+          "claim": "第25條禁止以身心障礙拒絕入學或應試，應提供合理調整。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第25條禁止以身心障礙拒絕入學或應試，應提供合理調整。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "special_law_history_20261228",
+          "title": "臺北市法規查詢系統：特殊教育法沿革",
+          "url": "https://laws.gov.taipei/Law/LawSearch/LawChapter/FL009136",
+          "claim": "2023年6月21日修正公布；第25條屬自公布日施行之規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2023年6月21日修正公布；第25條屬自公布日施行之規定。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "disability_home_school",
+          "title": "臺北市：國民義務教育階段身心障礙學生申請在家教育鑑定審查計畫",
+          "url": "https://www.esut.tp.edu.tw/uploads/1760957631477d34wJVvO.pdf#page=1",
+          "claim": "臺北市在家教育須符資格，由法定代理人向設籍學校申請，經評估審議。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：臺北市在家教育須符資格，由法定代理人向設籍學校申請，經評估審議。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "ch01_law_effective_day",
+          "title": "全國法規資料庫：中央法規標準法施行日規則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133",
+          "claim": "第13條自公布或發布日施行者起算第三日生效，第14條特定施行日依該日；配合器官條例25條，2015-07-01公布相關修正於2015-07-03生效。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第13條自公布或發布日施行者起算第三日生效，第14條特定施行日依該日；配合器官條例25條，2015-07-01公布相關修正於2015-07-03生效。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "special_law_history_20261228",
+          "published_at": "2023-06-21",
+          "effective_at": "2023-06-23",
+          "scope": "特殊教育法第25條；依中央法規標準法第13條計算生效日"
+        }
+      ],
+      "limits": [
+        "資格與程序依年度及個案確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、稅務與教育"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-33-014 -->\n\n# 身心障礙學生入學與在家教育先洽學校\n\n## 入學與支持服務\n\n學校不得以身心障礙為由拒絕入學。可向學校特教窗口或地方教育局詢問鑑定安置、合理調整及支持服務，保留申請與回覆紀錄。\n\n## 無法到校時詢問在家教育\n\n因健康或障礙狀況無法到校，可詢問學校及教育局是否符合在家教育或巡迴輔導條件。以臺北市國民教育階段計畫為例，須就讀並實際居住本市，持重度以上身心障礙證明或重大傷病證明，且因常需返院接受化療、放射性治療，或有感染風險且體弱不宜出入公共場所而無法到校。法定代理人向設籍學校提出資料，經評估審議後安排服務。初次或重新申請可隨時提出，已核定者須留意每年5月15日及11月15日前的申請期限。各縣市規定須另行確認。\n\n## 參考資料\n\n- [教育部：特殊教育法](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009136)\n- [臺北市：國民義務教育階段身心障礙學生申請在家教育鑑定審查計畫](https://www.esut.tp.edu.tw/uploads/1760957631477d34wJVvO.pdf#page=1)\n",
+      "body": "<!-- TW-ID: TW-33-014 -->\n\n# 身心障礙學生入學與在家教育先洽學校\n\n## 入學與支持服務\n\n學校不得以身心障礙為由拒絕入學。可向學校特教窗口或地方教育局詢問鑑定安置、合理調整及支持服務，保留申請與回覆紀錄。對鑑定、安置或支持服務有爭議，可向主管機關詢問申訴方式。\n\n## 無法到校時詢問在家教育\n\n在家教育須經評估。以臺北市國民教育階段計畫為例，須就讀並實際居住本市，持重度以上身心障礙證明或重大傷病證明，且因需常返院接受化療、放射性治療等，或因感染風險且體弱暫不宜出入公共場所而無法到校。法定代理人檢附資料向設籍學校申請，由教育局評估審議。\n\n初次或重新申請可隨時提出，已核定者須留意每年5月15日及11月15日前的申請期限。各縣市規定不同，請向所在地教育局確認。\n\n## 參考資料\n\n- [教育部：特殊教育法](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009136)\n- [臺北市法規查詢系統：特殊教育法沿革](https://laws.gov.taipei/Law/LawSearch/LawChapter/FL009136)\n- [臺北市：國民義務教育階段身心障礙學生申請在家教育鑑定審查計畫](https://www.esut.tp.edu.tw/uploads/1760957631477d34wJVvO.pdf#page=1)\n- [全國法規資料庫：中央法規標準法施行日規則](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030133)\n",
+      "review_path": "localization/reviews/TW-33-014.json",
+      "review_sha256": "c3e089d042774002229feb82b03f6c90127abf89de738b28c8cbfb84b15aba5c",
+      "source_bundle_path": "localization/tw-edition/sources/disability-work-tax-education-20261228.json",
+      "source_bundle_sha256": "c57ca53b067d0c190ff0990fc1e64bd9f5ce830745245d888bf6a3bfc7075f6a",
+      "source_reviewed_sha256": "bfb58b4dd075776f44d3a71ceb89bede43086f2cfe46b3ac616c50ef4fc371d2"
     }
   ],
   "reader_copy_cleanups": [
