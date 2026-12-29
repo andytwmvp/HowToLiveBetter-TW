@@ -105369,6 +105369,107 @@
       "source_bundle_path": "localization/tw-edition/sources/chemical-infant-recheck-20261230.json",
       "source_bundle_sha256": "4bce0861cd6bd116f27e5a40ddba83ad2afcd8d3fe8261e9016dc20ef9529a04",
       "source_reviewed_sha256": "28424f87f7b94ef01796bc6864841cf2b1840fbe724a2ba122239ed54e6a8064"
+    },
+    {
+      "id": "TW-19-012",
+      "title": "上班突發重症先119，職業病認定不以48小時或打卡作唯一門檻",
+      "before_sha256": "ad7aebe383c6c47320fc5de5cc7050b51f089f40577067551c2c5170b6d59f0b",
+      "after_sha256": "541256c67f08b06c41b268a513fed2fcdd867e40ca11e7828d525b0aabe9511d",
+      "prior_revision": "facadc764c9cde124da3c37c7b79b135ccc4dd1a",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ffdb129732757709c75231765226bf8a1b1f27f44c8aecf1e83075468c040a4b",
+      "prior_reviewed_at": "2026-10-25",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "2a097316397a69f1d6936f883af9ae7ac4f6b34be4be6b6e70158e22f5c28d9d",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充臺灣異常事件、短期與長期負荷的不同評估期間，避免將48小時或打卡誤作一律門檻。",
+      "frequency_assessment": "未取得可代表全國工作者且具相同工作中發病定義及工時分母的資料；職業病鑑定案例不能推算個人發病率。",
+      "changes": "補充臺灣異常事件、短期與長期負荷的不同評估期間，避免將48小時或打卡誤作一律門檻。",
+      "source_ids": [
+        "hpa_emergency",
+        "occupation",
+        "injurydiagnosis",
+        "occup_cardiovascular_guide"
+      ],
+      "previous_source_ids": [
+        "hpa_emergency",
+        "occupation",
+        "injurydiagnosis"
+      ],
+      "new_source_ids": [
+        "occup_cardiovascular_guide"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "hpa_emergency",
+        "occupation",
+        "injurydiagnosis"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.mohw.gov.tw/cp-2704-85748-1.html",
+          "claim": "胸痛、呼吸困難與中風警訊的立即119、不自行駕車及記錄發作時間。",
+          "supporting_passage": "編者非逐字引文：編者直接讀取衛福部轉國健署2026-03-11衛教：胸悶胸痛、呼吸困難或微笑／舉手／說話警訊均應立即119、記下發作時間且不可自行開車。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050008",
+          "claim": "職業病、工作相關疾病的暴露與因果證據審查，不採境外48小時一刀切。",
+          "supporting_passage": "編者非逐字引文：編者核對職業傷病審查準則第18至23條：職業病與工作相關疾病依診斷、工作暴露、促發或惡化及個案因果證據審查，並無以打卡或境外48小時規則取代該程序。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "url": "https://www.osha.gov.tw/48110/48363/133456/133462/133511/",
+          "claim": "職業傷病診治與認可醫療機構作為評估入口，而非給付核定。",
+          "supporting_passage": "編者非逐字引文：編者讀取職安署職業傷病診治服務頁，確認認可機構提供職業醫學評估、診治及轉介；此入口不代表醫療診斷已完成工作因果認定或勞保局已核付。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "source_id": "occup_cardiovascular_guide",
+          "title": "職安署：職業促發腦血管及心臟疾病認定參考指引",
+          "url": "https://www.osha.gov.tw/media/maqavikf/%E8%81%B7%E6%A5%AD%E4%BF%83%E7%99%BC%E8%85%A6%E5%BF%83%E8%A1%80%E7%AE%A1%E7%96%BE%E7%97%85%E8%AA%8D%E5%AE%9A%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95-1071015%E7%89%88.pdf?mediaDL=true",
+          "claim": "第3.1至3.3節分別評估異常事件、短期及長期工作過重。長期評估有加班時數參考，並考量輪班、工作環境及精神負荷；不能取代個案審查。",
+          "supporting_passage": "【指引第3.1至3.3節意譯】異常事件通常在承受負荷後24小時內發病；短期約1週，長期檢視6個月。工時、輪班、環境及精神負荷均須綜合評估。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀職安署指引第3.1至3.3節。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "occupation",
+          "published_at": "2025-05-26",
+          "effective_at": "2025-05-26",
+          "scope": "職業傷病審查準則第18至23條，修正條文自發布日施行。"
+        }
+      ],
+      "limits": [
+        "未取得可代表全國工作者且具相同工作中發病定義及工時分母的資料；職業病鑑定案例不能推算個人發病率。",
+        "指引供專業評估參考，個案因果與給付由主管機關依資料認定。",
+        "尚待心臟科、神經科、職業醫學及法律專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "心臟科",
+          "神經科",
+          "職業醫學或勞動法律專業"
+        ],
+        "reason": "AI輔助來源查核不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-19-012.json",
+      "review_sha256": "7e3b3c913b8e8e5c50724ea101bc71514fa25302ee063f6b1c16ca5cace61a1d",
+      "source_bundle_path": "localization/tw-edition/sources/occup-cardiovascular-20261230.json",
+      "source_bundle_sha256": "825f476f5b67b1382aa9a0980bd5df58ccc8b30032cc26a370d56f3a0280c717",
+      "source_reviewed_sha256": "541256c67f08b06c41b268a513fed2fcdd867e40ca11e7828d525b0aabe9511d"
     }
   ],
   "reader_copy_cleanups": [
