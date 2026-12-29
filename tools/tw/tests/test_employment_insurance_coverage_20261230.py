@@ -4,8 +4,12 @@ import json
 import subprocess
 import unittest
 from pathlib import Path
+import sys
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from reader_copy_test_support import snapshot_before_later_review
+
 IDS = ("TW-07-018", "TW-19-019", "TW-19-021", "TW-29-003")
 BASE = "3ebc7ac947698370f431628c558d173694583ae9"
 
@@ -33,16 +37,22 @@ class EmploymentInsuranceCoverageTests(unittest.TestCase):
             with self.subTest(id=ident):
                 item = items[ident]
                 review_path = ROOT / f"localization/reviews/{ident}.json"
-                review = json.loads(review_path.read_bytes())
                 record = next(row for row in register["substantive_rechecks"]
                               if row["id"] == ident and row["reviewed_at"] == "2026-12-30")
-                body = (ROOT / item["target_path"]).read_bytes()
+                if item["reviewed_at"] == "2026-12-30":
+                    review = json.loads(review_path.read_bytes())
+                    body = (ROOT / item["target_path"]).read_bytes()
+                    entry = manifest[ident]
+                    self.assertEqual(digest(review_path.read_bytes()), record["review_sha256"])
+                else:
+                    snapshot = snapshot_before_later_review(self, ident, "2026-12-30")
+                    item, review, entry = snapshot["item"], snapshot["review"], snapshot["manifest"]
+                    body = item["body"].encode()
                 self.assertEqual(body.decode(), item["body"])
                 self.assertEqual(digest(body), review["target_sha256"])
                 self.assertEqual(digest(body), record["after_sha256"])
                 self.assertEqual(digest(old_items[ident]["body"].encode()), record["before_sha256"])
-                self.assertEqual(digest(review_path.read_bytes()), record["review_sha256"])
-                self.assertEqual(item["source_ids"], manifest[ident]["sources"])
+                self.assertEqual(item["source_ids"], entry["sources"])
                 self.assertEqual(item["source_ids"], review["source_ids"])
                 self.assertEqual({sources[s]["url"] for s in item["source_ids"]},
                                  {c["url"] for c in review["source_checks"]})
@@ -58,7 +68,12 @@ class EmploymentInsuranceCoverageTests(unittest.TestCase):
                                     for c in record["legal_temporal_checks"]))
 
     def test_distinguishes_eligibility_salary_and_benefit_dates(self):
-        items = {r["id"]: r["body"] for r in read("localization/tw-edition/runtime.json")["items"]}
+        rows = {r["id"]: r for r in read("localization/tw-edition/runtime.json")["items"]}
+        items = {
+            ident: (rows[ident] if rows[ident]["reviewed_at"] == "2026-12-30" else
+                    snapshot_before_later_review(self, ident, "2026-12-30")["item"])["body"]
+            for ident in IDS
+        }
         for ident in IDS:
             self.assertIn("65歲", items[ident])
             self.assertIn("已領", items[ident])
