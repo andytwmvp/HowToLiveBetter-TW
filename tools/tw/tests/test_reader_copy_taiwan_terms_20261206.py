@@ -98,7 +98,7 @@ class ReaderCopyTaiwanTerms20261206Tests(unittest.TestCase):
         self.assertEqual(current["body"], before["body"])
         self.assertEqual(current["source_ids"], before["source_ids"])
         self.assertEqual(
-            (ROOT / current["target_path"]).read_text(encoding="utf-8"), current["body"]
+            git_bytes(review_revision, current["target_path"]).decode("utf-8"), current["body"]
         )
         self.assertNotIn("跨省", current["question"])
 
