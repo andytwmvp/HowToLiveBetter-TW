@@ -39,7 +39,7 @@ class OccupationalDisabilityProcessTests(unittest.TestCase):
     def test_distinct_deadlines_and_application(self):
         item = next(i for i in validate_runtime()["items"] if i["id"] == "TW-19-014")
         for phrase in ("醫療院所層級", "院所逕寄勞保局", "已退保者可自行申請",
-                       "停保後同一傷病", "翌日起算1年", "5年的請求權時效",
+                       "停保後同一傷病", "翌日起算1年", "退保後1年內經診斷遺存", "5年的請求權時效",
                        "個別化工作能力評估", "不要為了提早領款中斷"):
             self.assertIn(phrase, item["body"])
 
