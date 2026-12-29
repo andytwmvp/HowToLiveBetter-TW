@@ -298,6 +298,8 @@ def run(render: bool,browser_test: bool) -> None:
             from check_vision_embolism_magnet_browser import check_vision_embolism_magnet_browser
             result['checks'].extend(check_vision_embolism_magnet_browser(page,context,url,review))
             from check_atypical_emergency_browser import check_atypical_emergency_browser
+            from check_seizure_allergy_choking_browser import check_seizure_allergy_choking_browser
+            result["checks"].extend(check_seizure_allergy_choking_browser(page,context,url,review))
             result['checks'].extend(check_atypical_emergency_browser(page,context,url,review))
             from check_field_emergency_browser import check_field_emergency_browser
             result['checks'].extend(check_field_emergency_browser(page,context,url,review))
