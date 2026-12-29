@@ -60,7 +60,11 @@ class LivingSupportChapterTests(unittest.TestCase):
    self.assertLessEqual(set(e['source_ids']),current_ids|retired_ids)
    review=read(f"localization/reviews/{e['id']}.json")
    self.assertEqual({s['url'] for s in review['source_checks']},{runtime[s]['url'] for s in current_ids})
-   self.assertTrue(all('非逐字引文' in s['supporting_passage'] for s in review['source_checks']))
+   for check in review['source_checks']:
+    self.assertTrue('非逐字引文' in check['supporting_passage'] or '非逐字摘要' in check['supporting_passage'])
+    self.assertGreater(len(check['claim']), 10)
+    self.assertGreater(len(check['supporting_passage']), 25)
+    self.assertGreater(len(check['retrieval_method']), 10)
  def test_counts_are_real_not_new_draft_duplicates(self):
   data=audit_drafts()
   self.assertGreaterEqual(data['publication_completed_entries'],96)
@@ -83,7 +87,7 @@ class LivingSupportChapterTests(unittest.TestCase):
   for phrase in ('基本工資','55歲','三次','全日制','其他收入','不同戶籍','假分戶'):self.assertIn(phrase,text)
  def test_health_and_rent_limits_and_approval(self):
   texts=bodies()
-  for phrase in ('戶籍地','分期','貸款','償還','不是'):self.assertIn(phrase,texts['TW-07-009'])
+  for phrase in ('戶籍所在地','分期','貸款','償還','不是'):self.assertIn(phrase,texts['TW-07-009'])
   for phrase in ('相關','部分負擔','不代表','自費'):self.assertIn(phrase,texts['TW-07-010'])
   for phrase in ('2026-12-31 17:00','同址','新申請','換址','拒絕連線','正式送出'):self.assertIn(phrase,texts['TW-07-016'])
  def test_labor_and_debt_procedures_preserve_limits(self):
