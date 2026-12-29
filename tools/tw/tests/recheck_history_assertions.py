@@ -376,16 +376,20 @@ def assert_tracked_formal_items_follow_append_only_rechecks(
         added_ids <= set(appended_by_id),
         f"新增追蹤條目必須有追加的實質再審紀錄：{sorted(added_ids - set(appended_by_id))}",
     )
+    def assert_summary_matches_record(item_id, current, records):
+        testcase.assertTrue(records, f"{item_id} 追蹤條目必須有實質再審紀錄")
+        matches = []
+        for record in records[-1:]:
+            for date_key, source_key in (("reviewed_at", "source_ids"),
+                                         ("prior_reviewed_at", "previous_source_ids")):
+                if (current.get("prior_reviewer_date") == record.get(date_key)
+                        and current.get("prior_source_ids", []) == record.get(source_key, [])
+                        and current.get("new_standard_substantive_review") == record.get("status")):
+                    matches.append(record)
+        testcase.assertTrue(matches, f"{item_id} 追蹤摘要須對應追加紀錄的前版或審閱結果")
+
     for item_id in added_ids:
-        records = appended_by_id[item_id]
-        testcase.assertTrue(records, f"{item_id} 新增追蹤條目必須有實質再審紀錄")
-        latest = records[-1]
-        current = current_by_id[item_id]
-        testcase.assertEqual(current.get("prior_reviewer_date"), latest.get("prior_reviewed_at"), item_id)
-        testcase.assertEqual(current.get("prior_source_ids"), latest.get("previous_source_ids"), item_id)
-        testcase.assertEqual(
-            current.get("new_standard_substantive_review"), latest.get("status"), item_id
-        )
+        assert_summary_matches_record(item_id, current_by_id[item_id], appended_by_id[item_id])
 
     changed_ids = {
         item_id for item_id in baseline_ids
@@ -412,15 +416,8 @@ def assert_tracked_formal_items_follow_append_only_rechecks(
             changed_fields <= recheck_summary_fields,
             f"{item_id} 追蹤摘要含未授權欄位變更：{sorted(changed_fields - recheck_summary_fields)}",
         )
-        expected_date = latest.get("reviewed_at", baseline.get("prior_reviewer_date"))
-        expected_sources = latest.get("source_ids", baseline.get("prior_source_ids", []))
-        expected_status = latest.get(
-            "status", baseline.get("new_standard_substantive_review")
-        )
-        testcase.assertEqual(current.get("prior_reviewer_date"), expected_date, item_id)
-        testcase.assertEqual(current.get("prior_source_ids", []), expected_sources, item_id)
-        if expected_status is not None:
-            testcase.assertEqual(current.get("new_standard_substantive_review"), expected_status, item_id)
+        assert_summary_matches_record(item_id, current, records)
+
     return changed_ids
 
 

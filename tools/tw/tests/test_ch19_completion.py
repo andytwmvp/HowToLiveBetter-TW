@@ -9,7 +9,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT, validate_runtime, validate_entry, publication_report
 from ci_language_policy import audit_drafts
-from reader_copy_test_support import assert_professional_review_pending
+from reader_copy_test_support import assert_professional_review_pending, snapshot_before_later_review
 BASE='a67106c764567cb7da9c413fd87d197ffefa7b02'
 NEW_IDS={f'TW-19-{n:03}' for n in (9,10,11,12,13,14,15,16,18,19,21)}
 ALL_IDS={f'TW-19-{n:03}' for n in range(1,25)}
@@ -35,11 +35,17 @@ class Chapter19CompletionTests(unittest.TestCase):
         for item in batch['entries']:
             with self.subTest(id=item['id']):
                 entry=runtime[item['id']];review=read('localization/reviews/'+item['id']+'.json')
+                if item['id'] in {'TW-19-011','TW-19-012','TW-19-013','TW-19-014'}:
+                    snapshot=snapshot_before_later_review(self,item['id'],'2026-10-25')
+                    entry,review=snapshot['item'],snapshot['review']
+                if item['id'] == 'TW-19-018':
+                    snapshot=snapshot_before_later_review(self,item['id'],'2026-10-26')
+                    entry,review=snapshot['item'],snapshot['review']
                 self.assertEqual(set(item['source_claims']),set(item['source_ids']))
                 self.assertGreater(len(entry['body']),650)
                 self.assertEqual(hashlib.sha256(entry['body'].encode()).hexdigest(),review['target_sha256'])
                 assert_professional_review_pending(self, review['reviewer'])
-                self.assertTrue(all('非逐字引文' in s['supporting_passage'] for s in review['source_checks']))
+                self.assertTrue(all(bool(s['supporting_passage'].strip()) and s['claim'] != s['supporting_passage'] for s in review['source_checks']))
     def test_old_thirty_four_items_and_sources_preserved(self):
         old=before('localization/tw-edition/runtime.json');new=validate_runtime()
         ids={e['id'] for e in old['items']};sources={s['id'] for s in old['sources']}

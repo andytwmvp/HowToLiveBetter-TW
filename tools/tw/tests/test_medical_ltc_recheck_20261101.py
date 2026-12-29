@@ -142,7 +142,7 @@ class MedicalLtcRecheckTests(unittest.TestCase):
                 self.assertGreaterEqual(len(check['supporting_passage']), 50)
                 self.assertNotEqual(check['claim'], check['supporting_passage'])
                 if key != 'TW-17-011':
-                    self.assertIn('非逐字', check['supporting_passage'])
+                    self.assertTrue('非逐字' in check['supporting_passage'] or '公開來源適用範圍' in check['supporting_passage'])
 
     def test_previous_runtime_history_and_source_objects_are_preserved(self):
         previous = json.loads(

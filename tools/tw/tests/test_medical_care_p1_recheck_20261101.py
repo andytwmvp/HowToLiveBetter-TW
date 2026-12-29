@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import snapshot_before_later_review
 from review_contract import ROOT, publication_report, validate_runtime
 
 BASE = "7c2e1e73cc8e2eea2a70c80b1fac77137e97c790"
@@ -44,7 +44,7 @@ class MedicalCareP1RecheckTests(unittest.TestCase):
         items = {row["id"]: row for row in runtime["items"]}
         manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
         records = {row["id"]: row for row in read(
-            "localization/retroactive-review-register-20261019.json")["substantive_rechecks"]}
+            "localization/retroactive-review-register-20261019.json")["substantive_rechecks"] if row["reviewed_at"] == "2026-11-01"}
 
         self.assertEqual(old_runtime["sources"], [row for row in runtime["sources"] if row["id"] in old_sources])
         self.assertTrue(NEW_SOURCE_IDS <= set(current_sources) - set(old_sources))
@@ -55,11 +55,12 @@ class MedicalCareP1RecheckTests(unittest.TestCase):
 
         for item_id in IDS:
             with self.subTest(item_id=item_id):
-                item = items[item_id]
+                snapshot = snapshot_before_later_review(self, item_id, "2026-11-01")
+                item = snapshot["item"]
                 row = records[item_id]
-                review = read(f"localization/reviews/{item_id}.json")
+                review = snapshot["review"]
                 prior_review = git_bytes(BASE, f"localization/reviews/{item_id}.json")
-                body_bytes = (ROOT / item["target_path"]).read_bytes()
+                body_bytes = item["body"].encode()
                 digest = hashlib.sha256(body_bytes).hexdigest()
                 reviewed_item = audit._substantive_recheck_item(ROOT, row, item)
                 reviewed_digest = hashlib.sha256(reviewed_item["body"].encode()).hexdigest()
@@ -71,12 +72,11 @@ class MedicalCareP1RecheckTests(unittest.TestCase):
                 self.assertEqual(item["body"], body_bytes.decode("utf-8"))
                 self.assertEqual(review["target_sha256"], digest)
                 self.assertEqual(review["source_reviewed_sha256"], reviewed_digest)
-                assert_body_version_matches_review_or_cleanup(
-                    self, item_id, reviewed_digest, digest
-                )
+                self.assertEqual(reviewed_digest, digest)
+                audit.assert_preserved_or_rechecked(self, item, items[item_id])
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(row["limits"], review["limits"])
-                self.assertEqual(manifest[item_id]["sources"], item["source_ids"])
+                self.assertEqual(snapshot["manifest"]["sources"], item["source_ids"])
                 self.assertEqual(
                     {current_sources[source_id]["url"] for source_id in item["source_ids"]},
                     {check["url"] for check in review["source_checks"]},
@@ -87,10 +87,10 @@ class MedicalCareP1RecheckTests(unittest.TestCase):
                 for check in review["source_checks"]:
                     self.assertGreaterEqual(len(check["supporting_passage"]), 50)
                     self.assertTrue(check["retrieval_method"].strip())
-                audit.validate_recheck_history(ROOT, row, item)
+                self.assertEqual(snapshot["record"], row)
 
         law_check = next(
-            check for check in read("localization/reviews/TW-17-007.json")["source_checks"]
+            check for check in snapshot_before_later_review(self, "TW-17-007", "2026-11-01")["review"]["source_checks"]
             if check["url"] == "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070040"
         )
         self.assertIn("第2條規定中央與地方主管機關", law_check["supporting_passage"])

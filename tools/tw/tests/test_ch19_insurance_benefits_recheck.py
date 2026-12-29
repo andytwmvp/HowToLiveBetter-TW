@@ -8,7 +8,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import snapshot_before_later_review
 import retroactive_audit as audit
 from review_contract import ROOT
 
@@ -58,24 +58,26 @@ class Ch19InsuranceBenefitsRecheckTests(unittest.TestCase):
         for item_id in IDS:
             with self.subTest(item_id=item_id):
                 item = current_items[item_id]
-                row = register[item_id]
-                review = read(f"localization/reviews/{item_id}.json")
+                row = next(r for r in reversed(read("localization/retroactive-review-register-20261019.json")["substantive_rechecks"]) if r["id"] == item_id and r["reviewed_at"] == "2026-10-25")
+                snapshot = snapshot_before_later_review(self, item_id, "2026-10-25")
+                item, review = snapshot["item"], snapshot["review"]
                 old_review = subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
                 old_item = next(x for x in old_runtime["items"] if x["id"] == item_id)
-                current_body = (ROOT / item["target_path"]).read_bytes()
+                current_body = item["body"].encode()
                 digest = hashlib.sha256(current_body).hexdigest()
 
                 self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(old_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_item["body"].encode()).hexdigest())
-                assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], digest)
+                self.assertEqual(row["after_sha256"], digest)
+                audit.assert_preserved_or_rechecked(self, item, current_items[item_id])
                 self.assertNotEqual(row["before_sha256"], row["after_sha256"])
                 self.assertEqual(item["body"], current_body.decode("utf-8"))
                 self.assertEqual(review["target_sha256"], digest)
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(review["limits"], row["limits"])
-                self.assertEqual(manifest[item_id]["sources"], item["source_ids"])
+                self.assertEqual(snapshot["manifest"]["sources"], item["source_ids"])
                 self.assertEqual(
                     {current_sources[sid]["url"] for sid in item["source_ids"]},
                     {check["url"] for check in review["source_checks"]},
@@ -85,7 +87,7 @@ class Ch19InsuranceBenefitsRecheckTests(unittest.TestCase):
                     self.assertIn("非逐字", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
-                audit.validate_recheck_history(ROOT, row, item)
+                self.assertEqual(snapshot["record"], row)
 
     def test_new_sources_are_registered_once_and_review_is_not_professional_signoff(self):
         source_file = read("localization/tw-edition/sources/ch19-insurance-benefits-recheck-20261025.json")

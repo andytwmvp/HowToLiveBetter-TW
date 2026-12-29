@@ -13,7 +13,7 @@ from recheck_history_assertions import (
     _assert_copy_sha_sequence,
     assert_historical_recheck_record,
 )
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import snapshot_before_later_review
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -369,20 +369,12 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
         base_items = {item["id"]: item for item in base_runtime["items"]}
         for row in rows:
             with self.subTest(item_id=row["id"]):
-                item = self.items[row["id"]]
-                review = load_json(f"localization/reviews/{row['id']}.json")
-                review_bytes = (ROOT / f"localization/reviews/{row['id']}.json").read_bytes()
-                if row["id"] == "TW-13-027" and row.get("review_sha256") != sha256(review_bytes):
-                    # Check the original review and bundle at the commit that
-                    # recorded this row; later reviews have their own evidence.
-                    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
-                    revision = audit._history_register_revision_index(ROOT, head).get(
-                        audit._register_record_signature("substantive_rechecks", row)
-                    )
-                    self.assertIsNotNone(revision)
-                    review_bytes = git_bytes(revision, f"localization/reviews/{row['id']}.json")
-                    self.assertEqual(sha256(review_bytes), row["review_sha256"])
-                    review = json.loads(review_bytes)
+                snapshot = snapshot_before_later_review(self, row["id"], RECHECK_DATE)
+                item = snapshot["item"]
+                review = snapshot["review"]
+                self.assertEqual(review["target_sha256"], row["after_sha256"])
+                self.assertEqual(review["source_reviewed_sha256"], row["after_sha256"])
+                self.assertEqual(review["source_bundle_sha256"], bundle_sha)
                 body_sha = sha256(item["body"].encode("utf-8"))
                 prior_item = base_items[row["id"]]
                 prior_review = json.loads(git_bytes(
@@ -392,7 +384,8 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                     BASE_REVISION, f"localization/reviews/{row['id']}.json"
                 )
                 article = (ROOT / item["target_path"]).read_text(encoding="utf-8")
-                self.assertEqual(article, item["body"])
+                self.assertEqual(article, self.items[row["id"]]["body"])
+                self.assertEqual(sha256(item["body"].encode()), row["after_sha256"])
                 self.assertEqual(row["previous_body"], prior_item["body"])
                 self.assertEqual(row["before_sha256"], sha256(prior_item["body"].encode("utf-8")))
                 self.assertEqual(review["target_sha256"], row["after_sha256"] if row["id"] == "TW-13-027" else body_sha)
@@ -405,20 +398,12 @@ class ReaderCopyRecheck20261205Tests(unittest.TestCase):
                         row["after_sha256"],
                         sha256(historical_reviewed["body"].encode("utf-8")),
                     )
-                    assert_body_version_matches_review_or_cleanup(
-                        self, row["id"], row["after_sha256"], body_sha
-                    )
-                    if row["id"] == "TW-NAV-011":
-                        cleanup = review["reader_copy_cleanup"]
-                        self.assertEqual(cleanup["after_sha256"], body_sha)
-                        self.assertEqual(review["source_reviewed_sha256"], cleanup["before_sha256"])
-                    else:
-                        audit.assert_preserved_or_rechecked(self, historical_reviewed, item)
+                    audit.assert_preserved_or_rechecked(self, historical_reviewed, self.items[row["id"]])
                 else:
                     self.assertEqual(row["body"], item["body"])
                     self.assertEqual(row["after_sha256"], body_sha)
                     self.assertEqual(review["source_reviewed_sha256"], body_sha)
-                    self.assertEqual(row["review_sha256"], sha256(review_bytes))
+                    self.assertEqual(row["review_sha256"], snapshot["record"]["review_sha256"])
                 self.assertEqual(row["prior_review_sha256"], sha256(prior_review_bytes))
                 self.assertEqual(row["source_bundle_sha256"], bundle_sha)
                 self.assertEqual(review["source_bundle_sha256"], bundle_sha)

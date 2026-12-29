@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
+from reader_copy_test_support import snapshot_before_later_review
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT, publication_report, validate_runtime
 from ci_language_policy import audit_drafts
@@ -77,7 +78,15 @@ class TaiwanSeizureHypoglycemiaRecheckTests(unittest.TestCase):
             runtime = self.runtime_items[item_id]
             manifest = self.manifest_items[item_id]
             review = self.reviews[item_id]
-            if item_id == "TW-13-017":
+            if item_id == "TW-13-016":
+                snapshot = snapshot_before_later_review(self, item_id, "2026-12-03")
+                runtime, review, manifest = snapshot["item"], snapshot["review"], snapshot["manifest"]
+                article = runtime["body"].encode("utf-8")
+                revision = next(r["prior_revision"] for r in self.history
+                                if r["id"] == item_id and r["reviewed_at"] == "2026-12-30")
+                review_bytes = subprocess.check_output(
+                    ["git", "show", git_history.rewritten_git_object_spec(f"{revision}:{review_path}")], cwd=ROOT)
+            elif item_id == "TW-13-017":
                 revision = "ed3eb290d0554b0d7fefe10ccc489d50e3cc4601"
                 historical = git_json(revision, "localization/tw-edition/runtime.json")
                 historical_item = next(x for x in historical["items"] if x["id"] == item_id)
@@ -118,7 +127,7 @@ class TaiwanSeizureHypoglycemiaRecheckTests(unittest.TestCase):
             self.assertEqual(batch_item["source_bundle_sha256"], review["source_bundle_sha256"])
 
     def test_seizure_and_low_blood_glucose_actions_are_explicit_and_safe(self):
-        seizure = self.runtime_items["TW-13-016"]["body"]
+        seizure = snapshot_before_later_review(self, "TW-13-016", "2026-12-03")["item"]["body"]
         hypo = self.runtime_items["TW-13-017"]["body"]
         self.assertIn("抽搐超過五分鐘、連續抽搐兩次以上或發作時受傷，立即撥119", seizure)
         self.assertIn("患者沒有正常呼吸時，立即撥119並開始CPR", seizure)
