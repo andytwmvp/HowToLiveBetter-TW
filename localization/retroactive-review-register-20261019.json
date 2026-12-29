@@ -98296,6 +98296,534 @@
       "source_bundle_path": "localization/tw-edition/sources/food-business-recheck-20261229.json",
       "source_bundle_sha256": "a211b658097def4a8f6ffadda2481373ec695f860d7448e256456548afd3135f",
       "source_reviewed_sha256": "0a069ba9b17d7187bc2e0ac77e21764751f41e42ab948b9b43fadc7bbac12feb"
+    },
+    {
+      "id": "TW-12-016",
+      "title": "新人到職當日確認投保與勞動條件",
+      "before_sha256": "016301d33aff191228d75cd49743a3570438a678b2c8011a7f560686dd754139",
+      "after_sha256": "3e5c10e6976ee2d221eb6f479f8944a51c09d6c98d6e8d126b5e0b9f6ed02078",
+      "prior_revision": "b9dfc99f65beb26f77662f8e07110d8bce4e91cb",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "cae703fd17a4357b75a03d70c4e0a001a6acfe1e1e5f6dec195ea34939adb8ea",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "016301d33aff191228d75cd49743a3570438a678b2c8011a7f560686dd754139",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分各保險資格與職災保險效力，補充試用及查詢方式。",
+      "frequency_assessment": "缺乏可對應個別工作者或商品暴露情況的全國分母，不能由申訴或裁罰件數推算個人風險。",
+      "changes": "區分各保險資格與職災保險效力，補充試用及查詢方式。",
+      "source_ids": [
+        "employment_contract",
+        "employment_insurance",
+        "employment_complaint",
+        "work_insurance_20261230",
+        "work_labor_full_20261230",
+        "work_labor_history_20261230"
+      ],
+      "previous_source_ids": [
+        "employment_contract",
+        "employment_insurance",
+        "employment_complaint",
+        "ch23_labor"
+      ],
+      "new_source_ids": [
+        "work_insurance_20261230",
+        "work_labor_full_20261230",
+        "work_labor_history_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch23_labor",
+          "reason": "改以勞動基準法完整條文支持本篇契約要求，保留舊來源物件。",
+          "replacement_ids": [
+            "work_labor_full_20261230"
+          ],
+          "prior_source_sha256": "e387c17cc4ca78d0e4015e33fe002db042f92c0ec942ba26588e9b424c43b2de"
+        }
+      ],
+      "source_records_reused": [
+        "employment_contract",
+        "employment_insurance",
+        "employment_complaint"
+      ],
+      "source_checks": [
+        {
+          "source_id": "employment_contract",
+          "title": "勞動部：勞動契約認定",
+          "url": "https://www.mol.gov.tw/1607/28690/2282/2326/2288/82217/post",
+          "claim": "依實際從屬性判斷勞動契約，不受契約名稱拘束，可向地方勞工主管機關協處。",
+          "supporting_passage": "依來源相關條文或說明核對：依實際從屬性判斷勞動契約，不受契約名稱拘束，可向地方勞工主管機關協處。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "employment_insurance",
+          "title": "勞保局：到職投保與勞退",
+          "url": "https://www.bli.gov.tw/0108279.html",
+          "claim": "僱用一名員工即應依規定辦就保及災保，五人以上等強制勞保單位應辦勞保，到職日申報並依規定提繳勞退。",
+          "supporting_passage": "依來源相關條文或說明核對：僱用一名員工即應依規定辦就保及災保，五人以上等強制勞保單位應辦勞保，到職日申報並依規定提繳勞退。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "employment_complaint",
+          "title": "勞保局：未加保申訴",
+          "url": "https://www.bli.gov.tw/0018645.html",
+          "claim": "可檢附任職及領薪資料向勞保局檢舉，查證時雇主可能知悉身分。",
+          "supporting_passage": "依來源相關條文或說明核對：可檢附任職及領薪資料向勞保局檢舉，查證時雇主可能知悉身分。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_insurance_20261230",
+          "title": "勞保局：到職與試用期間投保",
+          "url": "https://www.bli.gov.tw/0101393.html",
+          "claim": "一人起依資格辦理就保及災保，五人以上等強制勞保單位另辦勞保，試用與部分工時亦須依法辦理。",
+          "supporting_passage": "依來源相關條文或說明核對：一人起依資格辦理就保及災保，五人以上等強制勞保單位另辦勞保，試用與部分工時亦須依法辦理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_labor_full_20261230",
+          "title": "全國法規資料庫：勞動基準法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "claim": "第9條定期與不定期契約，第21至23、26、29條工資及獎金規定。",
+          "supporting_passage": "依來源相關條文或說明核對：第9條定期與不定期契約，第21至23、26、29條工資及獎金規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_labor_history_20261230",
+          "title": "勞動基準法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0030001",
+          "claim": "第9條2019-05-15修正，第23條2016-12-21修正；第22、26、29條見原法及沿革。",
+          "supporting_passage": "依來源相關條文或說明核對：第9條2019-05-15修正，第23條2016-12-21修正；第22、26、29條見原法及沿革。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "work_labor_history_20261230",
+          "published_at": "2019-05-15",
+          "effective_at": "2019-05-17",
+          "scope": "勞動基準法第9條，依中央法規標準法第13條。"
+        }
+      ],
+      "limits": [
+        "資格、契約性質及個案責任須依具體事實確認。",
+        "尚待法律及相關專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律與行政實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-016.json",
+      "review_sha256": "3244defdd758e47eae1d00fcd1232fb6b0497bdf6ffffc069f484e7ee34ff1cd",
+      "source_bundle_path": "localization/tw-edition/sources/workplace-product-recheck-20261230.json",
+      "source_bundle_sha256": "e71e55956f5d8205de2155137e652078d47d75bcb972c04afc1417ffed2e062a",
+      "source_reviewed_sha256": "3e5c10e6976ee2d221eb6f479f8944a51c09d6c98d6e8d126b5e0b9f6ed02078"
+    },
+    {
+      "id": "TW-12-017",
+      "title": "工資、獎金與私人借款分開記錄",
+      "before_sha256": "a17ad7ee2039fc30523e2cc57396c5206e7f2f558c8903cfde1ecbfefc02bd65",
+      "after_sha256": "4ef23a7b1312e7fb32ea4b3e3c8d0909ca836745039d3abc260c1f7c724f579c",
+      "prior_revision": "b9dfc99f65beb26f77662f8e07110d8bce4e91cb",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f13c9c7a08d771935a88a67cdce8aedbb57cac47d31eb1b63e54b2f8eb57e23c",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "a17ad7ee2039fc30523e2cc57396c5206e7f2f558c8903cfde1ecbfefc02bd65",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充工資性質、定期給付例外與獎金的判斷界線。",
+      "frequency_assessment": "缺乏可對應個別工作者或商品暴露情況的全國分母，不能由申訴或裁罰件數推算個人風險。",
+      "changes": "補充工資性質、定期給付例外與獎金的判斷界線。",
+      "source_ids": [
+        "employment_wages22",
+        "employment_wages23",
+        "employment_wages26",
+        "employment_bonus29",
+        "work_wage_definition_20261230",
+        "work_labor_history_20261230"
+      ],
+      "previous_source_ids": [
+        "employment_wages22",
+        "employment_wages23",
+        "employment_wages26",
+        "employment_bonus29"
+      ],
+      "new_source_ids": [
+        "work_wage_definition_20261230",
+        "work_labor_history_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "employment_wages22",
+        "employment_wages23",
+        "employment_wages26",
+        "employment_bonus29"
+      ],
+      "source_checks": [
+        {
+          "source_id": "employment_wages22",
+          "title": "勞動基準法第22條：工資給付",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22&pcode=N0030001",
+          "claim": "工資原則全額直接給付，法令另有規定或勞雇另有約定者除外。",
+          "supporting_passage": "依來源相關條文或說明核對：工資原則全額直接給付，法令另有規定或勞雇另有約定者除外。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "employment_wages23",
+          "title": "勞動基準法第23條：工資明細",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=23&pcode=N0030001",
+          "claim": "工資定期發給並提供計算明細，雇主工資清冊保存五年。",
+          "supporting_passage": "依來源相關條文或說明核對：工資定期發給並提供計算明細，雇主工資清冊保存五年。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "employment_wages26",
+          "title": "勞動基準法第26條：不得預扣工資",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=26&pcode=N0030001",
+          "claim": "雇主不得預扣工資作為違約金或賠償費用。",
+          "supporting_passage": "依來源相關條文或說明核對：雇主不得預扣工資作為違約金或賠償費用。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "employment_bonus29",
+          "title": "勞動基準法第29條：獎金或紅利",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=N0030001",
+          "claim": "事業年度結算有盈餘，扣除法定項目後，對全年工作無過失勞工應給獎金或分配紅利。",
+          "supporting_passage": "依來源相關條文或說明核對：事業年度結算有盈餘，扣除法定項目後，對全年工作無過失勞工應給獎金或分配紅利。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_wage_definition_20261230",
+          "title": "勞動部：工資如何認定",
+          "url": "https://www.mol.gov.tw/1607/28690/2282/2284/2290/7144/post",
+          "claim": "工資依工作報酬性質及具體情況判斷，獎金名稱不決定是否為工資。",
+          "supporting_passage": "依來源相關條文或說明核對：工資依工作報酬性質及具體情況判斷，獎金名稱不決定是否為工資。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_labor_history_20261230",
+          "title": "勞動基準法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0030001",
+          "claim": "第9條2019-05-15修正，第23條2016-12-21修正；第22、26、29條見原法及沿革。",
+          "supporting_passage": "依來源相關條文或說明核對：第9條2019-05-15修正，第23條2016-12-21修正；第22、26、29條見原法及沿革。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "work_labor_history_20261230",
+          "published_at": "2016-12-21",
+          "effective_at": "2016-12-23",
+          "scope": "勞動基準法第23條自公布日施行，依中央法規標準法第13條計算。"
+        },
+        {
+          "source_id": "work_labor_history_20261230",
+          "published_at": "1984-07-30",
+          "effective_at": "1984-08-01",
+          "scope": "勞動基準法第22、26、29條原法。"
+        }
+      ],
+      "limits": [
+        "資格、契約性質及個案責任須依具體事實確認。",
+        "尚待法律及相關專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律與行政實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-017.json",
+      "review_sha256": "37e14b1b9d62855e75719ab75f7d4f4b1110baf249ca135f4cd054e1fb8ffe3f",
+      "source_bundle_path": "localization/tw-edition/sources/workplace-product-recheck-20261230.json",
+      "source_bundle_sha256": "e71e55956f5d8205de2155137e652078d47d75bcb972c04afc1417ffed2e062a",
+      "source_reviewed_sha256": "4ef23a7b1312e7fb32ea4b3e3c8d0909ca836745039d3abc260c1f7c724f579c"
+    },
+    {
+      "id": "TW-12-019",
+      "title": "樣品轉量產前核對檢驗與交付成本",
+      "before_sha256": "50b648138d9e2126cc12c66e5f67005b32df8cf0e887e80530b57b19cc69e356",
+      "after_sha256": "402774fd53ec7b9a0a94b19196ad87a5aa727dab93fdd53545ede6f08c112348",
+      "prior_revision": "b9dfc99f65beb26f77662f8e07110d8bce4e91cb",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0130aaddcea7ecc12568117ebe50fbe222093adf7a4287082844abf2bb4013c0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "50b648138d9e2126cc12c66e5f67005b32df8cf0e887e80530b57b19cc69e356",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充商品檢驗法對未符合規定商品的限制及品目判定。",
+      "frequency_assessment": "缺乏可對應個別工作者或商品暴露情況的全國分母，不能由申訴或裁罰件數推算個人風險。",
+      "changes": "補充商品檢驗法對未符合規定商品的限制及品目判定。",
+      "source_ids": [
+        "production_bsmi",
+        "work_product_law_20261230",
+        "work_product_history_20261230"
+      ],
+      "previous_source_ids": [
+        "production_bsmi"
+      ],
+      "new_source_ids": [
+        "work_product_law_20261230",
+        "work_product_history_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "production_bsmi"
+      ],
+      "source_checks": [
+        {
+          "source_id": "production_bsmi",
+          "title": "標準檢驗局：如何確認產品是否需要檢驗",
+          "url": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=9925&mp=1&xItem=119997",
+          "claim": "依貨品分類品目查詢應施檢驗商品，必要時申請品目判定；適用規定依品目確認。",
+          "supporting_passage": "依來源相關條文或說明核對：依貨品分類品目查詢應施檢驗商品，必要時申請品目判定；適用規定依品目確認。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_product_law_20261230",
+          "title": "全國法規資料庫：商品檢驗法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100001",
+          "claim": "第3、5、6條規範公告品目、檢驗方式與未符合規定商品之限制。",
+          "supporting_passage": "依來源相關條文或說明核對：第3、5、6條規範公告品目、檢驗方式與未符合規定商品之限制。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_product_history_20261230",
+          "title": "商品檢驗法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0100001",
+          "claim": "第6條於2007-07-11修正公布，依第66條及中央法規標準法第13條於2007-07-13發生效力。",
+          "supporting_passage": "沿革及現行條文：第6條於2007-07-11修正公布，依第66條及中央法規標準法第13條於2007-07-13發生效力。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "work_product_history_20261230",
+          "published_at": "2007-07-11",
+          "effective_at": "2007-07-13",
+          "scope": "商品檢驗法第6條；第66條自公布日施行。"
+        }
+      ],
+      "limits": [
+        "資格、契約性質及個案責任須依具體事實確認。",
+        "尚待法律及相關專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律與相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-019.json",
+      "review_sha256": "f0be6a02d6013dfeca9e8c3788cfe8860d8523c1abd82d1a7b2be888f7805073",
+      "source_bundle_path": "localization/tw-edition/sources/workplace-product-recheck-20261230.json",
+      "source_bundle_sha256": "e71e55956f5d8205de2155137e652078d47d75bcb972c04afc1417ffed2e062a",
+      "source_reviewed_sha256": "402774fd53ec7b9a0a94b19196ad87a5aa727dab93fdd53545ede6f08c112348"
+    },
+    {
+      "id": "TW-12-022",
+      "title": "工作遇到急症先求援並確認職責",
+      "before_sha256": "787c0f7f0ee7c22fd95f93c74a1056cc5b3c7de981377f2ec0e9637af4114ab2",
+      "after_sha256": "59516135517650441e8eb648899d4df73518ff0ebd5cebd4bf77d3d88635cbc6",
+      "prior_revision": "b9dfc99f65beb26f77662f8e07110d8bce4e91cb",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ae92edf0bbdd1d73cffb416e15842029bee22449e08dec763c8498f19a3281c2",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "787c0f7f0ee7c22fd95f93c74a1056cc5b3c7de981377f2ec0e9637af4114ab2",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分職場停止作業、護理職責與急救免責的適用條件。",
+      "frequency_assessment": "缺乏可對應個別工作者或商品暴露情況的全國分母，不能由申訴或裁罰件數推算個人風險。",
+      "changes": "區分職場停止作業、護理職責與急救免責的適用條件。",
+      "source_ids": [
+        "production_nursing24",
+        "production_nursing26",
+        "production_emergency14",
+        "production_safety18",
+        "tw02_nfa_emergency_119",
+        "work_safety_history_20261230",
+        "work_nursing_history_20261230",
+        "work_emergency_history_20261230"
+      ],
+      "previous_source_ids": [
+        "production_nursing24",
+        "production_nursing26",
+        "production_emergency14",
+        "production_safety18",
+        "tw02_nfa_emergency_119"
+      ],
+      "new_source_ids": [
+        "work_safety_history_20261230",
+        "work_nursing_history_20261230",
+        "work_emergency_history_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "production_nursing24",
+        "production_nursing26",
+        "production_emergency14",
+        "production_safety18",
+        "tw02_nfa_emergency_119"
+      ],
+      "source_checks": [
+        {
+          "source_id": "production_nursing24",
+          "title": "護理人員法第24條：護理業務",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=24&pcode=L0020166",
+          "claim": "醫療輔助行為應在醫師指示下進行，專科護理師另有醫師監督規定。",
+          "supporting_passage": "依來源相關條文或說明核對：醫療輔助行為應在醫師指示下進行，專科護理師另有醫師監督規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "production_nursing26",
+          "title": "護理人員法第26條：病人危急",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=26&pcode=L0020166",
+          "claim": "護理人員遇病人危急應立即聯絡醫師，必要時得先行緊急救護處理。",
+          "supporting_passage": "依來源相關條文或說明核對：護理人員遇病人危急應立即聯絡醫師，必要時得先行緊急救護處理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "production_emergency14",
+          "title": "緊急醫療救護法第14條之2",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=14-2&pcode=L0020045",
+          "claim": "非救護人員為免除生命急迫危險施予急救等，適用民刑法緊急避難免責規定。",
+          "supporting_passage": "依來源相關條文或說明核對：非救護人員為免除生命急迫危險施予急救等，適用民刑法緊急避難免責規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "production_safety18",
+          "title": "職業安全衛生法第18條：停止作業退避",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=N0060001",
+          "claim": "立即發生危險之虞時，勞工得在不危及其他工作者安全下停止作業退避並立即向直屬主管報告。",
+          "supporting_passage": "依來源相關條文或說明核對：立即發生危險之虞時，勞工得在不危及其他工作者安全下停止作業退避並立即向直屬主管報告。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "tw02_nfa_emergency_119",
+          "title": "消防署：119與112緊急報案資訊",
+          "url": "https://www.nfa.gov.tw/cht/index.php?code=list&ids=66",
+          "claim": "消防署說明台灣火災及緊急救護可撥119求援；手機收訊困難時可依消防署說明使用112等緊急通訊方式。",
+          "supporting_passage": "依來源相關條文或說明核對：消防署說明台灣火災及緊急救護可撥119求援；手機收訊困難時可依消防署說明使用112等緊急通訊方式。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_safety_history_20261230",
+          "title": "職業安全衛生法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0060001",
+          "claim": "2013-07-03修正公布全文，第18條自2014-07-03施行；2025-12-19修正條文自2026-07-01施行，未修第18條。",
+          "supporting_passage": "依來源相關條文或說明核對：2013-07-03修正公布全文，第18條自2014-07-03施行；2025-12-19修正條文自2026-07-01施行，未修第18條。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_nursing_history_20261230",
+          "title": "護理人員法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020166",
+          "claim": "第24條2014-08-20修正，第26條為1991-05-17原法；依第57條及中央法規標準法第13條計算生效日。",
+          "supporting_passage": "沿革及現行條文：第24條2014-08-20修正，第26條為1991-05-17原法；依第57條及中央法規標準法第13條計算生效日。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        },
+        {
+          "source_id": "work_emergency_history_20261230",
+          "title": "緊急醫療救護法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020045",
+          "claim": "第14條之2於2013-01-16增訂，依第58條及中央法規標準法第13條於2013-01-18發生效力。",
+          "supporting_passage": "沿革及現行條文：第14條之2於2013-01-16增訂，依第58條及中央法規標準法第13條於2013-01-18發生效力。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規條文、沿革或主管機關說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "work_safety_history_20261230",
+          "published_at": "2013-07-03",
+          "effective_at": "2014-07-03",
+          "scope": "職業安全衛生法第18條；2026-07-01修正未變更本條。"
+        },
+        {
+          "source_id": "work_nursing_history_20261230",
+          "published_at": "2014-08-20",
+          "effective_at": "2014-08-22",
+          "scope": "護理人員法第24條；第57條自公布日施行。"
+        },
+        {
+          "source_id": "work_nursing_history_20261230",
+          "published_at": "1991-05-17",
+          "effective_at": "1991-05-19",
+          "scope": "護理人員法第26條原法；第57條自公布日施行。"
+        },
+        {
+          "source_id": "work_emergency_history_20261230",
+          "published_at": "2013-01-16",
+          "effective_at": "2013-01-18",
+          "scope": "緊急醫療救護法第14條之2；第58條自公布日施行。"
+        }
+      ],
+      "limits": [
+        "資格、契約性質及個案責任須依具體事實確認。",
+        "尚待法律及相關專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "法律與相關專業實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-022.json",
+      "review_sha256": "b8b72203658a9865d4a5799bb04de12d00c5bb7e331762b088ee333fb296a1d6",
+      "source_bundle_path": "localization/tw-edition/sources/workplace-product-recheck-20261230.json",
+      "source_bundle_sha256": "e71e55956f5d8205de2155137e652078d47d75bcb972c04afc1417ffed2e062a",
+      "source_reviewed_sha256": "59516135517650441e8eb648899d4df73518ff0ebd5cebd4bf77d3d88635cbc6"
     }
   ],
   "reader_copy_cleanups": [
