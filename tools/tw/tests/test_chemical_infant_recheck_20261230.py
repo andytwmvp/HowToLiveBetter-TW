@@ -22,7 +22,7 @@ class ChemicalInfantRecheckTests(unittest.TestCase):
         sources = {s["id"]: s for s in runtime["sources"]}
         entries = {e["id"]: e for e in read("localization/manifest.json")["entries"]}
         rows = read("localization/retroactive-review-register-20261019.json")["substantive_rechecks"]
-        for key in ("TW-13-021", "TW-13-044"):
+        for key in ("TW-13-014", "TW-13-021", "TW-13-044"):
             with self.subTest(key=key):
                 item = items[key]
                 row = next(r for r in reversed(rows) if r["id"] == key)
@@ -43,6 +43,7 @@ class ChemicalInfantRecheckTests(unittest.TestCase):
         bodies = {i["id"]: i["body"] for i in validate_runtime()["items"]}
         for key, phrases in {
             "TW-13-021": ("濃硫酸雖遇水放熱", "不要等找藥劑", "立即以大量流動清水沖洗"),
+            "TW-13-014": ("濃硫酸沾到皮膚應立即", "乾燥生石灰", "少量水可能擴散汙染"),
             "TW-13-044": ("手機在旁時，立刻打119、開擴音", "依119派遣員指示", "盡可能提供按壓與吹氣"),
         }.items():
             for phrase in phrases:
