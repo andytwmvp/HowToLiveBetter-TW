@@ -126,7 +126,7 @@ class COFireColdSnakeRecheckTests(unittest.TestCase):
                     digest(read_at(BASE, f"localization/reviews/{item_id}.json", json_value=False)),
                 )
 
-                if item_id == "TW-13-028" and current["reviewed_at"] != DATE:
+                if current["reviewed_at"] != DATE:
                     _historical_before, historical_reviewed = assert_historical_recheck_record(
                         self, item_id, row
                     )

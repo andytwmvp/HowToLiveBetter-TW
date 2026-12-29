@@ -167,7 +167,7 @@ class ChapterTwoHealthSafetyFoodTests(unittest.TestCase):
         self.assertEqual(current_rechecks[:len(prior_rechecks)], prior_rechecks)
         edge = next(
             record for record in reversed(current_rechecks)
-            if record["id"] == "TW-13-019"
+            if record["id"] == "TW-13-019" and record["reviewed_at"] == "2026-11-24"
         )
         self.assertIn(edge, current_rechecks[len(prior_rechecks):])
         edge_prior_runtime = json.loads(
@@ -179,8 +179,9 @@ class ChapterTwoHealthSafetyFoodTests(unittest.TestCase):
         )
         edge_prior_items = {item["id"]: item for item in edge_prior_runtime["items"]}
         self.assertEqual(edge["previous_source_ids"], edge_prior_items["TW-13-019"]["source_ids"])
-        self.assertEqual(edge["source_ids"], current_items["TW-13-019"]["source_ids"])
-        retroactive_audit.validate_recheck_history(ROOT, edge, current_items["TW-13-019"])
+        latest = next(record for record in reversed(current_rechecks) if record["id"] == "TW-13-019")
+        self.assertEqual(latest["source_ids"], current_items["TW-13-019"]["source_ids"])
+        retroactive_audit.validate_recheck_history(ROOT, latest, current_items["TW-13-019"])
         for source in prior["sources"]:
             self.assertEqual({item["id"]: item for item in current["sources"]}[source["id"]], source)
 
