@@ -2,36 +2,45 @@
   "id": "TW-31-015",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-28",
+  "review_due_at": "2027-03-28",
   "target_path": "locales/zh-TW/book/ch31/TW-31-015.md",
-  "target_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
-  "source_reviewed_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
-  "before_sha256": null,
-  "after_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
-  "source_bundle_path": "localization/tw-edition/sources/work-platform-support-20261219.json",
-  "source_bundle_sha256": "d4d1092450af0f13e01b0d6a82c908957613ab0e5ae5a10fa32c9e9c9d992732",
+  "target_sha256": "c9ddd3f49537c2641abb8d7209bb53b1ae13bfbf7176eb63ca5a61c638f7844e",
+  "source_reviewed_sha256": "c9ddd3f49537c2641abb8d7209bb53b1ae13bfbf7176eb63ca5a61c638f7844e",
+  "before_sha256": "ac3f8bb8b7bd03f46493bc72c12959928c58ba4ba663e6cee63f27951fb37521",
+  "after_sha256": "c9ddd3f49537c2641abb8d7209bb53b1ae13bfbf7176eb63ca5a61c638f7844e",
+  "source_bundle_path": "localization/tw-edition/sources/platform-work-tax-20261228.json",
+  "source_bundle_sha256": "94052c26f3213d297045746fd80169cf6b65b059ecfbac284606d666379faa0b",
   "source_checks": [
     {
       "source_id": "platform_tax_source",
       "title": "財政部：中華民國來源所得",
       "url": "https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-individual-income-tax/wPKao9v",
       "claim": "在境內提供勞務的報酬依所得及居留條件判斷來源，境外雇主另有90日規定。",
-      "supporting_passage": "編者摘要：在境內提供勞務的報酬依所得及居留條件判斷來源，境外雇主另有90日規定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規及服務說明。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：在境內提供勞務的報酬依所得及居留條件判斷來源，境外雇主另有90日規定。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "platform_tax_filing",
       "title": "財政部：居住者與非居住者報繳方式",
       "url": "https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/3rPz1Pw",
       "claim": "居住者依規定結算申報，非居住者另依扣繳及自行申報條件辦理。",
-      "supporting_passage": "編者摘要：居住者依規定結算申報，非居住者另依扣繳及自行申報條件辦理。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規及服務說明。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：居住者依規定結算申報，非居住者另依扣繳及自行申報條件辦理。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "remote_company_20261228",
+      "title": "臺灣就業金卡：境外公司遠距工作稅務",
+      "url": "https://goldcard.nat.gov.tw/zh/faq/if-i-work-remotely-in-taiwan-for-an-overseas-company-does-the-company-need-to-file-taxes-in-taiwan/",
+      "claim": "境外公司在臺無營業據點及營業收入，僅有薪資支出時，該問答說明公司不需申報所得稅；個人另行判斷。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：境外公司在臺無營業據點及營業收入，僅有薪資支出時，該問答說明公司不需申報所得稅；個人另行判斷。",
+      "accessed_at": "2026-12-28",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣制度獨立撰寫。",
+  "localization_changes": "區分境外雇主給付、個人居留條件與公司申報問題。",
   "review_method": "重讀原題並核對指定來源。",
   "limits": [
     "個案投保、法律與稅務須由主管機關或專業人員確認。"
@@ -40,9 +49,10 @@
   "upstream_text_sha256": "97dc89d755619d21225c3356604e8f269521545eda02bb20c396861f2107fd52",
   "source_ids": [
     "platform_tax_source",
-    "platform_tax_filing"
+    "platform_tax_filing",
+    "remote_company_20261228"
   ],
-  "frequency_assessment": "未取得可代表本文個別工作型態的全國發生率，未推估個人風險。",
+  "frequency_assessment": "跨境遠距工作型態與居留情況不同，無可由稅務問答推算的個人稅負機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待勞動、法律及稅務專業人員獨立審閱。"
@@ -65,13 +75,14 @@
     "original_question": "在家給境外公司遠程幹活，這筆錢在稅法上算境內所得：個稅自己報，收匯走「職工報酬」",
     "reader_content_decision": "在台灣替境外公司遠距工作時確認所得申報",
     "excluded_original_content": "不採用外地制度與固定金額。",
-    "reason": "依台灣制度與證據調整。"
+    "reason": "保留原題需求，依可查證來源釐清個別差異與臺灣適用界線。"
   },
   "cost_time_benefit_assessment": "保費、申報與服務費用依適用身分及個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "外送專法2026年1月21日公布，7月21日施行。",
+    "checked_at": "2026-12-28",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
