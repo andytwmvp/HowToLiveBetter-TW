@@ -1,11 +1,11 @@
 {
   "id": "TW-13-025",
-  "reviewer": "ChatGPT（AI輔助逐主張來源閱讀與臺灣情境核對，非獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-22",
-  "review_due_at": "2027-02-22",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-025.md",
-  "target_sha256": "d047f1652c7ed3f9f9ecb9dd08241704c5a34b3236186b985ef1b9452ab1f46f",
+  "target_sha256": "cd4650fd0113365cab4b64825c4b240101bd90ae5380d402f0d8b17ebfe1856d",
   "source_checks": [
     {
       "source_id": "ch13_drown_wda",
@@ -51,29 +51,48 @@
       "supporting_passage": "AHA第11.5節建議成人及兒童溺水後CPR包括吹氣和胸外按壓；無法、不願或未受訓提供吹氣者可做胸外按壓，兒童建議等級較弱；第11.6節要求含吹氣CPR先於AED。",
       "accessed_at": "2026-11-22",
       "retrieval_method": "2026-11-22直接閱讀AHA 2025官方指引HTML第11.5、11.6節及成人／兒童建議強度；美國指引僅供臨床證據，臺灣電話及派遣仍用119。"
+    },
+    {
+      "source_id": "field_firstaid_aha_2025",
+      "title": "美國心臟協會：急救指引",
+      "url": "https://cpr.heart.org/en/resuscitation-science/first-aid-guidelines/first-aid/",
+      "claim": "第8.3節提醒溺水後不要以腹部或胸部推擠排水；第8.2節說明熱中暑須求援及安全主動降溫。",
+      "supporting_passage": "核對公開來源後摘要。第8.3節提醒溺水後不要以腹部或胸部推擠排水；第8.2節說明熱中暑須求援及安全主動降溫。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
+    },
+    {
+      "source_id": "field_aed_vghtpe_20261230",
+      "title": "臺北榮總護理部：自動體外電擊器",
+      "url": "https://ihealth.vghtpe.gov.tw/media/328",
+      "claim": "勿在水中使用AED，胸部潮濕時快速擦乾；依語音指示操作。",
+      "supporting_passage": "核對公開來源後摘要。勿在水中使用AED，胸部潮濕時快速擦乾；依語音指示操作。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
     }
   ],
-  "localization_changes": "重新讀取臺灣勞動力發展署救溺五步、消防署勤務統計、臺北市消防局獲救後處置、臺灣急診醫學會2026溺水急救文章及AHA 2025溺水指引。把溺水缺氧、CPR通氣、無法吹氣時的胸外按壓備援、AED不得延誤CPR及119派遣順序寫清楚；保留消防勤務數的事件涵蓋與無暴露分母限制。",
-  "review_method": "逐項回讀固定ID、原始題意、前一版正文與review；將正文主張連到當前臺灣服務入口、急救建議和統計定義。統計分別記錄期間、地區、對象、事件定義、分子／分母、資料型態及查閱限制；網路來源失敗明確記錄，未把AI核對稱為專業審閱。 核對AHA 2025成人與兒童建議強度差異及AED順序，正文以119派遣指示作臺灣現場分流。",
+  "localization_changes": "補充溺水後不可為排水而推擠腹部或胸部，並說明使用AED前快速擦乾胸部。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "limits": [
-    "溺水後沒有正常呼吸時，先求援並依119派遣指示急救；不能安全提供人工呼吸時仍先依指示做胸外按壓，不等AED才開始CPR。臺北市消防局的送醫建議屬地方衛教，其他縣市依現場救護人員評估；一般民眾不要貿然下水。",
-    "消防署4,597、2,888、1,056與631均為行政救溺勤務人數／死亡人數，包含非遊憩成因且無活動暴露分母，不能作遊憩溺水率、個人機率或致死率；消防署調整部分原因分類，跨年類別不宜直接比較。",
-    "AHA 2025對無法吹氣時兒童單獨胸外按壓的建議確定性低於成人；現場仍立即求援並依119派遣指示，不以本文取代實體訓練。",
-    "本輪為AI輔助急救來源核對，未取得急診醫學、消防救護或急救訓練專業獨立審閱。"
+    "2021至2025年消防救溺勤務記錄4,597名溺水者，沒有活動曝險分母且包含非遊憩成因。",
+    "現場處置依119派遣與醫療人員評估，本文不能取代急救訓練。",
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "d047f1652c7ed3f9f9ecb9dd08241704c5a34b3236186b985ef1b9452ab1f46f",
-  "before_sha256": "0d85955c6efa821ae520cb2405bcf876e74f839dab1ee2720156f909f8cdd6c2",
-  "after_sha256": "4c8aec8c16ec0676c2bb8784ffa0fa72effc1f00b0e4111e247384808c0ab481",
-  "source_bundle_path": "localization/tw-edition/sources/ch13-drowning-suicide-recheck-20261122.json",
-  "source_bundle_sha256": "8991534c7b9c2e043113e6eaf0649c2671c1d7c82675909403074b51dfb15a62",
+  "source_reviewed_sha256": "cd4650fd0113365cab4b64825c4b240101bd90ae5380d402f0d8b17ebfe1856d",
+  "before_sha256": "d047f1652c7ed3f9f9ecb9dd08241704c5a34b3236186b985ef1b9452ab1f46f",
+  "after_sha256": "cd4650fd0113365cab4b64825c4b240101bd90ae5380d402f0d8b17ebfe1856d",
+  "source_bundle_path": "localization/tw-edition/sources/field-emergency-recheck-20261230.json",
+  "source_bundle_sha256": "279d2cc1c243bf0e0666963124afac041ed650841f77764bd1dbae60eab200e6",
   "source_ids": [
     "ch13_drown_wda",
     "retro_drown_nfa_2025",
     "retro_drown_taipei_care",
     "ch13_sem_drowning_resuscitation_20260430",
-    "ch13_aha_drowning_cpr_2025"
+    "ch13_aha_drowning_cpr_2025",
+    "field_firstaid_aha_2025",
+    "field_aed_vghtpe_20261230"
   ],
-  "frequency_assessment": "消防署110至114年各級消防機關救溺勤務記錄4,597名溺水者，5至10月2,888人，占62.8%；2025年記錄溺水1,056人、死亡631人。涵蓋非遊憩及自傷等成因，消防署也調整部分原因分類；沒有水域活動人次或暴露時間分母，不能推算戲水者或一般民眾發生率、死亡率或致死率。",
+  "frequency_assessment": "2021至2025年消防救溺勤務記錄4,597名溺水者，沒有活動曝險分母且包含非遊憩成因。",
   "statistics_assessed": [
     {
       "value": "4,597；其中5至10月2,888（62.8%）",
@@ -108,19 +127,16 @@
   ],
   "taiwan_context_assessment": "臺灣海邊、港區、溪流、河川與泳池皆可能遇到落水；先在岸上自保、呼救119，海上事故可聯絡118。水域現場、救援資源與縣市處置不同，上岸後依119派遣與當地救護處理。",
   "unresolved_questions": [
-    "消防勤務統計沒有下水活動人次或暴露時間分母，且溺水原因分類曾調整。",
-    "兒童溺水後單獨胸外按壓的直接研究資料不足；現場應以119派遣指引為準。",
-    "仍待急診醫學、消防救護或急救訓練領域獨立專業審閱。"
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "急診醫學／溺水急救",
-      "消防緊急救護",
-      "民眾急救訓練"
+    "needed": [
+      "急診醫師",
+      "緊急救護專業人員"
     ],
-    "status": "pending",
-    "reason": "本輪為AI輔助來源與正文核對，未取得具名且具資格的獨立專業審閱。"
-  }
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+  },
+  "legal_temporal_checks": []
 }

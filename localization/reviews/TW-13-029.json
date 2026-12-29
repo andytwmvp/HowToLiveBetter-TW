@@ -1,15 +1,16 @@
 {
   "id": "TW-13-029",
-  "reviewer": "ChatGPT（2026-11-24 AI輔助逐主張核對台灣官方來源、統計口徑與緊急處置；非獨立專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-24",
-  "review_due_at": "2027-02-24",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-029.md",
-  "target_sha256": "ee45a16ef6bebc43503f9f4790addd434158580be54b3e75e52e7e7cedeaade3",
+  "target_sha256": "73f6bbaf75b1538e74b5222f0375c8231b8befb4d6a3c6a8699e124d8b962966",
   "source_ids": [
     "ch13_snake_mohw",
     "ch13_snake_cdc",
-    "ch13_snake_cdc_epidemiology_2025"
+    "ch13_snake_cdc_epidemiology_2025",
+    "field_snake_vghtc_20261230"
   ],
   "source_checks": [
     {
@@ -35,16 +36,27 @@
       "supporting_passage": "疾管署疫情報導原著列出2017至2021年健保分析的4,893名抗蛇毒血清使用者及9名死亡者，0.18%分母限血清使用者。",
       "accessed_at": "2026-11-24",
       "retrieval_method": "2026-11-24直接閱讀疾管署疫情報導研究摘要與方法描述，核對研究期間、健保對象及分子分母。"
+    },
+    {
+      "source_id": "field_snake_vghtc_20261230",
+      "title": "臺中榮總護理衛教：一朝被蛇咬，照護知多少",
+      "url": "https://ihealth.vghtc.gov.tw/media/774",
+      "claim": "蛇咬應儘速就醫、移除束縛物，避免止血帶或緊密包紮；不要因暫無症狀而延誤。",
+      "supporting_passage": "核對公開來源後摘要。蛇咬應儘速就醫、移除束縛物，避免止血帶或緊密包紮；不要因暫無症狀而延誤。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
     }
   ],
-  "localization_changes": "說明疾管署抗蛇毒血清儲備名冊不是即時庫存；由同行者、119或醫療團隊電話確認接收安排，不因查名單或找藥延誤就醫。",
-  "review_method": "2026-11-24重讀正文及前次審閱，逐項核對本篇使用的來源、統計分母、求援次序和台灣情境。統計頁面無法直接讀取者明確記錄擷取限制，不以搜尋摘要冒充附件全文。",
+  "localization_changes": "釐清蛇咬後即使暫無症狀也須儘速就醫，避免緊綁或自行決定包紮方式。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "limits": [
-    "2017至2021年健保研究包含4,893名使用抗蛇毒血清者，其中9人死亡；0.18%是該治療群體的研究死亡比例，不代表所有蛇咬者或個人預後。沒有全部蛇咬的暴露分母。疾管署儲備名冊不是即時庫存，應由同行者、119或醫療團隊協助確認轉送安排。"
+    "2017至2021年健保抗蛇毒血清使用者4,893人，其中9人死亡，不能推算全部蛇咬者風險。",
+    "現場處置依119派遣與醫療人員評估，本文不能取代急救訓練。",
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "57e5cf7ccc4b65cafec85fbeffe52652a5da481d232f35c2904d451c63294508",
+  "source_reviewed_sha256": "73f6bbaf75b1538e74b5222f0375c8231b8befb4d6a3c6a8699e124d8b962966",
   "taiwan_context": "台灣農田、草叢、山徑和住家周遭蛇咬；以119、急診評估及疾管署儲備院所資訊銜接，不讓民眾自行尋藥改變送醫路線。",
-  "frequency_assessment": "2017至2021年研究為健保抗蛇毒血清使用者隊列，不能代表所有蛇咬或沒有接受血清的患者。",
+  "frequency_assessment": "2017至2021年健保抗蛇毒血清使用者4,893人，其中9人死亡，不能推算全部蛇咬者風險。",
   "statistics_assessed": [
     {
       "topic": "接受抗蛇毒血清治療者死亡比例",
@@ -65,29 +77,22 @@
     }
   ],
   "unresolved_questions": [
-    "未找到可估算全台個人發生率的同定義母數；不得由行政事件計數推算個人風險。",
-    "尚未取得獨立專業審閱。"
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "reason": "本輪為AI輔助來源與正文核對，未取得具名且具資格的獨立專業審閱。",
-    "status": "pending",
-    "scope": [
-      "急診或毒物專業醫師",
-      "到院前救護與抗蛇毒血清專業人員",
-      "醫療統計專業人員"
-    ]
+    "needed": [
+      "急診醫師",
+      "緊急救護專業人員"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
   },
   "prior_review_sha256": "d1398dee1df93ea4955d6c7613ac64b3097303f316c5b9a457e2bc7b91a8ca1d",
-  "source_bundle_path": "localization/tw-edition/sources/ch13-co-fire-cold-snake-recheck-20261124.json",
-  "source_bundle_sha256": "d7c5701a98f12d055cb2dbebd7397c74e335fb8a52a61832839b5f8baf14a46b",
+  "source_bundle_path": "localization/tw-edition/sources/field-emergency-recheck-20261230.json",
+  "source_bundle_sha256": "279d2cc1c243bf0e0666963124afac041ed650841f77764bd1dbae60eab200e6",
   "review_path": "localization/reviews/TW-13-029.json",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "57e5cf7ccc4b65cafec85fbeffe52652a5da481d232f35c2904d451c63294508",
-    "after_sha256": "ee45a16ef6bebc43503f9f4790addd434158580be54b3e75e52e7e7cedeaade3",
-    "before_reader_sha256": "7f211cfbdb7987843a80484192ac2c2b0172b34b40d8737fc3818c4fe4f71c61",
-    "after_reader_sha256": "14f5a6125e43437c9fa81cf0d33d09a68c3c23e9319e9b05d704c4531a3494d7"
-  }
+  "before_sha256": "ee45a16ef6bebc43503f9f4790addd434158580be54b3e75e52e7e7cedeaade3",
+  "after_sha256": "73f6bbaf75b1538e74b5222f0375c8231b8befb4d6a3c6a8699e124d8b962966",
+  "legal_temporal_checks": []
 }

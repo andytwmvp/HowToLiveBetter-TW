@@ -102676,6 +102676,704 @@
       "source_bundle_path": "localization/tw-edition/sources/vision-embolism-magnet-recheck-20261230.json",
       "source_bundle_sha256": "f77bf4a1ab61c3b07b915a0fc0fa691802a9fff375a4b3bd88d71f844b0921c4",
       "source_reviewed_sha256": "cef5967da42f5bd7800237e690153af0e7ff76c718d669975c351672d14560fa"
+    },
+    {
+      "id": "TW-13-018",
+      "title": "發現觸電先保護自己，遠離帶電區並通知119或台電",
+      "before_sha256": "40a543694eaf7ab6e142a9e2aef2689a637c57250c825ae3018c176a78c2f68a",
+      "after_sha256": "e1d881a1732b26c91fe516ad217e99f7f55e38e589d1520fc7629896e195cd04",
+      "prior_revision": "5d2d92404ca6f0a118b7e83ceba30b4f49d08e3e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "95cc408937422e191108a2375b4923973589712239a567a8665570ac094c6b69",
+      "prior_reviewed_at": "2026-11-29",
+      "prior_review_due_at": "2027-02-28",
+      "prior_source_reviewed_sha256": "40a543694eaf7ab6e142a9e2aef2689a637c57250c825ae3018c176a78c2f68a",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充即使看似輕微的電擊也應就醫評估，並依昏厥、胸痛、呼吸或心跳異常緊急求援；電壓不能單獨判定傷勢。",
+      "frequency_assessment": "2026年前3季重大職災感電死亡12人，沒有工時或居民曝險分母，不能推算一般觸電率。",
+      "changes": "補充即使看似輕微的電擊也應就醫評估，並依昏厥、胸痛、呼吸或心跳異常緊急求援；電壓不能單獨判定傷勢。",
+      "source_ids": [
+        "ch13_electric_taipower_service_typhoon",
+        "ch13_electric_nfa_training_safety",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr",
+        "osha_2026q3_electrocution_fatalities",
+        "field_electric_healthdirect_20261230",
+        "field_electric_merck_20261230"
+      ],
+      "previous_source_ids": [
+        "ch13_electric_taipower_service_typhoon",
+        "ch13_electric_nfa_training_safety",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr",
+        "osha_2026q3_electrocution_fatalities"
+      ],
+      "new_source_ids": [
+        "field_electric_healthdirect_20261230",
+        "field_electric_merck_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_electric_taipower_service_typhoon",
+        "ch13_electric_nfa_training_safety",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr",
+        "osha_2026q3_electrocution_fatalities"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_electric_taipower_service_typhoon",
+          "url": "https://service.taipower.com.tw/branch/files/file_pool/1/0P315608842096404797/%E9%A2%B1%E9%A2%A8%E7%81%BD%E5%BE%8C%E5%BE%A9%E9%9B%BB%E5%AE%89%E5%85%A8%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%28%E8%99%95%E9%95%B7%E6%A0%B8%E5%AE%9A%29.pdf",
+          "claim": "掉落或下垂電線即使看似無電也應視為帶電、立即遠離並通知台電1911；積水中不要行走或操作電器。",
+          "supporting_passage": "掉落或下垂電線視為帶電，遠離並撥1911；不要在積水中走動或操作電器。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接開啟台電服務網上的同一份災後復電安全PDF，核對掉落／下垂電線視為帶電、遠離並撥1911，以及積水區域的警告；原branch子網域連結回應502，改用可讀取的service.taipower.com.tw官方副本。"
+        },
+        {
+          "source_id": "ch13_electric_nfa_training_safety",
+          "url": "https://www.nfa.gov.tw/upload/pro/attachment/d1067cb0bc2248848d9c9165549ba94d.pdf",
+          "claim": "不明線路應視為高壓，潮濕或有地面導體時須提高警戒；未確認斷電前不可接近傷者。",
+          "supporting_passage": "消防署救災人員訓練教材第22章指出，不明線路應視為高壓、潮濕環境與地面導體會增加觸電危險，未確認電源切斷前不可接近傷者；教材另含僅供受訓救災人員的專業操作，不轉為民眾指示。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取消防署公開PDF，核對文件為救災人員訓練教材，第二十二章標題為「觸電救援安全指導原則」；本篇只採保持距離及先確認電源隔離的保守原則。"
+        },
+        {
+          "source_id": "ch13_firstaid_mnd",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "確認現場安全後，無反應者應確認正常呼吸；無呼吸時CPR與AED，有正常呼吸時採復原姿勢並維持呼吸道通暢。",
+          "supporting_passage": "全民安全指引「失去意識處理原則」列出撥119、確認正常呼吸、無呼吸時CPR及AED，仍有呼吸時採復原姿勢。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接讀取國防部全民安全指引官方網頁失去意識段落。"
+        },
+        {
+          "source_id": "ch13_firstaid_ntfd_cpr",
+          "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625",
+          "claim": "只有瀕死式或喘息式呼吸不是正常呼吸，應呼救、撥119並開始CPR、取得AED。",
+          "supporting_passage": "南投縣政府消防局急救教學列出瀕死式呼吸可能出現在心跳停止，並要求尋求協助、指定他人撥119及拿取AED。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接讀取南投縣政府消防局急救教學HTML；頁面標示2023-05-17發布、2023-06-20最後更新。"
+        },
+        {
+          "source_id": "osha_2026q3_electrocution_fatalities",
+          "url": "https://www.osha.gov.tw/media/offg4ues/115%E5%B9%B4%E8%BF%84%E7%AC%AC3%E5%AD%A3%E9%87%8D%E5%A4%A7%E8%81%B7%E7%81%BD%E6%AD%BB%E4%BA%A1%E7%B5%B1%E8%A8%88%E8%AA%AA%E6%98%8E.pdf?mediaDL=true",
+          "claim": "2026年前3季重大職災死亡統計附表2列出感電死亡人數12人，營造業6人、製造業3人，2025年同期11人、2024年同期16人；這是行政重大職災死亡案件數且沒有工作者或工時分母。",
+          "supporting_passage": "職安署PDF附表2第5頁列感電列：115年迄第3季全產業12、營造業6、製造業3；114年同期11、4、3；113年同期16、7、4。表下注明統計為勞動檢查機構接報、到場檢查並完成報告的死亡職災案件，少數待檢察署解剖鑑定、尚不能判定與工作相關者不列入；表內沒有工作者或工時分母。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "直接讀取職安署官方PDF；公告日期2026-11-03、附表製表日期2026-10-27，核對附表2與統計註記。"
+        },
+        {
+          "source_id": "field_electric_healthdirect_20261230",
+          "title": "澳洲 Healthdirect：電擊與電灼傷",
+          "url": "https://www.healthdirect.gov.au/accidents-and-injuries/electric-shocks-and-burns",
+          "claim": "即使電擊看似輕微也應就醫評估；昏厥、呼吸或心跳異常需緊急救援。澳洲電話不適用台灣。",
+          "supporting_passage": "核對公開來源後摘要。即使電擊看似輕微也應就醫評估；昏厥、呼吸或心跳異常需緊急救援。澳洲電話不適用台灣。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
+        },
+        {
+          "source_id": "field_electric_merck_20261230",
+          "title": "Merck Manual 專業版：電傷",
+          "url": "https://www.merckmanuals.com/professional/injuries-poisoning/electrical-and-lightning-injuries/electrical-injuries",
+          "claim": "電傷程度與電流路徑、時間等有關；外觀不一定反映內部傷害，檢查依臨床風險決定。",
+          "supporting_passage": "核對公開來源後摘要。電傷程度與電流路徑、時間等有關；外觀不一定反映內部傷害，檢查依臨床風險決定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "kind": "administrative_fatality_case_count",
+          "value": 12,
+          "unit": "人",
+          "period": "2026-01-01至2026-09-30",
+          "scope": "台灣全國",
+          "population": "勞動檢查機構接獲通報、到場檢查並完成報告的重大職災死亡案件",
+          "numerator": 12,
+          "denominator": null,
+          "event_definition": "職安署重大職災死亡統計附表2中的事故類型「感電」",
+          "data_type": "主管機關行政死亡案件數，不是抽樣估計或發生率",
+          "industry_breakdown": {
+            "營造業": 6,
+            "製造業": 3
+          },
+          "same_period_comparators": [
+            {
+              "period": "2025-01-01至2025-09-30",
+              "value": 11,
+              "unit": "人"
+            },
+            {
+              "period": "2024-01-01至2024-09-30",
+              "value": 16,
+              "unit": "人"
+            }
+          ],
+          "source_ids": [
+            "osha_2026q3_electrocution_fatalities"
+          ],
+          "accessed_at": "2026-11-29",
+          "limitations": "統計只計入接獲通報、到場檢查並完成報告的重大職災死亡案件；少數待檢察署解剖鑑定、尚不能判定是否與工作相關的案件未列入。沒有工作者或工時分母，不代表全部電氣事故、非致死電傷、住家觸電或一般居民個人風險。 這些案件數不能換算為發生率或個人風險。"
+        },
+        {
+          "kind": "frequency_not_estimated",
+          "value": null,
+          "unit": null,
+          "period": null,
+          "scope": "台灣一般居民及所有電氣事故",
+          "population": "一般居民觸電、電傷及不同電壓致死風險",
+          "numerator": null,
+          "denominator": null,
+          "event_definition": "未取得涵蓋職業與非職業事件、具全國一致定義及曝險分母的統計",
+          "data_type": "現有職安署資料是重大職災死亡案件數，與一般居民觸電發生率不同",
+          "source_ids": [
+            "osha_2026q3_electrocution_fatalities"
+          ],
+          "accessed_at": "2026-11-29",
+          "limitations": "目前沒有全國一致事件定義及一般居民曝險分母，無法估算一般居民或個人觸電、電傷與不同電壓致死風險；不得將重大職災死亡件數換算為發生率或個人風險。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "2026年前3季重大職災感電死亡12人，沒有工時或居民曝險分母，不能推算一般觸電率。",
+        "現場處置依119派遣與醫療人員評估，本文不能取代急救訓練。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "急診醫師",
+          "緊急救護專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-018.json",
+      "review_sha256": "991b2e87559438b80f60d23b82c8581609954f2da6fb156800b28b771b7eb687",
+      "source_bundle_path": "localization/tw-edition/sources/field-emergency-recheck-20261230.json",
+      "source_bundle_sha256": "279d2cc1c243bf0e0666963124afac041ed650841f77764bd1dbae60eab200e6",
+      "source_reviewed_sha256": "e1d881a1732b26c91fe516ad217e99f7f55e38e589d1520fc7629896e195cd04"
+    },
+    {
+      "id": "TW-13-023",
+      "title": "高溫不適先移到陰涼處；意識改變立即降溫並撥119",
+      "before_sha256": "d4408aeb628b3e18e824161246f8fc64d0a611d7347242cc514718b801179c69",
+      "after_sha256": "09bfbb596baee81281dbd399956ee38fb4c6ed4f2ea94c23a20ea9f7bdcc934f",
+      "prior_revision": "5d2d92404ca6f0a118b7e83ceba30b4f49d08e3e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b0e3f763ab138e86b3c9700acbdd2dd05db93785c944e2f7780428706526e6bd",
+      "prior_reviewed_at": "2026-11-30",
+      "prior_review_due_at": "2027-02-28",
+      "prior_source_reviewed_sha256": "d4408aeb628b3e18e824161246f8fc64d0a611d7347242cc514718b801179c69",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充意識改變時持續主動降溫，並說明浸泡須有人全程維持口鼻離水，無法確保呼吸道時改淋水搧風。",
+      "frequency_assessment": "2026年熱傷害監測僅至10月26日且涵蓋部分院所；人次不是個人發生率。",
+      "changes": "補充意識改變時持續主動降溫，並說明浸泡須有人全程維持口鼻離水，無法確保呼吸道時改淋水搧風。",
+      "source_ids": [
+        "ch13_heat_firstaid_20261130",
+        "ch13_heat_niosh_20261104",
+        "ch13_heat_dataset_20261104",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr",
+        "ch13_heat_workplace_guideline_20261130",
+        "ch13_heat_workplace_law_20261130",
+        "ch13_heat_workplace_tool_20261130",
+        "ch13_heat_occupational_fatalities_20261130",
+        "field_firstaid_aha_2025"
+      ],
+      "previous_source_ids": [
+        "ch13_heat_firstaid_20261130",
+        "ch13_heat_niosh_20261104",
+        "ch13_heat_dataset_20261104",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr",
+        "ch13_heat_workplace_guideline_20261130",
+        "ch13_heat_workplace_law_20261130",
+        "ch13_heat_workplace_tool_20261130",
+        "ch13_heat_occupational_fatalities_20261130"
+      ],
+      "new_source_ids": [
+        "field_firstaid_aha_2025"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_heat_firstaid_20261130",
+        "ch13_heat_niosh_20261104",
+        "ch13_heat_dataset_20261104",
+        "ch13_firstaid_mnd",
+        "ch13_firstaid_ntfd_cpr",
+        "ch13_heat_workplace_guideline_20261130",
+        "ch13_heat_workplace_law_20261130",
+        "ch13_heat_workplace_tool_20261130",
+        "ch13_heat_occupational_fatalities_20261130"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_heat_firstaid_20261130",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=577&pid=10751&sid=10744",
+          "claim": "熱傷害應移至陰涼處並降溫；意識不清或劇烈痙攣要立即求援119、維持呼吸道；意識不清不可飲水。",
+          "supporting_passage": "國健署急救頁顯示更新2026-01-21；第441至448行列蔭涼、脫衣、散熱、喝水、送醫，指出昏迷或劇烈痙攣須求援119、維持呼吸道及持續降溫，飲水需意識清楚。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "直接讀取sid=10744官方HTML；先前sid=18379本輪直接讀取逾時，未以搜尋摘要代替本次可直接讀取的官方急救正文。"
+        },
+        {
+          "source_id": "ch13_heat_niosh_20261104",
+          "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+          "claim": "熱中暑可有混亂、意識改變、昏厥或抽搐；應呼叫緊急醫療、留人陪同、移至涼處並快速降溫。",
+          "supporting_passage": "NIOSH頁面2026-03-03版第34至60行列意識改變、失去意識、抽搐等警訊，以及呼叫緊急醫療、陪同、移至陰涼處和冷水、濕布降溫；美國911不套用於台灣。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接閱讀NIOSH官方HTML；只取一般急救原則，台灣求助仍使用119。"
+        },
+        {
+          "source_id": "ch13_heat_dataset_20261104",
+          "url": "https://data.gov.tw/dataset/157637",
+          "claim": "官方熱傷害監測資料包含部分院所的多類熱影響就醫人次；資源截至2026-10-26，直接下載CSV並重算三個期間的人次。",
+          "supporting_passage": "data.gov.tw說明未涵蓋所有醫療院所，診斷按ICD-9-CM熱及光影響與過熱兩大類；資源截至1151026、metadata於2026-10-29更新。2026-11-30重新下載CSV 967225 bytes、SHA-256 de59b386382753110b1b0be3ded3debba2102661385b614a0e6921af11ae76b8、29308列，加總2024年3942、2025年3496、2026年1月1日至10月26日2919人次。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接讀取政府資料開放平台metadata、下載並以Big5解析官方CSV；未把人次轉成病例、發生率或個人機率。"
+        },
+        {
+          "source_id": "ch13_firstaid_mnd",
+          "url": "https://prepare.mnd.gov.tw/casualty-care-procedures",
+          "claim": "無反應者呼叫119並確認正常呼吸；沒有正常呼吸時開始CPR並取得AED。",
+          "supporting_passage": "國防部全民安全指引第154至180行說明呼叫119、檢查正常呼吸、無呼吸時CPR/AED及仍有呼吸時維持呼吸道的復原姿勢。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接讀取國防部全民安全指引官方HTML相關段落。"
+        },
+        {
+          "source_id": "ch13_firstaid_ntfd_cpr",
+          "url": "https://www.ntfd.gov.tw/index.php?act=article&code=detail&ids=625",
+          "claim": "只有瀕死式或喘息式呼吸不是正常呼吸，須求助、撥119並開始CPR/AED。",
+          "supporting_passage": "南投縣政府消防局頁面標示2023-05-17發布、第38至50行說明呼吸判讀、瀕死式呼吸、119及CPR/AED。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接讀取地方消防機關官方HTML。"
+        },
+        {
+          "source_id": "ch13_heat_workplace_guideline_20261130",
+          "url": "https://www.osha.gov.tw/48110/48713/48735/60221/post",
+          "claim": "戶外與移動工作者可用所在地風險工具查詢高溫風險，並預先安排休息、飲水、降溫與通報。",
+          "supporting_passage": "職安署第三版指引頁面第41至49行指出以中央氣象署各地溫濕度查風險等級，外送與道路移動工作可使用對外開放或合作場所休息、補水與即時健康通報；網頁更新114-06-23，指引第三版114-06-20。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接讀取職安署指引第三版官方頁面與標示日期。"
+        },
+        {
+          "source_id": "ch13_heat_workplace_law_20261130",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+          "claim": "現行第324條之6要求依天候採取戶外熱疾病措施；第303條之1第4級以上須設遮陽、降溫、休息處及飲水，例外須同時符合短暫作業或設置困難且已採第324條之6措施；第326條之1涉及自營作業者；第303條之1於2024-08-01生效。",
+          "supporting_passage": "現行法規第303條之1、第324條之6及第326條之1列於第3259行附近及第303條之1章節；第328條說本規則自發布日施行，113-08-01發布修正中僅第227-1條延後至114-01-01；第303-1不在延後清單。法規整編至115-11-20。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接閱讀全國法規資料庫現行規則全文及第303條之1、第324條之6、第326條之1、第328條；與職安署2024-08-01修法公告及2025指引交叉確認。"
+        },
+        {
+          "source_id": "ch13_heat_workplace_tool_20261130",
+          "url": "https://hiosha.osha.gov.tw/",
+          "claim": "職安署公開高氣溫作業防護資訊網供按所在地查詢熱危害等級。",
+          "supporting_passage": "2026-11-30直接HTTP回應為200，轉址至content/info/heat1.aspx，頁面標題為「高氣溫作業防護資訊網 | 熱危害風險等級查詢計算」；用途由職安署第三版指引交叉證實。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "Python urllib直接GET確認HTTP 200、最終網址及HTML標題；未完成互動功能或各地資料正確性測試。"
+        },
+        {
+          "source_id": "ch13_heat_occupational_fatalities_20261130",
+          "url": "https://www.mol.gov.tw/media/tc2xys/%E9%99%84%E8%A1%A82.pdf?mediaDL=true",
+          "claim": "民國114年重大職災死亡統計將4人列為「與高溫、低溫之接觸」，民國113年為0；該欄同時涵蓋高低溫且只統計受調查死亡案件。",
+          "supporting_passage": "勞動部官方PDF附表2列114年全產業4、營造2、製造0；113年全產業0。PDF末註界定母體為勞檢機構接獲職災通報後到場檢查並撰寫報告的死亡職災案件，少數待檢察署鑑定案件未列入。",
+          "accessed_at": "2026-11-30",
+          "retrieval_method": "2026-11-30直接閱讀勞動部官方PDF附表2及母體限制；將高低溫合併分類保留原貌，不改稱為熱傷害單一診斷。"
+        },
+        {
+          "source_id": "field_firstaid_aha_2025",
+          "title": "美國心臟協會：急救指引",
+          "url": "https://cpr.heart.org/en/resuscitation-science/first-aid-guidelines/first-aid/",
+          "claim": "第8.3節提醒溺水後不要以腹部或胸部推擠排水；第8.2節說明熱中暑須求援及安全主動降溫。",
+          "supporting_passage": "核對公開來源後摘要。第8.3節提醒溺水後不要以腹部或胸部推擠排水；第8.2節說明熱中暑須求援及安全主動降溫。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "kind": "monitored_medical_visits",
+          "value": 3942,
+          "unit": "納入院所熱傷害監測就醫人次",
+          "period": "2024-01-01至2024-12-31",
+          "scope": "國健署即時疫情監視及預警系統之納入院所",
+          "population": "資料集中列計的熱急症就醫人次",
+          "numerator": 3942,
+          "denominator": null,
+          "denominator_definition": null,
+          "event_definition": "ICD-9-CM熱及光之影響、過熱兩大類監測就醫紀錄",
+          "data_type": "行政監測CSV之SUM_of_count加總",
+          "source_id": "ch13_heat_dataset_20261104",
+          "accessed_at": "2026-11-30",
+          "limitations": "未涵蓋所有院所，非唯一患者、非全國總數；無人口或曝險分母，不能換算個人發生率。"
+        },
+        {
+          "kind": "monitored_medical_visits",
+          "value": 3496,
+          "unit": "納入院所熱傷害監測就醫人次",
+          "period": "2025-01-01至2025-12-31",
+          "scope": "國健署即時疫情監視及預警系統之納入院所",
+          "population": "資料集中列計的熱急症就醫人次",
+          "numerator": 3496,
+          "denominator": null,
+          "denominator_definition": null,
+          "event_definition": "ICD-9-CM熱及光之影響、過熱兩大類監測就醫紀錄",
+          "data_type": "行政監測CSV之SUM_of_count加總",
+          "source_id": "ch13_heat_dataset_20261104",
+          "accessed_at": "2026-11-30",
+          "limitations": "未涵蓋所有院所，非唯一患者、非全國總數；無人口或曝險分母，不能換算個人發生率。"
+        },
+        {
+          "kind": "monitored_medical_visits",
+          "value": 2919,
+          "unit": "納入院所熱傷害監測就醫人次",
+          "period": "2026-01-01至2026-10-26",
+          "scope": "國健署即時疫情監視及預警系統之納入院所",
+          "population": "資料集中列計的熱急症就醫人次",
+          "numerator": 2919,
+          "denominator": null,
+          "denominator_definition": null,
+          "event_definition": "ICD-9-CM熱及光之影響、過熱兩大類監測就醫紀錄",
+          "data_type": "行政監測CSV之SUM_of_count加總；未滿全年",
+          "source_id": "ch13_heat_dataset_20261104",
+          "accessed_at": "2026-11-30",
+          "limitations": "未涵蓋所有院所，非唯一患者、非全國總數；期間未滿全年，無人口或曝險分母。"
+        },
+        {
+          "kind": "occupational_fatalities_by_hazard_class",
+          "value": 4,
+          "unit": "重大職災死亡人數（人）",
+          "period": "2025-01-01至2025-12-31（民國114年）",
+          "scope": "台灣全產業重大職業災害死亡調查案件",
+          "population": "勞檢機構接獲職災通報後到場檢查並撰寫報告的死亡職災案件",
+          "numerator": 4,
+          "denominator": null,
+          "denominator_definition": null,
+          "event_definition": "災害類型分類「與高溫、低溫之接觸」；分類同時包含高溫與低溫，不是熱傷害單一診斷。",
+          "data_type": "勞動檢查機構通報後調查之死亡案件行政統計",
+          "source_id": "ch13_heat_occupational_fatalities_20261130",
+          "accessed_at": "2026-11-30",
+          "limitations": "只計重大死亡案件，非所有熱傷害或職業疾病，無受曝工作者或工時分母；少數待司法鑑定案件未列入。"
+        },
+        {
+          "kind": "occupational_fatalities_by_hazard_class",
+          "value": 0,
+          "unit": "重大職災死亡人數（人）",
+          "period": "2024-01-01至2024-12-31（民國113年）",
+          "scope": "台灣全產業重大職業災害死亡調查案件",
+          "population": "勞檢機構接獲職災通報後到場檢查並撰寫報告的死亡職災案件",
+          "numerator": 0,
+          "denominator": null,
+          "denominator_definition": null,
+          "event_definition": "災害類型分類「與高溫、低溫之接觸」；分類同時包含高溫與低溫，不是熱傷害單一診斷。",
+          "data_type": "勞動檢查機構通報後調查之死亡案件行政統計",
+          "source_id": "ch13_heat_occupational_fatalities_20261130",
+          "accessed_at": "2026-11-30",
+          "limitations": "只計重大死亡案件，非所有熱傷害或職業疾病，無受曝工作者或工時分母；少數待司法鑑定案件未列入。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "2026年熱傷害監測僅至10月26日且涵蓋部分院所；人次不是個人發生率。",
+        "現場處置依119派遣與醫療人員評估，本文不能取代急救訓練。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "急診醫師",
+          "緊急救護專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-023.json",
+      "review_sha256": "93b2034539fdb375ab53ca514dbc00cce1fa3cab034de21532c84aa735c46e3c",
+      "source_bundle_path": "localization/tw-edition/sources/field-emergency-recheck-20261230.json",
+      "source_bundle_sha256": "279d2cc1c243bf0e0666963124afac041ed650841f77764bd1dbae60eab200e6",
+      "source_reviewed_sha256": "09bfbb596baee81281dbd399956ee38fb4c6ed4f2ea94c23a20ea9f7bdcc934f"
+    },
+    {
+      "id": "TW-13-025",
+      "title": "看到有人溺水，先求援並從岸上伸手或拋浮具",
+      "before_sha256": "d047f1652c7ed3f9f9ecb9dd08241704c5a34b3236186b985ef1b9452ab1f46f",
+      "after_sha256": "cd4650fd0113365cab4b64825c4b240101bd90ae5380d402f0d8b17ebfe1856d",
+      "prior_revision": "5d2d92404ca6f0a118b7e83ceba30b4f49d08e3e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "38af4f009ff3681d01e319c697228d053782ba59df7bb01fff6cb5a2709a4dae",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_due_at": "2027-02-22",
+      "prior_source_reviewed_sha256": "d047f1652c7ed3f9f9ecb9dd08241704c5a34b3236186b985ef1b9452ab1f46f",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充溺水後不可為排水而推擠腹部或胸部，並說明使用AED前快速擦乾胸部。",
+      "frequency_assessment": "2021至2025年消防救溺勤務記錄4,597名溺水者，沒有活動曝險分母且包含非遊憩成因。",
+      "changes": "補充溺水後不可為排水而推擠腹部或胸部，並說明使用AED前快速擦乾胸部。",
+      "source_ids": [
+        "ch13_drown_wda",
+        "retro_drown_nfa_2025",
+        "retro_drown_taipei_care",
+        "ch13_sem_drowning_resuscitation_20260430",
+        "ch13_aha_drowning_cpr_2025",
+        "field_firstaid_aha_2025",
+        "field_aed_vghtpe_20261230"
+      ],
+      "previous_source_ids": [
+        "ch13_drown_wda",
+        "retro_drown_nfa_2025",
+        "retro_drown_taipei_care",
+        "ch13_sem_drowning_resuscitation_20260430",
+        "ch13_aha_drowning_cpr_2025"
+      ],
+      "new_source_ids": [
+        "field_firstaid_aha_2025",
+        "field_aed_vghtpe_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_drown_wda",
+        "retro_drown_nfa_2025",
+        "retro_drown_taipei_care",
+        "ch13_sem_drowning_resuscitation_20260430",
+        "ch13_aha_drowning_cpr_2025"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_drown_wda",
+          "title": "勞動部：2026年救溺五步多語宣導",
+          "url": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb39b0f39b7019b118405f00bd5",
+          "claim": "臺灣救溺先自保並呼救，使用延伸物或漂浮物，避免未受訓者貿然下水。",
+          "supporting_passage": "勞動力發展署於2026-11-22更新頁面列「叫叫伸拋划，救溺先自保」，依序呼救、打119／118、伸物、拋浮具；明示勿貿然下水。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "2026-11-22直接讀取勞動力發展署宣導HTML及中文內容；不以多語宣導資料取代救援訓練。"
+        },
+        {
+          "source_id": "retro_drown_nfa_2025",
+          "title": "消防署：2025水域事故救援統計分析",
+          "url": "https://mag.nfa.gov.tw/article.php?id=4128",
+          "claim": "消防署2021至2025年救溺勤務記錄4,597名溺水者；2025年1,056人、死亡631人，資料含非遊憩成因及其他類。",
+          "supporting_passage": "消防署2026-08-31統計分析列110至114年逐年溺水與死亡人數、2025溪河及海邊人數，並說明自殺／其他原因分類調整；此為消防勤務行政統計。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "2026-11-22直接讀取內政部消防署官方HTML統計分析的逐年數據及分類說明；沒有活動暴露分母，不把件數解讀為個人風險。"
+        },
+        {
+          "source_id": "retro_drown_taipei_care",
+          "title": "臺北市消防局：溺水獲救後送醫",
+          "url": "https://www.119.gov.taipei/News_Content.aspx?n=6EEFD6ACA51B8E33&s=3B5D9F8767B3E60C&sms=87415A8B9CE81B16",
+          "claim": "溺水者獲救後檢查意識與呼吸；開始自行呼吸仍需保持溫暖並送醫。",
+          "supporting_passage": "臺北市消防局FAQ於115-11-12更新：安全移出水面後檢查意識及呼吸；無意識及呼吸時立即CPR；開始自行呼吸後採復甦姿勢、保暖；所有獲救者送醫治療。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "2026-11-22直接讀取臺北市消防局FAQ及頁面更新日期；此為臺北地方消防衛教，其他縣市依119派遣及現場救護人員指示。"
+        },
+        {
+          "source_id": "ch13_sem_drowning_resuscitation_20260430",
+          "title": "台灣急診醫學會：溺水急救：從院前處置到急診照護（2026）",
+          "url": "https://www.sem.org.tw/EJournal/Detail/770",
+          "claim": "溺水後缺氧是主要機轉；無反應或無正常呼吸時，急救需包含按壓與通氣且不得等AED才開始。",
+          "supporting_passage": "臺灣急診醫學會2026-04-30刊登文章第2頁院前處置段落，說明獲救後無意識或正常呼吸時應盡速壓胸及通氣；不得等待AED而延誤急救。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "2026-11-22直接閱讀臺灣急診醫學會HTML刊文日期、作者與院前處置正文；未把醫院內處置擴大為民眾步驟。"
+        },
+        {
+          "source_id": "ch13_aha_drowning_cpr_2025",
+          "title": "美國心臟協會：2025年CPR與緊急心血管照護指引，第10部分（溺水）",
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/",
+          "claim": "2025指引支持溺水CPR同時包括吹氣及按壓；無法吹氣時按壓是備援，並先於AED。",
+          "supporting_passage": "AHA第11.5節建議成人及兒童溺水後CPR包括吹氣和胸外按壓；無法、不願或未受訓提供吹氣者可做胸外按壓，兒童建議等級較弱；第11.6節要求含吹氣CPR先於AED。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "2026-11-22直接閱讀AHA 2025官方指引HTML第11.5、11.6節及成人／兒童建議強度；美國指引僅供臨床證據，臺灣電話及派遣仍用119。"
+        },
+        {
+          "source_id": "field_firstaid_aha_2025",
+          "title": "美國心臟協會：急救指引",
+          "url": "https://cpr.heart.org/en/resuscitation-science/first-aid-guidelines/first-aid/",
+          "claim": "第8.3節提醒溺水後不要以腹部或胸部推擠排水；第8.2節說明熱中暑須求援及安全主動降溫。",
+          "supporting_passage": "核對公開來源後摘要。第8.3節提醒溺水後不要以腹部或胸部推擠排水；第8.2節說明熱中暑須求援及安全主動降溫。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
+        },
+        {
+          "source_id": "field_aed_vghtpe_20261230",
+          "title": "臺北榮總護理部：自動體外電擊器",
+          "url": "https://ihealth.vghtpe.gov.tw/media/328",
+          "claim": "勿在水中使用AED，胸部潮濕時快速擦乾；依語音指示操作。",
+          "supporting_passage": "核對公開來源後摘要。勿在水中使用AED，胸部潮濕時快速擦乾；依語音指示操作。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "value": "4,597；其中5至10月2,888（62.8%）",
+          "unit": "消防救溺勤務記錄溺水人數；月份人數占五年記錄人數比率",
+          "period": "2021至2025年（民國110至114年）",
+          "geographic_scope": "臺灣全國各級消防機關轄內救溺勤務",
+          "population": "消防機關救溺勤務記錄溺水者，涵蓋不同成因",
+          "numerator": "五年記錄4,597人；其中5至10月2,888人",
+          "denominator": "62.8%計算為2,888／4,597名勤務記錄溺水者；沒有全部水域活動者分母。",
+          "denominator_definition": "五至十月占比的分母只是消防勤務記錄人數，不是下水人次、活動者或暴露時數。",
+          "event_definition": "內政部消防署彙整各級消防機關執行救溺勤務所記錄的溺水者及月份",
+          "data_type": "消防行政救援勤務統計",
+          "source_id": "retro_drown_nfa_2025",
+          "accessed_at": "2026-11-22",
+          "limitations": "包含非遊憩成因及自殺、原因未明案件；消防署調整部分原因分類，跨年原因類別不可直接等同；無活動暴露分母，不能估一般民眾或戲水者個人風險。"
+        },
+        {
+          "value": "2025年溺水者1,056人、死亡631人",
+          "unit": "消防救溺勤務記錄之溺水人數及死亡人數",
+          "period": "2025年（民國114年）",
+          "geographic_scope": "臺灣全國各級消防機關轄內救溺勤務",
+          "population": "消防機關勤務記錄溺水者及死亡者，涵蓋不同成因",
+          "numerator": "溺水者1,056人，其中記錄死亡631人",
+          "denominator": null,
+          "denominator_definition": "消防署統計未提供下水人次、活動時數或全人口暴露分母。",
+          "event_definition": "各級消防機關2025年執行救溺勤務記錄之溺水事件人數與死亡人數",
+          "data_type": "消防行政救援勤務統計",
+          "source_id": "retro_drown_nfa_2025",
+          "accessed_at": "2026-11-22",
+          "limitations": "死亡人數不是致死率或特定原因死亡數；統計包含不同成因且無活動暴露分母，不能換算戲水或個人機率。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "2021至2025年消防救溺勤務記錄4,597名溺水者，沒有活動曝險分母且包含非遊憩成因。",
+        "現場處置依119派遣與醫療人員評估，本文不能取代急救訓練。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "急診醫師",
+          "緊急救護專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-025.json",
+      "review_sha256": "ef48ea88e9ecba78511fe867a416b80895a359ddf5905f4e38835ec8775a8e5e",
+      "source_bundle_path": "localization/tw-edition/sources/field-emergency-recheck-20261230.json",
+      "source_bundle_sha256": "279d2cc1c243bf0e0666963124afac041ed650841f77764bd1dbae60eab200e6",
+      "source_reviewed_sha256": "cd4650fd0113365cab4b64825c4b240101bd90ae5380d402f0d8b17ebfe1856d"
+    },
+    {
+      "id": "TW-13-029",
+      "title": "臺灣郊野遭蛇咬：保持冷靜、移除飾品並儘速就醫",
+      "before_sha256": "ee45a16ef6bebc43503f9f4790addd434158580be54b3e75e52e7e7cedeaade3",
+      "after_sha256": "73f6bbaf75b1538e74b5222f0375c8231b8befb4d6a3c6a8699e124d8b962966",
+      "prior_revision": "5d2d92404ca6f0a118b7e83ceba30b4f49d08e3e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a7486f95237c713b5f6b975ef5754a7d9d51dfff9876b537e04693df59d60358",
+      "prior_reviewed_at": "2026-11-24",
+      "prior_review_due_at": "2027-02-24",
+      "prior_source_reviewed_sha256": "57e5cf7ccc4b65cafec85fbeffe52652a5da481d232f35c2904d451c63294508",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "釐清蛇咬後即使暫無症狀也須儘速就醫，避免緊綁或自行決定包紮方式。",
+      "frequency_assessment": "2017至2021年健保抗蛇毒血清使用者4,893人，其中9人死亡，不能推算全部蛇咬者風險。",
+      "changes": "釐清蛇咬後即使暫無症狀也須儘速就醫，避免緊綁或自行決定包紮方式。",
+      "source_ids": [
+        "ch13_snake_mohw",
+        "ch13_snake_cdc",
+        "ch13_snake_cdc_epidemiology_2025",
+        "field_snake_vghtc_20261230"
+      ],
+      "previous_source_ids": [
+        "ch13_snake_mohw",
+        "ch13_snake_cdc",
+        "ch13_snake_cdc_epidemiology_2025"
+      ],
+      "new_source_ids": [
+        "field_snake_vghtc_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_snake_mohw",
+        "ch13_snake_cdc",
+        "ch13_snake_cdc_epidemiology_2025"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_snake_mohw",
+          "url": "https://www.mohw.gov.tw/cp-16-83220-1.html",
+          "claim": "衛福部刊載疾管署蛇咬五要五不，包含儘速就醫、不切割傷口、不口吸毒液、不冰敷及避免不當緊縛。",
+          "supporting_passage": "衛福部官方刊載疾管署蛇咬傷處置五要五不原則。",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀衛福部官方蛇咬傷指引，核對就醫與禁忌處置。"
+        },
+        {
+          "source_id": "ch13_snake_cdc",
+          "url": "https://www.cdc.gov.tw/Category/MPage/l_z6ZKErZJ063m6OV_8nXQ",
+          "claim": "疾管署抗蛇毒血清儲備資訊是定時彙整資料，不是即時庫存保證；須由同行者、119或醫療團隊確認接收安排。",
+          "supporting_passage": "疾管署資訊頁說明抗蛇毒血清儲備點及資料更新方式；不支持將名冊視為即時庫存。",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀疾管署抗蛇毒血清資訊頁，核對儲備名冊與資料時效說明。"
+        },
+        {
+          "source_id": "ch13_snake_cdc_epidemiology_2025",
+          "url": "https://www.cdc.gov.tw/EpidemicTheme/Detail/zKNFqsVWxUoUqE6fyhmBNA?archiveId=Xu-aa4F7P4FvCh302lxKlA",
+          "claim": "疾管署2017至2021年健保資料研究包含4,893名使用抗蛇毒血清者，其中9人死亡；0.18%是該治療群體的死亡比例，不是全部蛇咬者死亡率或個人風險。",
+          "supporting_passage": "疾管署疫情報導原著列出2017至2021年健保分析的4,893名抗蛇毒血清使用者及9名死亡者，0.18%分母限血清使用者。",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀疾管署疫情報導研究摘要與方法描述，核對研究期間、健保對象及分子分母。"
+        },
+        {
+          "source_id": "field_snake_vghtc_20261230",
+          "title": "臺中榮總護理衛教：一朝被蛇咬，照護知多少",
+          "url": "https://ihealth.vghtc.gov.tw/media/774",
+          "claim": "蛇咬應儘速就醫、移除束縛物，避免止血帶或緊密包紮；不要因暫無症狀而延誤。",
+          "supporting_passage": "核對公開來源後摘要。蛇咬應儘速就醫、移除束縛物，避免止血帶或緊密包紮；不要因暫無症狀而延誤。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "接受抗蛇毒血清治療者死亡比例",
+          "value": "4,893名使用者中9人死亡（0.18%）",
+          "unit": "治療隊列人數與隊列內死亡比例",
+          "period": "2017至2021年",
+          "scope": "臺灣健保資料研究",
+          "population": "健保資料中因蛇咬傷而使用抗蛇毒血清的患者；不含未使用血清者及未就醫者。",
+          "numerator": 9,
+          "denominator": 4893,
+          "denominator_definition": "4,893名研究期間使用抗蛇毒血清的健保患者。",
+          "event_definition": "研究記錄的抗蛇毒血清使用患者死亡結局；0.18%為9/4,893。",
+          "data_type": "全國健保申報資料回溯研究，不是所有蛇咬通報或暴露監測。",
+          "source_id": "ch13_snake_cdc_epidemiology_2025",
+          "accessed_at": "2026-11-24",
+          "checked_at": "2026-11-24",
+          "limitations": "僅限接受血清治療者，不能代表全部蛇咬者或未治療患者，也不能換算被蛇咬機率、每次暴露死亡率或個人預後。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "2017至2021年健保抗蛇毒血清使用者4,893人，其中9人死亡，不能推算全部蛇咬者風險。",
+        "現場處置依119派遣與醫療人員評估，本文不能取代急救訓練。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "急診醫師",
+          "緊急救護專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-029.json",
+      "review_sha256": "3a57624ffe4eddab8dc5e2c6f675dd351d60aba5fd9c8bf156634b6932af014b",
+      "source_bundle_path": "localization/tw-edition/sources/field-emergency-recheck-20261230.json",
+      "source_bundle_sha256": "279d2cc1c243bf0e0666963124afac041ed650841f77764bd1dbae60eab200e6",
+      "source_reviewed_sha256": "73f6bbaf75b1538e74b5222f0375c8231b8befb4d6a3c6a8699e124d8b962966"
     }
   ],
   "reader_copy_cleanups": [

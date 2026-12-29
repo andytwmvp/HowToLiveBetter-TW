@@ -1,11 +1,11 @@
 {
   "id": "TW-13-018",
-  "reviewer": "ChatGPT（AI輔助台灣情境與來源逐主張再核對，非獨立醫療、急救、電氣或職安專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-29",
-  "review_due_at": "2027-02-28",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-018.md",
-  "target_sha256": "40a543694eaf7ab6e142a9e2aef2689a637c57250c825ae3018c176a78c2f68a",
+  "target_sha256": "e1d881a1732b26c91fe516ad217e99f7f55e38e589d1520fc7629896e195cd04",
   "prior_revision": "20a6bbd332859e72949b3cb2982679671d64b0fc",
   "prior_review_sha256": "c3d0e2ec29067cf3ac2447b8223914122ec0ae241fd025b0754187b75dbd2517",
   "prior_reviewed_at": "2026-11-04",
@@ -50,12 +50,30 @@
       "supporting_passage": "職安署PDF附表2第5頁列感電列：115年迄第3季全產業12、營造業6、製造業3；114年同期11、4、3；113年同期16、7、4。表下注明統計為勞動檢查機構接報、到場檢查並完成報告的死亡職災案件，少數待檢察署解剖鑑定、尚不能判定與工作相關者不列入；表內沒有工作者或工時分母。",
       "accessed_at": "2026-11-29",
       "retrieval_method": "直接讀取職安署官方PDF；公告日期2026-11-03、附表製表日期2026-10-27，核對附表2與統計註記。"
+    },
+    {
+      "source_id": "field_electric_healthdirect_20261230",
+      "title": "澳洲 Healthdirect：電擊與電灼傷",
+      "url": "https://www.healthdirect.gov.au/accidents-and-injuries/electric-shocks-and-burns",
+      "claim": "即使電擊看似輕微也應就醫評估；昏厥、呼吸或心跳異常需緊急救援。澳洲電話不適用台灣。",
+      "supporting_passage": "核對公開來源後摘要。即使電擊看似輕微也應就醫評估；昏厥、呼吸或心跳異常需緊急救援。澳洲電話不適用台灣。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
+    },
+    {
+      "source_id": "field_electric_merck_20261230",
+      "title": "Merck Manual 專業版：電傷",
+      "url": "https://www.merckmanuals.com/professional/injuries-poisoning/electrical-and-lightning-injuries/electrical-injuries",
+      "claim": "電傷程度與電流路徑、時間等有關；外觀不一定反映內部傷害，檢查依臨床風險決定。",
+      "supporting_passage": "核對公開來源後摘要。電傷程度與電流路徑、時間等有關；外觀不一定反映內部傷害，檢查依臨床風險決定。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源公開頁面，核對適用範圍。"
     }
   ],
-  "localization_changes": "讀者正文以台灣常見的颱風後掉落電線、潮濕積水、住家與施工場所情境說明安全處置；統計只補充職業重大死亡案件，沒有把工作者行政案件數換算為居民發生率。",
-  "review_method": "重讀原作固定ID、最新台灣正文、2026-11-04 review及其來源；直接核對台電災後復電PDF、消防署觸電救援訓練教材、國防部全民安全指引、南投縣消防局CPR/AED頁面及職安署2026年前3季官方統計PDF。逐項核對來源支持主張與適用對象，並檢查統計範圍、事件定義、同期值及缺少的曝險分母。",
+  "localization_changes": "補充即使看似輕微的電擊也應就醫評估，並依昏厥、胸痛、呼吸或心跳異常緊急求援；電壓不能單獨判定傷勢。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "taiwan_context": "重核台灣住家電器、浴室、臨時電源、施工場所、地下室積水與颱風後掉落電線的救援情境；先保護救援者並保持距離，安全斷電須由可在乾燥安全處操作的人員進行，傷患由119處理，掉落或外露電線由台電1911派員。",
-  "frequency_assessment": "職安署2026年前3季重大職災死亡行政統計的事故類型「感電」有12名死亡者（營造業6、製造業3），同期間2025年11人、2024年16人；統計沒有工作者或工時分母，且少數待解剖鑑定、不能確認工作關聯的案件未納入。這不是所有工作場所電氣事故或居民觸電發生率，無法估算一般居民或個人風險。",
+  "frequency_assessment": "2026年前3季重大職災感電死亡12人，沒有工時或居民曝險分母，不能推算一般觸電率。",
   "statistics_assessed": [
     {
       "kind": "administrative_fatality_case_count",
@@ -109,35 +127,25 @@
     }
   ],
   "limits": [
-    "職安署數字只計入通報後經勞動檢查機構到場檢查並完成報告的重大職災死亡案件，沒有工作者人數或工時分母，不能換算一般居民或工作者的個人風險，也不代表住家觸電或所有電氣事故。高壓、掉落或電壓不明的電線須由專業人員確認隔離；一般民眾不可用木棍、手套等物品嘗試救援。",
-    "尚待具名且具資格的獨立急救、醫療、電氣或職安專業人員審閱；AI來源核對不等同專業審查。"
+    "2026年前3季重大職災感電死亡12人，沒有工時或居民曝險分母，不能推算一般觸電率。",
+    "現場處置依119派遣與醫療人員評估，本文不能取代急救訓練。",
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "40a543694eaf7ab6e142a9e2aef2689a637c57250c825ae3018c176a78c2f68a",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "40a543694eaf7ab6e142a9e2aef2689a637c57250c825ae3018c176a78c2f68a",
-    "after_sha256": "40a543694eaf7ab6e142a9e2aef2689a637c57250c825ae3018c176a78c2f68a",
-    "before_reader_sha256": "52e609f57bbbebce41b2db72dc87ae79547646fa3e6c0a056556bdeb468849c6",
-    "after_reader_sha256": "0dde3fdefe8a1d6bf8ef769e2de9e293a33582b8812cbccd93363577a5171e99"
-  },
-  "source_bundle_path": "localization/tw-edition/sources/ch13-electric-fatality-recheck-20261129.json",
+  "source_reviewed_sha256": "e1d881a1732b26c91fe516ad217e99f7f55e38e589d1520fc7629896e195cd04",
+  "source_bundle_path": "localization/tw-edition/sources/field-emergency-recheck-20261230.json",
   "unresolved_questions": [
-    "目前沒有可代表一般居民或住家環境的全國觸電、電傷或不同電壓致死發生率，亦沒有一般居民曝險分母。",
-    "職安署重大職災死亡統計沒有工作者人數或工時分母；少數待解剖鑑定且不能確認工作關聯的案件未列入。",
-    "仍待具名急救、醫療、電氣或職安專業人員獨立審閱。"
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "reason": "本輪為AI輔助讀取台灣主管機關統計及官方安全指引，未取得具名且具資格的獨立專業審閱。",
-    "status": "pending",
-    "scope": [
-      "急診／急救專業人員",
-      "電氣工程或職業安全衛生專業人員",
-      "職安統計專業人員"
-    ]
+    "needed": [
+      "急診醫師",
+      "緊急救護專業人員"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
   },
-  "source_bundle_sha256": "b4c9ab5e470d5aa6179aa5f93604bb781198125ac8b2dd246799f68855b454db",
+  "source_bundle_sha256": "279d2cc1c243bf0e0666963124afac041ed650841f77764bd1dbae60eab200e6",
   "retired_sources": [
     {
       "id": "ch13_electric_taipower_typhoon",
@@ -168,5 +176,17 @@
   "source_records_reused": [
     "ch13_firstaid_mnd",
     "ch13_firstaid_ntfd_cpr"
-  ]
+  ],
+  "before_sha256": "40a543694eaf7ab6e142a9e2aef2689a637c57250c825ae3018c176a78c2f68a",
+  "after_sha256": "e1d881a1732b26c91fe516ad217e99f7f55e38e589d1520fc7629896e195cd04",
+  "source_ids": [
+    "ch13_electric_taipower_service_typhoon",
+    "ch13_electric_nfa_training_safety",
+    "ch13_firstaid_mnd",
+    "ch13_firstaid_ntfd_cpr",
+    "osha_2026q3_electrocution_fatalities",
+    "field_electric_healthdirect_20261230",
+    "field_electric_merck_20261230"
+  ],
+  "legal_temporal_checks": []
 }
