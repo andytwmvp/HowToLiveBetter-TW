@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, validate_runtime
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import validate_recheck_history, assert_preserved_or_rechecked
 
 BASE = "4dd74111dd1c50950556abd39058eda26b22ada9"
 DATE = "2026-11-29"
@@ -53,6 +53,20 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
         cls.baseline_items = {item["id"]: item for item in cls.baseline_runtime["items"]}
         cls.baseline_register = git_json(BASE, "localization/retroactive-review-register-20261019.json")
         cls.baseline_reviews = {key: git_json(BASE, f"localization/reviews/{key}.json") for key in IDS}
+        cls.live_items = cls.items.copy()
+        cls.items = cls.items.copy()
+        cls.reviews = cls.reviews.copy()
+        cls.manifest = cls.manifest.copy()
+        for key in IDS:
+            later = next((r for r in cls.register["substantive_rechecks"]
+                          if r["id"] == key and r["reviewed_at"] > ITEM_DATES.get(key, DATE)), None)
+            if later is None:
+                continue
+            revision = later["prior_revision"]
+            cls.items[key] = next(i for i in git_json(revision, "localization/tw-edition/runtime.json")["items"] if i["id"] == key)
+            cls.reviews[key] = git_json(revision, f"localization/reviews/{key}.json")
+            cls.manifest[key] = next(i for i in git_json(revision, "localization/manifest.json")["entries"] if i["id"] == key)
+
 
     def test_batch_and_append_only_history_match_runtime_manifest_and_hashes(self):
         self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
@@ -120,7 +134,9 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
                     for field in ("period", "scope", "population", "numerator", "denominator", "event_definition", "data_type", "limitations"):
                         self.assertIn(field, statistic)
                 self.assertEqual(row["limits"], review["limits"])
-                validate_recheck_history(ROOT, row, item)
+                assert_preserved_or_rechecked(self, item, self.live_items[item_id])
+                latest = next(r for r in reversed(self.register["substantive_rechecks"]) if r["id"] == item_id)
+                validate_recheck_history(ROOT, latest, self.live_items[item_id])
 
     def test_source_bundle_and_frequency_limits_are_explicit(self):
         bundle = read_json(SOURCE_PATH)
