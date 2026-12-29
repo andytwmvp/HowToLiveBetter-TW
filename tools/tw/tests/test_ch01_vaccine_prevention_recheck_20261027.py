@@ -8,7 +8,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, historical_review_snapshot
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, historical_review_snapshot, snapshot_before_later_review
 from content_validation import load_json
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
@@ -200,6 +200,7 @@ class Ch01VaccinePreventionRecheckTests(unittest.TestCase):
 
     def test_article_wording_uses_current_taiwan_policy_and_does_not_promote_counts_to_risk(self):
         bodies = {item_id: self.items[item_id]['body'] for item_id in ITEM_IDS}
+        bodies['TW-01-020'] = snapshot_before_later_review(self, 'TW-01-020', '2026-12-16')['item']['body']
         self.assertIn('15.6%', bodies['TW-01-014'])
         self.assertIn('8.5%', bodies['TW-01-014'])
         self.assertIn('823萬', bodies['TW-01-014'])

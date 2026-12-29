@@ -106492,6 +106492,269 @@
       "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
       "source_bundle_sha256": "2f7ac949de4ae2e80635f2dab083551c1f034046d83e44dfbbf6d616c464470b",
       "source_reviewed_sha256": "dacd84f3910580405a5acd459555b1e77aa2940dad939e81f091f7c7bf67af62"
+    },
+    {
+      "id": "TW-01-021",
+      "title": "帶狀皰疹疫苗先確認年齡、免疫狀況及兩劑安排，不用疫苗處理急性皮蛇",
+      "before_sha256": "6eb987a227ec6e468451fa639ffad0f2faaa1e87483af786f2754a00f2910cbb",
+      "after_sha256": "4bd73355f51adbb3e67aa1d7262f8648309386168cd470d03cdca031e54247c7",
+      "prior_revision": "2bae5f64d18cd38334708f6541c763f2c332c6ab",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2f6a8f2e4abbf28714de3e310846825117138be79c123461109f0446169ad7ac",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "0dbc59ee937ebdde931c902b9df0d697d6ae5179cb32f6df6fdee8f09cd4a2bc",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充臺北與桃園不同補助方式及資格、期限，區分地方方案與中央自費建議。",
+      "frequency_assessment": "健保申報世代研究截至2020年；不能推算當年個人風險。",
+      "changes": "補充臺北與桃園不同補助方式及資格、期限，區分地方方案與中央自費建議。",
+      "source_ids": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020",
+        "taipei_zoster_subsidy_20261230",
+        "taoyuan_zoster_subsidy_20261230"
+      ],
+      "previous_source_ids": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020"
+      ],
+      "new_source_ids": [
+        "taipei_zoster_subsidy_20261230",
+        "taoyuan_zoster_subsidy_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/WzNj0ONng_AdPtlJc4XDhA",
+          "claim": "50歲以上或18歲以上免疫功能低下者經醫師評估自費接種非活性重組疫苗，兩劑間隔2至6個月；嚴重過敏、急性中重症及懷孕注意事項。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：50歲以上或18歲以上免疫功能低下者經醫師評估自費接種非活性重組疫苗，兩劑間隔2至6個月；嚴重過敏、急性中重症及懷孕注意事項。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取疾管署官方HTML正文第60至88行；記錄頁面最後更新日，不推定全國公費、當前存貨或通用價格。"
+        },
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/MoZgDU5xEilvKbL54nUTEg",
+          "claim": "疾管署成人接種時程頁列成人時程PDF名稱及最後更新日2026-03-31；附件內容本輪未能讀取，不引用附件規定。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：疾管署成人接種時程頁列成人時程PDF名稱及最後更新日2026-03-31；附件內容本輪未能讀取，不引用附件規定。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取疾管署官方HTML第64至80、133至141行；曾嘗試開啟PDF但回傳HTML驗證頁，未宣稱核對附件內文。"
+        },
+        {
+          "url": "https://ihealth.vghtpe.gov.tw/media/576",
+          "claim": "及早就醫、避免弄破水泡及自行塗成藥；疫苗兩劑間隔2至6個月。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：及早就醫、避免弄破水泡及自行塗成藥；疫苗兩劑間隔2至6個月。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取官方HTML第49至95行及印列日期；未將護理衛教當個人診療或政策公告。"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12604628/",
+          "claim": "全國成人健保申報世代報告年齡標準化及分齡人年率與病例定義；未取得精確病例數和總人年，不反推。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：全國成人健保申報世代報告年齡標準化及分齡人年率與病例定義；未取得精確病例數和總人年，不反推。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27讀取PMC可見搜尋索引全文摘要、方法及結果；PMC直接開啟回傳驗證頁，未取得補充表或微資料。只用可見率值與人年分母，不反推病例數或精確人年。"
+        },
+        {
+          "source_id": "taipei_zoster_subsidy_20261230",
+          "url": "https://health.gov.taipei/cp.aspx?n=0ce1542860b6bfea&s=82B0B6C579E48EE1",
+          "claim": "2026年12月2日更新的問答列設籍臺北市且50歲以上低收入或中低收入戶；補助接種地點、證明及第二劑資格須各次核對。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月2日更新的問答列設籍臺北市且50歲以上低收入或中低收入戶；補助接種地點、證明及第二劑資格須各次核對。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對地方衛生主管機關公告及問答，確認適用年度、戶籍與劑次限制。"
+        },
+        {
+          "source_id": "taoyuan_zoster_subsidy_20261230",
+          "url": "https://www.taoyuan-phc.tycg.gov.tw/News_Content.aspx?n=9962&s=1975070&sms=14054",
+          "claim": "2026年12月29日更新，方案至2027年12月31日；設籍桃園且符合公告資格者一般採自費1劑補助第2劑，符合弱勢資格者2劑全額補助。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月29日更新，方案至2027年12月31日；設籍桃園且符合公告資格者一般採自費1劑補助第2劑，符合弱勢資格者2劑全額補助。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對地方衛生主管機關公告及問答，確認適用年度、戶籍與劑次限制。"
+        }
+      ],
+      "statistics_assessed": [],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "感染醫學",
+          "預防接種"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-01-021.json",
+      "review_sha256": "c9a2e5d037cdf806f586d68403cf542f138e5b3b1012fdb8e9d6f9a73909a743",
+      "source_bundle_path": "localization/tw-edition/sources/zoster-local-coverage-20261230.json",
+      "source_bundle_sha256": "2fddce87181096449809e780578f857f00a08f8524c8c202b0ee2b8c0a9f0961",
+      "source_reviewed_sha256": "4bd73355f51adbb3e67aa1d7262f8648309386168cd470d03cdca031e54247c7",
+      "limits": [
+        "地方補助依設籍、資格、接種紀錄及當期公告辦理，方案可能調整。",
+        "健保申報研究截至2020年，無法代表2026年個人風險。",
+        "尚待感染醫學與疫苗接種專業審閱。"
+      ]
+    },
+    {
+      "id": "TW-01-020",
+      "title": "流感疫苗依當季資格安排，長者與慢性病患者先確認",
+      "before_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
+      "after_sha256": "e9535406c655d3a1953dc20b7121d58a3561bf4a6bb1ede4bc42415a5a04a6d3",
+      "prior_revision": "1c35bdcf2db72dedea69ee049781e14743a9fd2b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "6d21c1400f1565d1ddc59adb738661c378a0115cc3cfdb2792a6d511f606885a",
+      "prior_reviewed_at": "2026-12-16",
+      "prior_review_due_at": "2027-03-16",
+      "prior_source_reviewed_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依疾管署劑次表區分幼兒年齡、累計接種史與校園公費第二劑，更新12月29日流感監測。",
+      "frequency_assessment": "第51週88,263類流感門急診人次可能重複且受休診影響；季累計1,125重症及281死亡無所有感染者分母，不可作個人發病或致死機率。",
+      "changes": "依疾管署劑次表區分幼兒年齡、累計接種史與校園公費第二劑，更新12月29日流感監測。",
+      "limits": [
+        "第51週88,263類流感門急診人次可能重複且受休診影響；季累計1,125重症及281死亡無所有感染者分母，不可作個人發病或致死機率。",
+        "尚待感染醫學與疫苗接種專業人員獨立審閱。"
+      ],
+      "source_ids": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102",
+        "ch01_flu_enhanced_20261215",
+        "ch01_flu_antiv_20261201",
+        "cdc_flu_doses_20260922",
+        "cdc_flu_surveillance_20261229"
+      ],
+      "previous_source_ids": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102",
+        "ch01_flu_enhanced_20261215",
+        "ch01_flu_antiv_20261201"
+      ],
+      "new_source_ids": [
+        "cdc_flu_doses_20260922",
+        "cdc_flu_surveillance_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102",
+        "ch01_flu_enhanced_20261215",
+        "ch01_flu_antiv_20261201"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_flu_plan_20260929",
+          "title": "衛福部／疾管署：2026流感公費階段及監測",
+          "url": "https://mohw.gov.tw/cp-16-88084-1.html",
+          "claim": "10月1日第一階段、11月2日50至64歲無高風險慢病第二階段；第38週類流感138,654人次，當時114-115季重症1,673例及死亡334例，非全感染率。",
+          "supporting_passage": "來源內容摘要：10月1日第一階段、11月2日50至64歲無高風險慢病第二階段；第38週類流感138,654人次，當時114-115季重症1,673例及死亡334例，非全感染率。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_vaccine_2026",
+          "title": "疾管署：流感疫苗與2026劑次",
+          "url": "https://www.cdc.gov.tw/Category/Page/LnrbufSY9uTyIprhOZ15NA",
+          "claim": "滿6個月以上年度建議、9歲以上每季1劑；2026幼兒按年齡與累計接種史分流，不能套成人。",
+          "supporting_passage": "來源內容摘要：滿6個月以上年度建議、9歲以上每季1劑；2026幼兒按年齡與累計接種史分流，不能套成人。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_effect_safety",
+          "title": "疾管署：流感疫苗有效性及安全性",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/ZtgdkdK4_XGPN-OlS2s7sg",
+          "claim": "約兩週建立保護、每年評估、仍可能感染，效力隨年齡健康及病毒不同；不把國外平均效力換作臺灣個人效果。",
+          "supporting_passage": "來源內容摘要：約兩週建立保護、每年評估、仍可能感染，效力隨年齡健康及病毒不同；不把國外平均效力換作臺灣個人效果。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "hpa_emergency",
+          "title": "國民健康署：本週2波冷氣團接力，春日護心3招抗溫差",
+          "url": "https://www.mohw.gov.tw/cp-2704-85748-1.html",
+          "claim": "疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
+          "supporting_passage": "來源內容摘要：疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_phase2_open_20261102",
+          "title": "疾管署：115年度公費流感及新冠疫苗第二階段已開放",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/HGWcz7qahX4V2DxoqL-vXA?typeid=9",
+          "claim": "115年度公費流感及新冠疫苗第二階段於2026-11-02開放，第一階段符合資格者仍可接種，第二階段增加50至64歲無高風險慢性病成人；民眾可透過地方衛生局、疾管署疫苗地圖、疾管家或1922查詢接種點並提前電話預約。",
+          "supporting_passage": "來源內容摘要：115年度公費流感及新冠疫苗第二階段於2026-11-02開放，第一階段符合資格者仍可接種，第二階段增加50至64歲無高風險慢性病成人；民眾可透過地方衛生局、疾管署疫苗地圖、疾管家或1922查詢接種點並提前電話預約。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_flu_enhanced_20261215",
+          "title": "疾管署：2027年加強型流感疫苗擴大公告",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/7t54VluuhAlJqFJ-da9PUQ?typeId=9",
+          "claim": "2026-12-15公告，2027-01-05起擴大全國65歲以上且尚未接種本季流感疫苗者；現階段優先安養及長照機構長者。第49週類流感門急診88,122人次，本季截至公告累計重症990例、死亡246例。",
+          "supporting_passage": "來源內容摘要：2026-12-15公告，2027-01-05起擴大全國65歲以上且尚未接種本季流感疫苗者；現階段優先安養及長照機構長者。第49週類流感門急診88,122人次，本季截至公告累計重症990例、死亡246例。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_flu_antiv_20261201",
+          "title": "疾管署：公費流感抗病毒藥劑適用對象",
+          "url": "https://www.cdc.gov.tw/Category/Page/fHHHNV-HWyYD00tnKeXsLA",
+          "claim": "2026-12-01起恢復重症及高風險群等條件，醫師評估符合者可開立，無須快篩。",
+          "supporting_passage": "來源內容摘要：2026-12-01起恢復重症及高風險群等條件，醫師評估符合者可開立，無須快篩。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "cdc_flu_doses_20260922",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/D1uGZc4_eZUpZogGNQxEzA",
+          "claim": "2026年9月22日更新劑次表，依本季首劑年齡與季前累計接種史分流；已入學未滿9歲學童的校園公費接種及自費第二劑另有說明。",
+          "supporting_passage": "來源內容摘要：2026年9月22日更新劑次表，依本季首劑年齡與季前累計接種史分流；已入學未滿9歲學童的校園公費接種及自費第二劑另有說明。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取官方網頁表格、註解及公告，核對日期與適用範圍。"
+        },
+        {
+          "source_id": "cdc_flu_surveillance_20261229",
+          "url": "https://www.cdc.gov.tw/Category/ListContent/EmXemht4IT-IRAPrAnyG9A?uaid=UjFc34mTps5sRORMfErgFA",
+          "claim": "第51週類流感門急診88,263人次；2026年10月1日至12月29日公告時累計流感併發重症1,125例、死亡281例。1月5日起擴大加強型公費對象至全國65歲以上尚未接種本季流感疫苗者。",
+          "supporting_passage": "來源內容摘要：第51週類流感門急診88,263人次；2026年10月1日至12月29日公告時累計流感併發重症1,125例、死亡281例。1月5日起擴大加強型公費對象至全國65歲以上尚未接種本季流感疫苗者。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取官方網頁表格、註解及公告，核對日期與適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "感染醫學",
+          "疫苗政策"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-020.json",
+      "review_sha256": "05b13490494f6135678d3d6f21b9603e4731dc5a235f4085afb9b2b5c51be0eb",
+      "source_bundle_path": "localization/tw-edition/sources/flu-child-dose-20261230.json",
+      "source_bundle_sha256": "07cb0977a3eef8b2e3c5ba3675a313cc9722b57bc6056055b606f16a92b5bdd4",
+      "source_reviewed_sha256": "e9535406c655d3a1953dc20b7121d58a3561bf4a6bb1ede4bc42415a5a04a6d3"
     }
   ],
   "reader_copy_cleanups": [

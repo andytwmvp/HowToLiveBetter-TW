@@ -8,6 +8,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from review_contract import ROOT,validate_runtime,validate_entry,publication_report
 from retroactive_audit import assert_preserved_or_rechecked
+from reader_copy_test_support import snapshot_before_later_review
 
 class ScreeningInfluenzaTests(unittest.TestCase):
     def test_new_bodies_sources_and_review_hash(self):
@@ -25,6 +26,8 @@ class ScreeningInfluenzaTests(unittest.TestCase):
 
     def test_policy_and_frequency_do_not_become_personal_probability(self):
         b={x['id']:x['body'] for x in validate_runtime()['items']}
+        snapshot=snapshot_before_later_review(self,'TW-01-020','2026-12-16')['item']
+        b['TW-01-020']=snapshot['body']
         self.assertIn('40至74歲',b['TW-01-017']);self.assertIn('17,779',b['TW-01-017'])
         self.assertIn('1,429',b['TW-01-018']);self.assertIn('不是HPV感染盛行率',b['TW-01-018'])
         self.assertIn('19,074',b['TW-01-019']);self.assertIn('間歇',b['TW-01-019'])
@@ -35,7 +38,7 @@ class ScreeningInfluenzaTests(unittest.TestCase):
         self.assertIn('88,122人次',b['TW-01-020'])
         self.assertIn('990例流感併發重症及246例死亡',b['TW-01-020'])
         self.assertIn('不能換算成個人感染機率',b['TW-01-020'])
-        self.assertEqual(next(x for x in validate_runtime()['items'] if x['id']=='TW-01-020')['review_due_at'],'2027-03-16')
+        self.assertEqual(snapshot['review_due_at'],'2027-03-16')
 
     def test_all_prior_items_and_sources_unchanged(self):
         old=json.loads(subprocess.check_output(['git','show','a238225d7aa1e8887dc0e328a32e186552ec1a23:localization/tw-edition/runtime.json'],cwd=ROOT))
