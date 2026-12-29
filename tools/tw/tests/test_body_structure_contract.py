@@ -298,6 +298,19 @@ class BodyStructureContractTests(unittest.TestCase):
                     item_id,
                 )
 
+    def test_heading_without_preceding_blank_line_is_rendered(self):
+        item = {
+            "id": "TW-99-004",
+            "title": "測試指引",
+            "target_path": "locales/zh-TW/book/ch99/TW-99-004.md",
+            "source_ids": [],
+            "body": "# 測試指引\n\n<!-- TW-ID: TW-99-004 -->\n\n## 第一步\n\n先求援。\n## 參考資料\n\n來源說明。\n",
+        }
+        self.assertEqual(
+            body_structure_issues(item, required_headings=("第一步", "參考資料")),
+            [],
+        )
+
     def test_missing_required_section_and_unknown_source_are_reported(self):
         item = {
             "id": "TW-99-002",
