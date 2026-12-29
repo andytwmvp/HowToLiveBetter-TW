@@ -2,36 +2,36 @@
   "id": "TW-30-010",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch30/TW-30-010.md",
-  "target_sha256": "d69fc792cb4a61579feae3a8d0cfe6ddd2585482e58e5e1e1ef1745e2d6380c0",
-  "source_reviewed_sha256": "d69fc792cb4a61579feae3a8d0cfe6ddd2585482e58e5e1e1ef1745e2d6380c0",
-  "before_sha256": null,
-  "after_sha256": "d69fc792cb4a61579feae3a8d0cfe6ddd2585482e58e5e1e1ef1745e2d6380c0",
-  "source_bundle_path": "localization/tw-edition/sources/child-school-support-20261219.json",
-  "source_bundle_sha256": "36e99b1af1a62f2b94922642bb77de8c00e7373165ed2a764cd54afaaa4ebd1c",
+  "target_sha256": "b946b5e4348de99f1ba61429b7e489de7158a5b27da6d2d538cfbc3b54f929eb",
+  "source_reviewed_sha256": "b946b5e4348de99f1ba61429b7e489de7158a5b27da6d2d538cfbc3b54f929eb",
+  "before_sha256": "d69fc792cb4a61579feae3a8d0cfe6ddd2585482e58e5e1e1ef1745e2d6380c0",
+  "after_sha256": "b946b5e4348de99f1ba61429b7e489de7158a5b27da6d2d538cfbc3b54f929eb",
+  "source_bundle_path": "localization/tw-edition/sources/child-school-safety-20261229.json",
+  "source_bundle_sha256": "56b026722e28449e079a3c509e4d978ff5b7c460eeefa81d01f56f3438e2432e",
   "source_checks": [
     {
       "source_id": "school_assessment",
       "title": "國民小學及國民中學學生學習評量辦法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0070019",
       "claim": "第7條規範定期紙筆評量次數，第10條限制公開個別排名。",
-      "supporting_passage": "編者摘要：第7條規範定期紙筆評量次數，第10條限制公開個別排名。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第7條規範定期紙筆評量次數，第10條限制公開個別排名。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "school_game_support",
-      "title": "衛福部心快活：青少年網路使用與生活",
-      "url": "https://wellbeing.mohw.gov.tw/nor/pstunt/1/3462",
-      "claim": "可與孩子討論使用情境與睡眠、課業及日常活動，培養自我調節。",
-      "supporting_passage": "編者摘要：可與孩子討論使用情境與睡眠、課業及日常活動，培養自我調節。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+      "source_id": "school_assessment_history_20261229",
+      "title": "全國法規資料庫：國民中小學評量辦法沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=H0070019",
+      "claim": "2024年4月24日修正發布，2024年8月1日施行；第7條定期紙筆評量次數及第11條排名規定。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：2024年4月24日修正發布，2024年8月1日施行；第7條定期紙筆評量次數及第11條排名規定。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣制度及生活情境獨立撰寫。",
+  "localization_changes": "補充各年級定期紙筆評量上限、平時評量與求助界線。",
   "review_method": "重讀原題並核對指定來源。",
   "limits": [
     "醫療、學籍與補助資格須個別確認。"
@@ -40,9 +40,9 @@
   "upstream_text_sha256": "48cf97b085a7f04b5c74dc9f3b41b0364bca6891de97f7cd71729dfe0a378454",
   "source_ids": [
     "school_assessment",
-    "school_game_support"
+    "school_assessment_history_20261229"
   ],
-  "frequency_assessment": "未找到與本文個別情境一致的全國發生率，未推估個人風險。",
+  "frequency_assessment": "評量次數為法規上限，不能推算學生睡眠不足或課業壓力的發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業人員獨立審閱。"
@@ -63,15 +63,23 @@
   "topic_fidelity_review": {
     "decision": "retain_and_correct_taiwan_safety",
     "original_question": "睡眠、作業、體育和排名都有明文規定，學校做不到可以提",
-    "reader_content_decision": "孩子因課業壓力睡不好，先確認學校規定",
+    "reader_content_decision": "孩子因課業壓力睡不好，先和學校討論作息",
     "excluded_original_content": "不採用不適用台灣的制度及絕對化建議。",
-    "reason": "依台灣制度與安全證據調整。"
+    "reason": "區分國中小評量規定與個別家庭作息，避免把法規上限套用為作業時數。"
   },
   "cost_time_benefit_assessment": "服務時程與費用依實際院所及學校公告。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "學籍及評量依現行法規；封填補助年齡自2022-09-01調整。",
+    "checked_at": "2026-12-29",
+    "assessment": "依相關法規及沿革核對；施行日期見 legal_temporal_checks。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "school_assessment_history_20261229",
+      "published_at": "2024-04-24",
+      "effective_at": "2024-08-01",
+      "scope": "評量辦法第7及11條"
+    }
+  ]
 }

@@ -2,36 +2,54 @@
   "id": "TW-30-011",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch30/TW-30-011.md",
-  "target_sha256": "39a4c1b2ddbb12e29b76622af148c07f0dd67b9211144e2fd6351e037d2aa7a2",
-  "source_reviewed_sha256": "39a4c1b2ddbb12e29b76622af148c07f0dd67b9211144e2fd6351e037d2aa7a2",
-  "before_sha256": null,
-  "after_sha256": "39a4c1b2ddbb12e29b76622af148c07f0dd67b9211144e2fd6351e037d2aa7a2",
-  "source_bundle_path": "localization/tw-edition/sources/child-school-support-20261219.json",
-  "source_bundle_sha256": "36e99b1af1a62f2b94922642bb77de8c00e7373165ed2a764cd54afaaa4ebd1c",
+  "target_sha256": "d4927794fc060092b3f1115584ee5f0ce5d4ab6a5c9ea8f77efa7047b406e63b",
+  "source_reviewed_sha256": "d4927794fc060092b3f1115584ee5f0ce5d4ab6a5c9ea8f77efa7047b406e63b",
+  "before_sha256": "39a4c1b2ddbb12e29b76622af148c07f0dd67b9211144e2fd6351e037d2aa7a2",
+  "after_sha256": "d4927794fc060092b3f1115584ee5f0ce5d4ab6a5c9ea8f77efa7047b406e63b",
+  "source_bundle_path": "localization/tw-edition/sources/child-school-safety-20261229.json",
+  "source_bundle_sha256": "56b026722e28449e079a3c509e4d978ff5b7c460eeefa81d01f56f3438e2432e",
   "source_checks": [
     {
       "source_id": "school_secondary_status",
       "title": "高級中等學校學生學籍管理辦法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0060049",
       "claim": "第17條規定休學經審查，每次一學年、以二次為限，第19條規定期滿程序。",
-      "supporting_passage": "編者摘要：第17條規定休學經審查，每次一學年、以二次為限，第19條規定期滿程序。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第17條規定休學經審查，每次一學年、以二次為限，第19條規定期滿程序。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "school_attendance",
       "title": "強迫入學條例",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0070002",
       "claim": "第2、8-1、9、12及13條規範適齡入學、缺課輔導與暫緩入學。",
-      "supporting_passage": "編者摘要：第2、8-1、9、12及13條規範適齡入學、缺課輔導與暫緩入學。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關法規、服務說明或衛教。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第2、8-1、9、12及13條規範適齡入學、缺課輔導與暫緩入學。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "child_school_hospital_20261229",
+      "title": "衛生福利部雙和醫院：淺談拒學",
+      "url": "https://shh.tmu.edu.tw/page/HealthDetail.aspx?deptCode=600013&seqNo=20210826105250499579",
+      "claim": "拒學可伴隨身體不適及情緒困擾，原因多元，持續時宜接受專業評估。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：拒學可伴隨身體不適及情緒困擾，原因多元，持續時宜接受專業評估。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "school_status_history_20261229",
+      "title": "全國法規資料庫：高中學籍管理辦法沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=H0060049",
+      "claim": "第17條於2015年1月26日修正發布，明定休學每次一學年、以二次為限，該次修正自2015年1月1日施行。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第17條於2015年1月26日修正發布，明定休學每次一學年、以二次為限，該次修正自2015年1月1日施行。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣制度及生活情境獨立撰寫。",
+  "localization_changes": "區分身心安全、請假與高中休學程序，補充國中小適用界線。",
   "review_method": "重讀原題並核對指定來源。",
   "limits": [
     "醫療、學籍與補助資格須個別確認。"
@@ -40,9 +58,11 @@
   "upstream_text_sha256": "6cec929cf40d415811a0b53e919dcc1fa58ab2b687e99a7f72988b7f6eb8411a",
   "source_ids": [
     "school_secondary_status",
-    "school_attendance"
+    "school_attendance",
+    "child_school_hospital_20261229",
+    "school_status_history_20261229"
   ],
-  "frequency_assessment": "未找到與本文個別情境一致的全國發生率，未推估個人風險。",
+  "frequency_assessment": "拒學表現及原因因人而異，單院衛教未提供全國發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業人員獨立審閱。"
@@ -65,13 +85,21 @@
     "original_question": "孩子撐不住了可以休學，學籍學校必須給他留著，最長 1 年",
     "reader_content_decision": "孩子需要暫停上課時，先與學校討論學籍及支持",
     "excluded_original_content": "不採用不適用台灣的制度及絕對化建議。",
-    "reason": "依台灣制度與安全證據調整。"
+    "reason": "依臺灣教育階段與身心需求區分求助和學籍處理。"
   },
   "cost_time_benefit_assessment": "服務時程與費用依實際院所及學校公告。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "學籍及評量依現行法規；封填補助年齡自2022-09-01調整。",
+    "checked_at": "2026-12-29",
+    "assessment": "依相關法規及沿革核對；施行日期見 legal_temporal_checks。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "school_status_history_20261229",
+      "published_at": "2015-01-26",
+      "effective_at": "2015-01-01",
+      "scope": "高中學籍管理辦法第17條修正施行日期"
+    }
+  ]
 }

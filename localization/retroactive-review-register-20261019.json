@@ -88697,6 +88697,464 @@
       "source_bundle_path": "localization/tw-edition/sources/platform-work-tax-20261228.json",
       "source_bundle_sha256": "94052c26f3213d297045746fd80169cf6b65b059ecfbac284606d666379faa0b",
       "source_reviewed_sha256": "c9ddd3f49537c2641abb8d7209bb53b1ae13bfbf7176eb63ca5a61c638f7844e"
+    },
+    {
+      "id": "TW-30-010",
+      "title": "孩子因課業壓力睡不好，先和學校討論作息",
+      "before_sha256": "d69fc792cb4a61579feae3a8d0cfe6ddd2585482e58e5e1e1ef1745e2d6380c0",
+      "after_sha256": "b946b5e4348de99f1ba61429b7e489de7158a5b27da6d2d538cfbc3b54f929eb",
+      "prior_revision": "bd8edd20f670db76c085ab38512385bf9a8a64e5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "614d13c0d4bb38cb6cfbd4f8d246c20ffcbbd8923fe4742a55420ec5f3f797d4",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "d69fc792cb4a61579feae3a8d0cfe6ddd2585482e58e5e1e1ef1745e2d6380c0",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分國中小評量規定與個別家庭作息，避免把法規上限套用為作業時數。",
+      "frequency_assessment": "評量次數為法規上限，不能推算學生睡眠不足或課業壓力的發生率。",
+      "changes": "補充各年級定期紙筆評量上限、平時評量與求助界線。",
+      "source_ids": [
+        "school_assessment",
+        "school_assessment_history_20261229"
+      ],
+      "previous_source_ids": [
+        "school_assessment",
+        "school_game_support"
+      ],
+      "new_source_ids": [
+        "school_assessment_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "school_game_support",
+          "replacement_ids": [
+            "school_assessment_history_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "e4445b91dfabb237aa5c7ac0d806bd73bb3acdc7ffa55128845558481afc673b"
+        }
+      ],
+      "source_records_reused": [
+        "school_assessment"
+      ],
+      "source_checks": [
+        {
+          "source_id": "school_assessment",
+          "title": "國民小學及國民中學學生學習評量辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0070019",
+          "claim": "第7條規範定期紙筆評量次數，第10條限制公開個別排名。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第7條規範定期紙筆評量次數，第10條限制公開個別排名。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "school_assessment_history_20261229",
+          "title": "全國法規資料庫：國民中小學評量辦法沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=H0070019",
+          "claim": "2024年4月24日修正發布，2024年8月1日施行；第7條定期紙筆評量次數及第11條排名規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2024年4月24日修正發布，2024年8月1日施行；第7條定期紙筆評量次數及第11條排名規定。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "school_assessment_history_20261229",
+          "published_at": "2024-04-24",
+          "effective_at": "2024-08-01",
+          "scope": "評量辦法第7及11條"
+        }
+      ],
+      "limits": [
+        "醫療、學籍與補助資格須個別確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "教育、兒童醫療與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-010 -->\n\n# 孩子因課業壓力睡不好，先確認學校規定\n\n## 先了解孩子的作息\n\n記錄一週睡眠、作業及活動情況，與孩子討論壓力來源。若持續失眠、情緒低落或影響生活，可洽學校輔導室或醫療院所。\n\n## 向學校提出具體問題\n\n國中小定期紙筆評量次數依年級有上限，學校不得公開呈現個別學生在班級及學校排名。這些規定不等於全國每晚作業都有相同時數上限。可向導師詢問評量計畫及學校作息規定，提出具體調整需求。\n\n## 參考資料\n\n- [國民小學及國民中學學生學習評量辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0070019)\n- [衛福部心快活：青少年網路使用與生活](https://wellbeing.mohw.gov.tw/nor/pstunt/1/3462)\n",
+      "body": "<!-- TW-ID: TW-30-010 -->\n\n# 孩子因課業壓力睡不好，先和學校討論作息\n\n## 先了解睡眠與壓力\n\n和孩子討論作業、通勤、活動及睡眠情況，可記錄一週作息，向導師說明具體困難。持續睡不好、情緒低落或影響生活時，可洽學校輔導室或醫療院所。若有立即自傷危險，陪伴孩子並撥119或前往急診。\n\n## 確認國中小評量規定\n\n國中小定期評量中的紙筆測驗，國小一、二年級每學期至多二次，三年級至國中三年級至多三次。平時紙筆測驗另有最小化原則。學校不得公開個別學生的班級及學校排名。這些規定沒有訂出全國一致的每日作業或睡眠時數上限。可請學校提供評量計畫，討論調整方式。\n\n## 參考資料\n\n- [國民小學及國民中學學生學習評量辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0070019)\n- [全國法規資料庫：國民中小學評量辦法沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=H0070019)\n",
+      "review_path": "localization/reviews/TW-30-010.json",
+      "review_sha256": "26d6224dbc3fce43d86650803f760fbd30a16c170f8253a6013038aadfab73d1",
+      "source_bundle_path": "localization/tw-edition/sources/child-school-safety-20261229.json",
+      "source_bundle_sha256": "56b026722e28449e079a3c509e4d978ff5b7c460eeefa81d01f56f3438e2432e",
+      "source_reviewed_sha256": "b946b5e4348de99f1ba61429b7e489de7158a5b27da6d2d538cfbc3b54f929eb"
+    },
+    {
+      "id": "TW-30-011",
+      "title": "孩子需要暫停上課時，先與學校討論學籍及支持",
+      "before_sha256": "39a4c1b2ddbb12e29b76622af148c07f0dd67b9211144e2fd6351e037d2aa7a2",
+      "after_sha256": "d4927794fc060092b3f1115584ee5f0ce5d4ab6a5c9ea8f77efa7047b406e63b",
+      "prior_revision": "bd8edd20f670db76c085ab38512385bf9a8a64e5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d999eecff430cef2dbc8c0080a333c183ce13852ed1b8eeacce462b91950d45e",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "39a4c1b2ddbb12e29b76622af148c07f0dd67b9211144e2fd6351e037d2aa7a2",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣教育階段與身心需求區分求助和學籍處理。",
+      "frequency_assessment": "拒學表現及原因因人而異，單院衛教未提供全國發生率。",
+      "changes": "區分身心安全、請假與高中休學程序，補充國中小適用界線。",
+      "source_ids": [
+        "school_secondary_status",
+        "school_attendance",
+        "child_school_hospital_20261229",
+        "school_status_history_20261229"
+      ],
+      "previous_source_ids": [
+        "school_secondary_status",
+        "school_attendance"
+      ],
+      "new_source_ids": [
+        "child_school_hospital_20261229",
+        "school_status_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "school_secondary_status",
+        "school_attendance"
+      ],
+      "source_checks": [
+        {
+          "source_id": "school_secondary_status",
+          "title": "高級中等學校學生學籍管理辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0060049",
+          "claim": "第17條規定休學經審查，每次一學年、以二次為限，第19條規定期滿程序。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第17條規定休學經審查，每次一學年、以二次為限，第19條規定期滿程序。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "school_attendance",
+          "title": "強迫入學條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0070002",
+          "claim": "第2、8-1、9、12及13條規範適齡入學、缺課輔導與暫緩入學。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第2、8-1、9、12及13條規範適齡入學、缺課輔導與暫緩入學。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_school_hospital_20261229",
+          "title": "衛生福利部雙和醫院：淺談拒學",
+          "url": "https://shh.tmu.edu.tw/page/HealthDetail.aspx?deptCode=600013&seqNo=20210826105250499579",
+          "claim": "拒學可伴隨身體不適及情緒困擾，原因多元，持續時宜接受專業評估。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：拒學可伴隨身體不適及情緒困擾，原因多元，持續時宜接受專業評估。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "school_status_history_20261229",
+          "title": "全國法規資料庫：高中學籍管理辦法沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=H0060049",
+          "claim": "第17條於2015年1月26日修正發布，明定休學每次一學年、以二次為限，該次修正自2015年1月1日施行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第17條於2015年1月26日修正發布，明定休學每次一學年、以二次為限，該次修正自2015年1月1日施行。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "school_status_history_20261229",
+          "published_at": "2015-01-26",
+          "effective_at": "2015-01-01",
+          "scope": "高中學籍管理辦法第17條修正施行日期"
+        }
+      ],
+      "limits": [
+        "醫療、學籍與補助資格須個別確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "教育、兒童醫療與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-011 -->\n\n# 孩子需要暫停上課時，先與學校討論學籍及支持\n\n## 先處理身心安全\n\n若孩子有立即傷害自己的危險，陪伴並撥119或前往急診。持續拒學或身心不適，可先與導師、輔導室及醫療人員討論支持與請假安排。\n\n## 分清教育階段\n\n高中職等高級中等學校學生可因故申請休學，須經輔導及審查，每次一學年、以二次為限。期滿前確認復學、轉學或放棄學籍程序，避免逾期影響學籍。國中小適齡國民另有強迫入學及復學輔導規定，特殊情況可洽學校與地方教育主管機關。\n\n## 參考資料\n\n- [高級中等學校學生學籍管理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0060049)\n- [強迫入學條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0070002)\n",
+      "body": "<!-- TW-ID: TW-30-011 -->\n\n# 孩子需要暫停上課時，先與學校討論學籍及支持\n\n## 先處理身心安全\n\n孩子拒學可能伴隨身體不適、焦慮或校園壓力。先聽孩子說明，持續影響生活時可洽學校輔導室及醫療院所。若有立即自傷危險，陪伴並撥119或前往急診。\n\n## 分清教育階段\n\n高中職等高級中等學校學生可因故申請休學，經輔導及審查通過，休學每次一學年，以二次為限。期滿前確認復學、轉學或放棄學籍程序。國中小適齡國民另有強迫入學及復學輔導規定，可洽學校與地方教育主管機關。請假、休學及轉學的條件不同，先確認孩子目前的學籍與出缺席紀錄。\n\n## 參考資料\n\n- [高級中等學校學生學籍管理辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0060049)\n- [強迫入學條例](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=H0070002)\n- [衛生福利部雙和醫院：淺談拒學](https://shh.tmu.edu.tw/page/HealthDetail.aspx?deptCode=600013&seqNo=20210826105250499579)\n- [全國法規資料庫：高中學籍管理辦法沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=H0060049)\n",
+      "review_path": "localization/reviews/TW-30-011.json",
+      "review_sha256": "0fd21d1d50f3e4edfd6e8b7e7e05c483846b85f8fcd36fad7ae9a4b01f5e2ac8",
+      "source_bundle_path": "localization/tw-edition/sources/child-school-safety-20261229.json",
+      "source_bundle_sha256": "56b026722e28449e079a3c509e4d978ff5b7c460eeefa81d01f56f3438e2432e",
+      "source_reviewed_sha256": "d4927794fc060092b3f1115584ee5f0ce5d4ab6a5c9ea8f77efa7047b406e63b"
+    },
+    {
+      "id": "TW-30-015",
+      "title": "孩子談到喜歡同性時，先聆聽並維護安全",
+      "before_sha256": "a8c8dbc520e438ed6b642e4b4a4d728637d71f7d18d047299402290186384c13",
+      "after_sha256": "02ba60d2815485589c495eb280eba9e678d91eee0996a0d0dea344279a6da190",
+      "prior_revision": "bd8edd20f670db76c085ab38512385bf9a8a64e5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "05d029793f77dba316fee158aac433ee6bd04a3222a017717887b1e013130fcc",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "a8c8dbc520e438ed6b642e4b4a4d728637d71f7d18d047299402290186384c13",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣兒少保護及心理支持資源核對，避免汙名化。",
+      "frequency_assessment": "家庭支持與心理健康受多種因素影響，不能由性傾向或家長態度推算個人自傷機率。",
+      "changes": "補充隱私例外、立即危險及保護通報分流，移除個人風險預測。",
+      "source_ids": [
+        "child_parent_law",
+        "child_report_law",
+        "child_orientation_city_20261229",
+        "child_protection_line_20261229"
+      ],
+      "previous_source_ids": [
+        "child_orientation",
+        "child_parent_law",
+        "child_report_law",
+        "child_gate_mohw"
+      ],
+      "new_source_ids": [
+        "child_orientation_city_20261229",
+        "child_protection_line_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "child_orientation",
+          "replacement_ids": [
+            "child_orientation_city_20261229",
+            "child_protection_line_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "efec77a51218190e7520fd248f4e3da9a4498ae013af24b943208dcbba07906d"
+        },
+        {
+          "id": "child_gate_mohw",
+          "replacement_ids": [
+            "child_orientation_city_20261229",
+            "child_protection_line_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "6bda7d776cff0073d17d20192a31b532b00fde9ceeda896c7e64d7e28c3f4970"
+        }
+      ],
+      "source_records_reused": [
+        "child_parent_law",
+        "child_report_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "child_parent_law",
+          "title": "兒少權益保障法第49條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=49&pcode=D0050001",
+          "claim": "任何人不得對兒少身心虐待。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：任何人不得對兒少身心虐待。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_report_law",
+          "title": "兒少權益保障法第53條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=D0050001",
+          "claim": "特定職務人員知悉受虐等情形須立即通報，其他人亦得通報。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：特定職務人員知悉受虐等情形須立即通報，其他人亦得通報。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_orientation_city_20261229",
+          "title": "桃園市政府性別平等辦公室：多一點瞭解，少一點歧視",
+          "url": "https://www.oge.tycg.gov.tw/cp.aspx?n=19255",
+          "claim": "性傾向並非疾病，無可信證據證明特定教養可改變性傾向。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：性傾向並非疾病，無可信證據證明特定教養可改變性傾向。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_protection_line_20261229",
+          "title": "衛福部：113保護專線介紹",
+          "url": "https://dep.mohw.gov.tw/dops/cp-1183-6499-105.html",
+          "claim": "113全年無休提供兒少保護通報及諮詢，立即人身危險先撥110。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：113全年無休提供兒少保護通報及諮詢，立即人身危險先撥110。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "child_protection_history_20261229",
+          "published_at": "2019-04-24",
+          "effective_at": "2019-04-26",
+          "scope": "兒少權益保障法第49及53條修正，依中央法規標準法第13條"
+        }
+      ],
+      "limits": [
+        "個案風險、法律與服務資格須由專業人員或主管機關確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒少醫療、教育與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-015 -->\n\n# 孩子談到喜歡同性時，先聆聽並維護安全\n\n## 先聽孩子怎麼說\n\n感謝孩子願意分享，詢問他希望得到什麼協助。性傾向不是疾病，無須接受所謂矯正。不要威脅、趕出家門或強迫接受性傾向扭轉。未經同意避免向親友或學校透露。\n\n## 有安全疑慮時\n\n若孩子受到暴力或威脅，先安排安全處，必要時撥110或113。若孩子有立即傷害自己的危險，陪伴並撥119或前往急診。家庭需要支持時可洽學校輔導室或合格心理專業人員。\n\n## 參考資料\n\n- [衛福部社家署：兒少反歧視案例彙編](https://crc.sfaa.gov.tw/Uploadfile/Material/40_20210427122835_2149523.pdf#page=24)\n- [兒少權益保障法第49條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=49&pcode=D0050001)\n- [兒少權益保障法第53條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=D0050001)\n- [衛福部：自殺防治守門員](https://dep.mohw.gov.tw/DOMHAOH/cp-4903-78843-107.html)\n",
+      "body": "<!-- TW-ID: TW-30-015 -->\n\n# 孩子談到喜歡同性時，先聆聽並維護安全\n\n## 尊重孩子的隱私\n\n感謝孩子願意分享，詢問希望得到什麼協助。性傾向不是疾病，無須接受所謂矯正。不要威脅、趕出家門或強迫接受性傾向扭轉。除安全及依法需通報的情況外，未經孩子同意避免向親友或學校透露。\n\n## 有安全疑慮時\n\n若孩子受到暴力或威脅，先安排安全處，立即人身危險撥110，兒少保護可撥113。若有立即自傷危險，陪伴並撥119或前往急診。家庭需要支持時，可洽學校輔導室或合格心理專業人員。家長的態度不能用來預測個別孩子是否會自傷。\n\n## 參考資料\n\n- [兒少權益保障法第49條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=49&pcode=D0050001)\n- [兒少權益保障法第53條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=D0050001)\n- [桃園市政府性別平等辦公室：多一點瞭解，少一點歧視](https://www.oge.tycg.gov.tw/cp.aspx?n=19255)\n- [衛福部：113保護專線介紹](https://dep.mohw.gov.tw/dops/cp-1183-6499-105.html)\n",
+      "review_path": "localization/reviews/TW-30-015.json",
+      "review_sha256": "7dab8e62dcc35b4048d444205633734f2bbe0463a5c8f9740ba978abaf5651bc",
+      "source_bundle_path": "localization/tw-edition/sources/child-school-safety-20261229.json",
+      "source_bundle_sha256": "56b026722e28449e079a3c509e4d978ff5b7c460eeefa81d01f56f3438e2432e",
+      "source_reviewed_sha256": "02ba60d2815485589c495eb280eba9e678d91eee0996a0d0dea344279a6da190"
+    },
+    {
+      "id": "TW-30-016",
+      "title": "教養遇到衝突時停止打罵，改用清楚界線",
+      "before_sha256": "1d1d9b4fb20f8a89aa93ca78697058f986d0d01e5f93a16409395b30cdfb640f",
+      "after_sha256": "ece41c5cdb1b9a2a74b8bbc5dccaee33a6dda0f254e5f10a5323a3bc5b8aa393",
+      "prior_revision": "bd8edd20f670db76c085ab38512385bf9a8a64e5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ea04b015908614264cb3f61823d85ac80a95e55bfa679bf9fc1e95a558ad4002",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "1d1d9b4fb20f8a89aa93ca78697058f986d0d01e5f93a16409395b30cdfb640f",
+      "reviewed_at": "2026-12-29",
+      "review_due_at": "2027-03-29",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依臺灣兒少保護法律及家庭教育資源核對。",
+      "frequency_assessment": "兒少保護通報涉及被發現並通報的案件，不能直接當作所有家庭打罵的發生率。",
+      "changes": "補充受傷與立即危險分流、法律界線及親職支持入口。",
+      "source_ids": [
+        "child_parent_law",
+        "child_report_law",
+        "child_protection_line_20261229",
+        "child_parenting_mohw_20261229",
+        "child_protection_history_20261229"
+      ],
+      "previous_source_ids": [
+        "child_positive",
+        "child_parent_law",
+        "child_report_law",
+        "loss_violence"
+      ],
+      "new_source_ids": [
+        "child_protection_line_20261229",
+        "child_parenting_mohw_20261229",
+        "child_protection_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "child_positive",
+          "replacement_ids": [
+            "child_protection_line_20261229",
+            "child_parenting_mohw_20261229",
+            "child_protection_history_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "f6aa41080e880538bbabd5e03d2d6ca6a4b31e4516c66e2e47d9bba5c43ec0f8"
+        },
+        {
+          "id": "loss_violence",
+          "replacement_ids": [
+            "child_protection_line_20261229",
+            "child_parenting_mohw_20261229",
+            "child_protection_history_20261229"
+          ],
+          "reason": "改以直接支持具體主張的來源，原紀錄保留。",
+          "prior_source_sha256": "4a3bdac9950f25aa1d014b048ff2ee461bf427d9f888ee58e10fcb16efbad6ab"
+        }
+      ],
+      "source_records_reused": [
+        "child_parent_law",
+        "child_report_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "child_parent_law",
+          "title": "兒少權益保障法第49條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=49&pcode=D0050001",
+          "claim": "任何人不得對兒少身心虐待。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：任何人不得對兒少身心虐待。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_report_law",
+          "title": "兒少權益保障法第53條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=D0050001",
+          "claim": "特定職務人員知悉受虐等情形須立即通報，其他人亦得通報。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：特定職務人員知悉受虐等情形須立即通報，其他人亦得通報。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_protection_line_20261229",
+          "title": "衛福部：113保護專線介紹",
+          "url": "https://dep.mohw.gov.tw/dops/cp-1183-6499-105.html",
+          "claim": "113全年無休提供兒少保護通報及諮詢，立即人身危險先撥110。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：113全年無休提供兒少保護通報及諮詢，立即人身危險先撥110。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_parenting_mohw_20261229",
+          "title": "衛福部：春節教養五大心法",
+          "url": "https://www.mohw.gov.tw/cp-7396-85389-1.html",
+          "claim": "親職可先傾聽需求、鼓勵具體行為，失控後道歉並尋求家庭教育資源。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：親職可先傾聽需求、鼓勵具體行為，失控後道歉並尋求家庭教育資源。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "child_protection_history_20261229",
+          "title": "全國法規資料庫：兒少權益保障法沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050001",
+          "claim": "第49及53條於2019年4月24日修正公布；施行依相關施行規定及中央法規標準法確認。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：第49及53條於2019年4月24日修正公布；施行依相關施行規定及中央法規標準法確認。",
+          "accessed_at": "2026-12-29",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "child_protection_history_20261229",
+          "published_at": "2019-04-24",
+          "effective_at": "2019-04-26",
+          "scope": "兒少權益保障法第49及53條修正，依中央法規標準法第13條"
+        }
+      ],
+      "limits": [
+        "個案風險、法律與服務資格須由專業人員或主管機關確認。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "兒少醫療、教育與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "previous_body": "<!-- TW-ID: TW-30-016 -->\n\n# 教養遇到衝突時停止打罵，改用清楚界線\n\n## 先讓衝突停下來\n\n情緒快失控時先確保孩子安全，請可信任的大人接手，暫停爭執。若孩子受傷先就醫，有立即危險撥110或119。兒少遭受身心虐待涉及法律責任，可撥113求助。\n\n## 用可執行的方式設限\n\n等雙方平靜後，描述具體行為與影響，提出孩子能理解的規則，讓孩子練習替代做法。避免打、羞辱或威脅。若反覆失控，可向學校輔導室或地方社會局詢問親職支持。\n\n## 參考資料\n\n- [教育部人權教育資源網：正向教養](https://hre.pro.edu.tw/society/5236)\n- [兒少權益保障法第49條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=49&pcode=D0050001)\n- [兒少權益保障法第53條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=D0050001)\n- [衛福部：家暴防治](https://www.mohw.gov.tw/cp-190-231-1.html)\n",
+      "body": "<!-- TW-ID: TW-30-016 -->\n\n# 教養遇到衝突時停止打罵，改用清楚界線\n\n## 先讓衝突停下來\n\n情緒快失控時先確保孩子安全，請可信任的大人接手，暫停爭執。孩子受傷先就醫，立即危險撥110或119。兒少遭受身心虐待可撥113求助。兒少權益保障法禁止身心虐待，是否涉及法律責任依具體情況認定。\n\n## 用可執行的方式設限\n\n等雙方平靜後，描述具體行為與影響，提出孩子能理解的規則，讓孩子練習替代做法。避免打、羞辱或威脅。若反覆失控，可向地方家庭教育中心或社會局詢問親職支持。\n\n## 參考資料\n\n- [兒少權益保障法第49條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=49&pcode=D0050001)\n- [兒少權益保障法第53條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=53&pcode=D0050001)\n- [衛福部：113保護專線介紹](https://dep.mohw.gov.tw/dops/cp-1183-6499-105.html)\n- [衛福部：春節教養五大心法](https://www.mohw.gov.tw/cp-7396-85389-1.html)\n- [全國法規資料庫：兒少權益保障法沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050001)\n",
+      "review_path": "localization/reviews/TW-30-016.json",
+      "review_sha256": "81f52ad8a27792e6fdb0dbe751b7dffa7bf38221c6acbaddd355767e5946faa4",
+      "source_bundle_path": "localization/tw-edition/sources/child-school-safety-20261229.json",
+      "source_bundle_sha256": "56b026722e28449e079a3c509e4d978ff5b7c460eeefa81d01f56f3438e2432e",
+      "source_reviewed_sha256": "ece41c5cdb1b9a2a74b8bbc5dccaee33a6dda0f254e5f10a5323a3bc5b8aa393"
     }
   ],
   "reader_copy_cleanups": [
