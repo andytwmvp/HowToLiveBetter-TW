@@ -159,7 +159,7 @@
   function bodyBlocks(entry) {
     if (!entry.target_path) return [{tag: 'p', text: entry.body}];
     const blocks = [];
-    for (const chunk of entry.body.trim().split(/\n\s*\n/)) {
+    for (const chunk of entry.body.trim().replace(/([^\n])\n(?=## )/g, '$1\n\n').split(/\n\s*\n/)) {
       if (chunk === '# ' + entry.title || chunk === '<!-- TW-ID: ' + entry.id + ' -->') continue;
       if (chunk.startsWith('## ') && !chunk.includes('\n')) {
         blocks.push({tag: 'h3', text: chunk.slice(3)}); continue;
