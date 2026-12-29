@@ -11,7 +11,7 @@ def assert_professional_review_pending(testcase, reviewer: str) -> None:
     """Accept equivalent provenance wording while preserving the review boundary."""
     testcase.assertIn("AI", reviewer)
     testcase.assertTrue("專業" in reviewer)
-    testcase.assertTrue("非獨立" in reviewer or "未取得獨立" in reviewer)
+    testcase.assertTrue(any(phrase in reviewer for phrase in ("非獨立", "未取得獨立", "尚待獨立專業審閱")))
 
 
 @lru_cache(maxsize=1)

@@ -133,9 +133,11 @@ class Ch07SocialSafetyHealthRecheckTests(unittest.TestCase):
         major = items["TW-07-010"]["body"]
         self.assertIn("https://www.nhi.gov.tw/ch/cp-6089-0c619-2957-1.html", major)
         self.assertNotIn("https://www.nhi.gov.tw/ch/cp-5185-17079-2744-1.html", major)
-        rows = {row["id"]: row for row in read(
-            "localization/retroactive-review-register-20261019.json")["substantive_rechecks"]}
-        retired = rows["TW-07-010"]["retired_sources"]
+        rows = [row for row in read(
+            "localization/retroactive-review-register-20261019.json")["substantive_rechecks"]
+                if row["id"] == "TW-07-010" and row["reviewed_at"] == "2026-10-25"]
+        self.assertEqual(len(rows), 1)
+        retired = rows[0]["retired_sources"]
         self.assertEqual(retired[0]["id"], "catastrophic")
         self.assertEqual(retired[0]["replacement_ids"], ["rights_major_scope"])
         old_runtime = json.loads(subprocess.check_output(
