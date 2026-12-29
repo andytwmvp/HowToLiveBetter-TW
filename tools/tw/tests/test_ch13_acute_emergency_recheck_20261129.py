@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
+import retroactive_audit as audit
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history, assert_preserved_or_rechecked
@@ -111,9 +112,12 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
                 self.assertEqual(item["review_status"], "source_checked")
                 self.assertEqual(review["target_sha256"], digest)
                 self.assertEqual(review["source_reviewed_sha256"], record["after_sha256"])
-                assert_body_version_matches_review_or_cleanup(
-                    self, item_id, record["after_sha256"], digest
-                )
+                if digest != record["after_sha256"]:
+                    edges = [edge for edge in audit._historical_reader_copy_edges(ROOT, item_id)
+                             if edge[2]["after_sha256"] == digest
+                             and edge[2]["before_sha256"] == record["after_sha256"]]
+                    self.assertEqual(len(edges), 1)
+                self.assertEqual(hashlib.sha256(item["body"].encode()).hexdigest(), digest)
                 cleanup = review.get("reader_copy_cleanup")
                 if digest != record["after_sha256"]:
                     self.assertIsInstance(cleanup, dict)

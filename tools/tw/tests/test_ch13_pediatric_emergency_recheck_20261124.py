@@ -53,6 +53,7 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
         cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
         cls.reviews = {key: read(f"localization/reviews/{key}.json") for key in IDS}
         cls.register = read(REGISTER)
+        cls.snapshot_revisions = {}
         cls.live_items = cls.items.copy()
         cls.live_reviews = cls.reviews.copy()
         cls.live_manifest = cls.manifest.copy()
@@ -61,6 +62,7 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                           if r["id"] == key and r["reviewed_at"] > DATE), None)
             if later is None:
                 continue
+            cls.snapshot_revisions[key] = later["prior_revision"]
             def snapshot(path):
                 return json.loads(subprocess.check_output(
                     ["git", "show", git_history.rewritten_git_object_spec(later["prior_revision"] + ":" + path)], cwd=ROOT))
@@ -122,7 +124,7 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                     self.assertEqual(cleanup["before_sha256"], row["after_sha256"])
                     self.assertEqual(cleanup["prior_review_sha256"], row["review_sha256"])
                     self.assertEqual(cleanup["after_sha256"], body_sha)
-                    validate_reader_copy_cleanup_history(ROOT, cleanup, current)
+                    validate_reader_copy_cleanup_history(ROOT, cleanup, current, snapshot_revision=self.snapshot_revisions.get(item_id))
                 else:
                     self.assertEqual(row["after_sha256"], body_sha)
                     self.assertEqual(
