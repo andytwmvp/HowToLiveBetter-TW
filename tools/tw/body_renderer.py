@@ -77,7 +77,9 @@ def body_blocks(entry):
     if not entry.get('target_path'):
         return [{'tag': 'p', 'text': body}]
     blocks = []
-    for chunk in re.split(r'\n\s*\n', body.strip()):
+    # Markdown headings may immediately follow a paragraph without a blank line.
+    body = re.sub(r'(?<!\n)\n(?=## )', '\n\n', body.strip())
+    for chunk in re.split(r'\n\s*\n', body):
         if chunk == '# ' + entry['title'] or chunk == '<!-- TW-ID: ' + entry['id'] + ' -->':
             continue
         if chunk.startswith('## ') and '\n' not in chunk:
