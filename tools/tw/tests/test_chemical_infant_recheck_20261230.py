@@ -43,7 +43,7 @@ class ChemicalInfantRecheckTests(unittest.TestCase):
         bodies = {i["id"]: i["body"] for i in validate_runtime()["items"]}
         for key, phrases in {
             "TW-13-021": ("濃硫酸雖遇水放熱", "不要等找藥劑", "立即以大量流動清水沖洗"),
-            "TW-13-044": ("手機能通話，本文建議立即打119", "依119派遣員指示", "盡可能提供按壓與吹氣"),
+            "TW-13-044": ("手機在旁時，立刻打119、開擴音", "依119派遣員指示", "盡可能提供按壓與吹氣"),
         }.items():
             for phrase in phrases:
                 self.assertIn(phrase, bodies[key], key)
