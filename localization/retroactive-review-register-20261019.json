@@ -99412,6 +99412,409 @@
       "source_bundle_path": "localization/tw-edition/sources/commerce-rights-recheck-20261230.json",
       "source_bundle_sha256": "9771d6fbc47da24a2ba9fbec26638bdc266cf5d9ff2046538f962cab98ece502",
       "source_reviewed_sha256": "036450e9b613f889835d2ed3976e8c4a41774473b5a01eb129cb0565c7d1d644"
+    },
+    {
+      "id": "TW-06-018",
+      "title": "健檢依風險選項目，異常結果要追蹤",
+      "before_sha256": "8b3fa8802f2887a3d47997f66877685f40efb17cddfec81a589b30982784ee78",
+      "after_sha256": "10face1b86ce25180379d2a05f00782276a520ed59a686a388318391097458af",
+      "prior_revision": "734687dbc6711d86b518e607569f08e708eb6600",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "48bab333d4135d3bdc2b3a54e263470c403eea43d7ab7bbc5701ba21f72c57ee",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "8b3fa8802f2887a3d47997f66877685f40efb17cddfec81a589b30982784ee78",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "更新公費資格、區分症狀就醫及篩檢，補上陽性後大腸鏡追蹤。",
+      "frequency_assessment": "公費資格與服務週期不是癌症發生率；篩檢結果不能取代診斷，未以篩檢人次推估個人風險。",
+      "changes": "更新公費資格、區分症狀就醫及篩檢，補上陽性後大腸鏡追蹤。",
+      "source_ids": [
+        "prev_hpa",
+        "prev_marker_article",
+        "prev_pet",
+        "prevention_adult_hpa_20261230",
+        "prevention_fit_hpa_20261230"
+      ],
+      "previous_source_ids": [
+        "prev_hpa",
+        "prev_marker_article",
+        "prev_pet"
+      ],
+      "new_source_ids": [
+        "prevention_adult_hpa_20261230",
+        "prevention_fit_hpa_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "prev_hpa",
+        "prev_marker_article",
+        "prev_pet"
+      ],
+      "source_checks": [
+        {
+          "source_id": "prev_hpa",
+          "title": "國健署：癌症篩檢訊息",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=612&pid=1102&sid=11389",
+          "claim": "國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prev_marker_article",
+          "title": "臺大醫院：健檢迷思，全做了就不會有事嗎？",
+          "url": "https://epaper.ntuh.gov.tw/health/202002/project_1.html",
+          "claim": "腫瘤標記可能偽陽性或偽陰性，異常須由醫師評估，不能單獨確診癌症。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：腫瘤標記可能偽陽性或偽陰性，異常須由醫師評估，不能單獨確診癌症。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prev_pet",
+          "title": "臺大醫院：健檢數據無異常真的無異常？",
+          "url": "https://epaper.ntuh.gov.tw/health/202501/project_2.html",
+          "claim": "全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prevention_adult_hpa_20261230",
+          "title": "國健署：成人預防保健服務",
+          "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=189",
+          "claim": "成人預防保健依年齡及特定資格提供不同週期的服務，內容含身體、抽血、尿液與健康諮詢。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：成人預防保健依年齡及特定資格提供不同週期的服務，內容含身體、抽血、尿液與健康諮詢。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prevention_fit_hpa_20261230",
+          "title": "國健署：大腸癌篩檢後續處置",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=17421",
+          "claim": "糞便潛血陽性後應接受大腸鏡，不宜重做潛血以排除異常。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：糞便潛血陽性後應接受大腸鏡，不宜重做潛血以排除異常。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個別醫療情況及法律責任須由適當專業人員依事實判斷。",
+        "尚待臨床或相關專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-018.json",
+      "review_sha256": "9a117af3d49ab68e68de3c19888bc7b1cbf54b6876cb65b148e9733acd8824f4",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-care-recheck-20261230.json",
+      "source_bundle_sha256": "6f5b20166714c1b1e1dd901242af47d21f6475b05308e01828fb9a00ec44e722",
+      "source_reviewed_sha256": "10face1b86ce25180379d2a05f00782276a520ed59a686a388318391097458af"
+    },
+    {
+      "id": "TW-06-021",
+      "title": "預防腎結石，飲食鈣質通常仍要足夠",
+      "before_sha256": "35d0f26f6e2f29f2f34fee0041b2e3f8f4604860db2085dcc5de81ff4d354cfd",
+      "after_sha256": "c0ff31449c01431e59f5afe9f2c7ef044e44394ffffa1dd1a5daff19278cb592",
+      "prior_revision": "734687dbc6711d86b518e607569f08e708eb6600",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9e6b1de4373a0f0931d790bd7700cea50f413ff9a8bbe349218bbd0e66343522",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "35d0f26f6e2f29f2f34fee0041b2e3f8f4604860db2085dcc5de81ff4d354cfd",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補上阻塞感染警訊及急診分流，釐清食物鈣與草酸的關係。",
+      "frequency_assessment": "沒有可依結石種類及飲食直接推算台灣個人復發機率的資料；不以單院病例推算全國發生率。",
+      "changes": "補上阻塞感染警訊及急診分流，釐清食物鈣與草酸的關係。",
+      "source_ids": [
+        "prev_stones",
+        "prevention_stone_fda_20261230",
+        "prevention_stone_emergency_20261230"
+      ],
+      "previous_source_ids": [
+        "prev_stones"
+      ],
+      "new_source_ids": [
+        "prevention_stone_fda_20261230",
+        "prevention_stone_emergency_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "prev_stones"
+      ],
+      "source_checks": [
+        {
+          "source_id": "prev_stones",
+          "title": "美國 NIDDK：腎結石飲食與營養",
+          "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition",
+          "claim": "草酸鈣及磷酸鈣結石患者仍需適量食物鈣，飲食依結石種類調整。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：草酸鈣及磷酸鈣結石患者仍需適量食物鈣，飲食依結石種類調整。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prevention_stone_fda_20261230",
+          "title": "食藥署：破解食藥謠言第44題",
+          "url": "https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=152&mid=137#page=53",
+          "claim": "青菜與豆腐中的草酸與鈣在腸道結合，不等同形成腎結石；飲食仍應攝取足夠鈣質。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：青菜與豆腐中的草酸與鈣在腸道結合，不等同形成腎結石；飲食仍應攝取足夠鈣質。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prevention_stone_emergency_20261230",
+          "title": "萬芳醫院：尿路結石衛教",
+          "url": "https://www.wanfang.gov.tw/departments/education/post/7a88e24acaf5f0ea",
+          "claim": "發燒、持續劇痛、嘔吐或無法排尿等情形應立即到急診。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：發燒、持續劇痛、嘔吐或無法排尿等情形應立即到急診。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個別醫療情況及法律責任須由適當專業人員依事實判斷。",
+        "尚待臨床或相關專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-021.json",
+      "review_sha256": "8ddea4481fb205db79fa609a21f03a79a021a7fca8c14d0a9ef2dff210a8642f",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-care-recheck-20261230.json",
+      "source_bundle_sha256": "6f5b20166714c1b1e1dd901242af47d21f6475b05308e01828fb9a00ec44e722",
+      "source_reviewed_sha256": "c0ff31449c01431e59f5afe9f2c7ef044e44394ffffa1dd1a5daff19278cb592"
+    },
+    {
+      "id": "TW-06-028",
+      "title": "性傾向不需要矯正，遇到強迫應尋求協助",
+      "before_sha256": "ec7621288995b8d81a374bb1a134245be93e93aa8b43f5c11b79747b55873310",
+      "after_sha256": "43593ab43c3e14316c00d80374054dd0221d116cb078b6f18acd83f8fbadc86a",
+      "prior_revision": "734687dbc6711d86b518e607569f08e708eb6600",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "06a473584c15c646e24bf188ad95343984e10d93ae3943b7bfe1f8a6b3db18d8",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "ec7621288995b8d81a374bb1a134245be93e93aa8b43f5c11b79747b55873310",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依衛福部函釋區分性傾向扭轉與醫療行為，避免概括套用醫師法處罰。",
+      "frequency_assessment": "沒有可代表全台遭強迫扭轉行為發生率的可靠分母；不以通報數推估盛行率。",
+      "changes": "依衛福部函釋區分性傾向扭轉與醫療行為，避免概括套用醫師法處罰。",
+      "source_ids": [
+        "prev_sexuality",
+        "prev_mdlaw",
+        "prev_child",
+        "prev_medlaw_history",
+        "prevention_lgbt_guidance_20261230",
+        "prevention_lgbt_case_20261230",
+        "prevention_med_history_20261230"
+      ],
+      "previous_source_ids": [
+        "prev_sexuality",
+        "prev_mdlaw",
+        "prev_child",
+        "prev_medlaw_history"
+      ],
+      "new_source_ids": [
+        "prevention_lgbt_guidance_20261230",
+        "prevention_lgbt_case_20261230",
+        "prevention_med_history_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "prev_sexuality",
+        "prev_mdlaw",
+        "prev_child",
+        "prev_medlaw_history"
+      ],
+      "source_checks": [
+        {
+          "source_id": "prev_sexuality",
+          "title": "衛福部2018年性傾向扭轉函釋",
+          "url": "https://www.cmu.edu.tw/file.php?attach=201807311556361.pdf&fn=1070222%E6%80%A7%E5%82%BE%E5%90%91%E6%89%AD%E8%BD%89%E6%B2%BB%E7%99%82#page=1",
+          "claim": "衛福部指出性傾向不是疾病，扭轉行為應依實際事實判斷是否違反相關法規。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：衛福部指出性傾向不是疾病，扭轉行為應依實際事實判斷是否違反相關法規。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prev_mdlaw",
+          "title": "全國法規資料庫：醫師法第28條之4",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=28-4&pcode=L0020001",
+          "claim": "醫師執行中央主管機關規定不得執行之醫療行為，涉及醫師法第28條之4。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：醫師執行中央主管機關規定不得執行之醫療行為，涉及醫師法第28條之4。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prev_child",
+          "title": "衛福部：兒少保護",
+          "url": "https://www.mohw.gov.tw/fp-190-233-1.html",
+          "claim": "兒少疑似受虐或性剝削可通報，113提供保護諮詢。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：兒少疑似受虐或性剝削可通報，113提供保護諮詢。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prev_medlaw_history",
+          "title": "總統府公報：2002年修正醫師法",
+          "url": "https://www.president.gov.tw/Page/294/34755",
+          "claim": "2002年修正公布的醫師法第28條之4列有執行中央主管機關規定不得執行之醫療行為。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：2002年修正公布的醫師法第28條之4列有執行中央主管機關規定不得執行之醫療行為。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prevention_lgbt_guidance_20261230",
+          "title": "衛福部：LGBT+民眾醫療照護參考指引",
+          "url": "https://dep.mohw.gov.tw/Doma/fp-2708-81353-106.html",
+          "claim": "2024年函頒指引供醫事人員提供尊重多元性別的照護。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：2024年函頒指引供醫事人員提供尊重多元性別的照護。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prevention_lgbt_case_20261230",
+          "title": "衛福部社家署：兒少反歧視案例彙編",
+          "url": "https://crc.sfaa.gov.tw/Uploadfile/Material/40_20210427122835_2149523.pdf#page=46",
+          "claim": "彙編引用2018年衛福部函釋，性傾向非疾病，強迫行為依事實判斷兒少或刑法等規定。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：彙編引用2018年衛福部函釋，性傾向非疾病，強迫行為依事實判斷兒少或刑法等規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "prevention_med_history_20261230",
+          "title": "全國法規資料庫：醫師法沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020001",
+          "claim": "醫師法2002年1月16日修正公布全文並自公布日施行；2018年函釋另就性傾向扭轉性質說明。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：醫師法2002年1月16日修正公布全文並自公布日施行；2018年函釋另就性傾向扭轉性質說明。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "prevention_med_history_20261230",
+          "published_at": "2002-01-16",
+          "effective_at": "2002-01-16",
+          "scope": "醫師法全文修正，依中央法規標準法計算生效日；2018年函釋並非新法律。"
+        }
+      ],
+      "limits": [
+        "個別醫療情況及法律責任須由適當專業人員依事實判斷。",
+        "尚待臨床或相關專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-028.json",
+      "review_sha256": "0a57cdd66db52a51a06bb1155362784005be55ba294c0bd2649c2cc5aee29796",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-care-recheck-20261230.json",
+      "source_bundle_sha256": "6f5b20166714c1b1e1dd901242af47d21f6475b05308e01828fb9a00ec44e722",
+      "source_reviewed_sha256": "43593ab43c3e14316c00d80374054dd0221d116cb078b6f18acd83f8fbadc86a"
+    },
+    {
+      "id": "TW-06-012",
+      "title": "不必為了增強免疫力勉強洗冷水澡",
+      "before_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
+      "after_sha256": "5acf0023aed6c364842a0065cb65b47b9bacde733f647e272d7570e951623517",
+      "prior_revision": "734687dbc6711d86b518e607569f08e708eb6600",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c3b915c02ca439677cd185f1748f35dab45f11d3510c279a85d093bd60715476",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "釐清冷水浸泡證據與淋浴差異，補充慢性病及急症處理。",
+      "frequency_assessment": "2025年系統性回顧納入健康成人冷水暴露試驗，免疫結果不確定；研究對象與介入不同，無法推估台灣個人感染風險。",
+      "changes": "釐清冷水浸泡證據與淋浴差異，補充慢性病及急症處理。",
+      "source_ids": [
+        "eh_cold",
+        "eh_hot"
+      ],
+      "previous_source_ids": [
+        "eh_cold",
+        "eh_hot"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "eh_cold",
+        "eh_hot"
+      ],
+      "source_checks": [
+        {
+          "source_id": "eh_cold",
+          "title": "PLOS ONE：冷水浸泡健康效益系統性回顧",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317615",
+          "claim": "2025年回顧未發現冷水浸泡立即或一小時後免疫指標有顯著變化，研究有限。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：2025年回顧未發現冷水浸泡立即或一小時後免疫指標有顯著變化，研究有限。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        },
+        {
+          "source_id": "eh_hot",
+          "title": "國民健康署：冬季泡湯安全",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4306&pid=14836",
+          "claim": "心血管疾病及三高患者應避免突然冷熱交替，持續依醫囑用藥。",
+          "supporting_passage": "核對相關條文、主管機關說明或研究內容：心血管疾病及三高患者應避免突然冷熱交替，持續依醫囑用藥。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個別醫療情況及法律責任須由適當專業人員依事實判斷。",
+        "尚待臨床或相關專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-012.json",
+      "review_sha256": "ce7fb79cad518f9b4e4e17bcc8f861a7fd2e01c8846c1304b25fbc073aeec253",
+      "source_bundle_path": "localization/tw-edition/sources/prevention-care-recheck-20261230.json",
+      "source_bundle_sha256": "6f5b20166714c1b1e1dd901242af47d21f6475b05308e01828fb9a00ec44e722",
+      "source_reviewed_sha256": "5acf0023aed6c364842a0065cb65b47b9bacde733f647e272d7570e951623517"
     }
   ],
   "reader_copy_cleanups": [

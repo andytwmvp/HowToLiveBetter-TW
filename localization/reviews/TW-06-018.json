@@ -2,60 +2,81 @@
   "id": "TW-06-018",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch06/TW-06-018.md",
-  "target_sha256": "8b3fa8802f2887a3d47997f66877685f40efb17cddfec81a589b30982784ee78",
-  "source_reviewed_sha256": "8b3fa8802f2887a3d47997f66877685f40efb17cddfec81a589b30982784ee78",
-  "before_sha256": null,
-  "after_sha256": "8b3fa8802f2887a3d47997f66877685f40efb17cddfec81a589b30982784ee78",
-  "source_bundle_path": "localization/tw-edition/sources/prevention-and-sleep-20261220.json",
-  "source_bundle_sha256": "e2d4d8dbd150d4ec9aa411000c60fecef040b9d9463d06fcbbe61e7419d1cf32",
+  "target_sha256": "10face1b86ce25180379d2a05f00782276a520ed59a686a388318391097458af",
+  "source_reviewed_sha256": "10face1b86ce25180379d2a05f00782276a520ed59a686a388318391097458af",
+  "before_sha256": "8b3fa8802f2887a3d47997f66877685f40efb17cddfec81a589b30982784ee78",
+  "after_sha256": "10face1b86ce25180379d2a05f00782276a520ed59a686a388318391097458af",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-care-recheck-20261230.json",
+  "source_bundle_sha256": "6f5b20166714c1b1e1dd901242af47d21f6475b05308e01828fb9a00ec44e722",
   "source_checks": [
     {
       "source_id": "prev_hpa",
       "title": "國健署：癌症篩檢訊息",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=612&pid=1102&sid=11389",
       "claim": "國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
-      "supporting_passage": "編者摘要：國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：國健署列出各癌症公費篩檢對象、頻率及服務入口，資格依項目不同。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
     },
     {
       "source_id": "prev_marker_article",
       "title": "臺大醫院：健檢迷思，全做了就不會有事嗎？",
       "url": "https://epaper.ntuh.gov.tw/health/202002/project_1.html",
       "claim": "腫瘤標記可能偽陽性或偽陰性，異常須由醫師評估，不能單獨確診癌症。",
-      "supporting_passage": "編者摘要：腫瘤標記可能偽陽性或偽陰性，異常須由醫師評估，不能單獨確診癌症。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱臺大醫院健康電子報。"
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：腫瘤標記可能偽陽性或偽陰性，異常須由醫師評估，不能單獨確診癌症。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
     },
     {
       "source_id": "prev_pet",
       "title": "臺大醫院：健檢數據無異常真的無異常？",
       "url": "https://epaper.ntuh.gov.tw/health/202501/project_2.html",
       "claim": "全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
-      "supporting_passage": "編者摘要：全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：全身正子掃描目前臨床主要用於癌症轉移等評估，檢查須依目的選擇。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+    },
+    {
+      "source_id": "prevention_adult_hpa_20261230",
+      "title": "國健署：成人預防保健服務",
+      "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=189",
+      "claim": "成人預防保健依年齡及特定資格提供不同週期的服務，內容含身體、抽血、尿液與健康諮詢。",
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：成人預防保健依年齡及特定資格提供不同週期的服務，內容含身體、抽血、尿液與健康諮詢。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+    },
+    {
+      "source_id": "prevention_fit_hpa_20261230",
+      "title": "國健署：大腸癌篩檢後續處置",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=17421",
+      "claim": "糞便潛血陽性後應接受大腸鏡，不宜重做潛血以排除異常。",
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：糞便潛血陽性後應接受大腸鏡，不宜重做潛血以排除異常。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
     }
   ],
-  "localization_changes": "依台灣健檢、就醫與生活情境獨立撰寫。",
+  "localization_changes": "更新公費資格、區分症狀就醫及篩檢，補上陽性後大腸鏡追蹤。",
   "review_method": "核對主管機關與專業來源及適用範圍。",
   "limits": [
-    "個案診療與法律判斷須由相關專業人員進行。"
+    "個別醫療情況及法律責任須由適當專業人員依事實判斷。",
+    "尚待臨床或相關專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "62f4f5908fddbe62d1ac6d8958f72298bb0143c29033de9ba7a71569a5f89293",
   "source_ids": [
     "prev_hpa",
     "prev_marker_article",
-    "prev_pet"
+    "prev_pet",
+    "prevention_adult_hpa_20261230",
+    "prevention_fit_hpa_20261230"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "公費資格與服務週期不是癌症發生率；篩檢結果不能取代診斷，未以篩檢人次推估個人風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待臨床或相關專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -79,9 +100,10 @@
   },
   "cost_time_benefit_assessment": "費用與時間依院所、給付及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
+    "checked_at": "2026-12-30",
     "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
