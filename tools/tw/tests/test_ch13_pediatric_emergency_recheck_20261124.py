@@ -3,7 +3,6 @@ import hashlib
 import json
 import re
 import subprocess
-import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -101,7 +100,10 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                 current = self.items[item_id]
                 review = self.reviews[item_id]
                 entry = self.manifest[item_id]
-                body_bytes = (ROOT / current["target_path"]).read_bytes()
+                revision = self.snapshot_revisions.get(item_id)
+                body_bytes = (subprocess.check_output(
+                    ["git", "show", git_history.rewritten_git_object_spec(revision + ":" + current["target_path"])], cwd=ROOT
+                ) if revision else (ROOT / current["target_path"]).read_bytes())
                 body = body_bytes.decode("utf-8")
                 body_sha = digest(body_bytes)
                 history = [
@@ -127,9 +129,14 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                     validate_reader_copy_cleanup_history(ROOT, cleanup, current, snapshot_revision=self.snapshot_revisions.get(item_id))
                 else:
                     self.assertEqual(row["after_sha256"], body_sha)
+                    revision = self.snapshot_revisions.get(item_id)
+                    review_bytes = (subprocess.check_output(
+                        ["git", "show", git_history.rewritten_git_object_spec(
+                            revision + f":localization/reviews/{item_id}.json")], cwd=ROOT
+                    ) if revision else (ROOT / f"localization/reviews/{item_id}.json").read_bytes())
                     self.assertEqual(
                         row["review_sha256"],
-                        digest((ROOT / f"localization/reviews/{item_id}.json").read_bytes()),
+                        digest(review_bytes),
                     )
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(current["body"], body)

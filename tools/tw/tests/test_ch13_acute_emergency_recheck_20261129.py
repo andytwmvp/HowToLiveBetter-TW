@@ -95,7 +95,11 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
                 review = self.reviews[item_id]
                 reviewed_at = ITEM_DATES.get(item_id, DATE)
                 path = ROOT / item["target_path"]
-                body_bytes = path.read_bytes()
+                later = next((r for r in self.register["substantive_rechecks"]
+                              if r["id"] == item_id and r["reviewed_at"] > reviewed_at), None)
+                body_bytes = (subprocess.check_output(
+                    ["git", "show", git_history.rewritten_git_object_spec(later["prior_revision"] + ":" + item["target_path"])], cwd=ROOT
+                ) if later else path.read_bytes())
                 body = body_bytes.decode("utf-8")
                 digest = hashlib.sha256(body_bytes).hexdigest()
                 history = [row for row in rows if row["id"] == item_id and row["reviewed_at"] == reviewed_at]
