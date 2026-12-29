@@ -1,17 +1,18 @@
 {
   "id": "TW-13-028",
-  "reviewer": "ChatGPT（2026-12-05 AI輔助逐主張核對台灣官方來源、求援條件與風險限制；非獨立專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-05",
-  "review_due_at": "2027-03-05",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-028.md",
-  "target_sha256": "c07cb310c409f21d237cecfd959027f907a63999cafaea59ded151e87a0546c5",
+  "target_sha256": "825308a517fc8d32e16353bdf4ab9e7028c79ed6796699b8485ed399244f3f1e",
   "source_ids": [
     "ch13_cold_vgh",
     "ch13_cold_nfa",
     "mountain_forest_112_volte_20261205",
     "ch13_cold_cdc",
-    "nfa_119_112_qa_20261205"
+    "nfa_119_112_qa_20261205",
+    "cold_aha_redcross_2024"
   ],
   "source_checks": [
     {
@@ -54,45 +55,47 @@
       "supporting_passage": "第694至695項說明應優先撥119，112有語音指令且等待較久；頁尾標示最後更新106-07-22。第701項「無訊號可試撥112」屬3G退場前說明，本篇不依賴該主張。",
       "accessed_at": "2026-12-05",
       "retrieval_method": "2026-12-05直接閱讀消防署119／112常見Q&A，核對119優先、112語音轉接較久及最後更新日期；將其無訊號段落與林業保育署2026年公告對照後排除。"
+    },
+    {
+      "source_id": "cold_aha_redcross_2024",
+      "title": "美國心臟協會與紅十字會：2024急救指引",
+      "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/",
+      "claim": "第7.7節建議防止繼續失溫、隔絕地面並輕柔保暖；意識下降者須啟動緊急救援，避免溫水浸泡與四肢按摩。",
+      "supporting_passage": "直接核對公開來源。第7.7節建議防止繼續失溫、隔絕地面並輕柔保暖；意識下降者須啟動緊急救援，避免溫水浸泡與四肢按摩。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
     }
   ],
-  "localization_changes": "釐清山區收訊良好時先撥119；無法接通時，依任一業者訊號與112按9轉119方式求援。把VoLTE及非CSFB型號的技術條件改成讀者可操作的行前確認，並將正文來源說明改寫為手機、SIM卡、設定與訊號條件；完整技術條件保留在來源核對紀錄。保留112語音轉接及完全無訊號時無法保證通話的限制。消防署較早的Q&A僅採119優先及112語音轉接較慢，不採其過時的無訊號說明。",
-  "review_method": "2026-12-05重讀本篇和前次審閱，逐句核對119／112求援條件。直接閱讀林業及自然保育署2026-05公告全文，核實3G退場後的VoLTE、非CSFB、任一電信訊號、SIM卡與按9轉接條件；重讀消防署119／112 Q&A並確認最後更新日為2017-07-22，只用於119優先和112語音等待較久，不採用舊版無訊號建議。失溫的其他臨床步驟和頻率限制沿用2026-11-24的來源核對，未另行宣稱完成獨立醫療審查。",
+  "localization_changes": "明確說明失去反應且沒有正常呼吸時依119指示開始CPR、取用AED，避免延誤。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "limits": [
-    "尚無同一病例定義、全國失溫病例數及暴露分母；不以寒流期間全部OHCA、一般山域救援或海外數據推算個人發生率。疾管署頁面最後更新日為2012-10-01，只採其低體溫定義與症狀。",
-    "消防署119／112常見Q&A最後更新於2017-07-22；本篇只採119優先及112語音轉接可能較久，不採該頁3G退場前的無訊號說明。112通話條件依林業及自然保育署2026年更新資訊，實際通訊仍受地形、天候、電力及電信涵蓋影響。",
-    "尚未取得急診、登山醫療或山域救援專業人員具名獨立審閱。"
+    "未找到同一病例定義、全國失溫病例數及暴露分母，不以其他急救數據推算個人風險。",
+    "急症處置依119派遣及醫療人員評估，不能取代急救訓練。",
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "c07cb310c409f21d237cecfd959027f907a63999cafaea59ded151e87a0546c5",
+  "source_reviewed_sha256": "825308a517fc8d32e16353bdf4ab9e7028c79ed6796699b8485ed399244f3f1e",
   "taiwan_context": "臺灣冬季濕冷、高山健行、露營及淋雨／落水後的失溫風險；山區求援先直撥119。3G退場後以林業及自然保育署2026年更新的手機、SIM卡與訊號條件說明112轉接，不將無訊號寫成可通話。",
-  "frequency_assessment": "目前仍未找到同一病例定義、全國失溫病例數與暴露分母的台灣資料；本次未以消防救援案件或海外統計推估個人發生率。",
+  "frequency_assessment": "未找到同一病例定義、全國失溫病例數及暴露分母，不以其他急救數據推算個人風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "未找到可估算全台個人失溫發生率的同定義病例與暴露分母。",
-    "林業及自然保育署手機通訊點資料僅為參考，山區實際訊號仍受地形、天候與電力影響。",
-    "尚未取得急診、登山醫療或山域救援專業人員具名獨立審閱。"
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "reason": "本輪為AI輔助來源與正文核對，未取得具名且具資格的獨立專業審閱。",
-    "status": "pending",
-    "scope": [
-      "急診或登山醫療專業人員",
-      "山域救援與到院前救護專業人員"
-    ]
+    "needed": [
+      "急診醫師",
+      "緊急救護專業人員"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
   },
   "prior_review_sha256": "35f19d22c79721bcc0a81bd3a022f875ea1abb7558e0ca6df6360b58615599c4",
-  "source_bundle_path": "localization/tw-edition/sources/high-risk-reader-clarity-recheck-20261205.json",
-  "source_bundle_sha256": "2812149fc7db6b31353e90e3e4e5e2e59d0012a3c5ec882a9867af592117a09f",
+  "source_bundle_path": "localization/tw-edition/sources/atypical-emergency-recheck-20261230.json",
+  "source_bundle_sha256": "ebbd505fb097585df075efce5c49a7613dbdeec2a3acd68037edf6ed49af8300",
   "review_path": "localization/reviews/TW-13-028.json",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "bf386fc4b290c42572350f133e6e163227981fd757e84c6844fa2f287b13552d",
-    "after_sha256": "bce4ba5db0ebc57b7efa6ea1f6c9290974478d42006978725a82046d26b15c14",
-    "before_reader_sha256": "91a7a54cdd02c55d29a15f9b2d9512ab243343b6abc181a65cab3d4b39cb09fe",
-    "after_reader_sha256": "39dd78a00431fcc428bae8363d652587422e8d28c802009b757ffc30e95a9f0b"
-  },
   "prior_reviewed_at": "2026-11-24",
-  "prior_review_due_at": "2027-02-24"
+  "prior_review_due_at": "2027-02-24",
+  "before_sha256": "c07cb310c409f21d237cecfd959027f907a63999cafaea59ded151e87a0546c5",
+  "after_sha256": "825308a517fc8d32e16353bdf4ab9e7028c79ed6796699b8485ed399244f3f1e",
+  "legal_temporal_checks": []
 }

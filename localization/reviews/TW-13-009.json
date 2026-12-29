@@ -1,11 +1,11 @@
 {
   "id": "TW-13-009",
-  "reviewer": "ChatGPT（AI輔助來源查核；未取得獨立醫療、急救或法律專業簽核）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-29",
-  "review_due_at": "2027-02-28",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-009.md",
-  "target_sha256": "608d68f04a5b89c991d639549307a93dc3e736109c84fd03b0e9e4a7d39899b8",
+  "target_sha256": "fbe59b8e90480a4b508db63520d4fb24efcb4db817f5a647ded989983c10a1d6",
   "source_checks": [
     {
       "source_id": "ch13_thunderclap_ntuh_2023_epaper",
@@ -38,20 +38,48 @@
       "supporting_passage": "2026-07-20公告列出警訊與119求援。",
       "accessed_at": "2026-11-29",
       "retrieval_method": "2026-11-29直接讀取苗栗縣政府消防局公告正文與日期，核對警訊及119求援建議。"
+    },
+    {
+      "source_id": "head_nice_sah_2022",
+      "title": "NICE：疑似動脈瘤性蜘蛛膜下腔出血評估圖",
+      "url": "https://www.nice.org.uk/guidance/ng228/resources/visual-summary-on-the-assessment-and-diagnosis-of-aneurysmal-subarachnoid-haemorrhage-pdf-11262251629",
+      "claim": "雷擊性頭痛可在1至5分鐘達高峰，疑似者須立即轉急診；並非所有雷擊性頭痛都是出血。",
+      "supporting_passage": "直接核對公開來源。雷擊性頭痛可在1至5分鐘達高峰，疑似者須立即轉急診；並非所有雷擊性頭痛都是出血。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
     }
   ],
-  "localization_changes": "確認臺大電子報仍可讀且支持一分鐘內達峰需立即就醫；增加頭痛學會首次劇烈頭痛急診建議、消防署119指南及苗栗消防局近期指引，保留無全國症狀分母的限制。",
-  "review_method": "逐條重讀原作固定ID、現行正文、過往review、來源與歷史；直接核對台灣主管機關、醫療院所、專業學會及原始研究。檢查主張支持範圍、台灣急救情境、事件定義、分母、時效與來源限制；未取得獨立專業審閱時維持待審。",
+  "localization_changes": "釐清雷擊性頭痛可在數秒至數分鐘達高峰，不以60秒作為求救門檻。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "limits": [
-    "雷擊性頭痛是症狀型態，不是確診病名；檢查由急診醫師依個案決定。",
-    "未找到台灣全國以雷擊性頭痛就醫者為分母的嚴重病因比例。"
+    "未找到以台灣雷擊性頭痛就醫者為分母的嚴重病因比例；國際指引不提供台灣發生率。",
+    "急症處置依119派遣及醫療人員評估，不能取代急救訓練。",
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "608d68f04a5b89c991d639549307a93dc3e736109c84fd03b0e9e4a7d39899b8",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "49131df09fbd7bcdcf2e9865104d4192ea7de1925a2eca21cecacab6788d4db1",
-    "after_sha256": "1966abe516202175a11d0caceb78a9474786cb8cc9ac24b262981a766ddaf518",
-    "before_reader_sha256": "fe2263ae01845ae6c2fd6b12aab384ae95d4a5b1e43f80bf091416ffbc9f9720",
-    "after_reader_sha256": "193e31f96d1bc4c904ed831e73f4dd60e4d08afa630418bed5dddcdda60a7a41"
+  "source_reviewed_sha256": "fbe59b8e90480a4b508db63520d4fb24efcb4db817f5a647ded989983c10a1d6",
+  "before_sha256": "608d68f04a5b89c991d639549307a93dc3e736109c84fd03b0e9e4a7d39899b8",
+  "after_sha256": "fbe59b8e90480a4b508db63520d4fb24efcb4db817f5a647ded989983c10a1d6",
+  "source_ids": [
+    "ch13_thunderclap_ntuh_2023_epaper",
+    "ch13_headache_society_sudden_2022",
+    "ch13_nfa_ems_guide_2018",
+    "ch13_miaoli_fire_intracranial_202607",
+    "head_nice_sah_2022"
+  ],
+  "frequency_assessment": "未找到以台灣雷擊性頭痛就醫者為分母的嚴重病因比例；國際指引不提供台灣發生率。",
+  "unresolved_questions": [
+    "尚待相關臨床及緊急救護專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/atypical-emergency-recheck-20261230.json",
+  "source_bundle_sha256": "ebbd505fb097585df075efce5c49a7613dbdeec2a3acd68037edf6ed49af8300",
+  "legal_temporal_checks": [],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "needed": [
+      "急診醫師",
+      "緊急救護專業人員"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
   }
 }

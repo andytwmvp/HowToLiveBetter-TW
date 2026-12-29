@@ -103374,6 +103374,533 @@
       "source_bundle_path": "localization/tw-edition/sources/field-emergency-recheck-20261230.json",
       "source_bundle_sha256": "279d2cc1c243bf0e0666963124afac041ed650841f77764bd1dbae60eab200e6",
       "source_reviewed_sha256": "73f6bbaf75b1538e74b5222f0375c8231b8befb4d6a3c6a8699e124d8b962966"
+    },
+    {
+      "id": "TW-13-008",
+      "title": "突發胸、背或腹部劇痛，先撥119並排除主動脈剝離",
+      "before_sha256": "a360e252304cf12e3b2e3ab5e05d5410cd245ae5f2d36106384af3556cfb38b9",
+      "after_sha256": "6b689b3168b5e1aeacf561fe658c918566b79e145a5d9c54c1e5982d36d765b4",
+      "prior_revision": "0ea5b3d13b1fe441b47fee16290fde0463ecc957",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a0e32727c9cc3580f3d8bc4932fc905d2d8d81b0e70dc9ee2f2122e81702ee43",
+      "prior_reviewed_at": "2026-11-29",
+      "prior_review_due_at": "2027-02-28",
+      "prior_source_reviewed_sha256": "a360e252304cf12e3b2e3ab5e05d5410cd245ae5f2d36106384af3556cfb38b9",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充主動脈剝離可能沒有胸背痛而出現昏厥或中風警訊，避免等待疼痛；保留立即119分流。",
+      "frequency_assessment": "2005至2018年台灣健保研究是成年人口已診斷率，不能推算急性胸痛或無痛個案風險；無全國無痛表現比例。",
+      "changes": "補充主動脈剝離可能沒有胸背痛而出現昏厥或中風警訊，避免等待疼痛；保留立即119分流。",
+      "source_ids": [
+        "ch13_aorta_vghtpe",
+        "ch13_aortic_dissection_femh_202512",
+        "ch13_aortic_dissection_taiwan_nhi_2023",
+        "ch13_nfa_ems_guide_2018",
+        "aorta_painless_huang_2017"
+      ],
+      "previous_source_ids": [
+        "ch13_aorta_vghtpe",
+        "ch13_aortic_dissection_femh_202512",
+        "ch13_aortic_dissection_taiwan_nhi_2023",
+        "ch13_nfa_ems_guide_2018"
+      ],
+      "new_source_ids": [
+        "aorta_painless_huang_2017"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_aorta_vghtpe",
+        "ch13_aortic_dissection_femh_202512",
+        "ch13_aortic_dissection_taiwan_nhi_2023",
+        "ch13_nfa_ems_guide_2018"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_aorta_vghtpe",
+          "url": "https://ihealth.vghtpe.gov.tw/media/684",
+          "claim": "主動脈剝離A型與B型治療可能不同，醫療團隊依個案判斷。",
+          "supporting_passage": "臺北榮總2025-06-13修訂衛教說明A型與B型處置差異；不支持民眾自行選擇。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_aortic_dissection_femh_202512",
+          "url": "https://www.femh.org.tw/magazine/mpdf/202512.pdf",
+          "claim": "亞東2025年12月衛教列突發劇烈胸痛或背痛警訊，建議撥119、勿自行開車或拖延。",
+          "supporting_passage": "2025年12月刊第14頁列突發劇烈胸背痛及立即119。未採用無可核實方法與分母的死亡率數值。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_aortic_dissection_taiwan_nhi_2023",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10111447/",
+          "claim": "原始台灣健保研究以2005至2018年成人資料報告性別分列年平均已診斷率與研究限制。",
+          "supporting_passage": "全國健保理賠資料連結死亡登記；成人新診斷男性16,368、女性7,052；率值12.69及5.34／每10萬人年。未就醫在家死亡可能漏計。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_nfa_ems_guide_2018",
+          "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+          "claim": "消防署指南列出突發劇烈且從未發生的頭暈或頭痛、無支撐無法站立及胸背腹劇痛等立即119警訊。",
+          "supporting_passage": "107年1月版官方指南第5頁成人緊急症狀列出相應警訊並建議立即撥119。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取消防署官方指南PDF第5頁成人緊急症狀，核對頭部、胸背及腹部警訊與119建議。"
+        },
+        {
+          "source_id": "aorta_painless_huang_2017",
+          "title": "Journal of Acute Medicine：無痛性急性主動脈剝離與中風表現",
+          "url": "https://www.ipress.tw/Content/J0111/2017/7%E5%8D%B73%E6%9C%9F/1.Painless%20Acute%20Aortic%20Dissection%20May%20Present%20as%20a%20Stroke%20Risky%20Markers%20that%20Could%20be%20Identified%20on%20Hospital%20Arrival.pdf",
+          "claim": "嘉義醫院登錄病例與文獻病例顯示主動脈剝離可能無胸痛而以中風表現；混合病例不能估計台灣發生率。",
+          "supporting_passage": "直接核對公開來源。嘉義醫院登錄病例與文獻病例顯示主動脈剝離可能無胸痛而以中風表現；混合病例不能估計台灣發生率。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "台灣成人主動脈剝離已診斷率",
+          "value": "男性12.69、女性5.34",
+          "unit": "例／每10萬人年",
+          "period": "2005至2018年",
+          "scope": "台灣全國健保資料連結死亡登記",
+          "population": "18歲以上成人；新診斷男性16,368人、女性7,052人",
+          "numerator": "研究期新診斷16,368名男性、7,052名女性；按年估算",
+          "denominator": "年度健保對象中前兩年無主動脈剝離診斷者，本文未列全部年度人數分母",
+          "event_definition": "住院剝離診斷，另納入部分急診診斷、CT申報且三日內死亡者",
+          "data_type": "全國健保理賠資料連結死亡登記的人口研究",
+          "source_id": "ch13_aortic_dissection_taiwan_nhi_2023",
+          "accessed_at": "2026-11-29",
+          "limitations": "已診斷率，不是胸痛患者機率；未接觸醫療在家死亡可能漏計。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "2005至2018年台灣健保研究是成年人口已診斷率，不能推算急性胸痛或無痛個案風險；無全國無痛表現比例。",
+        "急症處置依119派遣及醫療人員評估，不能取代急救訓練。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "急診醫師",
+          "緊急救護專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-008.json",
+      "review_sha256": "9fdb1cb88dd75c612dae6bef9574c878db71c7ab1fc45b883594293a5d1512a8",
+      "source_bundle_path": "localization/tw-edition/sources/atypical-emergency-recheck-20261230.json",
+      "source_bundle_sha256": "ebbd505fb097585df075efce5c49a7613dbdeec2a3acd68037edf6ed49af8300",
+      "source_reviewed_sha256": "6b689b3168b5e1aeacf561fe658c918566b79e145a5d9c54c1e5982d36d765b4"
+    },
+    {
+      "id": "TW-13-009",
+      "title": "突然爆炸性、瞬間劇烈頭痛，先撥119排除腦血管急症",
+      "before_sha256": "608d68f04a5b89c991d639549307a93dc3e736109c84fd03b0e9e4a7d39899b8",
+      "after_sha256": "fbe59b8e90480a4b508db63520d4fb24efcb4db817f5a647ded989983c10a1d6",
+      "prior_revision": "0ea5b3d13b1fe441b47fee16290fde0463ecc957",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "bd11b4c6c37b775a54a5c658ca6ae482658d8dff1fc99609130ca6650aa1d76f",
+      "prior_reviewed_at": "2026-11-29",
+      "prior_review_due_at": "2027-02-28",
+      "prior_source_reviewed_sha256": "608d68f04a5b89c991d639549307a93dc3e736109c84fd03b0e9e4a7d39899b8",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "釐清雷擊性頭痛可在數秒至數分鐘達高峰，不以60秒作為求救門檻。",
+      "frequency_assessment": "未找到以台灣雷擊性頭痛就醫者為分母的嚴重病因比例；國際指引不提供台灣發生率。",
+      "changes": "釐清雷擊性頭痛可在數秒至數分鐘達高峰，不以60秒作為求救門檻。",
+      "source_ids": [
+        "ch13_thunderclap_ntuh_2023_epaper",
+        "ch13_headache_society_sudden_2022",
+        "ch13_nfa_ems_guide_2018",
+        "ch13_miaoli_fire_intracranial_202607",
+        "head_nice_sah_2022"
+      ],
+      "previous_source_ids": [
+        "ch13_thunderclap_ntuh_2023_epaper",
+        "ch13_headache_society_sudden_2022",
+        "ch13_nfa_ems_guide_2018",
+        "ch13_miaoli_fire_intracranial_202607"
+      ],
+      "new_source_ids": [
+        "head_nice_sah_2022"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_thunderclap_ntuh_2023_epaper",
+        "ch13_headache_society_sudden_2022",
+        "ch13_nfa_ems_guide_2018",
+        "ch13_miaoli_fire_intracranial_202607"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_thunderclap_ntuh_2023_epaper",
+          "url": "https://epaper.ntuh.gov.tw/health/202308/news_3.html",
+          "claim": "臺大醫院神經科醫師指出一分鐘內達峰的雷擊性頭痛需立即就醫檢查。",
+          "supporting_passage": "直接HTTPS讀取臺大醫院電子報（HTTP 200）；正文列一分鐘內如雷擊達峰者需立即就醫。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-04以直接HTTPS讀取臺大醫院電子報HTML（HTTP 200）並核對頭痛段落；內容支持立即就醫，不支持特定病因比例。"
+        },
+        {
+          "source_id": "ch13_headache_society_sudden_2022",
+          "url": "https://taiwanheadache.org.tw/outpatient-notice/%E6%88%91%E6%9C%89%E5%9A%B4%E9%87%8D%E7%9A%84%E9%A0%AD%E7%97%9B%E6%98%AF%E4%B8%8D%E6%98%AF%E4%B8%AD%E9%A2%A8%E4%BA%86%EF%BC%9F/",
+          "claim": "頭痛學會2022衛教指出首次突發劇烈頭痛應儘速至急診排除蜘蛛膜下腔出血等病變。",
+          "supporting_passage": "頁面註明摘錄自2022民眾衛教手冊，列出FAST與突發劇烈頭痛應至急診。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取台灣頭痛學會民眾衛教頁，核對FAST項目與突發嚴重頭痛的急診建議。"
+        },
+        {
+          "source_id": "ch13_nfa_ems_guide_2018",
+          "url": "https://www.nfa.gov.tw/upload/cht/attachment/a8652c48d13ee8131af335a0e1179d28.pdf",
+          "claim": "消防署指南列出突發劇烈且從未發生的頭暈或頭痛、無支撐無法站立及胸背腹劇痛等立即119警訊。",
+          "supporting_passage": "107年1月版官方指南第5頁成人緊急症狀列出相應警訊並建議立即撥119。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取消防署官方指南PDF第5頁成人緊急症狀，核對頭部、胸背及腹部警訊與119建議。"
+        },
+        {
+          "source_id": "ch13_miaoli_fire_intracranial_202607",
+          "url": "https://www.mlfd.gov.tw/News_Content.aspx?n=8709&s=974947",
+          "claim": "苗栗消防局對突發劇烈頭痛或伴神經症狀建議立即119、勿自行開車。",
+          "supporting_passage": "2026-07-20公告列出警訊與119求援。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接讀取苗栗縣政府消防局公告正文與日期，核對警訊及119求援建議。"
+        },
+        {
+          "source_id": "head_nice_sah_2022",
+          "title": "NICE：疑似動脈瘤性蜘蛛膜下腔出血評估圖",
+          "url": "https://www.nice.org.uk/guidance/ng228/resources/visual-summary-on-the-assessment-and-diagnosis-of-aneurysmal-subarachnoid-haemorrhage-pdf-11262251629",
+          "claim": "雷擊性頭痛可在1至5分鐘達高峰，疑似者須立即轉急診；並非所有雷擊性頭痛都是出血。",
+          "supporting_passage": "直接核對公開來源。雷擊性頭痛可在1至5分鐘達高峰，疑似者須立即轉急診；並非所有雷擊性頭痛都是出血。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "未找到以台灣雷擊性頭痛就醫者為分母的嚴重病因比例；國際指引不提供台灣發生率。",
+        "急症處置依119派遣及醫療人員評估，不能取代急救訓練。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "急診醫師",
+          "緊急救護專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-009.json",
+      "review_sha256": "49aef7535b22615eccb7768e9d642a18ba1298ad7565ce1e9020d1fdb2517aa8",
+      "source_bundle_path": "localization/tw-edition/sources/atypical-emergency-recheck-20261230.json",
+      "source_bundle_sha256": "ebbd505fb097585df075efce5c49a7613dbdeec2a3acd68037edf6ed49af8300",
+      "source_reviewed_sha256": "fbe59b8e90480a4b508db63520d4fb24efcb4db817f5a647ded989983c10a1d6"
+    },
+    {
+      "id": "TW-13-010",
+      "title": "長者撞到頭後變遲鈍或走不穩，也要儘快就醫",
+      "before_sha256": "77d1c3a2b9b05547c2141f04100447d341017d5faf15f4d099efcedf61c23566",
+      "after_sha256": "45159a4e31563a5df0b8ece7e6de5dbdeb0432ba6a8510282d474421469a43e2",
+      "prior_revision": "0ea5b3d13b1fe441b47fee16290fde0463ecc957",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ccc8a4e2c6d6abe91370a43be2a928d766b24e8482e421d9f0d31dbe6ff59714",
+      "prior_reviewed_at": "2026-12-05",
+      "prior_review_due_at": "2027-03-05",
+      "prior_source_reviewed_sha256": "77d1c3a2b9b05547c2141f04100447d341017d5faf15f4d099efcedf61c23566",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充頭傷合併抗血小板藥的急診評估及單用阿斯匹靈仍須依症狀判斷，停續藥由醫師評估。",
+      "frequency_assessment": "254/14,026為特定長者就醫族群長短不一追蹤期間需手術病例比例，不能推算短期出血風險。",
+      "changes": "補充頭傷合併抗血小板藥的急診評估及單用阿斯匹靈仍須依症狀判斷，停續藥由醫師評估。",
+      "source_ids": [
+        "head_er_vghtc",
+        "ch13_csdh_taiwan_nhi_2014",
+        "headinjury_vghtc_616_20260604",
+        "ch13_headinjury_nhia_2023",
+        "headinjury_ct_taipei_20251204",
+        "headinjury_anticoag_vghtc_1057_20260818",
+        "headinjury_antiplatelet_vghtc_655_20260709",
+        "nfa_ambulance_guide_2018",
+        "head_nice_ct_2023",
+        "head_femh_2024"
+      ],
+      "previous_source_ids": [
+        "head_er_vghtc",
+        "ch13_csdh_taiwan_nhi_2014",
+        "headinjury_vghtc_616_20260604",
+        "ch13_headinjury_nhia_2023",
+        "headinjury_ct_taipei_20251204",
+        "headinjury_anticoag_vghtc_1057_20260818",
+        "headinjury_antiplatelet_vghtc_655_20260709",
+        "nfa_ambulance_guide_2018"
+      ],
+      "new_source_ids": [
+        "head_nice_ct_2023",
+        "head_femh_2024"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "head_er_vghtc",
+        "ch13_csdh_taiwan_nhi_2014",
+        "headinjury_vghtc_616_20260604",
+        "ch13_headinjury_nhia_2023",
+        "headinjury_ct_taipei_20251204",
+        "headinjury_anticoag_vghtc_1057_20260818",
+        "headinjury_antiplatelet_vghtc_655_20260709",
+        "nfa_ambulance_guide_2018"
+      ],
+      "source_checks": [
+        {
+          "source_id": "head_er_vghtc",
+          "url": "https://ihealth.vghtc.gov.tw/media/772",
+          "claim": "急性頭傷後持續嘔吐、明顯嗜睡、肢體無力或意識改變需及時就醫。",
+          "supporting_passage": "【頭部創傷返家注意事項可見文字】提醒觀察傷後變化、避免再次受傷並依醫囑用藥；圖片內無法文字擷取的警訊未以此來源佐證。",
+          "accessed_at": "2026-12-04",
+          "retrieval_method": "2026-12-04直接閱讀臺中榮總頁面症狀與返家注意段落及最近修訂日期；不將院內照護當作個別治療指示。"
+        },
+        {
+          "source_id": "ch13_csdh_taiwan_nhi_2014",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180895/",
+          "claim": "使用2000至2010年台灣健保資料的全國病例對照研究，納入14,026名65歲以上輕微頭傷就醫者與14,026名對照者；傷者組254/14,026（1.8%）、對照組93/14,026（0.7%）被記錄為頭傷後且需鑽孔引流的硬腦膜下血腫；傷者組平均追蹤4.39±3.18年。作者指出ICD-9 432.1無法區分急慢性，事件僅計需手術個案，且樣本不代表一般人口。",
+          "supporting_passage": "【研究方法、結果表及限制】2000至2010年健保資料納入14,026名65歲以上輕傷就醫者，254例需鑽孔引流，平均追蹤4.39±3.18年；診斷碼無法區分急慢性且未計未手術病例。研究數值沿用2026-11-04讀取全文XML，本輪全文頁遇驗證碼。",
+          "accessed_at": "2026-12-04",
+          "retrieval_method": "本輪確認PubMed/PMC原始研究頁仍可查；PMC全文擷取遇驗證碼，研究細節沿用2026-11-04已讀取的原始全文XML與出版者摘要。"
+        },
+        {
+          "source_id": "headinjury_vghtc_616_20260604",
+          "url": "https://ihealth.vghtc.gov.tw/media/616",
+          "claim": "臺中榮總頭部外傷護理衛教列出頭暈、嘔吐、嚴重頭痛等常見症狀，並提醒返家後注意活動及依醫囑用藥；本批只引用症狀、活動安全與勿自行停藥，不將住院照護或固定觀察時間套用於所有傷者。",
+          "supporting_passage": "【頭部外傷症狀及返家注意事項】列出頭暈、嘔吐、嚴重頭痛等，提醒觀察活動狀況並依醫囑用藥；住院專屬照護不外推為居家指示。（意譯）",
+          "accessed_at": "2026-12-04",
+          "retrieval_method": "2026-12-04直接讀取可見文字及最近修訂日期；不依賴圖片或未讀附件，並排除不適合作為普遍居家指示的急性住院照護項目。"
+        },
+        {
+          "source_id": "ch13_headinjury_nhia_2023",
+          "url": "https://www.nhi.gov.tw/ch/cp-2782-dfe08-2951-1.html",
+          "claim": "2023-11-29更新的頭部外傷衛教列出意識變差、連續嘔吐、劇烈頭痛或暈眩、抽搐、視力改變、肢體無力或感覺異常等須緊急就醫的警訊。",
+          "supporting_passage": "【「什麼時候需要找醫師？」】把意識變差、連續嘔吐、劇烈頭痛、抽搐、視力或肢體變化等列為緊急就醫警訊。",
+          "accessed_at": "2026-12-04",
+          "retrieval_method": "2026-12-04直接重讀健保署頭部外傷衛教頁及更新日期，只引用警訊與就醫分流。"
+        },
+        {
+          "source_id": "headinjury_ct_taipei_20251204",
+          "url": "https://health.gov.taipei/News_Content.aspx?n=BB5A41BA1E6CA260&s=226C9FA71A353EEF&sms=72544237BBE4C5F6",
+          "claim": "官方頁面摘要指出頭部電腦斷層是否需要安排，須依年齡、受傷機轉、症狀、風險因子及病史個別評估，不是每次頭部外傷都接受相同影像檢查；不將頁面當成臨床決策規則。",
+          "supporting_passage": "【官方頁面搜尋摘要，非全文直接擷取】提示頭部電腦斷層依年齡、受傷機轉、症狀與風險因子評估；本來源僅有限度支持個別判斷。",
+          "accessed_at": "2026-12-04",
+          "retrieval_method": "2026-12-04官方網站搜尋索引可取得頁名及內容摘要；直接頁面擷取失敗，因此只作有限度個別評估佐證，不引用具體影像指徵或門檻。"
+        },
+        {
+          "source_id": "headinjury_anticoag_vghtc_1057_20260818",
+          "url": "https://ihealth.vghtc.gov.tw/media/1057",
+          "claim": "臺中榮總抗凝血藥衛教提醒就醫或接受侵入性處置時告知目前用藥，並依醫囑使用；本文不指示自行停藥、加量或補服。",
+          "supporting_passage": "【抗凝血藥就醫及處置注意事項】提醒就醫或接受侵入性處置時告知目前用藥、依醫囑使用；不支持自行停藥或加量。",
+          "accessed_at": "2026-12-04",
+          "retrieval_method": "2026-12-04直接閱讀頁面可見用藥注意事項及最近修訂日期；只引用用藥揭露和遵從醫囑原則。"
+        },
+        {
+          "source_id": "headinjury_antiplatelet_vghtc_655_20260709",
+          "url": "https://ihealth.vghtc.gov.tw/media/655",
+          "claim": "臺中榮總抗血小板藥衛教說明處方用途、出血警訊及依醫囑持續使用；本文只提醒撞頭時向醫療人員揭露用藥，不自行停藥或調整。",
+          "supporting_passage": "【血小板凝集抑制劑服用注意事項】說明處方用途、出血警訊與遵照醫囑；本文只要求撞頭時告知醫療人員，不替代個案調藥決定。",
+          "accessed_at": "2026-12-04",
+          "retrieval_method": "2026-12-04直接閱讀頁面可見用藥及出血警訊段落與最近修訂日期；不將院內衛教替代個案醫囑。"
+        },
+        {
+          "source_id": "nfa_ambulance_guide_2018",
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=3355&code=list&flag=detail&ids=605",
+          "claim": "頭部受傷後若叫不醒、抽搐未恢復、說話困難或單側突然無力，應立即撥119。",
+          "supporting_passage": "【第5至6頁「需要立刻叫救護車的症狀」】列出無反應或意識有問題、痙攣停止後未恢復意識、言語不清或說話困難、突然一側手腳無力等成人立即撥119警訊；此指南未提供頭部外傷後延遲出血機率。",
+          "accessed_at": "2026-12-05",
+          "retrieval_method": "2026-12-05直接查閱消防署官方指南入口及PDF第5至6頁；僅核對求援警訊，不採其區域附錄或非急症救護資源敘述。"
+        },
+        {
+          "source_id": "head_nice_ct_2023",
+          "title": "NICE：頭部外傷影像分流圖（NG232）",
+          "url": "https://www.nice.org.uk/guidance/ng232/resources/imaging-algorithm-pdf-13061125549",
+          "claim": "成人頭傷後抗凝血藥或抗血小板藥（單用阿斯匹靈除外）是考慮CT的因素之一；不移植英國時限為台灣規定。",
+          "supporting_passage": "直接核對公開來源。成人頭傷後抗凝血藥或抗血小板藥（單用阿斯匹靈除外）是考慮CT的因素之一；不移植英國時限為台灣規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+        },
+        {
+          "source_id": "head_femh_2024",
+          "title": "亞東醫院：頭部外傷是否需要做電腦斷層",
+          "url": "https://www.femh.org.tw/qpl/pfiles/%E4%BA%9E%E6%9D%B1%E9%86%AB%E9%99%A2%E5%87%BA%E7%89%88%E5%93%81%20SH1133.pdf",
+          "claim": "頭傷後抗凝血與抗血小板藥的停用及續用時機須由醫師依個人風險評估。",
+          "supporting_passage": "直接核對公開來源。頭傷後抗凝血與抗血小板藥的停用及續用時機須由醫師依個人風險評估。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "kind": "historical_claims_cohort_observation",
+          "topic": "65歲以上輕微頭部外傷就醫後需鑽孔引流的硬腦膜下血腫",
+          "value": "254/14,026（1.8%）",
+          "unit": "研究追蹤期間病例比例",
+          "period": "2000至2010年健保資料；傷者平均追蹤4.39年，標準差3.18年，個別追蹤長短不同",
+          "scope": "台灣全國健保資料庫病例對照研究；不代表一般人口",
+          "population": "65歲以上、因輕微頭部外傷就醫且未同時診斷顱內出血者",
+          "numerator": 254,
+          "denominator": 14026,
+          "event_definition": "研究診斷為硬腦膜下血腫且需鑽孔引流；健保ICD-9 432.1不能區分急性與慢性，未包括未手術病例",
+          "data_type": "2000至2010年全民健保申報資料的全國病例對照研究；行政醫療申報與手術事件，不是社區抽樣或發生率調查",
+          "source_ids": [
+            "ch13_csdh_taiwan_nhi_2014"
+          ],
+          "accessed_at": "2026-11-04",
+          "rechecked_at": "2026-12-04",
+          "limitations": "本次只確認原始研究頁仍可查，全文擷取遇驗證碼；數值與事件定義沿用2026-11-04已直接閱讀的全文XML。診斷碼不能區分急慢性，事件只計需手術引流病例；追蹤時間不一且資料年代較早，不能換算短期個人風險。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "254/14,026為特定長者就醫族群長短不一追蹤期間需手術病例比例，不能推算短期出血風險。",
+        "急症處置依119派遣及醫療人員評估，不能取代急救訓練。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "急診醫師",
+          "緊急救護專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-010.json",
+      "review_sha256": "f204f8f6b71d6e1785855cf132c5303c7fe901043bcef05a4f04078134a52325",
+      "source_bundle_path": "localization/tw-edition/sources/atypical-emergency-recheck-20261230.json",
+      "source_bundle_sha256": "ebbd505fb097585df075efce5c49a7613dbdeec2a3acd68037edf6ed49af8300",
+      "source_reviewed_sha256": "45159a4e31563a5df0b8ece7e6de5dbdeb0432ba6a8510282d474421469a43e2"
+    },
+    {
+      "id": "TW-13-028",
+      "title": "疑似失溫時，先避風、脫去濕衣並輕柔保暖；意識異常打119",
+      "before_sha256": "c07cb310c409f21d237cecfd959027f907a63999cafaea59ded151e87a0546c5",
+      "after_sha256": "825308a517fc8d32e16353bdf4ab9e7028c79ed6796699b8485ed399244f3f1e",
+      "prior_revision": "0ea5b3d13b1fe441b47fee16290fde0463ecc957",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ce513acc0872c6720da0daadc2a0fa53f75dd00ff4324c8a1c8b4b2245781ed3",
+      "prior_reviewed_at": "2026-12-05",
+      "prior_review_due_at": "2027-03-05",
+      "prior_source_reviewed_sha256": "c07cb310c409f21d237cecfd959027f907a63999cafaea59ded151e87a0546c5",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "明確說明失去反應且沒有正常呼吸時依119指示開始CPR、取用AED，避免延誤。",
+      "frequency_assessment": "未找到同一病例定義、全國失溫病例數及暴露分母，不以其他急救數據推算個人風險。",
+      "changes": "明確說明失去反應且沒有正常呼吸時依119指示開始CPR、取用AED，避免延誤。",
+      "source_ids": [
+        "ch13_cold_vgh",
+        "ch13_cold_nfa",
+        "mountain_forest_112_volte_20261205",
+        "ch13_cold_cdc",
+        "nfa_119_112_qa_20261205",
+        "cold_aha_redcross_2024"
+      ],
+      "previous_source_ids": [
+        "ch13_cold_vgh",
+        "ch13_cold_nfa",
+        "mountain_forest_112_volte_20261205",
+        "ch13_cold_cdc",
+        "nfa_119_112_qa_20261205"
+      ],
+      "new_source_ids": [
+        "cold_aha_redcross_2024"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_cold_vgh",
+        "ch13_cold_nfa",
+        "mountain_forest_112_volte_20261205",
+        "ch13_cold_cdc",
+        "nfa_119_112_qa_20261205"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_cold_vgh",
+          "url": "https://ihealth.vghtpe.gov.tw/media/330",
+          "claim": "臺北榮總低體溫衛教列出避寒、除濕、保暖和輕柔移動原則；不可把固定回溫速度當民眾操作門檻。",
+          "supporting_passage": "臺北榮總低體溫照護衛教說明低體溫症狀及保暖原則；文章保留其來源限制，不以固定速度要求民眾回溫。",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀臺北榮總健康e點通低體溫照護頁，核對低溫定義、症狀及保暖原則。"
+        },
+        {
+          "source_id": "ch13_cold_nfa",
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=20218&code=list&flag=detail&ids=1468",
+          "claim": "消防署提醒高山低溫、強風及降雪可能造成失溫，登山前應準備乾衣、防水與保暖裝備及通訊方式。",
+          "supporting_passage": "消防署高山低溫安全指引說明山區氣候及保暖、通訊裝備準備。",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀內政部消防署高山低溫登山指引，核對失溫風險和行前裝備。"
+        },
+        {
+          "source_id": "mountain_forest_112_volte_20261205",
+          "url": "https://www.forest.gov.tw/0004548/0078318",
+          "claim": "林業及自然保育署2026-05-08公告（頁面2026-05-11最後修改）指出，3G退場後，112緊急通話需使用支援VoLTE且非CSFB的相容手機，並位於任一電信業者訊號涵蓋範圍；按9轉119。上山前應向業者確認目前手機、SIM卡與設定能否使用；地形、天候與電力會影響通訊。",
+          "supporting_passage": "公告第3至5點：截至2026年2月山區通訊標示1,416面；112要求支援VoLTE且非CSFB的相容手機及任一業者訊號，接通後按9轉119。行前向電信業者確認目前手機、SIM卡與設定能否使用；地形、氣候及電力影響訊號。",
+          "accessed_at": "2026-12-05",
+          "retrieval_method": "2026-12-05直接閱讀林業及自然保育署公告全文，確認2026-05-08發布、2026-05-11最後修改及第3至5點通訊條件。",
+          "title": "林業及自然保育署：山區手機可通訊點標示（115年2月）"
+        },
+        {
+          "source_id": "ch13_cold_cdc",
+          "url": "https://www.cdc.gov.tw/Category/ListContent/wL-8Abm9o5_5l4gSOR8M5g?uaid=_VBRPRbLJSqI9J9_wSjD2w",
+          "claim": "疾管署舊頁將中心體溫低於35℃列為低體溫並描述相關症狀；頁面最後更新2012-10-01，只採定義與症狀，不用於當前發生頻率或最新流程。",
+          "supporting_passage": "疾管署頁面列出低體溫定義和濕冷、顫抖、動作遲緩、虛弱及意識變化；頁面標示2012-10-01更新。",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24重新讀取疾管署舊頁並確認其頁面日期；僅核對定義與症狀，明示時效限制。"
+        },
+        {
+          "source_id": "nfa_119_112_qa_20261205",
+          "url": "https://www.nfa.gov.tw/cht/index.php?article_id=31&code=list&flag=detail&ids=21",
+          "claim": "消防署119／112常見Q&A建議先撥119，112接通後有語音指令、等待較久；其2017年的無訊號說明不作3G退場後通話條件依據。",
+          "supporting_passage": "第694至695項說明應優先撥119，112有語音指令且等待較久；頁尾標示最後更新106-07-22。第701項「無訊號可試撥112」屬3G退場前說明，本篇不依賴該主張。",
+          "accessed_at": "2026-12-05",
+          "retrieval_method": "2026-12-05直接閱讀消防署119／112常見Q&A，核對119優先、112語音轉接較久及最後更新日期；將其無訊號段落與林業保育署2026年公告對照後排除。"
+        },
+        {
+          "source_id": "cold_aha_redcross_2024",
+          "title": "美國心臟協會與紅十字會：2024急救指引",
+          "url": "https://cpr.heart.org/en/resuscitation-science/2024-first-aid-guidelines/",
+          "claim": "第7.7節建議防止繼續失溫、隔絕地面並輕柔保暖；意識下降者須啟動緊急救援，避免溫水浸泡與四肢按摩。",
+          "supporting_passage": "直接核對公開來源。第7.7節建議防止繼續失溫、隔絕地面並輕柔保暖；意識下降者須啟動緊急救援，避免溫水浸泡與四肢按摩。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "未找到同一病例定義、全國失溫病例數及暴露分母，不以其他急救數據推算個人風險。",
+        "急症處置依119派遣及醫療人員評估，不能取代急救訓練。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "急診醫師",
+          "緊急救護專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-028.json",
+      "review_sha256": "b41aa88ac84b51b288e91a4caae925b511e84318b2ab054645773910a0422d47",
+      "source_bundle_path": "localization/tw-edition/sources/atypical-emergency-recheck-20261230.json",
+      "source_bundle_sha256": "ebbd505fb097585df075efce5c49a7613dbdeec2a3acd68037edf6ed49af8300",
+      "source_reviewed_sha256": "825308a517fc8d32e16353bdf4ab9e7028c79ed6796699b8485ed399244f3f1e"
     }
   ],
   "reader_copy_cleanups": [
