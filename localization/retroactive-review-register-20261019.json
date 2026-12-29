@@ -106492,6 +106492,112 @@
       "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
       "source_bundle_sha256": "2f7ac949de4ae2e80635f2dab083551c1f034046d83e44dfbbf6d616c464470b",
       "source_reviewed_sha256": "dacd84f3910580405a5acd459555b1e77aa2940dad939e81f091f7c7bf67af62"
+    },
+    {
+      "id": "TW-01-021",
+      "title": "帶狀皰疹疫苗先確認年齡、免疫狀況及兩劑安排，不用疫苗處理急性皮蛇",
+      "before_sha256": "6eb987a227ec6e468451fa639ffad0f2faaa1e87483af786f2754a00f2910cbb",
+      "after_sha256": "aceee60ca63fbb8e514e431890ba3873ebf6d2b8b60e3bd03072bb53e89cf725",
+      "prior_revision": "2bae5f64d18cd38334708f6541c763f2c332c6ab",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2f6a8f2e4abbf28714de3e310846825117138be79c123461109f0446169ad7ac",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "0dbc59ee937ebdde931c902b9df0d697d6ae5179cb32f6df6fdee8f09cd4a2bc",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充臺北與桃園不同補助方式及資格、期限，區分地方方案與中央自費建議。",
+      "frequency_assessment": "健保申報世代研究截至2020年；不能推算當年個人風險。",
+      "changes": "補充臺北與桃園不同補助方式及資格、期限，區分地方方案與中央自費建議。",
+      "source_ids": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020",
+        "taipei_zoster_subsidy_20261230",
+        "taoyuan_zoster_subsidy_20261230"
+      ],
+      "previous_source_ids": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020"
+      ],
+      "new_source_ids": [
+        "taipei_zoster_subsidy_20261230",
+        "taoyuan_zoster_subsidy_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/WzNj0ONng_AdPtlJc4XDhA",
+          "claim": "50歲以上或18歲以上免疫功能低下者經醫師評估自費接種非活性重組疫苗，兩劑間隔2至6個月；嚴重過敏、急性中重症及懷孕注意事項。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：50歲以上或18歲以上免疫功能低下者經醫師評估自費接種非活性重組疫苗，兩劑間隔2至6個月；嚴重過敏、急性中重症及懷孕注意事項。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取疾管署官方HTML正文第60至88行；記錄頁面最後更新日，不推定全國公費、當前存貨或通用價格。"
+        },
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/MoZgDU5xEilvKbL54nUTEg",
+          "claim": "疾管署成人接種時程頁列成人時程PDF名稱及最後更新日2026-03-31；附件內容本輪未能讀取，不引用附件規定。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：疾管署成人接種時程頁列成人時程PDF名稱及最後更新日2026-03-31；附件內容本輪未能讀取，不引用附件規定。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取疾管署官方HTML第64至80、133至141行；曾嘗試開啟PDF但回傳HTML驗證頁，未宣稱核對附件內文。"
+        },
+        {
+          "url": "https://ihealth.vghtpe.gov.tw/media/576",
+          "claim": "及早就醫、避免弄破水泡及自行塗成藥；疫苗兩劑間隔2至6個月。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：及早就醫、避免弄破水泡及自行塗成藥；疫苗兩劑間隔2至6個月。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取官方HTML第49至95行及印列日期；未將護理衛教當個人診療或政策公告。"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12604628/",
+          "claim": "全國成人健保申報世代報告年齡標準化及分齡人年率與病例定義；未取得精確病例數和總人年，不反推。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：全國成人健保申報世代報告年齡標準化及分齡人年率與病例定義；未取得精確病例數和總人年，不反推。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27讀取PMC可見搜尋索引全文摘要、方法及結果；PMC直接開啟回傳驗證頁，未取得補充表或微資料。只用可見率值與人年分母，不反推病例數或精確人年。"
+        },
+        {
+          "source_id": "taipei_zoster_subsidy_20261230",
+          "url": "https://health.gov.taipei/cp.aspx?n=0ce1542860b6bfea&s=82B0B6C579E48EE1",
+          "claim": "2026年12月2日更新的問答列設籍臺北市且50歲以上低收入或中低收入戶；補助接種地點、證明及第二劑資格須各次核對。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月2日更新的問答列設籍臺北市且50歲以上低收入或中低收入戶；補助接種地點、證明及第二劑資格須各次核對。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對地方衛生主管機關公告及問答，確認適用年度、戶籍與劑次限制。"
+        },
+        {
+          "source_id": "taoyuan_zoster_subsidy_20261230",
+          "url": "https://www.taoyuan-phc.tycg.gov.tw/News_Content.aspx?n=9962&s=1975070&sms=14054",
+          "claim": "2026年12月29日更新，方案至2027年12月31日；設籍桃園且符合公告資格者一般採自費1劑補助第2劑，符合弱勢資格者2劑全額補助。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月29日更新，方案至2027年12月31日；設籍桃園且符合公告資格者一般採自費1劑補助第2劑，符合弱勢資格者2劑全額補助。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對地方衛生主管機關公告及問答，確認適用年度、戶籍與劑次限制。"
+        }
+      ],
+      "statistics_assessed": [],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "感染醫學",
+          "預防接種"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-01-021.json",
+      "review_sha256": "0e4a41c77459cde16cc3563800e80c0ba822538e48468fe6c3c0081960d72535",
+      "source_bundle_path": "localization/tw-edition/sources/zoster-local-coverage-20261230.json",
+      "source_bundle_sha256": "7ca873b36a4b703f0ec9ab710184d7bc534b5670ae0e513ca4ae62bd3845d3c3",
+      "source_reviewed_sha256": "aceee60ca63fbb8e514e431890ba3873ebf6d2b8b60e3bd03072bb53e89cf725"
     }
   ],
   "reader_copy_cleanups": [

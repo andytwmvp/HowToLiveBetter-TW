@@ -1,11 +1,11 @@
 {
   "id": "TW-01-021",
-  "reviewer": "ChatGPT（AI輔助臺灣官方來源及原始研究實讀；非醫師、藥師或職安等專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-27",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch01/TW-01-021.md",
-  "target_sha256": "6eb987a227ec6e468451fa639ffad0f2faaa1e87483af786f2754a00f2910cbb",
+  "target_sha256": "aceee60ca63fbb8e514e431890ba3873ebf6d2b8b60e3bd03072bb53e89cf725",
   "source_checks": [
     {
       "url": "https://www.cdc.gov.tw/Category/Page/WzNj0ONng_AdPtlJc4XDhA",
@@ -34,22 +34,72 @@
       "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：全國成人健保申報世代報告年齡標準化及分齡人年率與病例定義；未取得精確病例數和總人年，不反推。",
       "accessed_at": "2026-10-27",
       "retrieval_method": "2026-10-27讀取PMC可見搜尋索引全文摘要、方法及結果；PMC直接開啟回傳驗證頁，未取得補充表或微資料。只用可見率值與人年分母，不反推病例數或精確人年。"
+    },
+    {
+      "source_id": "taipei_zoster_subsidy_20261230",
+      "url": "https://health.gov.taipei/cp.aspx?n=0ce1542860b6bfea&s=82B0B6C579E48EE1",
+      "claim": "2026年12月2日更新的問答列設籍臺北市且50歲以上低收入或中低收入戶；補助接種地點、證明及第二劑資格須各次核對。",
+      "supporting_passage": "編者摘要（非逐字引文）：2026年12月2日更新的問答列設籍臺北市且50歲以上低收入或中低收入戶；補助接種地點、證明及第二劑資格須各次核對。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對地方衛生主管機關公告及問答，確認適用年度、戶籍與劑次限制。"
+    },
+    {
+      "source_id": "taoyuan_zoster_subsidy_20261230",
+      "url": "https://www.taoyuan-phc.tycg.gov.tw/News_Content.aspx?n=9962&s=1975070&sms=14054",
+      "claim": "2026年12月29日更新，方案至2027年12月31日；設籍桃園且符合公告資格者一般採自費1劑補助第2劑，符合弱勢資格者2劑全額補助。",
+      "supporting_passage": "編者摘要（非逐字引文）：2026年12月29日更新，方案至2027年12月31日；設籍桃園且符合公告資格者一般採自費1劑補助第2劑，符合弱勢資格者2劑全額補助。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對地方衛生主管機關公告及問答，確認適用年度、戶籍與劑次限制。"
     }
   ],
-  "localization_changes": "以臺灣2011至2020健保世代人年率取代2017就醫人數，記錄標準化／分齡口徑、病例定義、給付變更對申報捕捉的可能影響及研究讀取限制；更新疫苗政策來源時效。",
-  "review_method": "直接讀取疾管署與臺北榮總官方HTML；讀取PMC可見研究摘要、方法及結果。逐項核對年別、標準化／未標準化、每人年單位、病例定義、申報偏差與疫苗政策日期。",
+  "localization_changes": "補充臺北與桃園不同補助方式及資格、期限，區分地方方案與中央自費建議。",
+  "review_method": "核對疾管署接種建議與地方政府補助公告，區分適用地區、年度及資格。",
   "limits": [
-    "疾管署疫苗專頁最後更新於2023年6月14日，本次仍列50歲以上及18歲以上免疫低下者經醫師評估自費接種兩劑的建議；目前供應、產品許可、費用與補助須向院所及所在地衛生局確認。疾管署成人接種時程頁顯示2026年3月31日更新，但其連結附件本輪無法讀取，因此不以未讀附件推定其他現行規則。健保研究受診斷及給付變動影響，且資料只到2020年；未取得可比的較新全國世代資料，不將舊申報率當2026即時風險。仍待感染科、疫苗及公共衛生專業獨立審閱。",
-    "尚未取得感染科、疫苗及公共衛生專業獨立審閱；健保研究補充表及原始微資料本輪未取得。"
+    "地方補助依設籍、資格、接種紀錄及當期公告辦理，方案可能調整。",
+    "健保申報研究截至2020年，無法代表2026年個人風險。",
+    "尚待感染醫學與疫苗接種專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "bf413fa730a6f5a693bedf1c6a3fe4dff9e40ec7023ee23ba3afba46b5933f49",
-  "source_reviewed_sha256": "0dbc59ee937ebdde931c902b9df0d697d6ae5179cb32f6df6fdee8f09cd4a2bc",
+  "source_reviewed_sha256": "aceee60ca63fbb8e514e431890ba3873ebf6d2b8b60e3bd03072bb53e89cf725",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v2",
     "before_sha256": "0dbc59ee937ebdde931c902b9df0d697d6ae5179cb32f6df6fdee8f09cd4a2bc",
     "after_sha256": "6eb987a227ec6e468451fa639ffad0f2faaa1e87483af786f2754a00f2910cbb",
     "before_reader_sha256": "dde6af4ad5a4f60b6894ab30708cffcaf31c4354a72414bd4906f190ba46b90b",
     "after_reader_sha256": "a132c9d3e4ffc38f28383df43b6e081fe4e2963151fb40ed67c80491cfee9be9"
-  }
+  },
+  "before_sha256": "6eb987a227ec6e468451fa639ffad0f2faaa1e87483af786f2754a00f2910cbb",
+  "after_sha256": "aceee60ca63fbb8e514e431890ba3873ebf6d2b8b60e3bd03072bb53e89cf725",
+  "source_ids": [
+    "ch01_zoster_cdc_20261027",
+    "ch01_zoster_adult_schedule_20261027",
+    "ch01_zoster_vghtpe_20261027",
+    "ch01_zoster_claims_2011_2020",
+    "taipei_zoster_subsidy_20261230",
+    "taoyuan_zoster_subsidy_20261230"
+  ],
+  "frequency_assessment": "健保申報世代研究截至2020年；不能推算當年個人風險。",
+  "unresolved_questions": [
+    "地方補助依設籍、資格、接種紀錄及當期公告辦理，方案可能調整。",
+    "健保申報研究截至2020年，無法代表2026年個人風險。",
+    "尚待感染醫學與疫苗接種專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "needed": [
+      "感染醫學",
+      "預防接種"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+  },
+  "source_bundle_path": "localization/tw-edition/sources/zoster-local-coverage-20261230.json",
+  "source_bundle_sha256": "7ca873b36a4b703f0ec9ab710184d7bc534b5670ae0e513ca4ae62bd3845d3c3",
+  "prior_revision": "2bae5f64d18cd38334708f6541c763f2c332c6ab",
+  "prior_review_sha256": "2f6a8f2e4abbf28714de3e310846825117138be79c123461109f0446169ad7ac",
+  "prior_reviewed_at": "2026-10-27",
+  "prior_review_due_at": "2027-01-31",
+  "prior_source_reviewed_sha256": "0dbc59ee937ebdde931c902b9df0d697d6ae5179cb32f6df6fdee8f09cd4a2bc"
 }
