@@ -101268,6 +101268,518 @@
       "source_bundle_path": "localization/tw-edition/sources/medical-assistance-recheck-20261230.json",
       "source_bundle_sha256": "25c6af08a88bf3eab0a25f57a68f25f26fc914f3151fa11ad6ba803a9727e66b",
       "source_reviewed_sha256": "ee71853ac786b9904701ef6ad2a96204f21061aadf4899cd8af2f58bd32c72d8"
+    },
+    {
+      "id": "TW-07-005",
+      "title": "求職先用免費公立就服，再核對職缺及民間仲介資格",
+      "before_sha256": "491b10a00acf2ccc82e5cdcdd5aefa4519a2787b4ebbd30af1138f39dab7d6d3",
+      "after_sha256": "3ed85b5d4f8a22d43c06aed94fbc87cdc0f83e245e9ec8bd63e4203d1ca4860b",
+      "prior_revision": "071093419415ab1c74a2c4a39f0e0effd1a99846",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e4f238038bd99ec09e2e1930605fb5c2297e8444fe5696507369631998d08eb5",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "491b10a00acf2ccc82e5cdcdd5aefa4519a2787b4ebbd30af1138f39dab7d6d3",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對本國求職者收費上限及非營利機構規定，並釐清單一假徵才案件與全國警政被害統計的差異。",
+      "frequency_assessment": "2025年第2季警政行政統計為1,911名假求職被害人／54,996名詐欺被害人，3.47%為類別構成比；無求職接觸母數。11人僅為單案查獲情形。",
+      "changes": "核對本國求職者收費上限及非營利機構規定，並釐清單一假徵才案件與全國警政被害統計的差異。",
+      "source_ids": [
+        "jobportal",
+        "employmentact",
+        "npa_fakejob_victims_2025_q2",
+        "cib_fakejob_warning_20260718",
+        "ch07_cib_fakejob_case_20260907",
+        "job_fee_law_20261230"
+      ],
+      "previous_source_ids": [
+        "jobportal",
+        "employmentact",
+        "private_jobseeker_fee_standard",
+        "npa_fakejob_victims_2025_q2",
+        "cib_fakejob_warning_20260718",
+        "ch07_cib_fakejob_case_20260907"
+      ],
+      "new_source_ids": [
+        "job_fee_law_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "private_jobseeker_fee_standard",
+          "reason": "以已核對的現行官方法規補充或取代原引用。",
+          "replacement_ids": [
+            "job_fee_law_20261230"
+          ],
+          "prior_source_sha256": "596bae9d6e645c6f9bdd70e70112b94e00148a20995d700109092da03b558700"
+        }
+      ],
+      "source_records_reused": [
+        "jobportal",
+        "employmentact",
+        "npa_fakejob_victims_2025_q2",
+        "cib_fakejob_warning_20260718",
+        "ch07_cib_fakejob_case_20260907"
+      ],
+      "source_checks": [
+        {
+          "source_id": "jobportal",
+          "title": "臺灣就業通：職缺、訓練與公立就服入口",
+          "url": "https://www.taiwanjobs.gov.tw/Internet/Index/index.aspx",
+          "claim": "提供職缺、訓練及就服據點查找；0800-777-888客服服務時間為週一至週五08:30至18:30，國定假日除外。入口及服務不保證錄用或補助核准。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。提供職缺、訓練及就服據點查找；0800-777-888客服服務時間為週一至週五08:30至18:30，國定假日除外。入口及服務不保證錄用或補助核准。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "employmentact",
+          "title": "就業服務法：第5、13、24及34至40條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001",
+          "claim": "公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "npa_fakejob_victims_2025_q2",
+          "title": "警政署：2025年第2季詐欺被害人－被害方式",
+          "url": "https://www.npa.gov.tw/ch/app/data/doc?module=wg057&detailNo=1417413147584630784&type=s",
+          "claim": "114年第2季假求職1,911名被害人，占全部詐欺被害人54,996名的3.47%；警方受理報案、自行立案及檢察官交辦均計入，2025資料為初步數；無求職者暴露分母。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。114年第2季假求職1,911名被害人，占全部詐欺被害人54,996名的3.47%；警方受理報案、自行立案及檢察官交辦均計入，2025資料為初步數；無求職者暴露分母。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "cib_fakejob_warning_20260718",
+          "title": "刑事警察局：網路打工慎防轉售商品賺價差假求職",
+          "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=4d38316e-d938-444f-949a-134d9938dbff",
+          "claim": "2026-07-18發布、2026-07-20更新；說明假求職、轉售商品與先付款模式，提供165反詐騙及110查證；案例不代表全國發生率。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。2026-07-18發布、2026-07-20更新；說明假求職、轉售商品與先付款模式，提供165反詐騙及110查證；案例不代表全國發生率。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "ch07_cib_fakejob_case_20260907",
+          "title": "刑事警察局：假徵才案中11名求職者遭利用為詐欺車手",
+          "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1885&module=news&serno=95961c9f-bdcd-40c1-a2d3-fcc75e87b775",
+          "claim": "刑事警察局2026-09-07公布一宗偵辦案件，跨臺北、新北、桃園、臺南、高雄及屏東，案情期間為2025-12-23至2026-08-20，11名求職者遭假徵才利用為詐欺車手。這是單一偵辦案例，不是年度案件總數、受害率或個人發生機率。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。刑事警察局2026-09-07公布一宗偵辦案件，跨臺北、新北、桃園、臺南、高雄及屏東，案情期間為2025-12-23至2026-08-20，11名求職者遭假徵才利用為詐欺車手。這是單一偵辦案例，不是年度案件總數、受害率或個人發生機率。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "job_fee_law_20261230",
+          "title": "全國法規資料庫：私立就業服務機構收費項目及金額標準",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090028",
+          "claim": "第4條列營利機構向本國求職人收費上限，第7條非營利機構按規定金額八成為上限；修正日2017-04-06。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。第4條列營利機構向本國求職人收費上限，第7條非營利機構按規定金額八成為上限；修正日2017-04-06。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "name": "警政署詐欺被害方式",
+          "period": "2025-04-01至2025-06-30",
+          "value": 1911,
+          "unit": "人",
+          "geographic_scope": "臺灣全國",
+          "population": "警政署列報詐欺案件被害人",
+          "numerator_definition": "假求職類列報被害人",
+          "denominator": 54996,
+          "denominator_definition": "同季所有列報詐欺被害人，構成比3.47%",
+          "data_type": "行政統計，當年初步數",
+          "source_ids": [
+            "npa_fakejob_victims_2025_q2"
+          ],
+          "accessed_at": "2026-12-30",
+          "limitations": [
+            "非求職者受害率，缺乏求職接觸母數；2024年9月起認定原則變更。"
+          ]
+        }
+      ],
+      "legal_temporal_checks": [
+        {
+          "source_id": "job_fee_law_20261230",
+          "published_at": "2017-04-06",
+          "effective_at": null,
+          "scope": "現行全文修正日期；第8條規定自發布日施行。"
+        }
+      ],
+      "limits": [
+        "費用、資格、辦理時間與個案結果依現行規定及承辦機關核定。",
+        "尚未取得勞動、社福或法律領域的獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、社福及法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-005.json",
+      "review_sha256": "aea7d9b9ce3a1733b8a9ade7113dc0986f15f42bfd87719cd43a50c7e9d9b098",
+      "source_bundle_path": "localization/tw-edition/sources/job-access-recheck-20261230.json",
+      "source_bundle_sha256": "418f56543abe43a2b0a57121435367395becb6b8840063c84ed89224a8ee6d0e",
+      "source_reviewed_sha256": "3ed85b5d4f8a22d43c06aed94fbc87cdc0f83e245e9ec8bd63e4203d1ca4860b"
+    },
+    {
+      "id": "TW-07-008",
+      "title": "身心障礙支持依需求分項申請，輔具先確認評估與核准流程",
+      "before_sha256": "12de6967afd49da7a12a860650b322e31e974e4a3562aeb124fbe418086243a9",
+      "after_sha256": "2b6fb7fcda5e8035f3de10f4f2c3a1d548bedf177d9f14007a552cdc9b59e4ec",
+      "prior_revision": "071093419415ab1c74a2c4a39f0e0effd1a99846",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "070992d0790fb0342a5f51024244d7aa61a6a2d829de86fd312d40f1dcf70497",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "12de6967afd49da7a12a860650b322e31e974e4a3562aeb124fbe418086243a9",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依輔具補助辦法補上資格、補助比例、評估與核定期限、請款及申復；區分新北自行請款與全國核定時程。",
+      "frequency_assessment": "缺乏同期間符合資格、申請及核准者的全國配對母數，不能推估個人核准機率。",
+      "changes": "依輔具補助辦法補上資格、補助比例、評估與核定期限、請款及申復；區分新北自行請款與全國核定時程。",
+      "source_ids": [
+        "supportlines",
+        "ch07_disability_law_current_2026",
+        "ch07_disability_law_history_2026",
+        "ch07_mohw_aids_guide_2026",
+        "ch07_aids_ntpc_recheck_2026",
+        "access_aid"
+      ],
+      "previous_source_ids": [
+        "supportlines",
+        "ch07_disability_law_current_2026",
+        "ch07_disability_law_history_2026",
+        "ch07_mohw_aids_guide_2026",
+        "ch07_aids_ntpc_recheck_2026"
+      ],
+      "new_source_ids": [
+        "access_aid"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "supportlines",
+        "ch07_disability_law_current_2026",
+        "ch07_disability_law_history_2026",
+        "ch07_mohw_aids_guide_2026",
+        "ch07_aids_ntpc_recheck_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "supportlines",
+          "title": "衛福部：1957福利諮詢專線服務時段",
+          "url": "https://www.mohw.gov.tw/cp-6654-77519-1.html",
+          "claim": "1957免付費福利諮詢每天08:00至22:00，提供福利資訊及轉介；不是24小時緊急救護、即時床位保證或核定補助窗口。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。1957免付費福利諮詢每天08:00至22:00，提供福利資訊及轉介；不是24小時緊急救護、即時床位保證或核定補助窗口。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "ch07_disability_law_current_2026",
+          "title": "身心障礙者權益保障法：第5至7、71條現行條文",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046",
+          "claim": "第5條定義身心障礙者並列鑑定、評估及證明要件；第6條規定鑑定受理、專業鑑定和報告程序；第7條規定地方主管機關依鑑定報告進行需求評估，符合規定者核發證明並據以提供福利服務；第71條規定依評估結果提供補助，個別資格與程序另依規定。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。第5條定義身心障礙者並列鑑定、評估及證明要件；第6條規定鑑定受理、專業鑑定和報告程序；第7條規定地方主管機關依鑑定報告進行需求評估，符合規定者核發證明並據以提供福利服務；第71條規定依評估結果提供補助，個別資格與程序另依規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "ch07_disability_law_history_2026",
+          "title": "身心障礙者權益保障法沿革：修正公告及施行日期",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=D0050046",
+          "claim": "法規沿革列第71條分階段施行；現行全文最近修正為2025-08-01，該次修正第53條，不是第71條。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。法規沿革列第71條分階段施行；現行全文最近修正為2025-08-01，該次修正第53條，不是第71條。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "ch07_mohw_aids_guide_2026",
+          "title": "衛福部：身心障礙者輔具補助及先核定後購買提醒",
+          "url": "https://www.mohw.gov.tw/cp-190-235-1.html",
+          "claim": "衛福部說明輔具補助應先確認申請和核定流程，再依規定購置；個別品項仍須查地方規定。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。衛福部說明輔具補助應先確認申請和核定流程，再依規定購置；個別品項仍須查地方規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "ch07_aids_ntpc_recheck_2026",
+          "title": "新北市輔具資源中心：申請、評估及審查時程",
+          "url": "https://atrc.aihsin.ntpc.gov.tw/Service/1",
+          "claim": "新北市自行請款的初審與複審時間。",
+          "supporting_passage": "頁面於自行請款段列文件齊全時中心初審不超過4日、社會局複審不超過12日，補正文件時間另計。此為非逐字引文。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀新北市輔具資源中心服務頁第127至133行。"
+        },
+        {
+          "source_id": "access_aid",
+          "title": "身心障礙者輔具費用補助辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0050060",
+          "claim": "第16條規定未經核定先購買輔具不予補助，第14條規範核定後請款期限。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。第16條規定未經核定先購買輔具不予補助，第14條規範核定後請款期限。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "access_aid",
+          "published_at": "2022-10-20",
+          "effective_at": "2023-01-01",
+          "scope": "第22條規定施行日期；第3、6至18條規範補助及程序。"
+        }
+      ],
+      "limits": [
+        "費用、資格、辦理時間與個案結果依現行規定及承辦機關核定。",
+        "尚未取得勞動、社福或法律領域的獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、社福及法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-008.json",
+      "review_sha256": "333a34706d7aa00b1f3a32d8ce98849dc1598cbc630b8046f19012bdef40e1e6",
+      "source_bundle_path": "localization/tw-edition/sources/job-access-recheck-20261230.json",
+      "source_bundle_sha256": "418f56543abe43a2b0a57121435367395becb6b8840063c84ed89224a8ee6d0e",
+      "source_reviewed_sha256": "2b6fb7fcda5e8035f3de10f4f2c3a1d548bedf177d9f14007a552cdc9b59e4ec"
+    },
+    {
+      "id": "TW-07-011",
+      "title": "身分證遺失先掛失並依法補領，另查帳戶與門號風險",
+      "before_sha256": "c53d8a4da1bf292165acdc9bcb452b75e1a41ccb48091a9b01c7cf16e6f67f6a",
+      "after_sha256": "e1bad7d254636bbb69909c1cf0269b2f4eb9722b76e6a0e6cb57b251a6288ac2",
+      "prior_revision": "071093419415ab1c74a2c4a39f0e0effd1a99846",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b7347d1061155207343eea95426841916068e4b4041bf89ce540d23cc5a4157e",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "c53d8a4da1bf292165acdc9bcb452b75e1a41ccb48091a9b01c7cf16e6f67f6a",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對掛失與撤銷服務時段，補上未滿14歲本人到場及法定代理人委託範圍。",
+      "frequency_assessment": "掛失件數無法代表實際冒用人數，缺乏可配對的遺失及冒用全國母數。",
+      "changes": "核對掛失與撤銷服務時段，補上未滿14歲本人到場及法定代理人委託範圍。",
+      "source_ids": [
+        "idreplace",
+        "ris_lost_id_faq_2026",
+        "ris_id_replacement_fee",
+        "tw09_idloss"
+      ],
+      "previous_source_ids": [
+        "idreplace",
+        "ris_lost_id_faq_2026",
+        "ris_id_replacement_fee"
+      ],
+      "new_source_ids": [
+        "tw09_idloss"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "idreplace",
+        "ris_lost_id_faq_2026",
+        "ris_id_replacement_fee"
+      ],
+      "source_checks": [
+        {
+          "source_id": "idreplace",
+          "title": "內政部戶政司：國民身分證補領",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/5/388.html",
+          "claim": "年滿14歲者原則本人辦理，備戶口名簿或有照片身分證明、最近2年照片及簽章；依規定可至任一戶政事務所，未成年人代理及身分確認另有程序。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。年滿14歲者原則本人辦理，備戶口名簿或有照片身分證明、最近2年照片及簽章；依規定可至任一戶政事務所，未成年人代理及身分確認另有程序。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "ris_lost_id_faq_2026",
+          "title": "內政部戶政司：國民身分證遺失掛失方式與舊證效力",
+          "url": "https://www.ris.gov.tw/documents/html/8/7/1/158_Q012.html",
+          "claim": "戶政司列出四種國民身分證掛失方式，含1996及兩種24小時線上管道；掛失紀錄可供金融機構與社會查證，舊證到補發新證後才失效。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。戶政司列出四種國民身分證掛失方式，含1996及兩種24小時線上管道；掛失紀錄可供金融機構與社會查證，舊證到補發新證後才失效。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "ris_id_replacement_fee",
+          "title": "內政部戶政司：國民身分證補領規費",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/5/388.html",
+          "claim": "戶政司現行申辦須知明列補領規費每張新臺幣200元；初領、換領費用不同，勿混用。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。戶政司現行申辦須知明列補領規費每張新臺幣200元；初領、換領費用不同，勿混用。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "tw09_idloss",
+          "title": "內政部戶政司：國民身分證掛失暨撤銷掛失辦理方式",
+          "url": "https://www.ris.gov.tw/documents/html/5/3/305.html",
+          "claim": "說明網路、電話及臨櫃掛失，遺失補領可向任一戶政事務所辦理。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。說明網路、電話及臨櫃掛失，遺失補領可向任一戶政事務所辦理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "費用、資格、辦理時間與個案結果依現行規定及承辦機關核定。",
+        "尚未取得勞動、社福或法律領域的獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、社福及法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-011.json",
+      "review_sha256": "e9de4b9bc5d928387edc8ea0af9abf8dbb16e301a86b823e8b51833c4ac7e443",
+      "source_bundle_path": "localization/tw-edition/sources/job-access-recheck-20261230.json",
+      "source_bundle_sha256": "418f56543abe43a2b0a57121435367395becb6b8840063c84ed89224a8ee6d0e",
+      "source_reviewed_sha256": "e1bad7d254636bbb69909c1cf0269b2f4eb9722b76e6a0e6cb57b251a6288ac2"
+    },
+    {
+      "id": "TW-07-012",
+      "title": "特定就業支持先確認方案與受領人，不把身分類別當成補助已核准",
+      "before_sha256": "6bab296e65a7a948ec52811354a2658279b439e4552554b991896f0d95eb99ea",
+      "after_sha256": "a753bd6eceb0f288246b14e97d7fe2523c399491598c95fa56b4be2420ebaa47",
+      "prior_revision": "071093419415ab1c74a2c4a39f0e0effd1a99846",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e8409722713f001a735920489865b831074f2b17858420a725a961285bd91c56",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "6bab296e65a7a948ec52811354a2658279b439e4552554b991896f0d95eb99ea",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充列冊輔導街友的法定認定及公立就服轉介，區分個人津貼與雇主獎助。",
+      "frequency_assessment": "列冊人數與方案申請、核准及就業結果不同，缺乏同定義的全國配對母數。",
+      "changes": "補充列冊輔導街友的法定認定及公立就服轉介，區分個人津貼與雇主獎助。",
+      "source_ids": [
+        "employmentact",
+        "jobservice",
+        "jobportal",
+        "mol_unemployment_services_2025",
+        "street_employment_20261230"
+      ],
+      "previous_source_ids": [
+        "employmentact",
+        "jobservice",
+        "jobportal",
+        "mol_unemployment_services_2025"
+      ],
+      "new_source_ids": [
+        "street_employment_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "employmentact",
+        "jobservice",
+        "jobportal",
+        "mol_unemployment_services_2025"
+      ],
+      "source_checks": [
+        {
+          "source_id": "employmentact",
+          "title": "就業服務法：第5、13、24及34至40條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001",
+          "claim": "公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。公立就業服務以免費為原則；僱主不得扣留求職者證件、收取保證金或違法要求隱私資料。第24條列特定協助對象，民間就服另須許可並遵守收費規範。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "jobservice",
+          "title": "就業服務法第13條：公立就業服務費用",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=N0090001",
+          "claim": "公立就業服務機構辦理就業服務以免費為原則；僱主委託招考人才所需費用得向僱主收取，不等於要求一般求職者交押金。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。公立就業服務機構辦理就業服務以免費為原則；僱主委託招考人才所需費用得向僱主收取，不等於要求一般求職者交押金。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "jobportal",
+          "title": "臺灣就業通：職缺、訓練與公立就服入口",
+          "url": "https://www.taiwanjobs.gov.tw/Internet/Index/index.aspx",
+          "claim": "提供職缺、訓練及就服據點查找；0800-777-888客服服務時間為週一至週五08:30至18:30，國定假日除外。入口及服務不保證錄用或補助核准。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。提供職缺、訓練及就服據點查找；0800-777-888客服服務時間為週一至週五08:30至18:30，國定假日除外。入口及服務不保證錄用或補助核准。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "mol_unemployment_services_2025",
+          "title": "勞動部：我失業了該怎麼辦？",
+          "url": "https://www.mol.gov.tw/1607/28690/82583/",
+          "claim": "2025-11-13更新；依不同身分分列找補助、找工作、找訓練及創業資源入口；各項資源資格和年度計畫不同。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。2025-11-13更新；依不同身分分列找補助、找工作、找訓練及創業資源入口；各項資源資格和年度計畫不同。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        },
+        {
+          "source_id": "street_employment_20261230",
+          "title": "勞動部：列冊輔導街友列為就業特定對象",
+          "url": "https://www.mol.gov.tw/1607/1632/1640/77405/",
+          "claim": "2024-12-17公告依社會救助法列冊輔導之街友屬第24條第1項第10款對象；就業措施及雇主獎助另依方案條件。",
+          "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。2024-12-17公告依社會救助法列冊輔導之街友屬第24條第1項第10款對象；就業措施及雇主獎助另依方案條件。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "name": "列冊輔導街友",
+          "period": "2024年12月公告所引當時資料",
+          "value": 3000,
+          "unit": "約人",
+          "geographic_scope": "臺灣各縣市",
+          "population": "依社會救助法列冊輔導之街友",
+          "numerator_definition": "公告所述列冊人數，為約數",
+          "denominator": null,
+          "denominator_definition": "未提供全體街友或失業者母數",
+          "data_type": "行政列冊，公告約數",
+          "source_ids": [
+            "street_employment_20261230"
+          ],
+          "accessed_at": "2026-12-30",
+          "limitations": [
+            "不能視為全國街友總數或失業率。"
+          ]
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "費用、資格、辦理時間與個案結果依現行規定及承辦機關核定。",
+        "尚未取得勞動、社福或法律領域的獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動、社福及法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-012.json",
+      "review_sha256": "6879e3f5a70e10d20d082d32daba53573643cf468ce86ac847b206c31b935c9c",
+      "source_bundle_path": "localization/tw-edition/sources/job-access-recheck-20261230.json",
+      "source_bundle_sha256": "418f56543abe43a2b0a57121435367395becb6b8840063c84ed89224a8ee6d0e",
+      "source_reviewed_sha256": "a753bd6eceb0f288246b14e97d7fe2523c399491598c95fa56b4be2420ebaa47"
     }
   ],
   "reader_copy_cleanups": [

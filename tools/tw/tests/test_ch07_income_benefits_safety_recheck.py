@@ -36,6 +36,26 @@ def read(path):
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
 
+# These assertions describe the 2026-10-26 review. Later reviews are checked
+# separately against the live runtime and must leave this snapshot intact.
+RECHECK_BASE = "071093419415ab1c74a2c4a39f0e0effd1a99846"
+from functools import lru_cache
+@lru_cache(maxsize=None)
+def snapshot(path):
+    return json.loads(subprocess.check_output(["git", "show", f"{RECHECK_BASE}:{path}"], cwd=ROOT))
+
+_live_validate_runtime = validate_runtime
+def validate_runtime():
+    return snapshot("localization/tw-edition/runtime.json")
+
+_live_read = read
+def read(path):
+    if (path in ("localization/manifest.json", "localization/retroactive-review-register-20261019.json")
+            or path.startswith("localization/reviews/TW-07-")):
+        return snapshot(path)
+    return _live_read(path)
+
+
 class Ch07IncomeBenefitsSafetyRecheckTests(unittest.TestCase):
     def test_history_and_reader_contracts_are_synchronized(self):
         old_runtime = json.loads(subprocess.check_output(

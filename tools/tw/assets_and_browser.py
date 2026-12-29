@@ -295,6 +295,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_ch25_browser(page,context,url,review))
             from check_medical_assistance_browser import check_medical_assistance_browser
             result['checks'].extend(check_medical_assistance_browser(page,context,url,review))
+            from check_job_access_browser import check_job_access_browser
+            result['checks'].extend(check_job_access_browser(page,context,url,review))
             from check_ch07_browser import check_ch07_browser
             result['checks'].extend(check_ch07_browser(page,context,url,review))
             from check_ch15_browser import check_ch15_browser

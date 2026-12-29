@@ -1,47 +1,79 @@
 {
   "id": "TW-07-011",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；非獨立法律、勞動、社福、財務或統計專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-26",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch07/TW-07-011.md",
-  "target_sha256": "c53d8a4da1bf292165acdc9bcb452b75e1a41ccb48091a9b01c7cf16e6f67f6a",
+  "target_sha256": "e1bad7d254636bbb69909c1cf0269b2f4eb9722b76e6a0e6cb57b251a6288ac2",
   "source_checks": [
     {
+      "source_id": "idreplace",
+      "title": "內政部戶政司：國民身分證補領",
       "url": "https://www.ris.gov.tw/documents/html/2/3/5/388.html",
-      "claim": "年滿14歲者原則須本人補領，並依戶政司規格準備照片及身分資料。",
-      "supporting_passage": "編者摘要（非逐字引文）：戶政司申辦須知列年滿14歲本人親辦，得以戶口名簿或有照片身分證明及最近2年照片辦理；初補領可向全國任一戶政事務所申請。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "2026-10-26直接讀取內政部戶政司初補換申辦須知HTML正文，核對申請人、文件與全國受理地點。"
+      "claim": "年滿14歲者原則本人辦理，備戶口名簿或有照片身分證明、最近2年照片及簽章；依規定可至任一戶政事務所，未成年人代理及身分確認另有程序。",
+      "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。年滿14歲者原則本人辦理，備戶口名簿或有照片身分證明、最近2年照片及簽章；依規定可至任一戶政事務所，未成年人代理及身分確認另有程序。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
     },
     {
+      "source_id": "ris_lost_id_faq_2026",
+      "title": "內政部戶政司：國民身分證遺失掛失方式與舊證效力",
       "url": "https://www.ris.gov.tw/documents/html/8/7/1/158_Q012.html",
-      "claim": "遺失身分證可使用戶政司掛失管道，且舊證並非掛失後立即失效。",
-      "supporting_passage": "編者摘要（非逐字引文）：戶政司列出戶所臨櫃或電話、1996、自然人憑證線上及免自然人憑證線上四種方式；掛失紀錄可供查證，遺失舊證到新證補發後才失效。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "2026-10-26直接讀取戶政司FAQ正文，逐項核對掛失方式、線上服務時段與舊證效力。"
+      "claim": "戶政司列出四種國民身分證掛失方式，含1996及兩種24小時線上管道；掛失紀錄可供金融機構與社會查證，舊證到補發新證後才失效。",
+      "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。戶政司列出四種國民身分證掛失方式，含1996及兩種24小時線上管道；掛失紀錄可供金融機構與社會查證，舊證到補發新證後才失效。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
     },
     {
+      "source_id": "ris_id_replacement_fee",
+      "title": "內政部戶政司：國民身分證補領規費",
       "url": "https://www.ris.gov.tw/documents/html/2/3/5/388.html",
-      "claim": "一般國民身分證補領規費為新臺幣200元。",
-      "supporting_passage": "編者摘要（非逐字引文）：戶政司現行規費段落分別列初領50元、換領50元及補領每張200元；本文只引用補領費。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "2026-10-26直接讀取戶政司申辦須知規費段落；不把初領或換領費用混入補領費。"
+      "claim": "戶政司現行申辦須知明列補領規費每張新臺幣200元；初領、換領費用不同，勿混用。",
+      "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。戶政司現行申辦須知明列補領規費每張新臺幣200元；初領、換領費用不同，勿混用。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
+    },
+    {
+      "source_id": "tw09_idloss",
+      "title": "內政部戶政司：國民身分證掛失暨撤銷掛失辦理方式",
+      "url": "https://www.ris.gov.tw/documents/html/5/3/305.html",
+      "claim": "說明網路、電話及臨櫃掛失，遺失補領可向任一戶政事務所辦理。",
+      "supporting_passage": "依主管機關所列規定或服務說明整理，以下為非逐字引文。說明網路、電話及臨櫃掛失，遺失補領可向任一戶政事務所辦理。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關法規、服務頁或統計原始資料。"
     }
   ],
-  "localization_changes": "移除中國補證、異地證件及臨時證件套用規則，改用臺灣戶政司現行申辦方式、時段、文件及規費。",
-  "review_method": "逐項直接核對內政部戶政司掛失FAQ及初補換申辦須知；將掛失、補領、金融止損及無統計母數分開記錄。",
+  "localization_changes": "核對掛失與撤銷服務時段，補上未滿14歲本人到場及法定代理人委託範圍。",
+  "review_method": "2026-12-30逐項核對官方來源及適用限制。",
   "limits": [
-    "未找到當代身分證遺失後冒用事件與遺失者母數的全國配對統計，故不估計個人風險；行政掛失件數不等於冒用案件。",
-    "戶政司申辦須知提供一般程序；未成年人、身分查證疑義及特殊減免由受理戶政事務所依個案確認。",
-    "AI輔助來源核對不等於法律專業簽證；銀行、電信或冒名爭議須分別向服務提供者及警政確認。"
+    "費用、資格、辦理時間與個案結果依現行規定及承辦機關核定。",
+    "尚未取得勞動、社福或法律領域的獨立專業審閱。"
   ],
-  "source_reviewed_sha256": "cc33fb5a955fba5ba50a9f114b636876d842e9bd3cdd0030f8098dac23b3c9de",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "cc33fb5a955fba5ba50a9f114b636876d842e9bd3cdd0030f8098dac23b3c9de",
-    "after_sha256": "c53d8a4da1bf292165acdc9bcb452b75e1a41ccb48091a9b01c7cf16e6f67f6a",
-    "before_reader_sha256": "bf81e37542e9dc46764f2cafeb0cbe69bd5d20a8769878726a248684865bd032",
-    "after_reader_sha256": "2da217dcdaab25d34a9443e5d15ca0f91189414eb9702d6e240b3784d8535c4a"
+  "source_reviewed_sha256": "e1bad7d254636bbb69909c1cf0269b2f4eb9722b76e6a0e6cb57b251a6288ac2",
+  "before_sha256": "c53d8a4da1bf292165acdc9bcb452b75e1a41ccb48091a9b01c7cf16e6f67f6a",
+  "after_sha256": "e1bad7d254636bbb69909c1cf0269b2f4eb9722b76e6a0e6cb57b251a6288ac2",
+  "source_ids": [
+    "idreplace",
+    "ris_lost_id_faq_2026",
+    "ris_id_replacement_fee",
+    "tw09_idloss"
+  ],
+  "frequency_assessment": "掛失件數無法代表實際冒用人數，缺乏可配對的遺失及冒用全國母數。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚未取得勞動、社福或法律領域的獨立專業審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/job-access-recheck-20261230.json",
+  "source_bundle_sha256": "418f56543abe43a2b0a57121435367395becb6b8840063c84ed89224a8ee6d0e",
+  "legal_temporal_checks": [],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動、社福及法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業獨立審閱。"
   }
 }
