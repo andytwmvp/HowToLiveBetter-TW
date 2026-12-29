@@ -104938,6 +104938,241 @@
       "source_bundle_path": "localization/tw-edition/sources/medication-pressure-recheck-20261230.json",
       "source_bundle_sha256": "9ece56ad41c5375cd7052f29e10b03e7a6f7ea9b02c9f77a004da65180544134",
       "source_reviewed_sha256": "bd429c7b9970c6d58fd9e295696bc1f556c51d4e51a1d90b364c9a8c6bf60213"
+    },
+    {
+      "id": "TW-19-011",
+      "title": "職災先救治再留存工作關聯，通勤認定與給付不要混成一張表",
+      "before_sha256": "c45f7c48e16ffef60a41ab6817a2f8adc89a5990bd369d9a9b65fe2a9a23a8d5",
+      "after_sha256": "a437bd51df820fc49a1c77393e6df37e041dac780d053513f8df45647f73206f",
+      "prior_revision": "1409c19140ec86a8fe41f1a71e77e3338a7375bd",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9fcbebba023b37b71413002de83688f690f89390d5c14f4db43a236997b7f67b",
+      "prior_reviewed_at": "2026-10-25",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "f8d86d6597ccb4ed5b5b5f7400ec8a1c954647e0d564dd30f3e213105bb3beb0",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分原院所補送書單退費與勞保局核退的條件、期限及文件，避免把5年一般請求權當成一律可核退的期間。",
+      "frequency_assessment": "沒有可將未取得書單者與全國職災就醫人次配對的資料，不能推算個人核退機率。",
+      "changes": "區分原院所補送書單退費與勞保局核退的條件、期限及文件，避免把5年一般請求權當成一律可核退的期間。",
+      "source_ids": [
+        "occupation",
+        "injurycoverage",
+        "ch19_injury_wage",
+        "ch19_lsa",
+        "bli_injury_medical_sheet_2026",
+        "bli_injury_sickpay_calculator",
+        "occup_claim_documents",
+        "occup_claim_refund"
+      ],
+      "previous_source_ids": [
+        "occupation",
+        "injurycoverage",
+        "ch19_injury_wage",
+        "ch19_lsa",
+        "bli_injury_medical_sheet_2026",
+        "bli_injury_sickpay_calculator"
+      ],
+      "new_source_ids": [
+        "occup_claim_documents",
+        "occup_claim_refund"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "occupation",
+        "injurycoverage",
+        "ch19_injury_wage",
+        "ch19_lsa",
+        "bli_injury_medical_sheet_2026",
+        "bli_injury_sickpay_calculator"
+      ],
+      "source_checks": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050008",
+          "claim": "職業傷病審查準則第3、4、9、17、21至23條的工作、通勤與證據規則。",
+          "supporting_passage": "編者非逐字引文：編者核對準則通勤條文：依適當時間、通常居住處所、工作場所及應經途中判斷，並需檢視私人行為與交通違規等列舉排除及整體工作關聯，不由單一打卡或罰單決定。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+          "claim": "災保法醫療書單、傷病給付第4日起算與前2個月／第3個月起給付。",
+          "supporting_passage": "編者非逐字引文：編者核對災保法第37、39、40、42條：醫療及傷病給付各有條件，第42條要求不能工作、未取得原薪且治療中，自第4日起算，法條按前2個月及第3個月起分級且最長2年。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0107265.html",
+          "claim": "勞保局對僱主工資補償及災保給付關係的行政解釋。",
+          "supporting_passage": "編者非逐字引文：編者重讀既有勞保局解釋，區分僱主依勞基法所負原領工資補償與災保傷病給付，並提醒同一事故的抵充依法律條件判斷，不能將兩者合併成一筆保險金。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "claim": "勞基法第59至61條僱主職災補償、抵充與2年期限。",
+          "supporting_passage": "編者非逐字引文：編者核對勞基法第59至61條：僱主補償責任與保險給付分開，符合條件的同一事故給付依法抵充，補償請求期限與災保法的5年請求權不同。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0109794.html",
+          "claim": "2026年勞保局說明投保單位拒發醫療書單時可向辦事處申請，或先就醫後申請核退。",
+          "supporting_passage": "編者非逐字引文：編者直接讀取勞保局2026-03-31資訊：可攜職災佐證及身分文件至辦事處查明領單；無單仍可先用健保就醫、保留診斷及收據，再依法申請核退。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0107053.html",
+          "claim": "勞保局試算工具平均月投保薪資期間與前60日、超過60日之行政呈現。",
+          "supporting_passage": "編者非逐字引文：編者讀取勞保局線上試算說明：以事故月及之前5個月計平均月投保薪資，介面以前60日及超過60日顯示給付；頁面最後更新為2022-05-09，不能取代災保法法條或最新個案核定。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+        },
+        {
+          "source_id": "occup_claim_documents",
+          "title": "勞保局：職災醫療費用核退應備書件",
+          "url": "https://www.bli.gov.tw/0106211.html",
+          "claim": "第2點說明不可歸責於被保險人而未能補送書單者，原則於門診治療當日或出院日起6個月內申請，特殊原因5年內，並列診斷及收據等文件。",
+          "supporting_passage": "【公開來源適用範圍】第2點說明不可歸責於被保險人而未能補送書單者，原則於門診治療當日或出院日起6個月內申請，特殊原因5年內，並列診斷及收據等文件。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+        },
+        {
+          "source_id": "occup_claim_refund",
+          "title": "勞保局：職災就醫減免費用及補送書單",
+          "url": "https://www.bli.gov.tw/0108527.html?iPage=5",
+          "claim": "緊急未取得醫療書單可先以健保身分就醫，10日內不含例假日或出院前向原院所補送書單、收據及健保卡辦理退費；另說明向勞保局核退途徑。",
+          "supporting_passage": "【公開來源適用範圍】緊急未取得醫療書單可先以健保身分就醫，10日內不含例假日或出院前向原院所補送書單、收據及健保卡辦理退費；另說明向勞保局核退途徑。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "沒有可將未取得書單者與全國職災就醫人次配對的資料，不能推算個人核退機率。",
+        "個案資格及核退、審議結果由主管機關依證據認定。",
+        "仍需勞動法與社會保險專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "勞動法或社會保險專業人員"
+        ],
+        "reason": "AI輔助來源查核不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-19-011.json",
+      "review_sha256": "c29d3734e191f9476402f72d19b47fd129ed82c122d42f674f820bdae43c3564",
+      "source_bundle_path": "localization/tw-edition/sources/occup-claim-appeal-20261230.json",
+      "source_bundle_sha256": "b4181f07c9f62dc4005ac8033dfb6a266a43fd4b28ff2b9e43ad077ee85b8a12",
+      "source_reviewed_sha256": "a437bd51df820fc49a1c77393e6df37e041dac780d053513f8df45647f73206f"
+    },
+    {
+      "id": "TW-19-013",
+      "title": "僱主漏報災保不等於失去保障，但須先辨識法定納保身分",
+      "before_sha256": "95267948cf875365898ff776d6daf485f7b3580c45ea9874e43b2e9f97ca4a9e",
+      "after_sha256": "3705cef01ab31fb8b25cbbdd9924f0fe2d1aa8a8e1121f039bf7e43182c99c8f",
+      "prior_revision": "1409c19140ec86a8fe41f1a71e77e3338a7375bd",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f452ffbcf4a04772a10fc761cfbdf9655123dc70865ebe0a4b40202707781dd0",
+      "prior_reviewed_at": "2026-10-25",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "0fdbe5007395f4863522d1eedb706b57cdca3ac47e6f8dca54516508fe122ef0",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補上勞保局核定後的爭議審議期限、送件途徑及保留送達證據，區分申訴與給付申請。",
+      "frequency_assessment": "未取得具有相同納保及漏報定義的全國工作者母數；保險申請或爭議件數不能換算個人風險。",
+      "changes": "補上勞保局核定後的爭議審議期限、送件途徑及保留送達證據，區分申訴與給付申請。",
+      "source_ids": [
+        "injurycoverage",
+        "injuryuninsured",
+        "ch19_insurance_small",
+        "bli_injury_unreported_details_20261025",
+        "occup_appeal_mol"
+      ],
+      "previous_source_ids": [
+        "injurycoverage",
+        "injuryuninsured",
+        "ch19_insurance_small",
+        "bli_injury_unreported_details_20261025"
+      ],
+      "new_source_ids": [
+        "occup_appeal_mol"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "injurycoverage",
+        "injuryuninsured",
+        "ch19_insurance_small",
+        "bli_injury_unreported_details_20261025"
+      ],
+      "source_checks": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+          "claim": "災保法第6條強制納保對象（含依勞基法規定受僱工作的未滿15歲者）及第28條未申報期間薪資認定、資料缺漏按第一級和級距上限。",
+          "supporting_passage": "編者摘要（非逐字引文）：第6條規定年滿15歲以上的特定受僱者應強制納保，並明定依勞基法規定未滿15歲的受僱工作者亦適用；第28條對第6條勞工未申報期間按月薪資總額對應級距認定並受公告上限限制，投保單位或被保險人未提具相關資料供審核時按第一等級計算。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0105825.html",
+          "claim": "勞保局區分強制納保漏報、其他未加保及特別加保者的職災保障。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞保局職保簡介將受僱強制納保漏報、其他未加保工作者與特殊加保途徑分開說明；本文不把所有工作者推作同一資格。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取主管機關官方HTML主文，核對本篇所列指定主張與適用範圍。"
+        },
+        {
+          "url": "https://www.mol.gov.tw/1607/1632/1633/86193/",
+          "claim": "勞動部災保FAQ說明法定雇主強制納保不以5人為門檻。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞動部常見問答說明災保法第6條雇主與工作者範圍及小型單位納保義務；本文限縮為第6條法定雇主類別。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取主管機關官方HTML主文，核對本篇所列指定主張與適用範圍。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0105829.html",
+          "claim": "第6條強制納保員工漏報仍可依法請領多種職災給付；未申報期間現金給付級距受上限限制，投保單位或被保險人未提具薪資資料時按第1級，核付後可在給付額內向雇主追繳。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞保局頁面列出強制納保員工未被申報時的五類職災給付，說明現金給付依實際月薪與級距計並設上限；投保單位或被保險人未提具相關薪資資料供審核時按第一級計算，核付後另向雇主追繳。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取主管機關指定HTML正文，核對服務／給付主張及來源頁標示的限制。"
+        },
+        {
+          "source_id": "occup_appeal_mol",
+          "title": "勞動部：保險爭議審議期限及方式",
+          "url": "https://appealweb.mol.gov.tw/DisputeMediation/DisputeMediationQAContent?number=1",
+          "claim": "對勞保局核定不服，接到通知翌日起60日內填具申請書並附證件，經勞保局向勞動部申請；郵寄以郵戳為憑，審議後另有訴願途徑。",
+          "supporting_passage": "【公開來源適用範圍】對勞保局核定不服，接到通知翌日起60日內填具申請書並附證件，經勞保局向勞動部申請；郵寄以郵戳為憑，審議後另有訴願途徑。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "未取得具有相同納保及漏報定義的全國工作者母數；保險申請或爭議件數不能換算個人風險。",
+        "個案資格及核退、審議結果由主管機關依證據認定。",
+        "仍需勞動法與社會保險專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "勞動法或社會保險專業人員"
+        ],
+        "reason": "AI輔助來源查核不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-19-013.json",
+      "review_sha256": "5470f607eb84287e31813e29f29c7691c57f9ba17034219da06036abed911ae7",
+      "source_bundle_path": "localization/tw-edition/sources/occup-claim-appeal-20261230.json",
+      "source_bundle_sha256": "b4181f07c9f62dc4005ac8033dfb6a266a43fd4b28ff2b9e43ad077ee85b8a12",
+      "source_reviewed_sha256": "3705cef01ab31fb8b25cbbdd9924f0fe2d1aa8a8e1121f039bf7e43182c99c8f"
     }
   ],
   "reader_copy_cleanups": [

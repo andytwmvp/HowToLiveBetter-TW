@@ -299,6 +299,8 @@ def run(render: bool,browser_test: bool) -> None:
             result['checks'].extend(check_vision_embolism_magnet_browser(page,context,url,review))
             from check_atypical_emergency_browser import check_atypical_emergency_browser
             from check_seizure_allergy_choking_browser import check_seizure_allergy_choking_browser
+            from check_occup_claim_browser import check_occup_claim_browser
+            result["checks"].extend(check_occup_claim_browser(page,context,url,review))
             from check_medication_pressure_browser import check_medication_pressure_browser
             result["checks"].extend(check_medication_pressure_browser(page,context,url,review))
             from check_chemical_infant_browser import check_chemical_infant_browser

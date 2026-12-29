@@ -1,12 +1,116 @@
 {
   "id": "TW-19-011",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；本紀錄屬非獨立審閱，未取得獨立職安、醫療、法律或保險專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-25",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch19/TW-19-011.md",
-  "target_sha256": "c45f7c48e16ffef60a41ab6817a2f8adc89a5990bd369d9a9b65fe2a9a23a8d5",
+  "target_sha256": "a437bd51df820fc49a1c77393e6df37e041dac780d053513f8df45647f73206f",
   "source_checks": [
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050008",
+      "claim": "職業傷病審查準則第3、4、9、17、21至23條的工作、通勤與證據規則。",
+      "supporting_passage": "編者非逐字引文：編者核對準則通勤條文：依適當時間、通常居住處所、工作場所及應經途中判斷，並需檢視私人行為與交通違規等列舉排除及整體工作關聯，不由單一打卡或罰單決定。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+      "claim": "災保法醫療書單、傷病給付第4日起算與前2個月／第3個月起給付。",
+      "supporting_passage": "編者非逐字引文：編者核對災保法第37、39、40、42條：醫療及傷病給付各有條件，第42條要求不能工作、未取得原薪且治療中，自第4日起算，法條按前2個月及第3個月起分級且最長2年。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+    },
+    {
+      "url": "https://www.bli.gov.tw/0107265.html",
+      "claim": "勞保局對僱主工資補償及災保給付關係的行政解釋。",
+      "supporting_passage": "編者非逐字引文：編者重讀既有勞保局解釋，區分僱主依勞基法所負原領工資補償與災保傷病給付，並提醒同一事故的抵充依法律條件判斷，不能將兩者合併成一筆保險金。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+      "claim": "勞基法第59至61條僱主職災補償、抵充與2年期限。",
+      "supporting_passage": "編者非逐字引文：編者核對勞基法第59至61條：僱主補償責任與保險給付分開，符合條件的同一事故給付依法抵充，補償請求期限與災保法的5年請求權不同。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+    },
+    {
+      "url": "https://www.bli.gov.tw/0109794.html",
+      "claim": "2026年勞保局說明投保單位拒發醫療書單時可向辦事處申請，或先就醫後申請核退。",
+      "supporting_passage": "編者非逐字引文：編者直接讀取勞保局2026-03-31資訊：可攜職災佐證及身分文件至辦事處查明領單；無單仍可先用健保就醫、保留診斷及收據，再依法申請核退。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+    },
+    {
+      "url": "https://www.bli.gov.tw/0107053.html",
+      "claim": "勞保局試算工具平均月投保薪資期間與前60日、超過60日之行政呈現。",
+      "supporting_passage": "編者非逐字引文：編者讀取勞保局線上試算說明：以事故月及之前5個月計平均月投保薪資，介面以前60日及超過60日顯示給付；頁面最後更新為2022-05-09，不能取代災保法法條或最新個案核定。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
+    },
+    {
+      "source_id": "occup_claim_documents",
+      "title": "勞保局：職災醫療費用核退應備書件",
+      "url": "https://www.bli.gov.tw/0106211.html",
+      "claim": "第2點說明不可歸責於被保險人而未能補送書單者，原則於門診治療當日或出院日起6個月內申請，特殊原因5年內，並列診斷及收據等文件。",
+      "supporting_passage": "【公開來源適用範圍】第2點說明不可歸責於被保險人而未能補送書單者，原則於門診治療當日或出院日起6個月內申請，特殊原因5年內，並列診斷及收據等文件。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+    },
+    {
+      "source_id": "occup_claim_refund",
+      "title": "勞保局：職災就醫減免費用及補送書單",
+      "url": "https://www.bli.gov.tw/0108527.html?iPage=5",
+      "claim": "緊急未取得醫療書單可先以健保身分就醫，10日內不含例假日或出院前向原院所補送書單、收據及健保卡辦理退費；另說明向勞保局核退途徑。",
+      "supporting_passage": "【公開來源適用範圍】緊急未取得醫療書單可先以健保身分就醫，10日內不含例假日或出院前向原院所補送書單、收據及健保卡辦理退費；另說明向勞保局核退途徑。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "區分原院所補送書單退費與勞保局核退的條件、期限及文件，避免把5年一般請求權當成一律可核退的期間。",
+  "legal_scope": "本次以截至2026-10-25可讀之臺灣法規及主管機關原始頁面核對；法規、流程、事故關聯及給付依個案事實與施行日期判斷，未取得獨立法律、醫療、職業安全或保險專業簽證。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
+  "limits": [
+    "沒有可將未取得書單者與全國職災就醫人次配對的資料，不能推算個人核退機率。",
+    "個案資格及核退、審議結果由主管機關依證據認定。",
+    "仍需勞動法與社會保險專業獨立審閱。"
+  ],
+  "source_reviewed_sha256": "a437bd51df820fc49a1c77393e6df37e041dac780d053513f8df45647f73206f",
+  "before_sha256": "c45f7c48e16ffef60a41ab6817a2f8adc89a5990bd369d9a9b65fe2a9a23a8d5",
+  "after_sha256": "a437bd51df820fc49a1c77393e6df37e041dac780d053513f8df45647f73206f",
+  "source_ids": [
+    "occupation",
+    "injurycoverage",
+    "ch19_injury_wage",
+    "ch19_lsa",
+    "bli_injury_medical_sheet_2026",
+    "bli_injury_sickpay_calculator",
+    "occup_claim_documents",
+    "occup_claim_refund"
+  ],
+  "frequency_assessment": "沒有可將未取得書單者與全國職災就醫人次配對的資料，不能推算個人核退機率。",
+  "unresolved_questions": [
+    "仍需勞動法與社會保險專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/occup-claim-appeal-20261230.json",
+  "source_bundle_sha256": "b4181f07c9f62dc4005ac8033dfb6a266a43fd4b28ff2b9e43ad077ee85b8a12",
+  "legal_temporal_checks": [],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "needed": [
+      "勞動法或社會保險專業人員"
+    ],
+    "reason": "AI輔助來源查核不能取代獨立專業審閱。"
+  },
+  "prior_revision": "1409c19140ec86a8fe41f1a71e77e3338a7375bd",
+  "prior_review_sha256": "9fcbebba023b37b71413002de83688f690f89390d5c14f4db43a236997b7f67b",
+  "prior_reviewed_at": "2026-10-25",
+  "prior_review_due_at": "2027-01-31",
+  "prior_source_reviewed_sha256": "f8d86d6597ccb4ed5b5b5f7400ec8a1c954647e0d564dd30f3e213105bb3beb0",
+  "prior_source_checks": [
     {
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050008",
       "claim": "職業傷病審查準則第3、4、9、17、21至23條的工作、通勤與證據規則。",
@@ -50,18 +154,19 @@
       "retrieval_method": "直接核對臺灣官方法規、主管機關公告或原始服務頁面中的本項主張；未以首頁、搜尋摘要或機器命中代替內容判讀。"
     }
   ],
-  "localization_changes": "補入勞保局2026-03-31醫療書單實際領取與先就醫後核退入口，以及線上傷病給付試算按事故月前六個月平均、前60日及其後70%的行政說明；與災保法第42條「前2個月／第三個月起」並列，不把試算頁當法條或保證核付。強化機車等臺灣通勤情境與逐案路線判斷。",
-  "legal_scope": "本次以截至2026-10-25可讀之臺灣法規及主管機關原始頁面核對；法規、流程、事故關聯及給付依個案事實與施行日期判斷，未取得獨立法律、醫療、職業安全或保險專業簽證。",
-  "review_method": "直接閱讀可取得的官方現行法規、主管機關統計／服務公告及本篇對應條文，記錄資料定義、期間、範圍和未取得的分母；AI來源核對不等於專業審查。",
-  "limits": [
-    "AI輔助來源再核對，未取得獨立勞動法或保險專業簽證；上下班路線、給付資格、平均薪資、僱主補償及時效須按事故日期、證據和個案核定，本文不保證職災認定或給付。"
+  "source_records_reused": [
+    "occupation",
+    "injurycoverage",
+    "ch19_injury_wage",
+    "ch19_lsa",
+    "bli_injury_medical_sheet_2026",
+    "bli_injury_sickpay_calculator"
   ],
-  "source_reviewed_sha256": "f8d86d6597ccb4ed5b5b5f7400ec8a1c954647e0d564dd30f3e213105bb3beb0",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "f8d86d6597ccb4ed5b5b5f7400ec8a1c954647e0d564dd30f3e213105bb3beb0",
-    "after_sha256": "c45f7c48e16ffef60a41ab6817a2f8adc89a5990bd369d9a9b65fe2a9a23a8d5",
-    "before_reader_sha256": "86cf247286619bfbee02891f4a4f79578e0d28cd20662d3ccdcca38d76f94160",
-    "after_reader_sha256": "12b4883161b6a3d11d53fa885e4becfe6cfc16cf4e4e30630e83b84e94c3d92d"
-  }
+  "new_source_ids": [
+    "occup_claim_documents",
+    "occup_claim_refund"
+  ],
+  "review_path": "localization/reviews/TW-19-011.json",
+  "taiwan_context": "區分原院所補送書單退費與勞保局核退的條件、期限及文件，避免把5年一般請求權當成一律可核退的期間。",
+  "changes": "區分原院所補送書單退費與勞保局核退的條件、期限及文件，避免把5年一般請求權當成一律可核退的期間。"
 }
