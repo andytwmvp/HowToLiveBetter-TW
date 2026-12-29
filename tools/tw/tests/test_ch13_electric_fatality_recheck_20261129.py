@@ -89,6 +89,17 @@ class Chapter13ElectricFatalityRecheckTests(unittest.TestCase):
         )
         cls.body_bytes = (ROOT / BODY_PATH).read_bytes()
         cls.body = cls.body_bytes.decode("utf-8")
+        cls.live_item = cls.items[ITEM_ID]
+        later = next((r for r in cls.register["substantive_rechecks"]
+                      if r["id"] == ITEM_ID and r["reviewed_at"] > DATE), None)
+        cls.snapshot_revision = later["prior_revision"] if later else None
+        if cls.snapshot_revision:
+            runtime = json.loads(git_bytes(cls.snapshot_revision, RUNTIME_PATH))
+            cls.items[ITEM_ID] = next(i for i in runtime["items"] if i["id"] == ITEM_ID)
+            cls.review = json.loads(git_bytes(cls.snapshot_revision, REVIEW_PATH))
+            cls.manifest[ITEM_ID] = next(i for i in json.loads(git_bytes(cls.snapshot_revision, MANIFEST_PATH))["entries"] if i["id"] == ITEM_ID)
+            cls.body_bytes = git_bytes(cls.snapshot_revision, BODY_PATH)
+            cls.body = cls.body_bytes.decode("utf-8")
 
     def test_recheck_is_append_only_and_hashes_all_current_reader_data(self):
         item = self.items[ITEM_ID]
@@ -114,7 +125,7 @@ class Chapter13ElectricFatalityRecheckTests(unittest.TestCase):
                               and cleanup.get("after_sha256") == digest(self.body_bytes)
                               and cleanup.get("after_reader_sha256") == _reader_fields_sha256(item)), None)
         self.assertIsNotNone(active_cleanup)
-        validate_reader_copy_cleanup_history(ROOT, active_cleanup, item)
+        validate_reader_copy_cleanup_history(ROOT, active_cleanup, item, snapshot_revision=self.snapshot_revision)
         self.assertEqual(self.review["prior_review_sha256"], digest(self.baseline_review_bytes))
         self.assertEqual(self.review["reviewed_at"], DATE)
         self.assertEqual(self.review["review_due_at"], DUE)
@@ -153,7 +164,9 @@ class Chapter13ElectricFatalityRecheckTests(unittest.TestCase):
             self.register["substantive_rechecks"][:len(self.baseline_register["substantive_rechecks"])],
             self.baseline_register["substantive_rechecks"],
         )
-        validate_recheck_history(ROOT, row, item)
+        from retroactive_audit import assert_preserved_or_rechecked
+        assert_preserved_or_rechecked(self, item, self.live_item)
+        validate_recheck_history(ROOT, next(r for r in reversed(self.register["substantive_rechecks"]) if r["id"] == ITEM_ID), self.live_item)
 
     def test_official_statistics_keep_their_population_and_denominator_limits(self):
         fatality, general_frequency = self.row["statistics_assessed"]
@@ -189,7 +202,7 @@ class Chapter13ElectricFatalityRecheckTests(unittest.TestCase):
         runtime_urls = {self.sources[source_id]["url"] for source_id in item["source_ids"]}
         self.assertEqual(body_urls, runtime_urls)
         self.assertEqual(check_urls, runtime_urls)
-        self.assertEqual(len(self.review["source_checks"]), 5)
+        self.assertEqual(len(self.review["source_checks"]), len(item["source_ids"]))
         self.assertIn("service.taipower.com.tw/branch/files", self.sources[TAIPOWER_SOURCE_ID]["url"])
         self.assertIn("觸電救援安全指導原則", self.sources[NFA_SOURCE_ID]["title"])
         self.assertIn("受訓救災人員", self.sources[NFA_SOURCE_ID]["supports"])

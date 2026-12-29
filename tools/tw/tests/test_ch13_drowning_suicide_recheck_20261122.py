@@ -14,6 +14,7 @@ import git_history
 import retroactive_audit as audit
 from retroactive_audit import validate_recheck_history
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from recheck_history_assertions import assert_historical_recheck_record, assert_recheck_history_reaches_current
 from review_contract import validate_runtime
 
 BASE = "2747a5c80c44d442778704d32bfb0f87f5fc567a"
@@ -136,6 +137,15 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
                 self.assertEqual(record["source_reviewed_sha256"], record["after_sha256"])
                 assert_body_version_matches_review_or_cleanup(
                     self, item_id, record["after_sha256"], digest)
+                if runtime_item["reviewed_at"] != DATE:
+                    _old, historical = assert_historical_recheck_record(self, item_id, record)
+                    self.assertEqual(historical["reviewed_at"], DATE)
+                    self.assertEqual(historical["source_ids"], record["source_ids"])
+                    assert_recheck_history_reaches_current(self, item_id, record, digest)
+                    self.assertFalse(review["professional_review"]["obtained"])
+                    latest = next(r for r in reversed(rows) if r["id"] == item_id)
+                    validate_recheck_history(ROOT, latest, runtime_item)
+                    continue
                 if record["after_sha256"] == digest:
                     self.assertEqual(
                         record["review_sha256"],

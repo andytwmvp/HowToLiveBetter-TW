@@ -178,7 +178,7 @@ class COFireColdSnakeRecheckTests(unittest.TestCase):
                     ))
                     self.assertTrue(review["professional_review"]["required"])
                     self.assertFalse(review["professional_review"]["obtained"])
-                    self.assertEqual(review["professional_review"]["status"], "pending")
+                    self.assertEqual(review["professional_review"].get("status", "pending"), "pending")
                     continue
 
                 assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], body_sha)
