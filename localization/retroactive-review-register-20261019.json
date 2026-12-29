@@ -97840,6 +97840,462 @@
       "source_bundle_path": "localization/tw-edition/sources/identity-stalking-reader-corrections-20261229.json",
       "source_bundle_sha256": "4bf8b8d35ac252e5def42a25edef4f7bdeddbda106aa3e5c8ab3fd6d226946c0",
       "source_reviewed_sha256": "12e158ffd9c93b0928a69c54b1e1cb003d49129dae8b980ff4ca110e4906f796"
+    },
+    {
+      "id": "TW-12-008",
+      "title": "開食品店前確認業者登錄與場地要求",
+      "before_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
+      "after_sha256": "765c80cd5a37167775d3fb756f8d7c6eb10ab279d55a20cc6d02381ccafb4057",
+      "prior_revision": "dbedaca74b3ac5c9b71c465a407faa52e0526935",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "eaaf690d70a1ac16390f9941aa8380d9bddca209b1e565ab5be43cca17439666",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充分類登錄與其他開業程序的界線，核對2026年登錄辦法修正與分期施行。",
+      "frequency_assessment": "無法由食品違規裁罰或通報數推算個別業者違規或消費者中毒機率；缺乏對應暴露分母。",
+      "changes": "補充分類登錄與其他開業程序的界線，核對2026年登錄辦法修正與分期施行。",
+      "source_ids": [
+        "food_safety_act_20261230",
+        "food_registration_notice",
+        "food_registration_rules",
+        "food_safety_history_20261229",
+        "food_registration_service_20261230"
+      ],
+      "previous_source_ids": [
+        "tw02_tfda_food_act_labeling",
+        "food_registration_notice",
+        "food_registration_rules"
+      ],
+      "new_source_ids": [
+        "food_safety_act_20261230",
+        "food_safety_history_20261229",
+        "food_registration_service_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_tfda_food_act_labeling",
+          "reason": "改以涵蓋本篇條文的完整食安法來源，保留舊來源物件。",
+          "replacement_ids": [
+            "food_safety_act_20261230"
+          ],
+          "prior_source_sha256": "4d492eb13d81296d1c54d2ef6ac194f2663e9377943318a2c6cb6c11669ee995"
+        }
+      ],
+      "source_records_reused": [
+        "food_registration_notice",
+        "food_registration_rules"
+      ],
+      "source_checks": [
+        {
+          "source_id": "food_safety_act_20261230",
+          "title": "全國法規資料庫：食品安全衛生管理法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+          "claim": "第8條第3項要求公告類別及規模的食品業者登錄後始得營業。",
+          "supporting_passage": "編者摘要：第8條第3項規定公告類別及規模之食品業者應登錄始得營業，第1項規定良好衛生規範。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_registration_notice",
+          "title": "食藥署：應申請登錄始得營業之食品業者類別及規模",
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637572034252669477",
+          "claim": "公告按製造加工、餐飲、輸入、販售及物流類別與登記規模規範登錄。",
+          "supporting_passage": "編者摘要：公告按製造加工、餐飲、輸入、販售及物流類別與登記規模規範登錄。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_registration_rules",
+          "title": "全國法規資料庫：食品業者登錄辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040112",
+          "claim": "登錄內容變更應於事實發生日起30日內申請，並每年申報確認。",
+          "supporting_passage": "編者摘要：登錄內容變更應於事實發生日起30日內申請，並每年申報確認。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_safety_history_20261229",
+          "title": "食品安全衛生管理法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001",
+          "claim": "第7、22、49條等於2014-12-10修正公布，第8、25條於2015-02-04修正，第28條於2018-01-24修正；各條施行依第60條及特別規定。",
+          "supporting_passage": "法規沿革列出各次修正公布日及特別施行規定；自公布日施行者依中央法規標準法計算。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_registration_service_20261230",
+          "title": "新北市政府衛生局：食品業者登錄專區",
+          "url": "https://www.health.ntpc.gov.tw/article/食品業者登錄專區非登不可食品業者登入資訊",
+          "claim": "說明食品業者登錄平台與新北市臨櫃申請方式，頁面連至食品業者登錄平台；地方臨櫃資訊僅適用新北市。",
+          "supporting_passage": "登錄方式及平台連結；新北臨櫃須知。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "閱讀新北市衛生局登錄說明並開啟平台。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "food_registration_rules",
+          "published_at": "2026-01-05",
+          "effective_at": "2026-07-01",
+          "scope": "食品業者登錄辦法第4、10條特定登錄欄位；其餘修正依發布日施行"
+        }
+      ],
+      "limits": [
+        "各品類、地方場地與公告適用條件須個案確認。",
+        "尚待食品衛生與法律獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "食品衛生與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-008.json",
+      "review_sha256": "230c571e688777ab79ec67ec4cd9ac8d43db6d56d6cbdec7e40c80108311c80c",
+      "source_bundle_path": "localization/tw-edition/sources/food-business-recheck-20261229.json",
+      "source_bundle_sha256": "a211b658097def4a8f6ffadda2481373ec695f860d7448e256456548afd3135f",
+      "source_reviewed_sha256": "765c80cd5a37167775d3fb756f8d7c6eb10ab279d55a20cc6d02381ccafb4057"
+    },
+    {
+      "id": "TW-12-009",
+      "title": "食品裝袋販售前先分辨包裝與散裝",
+      "before_sha256": "92306fc371a86e265a3b55c62c63705a0d88f1e3ec949e2d7f32d8f349e30fae",
+      "after_sha256": "8f9ec51d73ac23d79488e54584946322d96ebb1eecff079c820e76df879d17fc",
+      "prior_revision": "dbedaca74b3ac5c9b71c465a407faa52e0526935",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1f0774999e0e8a734029dfcdb6ed4c51ec9db53aa2ce1fb907fc72e2972c218c",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "92306fc371a86e265a3b55c62c63705a0d88f1e3ec949e2d7f32d8f349e30fae",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "明列散裝判斷的替代條件及分裝有效日期限制，區分第22、23、25條。",
+      "frequency_assessment": "無法由食品違規裁罰或通報數推算個別業者違規或消費者中毒機率；缺乏對應暴露分母。",
+      "changes": "明列散裝判斷的替代條件及分裝有效日期限制，區分第22、23、25條。",
+      "source_ids": [
+        "food_safety_act_20261230",
+        "food_label_rules",
+        "food_bulk_labels",
+        "food_label_dates",
+        "food_safety_history_20261229"
+      ],
+      "previous_source_ids": [
+        "tw02_tfda_food_act_labeling",
+        "food_label_rules",
+        "food_bulk_labels",
+        "food_label_dates"
+      ],
+      "new_source_ids": [
+        "food_safety_act_20261230",
+        "food_safety_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_tfda_food_act_labeling",
+          "reason": "改以涵蓋本篇條文的完整食安法來源，保留舊來源物件。",
+          "replacement_ids": [
+            "food_safety_act_20261230"
+          ],
+          "prior_source_sha256": "4d492eb13d81296d1c54d2ef6ac194f2663e9377943318a2c6cb6c11669ee995"
+        }
+      ],
+      "source_records_reused": [
+        "food_label_rules",
+        "food_bulk_labels",
+        "food_label_dates"
+      ],
+      "source_checks": [
+        {
+          "source_id": "food_safety_act_20261230",
+          "title": "全國法規資料庫：食品安全衛生管理法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+          "claim": "第22、23、25條分別規範包裝食品、特殊包裝及公告散裝食品標示。",
+          "supporting_passage": "編者摘要：現行第 22 條規範包裝食品依品類應標示的品名、成分、業者資訊、原產地、有效日期、營養標示等；第 23 條容許主管機關就特殊包裝公告部分免標或採替代標示；第 25 條只對公告特定散裝食品及直接供應飲食場所訂定中文標示或販售限制，不是所有散裝食品一律違法。頁首列最新修正日 2019-06-12。查閱日 2026-11-21。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_label_rules",
+          "title": "全國法規資料庫：食品安全衛生管理法施行細則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040003",
+          "claim": "第20條定義散裝食品，包裝與否及包裝特性均須判斷。",
+          "supporting_passage": "編者摘要：第20條定義散裝食品，包裝與否及包裝特性均須判斷。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_bulk_labels",
+          "title": "食藥署：散裝食品標示規定",
+          "url": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=12339",
+          "claim": "依販售業者登記及品項區分品名、原產地等標示要求。",
+          "supporting_passage": "編者摘要：依販售業者登記及品項區分品名、原產地等標示要求。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_label_dates",
+          "title": "食藥署：包裝食品有效日期標示問答",
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639057138540044743",
+          "claim": "包裝食品應標示有效日期，不能只列製造日期與保存期限要求消費者推算。",
+          "supporting_passage": "編者摘要：包裝食品應標示有效日期，不能只列製造日期與保存期限要求消費者推算。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_safety_history_20261229",
+          "title": "食品安全衛生管理法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001",
+          "claim": "第7、22、49條等於2014-12-10修正公布，第8、25條於2015-02-04修正，第28條於2018-01-24修正；各條施行依第60條及特別規定。",
+          "supporting_passage": "法規沿革列出各次修正公布日及特別施行規定；自公布日施行者依中央法規標準法計算。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "food_safety_history_20261229",
+          "published_at": "2014-12-10",
+          "effective_at": "2014-12-12",
+          "scope": "食安法第22條一般規定；部分事項另定施行日"
+        },
+        {
+          "source_id": "food_safety_history_20261229",
+          "published_at": "2015-02-04",
+          "effective_at": "2015-02-06",
+          "scope": "食安法第25條"
+        }
+      ],
+      "limits": [
+        "各品類、地方場地與公告適用條件須個案確認。",
+        "尚待食品衛生與法律獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "食品衛生與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-009.json",
+      "review_sha256": "b9462ca384bf296f1c300638c1e2b719887aa6730537431b3dd71027326f8bfc",
+      "source_bundle_path": "localization/tw-edition/sources/food-business-recheck-20261229.json",
+      "source_bundle_sha256": "a211b658097def4a8f6ffadda2481373ec695f860d7448e256456548afd3135f",
+      "source_reviewed_sha256": "8f9ec51d73ac23d79488e54584946322d96ebb1eecff079c820e76df879d17fc"
+    },
+    {
+      "id": "TW-12-010",
+      "title": "食品廣告宣稱療效前先核對法規",
+      "before_sha256": "1bd9f147ed8f73431643f98d595cbd8c156320ea0809e7b2a9a37563e7c6db2d",
+      "after_sha256": "2754f12bc440ca4eb02f6ad2de58340925bc0510b8ed91ad746dcb596d86d1f1",
+      "prior_revision": "dbedaca74b3ac5c9b71c465a407faa52e0526935",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a45d206400181d1a5f9f4876d34f8e33f0b909a065f325cd42d295557940ef81",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "1bd9f147ed8f73431643f98d595cbd8c156320ea0809e7b2a9a37563e7c6db2d",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依2026年食藥署指引補充廣告整體判斷及健康食品許可界線。",
+      "frequency_assessment": "無法由食品違規裁罰或通報數推算個別業者違規或消費者中毒機率；缺乏對應暴露分母。",
+      "changes": "依2026年食藥署指引補充廣告整體判斷及健康食品許可界線。",
+      "source_ids": [
+        "food_safety_act_20261230",
+        "food_ad_guidance",
+        "food_health_act",
+        "food_safety_history_20261229"
+      ],
+      "previous_source_ids": [
+        "tw02_tfda_food_act_labeling",
+        "food_ad_guidance",
+        "food_health_act"
+      ],
+      "new_source_ids": [
+        "food_safety_act_20261230",
+        "food_safety_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_tfda_food_act_labeling",
+          "reason": "改以涵蓋本篇條文的完整食安法來源，保留舊來源物件。",
+          "replacement_ids": [
+            "food_safety_act_20261230"
+          ],
+          "prior_source_sha256": "4d492eb13d81296d1c54d2ef6ac194f2663e9377943318a2c6cb6c11669ee995"
+        }
+      ],
+      "source_records_reused": [
+        "food_ad_guidance",
+        "food_health_act"
+      ],
+      "source_checks": [
+        {
+          "source_id": "food_safety_act_20261230",
+          "title": "全國法規資料庫：食品安全衛生管理法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+          "claim": "第28條禁止不實、誇張、易生誤解及食品醫療效能廣告。",
+          "supporting_passage": "編者摘要：第28條禁止不實、誇張、易生誤解及食品醫療效能廣告。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_ad_guidance",
+          "title": "食藥署：食品廣告合規輔導指引",
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639147208057524649",
+          "claim": "廣告依整體表現判斷，暗示疾病預防或治療亦可能涉及醫療效能。",
+          "supporting_passage": "編者摘要：廣告依整體表現判斷，暗示疾病預防或治療亦可能涉及醫療效能。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_health_act",
+          "title": "全國法規資料庫：健康食品管理法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040012",
+          "claim": "第14條健康食品標示或廣告之保健效能不得超過許可範圍，且不得涉及醫療效能。",
+          "supporting_passage": "編者摘要：第14條健康食品標示或廣告之保健效能不得超過許可範圍，且不得涉及醫療效能。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_safety_history_20261229",
+          "title": "食品安全衛生管理法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001",
+          "claim": "第7、22、49條等於2014-12-10修正公布，第8、25條於2015-02-04修正，第28條於2018-01-24修正；各條施行依第60條及特別規定。",
+          "supporting_passage": "法規沿革列出各次修正公布日及特別施行規定；自公布日施行者依中央法規標準法計算。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "food_safety_history_20261229",
+          "published_at": "2018-01-24",
+          "effective_at": "2018-01-26",
+          "scope": "食安法第28條"
+        }
+      ],
+      "limits": [
+        "各品類、地方場地與公告適用條件須個案確認。",
+        "尚待食品衛生與法律獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "食品衛生與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-010.json",
+      "review_sha256": "4501997e20a824b8a0a04a1f2e39f5d0eb14e11da3b397fda54cb493ed79149f",
+      "source_bundle_path": "localization/tw-edition/sources/food-business-recheck-20261229.json",
+      "source_bundle_sha256": "a211b658097def4a8f6ffadda2481373ec695f860d7448e256456548afd3135f",
+      "source_reviewed_sha256": "2754f12bc440ca4eb02f6ad2de58340925bc0510b8ed91ad746dcb596d86d1f1"
+    },
+    {
+      "id": "TW-12-011",
+      "title": "販售問題食品可能涉及哪些法律責任",
+      "before_sha256": "16f347fa2543e121d86fab4e15a3dca5e990ed135fb30be554dd1a9f7f6f3f65",
+      "after_sha256": "0a069ba9b17d7187bc2e0ac77e21764751f41e42ab948b9b43fadc7bbac12feb",
+      "prior_revision": "dbedaca74b3ac5c9b71c465a407faa52e0526935",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7cb5a1ad0cf7dd6aeda42072a30edc025ffdefd725bafafd7e474218920268f1",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "16f347fa2543e121d86fab4e15a3dca5e990ed135fb30be554dd1a9f7f6f3f65",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "釐清第15條禁止事項與第49條刑責要件，補上第7條主動回收通報。",
+      "frequency_assessment": "無法由食品違規裁罰或通報數推算個別業者違規或消費者中毒機率；缺乏對應暴露分母。",
+      "changes": "釐清第15條禁止事項與第49條刑責要件，補上第7條主動回收通報。",
+      "source_ids": [
+        "food_safety_act_20261230",
+        "food_safety_history_20261229"
+      ],
+      "previous_source_ids": [
+        "tw02_tfda_food_act_labeling"
+      ],
+      "new_source_ids": [
+        "food_safety_act_20261230",
+        "food_safety_history_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_tfda_food_act_labeling",
+          "reason": "改以涵蓋本篇條文的完整食安法來源，保留舊來源物件。",
+          "replacement_ids": [
+            "food_safety_act_20261230"
+          ],
+          "prior_source_sha256": "4d492eb13d81296d1c54d2ef6ac194f2663e9377943318a2c6cb6c11669ee995"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "food_safety_act_20261230",
+          "title": "全國法規資料庫：食品安全衛生管理法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+          "claim": "第7條規定有危害之虞時停止與回收通報，第15及49條規定禁止行為與刑責。",
+          "supporting_passage": "編者摘要：第7條規定有危害之虞時停止製造販售、回收與通報，第15及49條規定禁止行為與刑責。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "food_safety_history_20261229",
+          "title": "食品安全衛生管理法修正沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001",
+          "claim": "第7、22、49條等於2014-12-10修正公布，第8、25條於2015-02-04修正，第28條於2018-01-24修正；各條施行依第60條及特別規定。",
+          "supporting_passage": "法規沿革列出各次修正公布日及特別施行規定；自公布日施行者依中央法規標準法計算。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "food_safety_history_20261229",
+          "published_at": "2014-12-10",
+          "effective_at": "2014-12-12",
+          "scope": "食安法第7、49條；依中央法規標準法第13條計算"
+        }
+      ],
+      "limits": [
+        "各品類、地方場地與公告適用條件須個案確認。",
+        "尚待食品衛生與法律獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "食品衛生與法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-011.json",
+      "review_sha256": "567c6e08ef2efe97fb26875e1b1a1ab4d6396a75864e726e3ce1215054105243",
+      "source_bundle_path": "localization/tw-edition/sources/food-business-recheck-20261229.json",
+      "source_bundle_sha256": "a211b658097def4a8f6ffadda2481373ec695f860d7448e256456548afd3135f",
+      "source_reviewed_sha256": "0a069ba9b17d7187bc2e0ac77e21764751f41e42ab948b9b43fadc7bbac12feb"
     }
   ],
   "reader_copy_cleanups": [

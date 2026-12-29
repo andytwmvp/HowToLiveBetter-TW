@@ -2,24 +2,24 @@
   "id": "TW-12-010",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch12/TW-12-010.md",
-  "target_sha256": "1bd9f147ed8f73431643f98d595cbd8c156320ea0809e7b2a9a37563e7c6db2d",
-  "source_reviewed_sha256": "1bd9f147ed8f73431643f98d595cbd8c156320ea0809e7b2a9a37563e7c6db2d",
-  "before_sha256": null,
-  "after_sha256": "1bd9f147ed8f73431643f98d595cbd8c156320ea0809e7b2a9a37563e7c6db2d",
-  "source_bundle_path": "localization/tw-edition/sources/food-business-safety-20261219.json",
-  "source_bundle_sha256": "4c39e5bc129e99ffa8aa0b0eadf9f6a691940d979bd60137ff3dbd63d86ec3ee",
+  "target_sha256": "2754f12bc440ca4eb02f6ad2de58340925bc0510b8ed91ad746dcb596d86d1f1",
+  "source_reviewed_sha256": "2754f12bc440ca4eb02f6ad2de58340925bc0510b8ed91ad746dcb596d86d1f1",
+  "before_sha256": "1bd9f147ed8f73431643f98d595cbd8c156320ea0809e7b2a9a37563e7c6db2d",
+  "after_sha256": "2754f12bc440ca4eb02f6ad2de58340925bc0510b8ed91ad746dcb596d86d1f1",
+  "source_bundle_path": "localization/tw-edition/sources/food-business-recheck-20261229.json",
+  "source_bundle_sha256": "a211b658097def4a8f6ffadda2481373ec695f860d7448e256456548afd3135f",
   "source_checks": [
     {
-      "source_id": "tw02_tfda_food_act_labeling",
-      "title": "全國法規資料庫：《食品安全衛生管理法》第 22、23、25 條",
+      "source_id": "food_safety_act_20261230",
+      "title": "全國法規資料庫：食品安全衛生管理法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
       "claim": "第28條禁止不實、誇張、易生誤解及食品醫療效能廣告。",
       "supporting_passage": "編者摘要：第28條禁止不實、誇張、易生誤解及食品醫療效能廣告。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱正式法規及食藥署公告。"
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
     },
     {
       "source_id": "food_ad_guidance",
@@ -27,8 +27,8 @@
       "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639147208057524649",
       "claim": "廣告依整體表現判斷，暗示疾病預防或治療亦可能涉及醫療效能。",
       "supporting_passage": "編者摘要：廣告依整體表現判斷，暗示疾病預防或治療亦可能涉及醫療效能。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱正式法規及食藥署公告。"
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
     },
     {
       "source_id": "food_health_act",
@@ -36,26 +36,37 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040012",
       "claim": "第14條健康食品標示或廣告之保健效能不得超過許可範圍，且不得涉及醫療效能。",
       "supporting_passage": "編者摘要：第14條健康食品標示或廣告之保健效能不得超過許可範圍，且不得涉及醫療效能。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱健康食品管理法第14條。"
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "food_safety_history_20261229",
+      "title": "食品安全衛生管理法修正沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001",
+      "claim": "第7、22、49條等於2014-12-10修正公布，第8、25條於2015-02-04修正，第28條於2018-01-24修正；各條施行依第60條及特別規定。",
+      "supporting_passage": "法規沿革列出各次修正公布日及特別施行規定；自公布日施行者依中央法規標準法計算。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣食品業務與法規獨立撰寫。",
+  "localization_changes": "依2026年食藥署指引補充廣告整體判斷及健康食品許可界線。",
   "review_method": "重讀原題並核對法規與主管機關指引。",
   "limits": [
-    "個案適用及刑事責任須由主管機關或法院依事實判斷。"
+    "各品類、地方場地與公告適用條件須個案確認。",
+    "尚待食品衛生與法律獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "acf5e8a96f231ff5fc447771121872d8b63a06a70a7ca5e16e1372f22b82f625",
   "source_ids": [
-    "tw02_tfda_food_act_labeling",
+    "food_safety_act_20261230",
     "food_ad_guidance",
-    "food_health_act"
+    "food_health_act",
+    "food_safety_history_20261229"
   ],
-  "frequency_assessment": "未找到可作為個人違規或中毒機率之全國分母資料，不以裁罰件數推估風險。",
+  "frequency_assessment": "無法由食品違規裁罰或通報數推算個別業者違規或消費者中毒機率；缺乏對應暴露分母。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待食品衛生及法律專業人員獨立審閱。"
+    "尚待食品衛生與法律獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -79,9 +90,17 @@
   },
   "cost_time_benefit_assessment": "登錄方式及場地要求依所在地與業務確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依現行食安法、施行細則及登錄公告查核。",
+    "checked_at": "2026-12-30",
+    "assessment": "公布與施行日期依沿革及特別施行規定核對，見逐項紀錄。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "food_safety_history_20261229",
+      "published_at": "2018-01-24",
+      "effective_at": "2018-01-26",
+      "scope": "食安法第28條"
+    }
+  ]
 }

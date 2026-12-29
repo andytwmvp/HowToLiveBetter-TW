@@ -4,7 +4,7 @@
   "jurisdiction": "TW",
   "title": "臺灣生活指南｜實用資訊與自我檢視",
   "scope": "本指南依臺灣生活情境整理健康、安全、工作與日常生活資訊，並提供可查來源和實際做法。找不到想看的主題時，可以換個關鍵字或從章節目錄瀏覽；目錄未列出的主題，目前沒有可供閱讀的台灣版指引。",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "review_due_at": "2027-11-30",
   "sources": [
     {
@@ -23810,6 +23810,27 @@
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=3&pcode=D0080211",
       "accessed_at": "2026-12-29",
       "supports": "第3條規範反覆或持續、違反意願、與性或性別相關的行為及對特定關係人的適用情形。"
+    },
+    {
+      "id": "food_safety_history_20261229",
+      "title": "食品安全衛生管理法修正沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001",
+      "accessed_at": "2026-12-30",
+      "supports": "第7、22、49條等於2014-12-10修正公布，第8、25條於2015-02-04修正，第28條於2018-01-24修正；各條施行依第60條及特別規定。"
+    },
+    {
+      "id": "food_safety_act_20261230",
+      "title": "全國法規資料庫：食品安全衛生管理法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+      "accessed_at": "2026-12-30",
+      "supports": "第7條規定業者自主停止與回收通報，第8條規範公告業者登錄，第15條列禁止行為，第22、23、25條規範標示，第28條規範廣告，第49條規定刑責及其要件。"
+    },
+    {
+      "id": "food_registration_service_20261230",
+      "title": "新北市政府衛生局：食品業者登錄專區",
+      "url": "https://www.health.ntpc.gov.tw/article/食品業者登錄專區非登不可食品業者登入資訊",
+      "accessed_at": "2026-12-30",
+      "supports": "說明食品業者登錄平台與新北市臨櫃申請方式，頁面連至食品業者登錄平台；地方臨櫃資訊僅適用新北市。"
     }
   ],
   "items": [
@@ -32889,16 +32910,18 @@
       "title": "開食品店前確認業者登錄與場地要求",
       "limits": "業者登錄、標示及責任依實際品類與行為判斷。",
       "source_ids": [
-        "tw02_tfda_food_act_labeling",
+        "food_safety_act_20261230",
         "food_registration_notice",
-        "food_registration_rules"
+        "food_registration_rules",
+        "food_safety_history_20261229",
+        "food_registration_service_20261230"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
       "eligibility": {},
       "question": "做食品先看自己落在哪一檔：生產和做餐飲要許可，只賣預包裝的改備案，賣生鮮肉菜不用證",
-      "body": "<!-- TW-ID: TW-12-008 -->\n\n# 開食品店前確認業者登錄與場地要求\n\n## 先確認實際營業項目\n\n做餐飲、製造加工、販售或輸入食品，應依實際業務及公告類別、規模確認是否須辦食品業者登錄。公告涵蓋部分辦有公司、商業或稅籍登記的業者，以及經地方主管機關許可營業的攤販。即使只販售包裝食品，符合公告條件仍須登錄；生鮮蔬果販售也不能一概認定免辦。\n\n## 向所在地衛生局確認\n\n開業前查食藥署公告，向所在地衛生局確認登錄類別及場地衛生要求，再依規定使用食品藥物業者登錄平台或書面申請。登錄內容變更應於事實發生日起30日內申請變更，每年申報確認。另向地方政府確認商業、建管及消防等適用事項。\n\n## 參考資料\n\n- [全國法規資料庫：食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n- [食藥署：應申請登錄始得營業之食品業者類別及規模](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637572034252669477)\n- [全國法規資料庫：食品業者登錄辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040112)\n",
+      "body": "<!-- TW-ID: TW-12-008 -->\n\n# 開食品店前確認業者登錄與場地要求\n\n## 先確認實際營業項目\n\n開餐飲店、食品加工場或網路食品商店，先依實際業務核對食藥署公告的類別與規模。符合公告條件者須完成食品業者登錄後才能營業，販售包裝食品或生鮮蔬果也可能須登錄。部分類別以公司、商業、工廠或稅籍登記及攤販許可等條件判斷，應逐項查公告；同時從事不同類別業務時須分別登錄。\n\n## 向所在地衛生局確認\n\n先查食藥署公告，再向所在地衛生局確認類別、場所衛生及申請方式，依規定透過食品藥物業者登錄平台或書面申請。登錄內容變更須自事實發生日起30日內申請，完成登錄後每年申報確認。另向地方政府確認商業、建管及消防事項；食品業者登錄不取代其他依法應辦的程序。\n\n## 參考資料\n\n- [全國法規資料庫：食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n- [食藥署：應申請登錄始得營業之食品業者類別及規模](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637572034252669477)\n- [全國法規資料庫：食品業者登錄辦法](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040112)\n- [全國法規資料庫：食品安全衛生管理法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001)：核對條文修正與施行日期。\n- [新北市衛生局：食品業者登錄專區](https://www.health.ntpc.gov.tw/article/食品業者登錄專區非登不可食品業者登入資訊)：提供登錄平台入口及新北市臨櫃資訊。\n",
       "target_path": "locales/zh-TW/book/ch12/TW-12-008.md"
     },
     {
@@ -32906,17 +32929,18 @@
       "title": "食品裝袋販售前先分辨包裝與散裝",
       "limits": "業者登錄、標示及責任依實際品類與行為判斷。",
       "source_ids": [
-        "tw02_tfda_food_act_labeling",
+        "food_safety_act_20261230",
         "food_label_rules",
         "food_bulk_labels",
-        "food_label_dates"
+        "food_label_dates",
+        "food_safety_history_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
       "eligibility": {},
       "question": "裝袋賣就是預包裝食品：標籤上生產日期、保質期、配料表一樣都不能少",
-      "body": "<!-- TW-ID: TW-12-009 -->\n\n# 食品裝袋販售前先分辨包裝與散裝\n\n## 看販售時的包裝方式\n\n裝進袋子不一定就是完整包裝食品。判斷時須看是否密封、有無啟封辨識性、保存及擴大銷售用途等。現場裝袋的食品仍可能屬散裝，依實際販售方式向所在地衛生局確認。\n\n## 依品類核對標示\n\n完整包裝食品依食安法第22條標示品名、內容物、業者資訊、原產地、有效日期及其他適用事項，部分品項有公告例外。散裝食品依業者登記及品項適用不同標示要求。包裝食品另應依規定標示營養及過敏原等資訊。有效日期不能只用製造日期加保存期限讓消費者自行推算；分裝轉售也不可擅自延長原有效日期。\n\n## 參考資料\n\n- [全國法規資料庫：食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n- [全國法規資料庫：食品安全衛生管理法施行細則](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040003)\n- [食藥署：散裝食品標示規定](https://www.fda.gov.tw/TC/siteContent.aspx?sid=12339)\n- [食藥署：包裝食品有效日期標示問答](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639057138540044743)\n",
+      "body": "<!-- TW-ID: TW-12-009 -->\n\n# 食品裝袋販售前先分辨包裝與散裝\n\n## 看販售時的包裝方式\n\n裝進袋子不一定就是完整包裝食品。施行細則第20條列出散裝食品的判斷情形，包含陳列販賣時無包裝，或雖有包裝但不具啟封辨識性、不具延長保存期限、未密封，或非以擴大販賣範圍為目的等。現場裝袋與事先密封後寄送販售的情況可能不同，有疑問可帶包裝樣本向所在地衛生局確認。\n\n## 依品類核對標示\n\n包裝食品依食安法第22條標示品名、內容物、淨重或數量、添加物、業者資訊、原產地、有效日期等適用事項，並核對營養及過敏原標示與公告例外。散裝食品依第25條及公告，按品項與業者登記情形確認品名、原產地等要求。有效日期不能只用製造日期加保存期限讓消費者自行推算；單純分裝不得擅自延長原有效日期。\n\n## 參考資料\n\n- [全國法規資料庫：食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n- [全國法規資料庫：食品安全衛生管理法施行細則](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040003)\n- [食藥署：散裝食品標示規定](https://www.fda.gov.tw/TC/siteContent.aspx?sid=12339)\n- [食藥署：包裝食品有效日期標示問答](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639057138540044743)\n- [全國法規資料庫：食品安全衛生管理法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001)：核對條文修正與施行日期。\n",
       "target_path": "locales/zh-TW/book/ch12/TW-12-009.md"
     },
     {
@@ -32924,16 +32948,17 @@
       "title": "食品廣告宣稱療效前先核對法規",
       "limits": "業者登錄、標示及責任依實際品類與行為判斷。",
       "source_ids": [
-        "tw02_tfda_food_act_labeling",
+        "food_safety_act_20261230",
         "food_ad_guidance",
-        "food_health_act"
+        "food_health_act",
+        "food_safety_history_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
       "eligibility": {},
       "question": "普通食品不許說能治病：標籤、說明書、廣告和直播話術都算",
-      "body": "<!-- TW-ID: TW-12-010 -->\n\n# 食品廣告宣稱療效前先核對法規\n\n## 檢查整段廣告傳達的意思\n\n一般食品的標示、宣傳及廣告不得不實、誇張、易生誤解，也不得宣稱醫療效能。網路直播、圖片、見證及前後文若暗示能預防或治療疾病，仍可能違規。\n\n## 上架前逐項核對\n\n檢查商品頁、包裝與直播講稿，刪除不當療效暗示。取得健康食品許可的產品也只能在核准範圍內宣稱保健功效，不能宣稱治療疾病。對用語有疑問可向所在地衛生局詢問。\n\n## 參考資料\n\n- [全國法規資料庫：食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n- [食藥署：食品廣告合規輔導指引](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639147208057524649)\n- [全國法規資料庫：健康食品管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040012)\n",
+      "body": "<!-- TW-ID: TW-12-010 -->\n\n# 食品廣告宣稱療效前先核對法規\n\n## 檢查整段廣告傳達的意思\n\n一般食品的標示、宣傳及廣告不得不實、誇張或易生誤解，也不得宣稱醫療效能。網路直播、圖片、見證或衛教內容若整體上引導購買並暗示能預防或治療疾病，仍可能違規；是否成交不影響廣告性質的判斷。\n\n## 上架前逐項核對\n\n檢查商品頁、包裝與直播講稿，移除不當療效暗示。健康食品須依法取得許可，宣稱的保健功效不得超過核准範圍，也不得宣稱治療疾病。對用語有疑問，可向所在地衛生局詢問。\n\n## 參考資料\n\n- [全國法規資料庫：食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n- [食藥署：食品廣告合規輔導指引](https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639147208057524649)\n- [全國法規資料庫：健康食品管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040012)\n- [全國法規資料庫：食品安全衛生管理法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001)：核對條文修正與施行日期。\n",
       "target_path": "locales/zh-TW/book/ch12/TW-12-010.md"
     },
     {
@@ -32941,14 +32966,15 @@
       "title": "販售問題食品可能涉及哪些法律責任",
       "limits": "業者登錄、標示及責任依實際品類與行為判斷。",
       "source_ids": [
-        "tw02_tfda_food_act_labeling"
+        "food_safety_act_20261230",
+        "food_safety_history_20261229"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
       "eligibility": {},
       "question": "食品這一行有刑事線：賣病死肉、超標貨就夠罪，摻了有毒有害的不看金額、起刑五年以下",
-      "body": "<!-- TW-ID: TW-12-011 -->\n\n# 販售問題食品可能涉及哪些法律責任\n\n## 發現食品有安全疑慮先停止販售\n\n發現食品腐敗、含有害物質或疑似摻偽時，先停止販售並保留批號、進貨與流向資料。食品業者發現產品有危害衛生安全之虞，應主動停止製造、加工、販賣及辦理回收，並通報所在地主管機關。\n\n## 刑事責任須依具體行為判斷\n\n食安法第15條禁止販售有毒、摻偽、逾期或使用未許可添加物等食品。第49條對其中有毒、摻偽、使用未許可添加物等特定行為設有刑責，也規範情節重大且有危害健康之虞、實際危害健康及過失等情形。逾期或檢驗超標仍須依具體違規項目與法定條件判斷是否受行政處分或負刑事責任。若已有人不適，應先就醫；有急迫危險時撥119。\n\n## 參考資料\n\n- [全國法規資料庫：食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n",
+      "body": "<!-- TW-ID: TW-12-011 -->\n\n# 販售問題食品可能涉及哪些法律責任\n\n## 發現食品有安全疑慮先停止販售\n\n發現食品腐敗、含有害物質或疑似摻偽時，先停止販售並保留批號、進貨與流向資料。食品業者發現產品有危害衛生安全之虞，應依食安法第7條主動停止製造、加工、販賣及辦理回收，並通報所在地主管機關。若已有人不適，先就醫；有急迫危險時撥119。\n\n## 刑事責任須依具體行為判斷\n\n食安法第15條列出禁止製造、販售等情形，包括有毒、摻偽、逾有效日期或使用未許可添加物。第49條的刑責涵蓋第15條第1項第3、7、10款等特定行為，也規範情節重大足以危害健康之虞、致危害健康及過失等情形。逾期或檢驗超標仍須依違規項目與法定條件判斷行政處分或刑責，不宜只憑檢驗結果認定犯罪。\n\n## 參考資料\n\n- [全國法規資料庫：食品安全衛生管理法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001)\n- [全國法規資料庫：食品安全衛生管理法修正沿革](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001)：核對條文修正與施行日期。\n",
       "target_path": "locales/zh-TW/book/ch12/TW-12-011.md"
     },
     {
