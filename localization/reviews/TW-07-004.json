@@ -1,62 +1,95 @@
 {
   "id": "TW-07-004",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；非獨立人工、法律、醫療或社福專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-25",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch07/TW-07-004.md",
-  "target_sha256": "7e3a7e89578e08c72e3c8528227a28a9982735b8c8735b833caac70f42512fa0",
+  "target_sha256": "d8b8dc000721d0d5bb4d25ec208332f95c866c09bc696bbe1fab38b20b0224e6",
   "source_checks": [
     {
+      "source_id": "supportlines",
+      "title": "衛福部：1957福利諮詢專線服務時段",
       "url": "https://www.mohw.gov.tw/cp-6654-77519-1.html",
-      "claim": "1957每天08:00至22:00提供福利諮詢與轉介，不是床位預約或核定窗口。",
-      "supporting_passage": "編者摘要（非逐字引文）：衛福部說明專線全年無休，但每日接線時段為上午8點至晚上10點，服務含社會救助及急難等福利諮詢，並可協助轉介；頁面未承諾個別安置或核准。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取衛福部新聞正文與服務時段，核對服務窗口、時間及其能力界線。"
+      "claim": "1957免付費福利諮詢每天08:00至22:00，提供福利資訊及轉介；不是24小時緊急救護、即時床位保證或核定補助窗口。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。1957免付費福利諮詢每天08:00至22:00，提供福利資訊及轉介；不是24小時緊急救護、即時床位保證或核定補助窗口。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     },
     {
+      "source_id": "socialaid",
+      "title": "社會救助法：家庭計算、工作收入、遊民及急難救助",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050078",
-      "claim": "社會救助法第17條規定警方通知社政共同處理，安置與輔導由地方規範。",
-      "supporting_passage": "編者摘要（非逐字引文）：全國法規資料庫頁面列示修正日期民國104年12月30日；現行第17條說明警方發現無家可歸者時應通知社政單位共同處理，並將地方安置及輔導規範交由縣市主管機關訂定。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取全國法規資料庫社會救助法全文與第17條，並記錄頁面顯示的整編修正日期。"
+      "claim": "社會救助法第17、18、21條分別規範安置、醫療補助及急難救助。",
+      "supporting_passage": "第17條說明不願安置者列冊並提供資訊，第18條規定醫療補助及健保給付排除，第21條規定戶籍地急難救助。此為非逐字摘要。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     },
     {
+      "source_id": "assault_113_dops",
+      "title": "衛生福利部保護服務司：113保護專線介紹",
       "url": "https://dep.mohw.gov.tw/DOPs/cp-1183-6499-105.html",
-      "claim": "113全年24小時受理特定保護事件；立即人身安全危險先打110。",
-      "supporting_passage": "編者摘要（非逐字引文）：保護服務司列出家庭暴力、性侵害、性騷擾及兒少、老人、身心障礙者保護案件的諮詢與通報，說明可用電話、簡訊或網路對談；遇立即人身安全危險須先報警。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取保護服務司113專線介紹，核對服務對象、24小時時段與立即危險分流。"
+      "claim": "113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。113是全年24小時免付費保護諮詢與轉介管道；立即人身安全危險先打110，不是以113代替緊急報警或119救護。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     },
     {
+      "source_id": "ch24_nfa_119_20220705",
+      "title": "消防署：119緊急救護任務與危急病患後送",
       "url": "https://www.nfa.gov.tw/cht/index.php?article_id=12181&code=list&flag=detail&ids=26",
-      "claim": "119是緊急救護專線，依危急情形派遣救護人員及送醫。",
-      "supporting_passage": "編者摘要（非逐字引文）：消防署說明119受理緊急救護任務，會派遣救護人員並依危急程度將患者送往適當醫院；這是急救求援入口，不代替一般社政安置。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取消防署指定緊急救護說明正文，核對119用途及送醫分流。"
+      "claim": "消防署說明119為緊急救護專線，急重症受理後派遣救護人員，並依危急情形送往就近適當醫院；不須等一般門診或轉診文件。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。消防署說明119為緊急救護專線，急重症受理後派遣救護人員，並依危急情形送往就近適當醫院；不須等一般門診或轉診文件。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     },
     {
+      "source_id": "ch07_homeless_admin_2024",
+      "title": "衛福部臺灣人權指標資料頁：113年遊民人口與安置指標",
       "url": "https://service.mohw.gov.tw/HumanRights/housing_theme1.html",
-      "claim": "衛福部指標資料頁列示113年遊民人口2,991人，其中625人為身心障礙者；不作個人機率或床位數。",
-      "supporting_passage": "編者摘要（非逐字引文）：臺灣人權指標資料頁在每年遊民人口數下列出113年2,991人，並列身心障礙者625人、約21%；頁面沒有可配對全體居住暴露人口的分母，不能轉成新發生率。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取衛福部人權指標資料頁文字欄位，核對統計年度、列示對象及指標頁可見範圍；未以圖表推估全體無家者或床位容量。"
+      "claim": "官方指標資料頁列示民國113年遊民人口2,991人，其中625人為身心障礙者（約21%）；未提供足以估算個人暴露率的居住人口分母，行政人數不是所有無固定住所者總數、新發生人數或當晚床位數。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。官方指標資料頁列示民國113年遊民人口2,991人，其中625人為身心障礙者（約21%）；未提供足以估算個人暴露率的居住人口分母，行政人數不是所有無固定住所者總數、新發生人數或當晚床位數。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     }
   ],
-  "localization_changes": "依臺灣警政、保護、救護、福利諮詢與地方社政分流重寫；新增衛福部113年行政列示人數並清楚限制其不能代表全體無固定住所者、床位或個人發生機率。",
-  "review_method": "逐項讀取官方法規、主管機關服務頁及統計資料；各來源的頁面日期、統計範圍、PDF文字層或可見正文限制分別記載。行政統計不當作個人發生機率；AI來源核對不等於專業簽證。",
+  "localization_changes": "補充不願接受安置時的法定處理，避免把安置描述為一律強制。",
+  "review_method": "2026-12-30核對主管機關服務頁、法規及方案；來源摘要為非逐字引文。",
   "limits": [
-    "指標資料頁列示的是統計頁可見的人數，未揭露可用於計算個人暴露率的分母或完整盤點方法；不推論未登錄者數量。",
-    "各縣市安置規範、夜間值班及機構容量不同；本次未逐縣市查核床位、費用或當晚接案狀態。",
-    "AI輔助核對政府頁面及法規，未取得社工、醫療、消防或法律專業獨立簽證。",
-    "1957每天08:00至22:00服務，不是24小時救護或床位預約專線。各縣市及接待機構的夜間聯絡方式、資格與容量不同，非緊急情況要先向所在地政府確認；立即人身危險或急病分別使用110或119。家庭暴力等保護個案應依113及地方保護服務分流，不一概視為遊民安置。"
+    "資格、給付、費用與核退須依個案及適用日期審認。",
+    "尚待社會福利、健保或醫療及法律專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "18ca73a4a39a12548fa86f955321fd253182c2ee0a1804e1c709ead6309c7b8c",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "18ca73a4a39a12548fa86f955321fd253182c2ee0a1804e1c709ead6309c7b8c",
-    "after_sha256": "7e3a7e89578e08c72e3c8528227a28a9982735b8c8735b833caac70f42512fa0",
-    "before_reader_sha256": "c9fc255b69971182e50bcb1863d49b281267973cf15c9bc7dfe3057f7c803fda",
-    "after_reader_sha256": "1cbed882deb121b456fddaf26621d12566ee2e6beaba99e6c40c6c4413f29952"
+  "source_reviewed_sha256": "d8b8dc000721d0d5bb4d25ec208332f95c866c09bc696bbe1fab38b20b0224e6",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社會福利、健保或醫療及法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業獨立審閱。"
+  },
+  "before_sha256": "7e3a7e89578e08c72e3c8528227a28a9982735b8c8735b833caac70f42512fa0",
+  "after_sha256": "d8b8dc000721d0d5bb4d25ec208332f95c866c09bc696bbe1fab38b20b0224e6",
+  "source_ids": [
+    "supportlines",
+    "socialaid",
+    "assault_113_dops",
+    "ch24_nfa_119_20220705",
+    "ch07_homeless_admin_2024"
+  ],
+  "frequency_assessment": "113年行政列示遊民2,991人，其中身心障礙者625人；不是新發生數或個人機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待社會福利、健保或醫療及法律專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/medical-assistance-recheck-20261230.json",
+  "source_bundle_sha256": "25c6af08a88bf3eab0a25f57a68f25f26fc914f3151fa11ad6ba803a9727e66b",
+  "legal_temporal_checks": [],
+  "legal_date_assessment": {
+    "checked_at": "2026-12-30",
+    "assessment": "依主管機關現行服務說明及法規核對。",
+    "promulgated_at": null,
+    "effective_at": null
   }
 }

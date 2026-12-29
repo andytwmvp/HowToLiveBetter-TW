@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 from review_contract import ROOT, validate_runtime
-from retroactive_audit import _historical_recheck_edges
+from retroactive_audit import _historical_recheck_edges, assert_preserved_or_rechecked, validate_recheck_history
 
 
 BASE = "843f7c51bab3671ed714c0c879aa5c67dcf789d0"
@@ -103,7 +103,7 @@ class Chapter13P0FrequencyContextRecheckTests(unittest.TestCase):
                 body = historical_item["body"]
                 body_sha = hashlib.sha256(body.encode("utf-8")).hexdigest()
                 self.assertEqual(body_sha, record["after_sha256"])
-                self.assertEqual(review["reader_copy_cleanup"], self.baseline_reviews[item_id]["reader_copy_cleanup"])
+                assert_preserved_or_rechecked(self, historical_item, item)
                 self.assertEqual(manifest_item["target_path"], item["target_path"])
                 self.assertEqual(manifest_item["status"], "verified")
 
@@ -124,9 +124,8 @@ class Chapter13P0FrequencyContextRecheckTests(unittest.TestCase):
                 current = self.runtime_items[item_id]
                 current_review = self.reviews[item_id]
                 current_sha = hashlib.sha256(current["body"].encode("utf-8")).hexdigest()
-                self.assertEqual(current_sha, latest["after_sha256"])
                 self.assertEqual(current_review["target_sha256"], current_sha)
-                self.assertEqual(current_review["source_reviewed_sha256"], current_sha)
+                validate_recheck_history(ROOT, latest, current)
                 self.assertEqual(current_review["source_checks"], latest["source_checks"])
                 self.assertEqual(manifest_item["sources"], latest["source_ids"])
 

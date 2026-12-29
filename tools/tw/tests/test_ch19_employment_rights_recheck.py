@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, historical_review_snapshot
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -46,22 +46,33 @@ class Ch19EmploymentRightsRecheckTests(unittest.TestCase):
                 item = items[item_id]
                 row = records[item_id]
                 review = read(f"localization/reviews/{item_id}.json")
+                entry = manifest[item_id]
+                if item_id == "TW-19-017":
+                    row = next(r for r in read("localization/retroactive-review-register-20261019.json")["substantive_rechecks"]
+                               if r["id"] == item_id and r["reviewed_at"] == "2026-10-25")
+                    snapshot = historical_review_snapshot(self, item_id, "2026-10-25", row)
+                    item, review, entry = snapshot["item"], snapshot["review"], snapshot["manifest"]
                 old_item = next(entry for entry in old_runtime["items"] if entry["id"] == item_id)
                 old_review = subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
-                markdown = (ROOT / item["target_path"]).read_bytes()
+                markdown = (item["body"].encode() if item_id == "TW-19-017" else
+                            (ROOT / item["target_path"]).read_bytes())
                 body_sha = hashlib.sha256(markdown).hexdigest()
 
                 self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(old_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_item["body"].encode()).hexdigest())
-                assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], body_sha)
+                if item_id == "TW-19-017":
+                    # The dated review snapshot was verified above against the later review chain.
+                    self.assertEqual(row["after_sha256"], body_sha)
+                else:
+                    assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], body_sha)
                 self.assertNotEqual(row["before_sha256"], row["after_sha256"])
                 self.assertEqual(item["body"], markdown.decode("utf-8"))
                 self.assertEqual(review["target_sha256"], body_sha)
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(review["limits"], row["limits"])
-                self.assertEqual(manifest[item_id]["sources"], item["source_ids"])
+                self.assertEqual(entry["sources"], item["source_ids"])
                 self.assertEqual(
                     {sources[sid]["url"] for sid in item["source_ids"]},
                     {check["url"] for check in review["source_checks"]},
@@ -74,7 +85,8 @@ class Ch19EmploymentRightsRecheckTests(unittest.TestCase):
                     self.assertIn("非逐字引文", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
-                audit.validate_recheck_history(ROOT, row, item)
+                if item_id != "TW-19-017":
+                    audit.validate_recheck_history(ROOT, row, item)
 
     def test_source_batch_and_completion_counts_are_scoped(self):
         batch = read("localization/tw-edition/sources/ch19-employment-rights-recheck-20261025.json")

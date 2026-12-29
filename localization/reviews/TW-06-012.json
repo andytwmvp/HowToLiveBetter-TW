@@ -2,39 +2,40 @@
   "id": "TW-06-012",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch06/TW-06-012.md",
-  "target_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
-  "source_reviewed_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
-  "before_sha256": null,
-  "after_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
-  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
-  "source_bundle_sha256": "747dfd8a04278b3140d59d0e63beb70e0e3ac0d164a09edb54fea9813b467421",
+  "target_sha256": "5acf0023aed6c364842a0065cb65b47b9bacde733f647e272d7570e951623517",
+  "source_reviewed_sha256": "5acf0023aed6c364842a0065cb65b47b9bacde733f647e272d7570e951623517",
+  "before_sha256": "05d0a20067f2a3ce676a898bd7336af491899438e69d55399b3289370eaea78c",
+  "after_sha256": "5acf0023aed6c364842a0065cb65b47b9bacde733f647e272d7570e951623517",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-care-recheck-20261230.json",
+  "source_bundle_sha256": "6f5b20166714c1b1e1dd901242af47d21f6475b05308e01828fb9a00ec44e722",
   "source_checks": [
     {
       "source_id": "eh_cold",
       "title": "PLOS ONE：冷水浸泡健康效益系統性回顧",
       "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317615",
       "claim": "2025年回顧未發現冷水浸泡立即或一小時後免疫指標有顯著變化，研究有限。",
-      "supporting_passage": "編者摘要：2025年回顧未發現冷水浸泡立即或一小時後免疫指標有顯著變化，研究有限。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：2025年回顧未發現冷水浸泡立即或一小時後免疫指標有顯著變化，研究有限。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
     },
     {
       "source_id": "eh_hot",
       "title": "國民健康署：冬季泡湯安全",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4306&pid=14836",
       "claim": "心血管疾病及三高患者應避免突然冷熱交替，持續依醫囑用藥。",
-      "supporting_passage": "編者摘要：心血管疾病及三高患者應避免突然冷熱交替，持續依醫囑用藥。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：心血管疾病及三高患者應避免突然冷熱交替，持續依醫囑用藥。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
     }
   ],
-  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
+  "localization_changes": "釐清冷水浸泡證據與淋浴差異，補充慢性病及急症處理。",
   "review_method": "核對來源與適用範圍。",
   "limits": [
-    "個人醫療需求須由醫療人員評估。"
+    "個別醫療情況及法律責任須由適當專業人員依事實判斷。",
+    "尚待臨床或相關專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "60a17e20d2710d9d47628baffa360a446caa9ba2e903dbf5616245885724e1e4",
@@ -42,10 +43,10 @@
     "eh_cold",
     "eh_hot"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "2025年系統性回顧納入健康成人冷水暴露試驗，免疫結果不確定；研究對象與介入不同，無法推估台灣個人感染風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療專業審閱。"
+    "尚待臨床或相關專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +70,10 @@
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
+    "checked_at": "2026-12-30",
     "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

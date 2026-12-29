@@ -2,6 +2,7 @@
 import hashlib,json,subprocess,sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from reader_copy_test_support import snapshot_before_later_review
 from retroactive_audit import assert_preserved_or_rechecked
 from review_contract import ROOT,validate_runtime,validate_entry,publication_report
 BASE='13b787561ef41e02265b18c0e6c854f4db63f181'
@@ -27,7 +28,7 @@ class Chapter13ThirdBatchTests(unittest.TestCase):
   self.assertIn('疫苗',b['TW-13-013']);self.assertIn('至少15分鐘',b['TW-13-013'])
   self.assertIn('119',b['TW-13-019']);self.assertIn('室外',b['TW-13-019'])
   self.assertIn('02-2871-7121',b['TW-13-020']);self.assertIn('禁止自行催吐',b['TW-13-020'])
-  chemical_eye=b['TW-13-021']
+  chemical_eye=snapshot_before_later_review(self,'TW-13-021','2026-11-30')['item']['body']
   self.assertIn('成分不明的乾粉或粉狀／金屬化學品入眼時',chemical_eye)
   powder=chemical_eye.split('成分不明的乾粉或粉狀／金屬化學品入眼時',1)[1].split('環境部化學知識地圖',1)[0]
   self.assertIn('不要中和或把水倒進容器裡測試',powder)

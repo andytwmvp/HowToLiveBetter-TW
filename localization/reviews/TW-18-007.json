@@ -2,65 +2,66 @@
   "id": "TW-18-007",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch18/TW-18-007.md",
-  "target_sha256": "2c5ebd74bb865420b3787a96f873ac75c21031c5024881603c206b3163561cf9",
-  "source_reviewed_sha256": "2c5ebd74bb865420b3787a96f873ac75c21031c5024881603c206b3163561cf9",
-  "before_sha256": null,
-  "after_sha256": "2c5ebd74bb865420b3787a96f873ac75c21031c5024881603c206b3163561cf9",
-  "source_bundle_path": "localization/tw-edition/sources/family-support-fertility-20261219.json",
-  "source_bundle_sha256": "91845ecbef319fd0be3a61566966aa674c3c67afb35ea4307df58fbaf4c87c33",
+  "target_sha256": "5869c4acd922896dd3e7e8a448aa3597376b350cc5ffc02a3f784e1857a78677",
+  "source_reviewed_sha256": "5869c4acd922896dd3e7e8a448aa3597376b350cc5ffc02a3f784e1857a78677",
+  "before_sha256": "2c5ebd74bb865420b3787a96f873ac75c21031c5024881603c206b3163561cf9",
+  "after_sha256": "5869c4acd922896dd3e7e8a448aa3597376b350cc5ffc02a3f784e1857a78677",
+  "source_bundle_path": "localization/tw-edition/sources/family-benefits-recheck-20261230.json",
+  "source_bundle_sha256": "9bfd7b673ae59f12f5cc33756bf3bb2ea9c6f65a0496938b4ffe0efc699a6e54",
   "source_checks": [
     {
       "source_id": "family_fertility_age",
       "title": "國民健康署：不孕症試管嬰兒補助與生育健康",
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=20562",
       "claim": "規律性生活且未避孕，女性未滿35歲一年、35歲以上半年未懷孕，建議雙方就醫評估。",
-      "supporting_passage": "編者摘要：規律性生活且未避孕，女性未滿35歲一年、35歲以上半年未懷孕，建議雙方就醫評估。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "supporting_passage": "核對相關條文、主管機關說明或報告：規律性生活且未避孕，女性未滿35歲一年、35歲以上半年未懷孕，建議雙方就醫評估。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、主管機關說明或統計報告。"
     },
     {
-      "source_id": "family_fertility_cycles",
-      "title": "國民健康署：111年人工生殖施行結果說明",
-      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19116",
-      "claim": "111年使用配偶精卵之本國籍夫妻，受術妻30、35、40歲治療週期懷孕率分別32.6%、28.6%、19.1%，不代表自然受孕率。",
-      "supporting_passage": "編者摘要：111年使用配偶精卵之本國籍夫妻，受術妻30、35、40歲治療週期懷孕率分別32.6%、28.6%、19.1%，不代表自然受孕率。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "source_id": "family_art_report_20261230",
+      "title": "國健署：113年人工生殖施行結果分析報告",
+      "url": "https://www.hpa.gov.tw/Pages/ashx/GetFile.ashx?lang=c&type=1&sid=e8cc14536448478cb0824a62fdf97e23",
+      "claim": "報告第18頁本國籍使用配偶精卵共51,221治療週期，懷孕率23.5%、活產率17.7%；冷凍及解凍植入可分別計週期。",
+      "supporting_passage": "核對相關條文、主管機關說明或報告：報告第18頁本國籍使用配偶精卵共51,221治療週期，懷孕率23.5%、活產率17.7%；冷凍及解凍植入可分別計週期。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、主管機關說明或統計報告。"
     }
   ],
-  "localization_changes": "依台灣制度獨立撰寫。",
+  "localization_changes": "更新人工生殖統計至113年報告，區分週期懷孕與活產，補充補助額度及分母限制。",
   "review_method": "重讀原題並核對指定來源。",
   "limits": [
-    "給付與制度依適用日期及個案資格確認。"
+    "資格、給付及醫療處置須依個案與適用日期確認。",
+    "尚待勞動、稅務或生殖醫療專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "176d13f50f02831896c6ee307237029e8682171e88ebb85696d177841496b65d",
   "source_ids": [
     "family_fertility_age",
-    "family_fertility_cycles"
+    "family_art_report_20261230"
   ],
-  "frequency_assessment": "未以給付案件數推算個人風險。",
+  "frequency_assessment": "113年本國籍使用配偶精卵治療週期51,221，懷孕率23.5%、活產率17.7%；非自然受孕率或個人成功率，冷凍及解凍可能分計週期。",
   "statistics_assessed": [
     {
-      "value": "32.6%、28.6%、19.1%",
-      "unit": "治療週期懷孕率",
-      "period": "111年",
-      "geographic_scope": "台灣人工生殖施行結果",
-      "population": "使用配偶精卵的本國籍夫妻",
-      "numerator": "各年齡組懷孕治療週期",
-      "denominator": "各年齡組治療週期",
-      "event_definition": "治療週期懷孕，非活產或自然受孕",
-      "data_type": "人工生殖施行結果統計",
-      "source_id": "family_fertility_cycles",
-      "accessed_at": "2026-12-19",
-      "limitations": "來源摘要未列各組實際件數；接受療程者不能代表一般人口。"
+      "value": "23.5%、17.7%",
+      "unit": "治療週期懷孕率、活產率",
+      "period": "2024年（113年）",
+      "geographic_scope": "台灣人工生殖機構通報",
+      "population": "本國籍使用配偶精卵之治療週期",
+      "numerator": "發生懷孕或活產之治療週期，報告以比率呈現",
+      "denominator": "51,221個治療週期",
+      "event_definition": "治療週期懷孕、活產；同一對夫妻可有多週期",
+      "data_type": "人工生殖機構行政通報統計",
+      "source_id": "family_art_report_20261230",
+      "accessed_at": "2026-12-30",
+      "limitations": "報告第18頁未列此處兩項精確分子；冷凍與解凍植入可分計週期，可能低估比率，不能推估自然受孕率。"
     }
   ],
   "unresolved_questions": [
-    "尚待勞動、稅務或醫療專業人員獨立審閱。"
+    "尚待勞動、稅務或生殖醫療專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -84,9 +85,10 @@
   },
   "cost_time_benefit_assessment": "費用、等待及申請依個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依適用年度及現行規定查核。",
+    "checked_at": "2026-12-30",
+    "assessment": "本篇補助依主管機關公告及申請資格確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

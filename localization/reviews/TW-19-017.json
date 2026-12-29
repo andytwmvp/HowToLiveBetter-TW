@@ -1,11 +1,11 @@
 {
   "id": "TW-19-017",
-  "reviewer": "ChatGPT（AI輔助逐項官方來源核對；未取得獨立律師、勞動行政或個案專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-25",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch19/TW-19-017.md",
-  "target_sha256": "896fdefb3fe6327a49aa39b91b4f3eb00f6b84da84d1d0399b0cec4dc82ca531",
+  "target_sha256": "3617f1e3b0eff036d88bf049d956f2990790e6622f02760cd637f744d225e20b",
   "source_checks": [
     {
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
@@ -23,9 +23,111 @@
     },
     {
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
-      "claim": "就業保險法第11、23及25條的給付資格、爭議中申請、兩年申請期限、書面替代、七日補正與返還。",
-      "supporting_passage": "編者摘要（非逐字引文）：就業保險法分別規定非自願離職及其他請領資格；原因爭議仍可提出申請，結果確定不符時有十五日返還規則；離職退保後兩年內申請，替代書面須就服機構同意，通知補正期間為七日。",
+      "claim": "就業保險法現行及已公布待施行的相關給付條件與程序。",
+      "supporting_passage": "編者摘要（非逐字引文）：第11、20、25條的等待與認定程序於2027年1月1日修正施行；第23條規定爭議中申請及返還，第28條規定結訓後轉介。以適用日期區分新舊規定。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接讀取全國法規資料庫現行就業保險法全文與所列條文，逐項核對資格、期限和補正效果。"
+    },
+    {
+      "url": "https://www.mol.gov.tw/1607/28690/2282/2326/2288/82274/post",
+      "claim": "勞動部說明服務證明可記載的工作欄位及記載不實時的地方主管機關處理途徑。",
+      "supporting_passage": "編者摘要（非逐字引文）：勞動部現行說明列出職務、工作性質、年資及工資等工作經歷資料；若證明內容不實，可向工作所在地勞工行政主管機關請求協處。",
       "accessed_at": "2026-10-25",
+      "retrieval_method": "直接讀取勞動部2026年指定說明頁正文及更新日期，核對可記載欄位與不實記載協處入口。"
+    },
+    {
+      "url": "https://www.mol.gov.tw/1607/28690/2282/2326/2288/82277/",
+      "claim": "勞動部區分服務證明書和非自願離職／失業認定文件的目的與法律條件。",
+      "supporting_passage": "編者摘要（非逐字引文）：勞動部以不同用途說明服務證明與離職原因證明，並指出非自願離職須符合就業保險法列舉事由，不因文件名稱或持有證明而當然取得給付。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接讀取勞動部2026年指定說明頁正文及更新日期，核對兩種證明的用途差異。"
+    },
+    {
+      "source_id": "employment_insurance_effective_order_2026",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+      "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+      "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對主管機關對照表及行政院施行令公報。"
+    },
+    {
+      "source_id": "employment_insurance_comparison_2026",
+      "url": "https://www.mol.gov.tw/media/edtfjmdv/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E8%8D%89%E6%A1%88%E6%A2%9D%E6%96%87%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf?mediaDL=true",
+      "claim": "對照第11、18、20、25條，失業認定等待期由14日改7日，提早就業獎助比例由50%改60%。",
+      "supporting_passage": "編者摘要（非逐字引文）：對照第11、18、20、25條，失業認定等待期由14日改7日，提早就業獎助比例由50%改60%。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對主管機關對照表及行政院施行令公報。"
+    }
+  ],
+  "localization_changes": "核對2026年12月公布及2027年1月施行的就保法修正，補充失業認定等待期與給付起算，區分現行與即將施行規定。",
+  "legal_scope": "核對勞基法第19、79條、勞動部服務證明及2026-09-03更新的記載不實／文件差異說明，以及就業保險法第11、23、25條；請求權起算與給付資格依個案認定。",
+  "review_method": "直接核對法規沿革、修正對照表、施行令與原有來源，分別確認申請、給付及期限。",
+  "limits": [
+    "本篇為申請程序及給付條件；行政核付數並非符合資格者的核准率或個人失業機率。",
+    "跨年案件的適用日期及個案資格由公立就服機構與勞保局依事實認定。",
+    "尚待就業保險法律與就業服務專業獨立審閱。"
+  ],
+  "source_reviewed_sha256": "3617f1e3b0eff036d88bf049d956f2990790e6622f02760cd637f744d225e20b",
+  "before_sha256": "896fdefb3fe6327a49aa39b91b4f3eb00f6b84da84d1d0399b0cec4dc82ca531",
+  "after_sha256": "3617f1e3b0eff036d88bf049d956f2990790e6622f02760cd637f744d225e20b",
+  "source_ids": [
+    "ch19_lsa",
+    "ch19_service",
+    "unemployment",
+    "ch19_service_false_info_2026",
+    "ch19_service_separation_2026",
+    "employment_insurance_effective_order_2026",
+    "employment_insurance_comparison_2026"
+  ],
+  "frequency_assessment": "本篇為申請程序及給付條件；行政核付數並非符合資格者的核准率或個人失業機率。",
+  "unresolved_questions": [
+    "尚待就業保險法律與就業服務專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/employment-insurance-transition-20261230.json",
+  "source_bundle_sha256": "4385a3c1e9df3df36cfb62382ad6e67c6a25c0d9497498050abea008158fa525",
+  "legal_temporal_checks": [
+    {
+      "source_id": "employment_insurance_effective_order_2026",
+      "published_at": "2026-12-02",
+      "effective_at": "2027-01-01",
+      "scope": "12月16日行政院令指定修正條文施行日；第11、20、25條等待與認定程序。"
+    }
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "needed": [
+      "就業保險法律",
+      "就業服務專業"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+  },
+  "prior_revision": "3ac4eb877413ac059bd82b86d99365fb15feeb8f",
+  "prior_review_sha256": "1f91191610a9216b09e63ffba998636657f14f9340ed07e98b66bc8e8198aaa6",
+  "prior_reviewed_at": "2026-10-25",
+  "prior_review_due_at": "2027-01-31",
+  "prior_source_reviewed_sha256": "719a0d028b1320a84bb6d5fe74284e7b6d69112609d7a05a442b6f89dd615047",
+  "prior_source_checks": [
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+      "claim": "勞基法第19條服務證明請求與第79條違反時的罰鍰。",
+      "supporting_passage": "編者摘要（非逐字引文）：第19條規定契約終止時勞工可請求服務證明且雇主不得拒絕；第79條列違反第19條的罰鍰範圍。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接讀取全國法規資料庫現行勞基法全文與所列條文，逐項核對要件、期限和法律效果。"
+    },
+    {
+      "url": "https://www.mol.gov.tw/1607/28162/28296/81778/81796/81939/post",
+      "claim": "服務證明的工作經歷用途、不得記載不利求職內容、拒發處理及離職後五年請求的勞動部說明。",
+      "supporting_passage": "編者摘要（非逐字引文）：勞動部說明服務證明應呈現工作經歷而不能記載不利求職內容，並列拒發時可向所在地勞工主管機關申訴或調解及離職後五年請求的解釋。",
+      "accessed_at": "2026-10-25",
+      "retrieval_method": "直接讀取勞動部指定服務頁正文與更新資訊，核對服務證明請求與救濟說明。"
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
+      "claim": "就業保險法現行及已公布待施行的相關給付條件與程序。",
+      "supporting_passage": "編者摘要（非逐字引文）：第11、20、25條的等待與認定程序於2027年1月1日修正施行；第23條規定爭議中申請及返還，第28條規定結訓後轉介。以適用日期區分新舊規定。",
+      "accessed_at": "2026-12-30",
       "retrieval_method": "直接讀取全國法規資料庫現行就業保險法全文與所列條文，逐項核對資格、期限和補正效果。"
     },
     {
@@ -43,20 +145,18 @@
       "retrieval_method": "直接讀取勞動部2026年指定說明頁正文及更新日期，核對兩種證明的用途差異。"
     }
   ],
-  "localization_changes": "分開服務證明與失業認定文件；補上第19、79條處理、離職後5年請求的主管機關說明、2年申請、7日補正、原因爭議中可申請及確定不符後15日返還等程序與期限。",
-  "legal_scope": "核對勞基法第19、79條、勞動部服務證明及2026-09-03更新的記載不實／文件差異說明，以及就業保險法第11、23、25條；請求權起算與給付資格依個案認定。",
-  "review_method": "2026-10-25逐項直接開啟並閱讀現行法規與勞動部指定來源正文；逐條核對適用對象、法定前提、期限、救濟方式及來源支持範圍。僅在有可信臺灣分母與一致定義時估計頻率；本批未找到此類分母，明示不推估。",
-  "limits": [
-    "服務證明的法定內容、拒發罰則與勞動部五年請求解釋分別依現行法規及主管機關說明；請求權起算與個案事實仍由主管機關或法院判斷。",
-    "失業給付須同時符合就業保險身分、非自願離職、投保年資、工作能力與求職等條件；文件補正及受理日依公立就業服務機構通知認定。",
-    "離職原因爭議及返還可能影響個案權益，宜保留通知、投保、薪資、申請與送達資料；本輪未取得律師或就業服務專業獨立簽證。"
+  "source_records_reused": [
+    "ch19_lsa",
+    "ch19_service",
+    "unemployment",
+    "ch19_service_false_info_2026",
+    "ch19_service_separation_2026"
   ],
-  "source_reviewed_sha256": "719a0d028b1320a84bb6d5fe74284e7b6d69112609d7a05a442b6f89dd615047",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "719a0d028b1320a84bb6d5fe74284e7b6d69112609d7a05a442b6f89dd615047",
-    "after_sha256": "896fdefb3fe6327a49aa39b91b4f3eb00f6b84da84d1d0399b0cec4dc82ca531",
-    "before_reader_sha256": "8c8305698f75e005ce19855cc975da3311dc4aa5750b550e8eb14e902182c571",
-    "after_reader_sha256": "8d1cc834fdb0d1f826650359f397d9c3373ac5961c990602cee2ce4d065242ff"
-  }
+  "new_source_ids": [
+    "employment_insurance_effective_order_2026",
+    "employment_insurance_comparison_2026"
+  ],
+  "review_path": "localization/reviews/TW-19-017.json",
+  "taiwan_context": "核對2026年12月公布及2027年1月施行的就保法修正，補充失業認定等待期與給付起算，區分現行與即將施行規定。",
+  "changes": "核對2026年12月公布及2027年1月施行的就保法修正，補充失業認定等待期與給付起算，區分現行與即將施行規定。"
 }

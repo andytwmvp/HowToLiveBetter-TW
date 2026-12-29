@@ -2,65 +2,91 @@
   "id": "TW-12-018",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch12/TW-12-018.md",
-  "target_sha256": "8a5a4d07e7022743ab24385eb1abdf3c7b8ab06c6953c4c50be858bafdb8c0cb",
-  "source_reviewed_sha256": "8a5a4d07e7022743ab24385eb1abdf3c7b8ab06c6953c4c50be858bafdb8c0cb",
-  "before_sha256": null,
-  "after_sha256": "8a5a4d07e7022743ab24385eb1abdf3c7b8ab06c6953c4c50be858bafdb8c0cb",
-  "source_bundle_path": "localization/tw-edition/sources/business-production-20261219.json",
-  "source_bundle_sha256": "0b2e789da3c6594aa34cf4c8593fcdab9c641576f28b4aa2bb494585a12df721",
+  "target_sha256": "3921a75c8cfdbe13e464c1a8d40d4797e73e8a72408d9111e36258081e9264ad",
+  "source_reviewed_sha256": "3921a75c8cfdbe13e464c1a8d40d4797e73e8a72408d9111e36258081e9264ad",
+  "before_sha256": "8a5a4d07e7022743ab24385eb1abdf3c7b8ab06c6953c4c50be858bafdb8c0cb",
+  "after_sha256": "3921a75c8cfdbe13e464c1a8d40d4797e73e8a72408d9111e36258081e9264ad",
+  "source_bundle_path": "localization/tw-edition/sources/commerce-rights-recheck-20261230.json",
+  "source_bundle_sha256": "9771d6fbc47da24a2ba9fbec26638bdc266cf5d9ff2046538f962cab98ece502",
   "source_checks": [
     {
       "source_id": "production_experiment",
       "title": "Camuffo 等：創業決策隨機試驗",
       "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3249",
       "claim": "研究納入116家義大利新創，約一年蒐集16個時間點資料；不提供台灣成功率。",
-      "supporting_passage": "編者摘要：研究納入116家義大利新創，約一年蒐集16個時間點資料；不提供台灣成功率。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱原始研究或主管機關資料及現行法規。"
+      "supporting_passage": "核對相關條文、主管機關說明或研究摘要：研究納入116家義大利新創，約一年蒐集16個時間點資料；不提供台灣成功率。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究摘要。"
     },
     {
       "source_id": "production_consumer19",
       "title": "消費者保護法第19條：通訊交易解除權",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=J0170001",
       "claim": "通訊或訪問交易消費者原則上收受商品或服務後七日內得解除，通訊交易合理例外依規定。",
-      "supporting_passage": "編者摘要：通訊或訪問交易消費者原則上收受商品或服務後七日內得解除，通訊交易合理例外依規定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱原始研究或主管機關資料及現行法規。"
+      "supporting_passage": "核對相關條文、主管機關說明或研究摘要：通訊或訪問交易消費者原則上收受商品或服務後七日內得解除，通訊交易合理例外依規定。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究摘要。"
+    },
+    {
+      "source_id": "commerce_return_rules_20261230",
+      "title": "通訊交易解除權合理例外情事適用準則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170012",
+      "claim": "第2條列出合理例外，並要求企業經營者告知消費者。",
+      "supporting_passage": "核對來源相關說明：第2條列出合理例外，並要求企業經營者告知消費者。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究摘要。"
+    },
+    {
+      "source_id": "commerce_return_history_20261230",
+      "title": "消費者保護法修正沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0170001",
+      "claim": "第19條2015-06-17修正公布，行政院2015-12-31令定自2016-01-01施行。",
+      "supporting_passage": "核對來源相關說明：第19條2015-06-17修正公布，行政院2015-12-31令定自2016-01-01施行。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究摘要。"
     }
   ],
-  "localization_changes": "依台灣交易、商品及工作安全制度獨立撰寫。",
+  "localization_changes": "補充通訊交易解除權例外及告知義務，保留試驗適用限制。",
   "review_method": "核對原題、原始研究及主管機關資料。",
   "limits": [
-    "個案適用及費用須另行確認。"
+    "具體責任與適用資格須依個案事實及行為時法規判斷。",
+    "尚待法律及相關專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "97a8c0c42d3ce09498f17fdc839a6d9f4b97b1c5a03348f172c9c8e5063c4d3c",
   "source_ids": [
     "production_experiment",
-    "production_consumer19"
+    "production_consumer19",
+    "commerce_return_rules_20261230",
+    "commerce_return_history_20261230"
   ],
-  "frequency_assessment": "無可信台灣資料可推估個別創業成功或受騙機率。義大利研究樣本不代表台灣。",
+  "frequency_assessment": "義大利新創試驗不代表台灣預售成功率；缺乏可對應個別交易的台灣風險分母。",
   "statistics_assessed": [
     {
-      "value": "116",
+      "name": "義大利新創決策訓練隨機試驗",
+      "period": "約一年",
+      "value": 116,
       "unit": "家新創",
-      "period": "約一年，16個資料蒐集時間點",
       "geographic_scope": "義大利",
-      "population": "參與創業決策訓練的新創企業",
-      "numerator": null,
-      "denominator": 116,
-      "event_definition": "試驗納入企業數，非成功或失敗事件數",
-      "data_type": "隨機試驗樣本",
-      "source_id": "production_experiment",
-      "accessed_at": "2026-12-19",
-      "limitations": "非台灣代表性樣本，不能估計台灣預售成功率。"
+      "population": "參與創業訓練的義大利新創",
+      "numerator_definition": "納入隨機分組研究的新創家數，非成功或預售成交件數",
+      "denominator": null,
+      "denominator_definition": "研究樣本共116家，未提供台灣預售市場母數",
+      "data_type": "隨機試驗追蹤資料，約16個觀察時間點",
+      "source_ids": [
+        "production_experiment"
+      ],
+      "accessed_at": "2026-12-30",
+      "limitations": [
+        "研究介入為決策訓練，不能推算台灣預售成功率。"
+      ]
     }
   ],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待法律及相關專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -84,9 +110,23 @@
   },
   "cost_time_benefit_assessment": "成本與交期依商品及契約而異，先確認可降低損失。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行法規，個案須另確認。",
+    "checked_at": "2026-12-30",
+    "assessment": "公布、施行及尚未施行條文依沿革核對。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "commerce_return_history_20261230",
+      "published_at": "2015-06-17",
+      "effective_at": "2016-01-01",
+      "scope": "消保法第19條依行政院令施行。"
+    },
+    {
+      "source_id": "commerce_return_rules_20261230",
+      "published_at": "2015-12-31",
+      "effective_at": "2016-01-01",
+      "scope": "合理例外準則第4條。"
+    }
+  ]
 }

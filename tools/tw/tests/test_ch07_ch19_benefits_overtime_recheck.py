@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup, historical_review_snapshot
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -43,7 +43,7 @@ class Ch07Ch19BenefitsOvertimeRecheckTests(unittest.TestCase):
         items = {row["id"]: row for row in runtime["items"]}
         manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
         records = {row["id"]: row for row in read(
-            "localization/retroactive-review-register-20261019.json")["substantive_rechecks"]}
+            "localization/retroactive-review-register-20261019.json")["substantive_rechecks"] if row["reviewed_at"] == "2026-10-26"}
         self.assertEqual(old_runtime["sources"], [row for row in runtime["sources"] if row["id"] in old_sources])
         self.assertTrue(NEW_SOURCE_IDS <= set(current_sources) - set(old_sources))
 
@@ -52,20 +52,27 @@ class Ch07Ch19BenefitsOvertimeRecheckTests(unittest.TestCase):
                 item = items[item_id]
                 row = records[item_id]
                 review = read(f"localization/reviews/{item_id}.json")
+                if hashlib.sha256(item["body"].encode()).hexdigest() != row["after_sha256"] and any(r["id"] == item_id and r["reviewed_at"] > "2026-10-26" for r in read("localization/retroactive-review-register-20261019.json")["substantive_rechecks"]):
+                    snapshot = historical_review_snapshot(self, item_id, "2026-10-26", row)
+                    item, review = snapshot["item"], snapshot["review"]
+                    manifest[item_id] = snapshot["manifest"]
                 prior_review = subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
-                body_bytes = (ROOT / item["target_path"]).read_bytes()
+                body_bytes = item["body"].encode()
                 digest = hashlib.sha256(body_bytes).hexdigest()
                 self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(prior_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_items[item_id]["body"].encode()).hexdigest())
-                assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], digest)
+                assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], hashlib.sha256(items[item_id]["body"].encode()).hexdigest())
                 self.assertNotEqual(row["before_sha256"], row["after_sha256"])
                 self.assertEqual(item["body"], body_bytes.decode("utf-8"))
                 self.assertEqual(review["target_sha256"], digest)
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(row["limits"], review["limits"])
-                assert_reader_limits_match_review_or_cleanup(self, item["id"], review["limits"][0])
+                if items[item_id]["reviewed_at"] == "2026-10-26":
+                    assert_reader_limits_match_review_or_cleanup(self, item["id"], review["limits"][0])
+                else:
+                    self.assertEqual(item["limits"], review["limits"][0])
                 self.assertEqual(manifest[item_id]["sources"], item["source_ids"])
                 self.assertEqual(
                     {current_sources[sid]["url"] for sid in item["source_ids"]},
@@ -79,7 +86,11 @@ class Ch07Ch19BenefitsOvertimeRecheckTests(unittest.TestCase):
                     self.assertIn("非逐字引文", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
-                audit.validate_recheck_history(ROOT, row, item)
+                if item["source_ids"] == items[item_id]["source_ids"]:
+                    audit.validate_recheck_history(ROOT, row, items[item_id])
+                else:
+                    self.assertEqual({c["url"] for c in review["source_checks"]}, {current_sources[s]["url"] for s in row["source_ids"]})
+                    self.assertEqual(snapshot["manifest"]["sources"], row["source_ids"])
 
     def test_statistics_keep_population_scope_and_denominator_limits(self):
         items = {row["id"]: row for row in validate_runtime()["items"]}
@@ -91,9 +102,13 @@ class Ch07Ch19BenefitsOvertimeRecheckTests(unittest.TestCase):
         self.assertEqual(low["values"]["low_income_persons"], 252349)
         self.assertIsNone(low["denominator"]["validated_matching_denominator"])
         self.assertIn("不一致", low["limitations"])
-        self.assertIn("結果不一致", items["TW-07-007"]["body"])
-        self.assertIn("91,067戶、228,217人", items["TW-07-007"]["body"])
-        self.assertNotIn("1.44%戶", items["TW-07-007"]["body"])
+        records = read("localization/retroactive-review-register-20261019.json")["substantive_rechecks"]
+        def prior_body(key):
+            row = next(r for r in records if r["id"] == key and r["reviewed_at"] == "2026-10-26")
+            return historical_review_snapshot(self, key, "2026-10-26", row)["item"]["body"]
+        self.assertIn("結果不一致", prior_body("TW-07-007"))
+        self.assertIn("91,067戶、228,217人", prior_body("TW-07-007"))
+        self.assertNotIn("1.44%戶", prior_body("TW-07-007"))
 
         overtime = stats["mol_overtime_survey_2025"]
         self.assertEqual(overtime["values"]["valid_samples"], 4029)
@@ -106,9 +121,9 @@ class Ch07Ch19BenefitsOvertimeRecheckTests(unittest.TestCase):
         for phrase in ("9,223人", "不是所有離職者", "離職人口與新舊制年資分母", "平均工資", "30日內"):
             self.assertIn(phrase, items["TW-19-004"]["body"])
         for phrase in ("轉2", "轉3", "20分鐘", "預約本身不是展延證明", "沒有可配對的全國"):
-            self.assertIn(phrase, items["TW-07-003"]["body"])
+            self.assertIn(phrase, prior_body("TW-07-003"))
         for phrase in ("再依語音提示選一般民眾服務", "補班週六亦提供服務", "非補班週六", "年度臨時停辦請查看官網公告"):
-            self.assertIn(phrase, items["TW-07-003"]["body"])
+            self.assertIn(phrase, prior_body("TW-07-003"))
 
     def test_sources_progress_and_nonpublication_status_are_registered(self):
         batch = read("localization/tw-edition/sources/ch07-ch19-benefits-overtime-recheck-20261026.json")

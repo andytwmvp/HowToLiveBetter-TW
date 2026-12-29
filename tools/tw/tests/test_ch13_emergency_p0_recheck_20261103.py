@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
+from reader_copy_test_support import snapshot_before_later_review
 from review_contract import ROOT, publication_report, validate_runtime
 
 
@@ -272,7 +273,7 @@ class Chapter13EmergencyP0RecheckTests(unittest.TestCase):
         self.assertIn("PDF實體第35頁", taaaci["supporting_passage"])
 
     def test_seizure_rescue_triggers_do_not_treat_ordinary_ictal_unresponsiveness_as_threshold(self):
-        body = self.runtime_items["TW-13-016"]["body"]
+        body = snapshot_before_later_review(self, "TW-13-016", "2026-12-03")["item"]["body"]
         for phrase in (
             "抽搐超過五分鐘",
             "連續抽搐兩次以上",

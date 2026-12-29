@@ -1,20 +1,12 @@
 {
   "id": "TW-13-005",
-  "reviewer": "ChatGPT（AI輔助台灣公開官方資料與原始研究逐主張核對；非獨立醫療或救護專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-04",
-  "review_due_at": "2027-02-04",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-005.md",
-  "target_sha256": "0530b98901ebaefc68fcc20e22a83a15dbc4b7db85410b697b85573a6d43844d",
+  "target_sha256": "84c6ab2e923f6640b02aa20e685956556c9fbfa8b26277be4eefa0a4e655d056",
   "source_checks": [
-    {
-      "url": "https://www.nhi.gov.tw/ch/cp-2756-04bf4-2951-1.html",
-      "claim": "突然單眼視力惡化可能是短暫中風警訊，症狀恢復仍應儘速就醫。",
-      "supporting_passage": "健保署頁面更新於2023-11-29；警訊段落列出短暫單眼視力惡化並提醒不要等症狀消失才就醫。只採用該段落，不採同頁較舊抽搐處置。",
-      "accessed_at": "2026-11-04",
-      "retrieval_method": "2026-11-04實讀健保署指定HTML警訊與更新日期，未把該頁當作發生率來源。",
-      "source_id": "ch13_nhia_stroke_alert_20231129"
-    },
     {
       "url": "https://lowvision.tpech.gov.tw/w/LowVision/knowledge_21040915144089462",
       "claim": "台灣一名騎機車者曾有單眼短暫黑矇，後續檢查發現頸動脈狹窄；僅作情境病例。",
@@ -40,20 +32,63 @@
       "source_id": "retro_stroke_802"
     },
     {
+      "url": "https://www.nhi.gov.tw/ch/cp-2756-04bf4-2951-1.html",
+      "claim": "突然單眼視力惡化可能是短暫中風警訊，症狀恢復仍應儘速就醫。",
+      "supporting_passage": "健保署頁面更新於2023-11-29；警訊段落列出短暫單眼視力惡化並提醒不要等症狀消失才就醫。只採用該段落，不採同頁較舊抽搐處置。",
+      "accessed_at": "2026-11-04",
+      "retrieval_method": "2026-11-04實讀健保署指定HTML警訊與更新日期，未把該頁當作發生率來源。",
+      "source_id": "ch13_nhia_stroke_alert_20231129"
+    },
+    {
       "url": "https://www.nhi.gov.tw/ch/dl-47977-0b0c7e6d2d824b78a20a40313153d14a-1.pdf",
       "claim": "突然單眼或雙眼視力模糊、複視或喪失，即使症狀消退仍應記錄時間並叫救護車送醫。",
       "supporting_passage": "健保署委託醫藥品查驗中心於2023-06-05完成的補充評估報告PDF第5/52頁，列出單眼或雙眼視力突然模糊、複視或喪失等腦中風警訊，並明確建議即使症狀消退仍記下發作時間、叫救護車送醫；本篇只採用警訊與求援段落，不據此引述治療時窗或給付條件。",
       "accessed_at": "2026-11-04",
       "retrieval_method": "2026-11-04讀取健保署網站所連結的52頁醫療科技評估補充報告，核對完成日期及PDF第5頁警訊／救護段落；僅採求援建議，不採報告中的治療時窗或給付內容。",
       "source_id": "ch13_stroke_resolved_symptoms_ambulance_nhia_20230605"
+    },
+    {
+      "source_id": "tpe_retinal_occlusion_20261230",
+      "title": "臺北市立聯合醫院：中心視網膜動脈（靜脈）阻塞",
+      "url": "https://lowvision.tpech.gov.tw/w/LowVision/disease_20120815011134920",
+      "claim": "視網膜血管阻塞可突發單側無痛視力下降，視力突然改變應立即就醫；不能由症狀自行確診。",
+      "supporting_passage": "依來源核對，以下為非逐字摘要。視網膜血管阻塞可突發單側無痛視力下降，視力突然改變應立即就醫；不能由症狀自行確診。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源公開頁面或附件，核對適用範圍。"
     }
   ],
-  "localization_changes": "保留台灣機車騎士單一病例作情境例而非頻率證據；加入健保署對短暫單眼視力惡化及症狀消退仍就醫的警訊，並依健保署委託醫藥品查驗中心的官方評估資料，補明即使症狀恢復也要記錄時間並撥119，依派遣員指示送醫；不再把單一病例暗示為一般風險。",
-  "review_method": "重讀原作對應主題、現行正文、上一版逐篇審閱、runtime來源物件及原始來源正文；台灣官方警訊、公開HTML／PDF及原始研究逐主張核對。數據定義和個人風險推論分開；未取得正式專業審閱。",
+  "localization_changes": "補充無痛性突發單眼視力喪失及視網膜血管阻塞可能性，維持症狀恢復後仍立即求援。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "limits": [
-    "短暫單眼視線變暗不一定是中風，也可能有視網膜、角膜或其他眼疾原因；民眾無法自行診斷，但症狀恢復仍須記錄時間並撥119求援。",
-    "單一騎士病例不是台灣全國發生率或個人風險估計，沒有相同定義的母數時不推算機率。",
-    "本次為AI輔助來源再核對，未取得獨立醫師或救護專業審閱。"
+    "單一台灣病例及衛教不提供全國發生率或症狀者風險分母。",
+    "症狀無法自行確診，實際處置由醫療團隊依個案評估。",
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "0530b98901ebaefc68fcc20e22a83a15dbc4b7db85410b697b85573a6d43844d"
+  "source_reviewed_sha256": "84c6ab2e923f6640b02aa20e685956556c9fbfa8b26277be4eefa0a4e655d056",
+  "before_sha256": "0530b98901ebaefc68fcc20e22a83a15dbc4b7db85410b697b85573a6d43844d",
+  "after_sha256": "84c6ab2e923f6640b02aa20e685956556c9fbfa8b26277be4eefa0a4e655d056",
+  "source_ids": [
+    "ch13_amaurosis_tpe",
+    "ch13_cerebellar_vghtpe",
+    "retro_stroke_802",
+    "ch13_nhia_stroke_alert_20231129",
+    "ch13_stroke_resolved_symptoms_ambulance_nhia_20230605",
+    "tpe_retinal_occlusion_20261230"
+  ],
+  "frequency_assessment": "單一台灣病例及衛教不提供全國發生率或症狀者風險分母。",
+  "unresolved_questions": [
+    "尚待相關臨床及緊急救護專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/vision-embolism-magnet-recheck-20261230.json",
+  "source_bundle_sha256": "f77bf4a1ab61c3b07b915a0fc0fa691802a9fff375a4b3bd88d71f844b0921c4",
+  "legal_temporal_checks": [],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "needed": [
+      "相關臨床醫師",
+      "緊急救護或兒科專業人員"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+  }
 }

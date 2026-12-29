@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 import git_history
+import retroactive_audit as audit
 
 from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
 from review_contract import validate_runtime
@@ -51,6 +52,22 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
         cls.manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
         cls.reviews = {key: read(f"localization/reviews/{key}.json") for key in IDS}
         cls.register = read(REGISTER)
+        cls.snapshot_revisions = {}
+        cls.live_items = cls.items.copy()
+        cls.live_reviews = cls.reviews.copy()
+        cls.live_manifest = cls.manifest.copy()
+        for key in IDS:
+            later = next((r for r in cls.register["substantive_rechecks"]
+                          if r["id"] == key and r["reviewed_at"] > DATE), None)
+            if later is None:
+                continue
+            cls.snapshot_revisions[key] = later["prior_revision"]
+            def snapshot(path):
+                return json.loads(subprocess.check_output(
+                    ["git", "show", git_history.rewritten_git_object_spec(later["prior_revision"] + ":" + path)], cwd=ROOT))
+            cls.items[key] = next(i for i in snapshot("localization/tw-edition/runtime.json")["items"] if i["id"] == key)
+            cls.reviews[key] = snapshot(f"localization/reviews/{key}.json")
+            cls.manifest[key] = next(i for i in snapshot("localization/manifest.json")["entries"] if i["id"] == key)
         cls.batch = read(BATCH)
         cls.batch_items = {row["id"]: row for row in cls.batch["items"]}
         cls.bundle = read(BUNDLE)
@@ -83,7 +100,10 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                 current = self.items[item_id]
                 review = self.reviews[item_id]
                 entry = self.manifest[item_id]
-                body_bytes = (ROOT / current["target_path"]).read_bytes()
+                revision = self.snapshot_revisions.get(item_id)
+                body_bytes = (subprocess.check_output(
+                    ["git", "show", git_history.rewritten_git_object_spec(revision + ":" + current["target_path"])], cwd=ROOT
+                ) if revision else (ROOT / current["target_path"]).read_bytes())
                 body = body_bytes.decode("utf-8")
                 body_sha = digest(body_bytes)
                 history = [
@@ -106,12 +126,17 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                     self.assertEqual(cleanup["before_sha256"], row["after_sha256"])
                     self.assertEqual(cleanup["prior_review_sha256"], row["review_sha256"])
                     self.assertEqual(cleanup["after_sha256"], body_sha)
-                    validate_reader_copy_cleanup_history(ROOT, cleanup, current)
+                    validate_reader_copy_cleanup_history(ROOT, cleanup, current, snapshot_revision=self.snapshot_revisions.get(item_id))
                 else:
                     self.assertEqual(row["after_sha256"], body_sha)
+                    revision = self.snapshot_revisions.get(item_id)
+                    review_bytes = (subprocess.check_output(
+                        ["git", "show", git_history.rewritten_git_object_spec(
+                            revision + f":localization/reviews/{item_id}.json")], cwd=ROOT
+                    ) if revision else (ROOT / f"localization/reviews/{item_id}.json").read_bytes())
                     self.assertEqual(
                         row["review_sha256"],
-                        digest((ROOT / f"localization/reviews/{item_id}.json").read_bytes()),
+                        digest(review_bytes),
                     )
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
                 self.assertEqual(current["body"], body)
@@ -138,7 +163,9 @@ class PediatricEmergencyRecheckTests(unittest.TestCase):
                     set(current["source_ids"]),
                 )
                 self.assertNotRegex(body, r"(?:本批|本次再審|AI來源實質再審|專業審閱仍待取得|\bPR\s*#|CI\s*(?:成功|通過))")
-                validate_recheck_history(ROOT, row, current)
+                audit.assert_preserved_or_rechecked(self, current, self.live_items[item_id])
+                latest = next(r for r in reversed(self.register["substantive_rechecks"]) if r["id"] == item_id)
+                validate_recheck_history(ROOT, latest, self.live_items[item_id])
                 for retired in row["retired_sources"]:
                     old = baseline_sources[retired["id"]]
                     self.assertEqual(self.sources[retired["id"]], old)

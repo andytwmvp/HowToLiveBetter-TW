@@ -10,7 +10,7 @@ from body_renderer import body_blocks
 from content_validation import load_json
 from review_contract import ROOT,validate_runtime,validate_entry
 from ci_language_policy import audit_drafts
-from reader_copy_test_support import assert_professional_review_pending
+from reader_copy_test_support import assert_professional_review_pending, historical_review_snapshot
 BASE='b59130d334c577e7f0ceb88b760481360a73b0f7'
 INTEGRATED='334c3fbead0e5afb91bc2a910a98be118d0af018'  # 僅固定本次整合保全，不凍結日後其他章節進度。
 IDS={f'TW-07-{n:03}' for n in range(1,24)}
@@ -52,15 +52,19 @@ class LivingSupportChapterTests(unittest.TestCase):
    self.assertEqual(runtime[s['id']],s);self.assertEqual(registry[s['id']][2],s['url'])
    self.assertGreater(len(s['supports']),25);self.assertGreater(len(s['retrieval_method']),15)
   current_items={i['id']:i for i in validate_runtime()['items']}
-  rechecks={r['id']:r for r in read('localization/retroactive-review-register-20261019.json')['substantive_rechecks']}
+  rechecks=read('localization/retroactive-review-register-20261019.json')['substantive_rechecks']
   for e in batch['entries']:
    self.assertEqual(set(e['source_ids']),set(e['source_claims']))
    current_ids=set(current_items[e['id']]['source_ids'])
-   retired_ids={r['id'] for r in rechecks.get(e['id'],{}).get('retired_sources',[])}
+   retired_ids={r['id'] for row in rechecks if row['id']==e['id'] for r in row.get('retired_sources',[])}
    self.assertLessEqual(set(e['source_ids']),current_ids|retired_ids)
    review=read(f"localization/reviews/{e['id']}.json")
    self.assertEqual({s['url'] for s in review['source_checks']},{runtime[s]['url'] for s in current_ids})
-   self.assertTrue(all('非逐字引文' in s['supporting_passage'] for s in review['source_checks']))
+   for check in review['source_checks']:
+    self.assertTrue('非逐字引文' in check['supporting_passage'] or '非逐字摘要' in check['supporting_passage'])
+    self.assertGreater(len(check['claim']), 10)
+    self.assertGreater(len(check['supporting_passage']), 25)
+    self.assertGreater(len(check['retrieval_method']), 10)
  def test_counts_are_real_not_new_draft_duplicates(self):
   data=audit_drafts()
   self.assertGreaterEqual(data['publication_completed_entries'],96)
@@ -83,7 +87,7 @@ class LivingSupportChapterTests(unittest.TestCase):
   for phrase in ('基本工資','55歲','三次','全日制','其他收入','不同戶籍','假分戶'):self.assertIn(phrase,text)
  def test_health_and_rent_limits_and_approval(self):
   texts=bodies()
-  for phrase in ('戶籍地','分期','貸款','償還','不是'):self.assertIn(phrase,texts['TW-07-009'])
+  for phrase in ('戶籍所在地','分期','貸款','償還','不是'):self.assertIn(phrase,texts['TW-07-009'])
   for phrase in ('相關','部分負擔','不代表','自費'):self.assertIn(phrase,texts['TW-07-010'])
   for phrase in ('2026-12-31 17:00','同址','新申請','換址','拒絕連線','正式送出'):self.assertIn(phrase,texts['TW-07-016'])
  def test_labor_and_debt_procedures_preserve_limits(self):

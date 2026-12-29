@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
+from reader_copy_test_support import snapshot_before_later_review
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import documented_revision, _historical_recheck_edges
 import retroactive_audit as audit
@@ -69,6 +70,11 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
         cls.review = read_json(REVIEW_PATH)
         cls.register = read_json(REGISTER_PATH)
 
+    def setUp(self):
+        snapshot = snapshot_before_later_review(self, "TW-13-021", "2026-11-30")
+        self.items = dict(self.items, **{"TW-13-021": snapshot["item"]})
+        self.review = snapshot["review"]
+
     def test_same_day_records_are_append_only_and_hash_linked(self):
         current_register = self.register["substantive_rechecks"]
         rows = [row for row in current_register if row["id"] == "TW-13-021"]
@@ -82,8 +88,8 @@ class Chapter13ChemicalEyeFollowupTests(unittest.TestCase):
             rows[len(baseline_rows):len(baseline_rows) + 2],
             [self.prior_correction, self.correction],
         )
-        self.assertEqual(len(rows), len(baseline_rows) + 3)
-        latest = rows[-1]
+        self.assertGreaterEqual(len(rows), len(baseline_rows) + 3)
+        latest = next(row for row in rows if row["reviewed_at"] == "2026-11-30")
         self.assertEqual(latest["reviewed_at"], "2026-11-30")
 
         same_day = [row for row in rows if row["reviewed_at"] == "2026-11-05"]

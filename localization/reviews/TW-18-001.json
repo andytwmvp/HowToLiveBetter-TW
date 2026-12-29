@@ -2,48 +2,49 @@
   "id": "TW-18-001",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch18/TW-18-001.md",
-  "target_sha256": "efac2d08b11d2661ebf9d4a8bdeecb4094c77830cfa3de40475d93179a93e7ee",
-  "source_reviewed_sha256": "efac2d08b11d2661ebf9d4a8bdeecb4094c77830cfa3de40475d93179a93e7ee",
-  "before_sha256": null,
-  "after_sha256": "efac2d08b11d2661ebf9d4a8bdeecb4094c77830cfa3de40475d93179a93e7ee",
-  "source_bundle_path": "localization/tw-edition/sources/family-support-fertility-20261219.json",
-  "source_bundle_sha256": "91845ecbef319fd0be3a61566966aa674c3c67afb35ea4307df58fbaf4c87c33",
+  "target_sha256": "56237fce2c846d68ae3f2e3b250519f9af3bfdb313bd792de92cde9f85339ef0",
+  "source_reviewed_sha256": "56237fce2c846d68ae3f2e3b250519f9af3bfdb313bd792de92cde9f85339ef0",
+  "before_sha256": "efac2d08b11d2661ebf9d4a8bdeecb4094c77830cfa3de40475d93179a93e7ee",
+  "after_sha256": "56237fce2c846d68ae3f2e3b250519f9af3bfdb313bd792de92cde9f85339ef0",
+  "source_bundle_path": "localization/tw-edition/sources/family-benefits-recheck-20261230.json",
+  "source_bundle_sha256": "9bfd7b673ae59f12f5cc33756bf3bb2ea9c6f65a0496938b4ffe0efc699a6e54",
   "source_checks": [
     {
       "source_id": "family_childcare_under2",
       "title": "政府入口網：育有未滿2歲兒童育兒津貼",
       "url": "https://www.gov.tw/News_Content_2_375315",
       "claim": "未滿2歲津貼依國籍、戶籍及托育等條件審核，第一、二、三名以上子女每月分別5,000、6,000、7,000元。",
-      "supporting_passage": "編者摘要：未滿2歲津貼依國籍、戶籍及托育等條件審核，第一、二、三名以上子女每月分別5,000、6,000、7,000元。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "supporting_passage": "核對相關條文、主管機關說明或報告：未滿2歲津貼依國籍、戶籍及托育等條件審核，第一、二、三名以上子女每月分別5,000、6,000、7,000元。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、主管機關說明或統計報告。"
     },
     {
       "source_id": "family_childcare_edu",
       "title": "教育部：二歲以上未滿五歲幼兒育兒津貼及就學補助要點",
       "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001909",
-      "claim": "滿二歲至入學前依學齡、就讀及安置情形適用津貼或就學補助，滿二歲當月不得重複領取。",
-      "supporting_passage": "編者摘要：滿二歲至入學前依學齡、就讀及安置情形適用津貼或就學補助，滿二歲當月不得重複領取。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "claim": "滿2歲當月已領未滿2歲津貼或托育補助者不得重複領取。",
+      "supporting_passage": "第3點規範不得重複領取；第6點規範符合條件者由系統介接送審，核定機關書面通知。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、主管機關說明或統計報告。"
     },
     {
       "source_id": "family_child_tax",
       "title": "財政部稅務入口網：幼兒學前特別扣除額",
       "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/exemption-scope/filling/RvOb1Q2",
       "claim": "申報扶養6歲以下子女，第1名每年15萬元，第2名以上每人22.5萬元，須確認法定排除條件。",
-      "supporting_passage": "編者摘要：申報扶養6歲以下子女，第1名每年15萬元，第2名以上每人22.5萬元，須確認法定排除條件。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關及正式法規。"
+      "supporting_passage": "核對相關條文、主管機關說明或報告：申報扶養6歲以下子女，第1名每年15萬元，第2名以上每人22.5萬元，須確認法定排除條件。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、主管機關說明或統計報告。"
     }
   ],
-  "localization_changes": "依台灣制度獨立撰寫。",
+  "localization_changes": "補充滿2歲的系統轉送審查、托育排除條件及稅務適用年度。",
   "review_method": "重讀原題並核對指定來源。",
   "limits": [
-    "給付與制度依適用日期及個案資格確認。"
+    "資格、給付及醫療處置須依個案與適用日期確認。",
+    "尚待勞動、稅務或生殖醫療專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "f22014729fe4db90edf0d6681fc5ca7710754506e4cde7c1496ba3929439eef3",
@@ -52,10 +53,10 @@
     "family_childcare_edu",
     "family_child_tax"
   ],
-  "frequency_assessment": "未以給付案件數推算個人風險。",
+  "frequency_assessment": "津貼金額及稅額扣除不是生育或托育發生率；依各制度資格審核。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待勞動、稅務或醫療專業人員獨立審閱。"
+    "尚待勞動、稅務或生殖醫療專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -79,9 +80,17 @@
   },
   "cost_time_benefit_assessment": "費用、等待及申請依個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依適用年度及現行規定查核。",
+    "checked_at": "2026-12-30",
+    "assessment": "依法規沿革、施行令及主管機關說明核對適用日期。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "tax_law_history_20261228",
+      "published_at": "2026-09-11",
+      "effective_at": "2026-01-01",
+      "scope": "所得稅法第17條修正溯自2026年度施行；扣除額自113年起適用。"
+    }
+  ]
 }

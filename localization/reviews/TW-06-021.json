@@ -2,40 +2,61 @@
   "id": "TW-06-021",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch06/TW-06-021.md",
-  "target_sha256": "35d0f26f6e2f29f2f34fee0041b2e3f8f4604860db2085dcc5de81ff4d354cfd",
-  "source_reviewed_sha256": "35d0f26f6e2f29f2f34fee0041b2e3f8f4604860db2085dcc5de81ff4d354cfd",
-  "before_sha256": null,
-  "after_sha256": "35d0f26f6e2f29f2f34fee0041b2e3f8f4604860db2085dcc5de81ff4d354cfd",
-  "source_bundle_path": "localization/tw-edition/sources/prevention-and-sleep-20261220.json",
-  "source_bundle_sha256": "e2d4d8dbd150d4ec9aa411000c60fecef040b9d9463d06fcbbe61e7419d1cf32",
+  "target_sha256": "c0ff31449c01431e59f5afe9f2c7ef044e44394ffffa1dd1a5daff19278cb592",
+  "source_reviewed_sha256": "c0ff31449c01431e59f5afe9f2c7ef044e44394ffffa1dd1a5daff19278cb592",
+  "before_sha256": "35d0f26f6e2f29f2f34fee0041b2e3f8f4604860db2085dcc5de81ff4d354cfd",
+  "after_sha256": "c0ff31449c01431e59f5afe9f2c7ef044e44394ffffa1dd1a5daff19278cb592",
+  "source_bundle_path": "localization/tw-edition/sources/prevention-care-recheck-20261230.json",
+  "source_bundle_sha256": "6f5b20166714c1b1e1dd901242af47d21f6475b05308e01828fb9a00ec44e722",
   "source_checks": [
     {
       "source_id": "prev_stones",
       "title": "美國 NIDDK：腎結石飲食與營養",
       "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition",
       "claim": "草酸鈣及磷酸鈣結石患者仍需適量食物鈣，飲食依結石種類調整。",
-      "supporting_passage": "編者摘要：草酸鈣及磷酸鈣結石患者仍需適量食物鈣，飲食依結石種類調整。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：草酸鈣及磷酸鈣結石患者仍需適量食物鈣，飲食依結石種類調整。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+    },
+    {
+      "source_id": "prevention_stone_fda_20261230",
+      "title": "食藥署：破解食藥謠言第44題",
+      "url": "https://www.fda.gov.tw/TC/includes/GetFile.ashx?id=152&mid=137#page=53",
+      "claim": "青菜與豆腐中的草酸與鈣在腸道結合，不等同形成腎結石；飲食仍應攝取足夠鈣質。",
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：青菜與豆腐中的草酸與鈣在腸道結合，不等同形成腎結石；飲食仍應攝取足夠鈣質。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
+    },
+    {
+      "source_id": "prevention_stone_emergency_20261230",
+      "title": "萬芳醫院：尿路結石衛教",
+      "url": "https://www.wanfang.gov.tw/departments/education/post/7a88e24acaf5f0ea",
+      "claim": "發燒、持續劇痛、嘔吐或無法排尿等情形應立即到急診。",
+      "supporting_passage": "核對相關條文、主管機關說明或研究內容：發燒、持續劇痛、嘔吐或無法排尿等情形應立即到急診。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀相關法規、機關說明或研究內容。"
     }
   ],
-  "localization_changes": "依台灣健檢、就醫與生活情境獨立撰寫。",
+  "localization_changes": "補上阻塞感染警訊及急診分流，釐清食物鈣與草酸的關係。",
   "review_method": "核對主管機關與專業來源及適用範圍。",
   "limits": [
-    "個案診療與法律判斷須由相關專業人員進行。"
+    "個別醫療情況及法律責任須由適當專業人員依事實判斷。",
+    "尚待臨床或相關專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "b00a343a2ccb3da5a4e46a88f87e9749fe6cad7b0b27c2a2ccf8b7151fa0a93b",
   "source_ids": [
-    "prev_stones"
+    "prev_stones",
+    "prevention_stone_fda_20261230",
+    "prevention_stone_emergency_20261230"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "沒有可依結石種類及飲食直接推算台灣個人復發機率的資料；不以單院病例推算全國發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待臨床或相關專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -59,9 +80,10 @@
   },
   "cost_time_benefit_assessment": "費用與時間依院所、給付及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
+    "checked_at": "2026-12-30",
     "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

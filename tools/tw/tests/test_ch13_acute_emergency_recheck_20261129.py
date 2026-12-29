@@ -9,9 +9,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
+import retroactive_audit as audit
 from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from review_contract import ROOT, validate_runtime
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import validate_recheck_history, assert_preserved_or_rechecked
 
 BASE = "4dd74111dd1c50950556abd39058eda26b22ada9"
 DATE = "2026-11-29"
@@ -53,6 +54,20 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
         cls.baseline_items = {item["id"]: item for item in cls.baseline_runtime["items"]}
         cls.baseline_register = git_json(BASE, "localization/retroactive-review-register-20261019.json")
         cls.baseline_reviews = {key: git_json(BASE, f"localization/reviews/{key}.json") for key in IDS}
+        cls.live_items = cls.items.copy()
+        cls.items = cls.items.copy()
+        cls.reviews = cls.reviews.copy()
+        cls.manifest = cls.manifest.copy()
+        for key in IDS:
+            later = next((r for r in cls.register["substantive_rechecks"]
+                          if r["id"] == key and r["reviewed_at"] > ITEM_DATES.get(key, DATE)), None)
+            if later is None:
+                continue
+            revision = later["prior_revision"]
+            cls.items[key] = next(i for i in git_json(revision, "localization/tw-edition/runtime.json")["items"] if i["id"] == key)
+            cls.reviews[key] = git_json(revision, f"localization/reviews/{key}.json")
+            cls.manifest[key] = next(i for i in git_json(revision, "localization/manifest.json")["entries"] if i["id"] == key)
+
 
     def test_batch_and_append_only_history_match_runtime_manifest_and_hashes(self):
         self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
@@ -80,7 +95,11 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
                 review = self.reviews[item_id]
                 reviewed_at = ITEM_DATES.get(item_id, DATE)
                 path = ROOT / item["target_path"]
-                body_bytes = path.read_bytes()
+                later = next((r for r in self.register["substantive_rechecks"]
+                              if r["id"] == item_id and r["reviewed_at"] > reviewed_at), None)
+                body_bytes = (subprocess.check_output(
+                    ["git", "show", git_history.rewritten_git_object_spec(later["prior_revision"] + ":" + item["target_path"])], cwd=ROOT
+                ) if later else path.read_bytes())
                 body = body_bytes.decode("utf-8")
                 digest = hashlib.sha256(body_bytes).hexdigest()
                 history = [row for row in rows if row["id"] == item_id and row["reviewed_at"] == reviewed_at]
@@ -97,9 +116,12 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
                 self.assertEqual(item["review_status"], "source_checked")
                 self.assertEqual(review["target_sha256"], digest)
                 self.assertEqual(review["source_reviewed_sha256"], record["after_sha256"])
-                assert_body_version_matches_review_or_cleanup(
-                    self, item_id, record["after_sha256"], digest
-                )
+                if digest != record["after_sha256"]:
+                    edges = [edge for edge in audit._historical_reader_copy_edges(ROOT, item_id)
+                             if edge[2]["after_sha256"] == digest
+                             and edge[2]["before_sha256"] == record["after_sha256"]]
+                    self.assertEqual(len(edges), 1)
+                self.assertEqual(hashlib.sha256(item["body"].encode()).hexdigest(), digest)
                 cleanup = review.get("reader_copy_cleanup")
                 if digest != record["after_sha256"]:
                     self.assertIsInstance(cleanup, dict)
@@ -120,7 +142,9 @@ class Chapter13AcuteEmergencyRecheckTests(unittest.TestCase):
                     for field in ("period", "scope", "population", "numerator", "denominator", "event_definition", "data_type", "limitations"):
                         self.assertIn(field, statistic)
                 self.assertEqual(row["limits"], review["limits"])
-                validate_recheck_history(ROOT, row, item)
+                assert_preserved_or_rechecked(self, item, self.live_items[item_id])
+                latest = next(r for r in reversed(self.register["substantive_rechecks"]) if r["id"] == item_id)
+                validate_recheck_history(ROOT, latest, self.live_items[item_id])
 
     def test_source_bundle_and_frequency_limits_are_explicit(self):
         bundle = read_json(SOURCE_PATH)

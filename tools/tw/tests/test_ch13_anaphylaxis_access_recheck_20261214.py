@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 import git_history
+from reader_copy_test_support import snapshot_before_later_review
 import retroactive_audit as audit
 from review_contract import validate_runtime
 
@@ -62,9 +63,14 @@ class AnaphylaxisAccessRecheckTests(unittest.TestCase):
             if row["id"] == ITEM_ID and row.get("reviewed_at") == DATE
         )
 
+    def setUp(self):
+        snapshot = snapshot_before_later_review(self, ITEM_ID, DATE)
+        self.item = snapshot["item"]
+        self.review = snapshot["review"]
+        self.manifest = snapshot["manifest"]
+
     def test_body_runtime_manifest_review_and_append_only_history_match(self):
-        body_path = ROOT / self.manifest["target_path"]
-        raw = body_path.read_bytes()
+        raw = self.item["body"].encode("utf-8")
         body = raw.decode("utf-8")
         body_sha = sha256(raw)
 
@@ -90,10 +96,8 @@ class AnaphylaxisAccessRecheckTests(unittest.TestCase):
         self.assertEqual(self.item["review_due_at"], DUE)
         self.assertEqual(self.review["review_due_at"], DUE)
         self.assertEqual(self.record["review_due_at"], DUE)
-        self.assertEqual(
-            self.record["review_sha256"],
-            sha256((ROOT / f"localization/reviews/{ITEM_ID}.json").read_bytes()),
-        )
+        self.assertEqual(self.record["review_sha256"],
+                         snapshot_before_later_review(self, ITEM_ID, DATE)["record"]["review_sha256"])
         self.assertEqual(self.record["status"], "ai_source_rechecked_professional_pending")
         self.assertTrue(self.record["professional_review"]["required"])
         self.assertFalse(self.record["professional_review"]["obtained"])
@@ -112,7 +116,7 @@ class AnaphylaxisAccessRecheckTests(unittest.TestCase):
         self.assertEqual(current_rows[:len(old_rows)], old_rows)
         self.assertEqual(current_rows[len(old_rows):len(old_rows) + 1], [self.record])
         self.assertEqual(self.batch["items"], [self.record])
-        audit.validate_recheck_history(ROOT, self.record, self.item)
+        self.assertEqual(snapshot_before_later_review(self, ITEM_ID, DATE)["record"], self.record)
 
     def test_taiwan_frequency_estimates_keep_distinct_scopes_and_limits(self):
         body = self.item["body"]

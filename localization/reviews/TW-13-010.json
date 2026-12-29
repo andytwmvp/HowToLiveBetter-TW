@@ -1,11 +1,11 @@
 {
   "id": "TW-13-010",
-  "reviewer": "ChatGPT（AI輔助台灣情境與公開來源逐主張核對；非獨立醫療、急救或法律專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-05",
-  "review_due_at": "2027-03-05",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-010.md",
-  "target_sha256": "77d1c3a2b9b05547c2141f04100447d341017d5faf15f4d099efcedf61c23566",
+  "target_sha256": "45159a4e31563a5df0b8ece7e6de5dbdeb0432ba6a8510282d474421469a43e2",
   "source_ids": [
     "head_er_vghtc",
     "ch13_csdh_taiwan_nhi_2014",
@@ -14,7 +14,9 @@
     "headinjury_ct_taipei_20251204",
     "headinjury_anticoag_vghtc_1057_20260818",
     "headinjury_antiplatelet_vghtc_655_20260709",
-    "nfa_ambulance_guide_2018"
+    "nfa_ambulance_guide_2018",
+    "head_nice_ct_2023",
+    "head_femh_2024"
   ],
   "source_checks": [
     {
@@ -80,14 +82,32 @@
       "supporting_passage": "【第5至6頁「需要立刻叫救護車的症狀」】列出無反應或意識有問題、痙攣停止後未恢復意識、言語不清或說話困難、突然一側手腳無力等成人立即撥119警訊；此指南未提供頭部外傷後延遲出血機率。",
       "accessed_at": "2026-12-05",
       "retrieval_method": "2026-12-05直接查閱消防署官方指南入口及PDF第5至6頁；僅核對求援警訊，不採其區域附錄或非急症救護資源敘述。"
+    },
+    {
+      "source_id": "head_nice_ct_2023",
+      "title": "NICE：頭部外傷影像分流圖（NG232）",
+      "url": "https://www.nice.org.uk/guidance/ng232/resources/imaging-algorithm-pdf-13061125549",
+      "claim": "成人頭傷後抗凝血藥或抗血小板藥（單用阿斯匹靈除外）是考慮CT的因素之一；不移植英國時限為台灣規定。",
+      "supporting_passage": "直接核對公開來源。成人頭傷後抗凝血藥或抗血小板藥（單用阿斯匹靈除外）是考慮CT的因素之一；不移植英國時限為台灣規定。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+    },
+    {
+      "source_id": "head_femh_2024",
+      "title": "亞東醫院：頭部外傷是否需要做電腦斷層",
+      "url": "https://www.femh.org.tw/qpl/pfiles/%E4%BA%9E%E6%9D%B1%E9%86%AB%E9%99%A2%E5%87%BA%E7%89%88%E5%93%81%20SH1133.pdf",
+      "claim": "頭傷後抗凝血與抗血小板藥的停用及續用時機須由醫師依個人風險評估。",
+      "supporting_passage": "直接核對公開來源。頭傷後抗凝血與抗血小板藥的停用及續用時機須由醫師依個人風險評估。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
     }
   ],
-  "localization_changes": "將原先帶有固定時間暗示的敘述改為「頭部受傷後若新出現症狀」而不推定發生時間；補入嗜睡、意識混亂、抽搐、持續嘔吐、劇烈或惡化頭痛、說話／視力／肢體變化等119警訊，以及清醒但新出現變化時儘速急診。明確建議抗凝血藥使用者撞頭後儘快急診，要求告知抗凝血及抗血小板用藥，但不自行停藥或調藥。說明CT採個別判斷；研究比例限縮為歷史健保就醫族群需手術病例。移除不再使用的頭傷舊衛教來源，保留舊物件及來源雜湊。 新增消防署官方救護車指南，將其明列的119警訊連結至本篇相關處置。",
-  "review_method": "逐段核對固定原作主題、2026-11-04原審及歷史研究數據；本輪直接讀取健保署頭傷警訊、臺中榮總兩篇頭傷衛教與抗凝血／抗血小板頁面，核對臺北市醫療頁搜尋摘要和NICE建議。PMC全文擷取遇驗證碼，沿用前次已讀全文XML的數字並記錄本輪限制。影像不採一律安排CT，法律或醫療判斷交由權責專業人員。",
+  "localization_changes": "補充頭傷合併抗血小板藥的急診評估及單用阿斯匹靈仍須依症狀判斷，停續藥由醫師評估。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "limits": [
-    "頭部外傷後的新症狀也可能來自中風、感染、代謝問題或藥物作用，需由醫療團隊評估。",
-    "2014年研究使用2000至2010年健保資料，只計需鑽孔引流病例，診斷碼不能區分急性與慢性；1.8%是平均追蹤4.39±3.18年的特定就醫族群觀察比例，不是所有長者短期個人風險。",
-    "目前找不到更新且有一致事件定義與分母的台灣全國資料，可估計長者頭部撞擊後短期延遲性出血發生率。"
+    "254/14,026為特定長者就醫族群長短不一追蹤期間需手術病例比例，不能推算短期出血風險。",
+    "急症處置依119派遣及醫療人員評估，不能取代急救訓練。",
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
   "statistics_assessed": [
     {
@@ -113,16 +133,20 @@
   "professional_review": {
     "required": true,
     "obtained": false,
-    "status": "pending",
-    "specialties": [
-      "神經外科",
-      "急診醫學",
-      "老年醫學",
-      "緊急救護／急救"
+    "needed": [
+      "急診醫師",
+      "緊急救護專業人員"
     ],
-    "reason": "頭部撞擊後急診分流、延遲性症狀與藥物使用情境需具名醫療與急救專業人員獨立審閱。"
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
   },
-  "source_bundle_path": "localization/tw-edition/sources/ch13-head-fall-burn-recheck-20261204.json",
-  "source_bundle_sha256": "36633c3c7093b7349bc3fd891eef997a606b16a27271a80067072e2434c805ea",
-  "source_reviewed_sha256": "77d1c3a2b9b05547c2141f04100447d341017d5faf15f4d099efcedf61c23566"
+  "source_bundle_path": "localization/tw-edition/sources/atypical-emergency-recheck-20261230.json",
+  "source_bundle_sha256": "ebbd505fb097585df075efce5c49a7613dbdeec2a3acd68037edf6ed49af8300",
+  "source_reviewed_sha256": "45159a4e31563a5df0b8ece7e6de5dbdeb0432ba6a8510282d474421469a43e2",
+  "before_sha256": "77d1c3a2b9b05547c2141f04100447d341017d5faf15f4d099efcedf61c23566",
+  "after_sha256": "45159a4e31563a5df0b8ece7e6de5dbdeb0432ba6a8510282d474421469a43e2",
+  "frequency_assessment": "254/14,026為特定長者就醫族群長短不一追蹤期間需手術病例比例，不能推算短期出血風險。",
+  "unresolved_questions": [
+    "尚待相關臨床及緊急救護專業獨立審閱。"
+  ],
+  "legal_temporal_checks": []
 }

@@ -1,51 +1,65 @@
 {
   "id": "TW-13-019",
-  "reviewer": "ChatGPT（2026-11-24 AI輔助逐主張核對台灣官方來源、統計口徑與緊急處置；非獨立專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-24",
-  "review_due_at": "2027-02-24",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-019.md",
-  "target_sha256": "1def4ed791ca54167807501c9d799d10320080b879493666e55ebeec1e9d601f",
+  "target_sha256": "c9f951dbd04beb15000df509fdd99f7a01997f7a9af66962471301c76a98dd09",
   "source_ids": [
     "ch13_co_fire2026",
     "ch13_co_hospital",
-    "tw_co_nfa_statistics_2025"
+    "tw_co_nfa_statistics_2025",
+    "cdc_co_guidance_20261230"
   ],
   "source_checks": [
     {
       "source_id": "ch13_co_fire2026",
+      "title": "臺南市消防局：一氧化碳中毒症狀與處置",
       "url": "https://119.tainan.gov.tw/cp.aspx?n=25534&s=17377",
-      "claim": "同一環境多人頭痛、噁心或暈眩時，應先懷疑一氧化碳暴露，先到室外或安全通風處，再撥119；不要為開窗、關設備或拿物品折返。",
-      "supporting_passage": "臺南市消防局說明疑似一氧化碳暴露時應移至室外安全處並求援。",
-      "accessed_at": "2026-11-24",
-      "retrieval_method": "2026-11-24直接閱讀臺南市政府消防局官方網頁正文，核對疑似暴露的症狀提示、撤離和求援順序。"
+      "claim": "同一環境多人頭痛噁心應警覺一氧化碳暴露，移往室外安全處、停止暴露並撥119求援。",
+      "supporting_passage": "依原始來源核對，以下為非逐字摘要。同一環境多人頭痛噁心應警覺一氧化碳暴露，移往室外安全處、停止暴露並撥119求援。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源頁面或原始研究，核對適用範圍。"
     },
     {
       "source_id": "ch13_co_hospital",
+      "title": "臺北榮總：一氧化碳中毒照護",
       "url": "https://ihealth.vghtpe.gov.tw/media/522",
-      "claim": "臺北榮總列出燃氣設備、木炭及車輛廢氣等暴露來源，並提醒可能出現遲發神經學症狀。",
-      "supporting_passage": "公立醫院衛教說明一氧化碳症狀、暴露處置、送醫及治療後神經學追蹤。",
-      "accessed_at": "2026-11-24",
-      "retrieval_method": "2026-11-24直接閱讀臺北榮總健康e點通全文，核對暴露來源、症狀和遲發神經學風險。"
+      "claim": "燃氣設備、木炭和車輛廢氣可造成一氧化碳中毒，部分患者可能出現遲發性神經學症狀。",
+      "supporting_passage": "依原始來源核對，以下為非逐字摘要。燃氣設備、木炭和車輛廢氣可造成一氧化碳中毒，部分患者可能出現遲發性神經學症狀。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源頁面或原始研究，核對適用範圍。"
     },
     {
       "source_id": "tw_co_nfa_statistics_2025",
+      "title": "基隆市政府消防局：轉引消防署114年一氧化碳事故統計",
       "url": "https://www.klfd.klcg.gov.tw/tw/klfd1/2024-311282.html",
-      "claim": "消防署114年（2025）全國行政統計由基隆市消防局轉引，列一氧化碳事故22件、死亡5人、送醫59人；三項單位不同且沒有個人或設備暴露分母。",
-      "supporting_passage": "基隆市消防局公告標明轉引消防署114年統計，分列事故件數、死亡和送醫人數；不能據此計算個人發生率或致死率。",
-      "accessed_at": "2026-11-24",
-      "retrieval_method": "2026-11-24直接閱讀基隆市政府消防局官方公告，核對其轉引來源、統計期間、數值和單位。"
+      "claim": "基隆市消防局於2025年12月31日轉引消防署114年統計：全國22件一氧化碳中毒事故、5人死亡、59人送醫；無燃燒器具使用戶數或暴露分母。",
+      "supporting_passage": "依原始來源核對，以下為非逐字摘要。基隆市消防局於2025年12月31日轉引消防署114年統計：全國22件一氧化碳中毒事故、5人死亡、59人送醫；無燃燒器具使用戶數或暴露分母。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源頁面或原始研究，核對適用範圍。"
+    },
+    {
+      "source_id": "cdc_co_guidance_20261230",
+      "title": "美國CDC：一氧化碳中毒臨床指引",
+      "url": "https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+      "claim": "臨床指引指出一般雙波長血氧機無法準確辨識碳氧血紅素；孕婦需特別評估，出院後應留意遲發神經症狀。",
+      "supporting_passage": "依原始來源核對，以下為非逐字摘要。臨床指引指出一般雙波長血氧機無法準確辨識碳氧血紅素；孕婦需特別評估，出院後應留意遲發神經症狀。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源頁面或原始研究，核對適用範圍。"
     }
   ],
-  "localization_changes": "重排一氧化碳應變，明確先離開疑似危害空間、到安全通風處再撥119；不得停留或折返操作設備、開窗、取物或接近昏迷者。",
-  "review_method": "2026-11-24重讀正文及前次審閱，逐項核對本篇使用的來源、統計分母、求援次序和台灣情境。統計頁面無法直接讀取者明確記錄擷取限制，不以搜尋摘要冒充附件全文。",
+  "localization_changes": "核對撤離優先、一般血氧機限制及孕婦暴露與遲發神經症狀的就醫提醒。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "limits": [
-    "消防署114年（2025）統計由基隆市消防局轉引；事故22件、死亡5人、送醫59人為不同單位，沒有全國人口、相關設備家戶數或暴露時數分母，不能換算個人發生率或事故致死率。",
-    "醫院衛教沒有全國同一定義一氧化碳中毒病例與後續追蹤隊列，不能由事故通報推估遲發神經症狀比例。"
+    "消防署2025年行政統計由基隆消防局轉引22件、5人死亡、59人送醫；無暴露人口或家戶分母，不代表所有暴露。",
+    "處置依現場情況及119派遣員與醫療人員指示。",
+    "尚待急診、相關臨床及緊急救護專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "1def4ed791ca54167807501c9d799d10320080b879493666e55ebeec1e9d601f",
+  "source_reviewed_sha256": "c9f951dbd04beb15000df509fdd99f7a01997f7a9af66962471301c76a98dd09",
   "taiwan_context": "台灣冬季燃氣熱水器、室內燃燒和密閉車庫等暴露情境；以119與消防救援流程優先，避免民眾為關機或搬救昏迷者進入危險空間。",
-  "frequency_assessment": "一氧化碳事件統計只作為災害背景，撤離和求援必須先於查詢數字。",
+  "frequency_assessment": "消防署2025年行政統計由基隆消防局轉引22件、5人死亡、59人送醫；無暴露人口或家戶分母，不代表所有暴露。",
   "statistics_assessed": [
     {
       "topic": "一氧化碳中毒消防事故與傷亡",
@@ -66,8 +80,7 @@
     }
   ],
   "unresolved_questions": [
-    "未找到可估算全台個人發生率的同定義母數；不得由行政事件計數推算個人風險。",
-    "尚未取得獨立專業審閱。"
+    "尚待急診、相關臨床及緊急救護專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -81,7 +94,10 @@
     ]
   },
   "prior_review_sha256": "6d30e64989ecf5baf512b1a25cd63a7d68e5bed2a5979bf7e0e816c662dc9e06",
-  "source_bundle_path": "localization/tw-edition/sources/ch13-co-fire-cold-snake-recheck-20261124.json",
-  "source_bundle_sha256": "d7c5701a98f12d055cb2dbebd7397c74e335fb8a52a61832839b5f8baf14a46b",
-  "review_path": "localization/reviews/TW-13-019.json"
+  "source_bundle_path": "localization/tw-edition/sources/emergency-triage-recheck-20261230.json",
+  "source_bundle_sha256": "616c170708c20bfee1c9f8a2732b796abd2cd9a92903f086f27e7b7850267b07",
+  "review_path": "localization/reviews/TW-13-019.json",
+  "before_sha256": "1def4ed791ca54167807501c9d799d10320080b879493666e55ebeec1e9d601f",
+  "after_sha256": "c9f951dbd04beb15000df509fdd99f7a01997f7a9af66962471301c76a98dd09",
+  "legal_temporal_checks": []
 }

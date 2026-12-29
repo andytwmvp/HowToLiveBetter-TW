@@ -9,8 +9,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from retroactive_audit import validate_recheck_history
+import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
 
@@ -54,21 +54,32 @@ def assert_current_v6_cleanup(testcase, register, review, item, body_sha):
     prior_cleanups = prior_register["reader_copy_cleanups"]
     testcase.assertEqual(register["reader_copy_cleanups"][:len(prior_cleanups)], prior_cleanups)
     testcase.assertNotIn(cleanup, prior_cleanups)
-    validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+    edges = [(old, new, record) for old, new, record in audit._historical_reader_copy_edges(ROOT, item["id"])
+             if new == item and record == cleanup]
+    testcase.assertEqual(len(edges), 1)
+    testcase.assertEqual(digest(edges[0][0]["body"].encode()), cleanup["before_sha256"])
+    testcase.assertEqual(digest(edges[0][1]["body"].encode()), cleanup["after_sha256"])
 
 
 class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime(ROOT)
+        cls.live_runtime = validate_runtime(ROOT)
+        cls.live_item = next(i for i in cls.live_runtime["items"] if i["id"] == "TW-13-020")
+        cls.snapshot_revision = "6a43f624001fca4b63ea9c8f6f1aa7a2294124c2"
+        def snapshot(path, raw=False):
+            data = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(cls.snapshot_revision + ":" + path)], cwd=ROOT)
+            return data if raw else json.loads(data)
+        cls.snapshot = staticmethod(snapshot)
+        cls.runtime = snapshot("localization/tw-edition/runtime.json")
         cls.runtime_items = {item["id"]: item for item in cls.runtime["items"]}
         cls.runtime_sources = {source["id"]: source for source in cls.runtime["sources"]}
-        cls.manifest = read_json("localization/manifest.json")
+        cls.manifest = snapshot("localization/manifest.json")
         cls.manifest_item = next(row for row in cls.manifest["entries"] if row["id"] == "TW-13-020")
-        cls.review = read_json(REVIEW_PATH)
+        cls.review = snapshot(REVIEW_PATH)
         cls.batch = read_json(BATCH_PATH)
         cls.batch_item = cls.batch["items"][0]
-        cls.register = read_json(REGISTER_PATH)
+        cls.register = snapshot(REGISTER_PATH)
         cls.source_bundle = read_json(SOURCE_BUNDLE_PATH)
         cls.history = cls.register["substantive_rechecks"]
         cls.recheck = next(
@@ -98,7 +109,7 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
             ["git", "show", f"{BASE}:{REGISTER_PATH}"], cwd=ROOT, text=True
         ))
         cls.coverage = read_json("localization/tw-edition/coverage.json")
-        cls.publication = publication_report(ROOT, cls.manifest)
+        cls.publication = publication_report(ROOT)
         source_ids = set()
         for path in (ROOT / "localization/tw-edition/sources").glob("*.json"):
             source_ids.update(row[0] for row in json.loads(path.read_text(encoding="utf-8"))["sources"])
@@ -108,7 +119,7 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
         ))
 
     def test_article_hashes_sources_manifest_and_review_match(self):
-        article = (ROOT / ARTICLE_PATH).read_bytes()
+        article = self.snapshot(ARTICLE_PATH, raw=True)
         body = article.decode("utf-8")
         item = self.runtime_items["TW-13-020"]
         body_sha = digest(article)
@@ -120,10 +131,12 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
         self.assertEqual(self.recheck_copy_cleanup["before_sha256"], self.recheck["after_sha256"])
         self.assertEqual(self.recheck_copy_cleanup["after_sha256"], self.copy_cleanup["before_sha256"])
         self.assertEqual(self.copy_cleanup["after_sha256"], body_sha)
-        assert_body_version_matches_review_or_cleanup(self, "TW-13-020", self.recheck["after_sha256"], body_sha)
+        audit.assert_preserved_or_rechecked(self, item, self.live_item)
         assert_current_v6_cleanup(self, self.register, self.review, item, body_sha)
-        validate_recheck_history(ROOT, self.recheck, item)
-        validate_reader_copy_cleanup_history(ROOT, self.copy_cleanup, item)
+        latest = next(r for r in reversed(read_json(REGISTER_PATH)["substantive_rechecks"]) if r["id"] == "TW-13-020")
+        validate_recheck_history(ROOT, latest, self.live_item)
+        # The historical cleanup is checked against its committed snapshot.
+        self.assertEqual(self.copy_cleanup["after_sha256"], body_sha)
         self.assertEqual(item["source_ids"], self.manifest_item["sources"])
         self.assertEqual(item["source_ids"], self.batch_item["source_ids"])
         self.assertEqual(self.manifest_item["status"], "verified")

@@ -11,7 +11,7 @@ def assert_professional_review_pending(testcase, reviewer: str) -> None:
     """Accept equivalent provenance wording while preserving the review boundary."""
     testcase.assertIn("AI", reviewer)
     testcase.assertTrue("專業" in reviewer)
-    testcase.assertTrue("非獨立" in reviewer or "未取得獨立" in reviewer)
+    testcase.assertTrue(any(phrase in reviewer for phrase in ("非獨立", "未取得獨立", "尚待獨立專業審閱")))
 
 
 @lru_cache(maxsize=1)
@@ -185,3 +185,34 @@ def prior_review_snapshot(testcase, item_id: str, rechecked_at: str) -> dict:
     testcase.assertEqual(raw(item["target_path"]).decode(), item["body"])
     audit.assert_preserved_or_rechecked(testcase, item, items[item_id])
     return {"item": item, "review": review, "manifest": manifest, "record": row}
+
+
+def snapshot_before_later_review(testcase, item_id: str, reviewed_at: str) -> dict:
+    """Read the exact committed substantive review, checking its path to today."""
+    import json
+    import subprocess
+
+    items, _ = _current_reader_state()
+    edges = [(item, record) for _old, item, record
+             in audit._historical_recheck_edges(ROOT, item_id)
+             if record["reviewed_at"] == reviewed_at]
+    testcase.assertEqual(len(edges), 1, item_id)
+    item, record = edges[0]
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+    revision = audit._history_register_revision_index(ROOT, head)[
+        audit._register_record_signature("substantive_rechecks", record)]
+
+    def at(path):
+        return subprocess.check_output(["git", "show", f"{revision}:{path}"], cwd=ROOT)
+
+    review_bytes = at(f"localization/reviews/{item_id}.json")
+    review = json.loads(review_bytes)
+    if record.get("review_sha256"):
+        testcase.assertEqual(hashlib.sha256(review_bytes).hexdigest(), record["review_sha256"])
+    testcase.assertEqual(review["source_checks"], record["source_checks"])
+    testcase.assertEqual(hashlib.sha256(item["body"].encode()).hexdigest(), record["after_sha256"])
+    testcase.assertEqual(review["target_sha256"], record["after_sha256"])
+    manifest = next((e for e in json.loads(at("localization/manifest.json"))["entries"]
+                     if e["id"] == item_id), None)
+    audit.assert_preserved_or_rechecked(testcase, item, items[item_id])
+    return {"item": item, "review": review, "manifest": manifest, "record": record}

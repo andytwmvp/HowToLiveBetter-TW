@@ -1,49 +1,95 @@
 {
   "id": "TW-07-010",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；非獨立人工、法律、醫療或社福專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-25",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch07/TW-07-010.md",
-  "target_sha256": "bb80341b8e576221cf21a9f01e0995d8ddfadb0c6ee9293b8b849c9f93cdb4c2",
+  "target_sha256": "ee71853ac786b9904701ef6ad2a96204f21061aadf4899cd8af2f58bd32c72d8",
   "source_checks": [
     {
+      "source_id": "socialaid",
+      "title": "社會救助法：家庭計算、工作收入、遊民及急難救助",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050078",
-      "claim": "社會救助法第18條醫療補助按戶籍地主管機關、資格與地方標準辦理，健保可給付項目不得重複申請。",
-      "supporting_passage": "編者摘要（非逐字引文）：全國法規資料庫現行第18條列低收入戶傷病或嚴重傷病無力負擔的醫療補助，須向戶籍所在地主管機關申請；健保可取得的醫療給付不得依該條重複申請，標準由中央及地方主管機關訂定。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取全國法規資料庫社會救助法第18條及第20條相關內容，核對適用對象、申請地及重複補助限制。"
+      "claim": "社會救助法第17、18、21條分別規範安置、醫療補助及急難救助。",
+      "supporting_passage": "第17條說明不願安置者列冊並提供資訊，第18條規定醫療補助及健保給付排除，第21條規定戶籍地急難救助。此為非逐字摘要。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     },
     {
+      "source_id": "ch07_insurance",
+      "title": "保險法第64及127條：告知義務及已在疾病",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002",
-      "claim": "商業保險依保險契約、告知及已在疾病規定審核，與健保重大傷病資格分開。",
-      "supporting_passage": "編者摘要（非逐字引文）：保險法第64條涉及要保人對書面詢問的告知義務及解除契約條件，第127條處理契約訂立時已在疾病的保險責任；商業保險的條款與健保認定各自判斷。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取全國法規資料庫保險法現行第64條及第127條，核對告知與已在疾病規定，不推定個別保單一定理賠。"
+      "claim": "投保人應對書面詢問據實回答，解除契約權另有條件、因果例外與期間；契約訂立時已在疾病或妊娠的責任依第127條處理，不等於過二年所有既往症均理賠。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。投保人應對書面詢問據實回答，解除契約權另有條件、因果例外與期間；契約訂立時已在疾病或妊娠的責任依第127條處理，不等於過二年所有既往症均理賠。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     },
     {
+      "source_id": "rights_major_scope",
+      "title": "健保署：重大傷病免自行負擔費用範圍",
       "url": "https://www.nhi.gov.tw/ch/cp-6089-0c619-2957-1.html",
-      "claim": "核准且有效期間內的重大傷病證明只對所載傷病或醫師認定相關治療等法定範圍免部分負擔。",
-      "supporting_passage": "編者摘要（非逐字引文）：健保署2026-10-14更新頁列出證明所載病名或醫師認定相關治療、同次門診併行治療及住院併行診療等適用範圍，並記載證明效期；頁面沒有把所有疾病、全部自費項目或生活照顧費用納入。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取健保署重大傷病免自行負擔費用範圍頁正文與2026-10-14更新日期；未讀9月30日罕病附件，未據此判斷個案資格。"
+      "claim": "2026-10-14更新頁實讀正文；證明及相關治療、同次同醫師併行治療、住院併行等法定範圍，非所有自費／所有其他診次免費；未讀9-30罕病附件。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。2026-10-14更新頁實讀正文；證明及相關治療、同次同醫師併行治療、住院併行等法定範圍，非所有自費／所有其他診次免費；未讀9-30罕病附件。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
+    },
+    {
+      "source_id": "nhi_major_discharge_refund_20261230",
+      "title": "健保署：出院後核准重大傷病的退費方式",
+      "url": "https://www.nhi.gov.tw/ch/cp-13696-14eb4-2957-1.html",
+      "claim": "出院後始確診並據以申請獲准者，符合範圍可申請核退當次住院及相關門診部分負擔；自門急診當日或出院日起6個月內向就醫院所轄區業務組申請。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。出院後始確診並據以申請獲准者，符合範圍可申請核退當次住院及相關門診部分負擔；自門急診當日或出院日起6個月內向就醫院所轄區業務組申請。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
+    },
+    {
+      "source_id": "nhi_selfpay_rights_20261230",
+      "title": "健保署：特約院所收取自費的就醫權益",
+      "url": "https://www.nhi.gov.tw/ch/cp-5173-4f8ce-2738-1.html",
+      "claim": "自費或差額選項應說明費用及療效差異並給予考慮時間；可要求列品項、代碼、數量、單價及金額的同意書與收據。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。自費或差額選項應說明費用及療效差異並給予考慮時間；可要求列品項、代碼、數量、單價及金額的同意書與收據。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     }
   ],
-  "localization_changes": "實質核對健保重大傷病免部分負擔範圍；移除誤連到住院費用核退頁的引用，改用2026-10-14更新的現行範圍頁，並補上可用臺灣個人負擔率資料不足界線。",
-  "review_method": "逐項讀取官方法規、主管機關服務頁及統計資料；各來源的頁面日期、統計範圍、PDF文字層或可見正文限制分別記載。行政統計不當作個人發生機率；AI來源核對不等於專業簽證。",
+  "localization_changes": "補充出院後確診的核退條件與期限，並說明自費選項知情及收據。",
+  "review_method": "2026-12-30核對主管機關服務頁、法規及方案；來源摘要為非逐字引文。",
   "limits": [
-    "健保署重大傷病範圍頁更新日期為2026年10月14日；未讀9月30日罕病名單附件，不以本文判斷個人重大傷病資格。",
-    "健保免部分負擔範圍與商業保險、地方醫療補助及醫療自費各有不同規範；本文不估算個案費用或核准機率。",
-    "未取得臺灣醫療財務困難的可比較全國分母或專業研究，故不提供個人風險率。",
-    "AI輔助核對政府頁面與法規，非獨立醫療、健保、保險或法律專業簽證。",
-    "重大傷病免部分負擔的範圍須看核准證明、有效期間及醫師判定，並非所有就醫都適用；商業保險仍按保單條款審核，和健保資格不同。院內社工協助也不保證每筆費用都有補助。留存診斷、費用明細、收據與申請紀錄；不確定的費用或治療選項請直接向醫療團隊與健保窗口確認。"
+    "資格、給付、費用與核退須依個案及適用日期審認。",
+    "尚待社會福利、健保或醫療及法律專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "5b873937c24e4869ee5411fba7af136f31e10604291c2eb1cf0da6bc1371a0a4",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "5b873937c24e4869ee5411fba7af136f31e10604291c2eb1cf0da6bc1371a0a4",
-    "after_sha256": "bb80341b8e576221cf21a9f01e0995d8ddfadb0c6ee9293b8b849c9f93cdb4c2",
-    "before_reader_sha256": "42ff6329a5909a072e3d5e81ed6dc1a547b973aa0ecc6a28656b54499f864d22",
-    "after_reader_sha256": "339a1ee5def6747853c23f69192d32a7a8e7ac76e7e89f581d1462b04c0cac09"
+  "source_reviewed_sha256": "ee71853ac786b9904701ef6ad2a96204f21061aadf4899cd8af2f58bd32c72d8",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社會福利、健保或醫療及法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業獨立審閱。"
+  },
+  "before_sha256": "bb80341b8e576221cf21a9f01e0995d8ddfadb0c6ee9293b8b849c9f93cdb4c2",
+  "after_sha256": "ee71853ac786b9904701ef6ad2a96204f21061aadf4899cd8af2f58bd32c72d8",
+  "source_ids": [
+    "socialaid",
+    "ch07_insurance",
+    "rights_major_scope",
+    "nhi_major_discharge_refund_20261230",
+    "nhi_selfpay_rights_20261230"
+  ],
+  "frequency_assessment": "重大傷病證明數與財務困難人數不同，缺乏可配對的全國分母。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待社會福利、健保或醫療及法律專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/medical-assistance-recheck-20261230.json",
+  "source_bundle_sha256": "25c6af08a88bf3eab0a25f57a68f25f26fc914f3151fa11ad6ba803a9727e66b",
+  "legal_temporal_checks": [],
+  "legal_date_assessment": {
+    "checked_at": "2026-12-30",
+    "assessment": "依主管機關現行服務說明及法規核對。",
+    "promulgated_at": null,
+    "effective_at": null
   }
 }
