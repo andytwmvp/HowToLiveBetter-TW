@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup, historical_review_snapshot
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -97,7 +97,7 @@ class Ch07BasicRightsRecheckTests(unittest.TestCase):
                     cwd=ROOT,
                 )
                 old_item = next(row for row in old_runtime["items"] if row["id"] == item_id)
-                body = (ROOT / item["target_path"]).read_bytes()
+                body = subprocess.check_output(["git", "show", f"{RECHECK_BASE}:{item['target_path']}"], cwd=ROOT)
                 digest = hashlib.sha256(body).hexdigest()
 
                 self.assertEqual(git_history.rewritten_revision(record["prior_revision"]), BASE)
@@ -132,7 +132,7 @@ class Ch07BasicRightsRecheckTests(unittest.TestCase):
                     self.assertIn("非逐字引文", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
-                audit.validate_recheck_history(ROOT, record, item)
+                historical_review_snapshot(self, item_id, "2026-10-26", record)
 
         retired = {
             row["id"]: row

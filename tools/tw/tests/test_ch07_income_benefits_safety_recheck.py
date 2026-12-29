@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup, historical_review_snapshot
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -80,7 +80,7 @@ class Ch07IncomeBenefitsSafetyRecheckTests(unittest.TestCase):
                 review = read(f"localization/reviews/{item_id}.json")
                 prior_review = subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
-                body_bytes = (ROOT / item["target_path"]).read_bytes()
+                body_bytes = subprocess.check_output(["git", "show", f"{RECHECK_BASE}:{item['target_path']}"], cwd=ROOT)
                 body_sha = hashlib.sha256(body_bytes).hexdigest()
                 old_item = next(value for value in old_runtime["items"] if value["id"] == item_id)
 
@@ -105,7 +105,7 @@ class Ch07IncomeBenefitsSafetyRecheckTests(unittest.TestCase):
                     self.assertIn("非逐字引文", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
-                audit.validate_recheck_history(ROOT, row, item)
+                historical_review_snapshot(self, item_id, "2026-10-26", row)
 
     def test_statistics_keep_period_units_and_denominator_limits(self):
         evidence = read("localization/ch07-benefits-safety-recheck-20261026.json")
