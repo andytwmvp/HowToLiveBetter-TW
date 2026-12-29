@@ -1,16 +1,16 @@
 {
   "id": "TW-29-003",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-28",
-  "review_due_at": "2027-03-28",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch29/TW-29-003.md",
-  "target_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9",
-  "source_reviewed_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9",
-  "before_sha256": "b99d8f80d32977833b439c1186e0735099f05ff2a9955b95b6c6e889b6872520",
-  "after_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9",
-  "source_bundle_path": "localization/tw-edition/sources/employment-access-support-20261228.json",
-  "source_bundle_sha256": "381ce8a869e3dd2be1a2018f215fdcdb2cd1b7a74101c73daacb2b0c30f59a61",
+  "target_sha256": "71f8a7bf2ce463ff68b61b3a80106f68b70905b018da887b9cae6c1f8aa80fd7",
+  "source_reviewed_sha256": "71f8a7bf2ce463ff68b61b3a80106f68b70905b018da887b9cae6c1f8aa80fd7",
+  "before_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9",
+  "after_sha256": "71f8a7bf2ce463ff68b61b3a80106f68b70905b018da887b9cae6c1f8aa80fd7",
+  "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
+  "source_bundle_sha256": "7e1589b8d605fdf87a82f656bbd4383c21f69983c7b0e16776ee826dcf913040",
   "source_checks": [
     {
       "source_id": "job_old_20261228",
@@ -56,12 +56,30 @@
       "supporting_passage": "編者依來源相關段落整理之語意摘要：離職後依適法身分投保，無其他適用身分或可依附對象時至戶籍地公所。",
       "accessed_at": "2026-12-28",
       "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "employment_insurance_age_faq_20261230",
+      "url": "https://www.mol.gov.tw/media/pvoj102c/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%96%B0%E5%88%B6q-a.pdf#page=13",
+      "claim": "第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+      "supporting_passage": "編者摘要（非逐字引文）：第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+    },
+    {
+      "source_id": "employment_insurance_effective_order_2026",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+      "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+      "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
     }
   ],
-  "localization_changes": "核對臺灣就業、照護支持與身障考照條件，補充求助及申請方式。",
-  "review_method": "重讀原題並核對指定官方來源。",
+  "localization_changes": "補充提早就業獎助新舊比例及條件，核對65歲加保上限取消與老年給付排除。",
+  "review_method": "核對現行與修正前條文、施行令及勞動部問答，區分投保資格、給付與跨年適用。",
   "limits": [
-    "個案資格與服務須由主管機關或專業人員確認。"
+    "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+    "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+    "尚待獨立就業保險法律與社會保險專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "9862644e56b957f0306ca5916ec3890304bcf66dc935c0925be2cb895f7c9b63",
@@ -70,21 +88,26 @@
     "job_order_20261228",
     "loss_job11",
     "loss_job25",
-    "nhi_job_20261228"
+    "nhi_job_20261228",
+    "employment_insurance_age_faq_20261230",
+    "employment_insurance_effective_order_2026"
   ],
-  "frequency_assessment": "失業給付資格依個人投保及離職情形審查，申請件數不能代表個人失業機率。",
+  "frequency_assessment": "行政核付件數無符合資格人口分母，不能推算個人失業或獲領機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關醫療、心理或法律專業人員依適用範圍獨立審閱。"
+    "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+    "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+    "尚待獨立就業保險法律與社會保險專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "相關醫療、心理或法律"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "needed": [
+      "就業保險法律",
+      "社會保險"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -106,22 +129,15 @@
   },
   "legal_temporal_checks": [
     {
-      "source_id": "loss_job11",
+      "source_id": "employment_insurance_effective_order_2026",
       "published_at": "2026-12-02",
       "effective_at": "2027-01-01",
-      "scope": "第11條修正；現行十四日另見修正前條文"
-    },
-    {
-      "source_id": "loss_job25",
-      "published_at": "2026-12-02",
-      "effective_at": "2027-01-01",
-      "scope": "第25條修正"
-    },
-    {
-      "source_id": "job_order_20261228",
-      "published_at": "2026-12-16",
-      "effective_at": "2027-01-01",
-      "scope": "行政院施行日期令"
+      "scope": "12月16日行政院令指定施行日；就保資格與給付規定。"
     }
-  ]
+  ],
+  "prior_revision": "3ebc7ac947698370f431628c558d173694583ae9",
+  "prior_review_sha256": "259512d852ebc03405cdba32bcc53bc64128466aadfaeb4d6ad3bd981aa59329",
+  "prior_reviewed_at": "2026-12-28",
+  "prior_review_due_at": "2027-03-28",
+  "prior_source_reviewed_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9"
 }
