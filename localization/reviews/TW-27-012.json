@@ -2,36 +2,36 @@
   "id": "TW-27-012",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-18",
-  "review_due_at": "2027-03-18",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch27/TW-27-012.md",
-  "target_sha256": "2427967d51c49198fb9f5c8ade7976e7820365ebe98a46ec8fb13156fbaae8cb",
-  "source_reviewed_sha256": "2427967d51c49198fb9f5c8ade7976e7820365ebe98a46ec8fb13156fbaae8cb",
-  "before_sha256": null,
-  "after_sha256": "2427967d51c49198fb9f5c8ade7976e7820365ebe98a46ec8fb13156fbaae8cb",
-  "source_bundle_path": "localization/tw-edition/sources/newborn-registration-20261218.json",
-  "source_bundle_sha256": "6dbb15c95a5292175051bba599cb10ec7e5f0eff7218b25ba970a3a1a38813ab",
+  "target_sha256": "3f30f24cdabb4f4ffe643187cc0fbba0e0f59c16c625ffcbdf609dabd245b2ed",
+  "source_reviewed_sha256": "3f30f24cdabb4f4ffe643187cc0fbba0e0f59c16c625ffcbdf609dabd245b2ed",
+  "before_sha256": "2427967d51c49198fb9f5c8ade7976e7820365ebe98a46ec8fb13156fbaae8cb",
+  "after_sha256": "3f30f24cdabb4f4ffe643187cc0fbba0e0f59c16c625ffcbdf609dabd245b2ed",
+  "source_bundle_path": "localization/tw-edition/sources/birth-registration-cosmetic-20261229.json",
+  "source_bundle_sha256": "4b891fe739a6ccb61cea1c87d9907341f7fe64241b61787b6092b827f1999e9d",
   "source_checks": [
     {
       "source_id": "tw_nbc_ris",
       "title": "內政部戶政司：出生登記申辦須知",
       "url": "https://www.ris.gov.tw/documents/html/2/3/1/379.html",
       "claim": "列出申請人、出生證明書留存及應備文件。",
-      "supporting_passage": "編者摘要：列出申請人、出生證明書留存及應備文件。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關法規及服務說明相關段落。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：列出申請人、出生證明書留存及應備文件。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "tw_nbc_moi",
-      "title": "內政部：如何申請出生證明書",
-      "url": "https://www.moi.gov.tw/News_toggle3.aspx?PageSize=30&_CSN=1632&n=8360&page=5&sms=9015",
-      "claim": "說明原開立院所及戶政檔存影本的申請方式。",
-      "supporting_passage": "編者摘要：說明原開立院所及戶政檔存影本的申請方式。",
-      "accessed_at": "2026-12-18",
-      "retrieval_method": "直接閱讀主管機關法規及服務說明相關段落。"
+      "source_id": "birth_hhr_correction",
+      "title": "內政部戶政司：更正登記",
+      "url": "https://www.ris.gov.tw/documents/html/2/3/6/393.html",
+      "claim": "戶籍申報錯誤更正須提出證明文件；出生年月日更正另有文件日期限制。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：戶籍申報錯誤更正須提出證明文件；出生年月日更正另有文件日期限制。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依臺灣出生登記、健保與新生兒篩檢制度獨立撰寫。",
+  "localization_changes": "補充已登記後更正出生年月日的證明限制，移除無法直接定位的舊網頁。",
   "review_method": "重讀原題，核對主管機關服務說明及現行法規，尚未取得獨立專業審閱。",
   "limits": [
     "出生證明書由接生院所開立，實際費用與補發時間須向院所確認。"
@@ -40,9 +40,9 @@
   "upstream_text_sha256": "041fc4d28bec6169749725dd3030a59166c8dcf96a9c71461d901354a3a88283",
   "source_ids": [
     "tw_nbc_ris",
-    "tw_nbc_moi"
+    "birth_hhr_correction"
   ],
-  "frequency_assessment": "出生證明書由接生院所開立，實際費用與補發時間須向院所確認。",
+  "frequency_assessment": "更正登記所需文件為行政規定，沒有據此推算出生證明錯誤發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關臨床或法律專業人員獨立審閱。"
@@ -65,13 +65,14 @@
     "original_question": "出院前把《出生醫學證明》辦掉，名字提前想好、別寫錯字",
     "reader_content_decision": "領取出生證明書時核對資料，發現錯誤先聯絡開立院所",
     "excluded_original_content": "不套用外地法規或未經查證的情況。",
-    "reason": "依臺灣實際服務與風險調整。"
+    "reason": "區分院所開立證明與戶政登記更正，避免自行修改文件。"
   },
   "cost_time_benefit_assessment": "費用、時程及資格依主管機關說明，院所行政費用須個別確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-18",
-    "assessment": "戶籍法第48條依現行條文；2026年7月1日起新生兒公費篩檢擴增至22項。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
