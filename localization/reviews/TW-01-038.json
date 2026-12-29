@@ -2,13 +2,13 @@
   "id": "TW-01-038",
   "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-16",
-  "review_due_at": "2027-03-16",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch01/TW-01-038.md",
-  "target_sha256": "d3da9a03115262edac88c19978d6d112f8e71740ca09970d44513e616c2b4b87",
-  "source_reviewed_sha256": "d3da9a03115262edac88c19978d6d112f8e71740ca09970d44513e616c2b4b87",
-  "before_sha256": "4238b7b002cedd38a0082be361aa6796abd8dae7980198cc66c6bca65f2fd03a",
-  "after_sha256": "d3da9a03115262edac88c19978d6d112f8e71740ca09970d44513e616c2b4b87",
+  "target_sha256": "4c3d7df36caaa8ccfd8d87b9efc893fafc34d0cbce0ec2190ff79eaa6e546bbb",
+  "source_reviewed_sha256": "4c3d7df36caaa8ccfd8d87b9efc893fafc34d0cbce0ec2190ff79eaa6e546bbb",
+  "before_sha256": "d3da9a03115262edac88c19978d6d112f8e71740ca09970d44513e616c2b4b87",
+  "after_sha256": "4c3d7df36caaa8ccfd8d87b9efc893fafc34d0cbce0ec2190ff79eaa6e546bbb",
   "source_checks": [
     {
       "source_id": "ch01_prep_cdc_resources",
@@ -32,10 +32,10 @@
       "source_id": "ch01_prep_guideline_2025",
       "title": "台灣愛滋病學會：第三版PrEP使用指引（疾管署提供）",
       "url": "https://www.cdc.gov.tw/Uploads/4d8e6888-b89e-4596-a78e-9a49b9a5bda5.pdf",
-      "claim": "使用前評估HIV、腎功能、肝炎、用藥與懷孕；口服用藥定期HIV檢查；不同藥物及使用方式適用族群不同，B肝須注意停藥追蹤。",
-      "supporting_passage": "來源內容摘要：使用前評估HIV、腎功能、肝炎、用藥與懷孕；口服用藥定期HIV檢查；不同藥物及使用方式適用族群不同，B肝須注意停藥追蹤。",
-      "accessed_at": "2026-12-16",
-      "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+      "claim": "第三版第3.2、5.3.3及5.3.4節區分TDF/FTC依需求、TAF/FTC每日使用與B肝追蹤；適用族群須由醫師評估。",
+      "supporting_passage": "第12、39至41頁說明依需求使用限TDF/FTC、單次與連續事件的後續服藥；第42至45頁說明B肝評估及停藥追蹤。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "下載並閱讀第三版第12、17、39至45頁及第33至36頁適用性評估。"
     },
     {
       "source_id": "ch01_prep_public_20261120",
@@ -63,13 +63,22 @@
       "supporting_passage": "來源內容摘要：1151126自費名冊提供服務院所，時段依機構公告，未列即時名額或價格。",
       "accessed_at": "2026-12-16",
       "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+    },
+    {
+      "source_id": "ch01_prep_cdc_dosing_20261229",
+      "title": "疾管署：認識PrEP",
+      "url": "https://www.cdc.gov.tw/Category/QAPage/PGwKHMNjHuzGO9hgvJKK4w",
+      "claim": "每日及依需求使用須與醫師討論，依需求須完成服藥後24及48小時的劑量。",
+      "supporting_passage": "疾管署問答說明事前2至24小時及首次服藥後24與48小時的安排，並提醒不能只服事前一次。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀疾管署認識PrEP問答。"
     }
   ],
-  "localization_changes": "核對疾管署公費及自費名冊最新版本與資格，保留PEP緊急就醫分流，移除易被誤解為個人風險的診斷數快照。",
+  "localization_changes": "依台灣第三版指引補充每日與依需求方案的藥品及適用性、後續服藥和B肝停藥追蹤；保留醫師評估與暴露後就醫分流。",
   "review_method": "重讀原題、正文及既有審閱，逐項核對來源與適用範圍。",
   "limits": [
-    "HIV行政診斷數沒有個人暴露及PrEP使用分母，無法估計個人暴露風險或臺灣使用者保護率。",
-    "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+    "缺乏可配對台灣PrEP方案與新感染結果的全國分母；指引族群與證據強度不同，個別用藥須由醫師評估。",
+    "尚待感染醫學與性健康專業獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "deac6d5100e373ab72084a3ee509bccc07c5b91e2b4ffce5e0ea063a39bf0361",
@@ -79,13 +88,13 @@
     "ch01_prep_guideline_2025",
     "ch01_prep_public_20261120",
     "hiv_pep_cdc_2026",
-    "ch01_prep_selfpay_20261126"
+    "ch01_prep_selfpay_20261126",
+    "ch01_prep_cdc_dosing_20261229"
   ],
-  "frequency_assessment": "HIV行政診斷數沒有個人暴露及PrEP使用分母，無法估計個人暴露風險或臺灣使用者保護率。",
+  "frequency_assessment": "缺乏可配對台灣PrEP方案與新感染結果的全國分母；指引族群與證據強度不同，個別用藥須由醫師評估。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業人員獨立審閱。",
-    "HIV行政診斷數沒有個人暴露及PrEP使用分母，無法估計個人暴露風險或臺灣使用者保護率。"
+    "尚待感染醫學與性健康專業獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -105,6 +114,6 @@
     "checked_at": "2026-12-16",
     "assessment": "適用規範之公告及施行日期依正文與來源所列；個別給付由院所確認。"
   },
-  "source_bundle_path": "localization/tw-edition/sources/ch01-prep-bone-gastric-recheck-20261216.json",
-  "source_bundle_sha256": "72c00aef1d4e4543a76ee097592b59589a8867de630cb3a490ae4801f0e561f7"
+  "source_bundle_path": "localization/tw-edition/sources/ch01-prep-dosing-20261229.json",
+  "source_bundle_sha256": "690cbd9b1a922196b890b886f3100c59f35c218a52107d8a950dcd9af1a672b1"
 }

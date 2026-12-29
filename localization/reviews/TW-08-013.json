@@ -2,36 +2,45 @@
   "id": "TW-08-013",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch08/TW-08-013.md",
-  "target_sha256": "f33782b98804debd1686673604faea75aef3fbb53ef7b88c0a2c2f16d86acc28",
-  "source_reviewed_sha256": "f33782b98804debd1686673604faea75aef3fbb53ef7b88c0a2c2f16d86acc28",
-  "before_sha256": null,
-  "after_sha256": "f33782b98804debd1686673604faea75aef3fbb53ef7b88c0a2c2f16d86acc28",
-  "source_bundle_path": "localization/tw-edition/sources/final-ch08-20261219.json",
-  "source_bundle_sha256": "9eed60d1f146dc97d3a826e31cf47d8ee86e28d65ab97c8c6f3e1130cfe8930e",
+  "target_sha256": "9ff1f40715419dbdbdeea32fa8e2f61dded284cb2a2b02bfbff3234b8dc20441",
+  "source_reviewed_sha256": "9ff1f40715419dbdbdeea32fa8e2f61dded284cb2a2b02bfbff3234b8dc20441",
+  "before_sha256": "f33782b98804debd1686673604faea75aef3fbb53ef7b88c0a2c2f16d86acc28",
+  "after_sha256": "9ff1f40715419dbdbdeea32fa8e2f61dded284cb2a2b02bfbff3234b8dc20441",
+  "source_bundle_path": "localization/tw-edition/sources/violence-organ-safety-20261229.json",
+  "source_bundle_sha256": "4f3333c11929c6f208894254c5faa685f0f8f2ff8a01d8273ad7f36cb3242d23",
   "source_checks": [
     {
       "source_id": "rights_public185",
       "title": "刑法第185條：公眾往來安全",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=185&pcode=C0000001",
       "claim": "妨害公眾往來安全的刑責須符合條文要件。",
-      "supporting_passage": "編者摘要：妨害公眾往來安全的刑責須符合條文要件。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：妨害公眾往來安全的刑責須符合條文要件。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "rights_homicide271",
       "title": "刑法第271條：故意殺人",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=271&pcode=C0000001",
       "claim": "故意殺人及其未遂有刑事責任。",
-      "supporting_passage": "編者摘要：故意殺人及其未遂有刑事責任。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：故意殺人及其未遂有刑事責任。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "police_violence_20261229",
+      "title": "警政署：110報案",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?fpid=fp_suigtuj2mvf9svm9&id=1048&module=artwebsite&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950",
+      "claim": "有急難或影響治安情事可撥110或聯絡所在地警察勤務指揮中心。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：有急難或影響治安情事可撥110或聯絡所在地警察勤務指揮中心。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣法律及求助服務獨立撰寫。",
+  "localization_changes": "修正錯字，避免將所有公共場所暴力概括為同一罪名，保留撤離求援。",
   "review_method": "核對原題、現行法規與主管機關資訊。",
   "limits": [
     "個案責任與救濟須依事證確認。"
@@ -40,9 +49,10 @@
   "upstream_text_sha256": "672221334e1a1a76c12eb388864bfb31bd1de7b1ccea1b4f73ce40e5dcea758e",
   "source_ids": [
     "rights_public185",
-    "rights_homicide271"
+    "rights_homicide271",
+    "police_violence_20261229"
   ],
-  "frequency_assessment": "未取得可代表全台個人風險的發生率，不自行推估。",
+  "frequency_assessment": "刑法罪名有不同構成要件，無法由公共場所報案總數推算個人遭遇暴力的機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待法律專業審閱。"
@@ -65,13 +75,14 @@
     "original_question": "再恨也別對不相干的人下手：駕車衝撞人群、在公共場所行兇按以危險方法危害公共安全定罪，起刑三年，死了人十年起步、最高死刑",
     "reader_content_decision": "公共場所發生暴力時先撤離求援",
     "excluded_original_content": "不套用外地制度及概括法律結論。",
-    "reason": "依台灣現行制度調整。"
+    "reason": "依刑法第185、271條及警政署求援方式核對。"
   },
   "cost_time_benefit_assessment": "及早保存資料與確認期限有助維護權益。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

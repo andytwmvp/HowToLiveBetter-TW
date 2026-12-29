@@ -2,27 +2,36 @@
   "id": "TW-08-046",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch08/TW-08-046.md",
-  "target_sha256": "eef0553f14589cb1f944d5b3ad006f4f82d3c689234638375d4bd964531dd79d",
-  "source_reviewed_sha256": "eef0553f14589cb1f944d5b3ad006f4f82d3c689234638375d4bd964531dd79d",
-  "before_sha256": null,
-  "after_sha256": "eef0553f14589cb1f944d5b3ad006f4f82d3c689234638375d4bd964531dd79d",
-  "source_bundle_path": "localization/tw-edition/sources/final-ch08-20261219.json",
-  "source_bundle_sha256": "9eed60d1f146dc97d3a826e31cf47d8ee86e28d65ab97c8c6f3e1130cfe8930e",
+  "target_sha256": "84bece7e02deb957491f37dd6900af46c9eda8123f85110045dd44e0bac04b3c",
+  "source_reviewed_sha256": "84bece7e02deb957491f37dd6900af46c9eda8123f85110045dd44e0bac04b3c",
+  "before_sha256": "eef0553f14589cb1f944d5b3ad006f4f82d3c689234638375d4bd964531dd79d",
+  "after_sha256": "84bece7e02deb957491f37dd6900af46c9eda8123f85110045dd44e0bac04b3c",
+  "source_bundle_path": "localization/tw-edition/sources/violence-organ-safety-20261229.json",
+  "source_bundle_sha256": "4f3333c11929c6f208894254c5faa685f0f8f2ff8a01d8273ad7f36cb3242d23",
   "source_checks": [
     {
-      "source_id": "rights_burglary",
-      "title": "宜蘭縣警察局：竊盜現場處理",
-      "url": "https://ilcpbjs.e-land.gov.tw/News_Content.aspx?n=7762&s=280584",
-      "claim": "遭遇竊盜或發現可疑情況可撥110請警方協助。",
-      "supporting_passage": "編者摘要：遭遇竊盜或發現可疑情況可撥110請警方協助。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+      "source_id": "police_home_safety_20261229",
+      "title": "新北市警察局樹林分局：家宅安全",
+      "url": "https://www.shulin.police.ntpc.gov.tw/cp-1303-1179-20.html",
+      "claim": "外出發現侵入跡象時先報警並待警方到場，家宅遭竊後避免觸動現場物品。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：外出發現侵入跡象時先報警並待警方到場，家宅遭竊後避免觸動現場物品。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "police_violence_20261229",
+      "title": "警政署：110報案",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?fpid=fp_suigtuj2mvf9svm9&id=1048&module=artwebsite&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950",
+      "claim": "有急難或影響治安情事可撥110或聯絡所在地警察勤務指揮中心。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：有急難或影響治安情事可撥110或聯絡所在地警察勤務指揮中心。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣法律及求助服務獨立撰寫。",
+  "localization_changes": "補回日常門窗與門禁防護，強化等待警方及保留跡證步驟。",
   "review_method": "核對原題、現行法規與主管機關資訊。",
   "limits": [
     "個案責任與救濟須依事證確認。"
@@ -30,9 +39,10 @@
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "0750dd3f31f010dee5d25d487e98cbab8de872193da9d7b04133c5683a8601ce",
   "source_ids": [
-    "rights_burglary"
+    "police_home_safety_20261229",
+    "police_violence_20261229"
   ],
-  "frequency_assessment": "未取得可代表全台個人風險的發生率，不自行推估。",
+  "frequency_assessment": "警方受理竊盜案件數與個別住宅遭竊機率不同；缺乏住戶暴露及未報案資料時不推估。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待法律專業審閱。"
@@ -55,13 +65,14 @@
     "original_question": "給門窗裝好鎖、門外裝一盞感應燈，出門真的鎖上：防入室盜竊靠這幾樣，單裝一個報警器看不出用",
     "reader_content_decision": "住宅遭竊先確保人身安全並報案",
     "excluded_original_content": "不套用外地制度及概括法律結論。",
-    "reason": "依台灣現行制度調整。"
+    "reason": "依新北市警察局家宅安全及警政署110報案資訊核對。"
   },
   "cost_time_benefit_assessment": "及早保存資料與確認期限有助維護權益。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
