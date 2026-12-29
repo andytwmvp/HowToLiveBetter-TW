@@ -1,12 +1,108 @@
 {
   "id": "TW-17-008",
-  "reviewer": "ChatGPT（AI輔助臺灣官方法規與服務資料核對，非獨立醫師、律師、社工或金融專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-01",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch17/TW-17-008.md",
-  "target_sha256": "e8f7c3167f109f8dba344f2602f8c6501f5a6e373030b9cca854018f590a21ae",
+  "target_sha256": "bd429c7b9970c6d58fd9e295696bc1f556c51d4e51a1d90b364c9a8c6bf60213",
   "source_checks": [
+    {
+      "url": "https://www.mohw.gov.tw/dl-100619-d08f6862-e9f4-48be-99cb-a79d0bb0b2f9.html",
+      "claim": "壓傷風險、皮膚檢查、清潔乾爽、適當擺位及移位避免拖拉。",
+      "supporting_passage": "衛福部手冊第163頁說明姿勢、醫材、潮濕和移位剪力風險，以及適當擺位、皮膚檢查與清潔乾爽原則；不提供全國發生率或個案處方。",
+      "accessed_at": "2026-11-01",
+      "retrieval_method": "2026-11-01讀取衛福部PDF第163頁相關段落；非發生率研究或個案處方。"
+    },
+    {
+      "url": "https://1966.gov.tw/LTC/cp-6533-70777-207.html",
+      "claim": "長照等級、申請、兩組輔具額度及部分負擔。",
+      "supporting_passage": "官網列長照需要等級2至8及1966、地方申請方式；輔具額度表列第一組每3年4萬元、第二組每3年6萬元，並說明115年7月1日起實施與三類身分部分負擔。",
+      "accessed_at": "2026-11-01",
+      "retrieval_method": "2026-11-01直接讀取衛福部1966相關段落。"
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070059",
+      "claim": "智慧床、床墊或氣墊床需符合附表功能與甲類評估；第一組轉第二組及超額自付限制。",
+      "supporting_passage": "第10、15、20、22條和附表四之一EI04列有組別轉換、額度、自費與需經評估的床及床墊功能規格；不是所有一般床墊都符合給付。",
+      "accessed_at": "2026-11-01",
+      "retrieval_method": "2026-11-01讀取法規條文及附表四之一EI04；不把一般床墊視為皆可申請。"
+    },
+    {
+      "url": "https://www.mohw.gov.tw/cp-2704-87062-1.html",
+      "claim": "智慧輔具全租賃額度、二擇一、評估申請程序及居家照顧床類。",
+      "supporting_passage": "衛福部公告說明第二組自2026年7月1日起採全租賃、每3年最高6萬元（居家改善最高2萬元），與第一組二擇一，並須等級2以上及甲類評估。",
+      "accessed_at": "2026-11-01",
+      "retrieval_method": "2026-11-01實讀衛福部公告主文；品項以當期清單及地方特約為準。"
+    },
+    {
+      "url": "https://www.internationalguideline.com/repositioning",
+      "claim": "減壓床面不能取代變換姿勢；翻身間隔個別化；R7的2或3小時為有條件、極低確定性建議。",
+      "supporting_passage": "國際指引第四版R1、R5及R7指出減壓床面不能完全取代變換姿勢，翻身間隔須依個人活動、皮膚、病況、舒適及床面調整；特定情況2或3小時建議的證據確定性極低。",
+      "accessed_at": "2026-11-01",
+      "retrieval_method": "2026-11-01實讀國際指引第四版R1、R5、R7與證據確定性；不是臺灣居家發生率。"
+    },
+    {
+      "source_id": "pressure_assessment_2026",
+      "title": "國際壓傷指引：皮膚與組織評估",
+      "url": "https://www.internationalguideline.com/assessment",
+      "claim": "2026年指引STA1及居家照護段落說明比較周邊或對側皮膚、溫度、硬度與疼痛；膚色較深時不能只看發紅。",
+      "supporting_passage": "【公開來源適用範圍】2026年指引STA1及居家照護段落說明比較周邊或對側皮膚、溫度、硬度與疼痛；膚色較深時不能只看發紅。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+    },
+    {
+      "source_id": "pressure_nhs_2023",
+      "title": "英國NHS：壓瘡症狀與就醫警訊",
+      "url": "https://www.nhs.uk/conditions/pressure-sores/",
+      "claim": "症狀與緊急就醫段落列出局部發熱腫脹、變色、流膿、發燒及加劇的疼痛；不同膚色的變色表現可能不同。",
+      "supporting_passage": "【公開來源適用範圍】症狀與緊急就醫段落列出局部發熱腫脹、變色、流膿、發燒及加劇的疼痛；不同膚色的變色表現可能不同。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀公開來源，核對適用範圍。"
+    }
+  ],
+  "localization_changes": "補充不同膚色早期壓力損傷的觀察方式與感染警訊，強調比較皮膚溫度、質地與疼痛，避免只等發紅。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
+  "limits": [
+    "尚無可代表全臺居家照護者、分期與追蹤期間一致的發生率；醫院與機構指標不能直接推算個人風險。",
+    "症狀與用藥安排仍須由醫療團隊個別評估。",
+    "仍需獨立醫療或護理專業審閱。"
+  ],
+  "source_reviewed_sha256": "bd429c7b9970c6d58fd9e295696bc1f556c51d4e51a1d90b364c9a8c6bf60213",
+  "before_sha256": "e8f7c3167f109f8dba344f2602f8c6501f5a6e373030b9cca854018f590a21ae",
+  "after_sha256": "bd429c7b9970c6d58fd9e295696bc1f556c51d4e51a1d90b364c9a8c6bf60213",
+  "source_ids": [
+    "ch17_ltc",
+    "care_reposition",
+    "mohw_homecare_pressure",
+    "ch17_ltc_allowance_2026",
+    "ltc_device_rule_2026",
+    "ltc_smart_assistive_2026",
+    "pressure_assessment_2026",
+    "pressure_nhs_2023"
+  ],
+  "frequency_assessment": "尚無可代表全臺居家照護者、分期與追蹤期間一致的發生率；醫院與機構指標不能直接推算個人風險。",
+  "unresolved_questions": [
+    "仍需獨立醫療或護理專業審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/medication-pressure-recheck-20261230.json",
+  "source_bundle_sha256": "9ece56ad41c5375cd7052f29e10b03e7a6f7ea9b02c9f77a004da65180544134",
+  "legal_temporal_checks": [],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "needed": [
+      "傷口照護護理師或醫師"
+    ],
+    "reason": "AI輔助來源查核不能取代獨立專業審閱。"
+  },
+  "prior_revision": "2abad2dff4169638c210b2779ab363e585e2bf38",
+  "prior_review_sha256": "f7b944d32c8259722868d44ac66130a4684d8709370e1e09b61eef7351e792cb",
+  "prior_reviewed_at": "2026-11-01",
+  "prior_review_due_at": "2027-01-31",
+  "prior_source_reviewed_sha256": "e8f7c3167f109f8dba344f2602f8c6501f5a6e373030b9cca854018f590a21ae",
+  "prior_source_checks": [
     {
       "url": "https://www.mohw.gov.tw/dl-100619-d08f6862-e9f4-48be-99cb-a79d0bb0b2f9.html",
       "claim": "壓傷風險、皮膚檢查、清潔乾爽、適當擺位及移位避免拖拉。",
@@ -43,13 +139,19 @@
       "retrieval_method": "2026-11-01實讀國際指引第四版R1、R5、R7與證據確定性；不是臺灣居家發生率。"
     }
   ],
-  "localization_changes": "以衛福部居家服務督導員手冊及2026國際指引更新皮膚觀察、個別翻身和移位原則；補上新輔具組別與符合規格之床墊限制，不把補助說成壓傷專款或設備替代照護。",
-  "review_method": "依本次指定來源逐主張核對臺灣流程、數據口徑、現行給付及正文適用限制；僅為AI輔助查核，未取得獨立專業簽證。",
-  "limits": [
-    "目前沒有代表全臺居家臥床者、採一致分期並有追蹤分母的近期壓力性損傷發生率；醫院或機構品質數字不能換算成居家個人風險。",
-    "國際指引2至3小時間隔為有條件且證據確定性極低的建議，並要求個別評估；不可直接當臺灣居家照護規範。",
-    "衛福部手冊支持一般照護原則，不能替代個別傷口評估；分期、換藥、營養及移位須依醫護或傷口照護團隊指示。",
-    "院方舊衛教頁本次回應403，改用可讀取的衛福部手冊及國際指引；獨立護理、傷口照護或醫療專業審閱仍待取得。"
+  "source_records_reused": [
+    "ch17_ltc",
+    "care_reposition",
+    "mohw_homecare_pressure",
+    "ch17_ltc_allowance_2026",
+    "ltc_device_rule_2026",
+    "ltc_smart_assistive_2026"
   ],
-  "source_reviewed_sha256": "e8f7c3167f109f8dba344f2602f8c6501f5a6e373030b9cca854018f590a21ae"
+  "new_source_ids": [
+    "pressure_assessment_2026",
+    "pressure_nhs_2023"
+  ],
+  "review_path": "localization/reviews/TW-17-008.json",
+  "taiwan_context": "補充不同膚色早期壓力損傷的觀察方式與感染警訊，強調比較皮膚溫度、質地與疼痛，避免只等發紅。",
+  "changes": "補充不同膚色早期壓力損傷的觀察方式與感染警訊，強調比較皮膚溫度、質地與疼痛，避免只等發紅。"
 }
