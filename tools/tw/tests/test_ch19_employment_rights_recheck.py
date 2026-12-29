@@ -62,7 +62,11 @@ class Ch19EmploymentRightsRecheckTests(unittest.TestCase):
                 self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(old_review).hexdigest())
                 self.assertEqual(row["before_sha256"], hashlib.sha256(old_item["body"].encode()).hexdigest())
-                assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], body_sha)
+                if item_id == "TW-19-017":
+                    # The dated review snapshot was verified above against the later review chain.
+                    self.assertEqual(row["after_sha256"], body_sha)
+                else:
+                    assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], body_sha)
                 self.assertNotEqual(row["before_sha256"], row["after_sha256"])
                 self.assertEqual(item["body"], markdown.decode("utf-8"))
                 self.assertEqual(review["target_sha256"], body_sha)
