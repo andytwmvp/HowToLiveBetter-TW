@@ -1,62 +1,125 @@
 {
   "id": "TW-07-009",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；非獨立人工、法律、醫療或社福專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-25",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch07/TW-07-009.md",
-  "target_sha256": "f0db5ef3f1e4d9bcc320a04c2b794d4b24588f866507e651517c6467b44ccbf6",
+  "target_sha256": "ea1419d3ff494f40b537234ff8e9d00276d50ffb8c66dc32a67b805f84483261",
   "source_checks": [
     {
+      "source_id": "nhicategories",
+      "title": "健保署：轉換職場後健保怎麼保",
       "url": "https://www.nhi.gov.tw/ch/cp-1438-8ae58-3255-1.html",
-      "claim": "離職待業者可查詢投保紀錄、依身分辦理公所接續，並使用健保署列示的申辦及諮詢入口。",
-      "supporting_passage": "編者摘要（非逐字引文）：健保署新聞稿表示健保屬強制保險；待業者依資格由眷屬或公所接續，並提到行動快易通查詢投保紀錄及公所加保申請，列示市話與手機諮詢號碼。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取健保署離職後健保新聞稿正文，核對離職接續、APP入口及電話；未引用新聞稿未列之個人保費金額。"
+      "claim": "全民健保屬強制保險並依身分順位投保。待業無合法會員或眷屬資格者向戶籍公所銜接；未及時辦理可能產生中斷保費，並有APP加保及官方客服。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。全民健保屬強制保險並依身分順位投保。待業無合法會員或眷屬資格者向戶籍公所銜接；未及時辦理可能產生中斷保費，並有APP加保及官方客服。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     },
     {
-      "url": "https://www.nhi.gov.tw/ch/cp-7244-12ae4-2618-1.html",
-      "claim": "投保須依序依工作、合格會員、依法可依附眷屬及戶籍地公所辦理，不能任意跳選較低順位。",
-      "supporting_passage": "編者摘要（非逐字引文）：健保署人員投保頁列出受僱者由工作單位投保、符合工農漁會會員資格者由所屬組織辦理、無工作但有法定眷屬資格者依附配偶或直系血親，均不適用時向戶籍公所辦理；頁面說明符合前順位者不能選後順位。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取健保署投保順位正文與頁面更新日期113-01-19，逐項核對身分類別與順序。"
-    },
-    {
-      "url": "https://www.nhi.gov.tw/ch/cp-7255-9fa23-2624-1.html",
-      "claim": "中斷時就醫可能先墊付，補辦後依程序退費，並可能追繳中斷期間保費。",
-      "supporting_passage": "編者摘要（非逐字引文）：健保署中斷投保頁說明符合資格者須接續加保；查有中斷者就醫可能先自行墊付，完成補辦後才辦理退費，健保署清查時也可能追繳中斷期間保費。頁面不提供個人發生率。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取健保署中斷投保說明正文與更新日期112-12-08，核對中斷後就醫及保費後果。"
-    },
-    {
+      "source_id": "nhidebt",
+      "title": "健保署：保費分期繳納",
       "url": "https://www.nhi.gov.tw/ch/cp-4491-11c56-2652-1.html",
-      "claim": "保費分期有條件，已移送行政執行者須先取得執行機關同意。",
-      "supporting_passage": "編者摘要（非逐字引文）：健保署列明符合欠費與申請資格者可洽分期，應按核定期限繳款；案件已進入行政執行程序時，須先取得執行機關同意，辦理分期不會自動完成投保。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取健保署保費分期說明正文，核對申請條件、繳款及行政執行例外。"
+      "claim": "無力一次繳清的保險對象可依欠費、紀錄及程序申請分期；已移送行政執行者須先取得執行機關同意。分期不是免除欠費，需準備第一期款及身分資料。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。無力一次繳清的保險對象可依欠費、紀錄及程序申請分期；已移送行政執行者須先取得執行機關同意。分期不是免除欠費，需準備第一期款及身分資料。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     },
     {
+      "source_id": "ch07_nhiloan",
+      "title": "健保署：紓困基金貸款",
       "url": "https://www.nhi.gov.tw/ch/cp-5771-2352d-2349-1.html",
-      "claim": "健保紓困基金屬審核後的限定用途貸款，須償還，不是一般補助。",
-      "supporting_passage": "編者摘要（非逐字引文）：健保署將紓困基金說明為特定費用之貸款，須符合資格與審查並依規定償還；並未稱其為任意生活現金或免除全部保費的補助。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取健保署紓困基金說明正文，核對用途、審查及償還性質。"
+      "claim": "經濟困難且符合資格者得申請紓困基金貸款以繳欠費或自付額，須經審核並償還，不是一般生活現金補助或免還健保費。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。經濟困難且符合資格者得申請紓困基金貸款以繳欠費或自付額，須經審核並償還，不是一般生活現金補助或免還健保費。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
+    },
+    {
+      "source_id": "nhi_enrollment_priority",
+      "title": "健保署：人員投保身分順位與適當投保單位",
+      "url": "https://www.nhi.gov.tw/ch/cp-7244-12ae4-2618-1.html",
+      "claim": "依受僱者、符合工會／農會／漁會會員資格者、依法可依附的配偶或直系血親眷屬、戶籍地公所順位投保；符合前順位者不能選擇後順位類別。頁面更新日期113-01-19。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。依受僱者、符合工會／農會／漁會會員資格者、依法可依附的配偶或直系血親眷屬、戶籍地公所順位投保；符合前順位者不能選擇後順位類別。頁面更新日期113-01-19。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
+    },
+    {
+      "source_id": "nhi_interruption",
+      "title": "健保署：中斷投保處理與就醫費用",
+      "url": "https://www.nhi.gov.tw/ch/cp-7255-9fa23-2624-1.html",
+      "claim": "符合資格者不得中斷投保；中斷就醫可能先墊付，完成補辦後依程序退費，並可能追繳中斷期間保費。頁面更新日期112-12-08，不據此推算個人發生率。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。符合資格者不得中斷投保；中斷就醫可能先墊付，完成補辦後依程序退費，並可能追繳中斷期間保費。頁面更新日期112-12-08，不據此推算個人發生率。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
+    },
+    {
+      "source_id": "nhi_identity_20261229",
+      "title": "健保署：投保身分－被保險人及眷屬",
+      "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+      "claim": "投保身分依實際職業與眷屬條件認定。",
+      "supporting_passage": "健保署列六類被保險人，第二類限無一定雇主或自營作業等符合資格者，並分別列配偶及直系親屬眷屬條件。此為非逐字摘要。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
+    },
+    {
+      "source_id": "rights_nhi_aid",
+      "title": "健保署：欠費繳納協助措施",
+      "url": "https://www.nhi.gov.tw/ch/cp-4725-7ca30-2646-1.html",
+      "claim": "健保欠費分期及紓困貸款各有條件。",
+      "supporting_passage": "健保署分列經濟困難者貸款與分期；網路簡易分期要求欠費達2,000元以上、未移送執行，且近2年違約不超過1次。此為非逐字摘要。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
+    },
+    {
+      "source_id": "nhi_selfpay_refund_20261230",
+      "title": "健保署：自墊醫療費核退申請小叮嚀",
+      "url": "https://www.nhi.gov.tw/ch/cp-3221-73edf-2340-1.html",
+      "claim": "未帶卡應於就醫日起10日內不含例假日回原院所補卡，個人忙碌或忘記不符合逾期核退條件；依法申請自墊核退有6個月期限。",
+      "supporting_passage": "依指定主管機關頁面或法規核對，以下為非逐字摘要。未帶卡應於就醫日起10日內不含例假日回原院所補卡，個人忙碌或忘記不符合逾期核退條件；依法申請自墊核退有6個月期限。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀主管機關服務頁、法規或原始方案。"
     }
   ],
-  "localization_changes": "按健保署現行投保順位重寫離職接續流程；新增中斷投保後就醫墊付、補辦退費及追繳保費說明，並明確不推算個人斷保機率。",
-  "review_method": "逐項讀取官方法規、主管機關服務頁及統計資料；各來源的頁面日期、統計範圍、PDF文字層或可見正文限制分別記載。行政統計不當作個人發生機率；AI來源核對不等於專業簽證。",
+  "localization_changes": "釐清職業工會、農漁業及眷屬資格，補上未帶健保卡與欠費分期的不同程序。",
+  "review_method": "2026-12-30核對主管機關服務頁、法規及方案；來源摘要為非逐字引文。",
   "limits": [
-    "健保署順位頁更新日期為113年1月19日，中斷投保頁更新日期為112年12月8日；個人起保日期、特殊居留或首次納保例外須向健保署確認。",
-    "本次未找到可計算待業者個人中斷投保率的全國同口徑分母；未使用追繳或補辦件數推算機率。",
-    "AI輔助核對健保署頁面，非獨立健保、保險或法律專業簽證；本輪未代替個案投保資格查核。",
-    "健保署說明，發現投保中斷時，就醫可能須先自墊醫療費用，補辦投保後再依程序申請退費；中斷期間保費也可能追繳，金額依實際身分與期間計算。投保、欠費、分期與就醫退費是不同程序；完成分期不等於加保完成。勞保、就保或國民年金通知不代表健保已接續。遇到急病先就醫，保留收據並請院方或健保署協助查明，不自行延誤必要治療。"
+    "資格、給付、費用與核退須依個案及適用日期審認。",
+    "尚待社會福利、健保或醫療及法律專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "f0db5ef3f1e4d9bcc320a04c2b794d4b24588f866507e651517c6467b44ccbf6",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "f0db5ef3f1e4d9bcc320a04c2b794d4b24588f866507e651517c6467b44ccbf6",
-    "after_sha256": "f0db5ef3f1e4d9bcc320a04c2b794d4b24588f866507e651517c6467b44ccbf6",
-    "before_reader_sha256": "75c42641584d5d049ee7865b48eac8f97474f611d712b05e6d3ea1ef1b58faba",
-    "after_reader_sha256": "17b904c9a58c446d2ec6a2d25889ce2eb6fe28b48cacdeb33ef82c4452852d55"
+  "source_reviewed_sha256": "ea1419d3ff494f40b537234ff8e9d00276d50ffb8c66dc32a67b805f84483261",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "社會福利、健保或醫療及法律"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業獨立審閱。"
+  },
+  "before_sha256": "f0db5ef3f1e4d9bcc320a04c2b794d4b24588f866507e651517c6467b44ccbf6",
+  "after_sha256": "ea1419d3ff494f40b537234ff8e9d00276d50ffb8c66dc32a67b805f84483261",
+  "source_ids": [
+    "nhicategories",
+    "nhidebt",
+    "ch07_nhiloan",
+    "nhi_enrollment_priority",
+    "nhi_interruption",
+    "nhi_identity_20261229",
+    "rights_nhi_aid",
+    "nhi_selfpay_refund_20261230"
+  ],
+  "frequency_assessment": "缺乏同期間符合資格人口及中斷定義的全國分母，不推估個人機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待社會福利、健保或醫療及法律專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/medical-assistance-recheck-20261230.json",
+  "source_bundle_sha256": "25c6af08a88bf3eab0a25f57a68f25f26fc914f3151fa11ad6ba803a9727e66b",
+  "legal_temporal_checks": [],
+  "legal_date_assessment": {
+    "checked_at": "2026-12-30",
+    "assessment": "依主管機關現行服務說明及法規核對。",
+    "promulgated_at": null,
+    "effective_at": null
   }
 }

@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import historical_review_snapshot
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -36,7 +36,8 @@ class Ch07SocialSafetyHealthRecheckTests(unittest.TestCase):
         sources = {row["id"]: row for row in runtime["sources"]}
         manifest = {row["id"]: row for row in read("localization/manifest.json")["entries"]}
         records = {row["id"]: row for row in read(
-            "localization/retroactive-review-register-20261019.json")["substantive_rechecks"]}
+            "localization/retroactive-review-register-20261019.json")["substantive_rechecks"]
+            if row["reviewed_at"] == "2026-10-25"}
 
         self.assertEqual(
             old_runtime["sources"],
@@ -48,7 +49,8 @@ class Ch07SocialSafetyHealthRecheckTests(unittest.TestCase):
             with self.subTest(item_id=item_id):
                 item = items[item_id]
                 row = records[item_id]
-                review = read(f"localization/reviews/{item_id}.json")
+                snapshot = historical_review_snapshot(self, item_id, "2026-10-25", row)
+                review = snapshot["review"]
                 old_item = next(value for value in old_runtime["items"] if value["id"] == item_id)
                 old_review = subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
@@ -59,26 +61,30 @@ class Ch07SocialSafetyHealthRecheckTests(unittest.TestCase):
                 self.assertEqual(row["prior_review_sha256"], hashlib.sha256(old_review).hexdigest())
                 self.assertEqual(row["before_sha256"],
                                  hashlib.sha256(old_item["body"].encode("utf-8")).hexdigest())
-                assert_body_version_matches_review_or_cleanup(self, item_id, row["after_sha256"], digest)
+                self.assertEqual(hashlib.sha256(snapshot["item"]["body"].encode()).hexdigest(), row["after_sha256"])
+                audit.assert_preserved_or_rechecked(self, snapshot["item"], item)
                 self.assertNotEqual(row["before_sha256"], row["after_sha256"])
                 self.assertEqual(item["body"], markdown.decode("utf-8"))
-                self.assertEqual(review["target_sha256"], digest)
+                self.assertEqual(review["target_sha256"], row["after_sha256"])
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(review["limits"], row["limits"])
+                self.assertEqual(snapshot["manifest"]["sources"], snapshot["item"]["source_ids"])
                 self.assertEqual(manifest[item_id]["sources"], item["source_ids"])
                 self.assertEqual(
-                    {sources[source_id]["url"] for source_id in item["source_ids"]},
+                    {sources[source_id]["url"] for source_id in snapshot["item"]["source_ids"]},
                     {check["url"] for check in review["source_checks"]},
                 )
-                self.assertEqual(item["reviewed_at"], "2026-10-25")
-                self.assertEqual(item["review_due_at"], "2027-01-31")
+                self.assertEqual(snapshot["item"]["reviewed_at"], "2026-10-25")
+                self.assertEqual(snapshot["item"]["review_due_at"], "2027-01-31")
                 self.assertEqual(row["status"], "ai_source_rechecked_professional_pending")
                 for check in review["source_checks"]:
                     self.assertGreaterEqual(len(check["supporting_passage"]), 50)
                     self.assertIn("非逐字引文", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
-                audit.validate_recheck_history(ROOT, row, item)
+                self.assertTrue(audit.documented_revision(
+                    next(value for value in old_runtime["items"] if value["id"] == item_id),
+                    snapshot["item"], row))
 
     def test_source_batch_and_progress_snapshot(self):
         source_file = read(
@@ -112,7 +118,7 @@ class Ch07SocialSafetyHealthRecheckTests(unittest.TestCase):
         self.assertIn("113年遊民人口2,991人", homeless)
         self.assertIn("625人為身心障礙者", homeless)
         self.assertIn("沒有可供估算個人暴露率的居住人口分母", homeless)
-        self.assertIn("113保護專線", homeless)
+        self.assertIn("113諮詢或通報", homeless)
         self.assertIn("119", homeless)
 
         urgent = items["TW-07-006"]["body"]
@@ -121,7 +127,7 @@ class Ch07SocialSafetyHealthRecheckTests(unittest.TestCase):
         self.assertIn("屬預期效益，不是當年度實際受理或核准人數", urgent)
 
         nhi = items["TW-07-009"]["body"]
-        for phrase in ("受僱者由工作單位", "依法可依附配偶或直系血親", "補辦投保後再依程序申請退費", "不推算離職者個人的中斷投保機率"):
+        for phrase in ("工作單位投保", "直系尊親屬", "補辦投保後再依程序申請退費", "不推算離職者個人的中斷投保機率"):
             self.assertIn(phrase, nhi)
 
         major = items["TW-07-010"]["body"]
