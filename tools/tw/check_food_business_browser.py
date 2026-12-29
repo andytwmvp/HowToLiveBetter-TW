@@ -24,7 +24,7 @@ def check_food_business_browser(page, context, url, review):
                 for block in body_blocks(items[key]):
                     assert reader_visible_text(block["text"]) in article.text_content(), (target, key)
                 for sid in items[key]["source_ids"]:
-                    assert article.locator("a").evaluate_all("(xs,u)=>xs.some(a=>a.href===u)", sources[sid]["url"]), (key, sid)
+                    assert article.locator("a").evaluate_all("(xs,u)=>xs.some(a=>a.href===new URL(u).href)", sources[sid]["url"]), (key, sid)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), target
         page.goto(url + "selfcheck.html", wait_until="domcontentloaded")
         page.wait_for_function("window.TWRuntime && window.TWRuntime.ready")
