@@ -9,8 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from retroactive_audit import validate_reader_copy_cleanup_history, validate_recheck_history
-from reader_copy_test_support import historical_review_snapshot
+from retroactive_audit import validate_recheck_history
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -55,13 +54,24 @@ def assert_current_v6_cleanup(testcase, register, review, item, body_sha):
     prior_cleanups = prior_register["reader_copy_cleanups"]
     testcase.assertEqual(register["reader_copy_cleanups"][:len(prior_cleanups)], prior_cleanups)
     testcase.assertNotIn(cleanup, prior_cleanups)
-    validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+    edges = [(old, new, record) for old, new, record in audit._historical_reader_copy_edges(ROOT, item["id"])
+             if new == item and record == cleanup]
+    testcase.assertEqual(len(edges), 1)
+    testcase.assertEqual(digest(edges[0][0]["body"].encode()), cleanup["before_sha256"])
+    testcase.assertEqual(digest(edges[0][1]["body"].encode()), cleanup["after_sha256"])
 
 
 class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.runtime = validate_runtime(ROOT)
+        cls.live_runtime = validate_runtime(ROOT)
+        cls.live_item = next(i for i in cls.live_runtime["items"] if i["id"] == "TW-13-020")
+        cls.snapshot_revision = "6a43f624001fca4b63ea9c8f6f1aa7a2294124c2"
+        def snapshot(path, raw=False):
+            data = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(cls.snapshot_revision + ":" + path)], cwd=ROOT)
+            return data if raw else json.loads(data)
+        cls.snapshot = staticmethod(snapshot)
+        cls.runtime = snapshot("localization/tw-edition/runtime.json")
         cls.runtime_items = {item["id"]: item for item in cls.runtime["items"]}
         cls.runtime_sources = {source["id"]: source for source in cls.runtime["sources"]}
         cls.manifest = snapshot("localization/manifest.json")
@@ -99,7 +109,7 @@ class TaiwanPoisonFrequencyRecheckTests(unittest.TestCase):
             ["git", "show", f"{BASE}:{REGISTER_PATH}"], cwd=ROOT, text=True
         ))
         cls.coverage = read_json("localization/tw-edition/coverage.json")
-        cls.publication = publication_report(ROOT, cls.manifest)
+        cls.publication = publication_report(ROOT)
         source_ids = set()
         for path in (ROOT / "localization/tw-edition/sources").glob("*.json"):
             source_ids.update(row[0] for row in json.loads(path.read_text(encoding="utf-8"))["sources"])
