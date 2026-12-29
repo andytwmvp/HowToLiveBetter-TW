@@ -105470,6 +105470,163 @@
       "source_bundle_path": "localization/tw-edition/sources/occup-cardiovascular-20261230.json",
       "source_bundle_sha256": "825f476f5b67b1382aa9a0980bd5df58ccc8b30032cc26a370d56f3a0280c717",
       "source_reviewed_sha256": "541256c67f08b06c41b268a513fed2fcdd867e40ca11e7828d525b0aabe9511d"
+    },
+    {
+      "id": "TW-19-014",
+      "title": "職災失能先確認症狀固定，身障證明與失能給付不是同一項認定",
+      "before_sha256": "ea196063d61485e9bb6b57c1aa3a9fe05ee7f0b54020bc754eb4a76bfd1753a0",
+      "after_sha256": "10ca148a2d77af34d24313b263b5a77335ecf0f75470297445c231f5d582c5cf",
+      "prior_revision": "d270162d48e4084d29caa9474b643a4406e4bc08",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "02d874ffda6c05bbac4ff033206bf2424a93034471037a72641d39d5a28e1150",
+      "prior_reviewed_at": "2026-10-25",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "c80d5caa3589cbbf2c6f97e5026bf050ec33d0d4b85b1379909de3a445705fcb",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充失能診斷書院所層級、寄送與送件方式，區分停保後一年保障規定與五年請求權，並說明年金個別化評估。",
+      "frequency_assessment": "失能給付核付件數缺乏相同定義的工作者暴露分母，不能推估個人永久失能發生機率。",
+      "changes": "補充失能診斷書院所層級、寄送與送件方式，區分停保後一年保障規定與五年請求權，並說明年金個別化評估。",
+      "source_ids": [
+        "injurydisability",
+        "injurycoverage",
+        "disabilityact",
+        "injurydiagnosis",
+        "ch19_lsa",
+        "bli_injury_disability_benefit_20261025",
+        "ch19_lsa_death_disability_compensation_20261025",
+        "occup_disability_standard",
+        "occup_disability_documents"
+      ],
+      "previous_source_ids": [
+        "injurydisability",
+        "injurycoverage",
+        "disabilityact",
+        "injurydiagnosis",
+        "ch19_lsa",
+        "bli_injury_disability_benefit_20261025",
+        "ch19_lsa_death_disability_compensation_20261025"
+      ],
+      "new_source_ids": [
+        "occup_disability_standard",
+        "occup_disability_documents"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "injurydisability",
+        "injurycoverage",
+        "disabilityact",
+        "injurydiagnosis",
+        "ch19_lsa",
+        "bli_injury_disability_benefit_20261025",
+        "ch19_lsa_death_disability_compensation_20261025"
+      ],
+      "source_checks": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=43&pcode=N0050031",
+          "claim": "災保法第43條的永久失能條件、年金比例及同一傷病的給付限制。",
+          "supporting_passage": "編者摘要（非逐字引文）：現行法規第43條要求治療後症狀固定、無法改善、特約醫療機構診斷永久失能且符合標準；完全、嚴重、部分失能年金為平均月投保薪資70%、50%、20%；領取部分失能年金期間不得同領同一傷病的傷病給付。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+          "claim": "逐項核對災保法第6、12、13、28、37、36至43、49至53及90條在本篇主張範圍內的納保、給付、請求期間與雇主責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：現行條文列明第6條強制納保類別、第12至13條申報與效力、第28條未申報期間薪資級距及無證明按第一級計算、第37條5年現金給付期間、第36條追繳與第90條特定死亡失能差額。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050046",
+          "claim": "身障證明的鑑定、需求評估與證明程序。",
+          "supporting_passage": "編者摘要（非逐字引文）：身心障礙者權益保障法第5至7條另有鑑定、需求評估及證明程序，目的與災保永久失能給付不同。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://www.osha.gov.tw/48110/48363/133456/133462/133511/",
+          "claim": "職業傷病診治及復健醫療服務入口，不是保險給付核准。",
+          "supporting_passage": "編者摘要（非逐字引文）：職安署頁面提供職業傷病診治專責醫院與相關服務資訊；接受職業醫學評估不是保險給付核准。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取主管機關官方HTML主文，核對本篇所列指定主張與適用範圍。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "claim": "本篇逐項核對勞基法第14、59至61條的適用範圍；不混同不同請求權。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞基法第59條列雇主職災失能、死亡補償；第61條受領補償權自得受領日起2年；第14條限於具體終止事由及期間。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0105976.html",
+          "claim": "勞保局失能FAQ說明症狀固定、永久失能診斷、一次金日數與年金比例，並有FAQ頁標示的眷屬補助條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：FAQ列治療後固定且無法改善、特約醫療機構診斷永久失能的條件；一次金依給付日數表，年金依三種失能程度按投保薪資計算，符合條件的配偶或子女有補助。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取主管機關指定HTML正文，核對服務／給付主張及來源頁標示的限制。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=59&pcode=N0030001",
+          "claim": "勞基法第59條第3、4款列失能與死亡補償標準及順位；死亡標準含5個月喪葬費及40個月遺屬補償，仍須合併適用災保法第90條條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：第59條依治療後失能程度訂一次補償；死亡時另列平均工資5個月喪葬費、遺屬40個月補償與五順位。災保法第90條條件須另行套用。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取全國法規資料庫指定現行條文HTML，核對本筆主張及適用條件。"
+        },
+        {
+          "source_id": "occup_disability_standard",
+          "title": "職災保險失能給付標準",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050033",
+          "claim": "第2條規定診斷書醫療機構層級依勞保失能給付標準；第3條區分完全、嚴重及部分失能的個別化評估條件。",
+          "supporting_passage": "【公開來源適用範圍意譯】第2條規定診斷書醫療機構層級依勞保失能給付標準；第3條區分完全、嚴重及部分失能的個別化評估條件。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規及勞保局申請說明。"
+        },
+        {
+          "source_id": "occup_disability_documents",
+          "title": "勞保局：如何申請職災保險失能給付及應備文件",
+          "url": "https://www.bli.gov.tw/0105977.html",
+          "claim": "說明應備申請書及收據、失能診斷書、檢查報告與影像；由符合規定的醫療院所開具並逕寄勞保局，退保者可自行申請。",
+          "supporting_passage": "【公開來源適用範圍意譯】說明應備申請書及收據、失能診斷書、檢查報告與影像；由符合規定的醫療院所開具並逕寄勞保局，退保者可自行申請。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀法規及勞保局申請說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "occup_disability_standard",
+          "published_at": "2022-03-02",
+          "effective_at": "2022-05-01",
+          "scope": "失能給付標準第2至4條；施行日期依第12條。"
+        },
+        {
+          "source_id": "injurycoverage",
+          "published_at": "2021-04-30",
+          "effective_at": "2022-05-01",
+          "scope": "災保法第27、43、47條之保險效力與請領規定。"
+        }
+      ],
+      "limits": [
+        "失能給付核付件數缺乏相同定義的工作者暴露分母，不能推估個人永久失能發生機率。",
+        "個案失能程度、診斷書適用院所與給付由勞保局依規定審定。",
+        "尚待職業醫學、復健及社會保險法律專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "職業醫學或復健專業",
+          "社會保險法律專業"
+        ],
+        "reason": "AI輔助來源查核不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-19-014.json",
+      "review_sha256": "ee5ee49310345d7dd2cb96b32be5d6c6ca54007bd4dadbb45c675587b3e28829",
+      "source_bundle_path": "localization/tw-edition/sources/occup-disability-process-20261230.json",
+      "source_bundle_sha256": "f892fd879e2a483b1babeffd802a00f8aced92af9ca4582c22eea9c0d4151cd7",
+      "source_reviewed_sha256": "10ca148a2d77af34d24313b263b5a77335ecf0f75470297445c231f5d582c5cf"
     }
   ],
   "reader_copy_cleanups": [
