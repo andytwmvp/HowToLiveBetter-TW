@@ -2,45 +2,54 @@
   "id": "TW-05-046",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch05/TW-05-046.md",
-  "target_sha256": "1f842b55632f0a724bc6e08401560e3609ec04fee7f84d0024c2550cf3b42241",
-  "source_reviewed_sha256": "1f842b55632f0a724bc6e08401560e3609ec04fee7f84d0024c2550cf3b42241",
-  "before_sha256": null,
-  "after_sha256": "1f842b55632f0a724bc6e08401560e3609ec04fee7f84d0024c2550cf3b42241",
-  "source_bundle_path": "localization/tw-edition/sources/food-consumer-20261220.json",
-  "source_bundle_sha256": "d5c6927d83bb6143fee6e6ee337c35637123a9fdd76aa162c39603ae639f481f",
+  "target_sha256": "ce46dba8c78602806766a1e635170127e27e3c3c2eb9df917a7bb299a3dac2d3",
+  "source_reviewed_sha256": "ce46dba8c78602806766a1e635170127e27e3c3c2eb9df917a7bb299a3dac2d3",
+  "before_sha256": "1f842b55632f0a724bc6e08401560e3609ec04fee7f84d0024c2550cf3b42241",
+  "after_sha256": "ce46dba8c78602806766a1e635170127e27e3c3c2eb9df917a7bb299a3dac2d3",
+  "source_bundle_path": "localization/tw-edition/sources/insurance-execution-20261229.json",
+  "source_bundle_sha256": "85b3ff244596dee3b13d00fa90a99b118377fa236b14eb05dadbd5eb5c359eae",
   "source_checks": [
     {
-      "source_id": "nhiunemployed",
-      "title": "健保署：轉換職場後健保怎麼保",
-      "url": "https://www.nhi.gov.tw/ch/cp-1438-8ae58-3255-1.html",
-      "claim": "離職待業且無其他適當身分及眷屬可依附者，可向戶籍地公所辦理健保。",
-      "supporting_passage": "編者摘要：離職待業且無其他適當身分及眷屬可依附者，可向戶籍地公所辦理健保。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關正式資料。"
-    },
-    {
       "source_id": "ch07_nationalpension",
-      "title": "勞保局：國民年金被保險人",
+      "title": "勞保局：國民年金納保對象",
       "url": "https://www.bli.gov.tw/0013590.html",
-      "claim": "國保依年齡、戶籍及其他社會保險與給付條件判斷。",
-      "supporting_passage": "編者摘要：國保依年齡、戶籍及其他社會保險與給付條件判斷。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關正式資料。"
+      "claim": "原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "fc_labor",
       "title": "勞保局：勞工保險退保",
       "url": "https://www.bli.gov.tw/0005465.html",
       "claim": "投保單位應於勞工離職等當日申報退保。",
-      "supporting_passage": "編者摘要：投保單位應於勞工離職等當日申報退保。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關正式資料。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：投保單位應於勞工離職等當日申報退保。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "nhi_gap_20261229",
+      "title": "健保署：中斷投保",
+      "url": "https://www.nhi.gov.tw/ch/cp-7255-9fa23-2624-1.html",
+      "claim": "離職無工作期間應依適當身分投保，無眷屬可依附者至戶籍地公所；中斷投保可補辦並補繳保費。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：離職無工作期間應依適當身分投保，無眷屬可依附者至戶籍地公所；中斷投保可補辦並補繳保費。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "nhi_identity_20261229",
+      "title": "健保署：投保身分－被保險人及眷屬",
+      "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+      "claim": "列出投保類別、眷屬資格及第六類公所線上加保方式。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：列出投保類別、眷屬資格及第六類公所線上加保方式。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
+  "localization_changes": "區分勞保退保、國保排除條件及健保補辦程序，改用可查閱的健保署入口。",
   "review_method": "核對原題、來源與適用限制。",
   "limits": [
     "個案適用條件及責任須依事實確認。"
@@ -48,11 +57,12 @@
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "a1482cdc9c4b8be5bcb105602f30759d6a4869864799421e8b2d283b3bf0863c",
   "source_ids": [
-    "nhiunemployed",
     "ch07_nationalpension",
-    "fc_labor"
+    "fc_labor",
+    "nhi_gap_20261229",
+    "nhi_identity_20261229"
   ],
-  "frequency_assessment": "未取得可推算台灣個人發生率的資料。",
+  "frequency_assessment": "投保資格與年齡為制度條件，不能推算離職者中斷投保比例。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "醫療及法律實務適用性仍待相應專業審閱。"
@@ -75,13 +85,14 @@
     "original_question": "沒單位的人自己交職工養老保險，按最低檔交、先把年限交夠最划算；別當成一交就賺，按最低檔也要領約 10 年才回本",
     "reader_content_decision": "離職後分別確認勞保、國保與健保",
     "excluded_original_content": "不套用原作制度或固定倍數賠償。",
-    "reason": "依來源與台灣生活情境獨立說明。"
+    "reason": "依勞保局與健保署資料確認離職後不同保險的銜接。"
   },
   "cost_time_benefit_assessment": "先使用官方服務，費用及時間依個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行來源及個案適用條件查核。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }
