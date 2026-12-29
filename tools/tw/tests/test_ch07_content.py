@@ -20,7 +20,9 @@ def snapshot(path):return at(INTEGRATED,path)
 def bodies():return {e['id']:e['body'] for e in validate_runtime()['items']}
 class LivingSupportChapterTests(unittest.TestCase):
  def test_23_independent_bodies_reviews_and_runtime_match(self):
-  runtime={e['id']:e for e in validate_runtime()['items']}
+  data=validate_runtime()
+  runtime={e['id']:e for e in data['items']}
+  source_map={s['id']:s for s in data['sources']}
   entries=[e for e in read('localization/manifest.json')['entries'] if e['id'] in IDS]
   self.assertEqual({e['id'] for e in entries},IDS)
   for e in entries:
@@ -31,7 +33,8 @@ class LivingSupportChapterTests(unittest.TestCase):
     self.assertEqual(review['target_sha256'],hashlib.sha256(raw).hexdigest())
     assert_professional_review_pending(self, review['reviewer'])
     blocks=body_blocks(runtime[e['id']])
-    self.assertEqual(sum('url' in b for b in blocks),len(runtime[e['id']]['source_ids']))
+    links={part['url'] for block in blocks for part in block.get('segments',[block]) if 'url' in part}
+    self.assertEqual(links,{source_map[s]['url'] for s in runtime[e['id']]['source_ids']})
  def test_original_provenance_and_all_prior_runtime_preserved_at_integration(self):
   previous=at(BASE,'localization/tw-edition/runtime.json');integrated=snapshot('localization/tw-edition/runtime.json')
   items={e['id']:e for e in integrated['items']};sources={s['id']:s for s in integrated['sources']}
