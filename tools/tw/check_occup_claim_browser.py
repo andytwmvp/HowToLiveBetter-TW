@@ -7,7 +7,7 @@ def check_occup_claim_browser(page, context, url, review):
     runtime = validate_runtime()
     items = {i["id"]: i for i in runtime["items"]}
     sources = {s["id"]: s for s in runtime["sources"]}
-    keys = ("TW-19-011", "TW-19-012", "TW-19-013", "TW-19-014")
+    keys = ("TW-19-011", "TW-19-012", "TW-19-013", "TW-19-014", "TW-19-017", "TW-07-013")
     for width, height in ((1440, 1000), (390, 844)):
         page.set_viewport_size({"width": width, "height": height})
         for target in (url + "index.html", url + "selfcheck.html",
@@ -34,4 +34,4 @@ def check_occup_claim_browser(page, context, url, review):
             assert card.locator(".seg button.yes").get_attribute("aria-pressed") == "true"
         page.locator("#reset").click()
     page.set_viewport_size({"width": 1440, "height": 1000})
-    return ["職災醫療核退、腦心血管急症、爭議審議與失能給付四篇的桌機、手機、自查及離線閱讀已核對。"]
+    return ["職災醫療核退、腦心血管急症、爭議審議與失能給付與就業保險修法兩篇共六篇的桌機、手機、自查及離線閱讀已核對。"]

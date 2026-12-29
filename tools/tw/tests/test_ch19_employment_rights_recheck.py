@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, historical_review_snapshot
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -46,10 +46,15 @@ class Ch19EmploymentRightsRecheckTests(unittest.TestCase):
                 item = items[item_id]
                 row = records[item_id]
                 review = read(f"localization/reviews/{item_id}.json")
+                entry = manifest[item_id]
+                if item_id == "TW-19-017":
+                    snapshot = historical_review_snapshot(self, item_id, "2026-10-25", row)
+                    item, review, entry = snapshot["item"], snapshot["review"], snapshot["manifest"]
                 old_item = next(entry for entry in old_runtime["items"] if entry["id"] == item_id)
                 old_review = subprocess.check_output(
                     ["git", "show", f"{BASE}:localization/reviews/{item_id}.json"], cwd=ROOT)
-                markdown = (ROOT / item["target_path"]).read_bytes()
+                markdown = (item["body"].encode() if item_id == "TW-19-017" else
+                            (ROOT / item["target_path"]).read_bytes())
                 body_sha = hashlib.sha256(markdown).hexdigest()
 
                 self.assertEqual(git_history.rewritten_revision(row["prior_revision"]), BASE)
@@ -61,7 +66,7 @@ class Ch19EmploymentRightsRecheckTests(unittest.TestCase):
                 self.assertEqual(review["target_sha256"], body_sha)
                 self.assertEqual(review["source_checks"], row["source_checks"])
                 self.assertEqual(review["limits"], row["limits"])
-                self.assertEqual(manifest[item_id]["sources"], item["source_ids"])
+                self.assertEqual(entry["sources"], item["source_ids"])
                 self.assertEqual(
                     {sources[sid]["url"] for sid in item["source_ids"]},
                     {check["url"] for check in review["source_checks"]},

@@ -105627,6 +105627,284 @@
       "source_bundle_path": "localization/tw-edition/sources/occup-disability-process-20261230.json",
       "source_bundle_sha256": "f892fd879e2a483b1babeffd802a00f8aced92af9ca4582c22eea9c0d4151cd7",
       "source_reviewed_sha256": "7f9a1a3758f0ed6f7b2edba99e6d0a9629313f8de2245f6e4473f43f4002158e"
+    },
+    {
+      "id": "TW-19-017",
+      "title": "服務證明與非自願離職證明用途不同，取得困難有正式處理途徑",
+      "before_sha256": "896fdefb3fe6327a49aa39b91b4f3eb00f6b84da84d1d0399b0cec4dc82ca531",
+      "after_sha256": "3617f1e3b0eff036d88bf049d956f2990790e6622f02760cd637f744d225e20b",
+      "prior_revision": "3ac4eb877413ac059bd82b86d99365fb15feeb8f",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1f91191610a9216b09e63ffba998636657f14f9340ed07e98b66bc8e8198aaa6",
+      "prior_reviewed_at": "2026-10-25",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "719a0d028b1320a84bb6d5fe74284e7b6d69112609d7a05a442b6f89dd615047",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對2026年12月公布及2027年1月施行的就保法修正，補充失業認定等待期與給付起算，區分現行與即將施行規定。",
+      "frequency_assessment": "本篇為申請程序及給付條件；行政核付數並非符合資格者的核准率或個人失業機率。",
+      "changes": "核對2026年12月公布及2027年1月施行的就保法修正，補充失業認定等待期與給付起算，區分現行與即將施行規定。",
+      "source_ids": [
+        "ch19_lsa",
+        "ch19_service",
+        "unemployment",
+        "ch19_service_false_info_2026",
+        "ch19_service_separation_2026",
+        "employment_insurance_effective_order_2026",
+        "employment_insurance_comparison_2026"
+      ],
+      "previous_source_ids": [
+        "ch19_lsa",
+        "ch19_service",
+        "unemployment",
+        "ch19_service_false_info_2026",
+        "ch19_service_separation_2026"
+      ],
+      "new_source_ids": [
+        "employment_insurance_effective_order_2026",
+        "employment_insurance_comparison_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch19_lsa",
+        "ch19_service",
+        "unemployment",
+        "ch19_service_false_info_2026",
+        "ch19_service_separation_2026"
+      ],
+      "source_checks": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "claim": "勞基法第19條服務證明請求與第79條違反時的罰鍰。",
+          "supporting_passage": "編者摘要（非逐字引文）：第19條規定契約終止時勞工可請求服務證明且雇主不得拒絕；第79條列違反第19條的罰鍰範圍。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行勞基法全文與所列條文，逐項核對要件、期限和法律效果。"
+        },
+        {
+          "url": "https://www.mol.gov.tw/1607/28162/28296/81778/81796/81939/post",
+          "claim": "服務證明的工作經歷用途、不得記載不利求職內容、拒發處理及離職後五年請求的勞動部說明。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞動部說明服務證明應呈現工作經歷而不能記載不利求職內容，並列拒發時可向所在地勞工主管機關申訴或調解及離職後五年請求的解釋。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取勞動部指定服務頁正文與更新資訊，核對服務證明請求與救濟說明。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
+          "claim": "就業保險法現行及已公布待施行的相關給付條件與程序。",
+          "supporting_passage": "編者摘要（非逐字引文）：第11、20、25條的等待與認定程序於2027年1月1日修正施行；第23條規定爭議中申請及返還，第28條規定結訓後轉介。以適用日期區分新舊規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取全國法規資料庫現行就業保險法全文與所列條文，逐項核對資格、期限和補正效果。"
+        },
+        {
+          "url": "https://www.mol.gov.tw/1607/28690/2282/2326/2288/82274/post",
+          "claim": "勞動部說明服務證明可記載的工作欄位及記載不實時的地方主管機關處理途徑。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞動部現行說明列出職務、工作性質、年資及工資等工作經歷資料；若證明內容不實，可向工作所在地勞工行政主管機關請求協處。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取勞動部2026年指定說明頁正文及更新日期，核對可記載欄位與不實記載協處入口。"
+        },
+        {
+          "url": "https://www.mol.gov.tw/1607/28690/2282/2326/2288/82277/",
+          "claim": "勞動部區分服務證明書和非自願離職／失業認定文件的目的與法律條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞動部以不同用途說明服務證明與離職原因證明，並指出非自願離職須符合就業保險法列舉事由，不因文件名稱或持有證明而當然取得給付。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取勞動部2026年指定說明頁正文及更新日期，核對兩種證明的用途差異。"
+        },
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+          "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對主管機關對照表及行政院施行令公報。"
+        },
+        {
+          "source_id": "employment_insurance_comparison_2026",
+          "url": "https://www.mol.gov.tw/media/edtfjmdv/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E8%8D%89%E6%A1%88%E6%A2%9D%E6%96%87%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf?mediaDL=true",
+          "claim": "對照第11、18、20、25條，失業認定等待期由14日改7日，提早就業獎助比例由50%改60%。",
+          "supporting_passage": "編者摘要（非逐字引文）：對照第11、18、20、25條，失業認定等待期由14日改7日，提早就業獎助比例由50%改60%。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對主管機關對照表及行政院施行令公報。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "12月16日行政院令指定修正條文施行日；第11、20、25條等待與認定程序。"
+        }
+      ],
+      "limits": [
+        "本篇為申請程序及給付條件；行政核付數並非符合資格者的核准率或個人失業機率。",
+        "跨年案件的適用日期及個案資格由公立就服機構與勞保局依事實認定。",
+        "尚待就業保險法律與就業服務專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "就業保險法律",
+          "就業服務專業"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-19-017.json",
+      "review_sha256": "d2e003856d605152d1963e903992b84fb988cc2fe5e7ba875ae8ab7722d1e32c",
+      "source_bundle_path": "localization/tw-edition/sources/employment-insurance-transition-20261230.json",
+      "source_bundle_sha256": "4385a3c1e9df3df36cfb62382ad6e67c6a25c0d9497498050abea008158fa525",
+      "source_reviewed_sha256": "3617f1e3b0eff036d88bf049d956f2990790e6622f02760cd637f744d225e20b"
+    },
+    {
+      "id": "TW-07-013",
+      "title": "職訓先核對學費補助與生活津貼，不能同領失業給付",
+      "before_sha256": "b8b972349bd2f0ca55948599e33abdd6f3cac5e0dc2830282a4bf8973e676a59",
+      "after_sha256": "4eb50bfdc8876aa73f6f64c55bab01e8746418d1bf90b0a4e7ed1845885efb6e",
+      "prior_revision": "3ac4eb877413ac059bd82b86d99365fb15feeb8f",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "16d03f7e43aa2a8499bae25e71722c119822d2b1bf5fe7d6af304baf40f93de8",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "16c6ce81b777d372ab616dcb7b3c439374d3ec17dccef0cacca78450ea32d3bc",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對2026年12月公布及2027年1月施行的就保法修正，補充失業認定等待期與給付起算，區分現行與即將施行規定。",
+      "frequency_assessment": "本篇為申請程序及給付條件；行政核付數並非符合資格者的核准率或個人失業機率。",
+      "changes": "核對2026年12月公布及2027年1月施行的就保法修正，補充失業認定等待期與給付起算，區分現行與即將施行規定。",
+      "source_ids": [
+        "jobportal",
+        "bli_training_allowance_2026",
+        "bli_training_allowance_repeat_period_2026",
+        "bli_employment_insurance_law_current",
+        "bli_employment_insurance_history_2026",
+        "bli_jobtraining_admin_2024",
+        "bli_jobtraining_monthly_2026",
+        "employment_insurance_effective_order_2026",
+        "employment_insurance_comparison_2026"
+      ],
+      "previous_source_ids": [
+        "jobportal",
+        "bli_training_allowance_2026",
+        "bli_training_allowance_repeat_period_2026",
+        "bli_employment_insurance_law_current",
+        "bli_employment_insurance_history_2026",
+        "bli_jobtraining_admin_2024",
+        "bli_jobtraining_monthly_2026"
+      ],
+      "new_source_ids": [
+        "employment_insurance_effective_order_2026",
+        "employment_insurance_comparison_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "jobportal",
+        "bli_training_allowance_2026",
+        "bli_training_allowance_repeat_period_2026",
+        "bli_employment_insurance_law_current",
+        "bli_employment_insurance_history_2026",
+        "bli_jobtraining_admin_2024",
+        "bli_jobtraining_monthly_2026"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.taiwanjobs.gov.tw/Internet/Index/index.aspx",
+          "claim": "就業通查課是服務入口，不等於津貼核准。",
+          "supporting_passage": "編者摘要（非逐字引文）：提供職缺、訓練及就服據點查找；0800-777-888客服服務時間為週一至週五08:30至18:30，國定假日除外。入口及服務不保證錄用或補助核准。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "已核對主管機關、法規資料庫或服務提供機構的指定HTML正文；查閱日不等於發布或施行日，未讀附件不作細項依據。"
+        },
+        {
+          "url": "https://www.mol.gov.tw/1607/1632/1633/99260/post",
+          "claim": "核對全日制門檻、津貼計算、工作停發和健保補助。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026-10-02說明列公立就服安排、全日制定義、平均投保薪資60%、最長6個月、眷屬加給、健保自付保費補助及受訓工作收入停發。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取勞動部2026-10-02更新之職訓津貼指定說明頁。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0015724.html",
+          "claim": "同一非自願離職保險事故安排一次或多次職業訓練時，津貼期間應合併計算，最長發給6個月。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞保局列明，被保險人因同一非自願離職保險事故，經公立就業服務機構安排參加一次或多次職業訓練，其請領職業訓練生活津貼的期間應合併計算，最長發給6個月。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取勞保局官方指定頁面「給付標準及期限」，核對給付期間段落及事故、訓練安排、合併計算和上限。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
+          "claim": "就業保險法現行職訓給付與已公布待施行的失業認定程序。",
+          "supporting_passage": "編者摘要（非逐字引文）：第17、19、28條分別規定互斥、津貼計算及結訓轉介；第11、20、25條等待與認定程序自2027年1月1日修正施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取全國法規資料庫現行全文，核對所引條文和修正日期。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021",
+          "claim": "就業保險法修正公布及施行日期。",
+          "supporting_passage": "編者摘要（非逐字引文）：沿革載明2026年12月2日公布，12月16日行政院令定2027年1月1日施行；2009年修正第28條並自同年5月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取全國法規資料庫沿革頁，分開公布日和施行日。"
+        },
+        {
+          "url": "https://events.bli.gov.tw/report/attachment_file/report/year/113/h20190.pdf",
+          "claim": "113年初次核付人數與母數限制。",
+          "supporting_passage": "編者摘要（非逐字引文）：113年年報表2-19單位為人，職訓生活津貼初次核付8,334人（男性3,156、女性5,178）；沒有合格參訓或符合資格者分母。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取勞保局113年年報PDF表2-19，核對年份、欄名、單位及數值。"
+        },
+        {
+          "url": "https://events.bli.gov.tw/report/reportM.aspx?f=1181905050&m=09710",
+          "claim": "月報核付件數不可和年報人數直接比較。",
+          "supporting_passage": "編者摘要（非逐字引文）：月報以件及新臺幣元列值；職訓津貼月核付件數含初次及再次核付，不等於年報初次核付人數。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取勞保局月報表頭及註記，核對單位與計數範圍，不以件數推估人數。"
+        },
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+          "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對主管機關對照表及行政院施行令公報。"
+        },
+        {
+          "source_id": "employment_insurance_comparison_2026",
+          "url": "https://www.mol.gov.tw/media/edtfjmdv/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E8%8D%89%E6%A1%88%E6%A2%9D%E6%96%87%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf?mediaDL=true",
+          "claim": "對照第11、18、20、25條，失業認定等待期由14日改7日，提早就業獎助比例由50%改60%。",
+          "supporting_passage": "編者摘要（非逐字引文）：對照第11、18、20、25條，失業認定等待期由14日改7日，提早就業獎助比例由50%改60%。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對主管機關對照表及行政院施行令公報。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "12月16日行政院令指定修正條文施行日；第11、20、25條等待與認定程序。"
+        }
+      ],
+      "limits": [
+        "本篇為申請程序及給付條件；行政核付數並非符合資格者的核准率或個人失業機率。",
+        "跨年案件的適用日期及個案資格由公立就服機構與勞保局依事實認定。",
+        "尚待就業保險法律與就業服務專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "就業保險法律",
+          "就業服務專業"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-013.json",
+      "review_sha256": "21e89da04bbcc5b822a821633b64a2a01e10f245ce085bf01c3de7f5fba9b490",
+      "source_bundle_path": "localization/tw-edition/sources/employment-insurance-transition-20261230.json",
+      "source_bundle_sha256": "4385a3c1e9df3df36cfb62382ad6e67c6a25c0d9497498050abea008158fa525",
+      "source_reviewed_sha256": "4eb50bfdc8876aa73f6f64c55bab01e8746418d1bf90b0a4e7ed1845885efb6e"
     }
   ],
   "reader_copy_cleanups": [
