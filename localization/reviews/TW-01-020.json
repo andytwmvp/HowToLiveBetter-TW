@@ -1,14 +1,14 @@
 {
   "id": "TW-01-020",
-  "reviewer": "ChatGPT（AI輔助來源核對，尚未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-16",
-  "review_due_at": "2027-03-16",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch01/TW-01-020.md",
-  "target_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
-  "source_reviewed_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
-  "before_sha256": "263de76c91f02937f2c78f5d01a82fa741ef9c7592303a98753b55a58b8e2582",
-  "after_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
+  "target_sha256": "e9535406c655d3a1953dc20b7121d58a3561bf4a6bb1ede4bc42415a5a04a6d3",
+  "source_reviewed_sha256": "e9535406c655d3a1953dc20b7121d58a3561bf4a6bb1ede4bc42415a5a04a6d3",
+  "before_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
+  "after_sha256": "e9535406c655d3a1953dc20b7121d58a3561bf4a6bb1ede4bc42415a5a04a6d3",
   "source_checks": [
     {
       "source_id": "ch01_flu_plan_20260929",
@@ -72,13 +72,29 @@
       "supporting_passage": "來源內容摘要：2026-12-01起恢復重症及高風險群等條件，醫師評估符合者可開立，無須快篩。",
       "accessed_at": "2026-12-16",
       "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+    },
+    {
+      "source_id": "cdc_flu_doses_20260922",
+      "url": "https://www.cdc.gov.tw/Category/QAPage/D1uGZc4_eZUpZogGNQxEzA",
+      "claim": "2026年9月22日更新劑次表，依本季首劑年齡與季前累計接種史分流；已入學未滿9歲學童的校園公費接種及自費第二劑另有說明。",
+      "supporting_passage": "來源內容摘要：2026年9月22日更新劑次表，依本季首劑年齡與季前累計接種史分流；已入學未滿9歲學童的校園公費接種及自費第二劑另有說明。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接讀取官方網頁表格、註解及公告，核對日期與適用範圍。"
+    },
+    {
+      "source_id": "cdc_flu_surveillance_20261229",
+      "url": "https://www.cdc.gov.tw/Category/ListContent/EmXemht4IT-IRAPrAnyG9A?uaid=UjFc34mTps5sRORMfErgFA",
+      "claim": "第51週類流感門急診88,263人次；2026年10月1日至12月29日公告時累計流感併發重症1,125例、死亡281例。1月5日起擴大加強型公費對象至全國65歲以上尚未接種本季流感疫苗者。",
+      "supporting_passage": "來源內容摘要：第51週類流感門急診88,263人次；2026年10月1日至12月29日公告時累計流感併發重症1,125例、死亡281例。1月5日起擴大加強型公費對象至全國65歲以上尚未接種本季流感疫苗者。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接讀取官方網頁表格、註解及公告，核對日期與適用範圍。"
     }
   ],
-  "localization_changes": "更新流感監測期間、加強型疫苗已公告未施行資格及12月公費抗病毒藥劑條件。",
-  "review_method": "重讀原題、正文及既有審閱，逐項核對來源與適用範圍。",
+  "localization_changes": "依疾管署劑次表區分幼兒年齡、累計接種史與校園公費第二劑，更新12月29日流感監測。",
+  "review_method": "重讀原題、現行正文與既有審閱，核對疾管署接種劑次表及監測公告。",
   "limits": [
-    "第49週88,122類流感門急診人次可能重複；季累計990重症及246死亡無所有感染者分母，不可作個人發病或致死機率。",
-    "本次為AI輔助來源核對，尚未取得相關專業人員獨立審閱。"
+    "第51週88,263類流感門急診人次可能重複且受休診影響；季累計1,125重症及281死亡無所有感染者分母，不可作個人發病或致死機率。",
+    "尚待感染醫學與疫苗接種專業人員獨立審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "76a29021aabfe7e55879a7fd503df57c0495940e17a2bd3b23f2c758638ddc8f",
@@ -89,13 +105,15 @@
     "hpa_emergency",
     "ch01_cdc_flu_phase2_open_20261102",
     "ch01_flu_enhanced_20261215",
-    "ch01_flu_antiv_20261201"
+    "ch01_flu_antiv_20261201",
+    "cdc_flu_doses_20260922",
+    "cdc_flu_surveillance_20261229"
   ],
-  "frequency_assessment": "第49週88,122類流感門急診人次可能重複；季累計990重症及246死亡無所有感染者分母，不可作個人發病或致死機率。",
+  "frequency_assessment": "第51週88,263類流感門急診人次可能重複且受休診影響；季累計1,125重症及281死亡無所有感染者分母，不可作個人發病或致死機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業人員獨立審閱。",
-    "第49週88,122類流感門急診人次可能重複；季累計990重症及246死亡無所有感染者分母，不可作個人發病或致死機率。"
+    "第51週88,263類流感門急診人次可能重複且受休診影響；季累計1,125重症及281死亡無所有感染者分母，不可作個人發病或致死機率。",
+    "尚待感染醫學與疫苗接種專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -115,6 +133,6 @@
     "checked_at": "2026-12-16",
     "assessment": "適用規範之公告及施行日期依正文與來源所列；個別給付由院所確認。"
   },
-  "source_bundle_path": "localization/tw-edition/sources/ch01-hepatitis-influenza-af-recheck-20261216.json",
-  "source_bundle_sha256": "0569c41db7d936e70144e225be985f5b3fad36d64d2f59bbe9dcbd27fd1c9f94"
+  "source_bundle_path": "localization/tw-edition/sources/flu-child-dose-20261230.json",
+  "source_bundle_sha256": "07cb0977a3eef8b2e3c5ba3675a313cc9722b57bc6056055b606f16a92b5bdd4"
 }

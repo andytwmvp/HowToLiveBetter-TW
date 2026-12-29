@@ -18,7 +18,7 @@ from retroactive_audit import (
     validate_recheck_history,
 )
 from review_contract import validate_runtime
-from reader_copy_test_support import assert_professional_review_pending, assert_substantive_snapshot, historical_review_snapshot
+from reader_copy_test_support import assert_professional_review_pending, assert_substantive_snapshot, historical_review_snapshot, snapshot_before_later_review
 
 BASE = "575fa693cca4e884f152f360cbcabd4c06c601dc"
 EVIDENCE = "localization/ch01-flu-refresh-20261103.json"
@@ -82,7 +82,7 @@ class ChapterOneFluRefreshTests(unittest.TestCase):
         self.assertGreaterEqual(len(self.runtime["sources"]), self.correction["source_counts"]["runtime_sources_after"])
 
     def test_current_taiwan_policy_statistics_and_reader_wording(self):
-        body = self.items[ITEM_ID]["body"]
+        body = snapshot_before_later_review(self, ITEM_ID, "2026-12-16")["item"]["body"]
         for phrase in ("第二階段已於11月2日開放", "第一階段符合資格者仍可接種",
                        "50至64歲且沒有高風險慢性病的成人", "每個流感季接種一劑",
                        "88,122人次", "990例流感併發重症及246例死亡",
