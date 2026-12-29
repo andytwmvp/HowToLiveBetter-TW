@@ -1,61 +1,81 @@
 {
   "id": "TW-07-003",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；非獨立人工或法律／社福／勞動專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-26",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch07/TW-07-003.md",
-  "target_sha256": "7370ccba74725c3231d2f0166c1736737215261259c867ba4d773975fe039a65",
+  "target_sha256": "9cbe258305900b462e590882a8eb90f3384669376f2d24914f2ec692609c9b8d",
   "source_checks": [
     {
-      "url": "https://www.laf.org.tw/service-app",
-      "claim": "分會扶助申請預約以線上或全國電話轉3辦理；預約不等於核准。",
-      "supporting_passage": "編者摘要（非逐字引文）：官方頁列全國專線412-8518、手機加02轉3洽分會申請預約，另有線上預約入口。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取法律扶助基金會指定服務頁，核對線上／分會預約與412-8518轉3；未將預約當成法扶核准。"
-    },
-    {
-      "url": "https://www.laf.org.tw/service-legal-advice-tel",
-      "claim": "電話法律諮詢分機、服務時間與免費性。",
-      "supporting_passage": "編者摘要（非逐字引文）：電話諮詢頁列412-8518轉2及一般民眾再轉1、週一至週五服務時段、補班週六亦提供服務，並列午休／例假日／國定假日停辦及2026臨時停辦公告；諮詢免費但電話費依電信業者計。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取法律扶助基金會電話諮詢頁，核對全國專線及第二層語音分流、平日時段、補班日服務、非服務日、年度臨時停辦公告與通話費用。"
-    },
-    {
-      "url": "https://www.laf.org.tw/service-legal-advice/1",
-      "claim": "親自面談免費、免資力及案情審查、單次20分鐘與各地預約差異。",
-      "supporting_passage": "編者摘要（非逐字引文）：頁面標示2026-10-07更新；說明面談法律諮詢不查資力或案情，原則20分鐘，地方時段預約不同。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取法扶親自面談法律諮詢指定頁，核對頁面更新日期、免費性、時間上限與地方預約差異。"
-    },
-    {
+      "source_id": "lafphone",
+      "title": "法律扶助基金會：全國專線分機",
       "url": "https://www.laf.org.tw/tel-ext",
-      "claim": "分辨電話法律諮詢轉2與扶助申請轉3，依不同服務分流。",
-      "supporting_passage": "編者摘要（非逐字引文）：官方分機表將一般法律諮詢轉2與律師扶助申請轉3分列，預約申請不能寫成電話法律諮詢。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "已核對主管機關、法規資料庫或服務提供機構的指定HTML正文；查閱日不等於發布或施行日，未讀附件不作細項依據。"
+      "claim": "412-8518手機加02；法律諮詢、分會申請與檢警訊問陪同有不同分機及時段，不將特定全天服務泛化成全部申請24小時有人受理。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。412-8518手機加02；法律諮詢、分會申請與檢警訊問陪同有不同分機及時段，不將特定全天服務泛化成全部申請24小時有人受理。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
     },
     {
+      "source_id": "ch07_laf_cost",
+      "title": "法律扶助基金會：費用說明",
       "url": "https://www.laf.org.tw/expense-des",
-      "claim": "免費諮詢／申請與電話費、核准後可能支出分開。",
-      "supporting_passage": "編者摘要（非逐字引文）：官方費用頁區分免費法律諮詢與申請程序，核准後視規定可能有分擔金、訴訟費及必要支出。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "已核對主管機關、法規資料庫或服務提供機構的指定HTML正文；查閱日不等於發布或施行日，未讀附件不作細項依據。"
+      "claim": "法律諮詢及申請律師的申請過程不收費，電話仍依電信費率。扶助核准後可能涉及分擔金、訴訟費用或代墊等規定，不應宣稱一切費用必然全免。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。法律諮詢及申請律師的申請過程不收費，電話仍依電信費率。扶助核准後可能涉及分擔金、訴訟費用或代墊等規定，不應宣稱一切費用必然全免。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
     },
     {
+      "source_id": "laf_application_2026",
+      "title": "法律扶助基金會：預約及申請方式",
+      "url": "https://www.laf.org.tw/service-app",
+      "claim": "全國專線412-8518（手機加02）轉3為分會扶助申請預約，亦提供線上預約；需依分會指定方式提出申請，預約不等於核准。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。全國專線412-8518（手機加02）轉3為分會扶助申請預約，亦提供線上預約；需依分會指定方式提出申請，預約不等於核准。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+    },
+    {
+      "source_id": "laf_phone_advice_2026",
+      "title": "法律扶助基金會：電話法律諮詢",
+      "url": "https://www.laf.org.tw/service-legal-advice-tel",
+      "claim": "法扶電話諮詢分流與通話時間依服務對象不同。",
+      "supporting_passage": "官網列出轉2後各類專線，一般民眾、犯罪被害人及承租人限20分鐘，身心障礙者及助人工作者限30分鐘。此為非逐字引文。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+    },
+    {
+      "source_id": "laf_inperson_advice_2026",
+      "title": "法律扶助基金會：親自面談法律諮詢",
+      "url": "https://www.laf.org.tw/service-legal-advice/1",
+      "claim": "頁面標示2026-10-07更新；民眾可申請免費親自面談法律諮詢，不作資力或案件勝訴可能性審查，原則每人20分鐘，各地時段與預約方式不同。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。頁面標示2026-10-07更新；民眾可申請免費親自面談法律諮詢，不作資力或案件勝訴可能性審查，原則每人20分鐘，各地時段與預約方式不同。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+    },
+    {
+      "source_id": "laf_means_test_2026",
+      "title": "法律扶助基金會：2026年資力審查標準",
       "url": "https://www.laf.org.tw/service-assistance-nocompetency-detail/14",
-      "claim": "2026年法扶資力審查標準依地方年度低收／中低收門檻調整，部分情形免資力審查，最後由審查委員會判斷。",
-      "supporting_passage": "編者摘要（非逐字引文）：指定頁列明2026-01-01起適用之當年度門檻、部分免資力情形與審查委員會決定；不以社會救助資格自動代替法扶審查。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取法律扶助基金會指定資力標準頁，核對2026-01-01起適用、地方年度門檻、免審情形及審查委員會決定；不以社會救助資格代替法扶資力認定。"
+      "claim": "一般法扶資力門檻依年度及地區核對。",
+      "supporting_passage": "一般無資力認定另列各地區標準及例外，與勞工專案條件分別審查。此為非逐字引文。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+    },
+    {
+      "source_id": "laf_labor_project_2027",
+      "title": "法律扶助基金會：勞工訴訟扶助專案新制",
+      "url": "https://www.laf.org.tw/news-detail/372",
+      "claim": "2027年1月1日起專案個人月收入低於7萬元且資產低於300萬元，擴大職災刑事告訴代理至審判階段；仍須審查。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。2027年1月1日起專案個人月收入低於7萬元且資產低於300萬元，擴大職災刑事告訴代理至審判階段；仍須審查。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
     }
   ],
-  "localization_changes": "更新法扶電話分流、申請預約、免資力面談諮詢、20分鐘限制及2026資力標準；明確指出預約不延長法院期限，並記錄缺乏全國需求人口分母。",
-  "review_method": "2026-10-26依條目逐項查讀臺灣法規、主管機關服務說明及原始調查／統計表；統計紀錄分開數值、時間、範圍、樣本或分子分母、資料型態與限制；supporting_passage為編者摘要而非逐字引文。",
+  "localization_changes": "核對電話分流、通話時間與2027年勞工專案門檻，區分一般法扶資格。",
+  "review_method": "2026-12-30直接核對法規沿革、服務頁面及原始統計；來源摘要為非逐字引文。",
   "limits": [
-    "未找到可配對的全國法律需求人口、法扶合格人口與實際受扶助人口分母；服務入口或諮詢量不能推算個人資格、受理或勝訴機率。",
-    "法扶服務時段、地方預約名額與年度資力門檻可能變動；正式期限及個案法律策略應由法院、基金會或律師確認。",
-    "尚無獨立律師／法律扶助實務專業審閱；本批為AI輔助來源核對。"
+    "資格、給付及救濟須依適用日期與個案事實審查。",
+    "尚待勞動法、社會福利或法律扶助專業獨立審閱。"
   ],
   "retired_sources": [
     {
@@ -67,12 +87,39 @@
       ]
     }
   ],
-  "source_reviewed_sha256": "20edb6e9305a1f7a3913de65bfdce5c144d4a6afd6ed20ff26e7a4cd152ab76a",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "20edb6e9305a1f7a3913de65bfdce5c144d4a6afd6ed20ff26e7a4cd152ab76a",
-    "after_sha256": "7370ccba74725c3231d2f0166c1736737215261259c867ba4d773975fe039a65",
-    "before_reader_sha256": "2d849686b4cea378020e7f4115b4c73f1bfdb453df496633b1cb0c579e9f89d6",
-    "after_reader_sha256": "e31a8691b1a4b824b1b23c912455ea15e21aee24fbc86fa62a7d4c7442262457"
+  "source_reviewed_sha256": "9cbe258305900b462e590882a8eb90f3384669376f2d24914f2ec692609c9b8d",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動法、社會福利或法律扶助"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業獨立審閱。"
+  },
+  "before_sha256": "7370ccba74725c3231d2f0166c1736737215261259c867ba4d773975fe039a65",
+  "after_sha256": "9cbe258305900b462e590882a8eb90f3384669376f2d24914f2ec692609c9b8d",
+  "source_ids": [
+    "lafphone",
+    "ch07_laf_cost",
+    "laf_application_2026",
+    "laf_phone_advice_2026",
+    "laf_inperson_advice_2026",
+    "laf_means_test_2026",
+    "laf_labor_project_2027"
+  ],
+  "frequency_assessment": "法律服務件數缺乏可配對的需求人口分母，不能推估個人獲扶助或勝訴機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動法、社會福利或法律扶助專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/urgent-support-recheck-20261230.json",
+  "source_bundle_sha256": "684960ddfb93b7c3a08241b8d4d7e09017edeab99ae103a91e24951393fe4750",
+  "legal_temporal_checks": [],
+  "legal_date_assessment": {
+    "checked_at": "2026-12-30",
+    "assessment": "依正式法規與主管機關公告核對適用日期。",
+    "promulgated_at": null,
+    "effective_at": null
   }
 }

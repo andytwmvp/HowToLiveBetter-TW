@@ -1,60 +1,112 @@
 {
   "id": "TW-07-001",
-  "reviewer": "ChatGPT（AI輔助逐項官方來源核對；非獨立法律、勞動行政或警政專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-26",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch07/TW-07-001.md",
-  "target_sha256": "f17fcfa5722e873304dbeb7d70123b6a031d8477b64ca78260902bca1a19972e",
+  "target_sha256": "8bc14a45a7054df5d9054c7965aabe4767b7f473f391de434a23f6edf97b2886",
   "source_checks": [
     {
+      "source_id": "ch07_jobinsurance",
+      "title": "就業保險法：第11、16、17、23及25條",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
-      "claim": "就保法第11、16、17、23條的資格、60%計算、6或9個月上限、兼職收入及爭議離職申領條件。",
-      "supporting_passage": "編者摘要（非逐字引文）：非自願離職、前三年就保滿一年及14日推介條件；60%給付與6或9個月上限；工作收入與其他津貼限制。第25條規定離職退保後二年內辦理求職登記，離職證明難以取得可經同意書面釋明。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "已核對主管機關、法規資料庫或服務提供機構的指定HTML正文；查閱日不等於發布或施行日，未讀附件不作細項依據。"
+      "claim": "就業保險法規範失業給付資格、離職爭議及申請程序。",
+      "supporting_passage": "第11條列資格，第16條列給付期間，第23條規範離職爭議及返還，第25條規範登記與補正。此為條文重點整理，非逐字引文。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
     },
     {
+      "source_id": "unemploypay",
+      "title": "勞保局：失業給付請領資格及給付標準",
       "url": "https://www.bli.gov.tw/0005071.html",
-      "claim": "勞保局說明給付計算、年齡或身心障礙延長期間及合格扶養眷屬加給。",
-      "supporting_passage": "編者摘要（非逐字引文）：失業給付以平均月投保薪資計算；離職退保時45歲或領身心障礙證明者最長9個月。扶養無工作收入的合格眷屬每人加給10%，最多20%；須符合實際資格而非人人固定領同額。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "已核對主管機關、法規資料庫或服務提供機構的指定HTML正文；查閱日不等於發布或施行日，未讀附件不作細項依據。"
+      "claim": "失業給付以平均月投保薪資計算；離職退保時45歲或領身心障礙證明者最長9個月。扶養無工作收入的合格眷屬每人加給10%，最多20%；須符合實際資格而非人人固定領同額。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。失業給付以平均月投保薪資計算；離職退保時45歲或領身心障礙證明者最長9個月。扶養無工作收入的合格眷屬每人加給10%，最多20%；須符合實際資格而非人人固定領同額。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
     },
     {
+      "source_id": "jobservice",
+      "title": "就業服務法第13條：公立就業服務費用",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=N0090001",
-      "claim": "公立就服機構以免費提供服務為原則，並非對求職者收取工作押金。",
-      "supporting_passage": "編者摘要（非逐字引文）：公立就業服務機構辦理就業服務以免費為原則；僱主委託招考人才所需費用得向僱主收取，不等於要求一般求職者交押金。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "已核對主管機關、法規資料庫或服務提供機構的指定HTML正文；查閱日不等於發布或施行日，未讀附件不作細項依據。"
+      "claim": "公立就業服務機構辦理就業服務以免費為原則；僱主委託招考人才所需費用得向僱主收取，不等於要求一般求職者交押金。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。公立就業服務機構辦理就業服務以免費為原則；僱主委託招考人才所需費用得向僱主收取，不等於要求一般求職者交押金。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
     },
     {
+      "source_id": "ch07_jobinsurance_deadlines_2026",
+      "title": "就業保險法：求職登記起算與請求權期限（第20、24、25條）",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0050021",
-      "claim": "區分給付第15日起算、退保後求職登記期限及給付請求權時效，避免混為單一二年期限。",
-      "supporting_passage": "編者摘要（非逐字引文）：第20條規定符合資格之失業給付自求職登記第15日起算；第24條請求權自得請領日起2年不行使消滅；第25條另定退保後2年內辦理求職登記及證明文件程序。期限性質與起算點不同。法規最後修正日為2022-01-12。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "2026-10-26直接核對全國法規資料庫現行《就業保險法》第20、24、25條及法規沿革；分開登記期限、給付起算與請求權時效。"
+      "claim": "給付起算與請求權期限分別規定。",
+      "supporting_passage": "第20條規範給付起算，第24條規範請求權消滅，第25條規範退保後登記期限。此為條文重點整理，非逐字引文。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
     },
     {
-      "url": "https://statdb.mol.gov.tw/html/mon/4.Full-Text%20Download.pdf",
-      "claim": "勞動部2026年9月號月報（2026-10-22更新）表7-4列2025年全國失業給付受理總數及首次、再次認定件數；表格單位為案件而無符合資格就業人口分母。",
-      "supporting_passage": "編者摘要（非逐字引文）：2026年9月號勞動統計月報（2026-10-22更新）表7-4列2025年失業給付受理447,304件，其中首次認定申請94,892件、再次認定申請352,412件。單位為受理案件數，未提供不重複申請人或符合資格勞工分母；不能推算核准、實際給付或個人失業機率。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "2026-10-26下載並讀取勞動部官方2026年9月號勞動統計月報PDF（PDF更新日2026-10-22）表7-4；核對2025全年受理案件數、首次及再次認定欄位，分開案件數與人數分母。"
+      "source_id": "bli_employment_insurance_history_2026",
+      "title": "就業保險法沿革：修正公告與施行日期",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021",
+      "claim": "沿革列2022-01-12修正第19-2條自2022-01-18施行；第28條前次修正2009-04-22公布、2009-05-01施行。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。沿革列2022-01-12修正第19-2條自2022-01-18施行；第28條前次修正2009-04-22公布、2009-05-01施行。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+    },
+    {
+      "source_id": "job_old_20261228",
+      "title": "就業保險法修正前條文",
+      "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021",
+      "claim": "修正前第11、25條規定非自願離職、年資、求職登記與十四日認定程序。",
+      "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。修正前第11、25條規定非自願離職、年資、求職登記與十四日認定程序。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
     }
   ],
-  "localization_changes": "核對就保法第20、24、25條，明確分開第15日起給付、退保後登記期限及請求權消滅期限；補正符合資格眷屬加給條件。加入勞動部2025年受理案件數及案件單位／分母限制。",
-  "review_method": "2026-10-26按來源逐項查核臺灣法規、主管機關原始統計或警政案件；supporting_passage為編者摘要（非逐字引文）。分開行政案件、個案通報、受理／人數、個人發生率與核准結果；未取得的分母或專業審閱明確保留。",
+  "localization_changes": "核對2027年等待期、起算日及提早就業津貼，分開說明補件與請求權期限。",
+  "review_method": "2026-12-30直接核對法規沿革、服務頁面及原始統計；來源摘要為非逐字引文。",
   "limits": [
-    "2025年數據是受理案件數，沒有不重複申請人及符合資格勞工分母，不能估計個人失業機率；失業資格、給付與期限仍須由主管機關依個案確認。AI輔助來源核對，未取得獨立就業保險或法律專業審閱。",
-    "未取得勞動、法律、警政或金融領域獨立專家審閱；本紀錄不構成個案法律意見、行政認定或求償保證。"
+    "資格、給付及救濟須依適用日期與個案事實審查。",
+    "尚待勞動法、社會福利或法律扶助專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "874cfaca632dc0cca59c58e340079e1a30c697032e7826f9cdd9bc6aefa0e6ca",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "874cfaca632dc0cca59c58e340079e1a30c697032e7826f9cdd9bc6aefa0e6ca",
-    "after_sha256": "f17fcfa5722e873304dbeb7d70123b6a031d8477b64ca78260902bca1a19972e",
-    "before_reader_sha256": "e7f553e4ada38c0ea8efccba8d6c8d3c2e5135bf81fda851aa5939c260365c57",
-    "after_reader_sha256": "18febe63ad3856bd79f5fe2e0eef20ccc7e1fd3e8f7019e2093f157efc7114ea"
+  "source_reviewed_sha256": "8bc14a45a7054df5d9054c7965aabe4767b7f473f391de434a23f6edf97b2886",
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "scope": [
+      "勞動法、社會福利或法律扶助"
+    ],
+    "status": "pending",
+    "reason": "尚未取得具名專業獨立審閱。"
+  },
+  "before_sha256": "f17fcfa5722e873304dbeb7d70123b6a031d8477b64ca78260902bca1a19972e",
+  "after_sha256": "8bc14a45a7054df5d9054c7965aabe4767b7f473f391de434a23f6edf97b2886",
+  "source_ids": [
+    "ch07_jobinsurance",
+    "unemploypay",
+    "jobservice",
+    "ch07_jobinsurance_deadlines_2026",
+    "bli_employment_insurance_history_2026",
+    "job_old_20261228"
+  ],
+  "frequency_assessment": "給付受理件數包含再次認定，不能當成失業發生率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "尚待勞動法、社會福利或法律扶助專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/urgent-support-recheck-20261230.json",
+  "source_bundle_sha256": "684960ddfb93b7c3a08241b8d4d7e09017edeab99ae103a91e24951393fe4750",
+  "legal_temporal_checks": [
+    {
+      "source_id": "bli_employment_insurance_history_2026",
+      "published_at": "2026-12-02",
+      "effective_at": "2027-01-01",
+      "scope": "第11、18、20、25條等修正，依12月16日行政院令施行。"
+    }
+  ],
+  "legal_date_assessment": {
+    "checked_at": "2026-12-30",
+    "assessment": "依正式法規與主管機關公告核對適用日期。",
+    "promulgated_at": null,
+    "effective_at": null
   }
 }

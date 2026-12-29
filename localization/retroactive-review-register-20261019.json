@@ -100248,6 +100248,569 @@
       "source_bundle_path": "localization/tw-edition/sources/family-benefits-recheck-20261230.json",
       "source_bundle_sha256": "9bfd7b673ae59f12f5cc33756bf3bb2ea9c6f65a0496938b4ffe0efc699a6e54",
       "source_reviewed_sha256": "5869c4acd922896dd3e7e8a448aa3597376b350cc5ffc02a3f784e1857a78677"
+    },
+    {
+      "id": "TW-07-001",
+      "title": "非自願離職後先辦失業認定，不把離職或線上登記當成已領款",
+      "before_sha256": "f17fcfa5722e873304dbeb7d70123b6a031d8477b64ca78260902bca1a19972e",
+      "after_sha256": "8bc14a45a7054df5d9054c7965aabe4767b7f473f391de434a23f6edf97b2886",
+      "prior_revision": "e4ffde6bac079cc4023e1933ea07be69e3506fad",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0f1e52b426530228089dff7f11ba50a1abecaa0f829ae8c5076210e3d090168f",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "f17fcfa5722e873304dbeb7d70123b6a031d8477b64ca78260902bca1a19972e",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對2027年等待期、起算日及提早就業津貼，分開說明補件與請求權期限。",
+      "frequency_assessment": "給付受理件數包含再次認定，不能當成失業發生率。",
+      "changes": "核對2027年等待期、起算日及提早就業津貼，分開說明補件與請求權期限。",
+      "source_ids": [
+        "ch07_jobinsurance",
+        "unemploypay",
+        "jobservice",
+        "ch07_jobinsurance_deadlines_2026",
+        "bli_employment_insurance_history_2026",
+        "job_old_20261228"
+      ],
+      "previous_source_ids": [
+        "ch07_jobinsurance",
+        "unemploypay",
+        "jobservice",
+        "ch07_jobinsurance_deadlines_2026",
+        "ch07_unemployment_stats_2025"
+      ],
+      "new_source_ids": [
+        "bli_employment_insurance_history_2026",
+        "job_old_20261228"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch07_unemployment_stats_2025",
+          "reason": "改以現行法律及程序為重點，保留歷史來源物件。",
+          "replacement_ids": [
+            "ch07_jobinsurance"
+          ],
+          "prior_source_sha256": "2e2efd8ec45fa2efe790631d6174f4e1c356cc13fa803873083f8d1dcca19124"
+        }
+      ],
+      "source_records_reused": [
+        "ch07_jobinsurance",
+        "unemploypay",
+        "jobservice",
+        "ch07_jobinsurance_deadlines_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch07_jobinsurance",
+          "title": "就業保險法：第11、16、17、23及25條",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
+          "claim": "就業保險法規範失業給付資格、離職爭議及申請程序。",
+          "supporting_passage": "第11條列資格，第16條列給付期間，第23條規範離職爭議及返還，第25條規範登記與補正。此為條文重點整理，非逐字引文。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "unemploypay",
+          "title": "勞保局：失業給付請領資格及給付標準",
+          "url": "https://www.bli.gov.tw/0005071.html",
+          "claim": "失業給付以平均月投保薪資計算；離職退保時45歲或領身心障礙證明者最長9個月。扶養無工作收入的合格眷屬每人加給10%，最多20%；須符合實際資格而非人人固定領同額。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。失業給付以平均月投保薪資計算；離職退保時45歲或領身心障礙證明者最長9個月。扶養無工作收入的合格眷屬每人加給10%，最多20%；須符合實際資格而非人人固定領同額。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "jobservice",
+          "title": "就業服務法第13條：公立就業服務費用",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=N0090001",
+          "claim": "公立就業服務機構辦理就業服務以免費為原則；僱主委託招考人才所需費用得向僱主收取，不等於要求一般求職者交押金。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。公立就業服務機構辦理就業服務以免費為原則；僱主委託招考人才所需費用得向僱主收取，不等於要求一般求職者交押金。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "ch07_jobinsurance_deadlines_2026",
+          "title": "就業保險法：求職登記起算與請求權期限（第20、24、25條）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0050021",
+          "claim": "給付起算與請求權期限分別規定。",
+          "supporting_passage": "第20條規範給付起算，第24條規範請求權消滅，第25條規範退保後登記期限。此為條文重點整理，非逐字引文。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "bli_employment_insurance_history_2026",
+          "title": "就業保險法沿革：修正公告與施行日期",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021",
+          "claim": "沿革列2022-01-12修正第19-2條自2022-01-18施行；第28條前次修正2009-04-22公布、2009-05-01施行。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。沿革列2022-01-12修正第19-2條自2022-01-18施行；第28條前次修正2009-04-22公布、2009-05-01施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "job_old_20261228",
+          "title": "就業保險法修正前條文",
+          "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021",
+          "claim": "修正前第11、25條規定非自願離職、年資、求職登記與十四日認定程序。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。修正前第11、25條規定非自願離職、年資、求職登記與十四日認定程序。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "bli_employment_insurance_history_2026",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "第11、18、20、25條等修正，依12月16日行政院令施行。"
+        }
+      ],
+      "limits": [
+        "資格、給付及救濟須依適用日期與個案事實審查。",
+        "尚待勞動法、社會福利或法律扶助專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動法、社會福利或法律扶助"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-001.json",
+      "review_sha256": "69851c9536134dc41b1a6f58f542d3add02c32b7dc35d254837d1617a6274d4b",
+      "source_bundle_path": "localization/tw-edition/sources/urgent-support-recheck-20261230.json",
+      "source_bundle_sha256": "684960ddfb93b7c3a08241b8d4d7e09017edeab99ae103a91e24951393fe4750",
+      "source_reviewed_sha256": "8bc14a45a7054df5d9054c7965aabe4767b7f473f391de434a23f6edf97b2886"
+    },
+    {
+      "id": "TW-07-002",
+      "title": "被欠薪同時保全證據與申請協處，不把勞檢裁罰當成工資已追回",
+      "before_sha256": "eb48b03de92fab52362303dea36fa1c85bf73cbe6b0fe6cd98b6e3c28a150c0b",
+      "after_sha256": "e4e2cd8caa2262ea12f29acabb861c9406f2567108cad2e3dcd92bcd56c5cde1",
+      "prior_revision": "e4ffde6bac079cc4023e1933ea07be69e3506fad",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9f43c008569287d82ff0fdc8e4821d8cd91db68ddfaa874ec65f0eaae866567b",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "eb48b03de92fab52362303dea36fa1c85bf73cbe6b0fe6cd98b6e3c28a150c0b",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "更新全國勞資爭議統計並補充墊償共同申請與欠缺雇主簽章時的處理。",
+      "frequency_assessment": "2025年全國受理29,714件，主要類別積欠工資10,049件；案件非人數，無暴露分母。",
+      "changes": "更新全國勞資爭議統計並補充墊償共同申請與欠缺雇主簽章時的處理。",
+      "source_ids": [
+        "ch07_mediation",
+        "ch07_wagefund",
+        "ch07_laf_cost",
+        "mol_mediation_support_20260903",
+        "bli_wage_advance_application_20261230",
+        "mol_labor_disputes_2025_yearbook"
+      ],
+      "previous_source_ids": [
+        "ch07_mediation",
+        "ch07_wagefund",
+        "ch07_laf_cost",
+        "mol_mediation_support_20260903",
+        "labor_dispute_stats_2024"
+      ],
+      "new_source_ids": [
+        "bli_wage_advance_application_20261230",
+        "mol_labor_disputes_2025_yearbook"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "labor_dispute_stats_2024",
+          "reason": "以114年年報更新統計，保留舊版來源物件。",
+          "replacement_ids": [
+            "mol_labor_disputes_2025_yearbook"
+          ],
+          "prior_source_sha256": "94fb45ee345cdb287a7a8de099ba10785f200a1423c2f56aa1a883f78b5bc078"
+        }
+      ],
+      "source_records_reused": [
+        "ch07_mediation",
+        "ch07_wagefund",
+        "ch07_laf_cost",
+        "mol_mediation_support_20260903"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch07_mediation",
+          "title": "勞動部：勞資爭議調解",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/28410/28412/",
+          "claim": "勞資爭議可向勞務提供地主管機關申請調解；成立後按合意履行，得依法聲請裁定強制執行。行政申訴、調解、訴訟及強制執行是不同程序。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。勞資爭議可向勞務提供地主管機關申請調解；成立後按合意履行，得依法聲請裁定強制執行。行政申訴、調解、訴訟及強制執行是不同程序。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "ch07_wagefund",
+          "title": "勞保局：公司倒閉與積欠工資墊償基金",
+          "url": "https://www.bli.gov.tw/0109116.html",
+          "claim": "墊償須符合適用勞基法、僱主歇業清算或破產等條件與檢附文件。範圍為前6個月工資及合計6個月平均工資限額內退休金／資遣費，不保證所有欠款都由政府承擔。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。墊償須符合適用勞基法、僱主歇業清算或破產等條件與檢附文件。範圍為前6個月工資及合計6個月平均工資限額內退休金／資遣費，不保證所有欠款都由政府承擔。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "ch07_laf_cost",
+          "title": "法律扶助基金會：費用說明",
+          "url": "https://www.laf.org.tw/expense-des",
+          "claim": "法律諮詢及申請律師的申請過程不收費，電話仍依電信費率。扶助核准後可能涉及分擔金、訴訟費用或代墊等規定，不應宣稱一切費用必然全免。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。法律諮詢及申請律師的申請過程不收費，電話仍依電信費率。扶助核准後可能涉及分擔金、訴訟費用或代墊等規定，不應宣稱一切費用必然全免。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "mol_mediation_support_20260903",
+          "title": "勞動部：勞資爭議調解、仲裁與訴訟扶助（2026-09-03更新）",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/81778/81802/81951/",
+          "claim": "勞動部2026-09-03更新說明勞資任一方可向勞務提供地地方政府申請免費調解；仲裁須雙方同意，仲裁、行政調解與法院程序分開。律師及訴訟扶助依不同方案與資格審查，不是自動核准。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。勞動部2026-09-03更新說明勞資任一方可向勞務提供地地方政府申請免費調解；仲裁須雙方同意，仲裁、行政調解與法院程序分開。律師及訴訟扶助依不同方案與資格審查，不是自動核准。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "bli_wage_advance_application_20261230",
+          "title": "勞保局：積欠工資墊償申請文件",
+          "url": "https://www.bli.gov.tw/0101923.html",
+          "claim": "同一公司原則共同推定代表人申請，雇主簽章證明；無法取得時循法律途徑取得支付命令或民事判決及確定證明。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。同一公司原則共同推定代表人申請，雇主簽章證明；無法取得時循法律途徑取得支付命令或民事判決及確定證明。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "mol_labor_disputes_2025_yearbook",
+          "title": "勞動部：114年勞動統計年報表8-1",
+          "url": "https://statdb.mol.gov.tw/html/nat/114/114table8-1.pdf",
+          "claim": "2025年全國受理29,714件勞資爭議，主要類別積欠工資10,049件；2024年分別27,419及9,669件，每案僅列主要類別。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。2025年全國受理29,714件勞資爭議，主要類別積欠工資10,049件；2024年分別27,419及9,669件，每案僅列主要類別。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "value": "29,714件、10,049件；2024年27,419件、9,669件",
+          "unit": "受理件數",
+          "period": "2024至2025年",
+          "geographic_scope": "台灣全國",
+          "population": "勞資爭議受理案件",
+          "numerator": "2025年受理29,714件，其中積欠工資為主要類別10,049件",
+          "denominator": "無全體勞工或欠薪暴露分母",
+          "event_definition": "每案僅按主要爭議類別計一次",
+          "data_type": "行政受理統計",
+          "source_id": "mol_labor_disputes_2025_yearbook",
+          "accessed_at": "2026-12-30",
+          "limitations": "跨年受理量可比較，受申訴行為影響，不能推算個人欠薪機率或實際追回率。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "資格、給付及救濟須依適用日期與個案事實審查。",
+        "尚待勞動法、社會福利或法律扶助專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動法、社會福利或法律扶助"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-002.json",
+      "review_sha256": "44df18924072490f1a0f885f73e2de3a810ccd29dbf39da0e6b5836079c84d94",
+      "source_bundle_path": "localization/tw-edition/sources/urgent-support-recheck-20261230.json",
+      "source_bundle_sha256": "684960ddfb93b7c3a08241b8d4d7e09017edeab99ae103a91e24951393fe4750",
+      "source_reviewed_sha256": "e4e2cd8caa2262ea12f29acabb861c9406f2567108cad2e3dcd92bcd56c5cde1"
+    },
+    {
+      "id": "TW-07-003",
+      "title": "負擔不起律師費，先處理期限並分清法律諮詢與法扶律師申請",
+      "before_sha256": "7370ccba74725c3231d2f0166c1736737215261259c867ba4d773975fe039a65",
+      "after_sha256": "9cbe258305900b462e590882a8eb90f3384669376f2d24914f2ec692609c9b8d",
+      "prior_revision": "e4ffde6bac079cc4023e1933ea07be69e3506fad",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a08c31800dd3958d97cf0da2d6471740829dcf2d396c19f9d75106e542e74590",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "7370ccba74725c3231d2f0166c1736737215261259c867ba4d773975fe039a65",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對電話分流、通話時間與2027年勞工專案門檻，區分一般法扶資格。",
+      "frequency_assessment": "法律服務件數缺乏可配對的需求人口分母，不能推估個人獲扶助或勝訴機率。",
+      "changes": "核對電話分流、通話時間與2027年勞工專案門檻，區分一般法扶資格。",
+      "source_ids": [
+        "lafphone",
+        "ch07_laf_cost",
+        "laf_application_2026",
+        "laf_phone_advice_2026",
+        "laf_inperson_advice_2026",
+        "laf_means_test_2026",
+        "laf_labor_project_2027"
+      ],
+      "previous_source_ids": [
+        "lafphone",
+        "ch07_laf_cost",
+        "laf_application_2026",
+        "laf_phone_advice_2026",
+        "laf_inperson_advice_2026",
+        "laf_means_test_2026"
+      ],
+      "new_source_ids": [
+        "laf_labor_project_2027"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "lafphone",
+        "ch07_laf_cost",
+        "laf_application_2026",
+        "laf_phone_advice_2026",
+        "laf_inperson_advice_2026",
+        "laf_means_test_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "lafphone",
+          "title": "法律扶助基金會：全國專線分機",
+          "url": "https://www.laf.org.tw/tel-ext",
+          "claim": "412-8518手機加02；法律諮詢、分會申請與檢警訊問陪同有不同分機及時段，不將特定全天服務泛化成全部申請24小時有人受理。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。412-8518手機加02；法律諮詢、分會申請與檢警訊問陪同有不同分機及時段，不將特定全天服務泛化成全部申請24小時有人受理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "ch07_laf_cost",
+          "title": "法律扶助基金會：費用說明",
+          "url": "https://www.laf.org.tw/expense-des",
+          "claim": "法律諮詢及申請律師的申請過程不收費，電話仍依電信費率。扶助核准後可能涉及分擔金、訴訟費用或代墊等規定，不應宣稱一切費用必然全免。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。法律諮詢及申請律師的申請過程不收費，電話仍依電信費率。扶助核准後可能涉及分擔金、訴訟費用或代墊等規定，不應宣稱一切費用必然全免。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "laf_application_2026",
+          "title": "法律扶助基金會：預約及申請方式",
+          "url": "https://www.laf.org.tw/service-app",
+          "claim": "全國專線412-8518（手機加02）轉3為分會扶助申請預約，亦提供線上預約；需依分會指定方式提出申請，預約不等於核准。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。全國專線412-8518（手機加02）轉3為分會扶助申請預約，亦提供線上預約；需依分會指定方式提出申請，預約不等於核准。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "laf_phone_advice_2026",
+          "title": "法律扶助基金會：電話法律諮詢",
+          "url": "https://www.laf.org.tw/service-legal-advice-tel",
+          "claim": "法扶電話諮詢分流與通話時間依服務對象不同。",
+          "supporting_passage": "官網列出轉2後各類專線，一般民眾、犯罪被害人及承租人限20分鐘，身心障礙者及助人工作者限30分鐘。此為非逐字引文。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "laf_inperson_advice_2026",
+          "title": "法律扶助基金會：親自面談法律諮詢",
+          "url": "https://www.laf.org.tw/service-legal-advice/1",
+          "claim": "頁面標示2026-10-07更新；民眾可申請免費親自面談法律諮詢，不作資力或案件勝訴可能性審查，原則每人20分鐘，各地時段與預約方式不同。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。頁面標示2026-10-07更新；民眾可申請免費親自面談法律諮詢，不作資力或案件勝訴可能性審查，原則每人20分鐘，各地時段與預約方式不同。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "laf_means_test_2026",
+          "title": "法律扶助基金會：2026年資力審查標準",
+          "url": "https://www.laf.org.tw/service-assistance-nocompetency-detail/14",
+          "claim": "一般法扶資力門檻依年度及地區核對。",
+          "supporting_passage": "一般無資力認定另列各地區標準及例外，與勞工專案條件分別審查。此為非逐字引文。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "laf_labor_project_2027",
+          "title": "法律扶助基金會：勞工訴訟扶助專案新制",
+          "url": "https://www.laf.org.tw/news-detail/372",
+          "claim": "2027年1月1日起專案個人月收入低於7萬元且資產低於300萬元，擴大職災刑事告訴代理至審判階段；仍須審查。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。2027年1月1日起專案個人月收入低於7萬元且資產低於300萬元，擴大職災刑事告訴代理至審判階段；仍須審查。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "資格、給付及救濟須依適用日期與個案事實審查。",
+        "尚待勞動法、社會福利或法律扶助專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動法、社會福利或法律扶助"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-003.json",
+      "review_sha256": "d67d0a1fe014b171d4a9a6f1fc9af0dbf7bd329c19380e39e0b249a84b7d4ee8",
+      "source_bundle_path": "localization/tw-edition/sources/urgent-support-recheck-20261230.json",
+      "source_bundle_sha256": "684960ddfb93b7c3a08241b8d4d7e09017edeab99ae103a91e24951393fe4750",
+      "source_reviewed_sha256": "9cbe258305900b462e590882a8eb90f3384669376f2d24914f2ec692609c9b8d"
+    },
+    {
+      "id": "TW-07-007",
+      "title": "低收入戶與中低收入戶依家庭應計算人口、收入及財產認定，失業不一定算零收入",
+      "before_sha256": "38396d7aff4e5c75532d615d1131f5bf93c599ab29c763602b654a0c7275f0ce",
+      "after_sha256": "982c59abeb0d46709e6f19984fed80add55fb22c0e3dc7dff4cf5a815a584eb1",
+      "prior_revision": "e4ffde6bac079cc4023e1933ea07be69e3506fad",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "deb2a0fd0411db0bdec8342729fbc4ab4071cf2b61bb45476d6a50448734f171",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "38396d7aff4e5c75532d615d1131f5bf93c599ab29c763602b654a0c7275f0ce",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補上中低收入戶所得上限及2027年已公布門檻，保留行政統計的母數限制。",
+      "frequency_assessment": "2026年第2季季末低收142,278戶252,349人、中低收91,067戶228,217人，為行政存量，非申請成功率。",
+      "changes": "補上中低收入戶所得上限及2027年已公布門檻，保留行政統計的母數限制。",
+      "source_ids": [
+        "socialaid",
+        "ch07_income_imputation",
+        "ch07_urgent_household",
+        "mohw_2026_social_assistance_limits",
+        "mohw_low_income_2026q2_stats",
+        "mohw_middlelow_2026q2_stats",
+        "mohw_social_limits_2027"
+      ],
+      "previous_source_ids": [
+        "socialaid",
+        "ch07_income_imputation",
+        "ch07_urgent_household",
+        "mohw_2026_social_assistance_limits",
+        "mohw_low_income_2026q2_stats",
+        "mohw_middlelow_2026q2_stats"
+      ],
+      "new_source_ids": [
+        "mohw_social_limits_2027"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "socialaid",
+        "ch07_income_imputation",
+        "ch07_urgent_household",
+        "mohw_2026_social_assistance_limits",
+        "mohw_low_income_2026q2_stats",
+        "mohw_middlelow_2026q2_stats"
+      ],
+      "source_checks": [
+        {
+          "source_id": "socialaid",
+          "title": "社會救助法：家庭計算、工作收入、遊民及急難救助",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050078",
+          "claim": "第4至5條低收、中低收須依家庭收入財產及法定人口範圍；第5條之1無工作而有工作能力者原則推計基本工資，公立就服認定失業等情形例外。第17條遊民處理由地方規範；第21條列急難救助事由。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。第4至5條低收、中低收須依家庭收入財產及法定人口範圍；第5條之1無工作而有工作能力者原則推計基本工資，公立就服認定失業等情形例外。第17條遊民處理由地方規範；第21條列急難救助事由。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "ch07_income_imputation",
+          "title": "社會救助法第5條之1：收入與失業例外",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=5-1&pcode=D0050078",
+          "claim": "有工作能力未就業原則以基本工資核算；經公立就服認定失業、55歲以上經三次媒合未成或參加政府全日制訓練等情形有例外，但實際失業給付／職訓津貼仍列其他收入。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。有工作能力未就業原則以基本工資核算；經公立就服認定失業、55歲以上經三次媒合未成或參加政府全日制訓練等情形有例外，但實際失業給付／職訓津貼仍列其他收入。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "ch07_urgent_household",
+          "title": "衛福部社救司：急難救助",
+          "url": "https://dep.mohw.gov.tw/DOSAASW/cp-594-5082-103.html",
+          "claim": "社會救助法第21條的急難救助，依死亡重病失業及其他致生活陷困等事由，向戶籍地主管機關／公所詢問申請；與急難紓困方案之居住地受理分開。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。社會救助法第21條的急難救助，依死亡重病失業及其他致生活陷困等事由，向戶籍地主管機關／公所詢問申請；與急難紓困方案之居住地受理分開。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "mohw_2026_social_assistance_limits",
+          "title": "衛福部：2026年低收入戶及中低收入戶資格審查標準",
+          "url": "https://dep.mohw.gov.tw/DOSAasw/fp-566-84223-103.html",
+          "claim": "衛福部頁面最後更新日期為2026-10-22，連結至115年度（2026年）各縣市最低生活費、低收／中低收收入與財產審查標準；縣市不同，不能用單一全國金額替代。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。衛福部頁面最後更新日期為2026-10-22，連結至115年度（2026年）各縣市最低生活費、低收／中低收收入與財產審查標準；縣市不同，不能用單一全國金額替代。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "mohw_low_income_2026q2_stats",
+          "title": "衛福部：2026年第2季低收入戶戶數及人口統計表",
+          "url": "https://www.mohw.gov.tw/dl-27850-056a753c-fbce-4fff-a373-530accaf6572.html",
+          "claim": "2026年第2季季末低收入戶142,278戶、252,349人；原始表另列1.4383%／1.0844%比率及同列總戶數／人口，但比率與總量直接計算不一致且母數未清楚說明，因此正文只報行政認定戶數、人數，不推算申請率或個人機率。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。2026年第2季季末低收入戶142,278戶、252,349人；原始表另列1.4383%／1.0844%比率及同列總戶數／人口，但比率與總量直接計算不一致且母數未清楚說明，因此正文只報行政認定戶數、人數，不推算申請率或個人機率。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "mohw_middlelow_2026q2_stats",
+          "title": "衛福部：2026年第2季中低收入戶戶數及人口統計表",
+          "url": "https://www.mohw.gov.tw/dl-22058-0e1cd81e-d145-45ef-8ee8-43fbb074c2b8.html",
+          "claim": "官方原始試算表2026工作表列2026年第2季季末中低收入戶91,067戶、228,217人；屬行政認定存量，不能換算申請率、核准率或個人機率。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。官方原始試算表2026工作表列2026年第2季季末中低收入戶91,067戶、228,217人；屬行政認定存量，不能換算申請率、核准率或個人機率。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        },
+        {
+          "source_id": "mohw_social_limits_2027",
+          "title": "衛福部：116年低收入戶及中低收入戶資格審查限額",
+          "url": "https://dep.mohw.gov.tw/DOSAasw/cp-566-88308-103.html",
+          "claim": "附件列2027年各地收入、動產及不動產限額；台北市低收每人每月21,399元、動產15萬元、每戶不動產837萬元，實際依核定。",
+          "supporting_passage": "依主管機關法規、服務說明或原始統計表核對，以下為非逐字引文。附件列2027年各地收入、動產及不動產限額；台北市低收每人每月21,399元、動產15萬元、每戶不動產837萬元，實際依核定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀指定法規、主管機關說明或統計報告。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "value": "142,278戶252,349人；91,067戶228,217人",
+          "unit": "戶、人",
+          "period": "2026年第2季季末",
+          "geographic_scope": "台灣全國",
+          "population": "行政認定低收入戶及中低收入戶",
+          "numerator": "各類季末戶數及人數",
+          "denominator": "低收表列比率與同列全國總量直接計算不一致；母數口徑未明",
+          "event_definition": "季末行政認定存量",
+          "data_type": "地方行政統計",
+          "source_id": "mohw_low_income_2026q2_stats",
+          "accessed_at": "2026-12-30",
+          "limitations": "不是新申請、核准率或貧窮發生率；中低收入戶另見同季統計表。"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "資格、給付及救濟須依適用日期與個案事實審查。",
+        "尚待勞動法、社會福利或法律扶助專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動法、社會福利或法律扶助"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-007.json",
+      "review_sha256": "7a11b385ca4cb634ee5104165f8416bf9dbdc1be1cdda3cebb7917cb7641073a",
+      "source_bundle_path": "localization/tw-edition/sources/urgent-support-recheck-20261230.json",
+      "source_bundle_sha256": "684960ddfb93b7c3a08241b8d4d7e09017edeab99ae103a91e24951393fe4750",
+      "source_reviewed_sha256": "982c59abeb0d46709e6f19984fed80add55fb22c0e3dc7dff4cf5a815a584eb1"
     }
   ],
   "reader_copy_cleanups": [
