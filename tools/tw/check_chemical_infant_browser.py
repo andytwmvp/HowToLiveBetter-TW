@@ -1,4 +1,4 @@
-"""核對視力、肺栓塞及磁鐵誤吞的閱讀出口。"""
+"""核對化學灼傷與嬰兒急救的閱讀出口。"""
 from body_renderer import body_blocks, reader_visible_text
 from review_contract import ROOT, validate_runtime
 
@@ -7,7 +7,7 @@ def check_chemical_infant_browser(page, context, url, review):
     runtime = validate_runtime()
     items = {i["id"]: i for i in runtime["items"]}
     sources = {s["id"]: s for s in runtime["sources"]}
-    keys = ("TW-13-021", "TW-13-044")
+    keys = ("TW-13-014", "TW-13-021", "TW-13-044")
     for width, height in ((1440, 1000), (390, 844)):
         page.set_viewport_size({"width": width, "height": height})
         for target in (url + "index.html", url + "selfcheck.html",
@@ -34,4 +34,4 @@ def check_chemical_infant_browser(page, context, url, review):
             assert card.locator(".seg button.yes").get_attribute("aria-pressed") == "true"
         page.locator("#reset").click()
     page.set_viewport_size({"width": 1440, "height": 1000})
-    return ["化學灼傷與嬰兒急救兩篇的桌機、手機、自查及離線閱讀已核對。"]
+    return ["化學灼傷與嬰兒急救三篇的桌機、手機、自查及離線閱讀已核對。"]
