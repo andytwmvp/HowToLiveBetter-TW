@@ -102252,6 +102252,430 @@
       "source_bundle_path": "localization/tw-edition/sources/emergency-triage-recheck-20261230.json",
       "source_bundle_sha256": "616c170708c20bfee1c9f8a2732b796abd2cd9a92903f086f27e7b7850267b07",
       "source_reviewed_sha256": "1e4b64af1250488a13d6ac5a6eb7d227d0608edb4e073ea0885a732e94815dd6"
+    },
+    {
+      "id": "TW-13-005",
+      "title": "單眼視力突然變暗或像被黑幕遮住，恢復後也要儘快就醫",
+      "before_sha256": "0530b98901ebaefc68fcc20e22a83a15dbc4b7db85410b697b85573a6d43844d",
+      "after_sha256": "84c6ab2e923f6640b02aa20e685956556c9fbfa8b26277be4eefa0a4e655d056",
+      "prior_revision": "ae2e2db4a3991bcfdf86a31f8e704cd64d6b32ed",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ded9a0e3c0b86c3df7505dd3528283ac47c3c25591ea0ae26335faa745d75e5c",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "prior_source_reviewed_sha256": "0530b98901ebaefc68fcc20e22a83a15dbc4b7db85410b697b85573a6d43844d",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充無痛性突發單眼視力喪失及視網膜血管阻塞可能性，維持症狀恢復後仍立即求援。",
+      "frequency_assessment": "單一台灣病例及衛教不提供全國發生率或症狀者風險分母。",
+      "changes": "補充無痛性突發單眼視力喪失及視網膜血管阻塞可能性，維持症狀恢復後仍立即求援。",
+      "source_ids": [
+        "ch13_amaurosis_tpe",
+        "ch13_cerebellar_vghtpe",
+        "retro_stroke_802",
+        "ch13_nhia_stroke_alert_20231129",
+        "ch13_stroke_resolved_symptoms_ambulance_nhia_20230605",
+        "tpe_retinal_occlusion_20261230"
+      ],
+      "previous_source_ids": [
+        "ch13_amaurosis_tpe",
+        "ch13_cerebellar_vghtpe",
+        "retro_stroke_802",
+        "ch13_nhia_stroke_alert_20231129",
+        "ch13_stroke_resolved_symptoms_ambulance_nhia_20230605"
+      ],
+      "new_source_ids": [
+        "tpe_retinal_occlusion_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_amaurosis_tpe",
+        "ch13_cerebellar_vghtpe",
+        "retro_stroke_802",
+        "ch13_nhia_stroke_alert_20231129",
+        "ch13_stroke_resolved_symptoms_ambulance_nhia_20230605"
+      ],
+      "source_checks": [
+        {
+          "url": "https://lowvision.tpech.gov.tw/w/LowVision/knowledge_21040915144089462",
+          "claim": "台灣一名騎機車者曾有單眼短暫黑矇，後續檢查發現頸動脈狹窄；僅作情境病例。",
+          "supporting_passage": "臺北市立聯合醫院眼科衛教可見一名66歲騎士單眼黑幕樣視力喪失約10分鐘、就醫後發現頸動脈狹窄的單一病例；該頁沒有全國分子或分母。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04直接閱讀指定公開HTML病例段落；僅用作台灣情境說明，不推論盛行率、發生率或每位患者病因。",
+          "source_id": "ch13_amaurosis_tpe"
+        },
+        {
+          "url": "https://ihealth.vghtpe.gov.tw/media/513",
+          "claim": "中風可能有突然視覺改變，須由醫師評估。",
+          "supporting_passage": "指定頁面標示最近修訂2025-04-24；文字衛教列有複視、突然看不見及其他中風警訊。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04重讀指定頁面可見文字與日期；不將未讀影片或附件作為證據。",
+          "source_id": "ch13_cerebellar_vghtpe"
+        },
+        {
+          "url": "https://802.mnd.gov.tw/articles/stroke?locale=zh-TW",
+          "claim": "出現FAST警訊要記錄時間並撥119，其他可能症狀包括視覺障礙和步態不穩。",
+          "supporting_passage": "國軍高雄總醫院頁面標示2026-02-26；FAST段落指示記錄時間並撥119，症狀段列出複視、視野缺損與步態不穩。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04重讀指定醫院HTML與更新日期，僅採症狀及FAST分流段落。",
+          "source_id": "retro_stroke_802"
+        },
+        {
+          "url": "https://www.nhi.gov.tw/ch/cp-2756-04bf4-2951-1.html",
+          "claim": "突然單眼視力惡化可能是短暫中風警訊，症狀恢復仍應儘速就醫。",
+          "supporting_passage": "健保署頁面更新於2023-11-29；警訊段落列出短暫單眼視力惡化並提醒不要等症狀消失才就醫。只採用該段落，不採同頁較舊抽搐處置。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04實讀健保署指定HTML警訊與更新日期，未把該頁當作發生率來源。",
+          "source_id": "ch13_nhia_stroke_alert_20231129"
+        },
+        {
+          "url": "https://www.nhi.gov.tw/ch/dl-47977-0b0c7e6d2d824b78a20a40313153d14a-1.pdf",
+          "claim": "突然單眼或雙眼視力模糊、複視或喪失，即使症狀消退仍應記錄時間並叫救護車送醫。",
+          "supporting_passage": "健保署委託醫藥品查驗中心於2023-06-05完成的補充評估報告PDF第5/52頁，列出單眼或雙眼視力突然模糊、複視或喪失等腦中風警訊，並明確建議即使症狀消退仍記下發作時間、叫救護車送醫；本篇只採用警訊與求援段落，不據此引述治療時窗或給付條件。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04讀取健保署網站所連結的52頁醫療科技評估補充報告，核對完成日期及PDF第5頁警訊／救護段落；僅採求援建議，不採報告中的治療時窗或給付內容。",
+          "source_id": "ch13_stroke_resolved_symptoms_ambulance_nhia_20230605"
+        },
+        {
+          "source_id": "tpe_retinal_occlusion_20261230",
+          "title": "臺北市立聯合醫院：中心視網膜動脈（靜脈）阻塞",
+          "url": "https://lowvision.tpech.gov.tw/w/LowVision/disease_20120815011134920",
+          "claim": "視網膜血管阻塞可突發單側無痛視力下降，視力突然改變應立即就醫；不能由症狀自行確診。",
+          "supporting_passage": "依來源核對，以下為非逐字摘要。視網膜血管阻塞可突發單側無痛視力下降，視力突然改變應立即就醫；不能由症狀自行確診。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面或附件，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "單一台灣病例及衛教不提供全國發生率或症狀者風險分母。",
+        "症狀無法自行確診，實際處置由醫療團隊依個案評估。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "相關臨床醫師",
+          "緊急救護或兒科專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-005.json",
+      "review_sha256": "7d1ae7f8e9224fd1dce9516753b69af2ac55c55bce3c5bc542a1945c1729e4b4",
+      "source_bundle_path": "localization/tw-edition/sources/vision-embolism-magnet-recheck-20261230.json",
+      "source_bundle_sha256": "f77bf4a1ab61c3b07b915a0fc0fa691802a9fff375a4b3bd88d71f844b0921c4",
+      "source_reviewed_sha256": "84c6ab2e923f6640b02aa20e685956556c9fbfa8b26277be4eefa0a4e655d056"
+    },
+    {
+      "id": "TW-13-006",
+      "title": "突然紅眼劇痛、視力模糊或看燈有光暈，立即眼科急診",
+      "before_sha256": "4a4b8bc9f4d530ffe945869dc016042e915290c8cf55e0fc043be188bc8cf49b",
+      "after_sha256": "ca395bdf356f3320081a6382f24e4db337bc81008b74e4186a9b58fa42baabcc",
+      "prior_revision": "ae2e2db4a3991bcfdf86a31f8e704cd64d6b32ed",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7942b5400ff9edad38dcbb548ff7471a349ba7e3ff6e824bc290fb977b8445d8",
+      "prior_reviewed_at": "2026-11-04",
+      "prior_review_due_at": "2027-02-04",
+      "prior_source_reviewed_sha256": "4a4b8bc9f4d530ffe945869dc016042e915290c8cf55e0fc043be188bc8cf49b",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充分流界線：突發視力喪失即使不痛也須緊急評估；急性青光眼不可自行診斷。",
+      "frequency_assessment": "1997至2003年台灣住院研究每10萬人口年9.48例，不能推算目前急性發作率或個人風險。",
+      "changes": "補充分流界線：突發視力喪失即使不痛也須緊急評估；急性青光眼不可自行診斷。",
+      "source_ids": [
+        "retro_glaucoma_vgh455",
+        "ch13_acute_glaucoma_tsem_2025",
+        "ch13_pacg_tmu_nhi_2008",
+        "tnh_acute_glaucoma_20261230"
+      ],
+      "previous_source_ids": [
+        "retro_glaucoma_vgh455",
+        "ch13_acute_glaucoma_tsem_2025",
+        "ch13_pacg_tmu_nhi_2008"
+      ],
+      "new_source_ids": [
+        "tnh_acute_glaucoma_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "retro_glaucoma_vgh455",
+        "ch13_acute_glaucoma_tsem_2025",
+        "ch13_pacg_tmu_nhi_2008"
+      ],
+      "source_checks": [
+        {
+          "source_id": "retro_glaucoma_vgh455",
+          "url": "https://ihealth.vghtpe.gov.tw/media/455",
+          "claim": "急性青光眼可能出現眼痛、眼紅、視力模糊、頭痛及噁心嘔吐，但症狀不能自行確診。",
+          "supporting_passage": "臺北榮總頁面列急性青光眼可能眼球劇痛、眼睛充血、視力模糊及噁心嘔吐，且說明有上述症狀不代表一定是青光眼，應由眼科醫師評估。本篇不採頁面「幾乎都在夜間」當作白天可排除依據。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04重讀臺北榮總健康e點通指定HTML與頁面列印日期；僅取症狀及需就醫資訊，不採固定追蹤或用藥規則。"
+        },
+        {
+          "source_id": "ch13_acute_glaucoma_tsem_2025",
+          "url": "https://www.sem.org.tw/Ejournal/Detail/671",
+          "claim": "台灣急診醫學會將急性隅角閉鎖性青光眼列為高危紅眼，列有劇烈眼痛及視力下降等特徵。",
+          "supporting_passage": "刊登日期2025-02-27的急診醫學通訊表格將急性隅角閉鎖性青光眼列為高危紅眼，列出嚴重疼痛、視力下降及眼壓升高；本文只借用急症分類，不重複該文未追溯的眼科急診比例或治療操作。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04閱讀台灣急診醫學會公開HTML；核對刊登日期與高危紅眼表格，不採用其中未追溯母數的統計敘述或治療操作。"
+        },
+        {
+          "source_id": "ch13_pacg_tmu_nhi_2008",
+          "url": "https://hub.tmu.edu.tw/zh/publications/a-7-year-population-study-of-primary-angle-closure-glaucoma-admis/",
+          "claim": "臺灣全民健保1997至2003年原發性隅角閉鎖青光眼住院資料有4,722例；年平均住院率每10萬人口9.48例。",
+          "supporting_passage": "臺北醫學大學研究典藏所列原始研究摘要稱資料來自台灣全民健保研究資料庫1997至2003年住院資料，分組分析4,722例，研究全期間年平均住院率為每10萬人口9.48例。這是住院率而非目前急性發作率，摘要未提供可重算的詳細人口分母。",
+          "accessed_at": "2026-11-04",
+          "retrieval_method": "2026-11-04閱讀臺北醫學大學研究典藏所列同行評審論文摘要與DOI書目；未取得出版商全文，不推論摘要未載的原始分母。"
+        },
+        {
+          "source_id": "tnh_acute_glaucoma_20261230",
+          "title": "衛福部臺南醫院：青光眼衛教",
+          "url": "https://tnhosp.mohw.gov.tw/page.asp?mainid=%7BB872FEC4-5A15-4072-95E0-4A70288AC055%7D",
+          "claim": "急性隅角閉鎖可能有眼球脹痛、視力模糊、劇烈頭痛與噁心嘔吐，延誤就醫可能造成失明。",
+          "supporting_passage": "依來源核對，以下為非逐字摘要。急性隅角閉鎖可能有眼球脹痛、視力模糊、劇烈頭痛與噁心嘔吐，延誤就醫可能造成失明。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面或附件，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "1997至2003年台灣住院研究每10萬人口年9.48例，不能推算目前急性發作率或個人風險。",
+        "症狀無法自行確診，實際處置由醫療團隊依個案評估。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "相關臨床醫師",
+          "緊急救護或兒科專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-006.json",
+      "review_sha256": "562d4bdb9a373ebd63b8a5b340f42a10b78055b93bd73bd602ef34d14fc3c64c",
+      "source_bundle_path": "localization/tw-edition/sources/vision-embolism-magnet-recheck-20261230.json",
+      "source_bundle_sha256": "f77bf4a1ab61c3b07b915a0fc0fa691802a9fff375a4b3bd88d71f844b0921c4",
+      "source_reviewed_sha256": "ca395bdf356f3320081a6382f24e4db337bc81008b74e4186a9b58fa42baabcc"
+    },
+    {
+      "id": "TW-13-011",
+      "title": "單側腿突然腫痛要就醫，胸痛喘或昏厥立即119",
+      "before_sha256": "7da8ce21942b9f35d579b89f85383b50b82d06398fe7c0e824a1db6be7bbcf12",
+      "after_sha256": "6d941a9d9c39e5e3d3d8831bbe5ec9358cf2823e969c6357a45f693d35cb5387",
+      "prior_revision": "ae2e2db4a3991bcfdf86a31f8e704cd64d6b32ed",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7ded92545eafd313ad7709397edecfda3db9fbb44e7ac572d7983ae7449cba05",
+      "prior_reviewed_at": "2026-11-29",
+      "prior_review_due_at": "2027-02-28",
+      "prior_source_reviewed_sha256": "7da8ce21942b9f35d579b89f85383b50b82d06398fe7c0e824a1db6be7bbcf12",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充肺栓塞可能沒有明顯腿腫痛；突發呼吸困難、胸痛或昏厥立即119。",
+      "frequency_assessment": "2001至2002年台灣成人VTE合併發生率每10萬人年15.9例，不能推算目前個人風險。",
+      "changes": "補充肺栓塞可能沒有明顯腿腫痛；突發呼吸困難、胸痛或昏厥立即119。",
+      "source_ids": [
+        "dvt_care_vghtpe",
+        "ch13_vte_taiwan_nhi_2010",
+        "hch_pe_symptoms_20261230"
+      ],
+      "previous_source_ids": [
+        "dvt_care_vghtpe",
+        "ch13_vte_taiwan_nhi_2010"
+      ],
+      "new_source_ids": [
+        "hch_pe_symptoms_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "dvt_care_vghtpe",
+        "ch13_vte_taiwan_nhi_2010"
+      ],
+      "source_checks": [
+        {
+          "source_id": "dvt_care_vghtpe",
+          "url": "https://ihealth.vghtpe.gov.tw/media/1151",
+          "claim": "臺北榮總列患肢水腫、壓痛或疼痛，嚴重時可能引發急性肺栓塞。",
+          "supporting_passage": "目前頁面列印2026-11-17，症狀與肺栓塞內容第55至64行；本篇不採腳趾背屈自我測試或治療建議。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-29直接重讀來源正文並核對本次主張。"
+        },
+        {
+          "source_id": "ch13_vte_taiwan_nhi_2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20345707/",
+          "claim": "台灣健保研究摘要記錄2001至2002年成人VTE患者5,347人及粗發生率15.9／100,000人年。",
+          "supporting_passage": "PubMed摘要載成人VTE合併DVT與PE；未列總人年，年代久，不是目前單側腿腫痛患者的個人機率。",
+          "accessed_at": "2026-11-29",
+          "retrieval_method": "2026-11-04閱讀PubMed原始摘要的研究方法與結果；數值限於研究所定義的成人VTE，不延伸為單側腿腫者個人風險。"
+        },
+        {
+          "source_id": "hch_pe_symptoms_20261230",
+          "title": "新竹臺大分院：肺栓塞",
+          "url": "https://www.hch.gov.tw/?aid=626&iid=47&page_name=detail&pid=5",
+          "claim": "肺栓塞可能出現呼吸困難、胸痛、咳血或昏倒，腿部腫痛只是可能表現之一。",
+          "supporting_passage": "依來源核對，以下為非逐字摘要。肺栓塞可能出現呼吸困難、胸痛、咳血或昏倒，腿部腫痛只是可能表現之一。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面或附件，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "2001至2002年台灣成人VTE合併發生率每10萬人年15.9例，不能推算目前個人風險。",
+        "症狀無法自行確診，實際處置由醫療團隊依個案評估。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "相關臨床醫師",
+          "緊急救護或兒科專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-011.json",
+      "review_sha256": "7156431ae5bb0d8aea590bcf9bea5f35594ddc43f11f980c44980606cf94e511",
+      "source_bundle_path": "localization/tw-edition/sources/vision-embolism-magnet-recheck-20261230.json",
+      "source_bundle_sha256": "f77bf4a1ab61c3b07b915a0fc0fa691802a9fff375a4b3bd88d71f844b0921c4",
+      "source_reviewed_sha256": "6d941a9d9c39e5e3d3d8831bbe5ec9358cf2823e969c6357a45f693d35cb5387"
+    },
+    {
+      "id": "TW-13-045",
+      "title": "兒童疑似吞下鈕扣電池或強力磁鐵，立刻急診不要催吐",
+      "before_sha256": "e9bc924751a2c53ec75e26c535edcf3a94b91c9fb0f7ad0757e31582ab2fc484",
+      "after_sha256": "cef5967da42f5bd7800237e690153af0e7ff76c718d669975c351672d14560fa",
+      "prior_revision": "ae2e2db4a3991bcfdf86a31f8e704cd64d6b32ed",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ca30bbd50932b9b97569e02e6d3943bc69bed081fd0bc6dc60456877fa1e751f",
+      "prior_reviewed_at": "2026-11-24",
+      "prior_review_due_at": "2027-02-24",
+      "prior_source_reviewed_sha256": "e9bc924751a2c53ec75e26c535edcf3a94b91c9fb0f7ad0757e31582ab2fc484",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "釐清疑似吞入磁鐵即需立即就醫，不能等確認多顆或出現症狀；影像可能重疊。",
+      "frequency_assessment": "未找到台灣全國同一定義的吞入事件數與兒童暴露分母，不能估個人機率。",
+      "changes": "釐清疑似吞入磁鐵即需立即就醫，不能等確認多顆或出現症狀；影像可能重疊。",
+      "source_ids": [
+        "ch13_battery_cch_20251209",
+        "ch13_battery_tsem_canonical_20261124",
+        "ch13_magnets_bsmi_20250402_20261103",
+        "ch13_pcc_poison_20261103",
+        "ch13_battery_ncpc_20261124",
+        "bsmi_toy_magnets_20261230",
+        "rch_foreign_body_magnets_20261230"
+      ],
+      "previous_source_ids": [
+        "ch13_battery_cch_20251209",
+        "ch13_battery_tsem_canonical_20261124",
+        "ch13_magnets_bsmi_20250402_20261103",
+        "ch13_pcc_poison_20261103",
+        "ch13_battery_ncpc_20261124"
+      ],
+      "new_source_ids": [
+        "bsmi_toy_magnets_20261230",
+        "rch_foreign_body_magnets_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch13_battery_cch_20251209",
+        "ch13_battery_tsem_canonical_20261124",
+        "ch13_magnets_bsmi_20250402_20261103",
+        "ch13_pcc_poison_20261103",
+        "ch13_battery_ncpc_20261124"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch13_battery_cch_20251209",
+          "url": "https://dpt.cch.org.tw/layout/layout_3/qa.aspx?ID=7327",
+          "claim": "彰基2025-12-09問答指出疑似吞下鈕扣電池要立即就醫或撥119，不要等症狀或自行催吐，並提供外包裝或同款型號。",
+          "supporting_passage": "醫院問答指出疑似吞下鈕扣電池應立即就醫或撥119，不要等待症狀或自行催吐，並盡量提供外包裝或同款型號。（依公開來源相關段落整理，非逐字引文。）",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀來源公開頁面或附件，對照本篇明確引用的處置、統計或限制主張；歷史來源未重新使用者不列入本次來源清單。"
+        },
+        {
+          "source_id": "ch13_battery_tsem_canonical_20261124",
+          "url": "https://www.sem.org.tw/EJournal/Detail/648",
+          "claim": "台灣急診醫學會2024-10-31文章說明鈕扣電池食道風險、影像定位及依位置、時間和症狀決定內視鏡或其他處置；蜂蜜僅是有限制的暫時措施。",
+          "supporting_passage": "台灣急診醫學會2024-10-31專業文章說明鈕扣電池食道嵌頓的緊急風險、以影像判斷位置，以及急診團隊依位置、時間和症狀決定內視鏡或其他處置；蜂蜜等暫時措施不能取代急診評估，且未滿一歲不適用蜂蜜。（依公開來源相關段落整理，非逐字引文。）",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀台灣急診醫學會官方現行主網文章全文，核對刊登日期、定位與個案處置脈絡、蜂蜜限制。"
+        },
+        {
+          "source_id": "ch13_magnets_bsmi_20250402_20261103",
+          "url": "https://www.bsmi.gov.tw/wSite/ct?ctNode=8024&mp=6&xItem=120586",
+          "claim": "標準檢驗局提醒磁性玩具誤食可能造成腸胃穿孔，並建議確認檢驗標識、中文標示及適用年齡，避免幼兒接觸小型磁性零件。",
+          "supporting_passage": "標準檢驗局臺南分局提醒磁性玩具誤食可能造成腸胃穿孔，並建議確認商品檢驗標識、中文標示及適用年齡，避免幼兒接觸小型磁性零件。（依公開來源相關段落整理，非逐字引文。）",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀來源公開頁面或附件，對照本篇明確引用的處置、統計或限制主張；歷史來源未重新使用者不列入本次來源清單。"
+        },
+        {
+          "source_id": "ch13_pcc_poison_20261103",
+          "url": "https://www.pcc-vghtpe.tw/active-detail1260.htm",
+          "claim": "臺北榮總毒藥物中心提供24小時諮詢電話02-2871-7121或02-2875-7525分機85500，可在不延誤急診的情況下詢問個案處置。",
+          "supporting_passage": "頁面列出24小時諮詢電話02-2871-7121或02-2875-7525分機85500；昏迷、呼吸異常或抽搐應撥119，依接觸途徑處置，不催吐並記下暴露時間與症狀。（依公開來源相關段落整理，非逐字引文。）",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀來源公開頁面或附件，對照本篇明確引用的處置、統計或限制主張；歷史來源未重新使用者不列入本次來源清單。"
+        },
+        {
+          "source_id": "ch13_battery_ncpc_20261124",
+          "url": "https://www.poison.org/battery/guideline",
+          "claim": "美國毒物中心只在可能為鋰鈕扣電池、年滿1歲、吞入未超過12小時、能安全吞嚥且蜂蜜可立即取得時提出途中暫時措施；不延誤急診，非台灣通用標準。",
+          "supporting_passage": "美國毒物中心僅在可能為鋰鈕扣電池、兒童年滿12個月、吞入未超過12小時、能安全吞嚥且蜂蜜可立即取得等條件下，將蜂蜜列為途中暫時措施；不得延誤急診或取代電池定位及移除評估。這是美國毒物中心指引，不是台灣通用標準；本文不列劑量。（依公開來源相關段落整理，非逐字引文。）",
+          "accessed_at": "2026-11-24",
+          "retrieval_method": "2026-11-24直接閱讀美國National Capital Poison Center公開指引，核對電池類型、年齡、時間及不得延誤就醫條件；不採用劑量。"
+        },
+        {
+          "source_id": "bsmi_toy_magnets_20261230",
+          "title": "經濟部標準檢驗局：玩具常見危害及使用手冊",
+          "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1737018164988.pdf",
+          "claim": "手冊第4頁提醒吞入磁性物質可能造成嚴重傷害，應立即尋求醫療處理。",
+          "supporting_passage": "依來源核對，以下為非逐字摘要。手冊第4頁提醒吞入磁性物質可能造成嚴重傷害，應立即尋求醫療處理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面或附件，核對適用範圍。"
+        },
+        {
+          "source_id": "rch_foreign_body_magnets_20261230",
+          "title": "澳洲皇家兒童醫院：異物吞入臨床指引",
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Foreign_body_ingestion/",
+          "claim": "單張X光看似一顆磁鐵可能是多顆重疊；多顆或合併金屬物需緊急專科評估，確認單顆後由醫療團隊決定處置。",
+          "supporting_passage": "依來源核對，以下為非逐字摘要。單張X光看似一顆磁鐵可能是多顆重疊；多顆或合併金屬物需緊急專科評估，確認單顆後由醫療團隊決定處置。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接閱讀來源公開頁面或附件，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "未找到台灣全國同一定義的吞入事件數與兒童暴露分母，不能估個人機率。",
+        "症狀無法自行確診，實際處置由醫療團隊依個案評估。",
+        "尚待相關臨床及緊急救護專業獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "needed": [
+          "相關臨床醫師",
+          "緊急救護或兒科專業人員"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-13-045.json",
+      "review_sha256": "fd8a0185cda4878606d0bc7ee66d4c123b43d8681d6bb9b5a522df3d4bf9ef2d",
+      "source_bundle_path": "localization/tw-edition/sources/vision-embolism-magnet-recheck-20261230.json",
+      "source_bundle_sha256": "f77bf4a1ab61c3b07b915a0fc0fa691802a9fff375a4b3bd88d71f844b0921c4",
+      "source_reviewed_sha256": "cef5967da42f5bd7800237e690153af0e7ff76c718d669975c351672d14560fa"
     }
   ],
   "reader_copy_cleanups": [

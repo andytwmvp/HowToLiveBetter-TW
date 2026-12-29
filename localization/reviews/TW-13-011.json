@@ -1,11 +1,11 @@
 {
   "id": "TW-13-011",
-  "reviewer": "ChatGPT（AI輔助來源查核；未取得獨立醫療、急救或法律專業簽核）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-29",
-  "review_due_at": "2027-02-28",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch13/TW-13-011.md",
-  "target_sha256": "7da8ce21942b9f35d579b89f85383b50b82d06398fe7c0e824a1db6be7bbcf12",
+  "target_sha256": "6d941a9d9c39e5e3d3d8831bbe5ec9358cf2823e969c6357a45f693d35cb5387",
   "source_checks": [
     {
       "source_id": "dvt_care_vghtpe",
@@ -22,20 +22,46 @@
       "supporting_passage": "PubMed摘要載成人VTE合併DVT與PE；未列總人年，年代久，不是目前單側腿腫痛患者的個人機率。",
       "accessed_at": "2026-11-29",
       "retrieval_method": "2026-11-04閱讀PubMed原始摘要的研究方法與結果；數值限於研究所定義的成人VTE，不延伸為單側腿腫者個人風險。"
+    },
+    {
+      "source_id": "hch_pe_symptoms_20261230",
+      "title": "新竹臺大分院：肺栓塞",
+      "url": "https://www.hch.gov.tw/?aid=626&iid=47&page_name=detail&pid=5",
+      "claim": "肺栓塞可能出現呼吸困難、胸痛、咳血或昏倒，腿部腫痛只是可能表現之一。",
+      "supporting_passage": "依來源核對，以下為非逐字摘要。肺栓塞可能出現呼吸困難、胸痛、咳血或昏倒，腿部腫痛只是可能表現之一。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接閱讀來源公開頁面或附件，核對適用範圍。"
     }
   ],
-  "localization_changes": "重核臺北榮總DVT衛教及台灣2001至2002年VTE原始研究；將無來源支持的「最好當天」改為「儘快安排醫療評估」，保留肺栓塞症狀立即119的分流。",
-  "review_method": "逐條重讀原作固定ID、現行正文、過往review、來源與歷史；直接核對台灣主管機關、醫療院所、專業學會及原始研究。檢查主張支持範圍、台灣急救情境、事件定義、分母、時效與來源限制；未取得獨立專業審閱時維持待審。",
+  "localization_changes": "補充肺栓塞可能沒有明顯腿腫痛；突發呼吸困難、胸痛或昏厥立即119。",
+  "review_method": "2026-12-30逐項核對來源及適用限制。",
   "limits": [
-    "2001至2002年VTE研究年代久、合併DVT與PE，摘要未提供總人年；不是目前單側腿腫痛的罹病機率。",
-    "單側腿腫痛可能多因；本篇不設定無來源支持的固定就醫時限。"
+    "2001至2002年台灣成人VTE合併發生率每10萬人年15.9例，不能推算目前個人風險。",
+    "症狀無法自行確診，實際處置由醫療團隊依個案評估。",
+    "尚待相關臨床及緊急救護專業獨立審閱。"
   ],
-  "source_reviewed_sha256": "7da8ce21942b9f35d579b89f85383b50b82d06398fe7c0e824a1db6be7bbcf12",
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v2",
-    "before_sha256": "d803b2d7678141cfdded16b5043ee699ffd7c1ed66a185f7ace50bf4fc2489fb",
-    "after_sha256": "17851f0d8c02f6a51259dc2f682896df8f10b4bfdc2d21ad89563dcd163fa022",
-    "before_reader_sha256": "b4b2c37b820e1bed5e8b052628e476425a795ceeac64417f83477004cf61cebb",
-    "after_reader_sha256": "790b2e7abc2f1a2c7cab9e85a7c5f6e6440bdf123bec263b3e20d8661c720a82"
+  "source_reviewed_sha256": "6d941a9d9c39e5e3d3d8831bbe5ec9358cf2823e969c6357a45f693d35cb5387",
+  "before_sha256": "7da8ce21942b9f35d579b89f85383b50b82d06398fe7c0e824a1db6be7bbcf12",
+  "after_sha256": "6d941a9d9c39e5e3d3d8831bbe5ec9358cf2823e969c6357a45f693d35cb5387",
+  "source_ids": [
+    "dvt_care_vghtpe",
+    "ch13_vte_taiwan_nhi_2010",
+    "hch_pe_symptoms_20261230"
+  ],
+  "frequency_assessment": "2001至2002年台灣成人VTE合併發生率每10萬人年15.9例，不能推算目前個人風險。",
+  "unresolved_questions": [
+    "尚待相關臨床及緊急救護專業獨立審閱。"
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/vision-embolism-magnet-recheck-20261230.json",
+  "source_bundle_sha256": "f77bf4a1ab61c3b07b915a0fc0fa691802a9fff375a4b3bd88d71f844b0921c4",
+  "legal_temporal_checks": [],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "needed": [
+      "相關臨床醫師",
+      "緊急救護或兒科專業人員"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
   }
 }
