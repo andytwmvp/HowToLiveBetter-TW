@@ -2,36 +2,36 @@
   "id": "TW-31-013",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch31/TW-31-013.md",
-  "target_sha256": "6618973a318021425007b3b1c9766415bedfdb276fd7706ca075c48ebb5e78f9",
-  "source_reviewed_sha256": "6618973a318021425007b3b1c9766415bedfdb276fd7706ca075c48ebb5e78f9",
-  "before_sha256": null,
-  "after_sha256": "6618973a318021425007b3b1c9766415bedfdb276fd7706ca075c48ebb5e78f9",
-  "source_bundle_path": "localization/tw-edition/sources/career-education-rights-20261220.json",
-  "source_bundle_sha256": "f8a5455a0c8cadf557e1eadb947f868c28b9cbcfbfc644e2c7a2b98e8ad00282",
+  "target_sha256": "be0694c70d4bc434387ac04f46b34e895da647d6e6c090222554b3db656f3e57",
+  "source_reviewed_sha256": "be0694c70d4bc434387ac04f46b34e895da647d6e6c090222554b3db656f3e57",
+  "before_sha256": "6618973a318021425007b3b1c9766415bedfdb276fd7706ca075c48ebb5e78f9",
+  "after_sha256": "be0694c70d4bc434387ac04f46b34e895da647d6e6c090222554b3db656f3e57",
+  "source_bundle_path": "localization/tw-edition/sources/military-loan-rights-20261229.json",
+  "source_bundle_sha256": "5b31baf3d186e56b73d0468713421a35441366250bdfac140144674d6f3b549d",
   "source_checks": [
     {
       "source_id": "ce_teacher",
       "title": "全國法規資料庫：師資培育公費助學金及分發服務辦法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0050008",
       "claim": "公費生須依規定履行分發服務義務，修正前招生者有過渡規定。",
-      "supporting_passage": "編者摘要：公費生須依規定履行分發服務義務，修正前招生者有過渡規定。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：公費生須依規定履行分發服務義務，修正前招生者有過渡規定。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "ce_doctor",
       "title": "衛福部：公費醫師制度",
       "url": "https://dep.mohw.gov.tw/DOMA/cp-2713-46863-106.html",
       "claim": "各公費醫師計畫有不同待遇、分發、訓練及服務規定。",
-      "supporting_passage": "編者摘要：各公費醫師計畫有不同待遇、分發、訓練及服務規定。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關法規及公告，核對適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：各公費醫師計畫有不同待遇、分發、訓練及服務規定。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活與制度獨立撰寫。",
+  "localization_changes": "補充師培修正前後的具體過渡條文及醫師分發查詢入口。",
   "review_method": "核對來源與適用範圍。",
   "limits": [
     "資格、聘任及契約以適用年度公告和個案規定為準。"
@@ -42,7 +42,7 @@
     "ce_teacher",
     "ce_doctor"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "服務年限與契約責任依計畫及適用版本，不能用單一計畫推算所有公費生。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業審閱。"
@@ -65,13 +65,21 @@
     "original_question": "高考填志願那天就能基本鎖定編制的兩條路：公費師範生和定向醫學生，代價是 6 年履約",
     "reader_content_decision": "公費師培與醫學培育須確認服務契約",
     "excluded_original_content": "避免套用外地制度或自行判定個案。",
-    "reason": "依台灣適用規範與安全需求調整。"
+    "reason": "依師培辦法及衛福部公費醫師專區區分不同培育制度。"
   },
   "cost_time_benefit_assessment": "費用與時間依受理單位及個人情況確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "師培辦法2026年7月21日發布、7月31日施行。施行前已招生或甄選入學者得適用修正前第9條部分規定；醫師服務依個別計畫及契約。",
-    "promulgated_at": "2026-07-21",
-    "effective_at": "2026-07-31"
-  }
+    "checked_at": "2026-12-29",
+    "assessment": "依相關法規及沿革核對；施行日期見 legal_temporal_checks。",
+    "promulgated_at": null,
+    "effective_at": null
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "ce_teacher",
+      "published_at": "2026-07-21",
+      "effective_at": "2026-07-31",
+      "scope": "師資培育公費助學金及分發服務辦法第19、20條"
+    }
+  ]
 }
