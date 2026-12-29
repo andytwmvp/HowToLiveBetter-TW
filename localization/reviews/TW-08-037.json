@@ -2,45 +2,54 @@
   "id": "TW-08-037",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch08/TW-08-037.md",
-  "target_sha256": "c495c4a4254d12b5fa9c94776090a431b9e4a36b3f87497085b04369dba18640",
-  "source_reviewed_sha256": "c495c4a4254d12b5fa9c94776090a431b9e4a36b3f87497085b04369dba18640",
-  "before_sha256": null,
-  "after_sha256": "c495c4a4254d12b5fa9c94776090a431b9e4a36b3f87497085b04369dba18640",
-  "source_bundle_path": "localization/tw-edition/sources/final-ch08-20261219.json",
-  "source_bundle_sha256": "9eed60d1f146dc97d3a826e31cf47d8ee86e28d65ab97c8c6f3e1130cfe8930e",
+  "target_sha256": "0443efa9be612359269ac989042a832beff0af7c541efcc4a66ba64a88d3d4dc",
+  "source_reviewed_sha256": "0443efa9be612359269ac989042a832beff0af7c541efcc4a66ba64a88d3d4dc",
+  "before_sha256": "c495c4a4254d12b5fa9c94776090a431b9e4a36b3f87497085b04369dba18640",
+  "after_sha256": "0443efa9be612359269ac989042a832beff0af7c541efcc4a66ba64a88d3d4dc",
+  "source_bundle_path": "localization/tw-edition/sources/stalking-privacy-safety-20261229.json",
+  "source_bundle_sha256": "3fe143e9524553049f6cdec201b9d37591f6a8de9eea46d2cad2e82b7c0af976",
   "source_checks": [
     {
       "source_id": "remedy_bully_gov",
       "title": "我的E政府：網路霸凌求助與蒐證",
       "url": "https://www.gov.tw/News_Content_26_914097",
       "claim": "保存網路內容、平台檢舉及警察求助方式。",
-      "supporting_passage": "編者摘要：保存網路內容、平台檢舉及警察求助方式。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：保存網路內容、平台檢舉及警察求助方式。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "remedy_crim310",
       "title": "刑法第310條：誹謗",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=310&pcode=C0000001",
       "claim": "誹謗規定及真實性抗辯有法定條件。",
-      "supporting_passage": "編者摘要：誹謗規定及真實性抗辯有法定條件。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：誹謗規定及真實性抗辯有法定條件。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "rights_evidence",
       "title": "司法院：民事聲請保全證據",
       "url": "https://www.judicial.gov.tw/tw/cp-1361-4040-cd8a0-1.html",
       "claim": "證據有滅失或礙難使用之虞等情形可聲請法院保全。",
-      "supporting_passage": "編者摘要：證據有滅失或礙難使用之虞等情形可聲請法院保全。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱現行法規、裁判及主管機關說明。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：證據有滅失或礙難使用之虞等情形可聲請法院保全。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "safe09_110",
+      "title": "警政署：110報案",
+      "url": "https://www.npa.gov.tw/ch/app/artwebsite/view?fpid=fp_suigtuj2mvf9svm9&id=1048&module=artwebsite&serno=e3ad2889-4dee-41cf-aef8-9b9d26dc6950",
+      "claim": "急難或影響治安時可撥110請求警方協助。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：急難或影響治安時可撥110請求警方協助。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣法律及求助服務獨立撰寫。",
+  "localization_changes": "區分安全處理、平台檢舉與法律求助，避免將所有負面留言視為犯罪。",
   "review_method": "核對原題、現行法規與主管機關資訊。",
   "limits": [
     "個案責任與救濟須依事證確認。"
@@ -50,9 +59,10 @@
   "source_ids": [
     "remedy_bully_gov",
     "remedy_crim310",
-    "rights_evidence"
+    "rights_evidence",
+    "safe09_110"
   ],
-  "frequency_assessment": "未取得可代表全台個人風險的發生率，不自行推估。",
+  "frequency_assessment": "網路霸凌通報件數不涵蓋所有騷擾，不能推算個人遭遇的機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待法律專業審閱。"
@@ -75,13 +85,14 @@
     "original_question": "被網暴了：先開防護、先固證，再在平臺、禁令、報警三條路里挑",
     "reader_content_decision": "遭網路騷擾時保存紀錄並求助",
     "excluded_original_content": "不套用外地制度及概括法律結論。",
-    "reason": "依台灣現行制度調整。"
+    "reason": "核對我的E政府霸凌求助說明、警政110與民事證據保全資訊。"
   },
   "cost_time_benefit_assessment": "及早保存資料與確認期限有助維護權益。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

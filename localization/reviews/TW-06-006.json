@@ -2,36 +2,36 @@
   "id": "TW-06-006",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch06/TW-06-006.md",
-  "target_sha256": "eea9e98788cb7ec04e6d9c5114c9b700af825ee3a91c7cad7f94b7d5c2eef4a6",
-  "source_reviewed_sha256": "eea9e98788cb7ec04e6d9c5114c9b700af825ee3a91c7cad7f94b7d5c2eef4a6",
-  "before_sha256": null,
-  "after_sha256": "eea9e98788cb7ec04e6d9c5114c9b700af825ee3a91c7cad7f94b7d5c2eef4a6",
-  "source_bundle_path": "localization/tw-edition/sources/supplements-20261220.json",
-  "source_bundle_sha256": "9b4e69602c4fd4908395b057621a58a041dabe28b0ebb9e0eda12b627dbda6f0",
+  "target_sha256": "2bef9a4b31df23060761006b01525dfd47a8247b7176ac645f2efc97cdde12c2",
+  "source_reviewed_sha256": "2bef9a4b31df23060761006b01525dfd47a8247b7176ac645f2efc97cdde12c2",
+  "before_sha256": "eea9e98788cb7ec04e6d9c5114c9b700af825ee3a91c7cad7f94b7d5c2eef4a6",
+  "after_sha256": "2bef9a4b31df23060761006b01525dfd47a8247b7176ac645f2efc97cdde12c2",
+  "source_bundle_path": "localization/tw-edition/sources/joint-probiotic-donation-20261229.json",
+  "source_bundle_sha256": "4d1c2d93c7b2b25affa80ad7a931b8bf961ce48ccd5a9b1d7326c6ab3d7d4b79",
   "source_checks": [
     {
       "source_id": "supp_vitc",
       "title": "Cochrane：維生素C與感冒",
       "url": "https://www.cochrane.org/evidence/CD000980_vitamin-c-preventing-and-treating-common-cold",
       "claim": "一般族群規律補充未降低感冒發生率，病程可能略縮短；短期極端體力負荷族群結果不同。",
-      "supporting_passage": "編者摘要：一般族群規律補充未降低感冒發生率，病程可能略縮短；短期極端體力負荷族群結果不同。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：一般族群規律補充未降低感冒發生率，病程可能略縮短；短期極端體力負荷族群結果不同。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "supp_hch",
-      "title": "新竹臺大分院：認識保健品",
-      "url": "https://www.hch.gov.tw/?aid=626&iid=1700&page_name=detail&pid=81",
-      "claim": "健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
-      "supporting_passage": "編者摘要：健康食品有法定許可標章，補充品可能與藥物交互作用，應核對標示並諮詢醫師或藥師。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "source_id": "joint_vitc_nih_20261229",
+      "title": "美國NIH：維生素C專業資料",
+      "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+      "claim": "一般人規律補充維生素C通常無法預防感冒，高劑量可能造成腸胃不適，腎臟疾病者須留意。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：一般人規律補充維生素C通常無法預防感冒，高劑量可能造成腸胃不適，腎臟疾病者須留意。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣就醫與營養補充情境獨立撰寫。",
+  "localization_changes": "區分規律補充與發病後使用，加入高劑量風險。",
   "review_method": "核對主管機關及專業研究，區分適用對象。",
   "limits": [
     "個人補充需求及藥物交互作用須由醫療人員評估。"
@@ -40,10 +40,27 @@
   "upstream_text_sha256": "08e0d54769e8c5a407dca8af3e16b2a3bb3e976d2b7a645dbbfd86caeac7641a",
   "source_ids": [
     "supp_vitc",
-    "supp_hch"
+    "joint_vitc_nih_20261229"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
-  "statistics_assessed": [],
+  "frequency_assessment": "回顧的一般社區試驗納入10,708人，合併相對風險0.97（95%信賴區間0.94至1.00）；研究期間至少一次感冒者為事件，不能推算台灣個人發生率。",
+  "statistics_assessed": [
+    {
+      "topic": "規律補充維生素C與感冒",
+      "value": "一般社區合併相對風險0.97，95%信賴區間0.94至1.00",
+      "unit": "相對風險",
+      "period": "2013年回顧，搜尋至2012年11月",
+      "geographic_scope": "多國試驗",
+      "population": "一般社區試驗參與者",
+      "numerator": "各組研究期間至少一次感冒的參與者",
+      "denominator": "一般社區試驗共10708人，兩組各自為分母",
+      "event_definition": "研究期間至少發生一次感冒",
+      "data_type": "安慰劑對照試驗系統性回顧",
+      "limitations": "非台灣發生率；極端體力負荷族群結果不同，研究定義及追蹤期有差異。",
+      "source_ids": [
+        "supp_vitc"
+      ]
+    }
+  ],
   "unresolved_questions": [
     "尚待醫療及營養專業審閱。"
   ],
@@ -65,13 +82,14 @@
     "original_question": "不要靠維生素 C 預防感冒",
     "reader_content_decision": "維生素C通常無法預防一般人的感冒",
     "excluded_original_content": "避免將概括建議視為個人診療結論。",
-    "reason": "依證據與個別情況調整。"
+    "reason": "依Cochrane回顧及NIH專業資料核對。"
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

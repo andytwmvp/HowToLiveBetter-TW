@@ -2,36 +2,81 @@
   "id": "TW-09-012",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch09/TW-09-012.md",
-  "target_sha256": "260da75a135b8833cfebcf1deb5c753c04448319fc2aafba149dc57210da79f1",
-  "source_reviewed_sha256": "260da75a135b8833cfebcf1deb5c753c04448319fc2aafba149dc57210da79f1",
-  "before_sha256": null,
-  "after_sha256": "260da75a135b8833cfebcf1deb5c753c04448319fc2aafba149dc57210da79f1",
-  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
-  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "target_sha256": "2492fb3c1987302c091ce3925960e0a79b1282018a8a675b93bd59426f852dd2",
+  "source_reviewed_sha256": "2492fb3c1987302c091ce3925960e0a79b1282018a8a675b93bd59426f852dd2",
+  "before_sha256": "fa7c486a2865e916b6d80ecac305515b5ae4ddbc0579be4efcea04b27192fe4a",
+  "after_sha256": "2492fb3c1987302c091ce3925960e0a79b1282018a8a675b93bd59426f852dd2",
+  "source_bundle_path": "localization/tw-edition/sources/sexual-privacy-effective-20261229.json",
+  "source_bundle_sha256": "710b9c538f4c7db49aee9872a1e68753e67208980a782f0c06748a696f0a046a",
   "source_checks": [
     {
-      "source_id": "criminal",
-      "title": "全國法規資料庫：中華民國刑法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
-      "claim": "第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
-      "supporting_passage": "編者摘要：第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "source_id": "sexual_privacy_record_20261229",
+      "title": "刑法第315條之1",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=315-1&pcode=C0000001",
+      "claim": "無故利用工具窺視或竊錄他人非公開活動、談話或身體隱私部位等有刑責。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：無故利用工具窺視或竊錄他人非公開活動、談話或身體隱私部位等有刑責。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
-      "source_id": "tw09_sexprivacy",
-      "title": "臺灣高等檢察署：數位性影像相關刑事責任",
-      "url": "https://www.tph.moj.gov.tw/4421/4475/632364/1310236/post",
-      "claim": "說明性影像攝錄、轉傳與兒少影像的刑事規範及性影像處理中心求助方式。",
-      "supporting_passage": "編者摘要：說明性影像攝錄、轉傳與兒少影像的刑事規範及性影像處理中心求助方式。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "source_id": "sexual_image_transfer_20261229",
+      "title": "刑法第319條之3",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=319-3&pcode=C0000001",
+      "claim": "未經同意無故重製、散佈等他人性影像有刑責，依攝錄方式及營利等情形有不同規定。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：未經同意無故重製、散佈等他人性影像有刑責，依攝錄方式及營利等情形有不同規定。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "tw11_image_help",
+      "title": "衛福部：性影像處理中心服務介紹",
+      "url": "https://siarc.mohw.gov.tw/service.php",
+      "claim": "中心提供申訴、報案與行政協助說明，並協助通知平台移除。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：中心提供申訴、報案與行政協助說明，並協助通知平台移除。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "criminal_sex_history_20261229",
+      "title": "刑法性隱私條文沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=C0000001",
+      "claim": "2023年2月8日增訂第319條之1至之6，除另定施行日的第91條之1外自公布日施行。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：2023年2月8日增訂第319條之1至之6，除另定施行日的第91條之1外自公布日施行。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "sexual_privacy_effective_moj_20261229",
+      "title": "法務部：刑法性隱私罪章生效日期",
+      "url": "https://www.moj.gov.tw/2204/2795/2796/163177",
+      "claim": "刑法性影像定義及第28章之1於2023年2月10日生效，第91條之1另定7月1日施行。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：刑法性影像定義及第28章之1於2023年2月10日生效，第91條之1另定7月1日施行。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "sexual_privacy_complaint_20261229",
+      "title": "刑法第319條之6",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=319-6&pcode=C0000001",
+      "claim": "第319條之1第1項及第319條之3第1項與其未遂犯須告訴乃論。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：第319條之1第1項及第319條之3第1項與其未遂犯須告訴乃論。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "criminal_complaint_period_20261229",
+      "title": "刑事訴訟法第237條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=237&pcode=C0010001",
+      "claim": "告訴乃論之罪自得告訴人知悉犯人時起六個月內告訴。",
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：告訴乃論之罪自得告訴人知悉犯人時起六個月內告訴。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
+  "localization_changes": "補正性隱私罪章生效日期，加入告訴乃論項次及期間，保留安全蒐證分流。",
   "review_method": "核對原題、來源支持範圍與安全限制。",
   "limits": [
     "個別法律及醫療情境須由相關專業人員確認。"
@@ -39,10 +84,15 @@
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "326d221a92938287442a499b98fe54a3334d95f8eb67a88cfd74bf62de7bc21d",
   "source_ids": [
-    "criminal",
-    "tw09_sexprivacy"
+    "sexual_privacy_record_20261229",
+    "sexual_image_transfer_20261229",
+    "tw11_image_help",
+    "criminal_sex_history_20261229",
+    "sexual_privacy_effective_moj_20261229",
+    "sexual_privacy_complaint_20261229",
+    "criminal_complaint_period_20261229"
   ],
-  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "frequency_assessment": "偷拍通報及受理資料不能推算旅宿或更衣空間的個人遭遇機率。",
   "statistics_assessed": [],
   "unresolved_questions": [
     "尚待相關專業審閱。"
@@ -63,15 +113,23 @@
   "topic_fidelity_review": {
     "decision": "retain_and_correct_taiwan_safety",
     "original_question": "不偷拍別人，不在出租屋、民宿、酒店房間裝攝像頭",
-    "reader_content_decision": "尊重隱私，發現疑似偷拍先保護自己",
+    "reader_content_decision": "發現疑似偷拍先離開並保留線索",
     "excluded_original_content": "不沿用未有可靠依據的金額、刑罰或概括犯罪認定。",
-    "reason": "保留原題需求並釐清適用範圍。"
+    "reason": "核對法務部生效公告及刑法第319條之1、之6與刑事訴訟法第237條。"
   },
   "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "刑法妨害性隱私及不實性影像罪章於2023年2月8日公布，2023年2月10日生效。個案依行為時法判斷。",
-    "promulgated_at": "2023-02-08",
-    "effective_at": "2023-02-10"
-  }
+    "checked_at": "2026-12-29",
+    "assessment": "依相關法規及沿革核對；施行日期見 legal_temporal_checks。",
+    "promulgated_at": null,
+    "effective_at": null
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "sexual_privacy_effective_moj_20261229",
+      "published_at": "2023-02-08",
+      "effective_at": "2023-02-10",
+      "scope": "刑法第28章之1及性影像定義"
+    }
+  ]
 }

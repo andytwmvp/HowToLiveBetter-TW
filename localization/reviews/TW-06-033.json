@@ -2,45 +2,45 @@
   "id": "TW-06-033",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-29",
+  "review_due_at": "2027-03-29",
   "target_path": "locales/zh-TW/book/ch06/TW-06-033.md",
-  "target_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
-  "source_reviewed_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
-  "before_sha256": null,
-  "after_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
-  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
-  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "target_sha256": "5a0d4afe6007b3e159c8a084c8d207d8fc1e6dad91076b9f5cfc4bbd82cfd4dd",
+  "source_reviewed_sha256": "5a0d4afe6007b3e159c8a084c8d207d8fc1e6dad91076b9f5cfc4bbd82cfd4dd",
+  "before_sha256": "6e1ae99d34373303267d56c7a0687763a27a35e4fac5600f1749b71e14a9588e",
+  "after_sha256": "5a0d4afe6007b3e159c8a084c8d207d8fc1e6dad91076b9f5cfc4bbd82cfd4dd",
+  "source_bundle_path": "localization/tw-edition/sources/screening-treatment-evidence-20261229.json",
+  "source_bundle_sha256": "fd50ab51380659e8d779bc853ac62b5b4158fe9d1f3cea3455b892788fc19229",
   "source_checks": [
     {
       "source_id": "med_knee_cochrane",
       "title": "Cochrane：退化性膝關節病的關節鏡手術",
       "url": "https://www.cochrane.org/evidence/CD014328_arthroscopic-surgery-degenerative-knee-disease",
       "claim": "16項隨機試驗共2,105人；退化性膝病關節鏡對疼痛或功能幾乎沒有具臨床重要性的效益。",
-      "supporting_passage": "編者摘要：16項隨機試驗共2,105人；退化性膝病關節鏡對疼痛或功能幾乎沒有具臨床重要性的效益。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：16項隨機試驗共2,105人；退化性膝病關節鏡對疼痛或功能幾乎沒有具臨床重要性的效益。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "med_knee_tw",
       "title": "臺中榮總：退化性膝關節炎",
       "url": "https://ihealth.vghtc.gov.tw/media/489",
       "claim": "膝退化可能疼痛、僵硬與活動受限，運動與治療須依個別狀況評估。",
-      "supporting_passage": "編者摘要：膝退化可能疼痛、僵硬與活動受限，運動與治療須依個別狀況評估。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：膝退化可能疼痛、僵硬與活動受限，運動與治療須依個別狀況評估。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     },
     {
       "source_id": "med_knee_exercise",
       "title": "萬芳醫院：怎麼預防退化性膝關節炎",
       "url": "https://www.wanfang.gov.tw/departments/education/post/8120f5e5c5840d97",
       "claim": "退化性膝關節炎可依狀況調整體重、加強膝周肌力並接受復健評估。",
-      "supporting_passage": "編者摘要：退化性膝關節炎可依狀況調整體重、加強膝周肌力並接受復健評估。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "編者依來源相關段落整理之語意摘要：退化性膝關節炎可依狀況調整體重、加強膝周肌力並接受復健評估。",
+      "accessed_at": "2026-12-29",
+      "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
     }
   ],
-  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
+  "localization_changes": "保留非手術選項，補充試驗規模及急性外傷的適用界線。",
   "review_method": "核對來源適用範圍、風險與行動界線。",
   "limits": [
     "個案處置及專業判斷須由相關專業人員評估。"
@@ -52,7 +52,7 @@
     "med_knee_tw",
     "med_knee_exercise"
   ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "frequency_assessment": "試驗參與者不是台灣膝痛人口的代表樣本，不能推算發生率。",
   "statistics_assessed": [
     {
       "topic": "退化性膝病關節鏡與疼痛及功能",
@@ -92,13 +92,14 @@
     "original_question": "不要因為中老年人膝蓋慢慢疼起來（骨關節炎、退化性半月板撕裂）就做關節鏡清理或切半月板，先減重、練大腿肌肉",
     "reader_content_decision": "膝蓋逐漸疼痛，先評估復健與非手術選項",
     "excluded_original_content": "不將原題的概括說法視為個人診療結論。",
-    "reason": "依證據與個別情況調整。"
+    "reason": "依Cochrane退化性膝病回顧與台灣醫院復健衛教核對。"
   },
   "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "checked_at": "2026-12-29",
+    "assessment": "本篇無新增法規主張。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": []
 }

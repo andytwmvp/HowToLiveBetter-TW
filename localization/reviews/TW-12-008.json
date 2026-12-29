@@ -2,24 +2,24 @@
   "id": "TW-12-008",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch12/TW-12-008.md",
-  "target_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
-  "source_reviewed_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
-  "before_sha256": null,
-  "after_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
-  "source_bundle_path": "localization/tw-edition/sources/food-business-safety-20261219.json",
-  "source_bundle_sha256": "4c39e5bc129e99ffa8aa0b0eadf9f6a691940d979bd60137ff3dbd63d86ec3ee",
+  "target_sha256": "765c80cd5a37167775d3fb756f8d7c6eb10ab279d55a20cc6d02381ccafb4057",
+  "source_reviewed_sha256": "765c80cd5a37167775d3fb756f8d7c6eb10ab279d55a20cc6d02381ccafb4057",
+  "before_sha256": "7de3eb08ee82dcefe9087c95593baf2dd5c4b7d51b35360f1659b284f229639e",
+  "after_sha256": "765c80cd5a37167775d3fb756f8d7c6eb10ab279d55a20cc6d02381ccafb4057",
+  "source_bundle_path": "localization/tw-edition/sources/food-business-recheck-20261229.json",
+  "source_bundle_sha256": "a211b658097def4a8f6ffadda2481373ec695f860d7448e256456548afd3135f",
   "source_checks": [
     {
-      "source_id": "tw02_tfda_food_act_labeling",
-      "title": "全國法規資料庫：《食品安全衛生管理法》第 22、23、25 條",
+      "source_id": "food_safety_act_20261230",
+      "title": "全國法規資料庫：食品安全衛生管理法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
-      "claim": "第8條第3項規定公告類別及規模之食品業者應登錄始得營業，第1項規定良好衛生規範。",
+      "claim": "第8條第3項要求公告類別及規模的食品業者登錄後始得營業。",
       "supporting_passage": "編者摘要：第8條第3項規定公告類別及規模之食品業者應登錄始得營業，第1項規定良好衛生規範。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱正式法規及食藥署公告。"
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
     },
     {
       "source_id": "food_registration_notice",
@@ -27,8 +27,8 @@
       "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f637572034252669477",
       "claim": "公告按製造加工、餐飲、輸入、販售及物流類別與登記規模規範登錄。",
       "supporting_passage": "編者摘要：公告按製造加工、餐飲、輸入、販售及物流類別與登記規模規範登錄。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱正式法規及食藥署公告。"
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
     },
     {
       "source_id": "food_registration_rules",
@@ -36,26 +36,47 @@
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040112",
       "claim": "登錄內容變更應於事實發生日起30日內申請，並每年申報確認。",
       "supporting_passage": "編者摘要：登錄內容變更應於事實發生日起30日內申請，並每年申報確認。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱正式法規及食藥署公告。"
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "food_safety_history_20261229",
+      "title": "食品安全衛生管理法修正沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040001",
+      "claim": "第7、22、49條等於2014-12-10修正公布，第8、25條於2015-02-04修正，第28條於2018-01-24修正；各條施行依第60條及特別規定。",
+      "supporting_passage": "法規沿革列出各次修正公布日及特別施行規定；自公布日施行者依中央法規標準法計算。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "重新閱讀來源相關條文或指引，核對具體主張及適用範圍。"
+    },
+    {
+      "source_id": "food_registration_service_20261230",
+      "title": "新北市政府衛生局：食品業者登錄專區",
+      "url": "https://www.health.ntpc.gov.tw/article/食品業者登錄專區非登不可食品業者登入資訊",
+      "claim": "說明食品業者登錄平台與新北市臨櫃申請方式，頁面連至食品業者登錄平台；地方臨櫃資訊僅適用新北市。",
+      "supporting_passage": "登錄方式及平台連結；新北臨櫃須知。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "閱讀新北市衛生局登錄說明並開啟平台。"
     }
   ],
-  "localization_changes": "依台灣食品業務與法規獨立撰寫。",
+  "localization_changes": "補充分類登錄與其他開業程序的界線，核對2026年登錄辦法修正與分期施行。",
   "review_method": "重讀原題並核對法規與主管機關指引。",
   "limits": [
-    "個案適用及刑事責任須由主管機關或法院依事實判斷。"
+    "各品類、地方場地與公告適用條件須個案確認。",
+    "尚待食品衛生與法律獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "632c3fbd306b2f6c1844a0ebe49f98eb540c810fae7ebfc04f67065b3522f5ee",
   "source_ids": [
-    "tw02_tfda_food_act_labeling",
+    "food_safety_act_20261230",
     "food_registration_notice",
-    "food_registration_rules"
+    "food_registration_rules",
+    "food_safety_history_20261229",
+    "food_registration_service_20261230"
   ],
-  "frequency_assessment": "未找到可作為個人違規或中毒機率之全國分母資料，不以裁罰件數推估風險。",
+  "frequency_assessment": "無法由食品違規裁罰或通報數推算個別業者違規或消費者中毒機率；缺乏對應暴露分母。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待食品衛生及法律專業人員獨立審閱。"
+    "尚待食品衛生與法律獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -79,9 +100,17 @@
   },
   "cost_time_benefit_assessment": "登錄方式及場地要求依所在地與業務確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依現行食安法、施行細則及登錄公告查核。",
+    "checked_at": "2026-12-30",
+    "assessment": "公布與施行日期依沿革及特別施行規定核對，見逐項紀錄。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "food_registration_rules",
+      "published_at": "2026-01-05",
+      "effective_at": "2026-07-01",
+      "scope": "食品業者登錄辦法第4、10條特定登錄欄位；其餘修正依發布日施行"
+    }
+  ]
 }
