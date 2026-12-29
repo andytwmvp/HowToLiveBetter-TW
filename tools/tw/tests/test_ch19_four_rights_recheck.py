@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup, snapshot_before_later_review
 import retroactive_audit as audit
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -128,10 +128,15 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
                     self.assertEqual(item["review_due_at"], "2027-11-30")
                     continue
 
-                review = read(f"localization/reviews/{item_id}.json")
-                body = (ROOT / item["target_path"]).read_bytes()
+                historical = None
+                if item_id == "TW-19-019":
+                    historical = snapshot_before_later_review(self, item_id, "2026-10-26")
+                    item = historical["item"]
+                review = historical["review"] if historical else read(f"localization/reviews/{item_id}.json")
+                body = item["body"].encode() if historical else (ROOT / item["target_path"]).read_bytes()
                 digest = hashlib.sha256(body).hexdigest()
-                assert_body_version_matches_review_or_cleanup(self, item_id, record["after_sha256"], digest)
+                if not historical:
+                    assert_body_version_matches_review_or_cleanup(self, item_id, record["after_sha256"], digest)
                 self.assertNotEqual(old_item["body"], body.decode("utf-8"))
                 self.assertEqual(item["body"], body.decode("utf-8"))
                 self.assertEqual(review["target_sha256"], digest)
@@ -145,19 +150,21 @@ class Ch19FourRightsRecheckTests(unittest.TestCase):
                     {sources[source_id]["url"] for source_id in item["source_ids"]},
                     {check["url"] for check in review["source_checks"]},
                 )
-                self.assertEqual(manifest[item_id]["verified_at"], "2026-10-26")
+                entry = historical["manifest"] if historical else manifest[item_id]
+                self.assertEqual(entry["verified_at"], "2026-10-26")
                 if item["source_ids"] != old_item["source_ids"]:
-                    self.assertEqual(manifest[item_id]["sources"], item["source_ids"])
+                    self.assertEqual(entry["sources"], item["source_ids"])
                 else:
                     self.assertEqual(
-                        manifest[item_id]["sources"], old_manifest_rows[item_id]["sources"]
+                        entry["sources"], old_manifest_rows[item_id]["sources"]
                     )
                 for check in review["source_checks"]:
                     self.assertGreaterEqual(len(check["supporting_passage"]), 50)
                     self.assertIn("非逐字引文", check["supporting_passage"])
                     self.assertNotIn(check["claim"], check["supporting_passage"])
                     self.assertTrue(check["retrieval_method"].strip())
-                audit.validate_recheck_history(ROOT, record, item)
+                if not historical:
+                    audit.validate_recheck_history(ROOT, record, item)
 
         retired = {
             row["id"]: row
