@@ -1,60 +1,72 @@
 {
   "id": "TW-08-035",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch08/TW-08-035.md",
-  "target_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
-  "source_reviewed_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
-  "before_sha256": null,
-  "after_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
-  "source_bundle_path": "localization/tw-edition/sources/criminal-rights-20261219.json",
-  "source_bundle_sha256": "9310411213d721178464b3dff5cdb2e8e010e160eef61975739a15818daf1d95",
+  "target_sha256": "e1dd575db8155d212043a8ee4612fab7bf1f6063c7b8f9a98f0d3ed4f3b9306f",
+  "source_reviewed_sha256": "e1dd575db8155d212043a8ee4612fab7bf1f6063c7b8f9a98f0d3ed4f3b9306f",
+  "before_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
+  "after_sha256": "e1dd575db8155d212043a8ee4612fab7bf1f6063c7b8f9a98f0d3ed4f3b9306f",
+  "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+  "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
   "source_checks": [
     {
       "source_id": "criminal_comp",
       "title": "刑事補償法：請求條件、金額及期間",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0010009",
       "claim": "第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
-      "supporting_passage": "編者摘要：第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "criminal_comp_court",
       "title": "司法院：刑事補償",
       "url": "https://www.judicial.gov.tw/tw/cp-233-57047-30284-1.html",
       "claim": "提供刑事補償業務與請求相關資訊。",
-      "supporting_passage": "編者摘要：提供刑事補償業務與請求相關資訊。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：提供刑事補償業務與請求相關資訊。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "criminal_comp_deadline_20261231",
+      "title": "全國法規資料庫：刑事補償法第13條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=C0010009",
+      "claim": "原則二年內請求，特定情形從停止拘束或知悉日起算，後者有五年上限。",
+      "supporting_passage": "編者摘要（非逐字引文）：原則二年內請求，特定情形從停止拘束或知悉日起算，後者有五年上限。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣刑事法律及求助服務獨立撰寫。",
-  "review_method": "核對原題、現行法規及主管機關服務。",
+  "localization_changes": "補充刑事補償起算例外與知悉後請求的五年上限。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "刑事責任與救濟須依個案確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "462fb3db806e86db91c260d916fb244ad7d9be339c6068793088d14097861c19",
   "source_ids": [
     "criminal_comp",
-    "criminal_comp_court"
+    "criminal_comp_court",
+    "criminal_comp_deadline_20261231"
   ],
-  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及相關實務專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律及相關實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -69,9 +81,16 @@
   },
   "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+  "prior_review_sha256": "600924fbc711194b5eaae50630b4b59ab5c486f7b759bf89f680f5cdebbb748b",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648"
 }

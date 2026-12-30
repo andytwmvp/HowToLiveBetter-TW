@@ -109980,6 +109980,398 @@
       "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
       "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
       "source_reviewed_sha256": "e9857e8e833c55a8e503e15977e2c022c2e55ce00b3616296497d220e3d4f3d7"
+    },
+    {
+      "id": "TW-08-039",
+      "title": "報案與收到不起訴處分時確認救濟期限",
+      "before_sha256": "baeae673e0f2e66707379814dd87a0b802eb36de6173f665711e51070841faa7",
+      "after_sha256": "8936b76761b95b49d3de09b177ae787894b34b371678bb2620da3c64b47a0cc0",
+      "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0985c11ff858c3a44e0d3d85bac14986a0d774053e59892fc8aae5a4f160f9f0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "baeae673e0f2e66707379814dd87a0b802eb36de6173f665711e51070841faa7",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充曾同意特定處分的再議限制及送達後期限。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充曾同意特定處分的再議限制及送達後期限。",
+      "source_ids": [
+        "remedy_police_form",
+        "remedy_police_query",
+        "remedy_crim256",
+        "remedy_prosecutor",
+        "tw05_npa_165_reporting_faq"
+      ],
+      "previous_source_ids": [
+        "remedy_police_form",
+        "remedy_police_query",
+        "remedy_crim256",
+        "remedy_prosecutor",
+        "tw05_npa_165_reporting_faq"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "remedy_police_form",
+        "remedy_police_query",
+        "remedy_crim256",
+        "remedy_prosecutor",
+        "tw05_npa_165_reporting_faq"
+      ],
+      "source_checks": [
+        {
+          "source_id": "remedy_police_form",
+          "title": "刑事警察局：受（處）理案件證明單",
+          "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=b7e05e5d-e03d-4a80-b387-8e670e7dc76f",
+          "claim": "警察受理案件使用統一證明單。",
+          "supporting_passage": "編者摘要（非逐字引文）：警察受理案件使用統一證明單。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "remedy_police_query",
+          "title": "警政署：受理案件查詢",
+          "url": "https://eze8.npa.gov.tw/NpaE8ServerRWD/RP_Query.jsp",
+          "claim": "一般刑案可依證明單查詢，部分案件為保護隱私不開放。",
+          "supporting_passage": "編者摘要（非逐字引文）：一般刑案可依證明單查詢，部分案件為保護隱私不開放。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "remedy_crim256",
+          "title": "刑事訴訟法第256條：聲請再議",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=256&pcode=C0010001",
+          "claim": "告訴人收受不起訴或緩起訴處分書後原則上十日內聲請再議。",
+          "supporting_passage": "編者摘要（非逐字引文）：告訴人收受不起訴或緩起訴處分書後原則上十日內聲請再議。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "remedy_prosecutor",
+          "title": "新竹地檢署：不起訴處分再議",
+          "url": "https://www.scc.moj.gov.tw/295217/295230/1282044/1282045/1282078/1282132/post",
+          "claim": "說明再議條件、期限及書狀遞送方式。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明再議條件、期限及書狀遞送方式。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw05_npa_165_reporting_faq",
+          "title": "警政署：165反詐騙諮詢專線費用及報案方式常見問答",
+          "url": "https://www.npa.gov.tw/ch/app/faq/view?module=faq&id=2144&serno=A1078837",
+          "claim": "警政署說明可撥165諮詢，受騙後也可向鄰近警察機關報案，並提供網路報案或相關處理入口及費用說明；查閱官方常見問答並以當前頁面為準。",
+          "supporting_passage": "編者摘要（非逐字引文）：警政署說明可撥165諮詢，受騙後也可向鄰近警察機關報案，並提供網路報案或相關處理入口及費用說明；查閱官方常見問答並以當前頁面為準。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-039.json",
+      "review_sha256": "ca086ad695bad38a8200993b6d0f812052ae16c5f9f4644e9518ab78369f6bb5",
+      "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+      "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
+      "source_reviewed_sha256": "8936b76761b95b49d3de09b177ae787894b34b371678bb2620da3c64b47a0cc0"
+    },
+    {
+      "id": "TW-08-035",
+      "title": "羈押後案件終結時確認刑事補償資格",
+      "before_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
+      "after_sha256": "e1dd575db8155d212043a8ee4612fab7bf1f6063c7b8f9a98f0d3ed4f3b9306f",
+      "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "600924fbc711194b5eaae50630b4b59ab5c486f7b759bf89f680f5cdebbb748b",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充刑事補償起算例外與知悉後請求的五年上限。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充刑事補償起算例外與知悉後請求的五年上限。",
+      "source_ids": [
+        "criminal_comp",
+        "criminal_comp_court",
+        "criminal_comp_deadline_20261231"
+      ],
+      "previous_source_ids": [
+        "criminal_comp",
+        "criminal_comp_court"
+      ],
+      "new_source_ids": [
+        "criminal_comp_deadline_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "criminal_comp",
+        "criminal_comp_court"
+      ],
+      "source_checks": [
+        {
+          "source_id": "criminal_comp",
+          "title": "刑事補償法：請求條件、金額及期間",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0010009",
+          "claim": "第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
+          "supporting_passage": "編者摘要（非逐字引文）：第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_comp_court",
+          "title": "司法院：刑事補償",
+          "url": "https://www.judicial.gov.tw/tw/cp-233-57047-30284-1.html",
+          "claim": "提供刑事補償業務與請求相關資訊。",
+          "supporting_passage": "編者摘要（非逐字引文）：提供刑事補償業務與請求相關資訊。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_comp_deadline_20261231",
+          "title": "全國法規資料庫：刑事補償法第13條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=C0010009",
+          "claim": "原則二年內請求，特定情形從停止拘束或知悉日起算，後者有五年上限。",
+          "supporting_passage": "編者摘要（非逐字引文）：原則二年內請求，特定情形從停止拘束或知悉日起算，後者有五年上限。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-035.json",
+      "review_sha256": "18ccc036033f14b15bdb054524e94e4c66d416d8504af59fd17bf849dc8722ed",
+      "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+      "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
+      "source_reviewed_sha256": "e1dd575db8155d212043a8ee4612fab7bf1f6063c7b8f9a98f0d3ed4f3b9306f"
+    },
+    {
+      "id": "TW-08-012",
+      "title": "欠薪或解僱爭議先確認勞動救濟",
+      "before_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535",
+      "after_sha256": "770fe04be2ff05d97e6688c2d8f20eafeb410bd879f0acefd2f777a4ff3c3f92",
+      "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "6da2f05e18dab5b13c02524f2ae9378ea458d8ba27d5bb347cbd1e8245937646",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "說明行政調解免費、申請地點及法院程序與扶助差異。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "說明行政調解免費、申請地點及法院程序與扶助差異。",
+      "source_ids": [
+        "crisis_labor",
+        "labor_mediation_mol_20261231",
+        "crisis_labor_court"
+      ],
+      "previous_source_ids": [
+        "crisis_labor",
+        "crisis_labor_court"
+      ],
+      "new_source_ids": [
+        "labor_mediation_mol_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "crisis_labor",
+        "crisis_labor_court"
+      ],
+      "source_checks": [
+        {
+          "source_id": "crisis_labor",
+          "title": "勞動部：在職勞工權益保障事項",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/81206/81230/81234",
+          "claim": "欠薪及終止勞動契約等爭議可向勞務提供地主管機關申請調解。",
+          "supporting_passage": "編者摘要（非逐字引文）：欠薪及終止勞動契約等爭議可向勞務提供地主管機關申請調解。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "labor_mediation_mol_20261231",
+          "title": "勞動部：勞資爭議調解、仲裁與訴訟扶助",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/81778/81802/81951/",
+          "claim": "勞資任一方可向勞務提供地主管機關申請免費調解，訴訟扶助另有條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞資任一方可向勞務提供地主管機關申請免費調解，訴訟扶助另有條件。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "crisis_labor_court",
+          "title": "司法院：勞動事件法宣導單",
+          "url": "https://www.judicial.gov.tw/tw/dl-137714-07c1f139e4b2457da45200684a4531c6.html",
+          "claim": "勞動事件包含解僱、欠薪等爭議，可循勞動調解及訴訟程序。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞動事件包含解僱、欠薪等爭議，可循勞動調解及訴訟程序。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-012.json",
+      "review_sha256": "e1a645e1f9e120b244ddd4a97618565b54766d69381b80eb1beee22e191a47b1",
+      "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+      "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
+      "source_reviewed_sha256": "770fe04be2ff05d97e6688c2d8f20eafeb410bd879f0acefd2f777a4ff3c3f92"
+    },
+    {
+      "id": "TW-08-044",
+      "title": "家人因賭博欠債時先查清債務性質",
+      "before_sha256": "5438c78cb410bc3e571218be6d2d71f0739c7fc7cf8c55ae33e20daa0ca9d3cf",
+      "after_sha256": "2a1c65110d9562c2aa09a604fb77cefd01a6da66826436c0c0ac8c952f771d44",
+      "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ed6666833d2a608ba6d12bdaaeba079e4b108a35f865feaeb4264689c9dc83f3",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "5438c78cb410bc3e571218be6d2d71f0739c7fc7cf8c55ae33e20daa0ca9d3cf",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分代償、不法給付與個案判決，避免保證返還。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分代償、不法給付與個案判決，避免保證返還。",
+      "source_ids": [
+        "enterprise_spouse",
+        "rights_family10031",
+        "civil_unlawful_payment_20261231",
+        "rights_gambling_case"
+      ],
+      "previous_source_ids": [
+        "enterprise_spouse",
+        "rights_family10031",
+        "rights_gambling_case"
+      ],
+      "new_source_ids": [
+        "civil_unlawful_payment_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "enterprise_spouse",
+        "rights_family10031",
+        "rights_gambling_case"
+      ],
+      "source_checks": [
+        {
+          "source_id": "enterprise_spouse",
+          "title": "全國法規資料庫：民法第1023條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1023&pcode=B0000001",
+          "claim": "夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+          "supporting_passage": "編者摘要（非逐字引文）：夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "rights_family10031",
+          "title": "民法第1003-1條：家庭生活費用",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1003-1&pcode=B0000001",
+          "claim": "家庭生活費用所生債務，夫妻負連帶責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：家庭生活費用所生債務，夫妻負連帶責任。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_unlawful_payment_20261231",
+          "title": "全國法規資料庫：民法第180條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=180&pcode=B0000001",
+          "claim": "不法原因給付原則不得請求返還，僅受領人一方不法者例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：不法原因給付原則不得請求返還，僅受領人一方不法者例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "rights_gambling_case",
+          "title": "最高法院113年度台上字第1808號民事判決",
+          "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPSV%2C113%2C%E5%8F%B0%E4%B8%8A%2C1808%2C20260428%2C1",
+          "claim": "代償賭債的給付關係及不法程度須依具體事證判斷，最高法院廢棄發回。",
+          "supporting_passage": "編者摘要（非逐字引文）：代償賭債的給付關係及不法程度須依具體事證判斷，最高法院廢棄發回。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-044.json",
+      "review_sha256": "cf3cd277cd3a0910d2fbe1ae718abd535d02575f46ecc145fbc0ee9bcd7b0e40",
+      "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+      "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
+      "source_reviewed_sha256": "2a1c65110d9562c2aa09a604fb77cefd01a6da66826436c0c0ac8c952f771d44"
     }
   ],
   "reader_copy_cleanups": [
