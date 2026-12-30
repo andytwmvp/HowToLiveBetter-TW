@@ -1,58 +1,68 @@
 {
   "id": "TW-05-007",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch05/TW-05-007.md",
-  "target_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
-  "source_reviewed_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
-  "before_sha256": null,
-  "after_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
-  "source_bundle_path": "localization/tw-edition/sources/financial-insurance-20261220.json",
-  "source_bundle_sha256": "6787d9c01a49de0908d341da97b72d963dfa17513838a1376040c9c0e6c5455e",
+  "target_sha256": "14542186038b625fe9e35645d214a644f02fd84eb05d2ce8ad859517885622b2",
+  "source_reviewed_sha256": "14542186038b625fe9e35645d214a644f02fd84eb05d2ce8ad859517885622b2",
+  "before_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
+  "after_sha256": "14542186038b625fe9e35645d214a644f02fd84eb05d2ce8ad859517885622b2",
+  "source_bundle_path": "localization/tw-edition/sources/credit-insurance-premises-20261231.json",
+  "source_bundle_sha256": "98c8b104ad295b99f92ad46af5469e0342e5054ed3056692e5824938f96463f2",
   "source_checks": [
     {
       "source_id": "finance_card_contract_20261220",
       "title": "金管會銀行局：信用卡定型化契約範本",
       "url": "https://law.banking.gov.tw/chi/FLAW/PrintFLAW02.aspx?lsid=FL006555",
       "claim": "第十四、十五條說明最低應繳金額、循環信用與利息。",
-      "supporting_passage": "編者摘要：第十四、十五條說明最低應繳金額、循環信用與利息。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：第十四、十五條說明最低應繳金額、循環信用與利息。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "finance_bank_rate_20261220",
       "title": "全國法規資料庫：銀行法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380001",
       "claim": "第47條之1規定信用卡循環信用利率上限。",
-      "supporting_passage": "編者摘要：第47條之1規定信用卡循環信用利率上限。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：第47條之1規定信用卡循環信用利率上限。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "finance_apr_20261220",
       "title": "金管會銀行局：消費者信用交易總費用年百分率計算標準",
       "url": "https://law.banking.gov.tw/Chi/FLAW/PrintFLAW02.aspx?kw=&lsid=FL036733",
       "claim": "第5、6條說明消費者信用交易及總費用年百分率範圍。",
-      "supporting_passage": "編者摘要：第5、6條說明消費者信用交易及總費用年百分率範圍。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：第5、6條說明消費者信用交易及總費用年百分率範圍。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "finance_consumer_law_20261220",
       "title": "金管會：金融消費者保護法",
       "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000206",
       "claim": "第13條規定先向業者申訴、三十日處理及六十日申請評議。",
-      "supporting_passage": "編者摘要：第13條規定先向業者申訴、三十日處理及六十日申請評議。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：第13條規定先向業者申訴、三十日處理及六十日申請評議。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "bank_card_47_20261231",
+      "title": "全國法規資料庫：銀行法第47條之1",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=47-1&pcode=G0380001",
+      "claim": "信用卡循環信用利率自2015年9月1日起不得超過年利率15%。",
+      "supporting_passage": "編者摘要（非逐字引文）：信用卡循環信用利率自2015年9月1日起不得超過年利率15%。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣金融與社會保險制度獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與適用限制。",
+  "localization_changes": "補充未繳足最低金額的風險、總費用排除項目及金融申訴評議。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "金融及保險個案仍需專業確認。"
+    "實際費用、契約、資格及程序依個案與適用日期確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "d3b6103695ad8ef0db5724bf97f465ec421a19944103306f2cba4c1106f86977",
@@ -60,21 +70,23 @@
     "finance_card_contract_20261220",
     "finance_bank_rate_20261220",
     "finance_apr_20261220",
-    "finance_consumer_law_20261220"
+    "finance_consumer_law_20261220",
+    "bank_card_47_20261231"
   ],
-  "frequency_assessment": "本篇說明制度及決策流程，未找到可代表個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "實際費用、契約、資格及程序依個案與適用日期確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "金融、保險及相關法律專業"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "金融、保險或法律相關專業"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -89,9 +101,16 @@
   },
   "cost_time_benefit_assessment": "依契約與服務確認成本及期限。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及官方服務說明；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "72a3e9d5826897eece60dfcf84a0b1b32d47d0e7",
+  "prior_review_sha256": "ebf4a43938d340041ed968ae1e50aaa13da01e9b6e8d0be315d85c211c0453a9",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53"
 }

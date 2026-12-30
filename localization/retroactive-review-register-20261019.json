@@ -108367,6 +108367,429 @@
       "source_bundle_path": "localization/tw-edition/sources/financial-risk-recheck-20261230.json",
       "source_bundle_sha256": "9455c11999d65e13d62d4bb4a39d1751f5ddc8cc2e6a956cdfdb76c56e52911c",
       "source_reviewed_sha256": "2b46cc3514a9ca216948248661884df76a3610f69239ca6339f73f21c3136120"
+    },
+    {
+      "id": "TW-05-007",
+      "title": "信用卡只繳最低金額前先看循環利息與還款方案",
+      "before_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
+      "after_sha256": "14542186038b625fe9e35645d214a644f02fd84eb05d2ce8ad859517885622b2",
+      "prior_revision": "72a3e9d5826897eece60dfcf84a0b1b32d47d0e7",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ebf4a43938d340041ed968ae1e50aaa13da01e9b6e8d0be315d85c211c0453a9",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "3f35e001d75776d3b6992ddd86e2d004a7f50ec6fc01b54763655e19e0094f53",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充未繳足最低金額的風險、總費用排除項目及金融申訴評議。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充未繳足最低金額的風險、總費用排除項目及金融申訴評議。",
+      "source_ids": [
+        "finance_card_contract_20261220",
+        "finance_bank_rate_20261220",
+        "finance_apr_20261220",
+        "finance_consumer_law_20261220",
+        "bank_card_47_20261231"
+      ],
+      "previous_source_ids": [
+        "finance_card_contract_20261220",
+        "finance_bank_rate_20261220",
+        "finance_apr_20261220",
+        "finance_consumer_law_20261220"
+      ],
+      "new_source_ids": [
+        "bank_card_47_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "finance_card_contract_20261220",
+        "finance_bank_rate_20261220",
+        "finance_apr_20261220",
+        "finance_consumer_law_20261220"
+      ],
+      "source_checks": [
+        {
+          "source_id": "finance_card_contract_20261220",
+          "title": "金管會銀行局：信用卡定型化契約範本",
+          "url": "https://law.banking.gov.tw/chi/FLAW/PrintFLAW02.aspx?lsid=FL006555",
+          "claim": "第十四、十五條說明最低應繳金額、循環信用與利息。",
+          "supporting_passage": "編者摘要（非逐字引文）：第十四、十五條說明最低應繳金額、循環信用與利息。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "finance_bank_rate_20261220",
+          "title": "全國法規資料庫：銀行法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380001",
+          "claim": "第47條之1規定信用卡循環信用利率上限。",
+          "supporting_passage": "編者摘要（非逐字引文）：第47條之1規定信用卡循環信用利率上限。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "finance_apr_20261220",
+          "title": "金管會銀行局：消費者信用交易總費用年百分率計算標準",
+          "url": "https://law.banking.gov.tw/Chi/FLAW/PrintFLAW02.aspx?kw=&lsid=FL036733",
+          "claim": "第5、6條說明消費者信用交易及總費用年百分率範圍。",
+          "supporting_passage": "編者摘要（非逐字引文）：第5、6條說明消費者信用交易及總費用年百分率範圍。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "finance_consumer_law_20261220",
+          "title": "金管會：金融消費者保護法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL000206",
+          "claim": "第13條規定先向業者申訴、三十日處理及六十日申請評議。",
+          "supporting_passage": "編者摘要（非逐字引文）：第13條規定先向業者申訴、三十日處理及六十日申請評議。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "bank_card_47_20261231",
+          "title": "全國法規資料庫：銀行法第47條之1",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=47-1&pcode=G0380001",
+          "claim": "信用卡循環信用利率自2015年9月1日起不得超過年利率15%。",
+          "supporting_passage": "編者摘要（非逐字引文）：信用卡循環信用利率自2015年9月1日起不得超過年利率15%。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際費用、契約、資格及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際費用、契約、資格及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "金融、保險或法律相關專業"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-007.json",
+      "review_sha256": "798d08232d84885b8cfccd26b7d139174f2c78127c7fc2d4513255328865dd68",
+      "source_bundle_path": "localization/tw-edition/sources/credit-insurance-premises-20261231.json",
+      "source_bundle_sha256": "98c8b104ad295b99f92ad46af5469e0342e5054ed3056692e5824938f96463f2",
+      "source_reviewed_sha256": "14542186038b625fe9e35645d214a644f02fd84eb05d2ce8ad859517885622b2"
+    },
+    {
+      "id": "TW-05-026",
+      "title": "投保車險先分清強制險與第三人責任險",
+      "before_sha256": "e83840e10930923c817ec12944d56b1567ffe13196306180ba38f12fd3e54628",
+      "after_sha256": "d892eb4e66275e4a5d66c6c136ba13eea2c992e5d020a639150f0e8f4689e007",
+      "prior_revision": "72a3e9d5826897eece60dfcf84a0b1b32d47d0e7",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a5206b02e95e8cc0d90db4165eaf6655a55de000f77fe676f8473946cdaeee44",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "e83840e10930923c817ec12944d56b1567ffe13196306180ba38f12fd3e54628",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充新給付標準、第一等級失能及任意險與強制險的保障界線。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充新給付標準、第一等級失能及任意險與強制險的保障界線。",
+      "source_ids": [
+        "finance_motor_law_20261220",
+        "finance_motor_standard_20261220",
+        "finance_auto_contract_20261220",
+        "motor_change_20261231"
+      ],
+      "previous_source_ids": [
+        "finance_motor_law_20261220",
+        "finance_motor_standard_20261220",
+        "finance_auto_contract_20261220"
+      ],
+      "new_source_ids": [
+        "motor_change_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "finance_motor_law_20261220",
+        "finance_motor_standard_20261220",
+        "finance_auto_contract_20261220"
+      ],
+      "source_checks": [
+        {
+          "source_id": "finance_motor_law_20261220",
+          "title": "全國法規資料庫：強制汽車責任保險法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390060",
+          "claim": "第7、27、32條規定給付項目及與賠償之關係。",
+          "supporting_passage": "編者摘要（非逐字引文）：第7、27、32條規定給付項目及與賠償之關係。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "finance_motor_standard_20261220",
+          "title": "全國法規資料庫：強制汽車責任保險給付標準",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390067",
+          "claim": "第2、3、6、7條規定醫療、失能、死亡給付，115年5月29日修正，7月1日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：第2、3、6、7條規定醫療、失能、死亡給付，115年5月29日修正，7月1日施行。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "finance_auto_contract_20261220",
+          "title": "金管會：自用汽車保險定型化契約範本",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL047990",
+          "claim": "第三人責任保險條款區分傷害責任、財損及保險金額。",
+          "supporting_passage": "編者摘要（非逐字引文）：第三人責任保險條款區分傷害責任、財損及保險金額。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "motor_change_20261231",
+          "title": "行政院消保處：汽車保險保障範圍提醒",
+          "url": "https://cpc.ey.gov.tw/Page/8AC028685E311A7/e5e7988a-ed8c-4603-990e-6445906229ea",
+          "claim": "強制車險不包含第三人財物損失，第三人責任險依保單條款確認。",
+          "supporting_passage": "編者摘要（非逐字引文）：強制車險不包含第三人財物損失，第三人責任險依保單條款確認。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "finance_motor_standard_20261220",
+          "published_at": "2026-05-29",
+          "effective_at": "2026-07-01",
+          "scope": "給付標準修正條文，依事故日期核對適用版本。"
+        }
+      ],
+      "limits": [
+        "實際費用、契約、資格及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際費用、契約、資格及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "金融、保險或法律相關專業"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-026.json",
+      "review_sha256": "decf466d752de1dcc84d1581f12bc1732286ad74070e874decf79b3382a9224b",
+      "source_bundle_path": "localization/tw-edition/sources/credit-insurance-premises-20261231.json",
+      "source_bundle_sha256": "98c8b104ad295b99f92ad46af5469e0342e5054ed3056692e5824938f96463f2",
+      "source_reviewed_sha256": "d892eb4e66275e4a5d66c6c136ba13eea2c992e5d020a639150f0e8f4689e007"
+    },
+    {
+      "id": "TW-12-014",
+      "title": "收到稅務催繳或查帳通知先向官方核實",
+      "before_sha256": "4366ff7a960c27b187f001a27b29441b5b5662b7eefd5b5e1087645203021362",
+      "after_sha256": "4c3cb3dd9281474505ed48f8f0fc04f9b73ccb5ca64f03f7e7ed1a4377898577",
+      "prior_revision": "72a3e9d5826897eece60dfcf84a0b1b32d47d0e7",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "05d5e90a0ce96bb3a586936d00b82c86624c3bfb99efe780f42e9acb008bc682",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "4366ff7a960c27b187f001a27b29441b5b5662b7eefd5b5e1087645203021362",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分可疑通知與合法申請的地方稅電子稅單，保留官方查證與期限提醒。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分可疑通知與合法申請的地方稅電子稅單，保留官方查證與期限提醒。",
+      "source_ids": [
+        "business_tax_phishing",
+        "business_tax_contacts",
+        "tax_e_bill_20261231"
+      ],
+      "previous_source_ids": [
+        "business_tax_phishing",
+        "business_tax_contacts"
+      ],
+      "new_source_ids": [
+        "tax_e_bill_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "business_tax_phishing",
+        "business_tax_contacts"
+      ],
+      "source_checks": [
+        {
+          "source_id": "business_tax_phishing",
+          "title": "財政部高雄國稅局：查帳通知防詐",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=db8563ec1a2543208b7f50a0bfbbcc74",
+          "claim": "稅務調查以正式函文通知，勿點不明連結或下載可疑附件，可撥0800-000-321或165查證。",
+          "supporting_passage": "編者摘要（非逐字引文）：稅務調查以正式函文通知，勿點不明連結或下載可疑附件，可撥0800-000-321或165查證。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "business_tax_contacts",
+          "title": "財政部稅務入口網：稅捐機關聯絡資訊",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/my-tax/location-address/office-information",
+          "claim": "國稅及地方稅免付費電話0800-000-321，並提供各稽徵機關地址與電話。",
+          "supporting_passage": "編者摘要（非逐字引文）：國稅及地方稅免付費電話0800-000-321，並提供各稽徵機關地址與電話。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tax_e_bill_20261231",
+          "title": "財政部稅務入口網：地方稅電子稅單提醒",
+          "url": "https://www.etax.nat.gov.tw/etwmain/announcement/news/k7r0Lgo",
+          "claim": "地方稅部分定期開徵稅單可依申請以電子郵件收取，合法送達不因未領取寄存文件而當然失效。",
+          "supporting_passage": "編者摘要（非逐字引文）：地方稅部分定期開徵稅單可依申請以電子郵件收取，合法送達不因未領取寄存文件而當然失效。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際費用、契約、資格及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際費用、契約、資格及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "金融、保險或法律相關專業"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-014.json",
+      "review_sha256": "24c26036e7ba8989c1f9c938f710ded93f7c02a8de0e5b0a62a12801a93b5b11",
+      "source_bundle_path": "localization/tw-edition/sources/credit-insurance-premises-20261231.json",
+      "source_bundle_sha256": "98c8b104ad295b99f92ad46af5469e0342e5054ed3056692e5824938f96463f2",
+      "source_reviewed_sha256": "4c3cb3dd9281474505ed48f8f0fc04f9b73ccb5ca64f03f7e7ed1a4377898577"
+    },
+    {
+      "id": "TW-12-027",
+      "title": "租店面前查清土地與建物能否營業",
+      "before_sha256": "5cb41db1d3d6a893310f76b88ac06ecbe8be8032b0151515e07b8ef455d7e5fc",
+      "after_sha256": "d50efb18729c22394c223c99113d59f50b0eb11d23a4e4a1aad59622514c5704",
+      "prior_revision": "72a3e9d5826897eece60dfcf84a0b1b32d47d0e7",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "61b98a302277837e9f2121ca8d64f53c8acfa6989c9cf4cd340b3e4833530729",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "5cb41db1d3d6a893310f76b88ac06ecbe8be8032b0151515e07b8ef455d7e5fc",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充變更使用執照及地方免辦規定，依用途與規約確認同意要求。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充變更使用執照及地方免辦規定，依用途與規約確認同意要求。",
+      "source_ids": [
+        "risk_location",
+        "risk_building73",
+        "risk_condo15",
+        "risk_condo16",
+        "franchise_location"
+      ],
+      "previous_source_ids": [
+        "risk_location",
+        "risk_building73",
+        "risk_condo15",
+        "risk_condo16",
+        "franchise_location"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "risk_location",
+        "risk_building73",
+        "risk_condo15",
+        "risk_condo16",
+        "franchise_location"
+      ],
+      "source_checks": [
+        {
+          "source_id": "risk_location",
+          "title": "臺南市都發局：商業登記與土地使用",
+          "url": "https://udweb.tainan.gov.tw/News_Content.aspx?n=17090&s=8845824",
+          "claim": "商業登記不代表場所符合土地分區管制，可向所在地都計及建管單位申請預查。",
+          "supporting_passage": "編者摘要（非逐字引文）：商業登記不代表場所符合土地分區管制，可向所在地都計及建管單位申請預查。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "risk_building73",
+          "title": "建築法第73條：建築物使用類組",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=73&pcode=D0070109",
+          "claim": "建築物應依核定使用類組使用，變更使用原則須申請，地方得定一定規模以下免辦規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：建築物應依核定使用類組使用，變更使用原則須申請，地方得定一定規模以下免辦規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "risk_condo15",
+          "title": "公寓大廈管理條例第15條：使用限制",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=D0070118",
+          "claim": "住戶應依使用執照用途及規約使用專有或約定專用部分，不得擅自變更。",
+          "supporting_passage": "編者摘要（非逐字引文）：住戶應依使用執照用途及規約使用專有或約定專用部分，不得擅自變更。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "risk_condo16",
+          "title": "公寓大廈管理條例第16條：汙染與公共安全",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=D0070118",
+          "claim": "住戶不得任意排放汙染物、製造惡臭或噪音，公共通道營業使用及構造變更亦有限制。",
+          "supporting_passage": "編者摘要（非逐字引文）：住戶不得任意排放汙染物、製造惡臭或噪音，公共通道營業使用及構造變更亦有限制。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_location",
+          "title": "經濟部商業發展署：商業登記所在地與營業場所",
+          "url": "https://serv.gcis.nat.gov.tw/crm/faqAction.do?id=682&method=faqDetl",
+          "claim": "登記所在地不必然為實際營業場所，實際場所應符合都市計畫、建管、消防及衛生等規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：登記所在地不必然為實際營業場所，實際場所應符合都市計畫、建管、消防及衛生等規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際費用、契約、資格及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際費用、契約、資格及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "金融、保險或法律相關專業"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-027.json",
+      "review_sha256": "8665025b52a06f5e60e12af5152b52774ad81ebb891843e3b457110dfe7e0b11",
+      "source_bundle_path": "localization/tw-edition/sources/credit-insurance-premises-20261231.json",
+      "source_bundle_sha256": "98c8b104ad295b99f92ad46af5469e0342e5054ed3056692e5824938f96463f2",
+      "source_reviewed_sha256": "d50efb18729c22394c223c99113d59f50b0eb11d23a4e4a1aad59622514c5704"
     }
   ],
   "reader_copy_cleanups": [
