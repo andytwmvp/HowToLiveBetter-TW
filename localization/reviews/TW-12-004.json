@@ -1,16 +1,16 @@
 {
   "id": "TW-12-004",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch12/TW-12-004.md",
-  "target_sha256": "9b5f3d35ce0d359a072b8392a969e32a8f21bc31606199aa769cd7ca3af877cc",
-  "source_reviewed_sha256": "9b5f3d35ce0d359a072b8392a969e32a8f21bc31606199aa769cd7ca3af877cc",
-  "before_sha256": null,
-  "after_sha256": "9b5f3d35ce0d359a072b8392a969e32a8f21bc31606199aa769cd7ca3af877cc",
-  "source_bundle_path": "localization/tw-edition/sources/enterprise-liability-20261219.json",
-  "source_bundle_sha256": "93cc085e71a43a176663d64b53fc4b94e95ceac3c6fee617c5651e407f65857c",
+  "target_sha256": "7684b7f0a59c91455f6fb6657f86578a229c11a544cc23cbea8da3e2f3be079d",
+  "source_reviewed_sha256": "7684b7f0a59c91455f6fb6657f86578a229c11a544cc23cbea8da3e2f3be079d",
+  "before_sha256": "9b5f3d35ce0d359a072b8392a969e32a8f21bc31606199aa769cd7ca3af877cc",
+  "after_sha256": "7684b7f0a59c91455f6fb6657f86578a229c11a544cc23cbea8da3e2f3be079d",
+  "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
+  "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
   "source_checks": [
     {
       "source_id": "enterprise_nominee",
@@ -56,12 +56,40 @@
       "supporting_passage": "編者摘要：可依公司名稱、統一編號及董事、監察人等條件查詢公示資料；公開資料不等於完整股東名簿。",
       "accessed_at": "2026-12-19",
       "retrieval_method": "查閱商工登記公示資料查詢入口。"
+    },
+    {
+      "source_id": "company_share_register_20261230",
+      "title": "全國法規資料庫：公司法第169條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=169&pcode=J0080001",
+      "claim": "股份有限公司股東名簿記載股東及股數等事項。",
+      "supporting_passage": "編者摘要（非逐字引文）：股份有限公司股東名簿記載姓名、住所及股數等資料。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "company_share_transfer_20261230",
+      "title": "全國法規資料庫：公司法第165條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=165&pcode=J0080001",
+      "claim": "股份轉讓未記載受讓人於股東名簿，不得以轉讓對抗公司；名簿變更另有停止期間。",
+      "supporting_passage": "編者摘要（非逐字引文）：股份移轉須記載於股東名簿才能對公司主張，名簿變更有法定停止期間。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "company_limited_transfer_20261230",
+      "title": "全國法規資料庫：公司法第111條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=111&pcode=J0080001",
+      "claim": "有限公司出資轉讓有其他股東同意及優先受讓規定，董事與一般股東門檻不同。",
+      "supporting_passage": "編者摘要（非逐字引文）：有限公司轉讓出資須依股東表決權取得同意，董事門檻較高，不同意者有優先受讓規定。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣創業環境及法律責任獨立撰寫。",
-  "review_method": "核對原題、主管機關資料與現行法規。",
+  "localization_changes": "補充分別核對股份有限公司與有限公司的股權記載及轉讓，說明公示查詢限制。",
+  "review_method": "重讀原題、現行正文與歷史審閱，核對主管機關法規及服務說明。",
   "limits": [
-    "個案契約與責任須依具體事實判斷。"
+    "契約效力及個案救濟須依文件與適用法規判斷。",
+    "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "5741e8a62ad67401042ddfa30b20dc2489aafce87ad5f86e90d81d9c408bd484",
@@ -70,21 +98,25 @@
     "enterprise_disclosure",
     "enterprise_officer",
     "enterprise_company_history",
-    "enterprise_findbiz"
+    "enterprise_findbiz",
+    "company_share_register_20261230",
+    "company_share_transfer_20261230",
+    "company_limited_transfer_20261230"
   ],
-  "frequency_assessment": "未找到可比較個人創業損失或借名爭議機率的全國統計，不以裁判件數推估。",
+  "frequency_assessment": "契約與行政救濟為制度流程，未取得同口徑全臺交易總量與事件數，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及財務專業人員獨立審閱。"
+    "契約效力及個案救濟須依文件與適用法規判斷。",
+    "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律與財務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "消費及商事法律"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -103,5 +135,12 @@
     "assessment": "公司法第8、99、22條之1相關修正於2018年8月1日公布，2018年11月1日施行。第154條另於2013年1月30日公布修正。",
     "promulgated_at": "2018-08-01",
     "effective_at": "2018-11-01"
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "7b42bf02368a9a82cc74a8d4f76a31e6d99b5e92",
+  "prior_review_sha256": "7041608356a6eda0fff39f6658eef502375ef61cfe29690a844cd394b292ffc0",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "9b5f3d35ce0d359a072b8392a969e32a8f21bc31606199aa769cd7ca3af877cc"
 }

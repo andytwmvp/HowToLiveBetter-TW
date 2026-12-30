@@ -1,14 +1,14 @@
 {
   "id": "TW-05-022",
-  "reviewer": "ChatGPT（AI 協助查核台灣官方資料與現行法規；未取得獨立相關專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-21",
-  "review_due_at": "2027-02-21",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch05/TW-05-022.md",
-  "target_sha256": "2eeaeef8c66b9d23a9f3b299fcc16042bebb5c18cffe04bdb35806be81f239d8",
-  "source_reviewed_sha256": "2eeaeef8c66b9d23a9f3b299fcc16042bebb5c18cffe04bdb35806be81f239d8",
-  "source_bundle_path": "localization/tw-edition/sources/ch05-fraud-prepaid-deposit-20261121.json",
-  "source_bundle_sha256": "0660b958a88d09d239e388873b805b5156578ca512d80bf9bb3aa9d3f224c01b",
+  "target_sha256": "5f7aa232d4d9512c66620942effa4fda3b4393f7010aaaa29bf3284ec13968c4",
+  "source_reviewed_sha256": "5f7aa232d4d9512c66620942effa4fda3b4393f7010aaaa29bf3284ec13968c4",
+  "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
+  "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
   "source_checks": [
     {
       "source_id": "tw05_consumer_protection_act",
@@ -45,14 +45,40 @@
       "supporting_passage": "消保會提供1950全國消費者服務專線入口，民眾可詢問所在地消費者服務管道。",
       "accessed_at": "2026-11-21",
       "retrieval_method": "直接查閱行政院消保會1950服務入口，確認主管機關與服務用途。"
+    },
+    {
+      "source_id": "cpc_prepaid_card_dispute_20261230",
+      "title": "行政院消保會：刷卡購買商品或服務未履約的救濟",
+      "url": "https://cpc.ey.gov.tw/Page/FE2F7F61A29F5B41/e8b2df2a-3df0-42d8-9c6e-a8978c556836",
+      "claim": "未履約時儘速向發卡銀行詢問，備契約及未受服務證明，依規定期限申請疑義帳款。",
+      "supporting_passage": "編者摘要（非逐字引文）：未履約時保留簽帳單、契約及剩餘服務證明，儘速詢問發卡行的疑義帳款申請期限。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "cpc_prepaid_loan_20261230",
+      "title": "行政院消保會：預付型商品的銀行貸款",
+      "url": "https://cpc.ey.gov.tw/Page/FE2F7F61A29F5B41/013f3f58-911d-4647-88a0-241c691906b7",
+      "claim": "獨立銀行貸款原則依約還款；銀行與商店有合作關係時，可備證明向銀行申請停止繼續付款。",
+      "supporting_passage": "編者摘要（非逐字引文）：自行辦理銀行貸款仍須依約還款；銀行與商店合作時，可檢附未提供服務證明向銀行申請停止付款。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "moe_cram_credit_20261230",
+      "title": "教育部：短期補習班補習服務契約書應記載及不得記載事項",
+      "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL023114",
+      "claim": "補習服務契約的消費借貸條款列告知、核准七日內書面通知及未提供服務之止付申請條件。",
+      "supporting_passage": "編者摘要（非逐字引文）：補習服務契約列貸款告知、核准後七日內書面通知及停業後附證明申請止付等條件。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "首次正式發布。保留原作固定ID所承載的讀者問題，依台灣真實消費／金融情境、現行制度和官方求助入口獨立撰寫；把批次及AI查核流程留在本紀錄，不放入讀者正文。",
-  "review_method": "首次正式刊載，不是歷史正文的回溯再審。重讀原作固定ID、上游來源版本、manifest及本章既有結構化草稿；逐項查閱台灣警政統計、主管機關現行法規、消保與存保服務及金融評議程序。逐主張比對正文與來源支持範圍，記錄年份、地區、對象、分子／分母、事件定義、行政統計或個案性質及限制。沒有可信全國暴露分母時不推估個人機率；未取得專業審閱不冒稱完成。",
+  "localization_changes": "區分獨立銀行貸款、合作貸款及補習班特定契約，補上信用卡疑義帳款的證據與期限。",
+  "review_method": "重讀原題、現行正文與歷史審閱，核對主管機關法規及服務說明。",
   "limits": [
-    "消費者保護法第17條的契約事項由中央主管機關選擇特定行業公告，並非所有預付款、會員卡或禮券適用相同履約保障。",
-    "履約擔保不一定涵蓋所有服務、期間或全部未用餘額；停止付款或申訴也不保證全額退款。",
-    "目前未找到可將不同產業預付交易總量與停業／未履約事件配對的共同全國分母，不能估算個人發生機率。"
+    "契約效力及個案救濟須依文件與適用法規判斷。",
+    "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "21eb81120e4c952f6c56f71fc1ea9aff7af8e7b91aefab080f8d5215e1194ad9",
@@ -60,22 +86,25 @@
     "tw05_consumer_protection_act",
     "tw05_cpc_prepaid_transactions",
     "tw05_cpc_dispute_process",
-    "tw05_cpc_1950"
+    "tw05_cpc_1950",
+    "cpc_prepaid_card_dispute_20261230",
+    "cpc_prepaid_loan_20261230",
+    "moe_cram_credit_20261230"
   ],
-  "frequency_assessment": "預付交易跨健身、補習、美容、禮券及其他服務，不同業別的契約規範和事件分類不一致。未找到能配對全國預付交易總量與停業或未履約事件數的共同資料，不能推估所有預付消費者的個人風險。",
+  "frequency_assessment": "契約與行政救濟為制度流程，未取得同口徑全臺交易總量與事件數，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "遇到具體契約時須先辨識服務業別、企業經營者及交易方式，再核對該業別現行公告條文。",
-    "履約擔保是否適用以及退費計算須依商品／服務、付款方式、契約與保障機構個案判斷。",
-    "未取得消費者保護或相關業別法律專業人員獨立審閱。"
+    "契約效力及個案救濟須依文件與適用法規判斷。",
+    "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
+    "status": "pending",
     "scope": [
-      "消費者保護與定型化契約法制",
-      "預付型交易各業別主管機關規範與履約擔保"
-    ]
+      "消費及商事法律"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "06c536778dee1a3be5b10c53a3b8820e515d7e6676dd3471c072fdcbd870339e",
@@ -111,11 +140,13 @@
       }
     ]
   },
-  "reader_copy_cleanup": {
-    "transform": "reader_copy_cleanup_v6",
-    "before_sha256": "2eeaeef8c66b9d23a9f3b299fcc16042bebb5c18cffe04bdb35806be81f239d8",
-    "after_sha256": "2eeaeef8c66b9d23a9f3b299fcc16042bebb5c18cffe04bdb35806be81f239d8",
-    "before_reader_sha256": "d0a926f7a126dcc65a2de7e47a9cb0d169d223671fe58e684b81704ba37f56a8",
-    "after_reader_sha256": "4f7137e73b402ef814c296b3a1e23f8d0b647b3e0b76ec6e21d52ed82a625fb0"
-  }
+  "before_sha256": "2eeaeef8c66b9d23a9f3b299fcc16042bebb5c18cffe04bdb35806be81f239d8",
+  "after_sha256": "5f7aa232d4d9512c66620942effa4fda3b4393f7010aaaa29bf3284ec13968c4",
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "7b42bf02368a9a82cc74a8d4f76a31e6d99b5e92",
+  "prior_review_sha256": "1314f410df7f2b030641a1460907c0230164ba56d12fb6ece03b84f6b0549eae",
+  "prior_reviewed_at": "2026-11-21",
+  "prior_review_due_at": "2027-02-21",
+  "prior_source_reviewed_sha256": "2eeaeef8c66b9d23a9f3b299fcc16042bebb5c18cffe04bdb35806be81f239d8"
 }

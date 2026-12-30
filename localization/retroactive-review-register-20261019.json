@@ -107550,6 +107550,501 @@
       "source_bundle_path": "localization/tw-edition/sources/longcare-telemedicine-20261230.json",
       "source_bundle_sha256": "80f6526f2cd18169520978d6ec74d3ce2513498d10928ddcc7605e07acf865d7",
       "source_reviewed_sha256": "31e0836babf9e5a7221df57c8333c6f7ec9b826cdd70a1e5985ce914ab11835e"
+    },
+    {
+      "id": "TW-05-022",
+      "title": "預付服務先查契約、履約保障與退款條件",
+      "before_sha256": "2eeaeef8c66b9d23a9f3b299fcc16042bebb5c18cffe04bdb35806be81f239d8",
+      "after_sha256": "5f7aa232d4d9512c66620942effa4fda3b4393f7010aaaa29bf3284ec13968c4",
+      "prior_revision": "7b42bf02368a9a82cc74a8d4f76a31e6d99b5e92",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1314f410df7f2b030641a1460907c0230164ba56d12fb6ece03b84f6b0549eae",
+      "prior_reviewed_at": "2026-11-21",
+      "prior_review_due_at": "2027-02-21",
+      "prior_source_reviewed_sha256": "2eeaeef8c66b9d23a9f3b299fcc16042bebb5c18cffe04bdb35806be81f239d8",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分獨立銀行貸款、合作貸款及補習班特定契約，補上信用卡疑義帳款的證據與期限。",
+      "frequency_assessment": "契約與行政救濟為制度流程，未取得同口徑全臺交易總量與事件數，不推估個人發生率。",
+      "changes": "區分獨立銀行貸款、合作貸款及補習班特定契約，補上信用卡疑義帳款的證據與期限。",
+      "source_ids": [
+        "tw05_consumer_protection_act",
+        "tw05_cpc_prepaid_transactions",
+        "tw05_cpc_dispute_process",
+        "tw05_cpc_1950",
+        "cpc_prepaid_card_dispute_20261230",
+        "cpc_prepaid_loan_20261230",
+        "moe_cram_credit_20261230"
+      ],
+      "previous_source_ids": [
+        "tw05_consumer_protection_act",
+        "tw05_cpc_prepaid_transactions",
+        "tw05_cpc_dispute_process",
+        "tw05_cpc_1950"
+      ],
+      "new_source_ids": [
+        "cpc_prepaid_card_dispute_20261230",
+        "cpc_prepaid_loan_20261230",
+        "moe_cram_credit_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw05_consumer_protection_act",
+        "tw05_cpc_prepaid_transactions",
+        "tw05_cpc_dispute_process",
+        "tw05_cpc_1950"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw05_consumer_protection_act",
+          "title": "全國法規資料庫：《消費者保護法》第13、17、64條及法規沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170001",
+          "claim": "現行消保法第17條允許中央主管機關選擇特定行業公告定型化契約事項，內容可包括預付交易履約擔保、解除或終止契約及其法律效果；不是所有預付款一律適用同一保障。",
+          "supporting_passage": "現行第13條規範定型化契約內容揭示及交付；第17條授權中央主管機關選擇特定行業公告定型化契約事項，其內容可包括預付交易履約擔保及終止／解除條件；第64條列明法律施行日期原則及例外。",
+          "accessed_at": "2026-11-21",
+          "retrieval_method": "直接閱讀全國法規資料庫現行消保法第17、64條與沿革，核對特定行業授權、預付擔保與施行日期條款。"
+        },
+        {
+          "source_id": "tw05_cpc_prepaid_transactions",
+          "title": "行政院消費者保護會：預付型交易問答",
+          "url": "https://cpc.ey.gov.tw/Page/8A04F6D87D628151",
+          "claim": "消保會將預付型交易說明為先付款、分次或分期享受商品／服務；履約保障要看公告的特定商品／服務禮券規範，並提供個別行業的注意事項。",
+          "supporting_passage": "消保會將預付型交易說明為先付款、後分次或分期享受商品／服務；禮券履約保障依主管機關公告之商品（服務）禮券定型化契約規範，不能推成每種預付款都適用同一保障。",
+          "accessed_at": "2026-11-21",
+          "retrieval_method": "直接閱讀行政院消保會預付型交易專區及相應問答，核對預付定義與禮券履約保障適用範圍。"
+        },
+        {
+          "source_id": "tw05_cpc_dispute_process",
+          "title": "行政院消費者保護會：消費爭議處理程序及線上申訴入口",
+          "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+          "claim": "消保會說明先向業者申訴、可於上班時間撥1950向地方消費者服務中心諮詢，也可用官方線上申訴與調解系統；業者應於收到申訴起15日內妥適處理。",
+          "supporting_passage": "官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+          "accessed_at": "2026-11-21",
+          "retrieval_method": "直接閱讀消保會消費爭議程序頁，核對1950、線上申訴入口、上班時間與申訴程序。"
+        },
+        {
+          "source_id": "tw05_cpc_1950",
+          "title": "行政院消費者保護會：全國消費者服務專線1950",
+          "url": "https://cpc.ey.gov.tw/Page/A1D31DAB12817E9",
+          "claim": "行政院消費者保護會提供全國消費者服務專線1950的官方入口，可詢問所在地消費者服務管道。",
+          "supporting_passage": "消保會提供1950全國消費者服務專線入口，民眾可詢問所在地消費者服務管道。",
+          "accessed_at": "2026-11-21",
+          "retrieval_method": "直接查閱行政院消保會1950服務入口，確認主管機關與服務用途。"
+        },
+        {
+          "source_id": "cpc_prepaid_card_dispute_20261230",
+          "title": "行政院消保會：刷卡購買商品或服務未履約的救濟",
+          "url": "https://cpc.ey.gov.tw/Page/FE2F7F61A29F5B41/e8b2df2a-3df0-42d8-9c6e-a8978c556836",
+          "claim": "未履約時儘速向發卡銀行詢問，備契約及未受服務證明，依規定期限申請疑義帳款。",
+          "supporting_passage": "編者摘要（非逐字引文）：未履約時保留簽帳單、契約及剩餘服務證明，儘速詢問發卡行的疑義帳款申請期限。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "cpc_prepaid_loan_20261230",
+          "title": "行政院消保會：預付型商品的銀行貸款",
+          "url": "https://cpc.ey.gov.tw/Page/FE2F7F61A29F5B41/013f3f58-911d-4647-88a0-241c691906b7",
+          "claim": "獨立銀行貸款原則依約還款；銀行與商店有合作關係時，可備證明向銀行申請停止繼續付款。",
+          "supporting_passage": "編者摘要（非逐字引文）：自行辦理銀行貸款仍須依約還款；銀行與商店合作時，可檢附未提供服務證明向銀行申請停止付款。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "moe_cram_credit_20261230",
+          "title": "教育部：短期補習班補習服務契約書應記載及不得記載事項",
+          "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL023114",
+          "claim": "補習服務契約的消費借貸條款列告知、核准七日內書面通知及未提供服務之止付申請條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：補習服務契約列貸款告知、核准後七日內書面通知及停業後附證明申請止付等條件。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約效力及個案救濟須依文件與適用法規判斷。",
+        "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約效力及個案救濟須依文件與適用法規判斷。",
+        "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "消費及商事法律"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-022.json",
+      "review_sha256": "c9b73555a4fa7daaa333a06e9a1fc42a0f22429ce9709e28d0cf5750656462cf",
+      "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
+      "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
+      "source_reviewed_sha256": "5f7aa232d4d9512c66620942effa4fda3b4393f7010aaaa29bf3284ec13968c4"
+    },
+    {
+      "id": "TW-12-002",
+      "title": "公司借款要求個人或配偶保證時先看契約",
+      "before_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
+      "after_sha256": "93fad101f69ea8cf8baa06b4536eab2804832445c002b4e17b7d5e2a887ec33a",
+      "prior_revision": "7b42bf02368a9a82cc74a8d4f76a31e6d99b5e92",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2836da9299fc900064f27dd75fad9625df2e812f10ae5d3244564069721dfe18",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補明一般保證抗辯例外、從屬負擔及未定期間連續保證終止的時間界線。",
+      "frequency_assessment": "契約與行政救濟為制度流程，未取得同口徑全臺交易總量與事件數，不推估個人發生率。",
+      "changes": "補明一般保證抗辯例外、從屬負擔及未定期間連續保證終止的時間界線。",
+      "source_ids": [
+        "enterprise_guarantee",
+        "enterprise_guarantee_defense",
+        "enterprise_spouse",
+        "enterprise_bank",
+        "enterprise_guarantee_exceptions",
+        "civil_guarantee_scope_20261230",
+        "civil_guarantee_continuous_20261230"
+      ],
+      "previous_source_ids": [
+        "enterprise_guarantee",
+        "enterprise_guarantee_defense",
+        "enterprise_spouse",
+        "enterprise_bank",
+        "enterprise_guarantee_exceptions"
+      ],
+      "new_source_ids": [
+        "civil_guarantee_scope_20261230",
+        "civil_guarantee_continuous_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "enterprise_guarantee",
+        "enterprise_guarantee_defense",
+        "enterprise_spouse",
+        "enterprise_bank",
+        "enterprise_guarantee_exceptions"
+      ],
+      "source_checks": [
+        {
+          "source_id": "enterprise_guarantee",
+          "title": "全國法規資料庫：民法保證規定",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=739&pcode=B0000001",
+          "claim": "第739條定義保證契約，主債務人不履行時由保證人代負履行責任。",
+          "supporting_passage": "編者摘要：第739條定義保證契約，主債務人不履行時由保證人代負履行責任。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+        },
+        {
+          "source_id": "enterprise_guarantee_defense",
+          "title": "全國法規資料庫：民法第745條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=745&pcode=B0000001",
+          "claim": "一般保證人原則上可在對主債務人強制執行無效果前拒絕清償，第746條另有例外。",
+          "supporting_passage": "編者摘要：一般保證人原則上可在對主債務人強制執行無效果前拒絕清償，第746條另有例外。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+        },
+        {
+          "source_id": "enterprise_spouse",
+          "title": "全國法規資料庫：民法第1023條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1023&pcode=B0000001",
+          "claim": "夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+          "supporting_passage": "編者摘要：夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+        },
+        {
+          "source_id": "enterprise_bank",
+          "title": "全國法規資料庫：銀行法第12條之1",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12-1&pcode=G0380001",
+          "claim": "自用住宅及消費性放款不得要求連帶保證人，足額擔保時不得要求保證人；企業授信須另看適用規定。",
+          "supporting_passage": "編者摘要：自用住宅及消費性放款不得要求連帶保證人，足額擔保時不得要求保證人；企業授信須另看適用規定。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+        },
+        {
+          "source_id": "enterprise_guarantee_exceptions",
+          "title": "全國法規資料庫：民法第746條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=746&pcode=B0000001",
+          "claim": "保證人拋棄先訴抗辯權、主債務人受破產宣告或財產不足清償時，不得主張第745條權利。",
+          "supporting_passage": "編者摘要：保證人拋棄先訴抗辯權、主債務人受破產宣告或財產不足清償時，不得主張第745條權利。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱民法第746條。"
+        },
+        {
+          "source_id": "civil_guarantee_scope_20261230",
+          "title": "全國法規資料庫：民法第740條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=740&pcode=B0000001",
+          "claim": "保證債務除另有約定外包含主債務利息、違約金、損害賠償等從屬負擔。",
+          "supporting_passage": "編者摘要（非逐字引文）：保證範圍原則涵蓋主債務利息、違約金、損害賠償及其他從屬負擔，契約另有約定時依約定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_guarantee_continuous_20261230",
+          "title": "全國法規資料庫：民法第754條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=754&pcode=B0000001",
+          "claim": "未定期間的連續債務保證可通知終止，通知到達後發生的債務不負保證責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：未定期間的連續債務保證可通知終止，責任界線以通知到達後新發生的債務為準。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約效力及個案救濟須依文件與適用法規判斷。",
+        "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約效力及個案救濟須依文件與適用法規判斷。",
+        "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "消費及商事法律"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-002.json",
+      "review_sha256": "e68c9e7f146dd60bae70cc7e35602c46bcec76f6ef62a2501040c003467209dd",
+      "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
+      "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
+      "source_reviewed_sha256": "93fad101f69ea8cf8baa06b4536eab2804832445c002b4e17b7d5e2a887ec33a"
+    },
+    {
+      "id": "TW-12-004",
+      "title": "遇到借名登記股東先查明權利與責任",
+      "before_sha256": "9b5f3d35ce0d359a072b8392a969e32a8f21bc31606199aa769cd7ca3af877cc",
+      "after_sha256": "7684b7f0a59c91455f6fb6657f86578a229c11a544cc23cbea8da3e2f3be079d",
+      "prior_revision": "7b42bf02368a9a82cc74a8d4f76a31e6d99b5e92",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7041608356a6eda0fff39f6658eef502375ef61cfe29690a844cd394b292ffc0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "9b5f3d35ce0d359a072b8392a969e32a8f21bc31606199aa769cd7ca3af877cc",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充分別核對股份有限公司與有限公司的股權記載及轉讓，說明公示查詢限制。",
+      "frequency_assessment": "契約與行政救濟為制度流程，未取得同口徑全臺交易總量與事件數，不推估個人發生率。",
+      "changes": "補充分別核對股份有限公司與有限公司的股權記載及轉讓，說明公示查詢限制。",
+      "source_ids": [
+        "enterprise_nominee",
+        "enterprise_disclosure",
+        "enterprise_officer",
+        "enterprise_company_history",
+        "enterprise_findbiz",
+        "company_share_register_20261230",
+        "company_share_transfer_20261230",
+        "company_limited_transfer_20261230"
+      ],
+      "previous_source_ids": [
+        "enterprise_nominee",
+        "enterprise_disclosure",
+        "enterprise_officer",
+        "enterprise_company_history",
+        "enterprise_findbiz"
+      ],
+      "new_source_ids": [
+        "company_share_register_20261230",
+        "company_share_transfer_20261230",
+        "company_limited_transfer_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "enterprise_nominee",
+        "enterprise_disclosure",
+        "enterprise_officer",
+        "enterprise_company_history",
+        "enterprise_findbiz"
+      ],
+      "source_checks": [
+        {
+          "source_id": "enterprise_nominee",
+          "title": "法務部調查局：國家洗錢風險評估報告",
+          "url": "https://www.amlo.moj.gov.tw/media/10178/8111220442162.pdf?mediaDL=true#page=27",
+          "claim": "報告第21至22頁說明借名登記須依個案事實與契約判斷，並區分出名與借名關係。",
+          "supporting_passage": "編者摘要：報告第21至22頁說明借名登記須依個案事實與契約判斷，並區分出名與借名關係。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱法務部調查局報告第21至22頁。"
+        },
+        {
+          "source_id": "enterprise_disclosure",
+          "title": "全國法規資料庫：公司法第22條之1",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=22-1&pcode=J0080001",
+          "claim": "董事等及持股或出資超過一成股東應定期申報，變動後十五日內申報，符合一定條件者例外。",
+          "supporting_passage": "編者摘要：董事等及持股或出資超過一成股東應定期申報，變動後十五日內申報，符合一定條件者例外。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱公司法單條規定。"
+        },
+        {
+          "source_id": "enterprise_officer",
+          "title": "全國法規資料庫：公司法第8條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=8&pcode=J0080001",
+          "claim": "有限公司及股份有限公司董事為公司負責人，另有職務及實質控制之規定。",
+          "supporting_passage": "編者摘要：有限公司及股份有限公司董事為公司負責人，另有職務及實質控制之規定。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱公司法單條規定。"
+        },
+        {
+          "source_id": "enterprise_company_history",
+          "title": "全國法規資料庫：公司法沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0080001",
+          "claim": "2018年8月1日修正公布第8、99條並增訂第22條之1，該次修正自2018年11月1日施行。",
+          "supporting_passage": "編者摘要：2018年8月1日修正公布第8、99條並增訂第22條之1，該次修正自2018年11月1日施行。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "核對公司法沿革及施行令。"
+        },
+        {
+          "source_id": "enterprise_findbiz",
+          "title": "經濟部：商工登記公示資料查詢",
+          "url": "https://findbiz.nat.gov.tw/",
+          "claim": "可依公司名稱、統一編號及董事、監察人等條件查詢公示資料；公開資料不等於完整股東名簿。",
+          "supporting_passage": "編者摘要：可依公司名稱、統一編號及董事、監察人等條件查詢公示資料；公開資料不等於完整股東名簿。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱商工登記公示資料查詢入口。"
+        },
+        {
+          "source_id": "company_share_register_20261230",
+          "title": "全國法規資料庫：公司法第169條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=169&pcode=J0080001",
+          "claim": "股份有限公司股東名簿記載股東及股數等事項。",
+          "supporting_passage": "編者摘要（非逐字引文）：股份有限公司股東名簿記載姓名、住所及股數等資料。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "company_share_transfer_20261230",
+          "title": "全國法規資料庫：公司法第165條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=165&pcode=J0080001",
+          "claim": "股份轉讓未記載受讓人於股東名簿，不得以轉讓對抗公司；名簿變更另有停止期間。",
+          "supporting_passage": "編者摘要（非逐字引文）：股份移轉須記載於股東名簿才能對公司主張，名簿變更有法定停止期間。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "company_limited_transfer_20261230",
+          "title": "全國法規資料庫：公司法第111條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=111&pcode=J0080001",
+          "claim": "有限公司出資轉讓有其他股東同意及優先受讓規定，董事與一般股東門檻不同。",
+          "supporting_passage": "編者摘要（非逐字引文）：有限公司轉讓出資須依股東表決權取得同意，董事門檻較高，不同意者有優先受讓規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約效力及個案救濟須依文件與適用法規判斷。",
+        "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約效力及個案救濟須依文件與適用法規判斷。",
+        "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "消費及商事法律"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-004.json",
+      "review_sha256": "e8fde8dd0c9406f41a270980168546d5157f4fe201ca9a9d86992178b6717b05",
+      "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
+      "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
+      "source_reviewed_sha256": "7684b7f0a59c91455f6fb6657f86578a229c11a544cc23cbea8da3e2f3be079d"
+    },
+    {
+      "id": "TW-12-005",
+      "title": "加盟前核對費用揭露與退出條件",
+      "before_sha256": "95e9836a9d92008e68c16b6acd9fbc038ed611b067782976af91d4d46186ffd0",
+      "after_sha256": "1e917f92a1c56a27929ff4959a5e94f765de4c9596f42a3faf341c43720f1128",
+      "prior_revision": "7b42bf02368a9a82cc74a8d4f76a31e6d99b5e92",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d574a3fdadde7fd94d897fd24f96393914f929f56f429d8a38b96f752da35620",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "95e9836a9d92008e68c16b6acd9fbc038ed611b067782976af91d4d46186ffd0",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充分階段資訊揭露、契約交付與公平交易法交易秩序要件。",
+      "frequency_assessment": "契約與行政救濟為制度流程，未取得同口徑全臺交易總量與事件數，不推估個人發生率。",
+      "changes": "補充分階段資訊揭露、契約交付與公平交易法交易秩序要件。",
+      "source_ids": [
+        "franchise_ftc",
+        "ftc_franchise_principle_20261230"
+      ],
+      "previous_source_ids": [
+        "franchise_ftc"
+      ],
+      "new_source_ids": [
+        "ftc_franchise_principle_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "franchise_ftc"
+      ],
+      "source_checks": [
+        {
+          "source_id": "franchise_ftc",
+          "title": "公平交易委員會：加盟業主經營行為案件之處理原則",
+          "url": "https://www.ftc.gov.tw/internet/main/doc/docDetail.aspx?docid=11795&mid=1&uid=167",
+          "claim": "第三、四點規定揭露期間、七類資訊與契約審閱及交付，並有個案與例外。第五點涉及交易秩序時適用公平交易法第25條。",
+          "supporting_passage": "編者摘要：第三、四點規定揭露期間、七類資訊與契約審閱及交付，並有個案與例外。第五點涉及交易秩序時適用公平交易法第25條。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱主管機關資料及法規。"
+        },
+        {
+          "source_id": "ftc_franchise_principle_20261230",
+          "title": "公平交易委員會主管法規：加盟業主經營行為案件處理原則",
+          "url": "https://law.ftc.gov.tw/law/LawContent.aspx?id=FL027606&media=print",
+          "claim": "2018年8月1日修正的處理原則第三至五點分別規範資訊提供、契約審閱及影響交易秩序要件。",
+          "supporting_passage": "編者摘要（非逐字引文）：處理原則區分締約前資訊提供、五日或合理審閱期間、三十日交付契約及影響交易秩序的判斷。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約效力及個案救濟須依文件與適用法規判斷。",
+        "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約效力及個案救濟須依文件與適用法規判斷。",
+        "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "消費及商事法律"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-005.json",
+      "review_sha256": "0f89d7b30806e7e6a7ed5b8908708880a6146ce76fbd8e2d86b51f6164e613c1",
+      "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
+      "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
+      "source_reviewed_sha256": "1e917f92a1c56a27929ff4959a5e94f765de4c9596f42a3faf341c43720f1128"
     }
   ],
   "reader_copy_cleanups": [
