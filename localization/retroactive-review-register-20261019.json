@@ -109622,6 +109622,364 @@
       "source_bundle_path": "localization/tw-edition/sources/tax-closure-reporting-20261231.json",
       "source_bundle_sha256": "99d02f14c10ea5a964bb697f2cd025a27199ff66bf4a85809938ce4e97c0c918",
       "source_reviewed_sha256": "a706c271139ec707f8c9907fbd9717f2aebf31d9df1ad4748b4b9726693289a6"
+    },
+    {
+      "id": "TW-12-001",
+      "title": "創業前算清生活預備金與營運週轉金",
+      "before_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
+      "after_sha256": "064327810929975171c82240da59cde9f5b3725321afe85115266c6df6e135b2",
+      "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2611bb86485426356178844e6d7353d8b50372e15ab57c17d7a91c29e98e4415",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充收款延遲情境、借款保證及六個月建議的適用界線。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
+      "changes": "補充收款延遲情境、借款保證及六個月建議的適用界線。",
+      "source_ids": [
+        "enterprise_cash"
+      ],
+      "previous_source_ids": [
+        "enterprise_cash"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "enterprise_cash"
+      ],
+      "source_checks": [
+        {
+          "source_id": "enterprise_cash",
+          "title": "經濟部中小及新創企業署：開店成本估算",
+          "url": "https://startup.sme.gov.tw/home/modules/faq/detial.php?sId=8",
+          "claim": "將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
+          "supporting_passage": "編者摘要（非逐字引文）：將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "商事法律及金融實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-001.json",
+      "review_sha256": "c0d33c5176901803242cd5f518ff2d68858c0534e35b3134a59db046a62c61d0",
+      "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+      "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
+      "source_reviewed_sha256": "064327810929975171c82240da59cde9f5b3725321afe85115266c6df6e135b2"
+    },
+    {
+      "id": "TW-12-006",
+      "title": "設立公司或商號前先核對地址與資本文件",
+      "before_sha256": "8585fdce3099517c64a21dac642f036dcd206f6d011f60ec22ce3493e93491f4",
+      "after_sha256": "07b13a992cb286a32995ed933b9dc91df887d287032aaef8f0955f5a93945923",
+      "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "25fabcffffc4e9d3b87e286f4d6c7abfdaac1af93b0b27b16be7fa829b4d3c88",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "8585fdce3099517c64a21dac642f036dcd206f6d011f60ec22ce3493e93491f4",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分登記核准與場所合法使用，補上公司資本簽證文件30日規定。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
+      "changes": "區分登記核准與場所合法使用，補上公司資本簽證文件30日規定。",
+      "source_ids": [
+        "taoyuan_business_location_20261231",
+        "franchise_registration",
+        "franchise_capital",
+        "enterprise_commercial"
+      ],
+      "previous_source_ids": [
+        "franchise_location",
+        "franchise_registration",
+        "franchise_capital",
+        "enterprise_commercial"
+      ],
+      "new_source_ids": [
+        "taoyuan_business_location_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "franchise_location",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行官方資料，保留原來源物件。",
+          "replacement_ids": [
+            "taoyuan_business_location_20261231",
+            "franchise_registration",
+            "franchise_capital",
+            "enterprise_commercial"
+          ],
+          "prior_source_sha256": "926194ab0fb804711149b9fdc736945b183ba1c0728a76b2b7d568146d554551"
+        }
+      ],
+      "source_records_reused": [
+        "franchise_registration",
+        "franchise_capital",
+        "enterprise_commercial"
+      ],
+      "source_checks": [
+        {
+          "source_id": "taoyuan_business_location_20261231",
+          "title": "桃園市政府：如何確認欲登記之地址可否營業",
+          "url": "https://edb.tycg.gov.tw/News_Content.aspx?n=3812&s=1467564&sms=9985",
+          "claim": "商業登記地址與實際營業場所不同，場所須符合土地、建管及消防等規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：商業登記地址與實際營業場所不同，場所須符合土地、建管及消防等規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_registration",
+          "title": "新北市政府經濟發展局：公司登記事前準備",
+          "url": "https://www.economic.ntpc.gov.tw/CompanyRegistrationFlowMaintain/Preparations",
+          "claim": "公司申請前應確認地址及場所使用規定，特許項目依規定先取得目的事業主管機關許可。",
+          "supporting_passage": "編者摘要（非逐字引文）：公司申請前應確認地址及場所使用規定，特許項目依規定先取得目的事業主管機關許可。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_capital",
+          "title": "全國法規資料庫：公司法第7條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=J0080001",
+          "claim": "公司設立登記資本額應經會計師查核簽證，文件於申請時或設立登記後三十日內檢送。",
+          "supporting_passage": "編者摘要（非逐字引文）：公司設立登記資本額應經會計師查核簽證，文件於申請時或設立登記後三十日內檢送。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_commercial",
+          "title": "全國法規資料庫：商業登記法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080004",
+          "claim": "第3條所稱商業為獨資或合夥營利事業，第9條規定開業前登記事項。",
+          "supporting_passage": "編者摘要（非逐字引文）：第3條所稱商業為獨資或合夥營利事業，第9條規定開業前登記事項。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "商事法律及金融實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-006.json",
+      "review_sha256": "126ade82740bf8d59ab95b3cd1177d749a8d431225bcb0e1844f483b7abbb578",
+      "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+      "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
+      "source_reviewed_sha256": "07b13a992cb286a32995ed933b9dc91df887d287032aaef8f0955f5a93945923"
+    },
+    {
+      "id": "TW-12-028",
+      "title": "合夥開店先寫清出資、決策與退夥",
+      "before_sha256": "5780719a4947cda79594f800be5ef64b29b120f2615ab12df525d9fc84fc8ee8",
+      "after_sha256": "c28c46d73b2fb36ee2aa44da0c6fe7836b2f6b4691392e1c9e1820d9acf0ddcc",
+      "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f991e8131ea5efca62406a070e9e6765152c33b69eaca93808743da8e9cefb5e",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "5780719a4947cda79594f800be5ef64b29b120f2615ab12df525d9fc84fc8ee8",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補上退夥通知的時期限制與固定期間重大事由例外。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
+      "changes": "補上退夥通知的時期限制與固定期間重大事由例外。",
+      "source_ids": [
+        "franchise_partnership",
+        "enterprise_partnership",
+        "franchise_exit",
+        "franchise_settlement"
+      ],
+      "previous_source_ids": [
+        "franchise_partnership",
+        "enterprise_partnership",
+        "franchise_exit",
+        "franchise_settlement"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "franchise_partnership",
+        "enterprise_partnership",
+        "franchise_exit",
+        "franchise_settlement"
+      ],
+      "source_checks": [
+        {
+          "source_id": "franchise_partnership",
+          "title": "全國法規資料庫：民法第667條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=667&pcode=B0000001",
+          "claim": "合夥為二人以上互約出資經營共同事業的契約，非金錢出資應估定價額。",
+          "supporting_passage": "編者摘要（非逐字引文）：合夥為二人以上互約出資經營共同事業的契約，非金錢出資應估定價額。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_partnership",
+          "title": "全國法規資料庫：民法第681條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=681&pcode=B0000001",
+          "claim": "合夥財產不足清償合夥債務時，各合夥人就不足額連帶負責。",
+          "supporting_passage": "編者摘要（非逐字引文）：合夥財產不足清償合夥債務時，各合夥人就不足額連帶負責。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_exit",
+          "title": "全國法規資料庫：民法第686條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=686&pcode=B0000001",
+          "claim": "未定期限等合夥退夥原則須兩個月前通知，並有時期及重大事由規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：未定期限等合夥退夥原則須兩個月前通知，並有時期及重大事由規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_settlement",
+          "title": "全國法規資料庫：民法第689條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=689&pcode=B0000001",
+          "claim": "退夥結算以退夥時合夥財產狀況為準，未了結事務於了結後計算。",
+          "supporting_passage": "編者摘要（非逐字引文）：退夥結算以退夥時合夥財產狀況為準，未了結事務於了結後計算。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "商事法律及金融實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-028.json",
+      "review_sha256": "14cecb7306dcd6ddb10c45b3f31a7675473a485414d1e7f6754bc8f0e990c2ca",
+      "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+      "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
+      "source_reviewed_sha256": "c28c46d73b2fb36ee2aa44da0c6fe7836b2f6b4691392e1c9e1820d9acf0ddcc"
+    },
+    {
+      "id": "TW-05-028",
+      "title": "提前還房貸先比較利息、違約金與現金需求",
+      "before_sha256": "4e4d472e921108dfef3feb88cf80b3b9951b361fd4f7577230a0ecbca525927e",
+      "after_sha256": "e9857e8e833c55a8e503e15977e2c022c2e55ce00b3616296497d220e3d4f3d7",
+      "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "faaf58df8ed238baefac7a86d0f6dab21b795c33bc8da5a9ab84b65c548a725f",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "4e4d472e921108dfef3feb88cf80b3b9951b361fd4f7577230a0ecbca525927e",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補上部分清償基礎排除正常攤還及後續追收的契約確認。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
+      "changes": "補上部分清償基礎排除正常攤還及後續追收的契約確認。",
+      "source_ids": [
+        "cs_mortgage",
+        "fsc_mortgage_contract_20261231"
+      ],
+      "previous_source_ids": [
+        "cs_mortgage"
+      ],
+      "new_source_ids": [
+        "fsc_mortgage_contract_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "cs_mortgage"
+      ],
+      "source_checks": [
+        {
+          "source_id": "cs_mortgage",
+          "title": "金管會：購屋貸款提前清償違約金處理原則",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL003663",
+          "claim": "2020年2月3日函示以貸款餘額或提前償還金額為計收基礎，考量時間採逐年遞減，較有利約定從其約定。",
+          "supporting_passage": "編者摘要（非逐字引文）：2020年2月3日函示以貸款餘額或提前償還金額為計收基礎，考量時間採逐年遞減，較有利約定從其約定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "fsc_mortgage_contract_20261231",
+          "title": "金管會：個人購屋貸款定型化契約應記載事項",
+          "url": "https://law.banking.gov.tw/Chi/GetLawFile.ashx?FileID=0000242659",
+          "claim": "契約區分限制及無限制清償期間，限制期間不得超過三年，須載明提前清償的類型。",
+          "supporting_passage": "編者摘要（非逐字引文）：契約區分限制及無限制清償期間，限制期間不得超過三年，須載明提前清償的類型。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "商事法律及金融實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-028.json",
+      "review_sha256": "1012965378338f7d7df2f1b3a2dff16c0358d87061bd0c1c53a674dd5df3c87e",
+      "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+      "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
+      "source_reviewed_sha256": "e9857e8e833c55a8e503e15977e2c022c2e55ce00b3616296497d220e3d4f3d7"
     }
   ],
   "reader_copy_cleanups": [
