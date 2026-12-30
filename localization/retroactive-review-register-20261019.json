@@ -108045,6 +108045,328 @@
       "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
       "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
       "source_reviewed_sha256": "1e917f92a1c56a27929ff4959a5e94f765de4c9596f42a3faf341c43720f1128"
+    },
+    {
+      "id": "TW-05-016",
+      "title": "不懂槓桿與追繳時先暫緩交易",
+      "before_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
+      "after_sha256": "f16db7536fbe4e2c17fe78cc115ef4d83e1a09f0c93a967efddf50307b7dfc51",
+      "prior_revision": "55b3afdd7c30401d239ad1cee964a75e32609f9b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "697c14d147c70817e717a4f26123cc165106980a65678f7b45098c863f2a77c9",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分期貨代為沖銷、現金買進槓反ETF及融資信用交易的風險。",
+      "frequency_assessment": "未取得與本文交易或籌資情境同口徑的全臺事件數及暴露人數，不推估個人發生率。",
+      "changes": "區分期貨代為沖銷、現金買進槓反ETF及融資信用交易的風險。",
+      "source_ids": [
+        "ir_futures",
+        "ir_track",
+        "taifex_risk_margin_20261230",
+        "twse_leveraged_etf_20261230",
+        "twse_leverage_margin_20261230"
+      ],
+      "previous_source_ids": [
+        "ir_futures",
+        "ir_track"
+      ],
+      "new_source_ids": [
+        "taifex_risk_margin_20261230",
+        "twse_leveraged_etf_20261230",
+        "twse_leverage_margin_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ir_futures",
+        "ir_track"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ir_futures",
+          "title": "期交所：期貨交易及保證金控管",
+          "url": "https://www.taifex.com.tw/cht/4/tradingAndMargingControl",
+          "claim": "保證金低於維持水準時，期貨商依契約追繳，並依規定處理風險。",
+          "supporting_passage": "編者摘要：保證金低於維持水準時，期貨商依契約追繳，並依規定處理風險。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱交易所與公會資料。"
+        },
+        {
+          "source_id": "ir_track",
+          "title": "證交所：ETF追蹤差距與追蹤誤差",
+          "url": "https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf",
+          "claim": "ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+          "supporting_passage": "編者摘要：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱交易所與公會資料。"
+        },
+        {
+          "source_id": "taifex_risk_margin_20261230",
+          "title": "臺灣期貨交易所：期貨交易風險專區",
+          "url": "https://www.taifex.com.tw/file/taifex/event/cht/investmentRisk/index.html",
+          "claim": "盤中風險指標低於約定比率或未依約解除盤後追繳，期貨商依契約代為沖銷；了結後權益數仍可能為負。",
+          "supporting_passage": "編者摘要（非逐字引文）：盤中風險指標低於約定比率或未依約解除盤後追繳，期貨商依契約代為沖銷；了結後權益數仍可能為負。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "twse_leveraged_etf_20261230",
+          "title": "臺灣證券交易所：槓桿型及反向型ETF",
+          "url": "https://www.twse.com.tw/zh/products/securities/etf/products/li.html",
+          "claim": "國內槓反ETF以單日倍數為目標，期現貨價差、動態調整與複利會影響長期報酬。",
+          "supporting_passage": "編者摘要（非逐字引文）：國內槓反ETF以單日倍數為目標，期現貨價差、動態調整與複利會影響長期報酬。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "twse_leverage_margin_20261230",
+          "title": "臺灣證券交易所：槓桿及反向型ETF投資Q&A",
+          "url": "https://investoredu.twse.com.tw/Pages/TWSE_InvestmentQA.aspx?ID=11&Page=3",
+          "claim": "以現金買進槓反ETF不須另開期貨保證金帳戶；若另用信用交易則有信用交易風險。",
+          "supporting_passage": "編者摘要（非逐字引文）：以現金買進槓反ETF不須另開期貨保證金帳戶；若另用信用交易則有信用交易風險。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "交易及稅務適用依契約、所得年度與個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "交易及稅務適用依契約、所得年度與個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "金融及法律"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-016.json",
+      "review_sha256": "cae14abd11f9b2d4d5321c9b251b5a26a6752f62dfcdb153c9021e99b3472631",
+      "source_bundle_path": "localization/tw-edition/sources/financial-risk-recheck-20261230.json",
+      "source_bundle_sha256": "9455c11999d65e13d62d4bb4a39d1751f5ddc8cc2e6a956cdfdb76c56e52911c",
+      "source_reviewed_sha256": "f16db7536fbe4e2c17fe78cc115ef4d83e1a09f0c93a967efddf50307b7dfc51"
+    },
+    {
+      "id": "TW-05-038",
+      "title": "海外投資先核對合法管道與跨境成本",
+      "before_sha256": "287c617becb32b8cea59344caf34fe9688a0d6d2ca4bc1a9d476862afa6ca876",
+      "after_sha256": "e741d6eb05ae6890ac74d301fec826f46ab00a50d55f91444168425abee135ea",
+      "prior_revision": "55b3afdd7c30401d239ad1cee964a75e32609f9b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "618a8d43528d2d643d8b406e0ea288160fef0aae7ac1dd228bde70e79372e983",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "287c617becb32b8cea59344caf34fe9688a0d6d2ca4bc1a9d476862afa6ca876",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充複委託契約、海外所得基本稅額門檻與大陸地區所得的不同申報規範。",
+      "frequency_assessment": "未取得與本文交易或籌資情境同口徑的全臺事件數及暴露人數，不推估個人發生率。",
+      "changes": "補充複委託契約、海外所得基本稅額門檻與大陸地區所得的不同申報規範。",
+      "source_ids": [
+        "ir_foreign",
+        "ir_etf",
+        "foreign_securities_rules_20261230",
+        "income_basic_12_20261230",
+        "tax_overseas_basic_20261230",
+        "cross_strait_income_24_20261230"
+      ],
+      "previous_source_ids": [
+        "ir_foreign",
+        "ir_etf"
+      ],
+      "new_source_ids": [
+        "foreign_securities_rules_20261230",
+        "income_basic_12_20261230",
+        "tax_overseas_basic_20261230",
+        "cross_strait_income_24_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ir_foreign",
+        "ir_etf"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ir_foreign",
+          "title": "證交所：證券商受託買賣外國有價證券規範",
+          "url": "https://twse-regulation.twse.com.tw/TW/law/DAT0201_print.aspx?FLCODE=FL007039",
+          "claim": "複委託涉及交易、匯率、費用與境外市場等風險，應閱讀風險預告。",
+          "supporting_passage": "編者摘要：複委託涉及交易、匯率、費用與境外市場等風險，應閱讀風險預告。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱交易所與公會資料。"
+        },
+        {
+          "source_id": "ir_etf",
+          "title": "證交所：ETF投資風險",
+          "url": "https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2",
+          "claim": "ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
+          "supporting_passage": "編者摘要：ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
+          "accessed_at": "2026-12-20",
+          "retrieval_method": "查閱交易所與公會資料。"
+        },
+        {
+          "source_id": "foreign_securities_rules_20261230",
+          "title": "臺灣證券交易所：證券商受託買賣外國有價證券管理規則",
+          "url": "https://twse-regulation.twse.com.tw/TW/law/DAT0201_print.aspx?FLCODE=FL007039",
+          "claim": "規則第8條要求簽訂契約，載明交割款項、幣別、匯率等；第28條規範費用費率。",
+          "supporting_passage": "編者摘要（非逐字引文）：規則第8條要求簽訂契約，載明交割款項、幣別、匯率等；第28條規範費用費率。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "income_basic_12_20261230",
+          "title": "全國法規資料庫：所得基本稅額條例第12條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=G0340115",
+          "claim": "一申報戶全年本款所得合計未達一百萬元者免予計入個人基本所得額。",
+          "supporting_passage": "編者摘要（非逐字引文）：一申報戶全年本款所得合計未達一百萬元者免予計入個人基本所得額。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tax_overseas_basic_20261230",
+          "title": "財政部稅務入口網：海外所得達100萬元是否須繳基本稅額",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/basic-tax-question/oversea-income/awYgOG9",
+          "claim": "海外所得達100萬元不一定須繳基本稅額；113年度起基本所得額扣除額為750萬元。",
+          "supporting_passage": "編者摘要（非逐字引文）：海外所得達100萬元不一定須繳基本稅額；113年度起基本所得額扣除額為750萬元。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "cross_strait_income_24_20261230",
+          "title": "全國法規資料庫：兩岸人民關係條例第24條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=24&pcode=Q0010001",
+          "claim": "臺灣地區人民有大陸地區來源所得應併同臺灣來源所得課稅，已納稅額依規定限額扣抵。",
+          "supporting_passage": "編者摘要（非逐字引文）：臺灣地區人民有大陸地區來源所得應併同臺灣來源所得課稅，已納稅額依規定限額扣抵。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "交易及稅務適用依契約、所得年度與個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "交易及稅務適用依契約、所得年度與個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "金融及法律"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-038.json",
+      "review_sha256": "ab61ee1b927bb00c958cd4825ab27bcef06deede6dffd6de354733451147e7b0",
+      "source_bundle_path": "localization/tw-edition/sources/financial-risk-recheck-20261230.json",
+      "source_bundle_sha256": "9455c11999d65e13d62d4bb4a39d1751f5ddc8cc2e6a956cdfdb76c56e52911c",
+      "source_reviewed_sha256": "e741d6eb05ae6890ac74d301fec826f46ab00a50d55f91444168425abee135ea"
+    },
+    {
+      "id": "TW-12-026",
+      "title": "向親友籌資仍須確認金融法規",
+      "before_sha256": "41104aa897fb5a0a03009c8fe6bf0ab872def116f2ba04fc9246ca38bc91e87b",
+      "after_sha256": "2b46cc3514a9ca216948248661884df76a3610f69239ca6339f73f21c3136120",
+      "prior_revision": "55b3afdd7c30401d239ad1cee964a75e32609f9b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c1e4b7689d2e7d264d01ece57773b5d4e558af8e7be772d9b775236d0805d93f",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "41104aa897fb5a0a03009c8fe6bf0ab872def116f2ba04fc9246ca38bc91e87b",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "釐清熟人籌資與經營收受存款的界線，補上停止收款及保存證據的行動。",
+      "frequency_assessment": "未取得與本文交易或籌資情境同口徑的全臺事件數及暴露人數，不推估個人發生率。",
+      "changes": "釐清熟人籌資與經營收受存款的界線，補上停止收款及保存證據的行動。",
+      "source_ids": [
+        "law_bankact_29_20261102",
+        "law_bankact_29_1_20261102",
+        "risk_bank125"
+      ],
+      "previous_source_ids": [
+        "law_bankact_29_20261102",
+        "law_bankact_29_1_20261102",
+        "risk_bank125"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "law_bankact_29_20261102",
+        "law_bankact_29_1_20261102",
+        "risk_bank125"
+      ],
+      "source_checks": [
+        {
+          "source_id": "law_bankact_29_20261102",
+          "title": "全國法規資料庫：《銀行法》第29條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=G0380001",
+          "claim": "現行銀行法第29條原則上禁止非銀行經營收受存款、受託經理信託資金或公眾財產及辦理匯兌業務，法律另有規定者除外。",
+          "supporting_passage": "編者摘要：現行銀行法第29條原則上禁止非銀行經營收受存款、受託經理信託資金或公眾財產及辦理匯兌業務，法律另有規定者除外。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱政府機關資料及現行法規正文。"
+        },
+        {
+          "source_id": "law_bankact_29_1_20261102",
+          "title": "全國法規資料庫：《銀行法》第29-1條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29-1&pcode=G0380001",
+          "claim": "現行銀行法第29-1條涵蓋以借款、收受投資、加入股東等名義，向多數人或不特定人吸收資金，並約定或給付與本金顯不相當報酬的情形。",
+          "supporting_passage": "編者摘要：現行銀行法第29-1條涵蓋以借款、收受投資、加入股東等名義，向多數人或不特定人吸收資金，並約定或給付與本金顯不相當報酬的情形。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱政府機關資料及現行法規正文。"
+        },
+        {
+          "source_id": "risk_bank125",
+          "title": "銀行法第125條：違法經營相關刑責",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=125&pcode=G0380001",
+          "claim": "違反銀行法第29條等規定可能涉及刑責，依具體事實及法定要件判斷。",
+          "supporting_passage": "編者摘要：違反銀行法第29條等規定可能涉及刑責，依具體事實及法定要件判斷。",
+          "accessed_at": "2026-12-19",
+          "retrieval_method": "查閱政府機關資料及現行法規正文。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "交易及稅務適用依契約、所得年度與個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "交易及稅務適用依契約、所得年度與個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "金融及法律"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-026.json",
+      "review_sha256": "14d17aba5d2ffcaa0bd7a8cb47424492930602f0236589992fc61855c6e9abd8",
+      "source_bundle_path": "localization/tw-edition/sources/financial-risk-recheck-20261230.json",
+      "source_bundle_sha256": "9455c11999d65e13d62d4bb4a39d1751f5ddc8cc2e6a956cdfdb76c56e52911c",
+      "source_reviewed_sha256": "2b46cc3514a9ca216948248661884df76a3610f69239ca6339f73f21c3136120"
     }
   ],
   "reader_copy_cleanups": [

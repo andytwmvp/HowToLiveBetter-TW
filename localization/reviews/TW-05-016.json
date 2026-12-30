@@ -1,16 +1,16 @@
 {
   "id": "TW-05-016",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch05/TW-05-016.md",
-  "target_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
-  "source_reviewed_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
-  "before_sha256": null,
-  "after_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
-  "source_bundle_path": "localization/tw-edition/sources/investment-risk-20261220.json",
-  "source_bundle_sha256": "46560a469aac02655db8300ed6d19b5eb22419a52cad73bf956c86c815dc4e6c",
+  "target_sha256": "f16db7536fbe4e2c17fe78cc115ef4d83e1a09f0c93a967efddf50307b7dfc51",
+  "source_reviewed_sha256": "f16db7536fbe4e2c17fe78cc115ef4d83e1a09f0c93a967efddf50307b7dfc51",
+  "before_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb",
+  "after_sha256": "f16db7536fbe4e2c17fe78cc115ef4d83e1a09f0c93a967efddf50307b7dfc51",
+  "source_bundle_path": "localization/tw-edition/sources/financial-risk-recheck-20261230.json",
+  "source_bundle_sha256": "9455c11999d65e13d62d4bb4a39d1751f5ddc8cc2e6a956cdfdb76c56e52911c",
   "source_checks": [
     {
       "source_id": "ir_futures",
@@ -29,32 +29,64 @@
       "supporting_passage": "編者摘要：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
       "accessed_at": "2026-12-20",
       "retrieval_method": "查閱交易所與公會資料。"
+    },
+    {
+      "source_id": "taifex_risk_margin_20261230",
+      "title": "臺灣期貨交易所：期貨交易風險專區",
+      "url": "https://www.taifex.com.tw/file/taifex/event/cht/investmentRisk/index.html",
+      "claim": "盤中風險指標低於約定比率或未依約解除盤後追繳，期貨商依契約代為沖銷；了結後權益數仍可能為負。",
+      "supporting_passage": "編者摘要（非逐字引文）：盤中風險指標低於約定比率或未依約解除盤後追繳，期貨商依契約代為沖銷；了結後權益數仍可能為負。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "twse_leveraged_etf_20261230",
+      "title": "臺灣證券交易所：槓桿型及反向型ETF",
+      "url": "https://www.twse.com.tw/zh/products/securities/etf/products/li.html",
+      "claim": "國內槓反ETF以單日倍數為目標，期現貨價差、動態調整與複利會影響長期報酬。",
+      "supporting_passage": "編者摘要（非逐字引文）：國內槓反ETF以單日倍數為目標，期現貨價差、動態調整與複利會影響長期報酬。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "twse_leverage_margin_20261230",
+      "title": "臺灣證券交易所：槓桿及反向型ETF投資Q&A",
+      "url": "https://investoredu.twse.com.tw/Pages/TWSE_InvestmentQA.aspx?ID=11&Page=3",
+      "claim": "以現金買進槓反ETF不須另開期貨保證金帳戶；若另用信用交易則有信用交易風險。",
+      "supporting_passage": "編者摘要（非逐字引文）：以現金買進槓反ETF不須另開期貨保證金帳戶；若另用信用交易則有信用交易風險。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "區分期貨代為沖銷、現金買進槓反ETF及融資信用交易的風險。",
+  "review_method": "重讀原題、現行正文與歷史審閱，核對主管機關法規及服務說明。",
   "limits": [
-    "投資損益與適合度依個人及商品條件而異。"
+    "交易及稅務適用依契約、所得年度與個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "24d99798ac994735df1f47fe3b5f1d6f0a34a0651c25013d3b42bebe66836aec",
   "source_ids": [
     "ir_futures",
-    "ir_track"
+    "ir_track",
+    "taifex_risk_margin_20261230",
+    "twse_leveraged_etf_20261230",
+    "twse_leverage_margin_20261230"
   ],
-  "frequency_assessment": "本篇為風險與決策說明，未使用個人發生率推估。",
+  "frequency_assessment": "未取得與本文交易或籌資情境同口徑的全臺事件數及暴露人數，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "金融實務適用性仍待相應專業審閱。"
+    "交易及稅務適用依契約、所得年度與個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "金融實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "金融及法律"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "c015c5fe650d87eb055c4a0f2b58b1ebf9c6b00d6e02380a9d163047375efcce",
@@ -69,9 +101,16 @@
   },
   "cost_time_benefit_assessment": "依個人需求與商品費用評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "交易與費用依商品契約及現行規定確認。",
+    "checked_at": "2026-12-30",
+    "assessment": "期交所與證交所說明適用各商品與受託契約；實際追繳及費率依當時公告與契約確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "55b3afdd7c30401d239ad1cee964a75e32609f9b",
+  "prior_review_sha256": "697c14d147c70817e717a4f26123cc165106980a65678f7b45098c863f2a77c9",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "429d8ed4278e7e7f726e745c2e88298423685103c77e6bea273e45ea6deb0beb"
 }

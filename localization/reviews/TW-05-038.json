@@ -1,16 +1,16 @@
 {
   "id": "TW-05-038",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch05/TW-05-038.md",
-  "target_sha256": "287c617becb32b8cea59344caf34fe9688a0d6d2ca4bc1a9d476862afa6ca876",
-  "source_reviewed_sha256": "287c617becb32b8cea59344caf34fe9688a0d6d2ca4bc1a9d476862afa6ca876",
-  "before_sha256": null,
-  "after_sha256": "287c617becb32b8cea59344caf34fe9688a0d6d2ca4bc1a9d476862afa6ca876",
-  "source_bundle_path": "localization/tw-edition/sources/investment-risk-20261220.json",
-  "source_bundle_sha256": "46560a469aac02655db8300ed6d19b5eb22419a52cad73bf956c86c815dc4e6c",
+  "target_sha256": "e741d6eb05ae6890ac74d301fec826f46ab00a50d55f91444168425abee135ea",
+  "source_reviewed_sha256": "e741d6eb05ae6890ac74d301fec826f46ab00a50d55f91444168425abee135ea",
+  "before_sha256": "287c617becb32b8cea59344caf34fe9688a0d6d2ca4bc1a9d476862afa6ca876",
+  "after_sha256": "e741d6eb05ae6890ac74d301fec826f46ab00a50d55f91444168425abee135ea",
+  "source_bundle_path": "localization/tw-edition/sources/financial-risk-recheck-20261230.json",
+  "source_bundle_sha256": "9455c11999d65e13d62d4bb4a39d1751f5ddc8cc2e6a956cdfdb76c56e52911c",
   "source_checks": [
     {
       "source_id": "ir_foreign",
@@ -29,32 +29,74 @@
       "supporting_passage": "編者摘要：ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
       "accessed_at": "2026-12-20",
       "retrieval_method": "查閱交易所與公會資料。"
+    },
+    {
+      "source_id": "foreign_securities_rules_20261230",
+      "title": "臺灣證券交易所：證券商受託買賣外國有價證券管理規則",
+      "url": "https://twse-regulation.twse.com.tw/TW/law/DAT0201_print.aspx?FLCODE=FL007039",
+      "claim": "規則第8條要求簽訂契約，載明交割款項、幣別、匯率等；第28條規範費用費率。",
+      "supporting_passage": "編者摘要（非逐字引文）：規則第8條要求簽訂契約，載明交割款項、幣別、匯率等；第28條規範費用費率。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "income_basic_12_20261230",
+      "title": "全國法規資料庫：所得基本稅額條例第12條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=G0340115",
+      "claim": "一申報戶全年本款所得合計未達一百萬元者免予計入個人基本所得額。",
+      "supporting_passage": "編者摘要（非逐字引文）：一申報戶全年本款所得合計未達一百萬元者免予計入個人基本所得額。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "tax_overseas_basic_20261230",
+      "title": "財政部稅務入口網：海外所得達100萬元是否須繳基本稅額",
+      "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/basic-tax-question/oversea-income/awYgOG9",
+      "claim": "海外所得達100萬元不一定須繳基本稅額；113年度起基本所得額扣除額為750萬元。",
+      "supporting_passage": "編者摘要（非逐字引文）：海外所得達100萬元不一定須繳基本稅額；113年度起基本所得額扣除額為750萬元。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "cross_strait_income_24_20261230",
+      "title": "全國法規資料庫：兩岸人民關係條例第24條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=24&pcode=Q0010001",
+      "claim": "臺灣地區人民有大陸地區來源所得應併同臺灣來源所得課稅，已納稅額依規定限額扣抵。",
+      "supporting_passage": "編者摘要（非逐字引文）：臺灣地區人民有大陸地區來源所得應併同臺灣來源所得課稅，已納稅額依規定限額扣抵。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "補充複委託契約、海外所得基本稅額門檻與大陸地區所得的不同申報規範。",
+  "review_method": "重讀原題、現行正文與歷史審閱，核對主管機關法規及服務說明。",
   "limits": [
-    "投資損益與適合度依個人及商品條件而異。"
+    "交易及稅務適用依契約、所得年度與個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "ddd76bdf0ea75b2ac6534f56abcfade4cc3c92ad6abd7c04ce47140525c4cef8",
   "source_ids": [
     "ir_foreign",
-    "ir_etf"
+    "ir_etf",
+    "foreign_securities_rules_20261230",
+    "income_basic_12_20261230",
+    "tax_overseas_basic_20261230",
+    "cross_strait_income_24_20261230"
   ],
-  "frequency_assessment": "本篇為風險與決策說明，未使用個人發生率推估。",
+  "frequency_assessment": "未取得與本文交易或籌資情境同口徑的全臺事件數及暴露人數，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "金融實務適用性仍待相應專業審閱。"
+    "交易及稅務適用依契約、所得年度與個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "金融實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "金融及法律"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "094b90269ac0d81eba9990cb598199e189833b62121980ed23827697086f40bd",
@@ -69,9 +111,16 @@
   },
   "cost_time_benefit_assessment": "依個人需求與商品費用評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "交易與費用依商品契約及現行規定確認。",
+    "checked_at": "2026-12-30",
+    "assessment": "證券商受託買賣外國有價證券管理規則於2026年4月7日修正第6條之1及之2，契約與費率見第8、28條。所得基本稅額扣除額依年度公告，兩岸所得另依兩岸條例第24條。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "55b3afdd7c30401d239ad1cee964a75e32609f9b",
+  "prior_review_sha256": "618a8d43528d2d643d8b406e0ea288160fef0aae7ac1dd228bde70e79372e983",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "287c617becb32b8cea59344caf34fe9688a0d6d2ca4bc1a9d476862afa6ca876"
 }
