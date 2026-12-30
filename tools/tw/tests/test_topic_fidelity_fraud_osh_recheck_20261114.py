@@ -105,7 +105,7 @@ class TopicFidelityFraudOshRecheckTests(unittest.TestCase):
 
     def test_workplace_article_restores_chronic_topic_and_keeps_immediate_exit_rule(self):
         body = self.items["TW-19-010"]["body"]
-        review = self.reviews["TW-19-010"]
+        review = snapshot_before_later_review(self, "TW-19-010", "2026-11-14")["review"]
         self.assertIn("長期接觸粉塵、噪音、溶劑或化學品", body)
         self.assertIn("第18條的自行停工退避權，適用於有立即發生危險之虞", body)
         for criterion in ("死亡", "罹災3人以上", "至少1人需住院治療", "中央主管機關另行公告"):
