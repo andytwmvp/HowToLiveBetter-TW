@@ -11,6 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 from review_contract import ROOT, validate_runtime
 from retroactive_audit import validate_recheck_history
+from reader_copy_test_support import snapshot_before_later_review
 
 
 BASE = "279687b2768bf3f5f99ae35cc2ac3342d5e95c92"
@@ -128,11 +129,12 @@ class ConfinedLightningRecheck20261213Tests(unittest.TestCase):
 
         for item_id in ITEM_IDS:
             with self.subTest(item_id=item_id):
-                item = self.items[item_id]
-                review = self.reviews[item_id]
+                snapshot = snapshot_before_later_review(self, item_id, DATE)
+                item = snapshot["item"]
+                review = snapshot["review"]
                 record = self.history[item_id]
                 body_path = ROOT / item["target_path"]
-                body = body_path.read_bytes()
+                body = item["body"].encode("utf-8")
                 body_hash = digest(body)
                 base_item = next(row for row in self.base_runtime["items"] if row["id"] == item_id)
                 base_manifest = next(row for row in self.base_manifest["entries"] if row["id"] == item_id)
@@ -148,8 +150,8 @@ class ConfinedLightningRecheck20261213Tests(unittest.TestCase):
                 self.assertEqual(review["source_reviewed_sha256"], body_hash)
                 self.assertEqual((review["reviewed_at"], review["review_due_at"]), (DATE, DUE))
                 self.assertEqual((item["reviewed_at"], item["review_due_at"]), (DATE, DUE))
-                self.assertEqual(self.manifest[item_id]["sources"], item["source_ids"])
-                self.assertEqual(self.manifest[item_id]["verified_at"], DATE)
+                self.assertEqual(snapshot["manifest"]["sources"], item["source_ids"])
+                self.assertEqual(snapshot["manifest"]["verified_at"], DATE)
                 self.assertEqual(self.manifest[item_id]["status"], "verified")
                 self.assertEqual(review["source_ids"], item["source_ids"])
                 self.assertEqual(record["source_ids"], item["source_ids"])
@@ -176,7 +178,7 @@ class ConfinedLightningRecheck20261213Tests(unittest.TestCase):
                     for field in ("period", "geographic_scope", "population", "numerator", "denominator", "event_definition", "data_type", "limitations", "accessed_at"):
                         self.assertTrue(statistic[field], (item_id, statistic["topic"], field))
                 self.assertEqual(base_manifest["status"], "verified")
-                validate_recheck_history(ROOT, record, item)
+                validate_recheck_history(ROOT, record, item, rechecked_item=item)
 
     def test_dynamic_counts_and_publication_status_match_the_batch(self):
         before = self.batch["counts_before"]
