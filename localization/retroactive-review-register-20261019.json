@@ -108790,6 +108790,419 @@
       "source_bundle_path": "localization/tw-edition/sources/credit-insurance-premises-20261231.json",
       "source_bundle_sha256": "98c8b104ad295b99f92ad46af5469e0342e5054ed3056692e5824938f96463f2",
       "source_reviewed_sha256": "035da5554ae1e8ea4657d8b4d3c8bf85871139bb3cb14946cebd7e4e6d33a1cb"
+    },
+    {
+      "id": "TW-05-003",
+      "title": "租屋先查租金補貼與社會住宅資格",
+      "before_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
+      "after_sha256": "1da8cebc0f9b42ea5d7740536bd8802729bf87b02dd3cadad8c132b70ce41d96",
+      "prior_revision": "26810f538ce4c010f64d7669371490b8b6de25f2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9226185b4bcfce036d42015994686c8d2ac8db51b552ce59d522bc4efbb0c8f1",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補入116年度受理期間、合法房屋與面積限制及舊戶續約銜接。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補入116年度受理期間、合法房屋與面積限制及舊戶續約銜接。",
+      "source_ids": [
+        "moi_rental_116_20261231",
+        "nlma_rental_portal_20261231"
+      ],
+      "previous_source_ids": [
+        "hf_rent",
+        "hf_rentfaq"
+      ],
+      "new_source_ids": [
+        "moi_rental_116_20261231",
+        "nlma_rental_portal_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "hf_rent",
+          "disposition": "replaced",
+          "reason": "改用116年度公告及現行申請入口，保留舊年度來源供追溯。",
+          "replacement_ids": [
+            "moi_rental_116_20261231",
+            "nlma_rental_portal_20261231"
+          ],
+          "prior_source_sha256": "1e6a9fdf0e349a0f15b8aaaae13424035febfdf82274dbf1eaef30ef79957c8f"
+        },
+        {
+          "id": "hf_rentfaq",
+          "disposition": "replaced",
+          "reason": "改用116年度公告及現行申請入口，保留舊年度來源供追溯。",
+          "replacement_ids": [
+            "moi_rental_116_20261231",
+            "nlma_rental_portal_20261231"
+          ],
+          "prior_source_sha256": "2da176cfdf729b78d4fa0c411114085fa247d66a72d376601bec99ad86d0c282"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "moi_rental_116_20261231",
+          "title": "內政部：116年度租金補貼受理公告",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344125&sms=9009",
+          "claim": "116年1月1日9時至12月31日17時受理，舊戶帶入及續約有條件；新規含面積與合法房屋要求。",
+          "supporting_passage": "編者摘要（非逐字引文）：116年1月1日9時至12月31日17時受理，舊戶帶入及續約有條件；新規含面積與合法房屋要求。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "nlma_rental_portal_20261231",
+          "title": "內政部國土管理署：中央擴大租金補貼專區",
+          "url": "https://has.nlma.gov.tw/house300e/",
+          "claim": "提供租金補貼申請與進度查詢入口，資格及文件依年度公告。",
+          "supporting_passage": "編者摘要（非逐字引文）：提供租金補貼申請與進度查詢入口，資格及文件依年度公告。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際資格、法律責任及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際資格、法律責任及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及住宅或商業行政實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-003.json",
+      "review_sha256": "c5f48a73a547ed06759af4b4acfecad261a8665fe2bdc0a3a18824d343c686de",
+      "source_bundle_path": "localization/tw-edition/sources/rental-permits-deposits-20261231.json",
+      "source_bundle_sha256": "2a35771dac0101aa333eb10f8fa77fb09bf88ee2e4cb0595ba0617a036ef5846",
+      "source_reviewed_sha256": "1da8cebc0f9b42ea5d7740536bd8802729bf87b02dd3cadad8c132b70ce41d96"
+    },
+    {
+      "id": "TW-12-007",
+      "title": "須許可的業務先查登記與開業順序",
+      "before_sha256": "31fcc90877be3bfb686aa98d6b38c664a5e0b87e3a9d133fee119075031ef9ad",
+      "after_sha256": "0d54dca8e26ba86235f21b7612684d6e7368a41b938e5b4f7ee7550c8ad9b4fa",
+      "prior_revision": "26810f538ce4c010f64d7669371490b8b6de25f2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e32b02d4eea13915067a363822f4380a7f52d2218fca74e1c8bdcc765cb545a5",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "31fcc90877be3bfb686aa98d6b38c664a5e0b87e3a9d133fee119075031ef9ad",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "釐清登記前許可與登記後營業許可，以室內裝修為例。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "釐清登記前許可與登記後營業許可，以室內裝修為例。",
+      "source_ids": [
+        "franchise_company_permit",
+        "franchise_business_permit",
+        "franchise_operation"
+      ],
+      "previous_source_ids": [
+        "franchise_company_permit",
+        "franchise_business_permit",
+        "franchise_operation"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "franchise_company_permit",
+        "franchise_business_permit",
+        "franchise_operation"
+      ],
+      "source_checks": [
+        {
+          "source_id": "franchise_company_permit",
+          "title": "全國法規資料庫：公司法第17條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&pcode=J0080001",
+          "claim": "依法須政府許可的公司業務，領得許可文件後方得申請公司登記。",
+          "supporting_passage": "編者摘要（非逐字引文）：依法須政府許可的公司業務，領得許可文件後方得申請公司登記。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_business_permit",
+          "title": "全國法規資料庫：商業登記法第6條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=6&pcode=J0080004",
+          "claim": "依法須目的事業主管機關許可的商業業務，領得許可文件後方得申請商業登記。",
+          "supporting_passage": "編者摘要（非逐字引文）：依法須目的事業主管機關許可的商業業務，領得許可文件後方得申請商業登記。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_operation",
+          "title": "高雄市政府：特許與特定營業項目",
+          "url": "https://edbkcg-st.kcg.gov.tw/News_Photo_Content.aspx?n=04B1891413C382AA&s=5E773CD078B63FF0&sms=EE2351971790B5B8",
+          "claim": "特許項目須先取得許可才能登記，部分項目可先登記，營業前仍須取得許可。",
+          "supporting_passage": "編者摘要（非逐字引文）：特許項目須先取得許可才能登記，部分項目可先登記，營業前仍須取得許可。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際資格、法律責任及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際資格、法律責任及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及住宅或商業行政實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-007.json",
+      "review_sha256": "e4c713155626d7d3ad18b22bdb12e413a1d15460502a6522cb87f04eb58b87bd",
+      "source_bundle_path": "localization/tw-edition/sources/rental-permits-deposits-20261231.json",
+      "source_bundle_sha256": "2a35771dac0101aa333eb10f8fa77fb09bf88ee2e4cb0595ba0617a036ef5846",
+      "source_reviewed_sha256": "0d54dca8e26ba86235f21b7612684d6e7368a41b938e5b4f7ee7550c8ad9b4fa"
+    },
+    {
+      "id": "TW-12-015",
+      "title": "收取定金與約定違約金前先寫清楚",
+      "before_sha256": "62231e5876356a7c15ba5d65e2d8edaf196f184a3060de0af9a32200d2e7a332",
+      "after_sha256": "9c93ab77767ecdc123bb3bae03d933f7d20445b529b21ac9a00738ef45fa5785",
+      "prior_revision": "26810f538ce4c010f64d7669371490b8b6de25f2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "552d97c7f2dafc97bc7dfbd31773d7caa6e16c0ac1897b1a7b34b2516a87ae7d",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "62231e5876356a7c15ba5d65e2d8edaf196f184a3060de0af9a32200d2e7a332",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充違約金性質及另有約定的適用界線。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充違約金性質及另有約定的適用界線。",
+      "source_ids": [
+        "risk_civil248",
+        "ch15_deposit",
+        "risk_civil250",
+        "risk_civil252"
+      ],
+      "previous_source_ids": [
+        "risk_civil248",
+        "ch15_deposit",
+        "risk_civil250",
+        "risk_civil252"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "risk_civil248",
+        "ch15_deposit",
+        "risk_civil250",
+        "risk_civil252"
+      ],
+      "source_checks": [
+        {
+          "source_id": "risk_civil248",
+          "title": "民法第248條：定金與契約成立",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=248&pcode=B0000001",
+          "claim": "收受定金時推定契約成立，仍須依約定與事實判斷。",
+          "supporting_passage": "編者摘要（非逐字引文）：收受定金時推定契約成立，仍須依約定與事實判斷。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "ch15_deposit",
+          "title": "民法第249條：定金效果與可歸責性",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=249&pcode=B0000001",
+          "claim": "除另有約定，履約時抵充或返還；因付定金方可歸責致不能履約不得請返還，受定金方可歸責則加倍返還，雙方均不可歸責則返還。貸不到款不自動屬同一責任類型。",
+          "supporting_passage": "編者摘要（非逐字引文）：除另有約定，履約時抵充或返還；因付定金方可歸責致不能履約不得請返還，受定金方可歸責則加倍返還，雙方均不可歸責則返還。貸不到款不自動屬同一責任類型。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "risk_civil250",
+          "title": "民法第250條：違約金",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=250&pcode=B0000001",
+          "claim": "可約定違約金，除另有訂定外視為不履行損害賠償總額。",
+          "supporting_passage": "編者摘要（非逐字引文）：可約定違約金，除另有訂定外視為不履行損害賠償總額。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "risk_civil252",
+          "title": "民法第252條：過高違約金",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=252&pcode=B0000001",
+          "claim": "約定違約金過高時，法院得減至相當數額。",
+          "supporting_passage": "編者摘要（非逐字引文）：約定違約金過高時，法院得減至相當數額。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際資格、法律責任及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際資格、法律責任及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及住宅或商業行政實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-015.json",
+      "review_sha256": "8bfaf837181a4e0fe04aa2758709a9f5f56a2ebec2a88923b2ac37e7a801417d",
+      "source_bundle_path": "localization/tw-edition/sources/rental-permits-deposits-20261231.json",
+      "source_bundle_sha256": "2a35771dac0101aa333eb10f8fa77fb09bf88ee2e4cb0595ba0617a036ef5846",
+      "source_reviewed_sha256": "9c93ab77767ecdc123bb3bae03d933f7d20445b529b21ac9a00738ef45fa5785"
+    },
+    {
+      "id": "TW-12-003",
+      "title": "開業前比較獨資、合夥與公司責任",
+      "before_sha256": "fd89f0603ab69423aa56ad851b72b5835926d3acceb3e46879877d5347c9da5d",
+      "after_sha256": "6f60775bebcb3dde739b97fe44d36ecf51156fd0be74d305c0866a5d92098396",
+      "prior_revision": "26810f538ce4c010f64d7669371490b8b6de25f2",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f7f1b7383a07ee45372ea0d3df8eaa0dcff864f5f94480ad868e06dc5f9df822",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "fd89f0603ab69423aa56ad851b72b5835926d3acceb3e46879877d5347c9da5d",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分公司股東責任、法人地位濫用與負責人連帶賠償要件。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分公司股東責任、法人地位濫用與負責人連帶賠償要件。",
+      "source_ids": [
+        "enterprise_commercial",
+        "enterprise_partnership",
+        "enterprise_limited",
+        "enterprise_shares",
+        "enterprise_director",
+        "enterprise_company_history"
+      ],
+      "previous_source_ids": [
+        "enterprise_commercial",
+        "enterprise_partnership",
+        "enterprise_limited",
+        "enterprise_shares",
+        "enterprise_director",
+        "enterprise_company_history"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "enterprise_commercial",
+        "enterprise_partnership",
+        "enterprise_limited",
+        "enterprise_shares",
+        "enterprise_director",
+        "enterprise_company_history"
+      ],
+      "source_checks": [
+        {
+          "source_id": "enterprise_commercial",
+          "title": "全國法規資料庫：商業登記法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080004",
+          "claim": "第3條所稱商業為獨資或合夥營利事業，第9條規定開業前登記事項。",
+          "supporting_passage": "編者摘要（非逐字引文）：第3條所稱商業為獨資或合夥營利事業，第9條規定開業前登記事項。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_partnership",
+          "title": "全國法規資料庫：民法第681條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=681&pcode=B0000001",
+          "claim": "合夥財產不足清償合夥債務時，各合夥人就不足額連帶負責。",
+          "supporting_passage": "編者摘要（非逐字引文）：合夥財產不足清償合夥債務時，各合夥人就不足額連帶負責。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_limited",
+          "title": "全國法規資料庫：公司法第99條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=99&pcode=J0080001",
+          "claim": "有限公司股東原則以出資額為限，濫用法人地位致特定債務清償顯有困難且情節重大必要時例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：有限公司股東原則以出資額為限，濫用法人地位致特定債務清償顯有困難且情節重大必要時例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_shares",
+          "title": "全國法規資料庫：公司法第154條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=154&pcode=J0080001",
+          "claim": "股份有限公司股東原則以繳清股份金額為限，另有濫用法人地位之例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：股份有限公司股東原則以繳清股份金額為限，另有濫用法人地位之例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_director",
+          "title": "全國法規資料庫：公司法第23條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=23&pcode=J0080001",
+          "claim": "負責人違反忠實及注意義務致公司受損須賠償，執行業務違法致他人受損時與公司連帶賠償。",
+          "supporting_passage": "編者摘要（非逐字引文）：負責人違反忠實及注意義務致公司受損須賠償，執行業務違法致他人受損時與公司連帶賠償。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_company_history",
+          "title": "全國法規資料庫：公司法沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=J0080001",
+          "claim": "2018年8月1日修正公布第8、99條並增訂第22條之1，該次修正自2018年11月1日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：2018年8月1日修正公布第8、99條並增訂第22條之1，該次修正自2018年11月1日施行。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際資格、法律責任及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際資格、法律責任及程序依個案與適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及住宅或商業行政實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-003.json",
+      "review_sha256": "167d9fea22aad97d1d249458ea241c0bd03000fe62ec45fb8fdb98defd594eed",
+      "source_bundle_path": "localization/tw-edition/sources/rental-permits-deposits-20261231.json",
+      "source_bundle_sha256": "2a35771dac0101aa333eb10f8fa77fb09bf88ee2e4cb0595ba0617a036ef5846",
+      "source_reviewed_sha256": "6f60775bebcb3dde739b97fe44d36ecf51156fd0be74d305c0866a5d92098396"
     }
   ],
   "reader_copy_cleanups": [
