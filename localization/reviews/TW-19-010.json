@@ -1,11 +1,11 @@
 {
   "id": "TW-19-010",
-  "reviewer": "ChatGPT（AI輔助逐項閱讀及來源核對；未取得獨立專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-14",
-  "review_due_at": "2027-02-14",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch19/TW-19-010.md",
-  "target_sha256": "d0dcb9d83873f8f8743195607b456b8bf1b05d281116c56bc5da119d67c03f84",
+  "target_sha256": "264035e89b97f31b1dd7f10b48a0a27d738ed5dc37754af438c90d1cd06ee8be",
   "source_checks": [
     {
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
@@ -76,18 +76,46 @@
       "supporting_passage": "編者非逐字引文：職安署2026-10-20頁面列全台專責及網絡醫院，說明可提供職業傷病診斷、治療、復健與轉介。",
       "accessed_at": "2026-11-14",
       "retrieval_method": "直接閱讀官方原始頁面或研究全文，核對其適用範圍及具體主張；不以搜尋摘要代替。"
+    },
+    {
+      "source_id": "osh_rule_21_3_20260630",
+      "title": "全國法規資料庫：職安設施規則第21條之3",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=21-3",
+      "claim": "2026年6月30日修正，第21條之3自2027年1月1日施行；列舉特定墜落、倒塌、火災爆炸、局限空間及開放水域拍攝作業，規定事前評估、預防、保存3年及通報，變更作業亦同。",
+      "supporting_passage": "編者摘要（非逐字引文）：依公告所列適用作業及施行日期，雇主須於作業前評估、採取措施、留存紀錄並辦理通報，變更時亦同。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對官方條文、公報與職安署公告。"
+    },
+    {
+      "source_id": "osh_danger_notice_20261221",
+      "title": "行政院公報：危險作業風險評估及通報公告",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032237/ch08/type3/gov82/num31/Eg.pdf",
+      "claim": "勞動部2026年12月21日公告，12月22日刊登公報，2027年1月1日生效；得參照風險評估指引、營造工程指引及T-OiRA，於職安署危險作業風險評估及通報平台填報。",
+      "supporting_passage": "編者摘要（非逐字引文）：公報刊登勞動部公告，指定自2027年元旦生效，並說明風險評估參考方式及線上通報管道。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對官方條文、公報與職安署公告。"
+    },
+    {
+      "source_id": "osha_danger_guidance_20261229",
+      "title": "職安署：危險作業新制輔導期與屋頂工程",
+      "url": "https://www.osha.gov.tw/48110/48417/48419/221796/post",
+      "claim": "職安署說明前三個月以宣導輔導為主，未依新制評估或通報暫不處罰；未達50萬元屋頂工程輔導至少一年，既有防護義務仍須落實。通報無須等待核准。2024至2026年屋頂作業墜落死亡74人。",
+      "supporting_passage": "編者摘要（非逐字引文）：職安署說明新制初期以輔導為主，屋頂工程另有較長輔導期間；既有防護責任持續，並公布屋頂墜落死亡統計。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對官方條文、公報與職安署公告。"
     }
   ],
-  "localization_changes": "保留原有台灣立即危險停工、退避、急救與求援指引，並修正標題及內容，恢復原作真正關注的粉塵、噪音、溶劑與化學品長期職業暴露。依台灣職安法區分第18條立即危險退避和第39條申訴權利，加入作業／暴露紀錄、源頭控制、職業醫學診斷與離職後追蹤入口；更新較新的2026年前3季重大職災統計，並增加人造石粉塵群聚調查及明確樣本限制。 另保留危害未排除前不得返回、重啟或拆除封鎖的警示，並補明職安法第37條第2項只對法定列舉職災要求雇主於8小時內通報，另記第4項現場保全界線。",
-  "review_method": "逐條重讀原作固定ID主題、原始來源版本、先前正文及審閱紀錄；直接核對現行台灣法規、主管機關公告與可取得之原始研究。分別記錄台灣情境、適用對象、統計期間、範圍、事件定義、分子分母、資料型態及偏差。外國研究僅在問題與台灣讀者需求相符時限縮保留，不推成台灣發生率、實際因果或服務流程。核對正文、來源、manifest與runtime後更新SHA。",
+  "localization_changes": "補充2027年危險作業評估與通報範圍、輔導期及現場安全義務。",
+  "review_method": "重讀原題與現行正文、既有審閱，核對法規、公報與職安署輔導公告。",
   "limits": [
     "職安死亡統計是重大職災行政統計，未提供工作者或工時分母；不能換算個人事故率。",
     "人造石粉塵結果來自特定產業群聚調查，不可當全台矽肺症盛行率或4/305的代表性風險。",
     "職業病成因、現場控制措施、法定申訴及停工權適用情況須依個案與現行法令，由專業人員判斷。",
     "AI輔助核對未取代職業醫學、職安、勞動法及急救專業審閱；本文不是現場作業或救援訓練。",
-    "重大職災統計沒有個人工作者或工時分母；人造石粉塵調查不是全國代表性樣本。本文不能替代現場危害評估、設備維修、職業病診斷或救援訓練。"
+    "重大職災統計沒有個人工作者或工時分母；人造石粉塵調查不是全國代表性樣本。本文不能替代現場危害評估、設備維修、職業病診斷或救援訓練。",
+    "輔導期為主管機關推動策略，不免除既有安全義務；個案適用須核對作業條件。"
   ],
-  "source_reviewed_sha256": "d0dcb9d83873f8f8743195607b456b8bf1b05d281116c56bc5da119d67c03f84",
+  "source_reviewed_sha256": "264035e89b97f31b1dd7f10b48a0a27d738ed5dc37754af438c90d1cd06ee8be",
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "4509b609fc2cfc2c65d4ca24ac24a3504a48a15a13cea8e36e822d9f5f9506bd",
   "taiwan_context_assessment": {
@@ -107,17 +135,21 @@
     "osha_2026q3_fatality_stats",
     "tw19_silica_cluster_20261028",
     "tw19_occupational_disease_diagnosis_faq",
-    "tw19_occupational_medicine_hospitals_20261020"
+    "tw19_occupational_medicine_hospitals_20261020",
+    "osh_rule_21_3_20260630",
+    "osh_danger_notice_20261221",
+    "osha_danger_guidance_20261229"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
+    "status": "pending",
     "scope": [
-      "職業醫學",
-      "職業安全衛生與勞動檢查",
-      "勞動法",
-      "急救"
-    ]
+      "職業安全衛生",
+      "勞動法令",
+      "局限空間救援"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "statistics_assessed": [
     {
@@ -161,23 +193,56 @@
       ],
       "accessed_at": "2026-11-14",
       "limitations": "不計算或宣稱4/305為台灣盛行率；樣本非代表性全國抽樣，不能估算一般工作者或個人風險。"
+    },
+    {
+      "topic": "屋頂作業墜落死亡",
+      "value": 74,
+      "unit": "死亡人數",
+      "period": "2024至2026年，2026年12月29日公告",
+      "geographic_scope": "臺灣職業災害",
+      "population": "職安署公告之屋頂作業墜落死亡者",
+      "numerator": 74,
+      "denominator": null,
+      "event_definition": "屋頂作業墜落死亡",
+      "data_type": "職災行政統計新聞公告",
+      "limitations": "未提供作業人數或工時分母；不能推算個人發生率。",
+      "source_ids": [
+        "osha_danger_guidance_20261229"
+      ],
+      "accessed_at": "2026-12-30"
     }
   ],
   "unresolved_questions": [
-    "尚未取得職業醫學或職業安全衛生專業人士對全篇的獨立簽證。",
-    "未找到具一致病例定義及暴露分母的全國職業病發生率／盛行率；個人風險不能由所列行政統計估計。",
-    "工作地勞檢權責與職業傷病院所名單可能更新；使用前須從主管機關入口複查。"
+    "職安死亡統計是重大職災行政統計，未提供工作者或工時分母；不能換算個人事故率。",
+    "人造石粉塵結果來自特定產業群聚調查，不可當全台矽肺症盛行率或4/305的代表性風險。",
+    "職業病成因、現場控制措施、法定申訴及停工權適用情況須依個案與現行法令，由專業人員判斷。",
+    "AI輔助核對未取代職業醫學、職安、勞動法及急救專業審閱；本文不是現場作業或救援訓練。",
+    "重大職災統計沒有個人工作者或工時分母；人造石粉塵調查不是全國代表性樣本。本文不能替代現場危害評估、設備維修、職業病診斷或救援訓練。",
+    "輔導期為主管機關推動策略，不免除既有安全義務；個案適用須核對作業條件。"
   ],
-  "retired_sources": [
+  "retired_sources": [],
+  "before_sha256": "d0dcb9d83873f8f8743195607b456b8bf1b05d281116c56bc5da119d67c03f84",
+  "after_sha256": "264035e89b97f31b1dd7f10b48a0a27d738ed5dc37754af438c90d1cd06ee8be",
+  "frequency_assessment": "2024至2026年屋頂作業墜落死亡74人為職災行政數，缺作業人數與工時分母。",
+  "legal_temporal_checks": [
     {
-      "id": "osha_2026h1_fatality_stats",
-      "replacement_ids": [
-        "osha_2026q3_fatality_stats"
-      ],
-      "reason": "本次已公布並直接核對2026年前3季官方統計，期間較長且更新；上半年來源保留在runtime與歷史版本，不再作本文現行統計引用。",
-      "prior_source_sha256": "210d3bbfafceab6e0a411e28c3e33141f2f003c226f1902603a062c29ec59bc4",
-      "article_id": "TW-19-010",
-      "current_source_object_unchanged": true
+      "source_id": "osh_rule_21_3_20260630",
+      "published_at": "2026-06-30",
+      "effective_at": "2027-01-01",
+      "scope": "第21條之3危險作業評估與通報。"
+    },
+    {
+      "source_id": "osh_danger_notice_20261221",
+      "published_at": "2026-12-21",
+      "effective_at": "2027-01-01",
+      "scope": "12月22日公報刊登公告內容及通報方式。"
     }
-  ]
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/dangerous-work-report-20261230.json",
+  "source_bundle_sha256": "68e3da8e9acee3f0cffdd3ea59f8c1f1f7a3c1c7010c7e6ebf28c0a88e423f25",
+  "prior_revision": "b82319d1c15a40e9a0c41164b5cb11193f6f3a0b",
+  "prior_review_sha256": "4672ccb0a76b7575d895f01a210b962d272c766ead41f79c9837ac79a693edc2",
+  "prior_reviewed_at": "2026-11-14",
+  "prior_review_due_at": "2027-02-14",
+  "prior_source_reviewed_sha256": "d0dcb9d83873f8f8743195607b456b8bf1b05d281116c56bc5da119d67c03f84"
 }
