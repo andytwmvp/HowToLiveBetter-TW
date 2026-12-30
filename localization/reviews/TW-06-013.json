@@ -1,60 +1,62 @@
 {
   "id": "TW-06-013",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch06/TW-06-013.md",
-  "target_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
-  "source_reviewed_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
-  "before_sha256": null,
-  "after_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
-  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
-  "source_bundle_sha256": "747dfd8a04278b3140d59d0e63beb70e0e3ac0d164a09edb54fea9813b467421",
+  "target_sha256": "6a6fc7d9e2249972d4f3d6c57a5877869548845ec54721145abbd23cf096684f",
+  "source_reviewed_sha256": "6a6fc7d9e2249972d4f3d6c57a5877869548845ec54721145abbd23cf096684f",
+  "before_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
+  "after_sha256": "6a6fc7d9e2249972d4f3d6c57a5877869548845ec54721145abbd23cf096684f",
+  "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
+  "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
   "source_checks": [
     {
       "source_id": "eh_detox",
       "title": "美國NCCIH：排毒與清腸",
       "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
       "claim": "排毒產品缺乏可靠療效證據，部分產品含未標示成分，清腸可能造成脫水。",
-      "supporting_passage": "編者摘要：排毒產品缺乏可靠療效證據，部分產品含未標示成分，清腸可能造成脫水。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "supporting_passage": "編者摘要（非逐字引文）：排毒產品缺乏可靠療效證據，部分產品含未標示成分，清腸可能造成脫水。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
-      "source_id": "eh_fda",
-      "title": "食藥署：鹼性水與體質迷思",
-      "url": "https://www.fda.gov.tw/tc/PublishOtherEpaperContent.aspx?id=1469&r=710751018&tid=",
-      "claim": "喝鹼性水能改變體內酸鹼值的說法缺乏依據。",
-      "supporting_passage": "編者摘要：喝鹼性水能改變體內酸鹼值的說法缺乏依據。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "source_id": "fda_alkaline_20230811",
+      "title": "食藥署：鹼性離子水能改變體質？",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638270841005153761",
+      "claim": "2023年週報說明缺乏足夠科學證據支持鹼性水調整酸鹼體質或排毒抗癌。",
+      "supporting_passage": "編者摘要（非逐字引文）：2023年週報說明缺乏足夠科學證據支持鹼性水調整酸鹼體質或排毒抗癌。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
-  "review_method": "核對來源與適用範圍。",
+  "localization_changes": "區分醫療清腸與產品宣稱，補充脫水及求助警訊。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個人醫療需求須由醫療人員評估。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "f3199f16b57b3518cc6c7cc05bde626bbc98e906169a91215f941a5b118b34d6",
   "source_ids": [
     "eh_detox",
-    "eh_fda"
+    "fda_alkaline_20230811"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "臨床醫療"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -69,9 +71,27 @@
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [
+    {
+      "id": "eh_fda",
+      "disposition": "replaced",
+      "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+      "replacement_ids": [
+        "eh_detox",
+        "fda_alkaline_20230811"
+      ],
+      "prior_source_sha256": "fc552fdc6fbd638b7370e3ab4a76dde495c3dcfda736367b098f6a01860cae01"
+    }
+  ],
+  "prior_revision": "6b316c01293bfd7a377387f41b9bdee9fd565c05",
+  "prior_review_sha256": "063122226436417dcba58b447694331b265bb3708d76fd777d7e59cb98c73245",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f"
 }

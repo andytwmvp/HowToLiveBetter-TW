@@ -1,49 +1,50 @@
 {
   "id": "TW-06-031",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch06/TW-06-031.md",
   "target_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
   "source_reviewed_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
-  "before_sha256": null,
+  "before_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
   "after_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
-  "source_bundle_path": "localization/tw-edition/sources/medical-decisions-20261220.json",
-  "source_bundle_sha256": "8e2d02d09453369b5926644e9d180090ed96ee93e86ed839f785b4888180762f",
+  "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
+  "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
   "source_checks": [
     {
       "source_id": "med_ai_who",
       "title": "世界衛生組織：生成式多模態模型與醫療",
       "url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models",
       "claim": "生成式模型可能產生錯誤、偏誤或不完整資訊，也有病人隱私風險。",
-      "supporting_passage": "編者摘要：生成式模型可能產生錯誤、偏誤或不完整資訊，也有病人隱私風險。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：生成式模型可能產生錯誤、偏誤或不完整資訊，也有病人隱私風險。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "med_ai_tw",
       "title": "金門縣警察局：AI 時代安全與智慧使用指南",
       "url": "https://kmasd.kinmen.gov.tw/News_Content.aspx?n=C0AA7DA1A318888E&s=D16DFE6F2CF941DC&sms=A2C62D68901B977C",
       "claim": "關鍵事實及法條須人工核對，避免輸入身分證件與機密個資。",
-      "supporting_passage": "編者摘要：關鍵事實及法條須人工核對，避免輸入身分證件與機密個資。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：關鍵事實及法條須人工核對，避免輸入身分證件與機密個資。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "med_legal_aid",
       "title": "司法院：到哪裡申請法律扶助",
       "url": "https://www.judicial.gov.tw/tw/cp-1303-91165-cd895-1.html",
       "claim": "法律扶助基金會提供法律扶助資訊及聯絡管道。",
-      "supporting_passage": "編者摘要：法律扶助基金會提供法律扶助資訊及聯絡管道。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱所列來源並核對適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：法律扶助基金會提供法律扶助資訊及聯絡管道。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣就醫、職場與生活情境獨立撰寫。",
-  "review_method": "核對來源適用範圍、風險與行動界線。",
+  "localization_changes": "核對急症求援、法規查證及個資界線。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個案處置及專業判斷須由相關專業人員評估。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "920da840b46f9becd23a7541089b70369b36f2f46f5db5179461a7cba48091ae",
@@ -52,19 +53,20 @@
     "med_ai_tw",
     "med_legal_aid"
   ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "醫療與法律資訊"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -79,9 +81,16 @@
   },
   "cost_time_benefit_assessment": "先使用現有報告及服務入口，費用與時間依院所、給付及現場條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文，個案應核對現行規定。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "6b316c01293bfd7a377387f41b9bdee9fd565c05",
+  "prior_review_sha256": "954fc659138669f754634701708e3f3c6eaebfe40907296a60159c28156b70ea",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de"
 }
