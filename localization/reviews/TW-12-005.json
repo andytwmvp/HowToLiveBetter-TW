@@ -1,16 +1,16 @@
 {
   "id": "TW-12-005",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch12/TW-12-005.md",
-  "target_sha256": "95e9836a9d92008e68c16b6acd9fbc038ed611b067782976af91d4d46186ffd0",
-  "source_reviewed_sha256": "95e9836a9d92008e68c16b6acd9fbc038ed611b067782976af91d4d46186ffd0",
-  "before_sha256": null,
-  "after_sha256": "95e9836a9d92008e68c16b6acd9fbc038ed611b067782976af91d4d46186ffd0",
-  "source_bundle_path": "localization/tw-edition/sources/franchise-registration-20261219.json",
-  "source_bundle_sha256": "1d08c08ff34712a7ece02039a25c8e00b44b7031d2b3223067cc766938875b3a",
+  "target_sha256": "1e917f92a1c56a27929ff4959a5e94f765de4c9596f42a3faf341c43720f1128",
+  "source_reviewed_sha256": "1e917f92a1c56a27929ff4959a5e94f765de4c9596f42a3faf341c43720f1128",
+  "before_sha256": "95e9836a9d92008e68c16b6acd9fbc038ed611b067782976af91d4d46186ffd0",
+  "after_sha256": "1e917f92a1c56a27929ff4959a5e94f765de4c9596f42a3faf341c43720f1128",
+  "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
+  "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
   "source_checks": [
     {
       "source_id": "franchise_ftc",
@@ -20,31 +20,43 @@
       "supporting_passage": "編者摘要：第三、四點規定揭露期間、七類資訊與契約審閱及交付，並有個案與例外。第五點涉及交易秩序時適用公平交易法第25條。",
       "accessed_at": "2026-12-19",
       "retrieval_method": "查閱主管機關資料及法規。"
+    },
+    {
+      "source_id": "ftc_franchise_principle_20261230",
+      "title": "公平交易委員會主管法規：加盟業主經營行為案件處理原則",
+      "url": "https://law.ftc.gov.tw/law/LawContent.aspx?id=FL027606&media=print",
+      "claim": "2018年8月1日修正的處理原則第三至五點分別規範資訊提供、契約審閱及影響交易秩序要件。",
+      "supporting_passage": "編者摘要（非逐字引文）：處理原則區分締約前資訊提供、五日或合理審閱期間、三十日交付契約及影響交易秩序的判斷。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣登記、加盟及合夥制度獨立撰寫。",
-  "review_method": "核對原題、主管機關資料與現行法規。",
+  "localization_changes": "補充分階段資訊揭露、契約交付與公平交易法交易秩序要件。",
+  "review_method": "重讀原題、現行正文與歷史審閱，核對主管機關法規及服務說明。",
   "limits": [
-    "個案適用須依契約、業務及所在地確認。"
+    "契約效力及個案救濟須依文件與適用法規判斷。",
+    "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "f830249009a3a7fa80df8de2c9bdcd8ee29274758789f17a751438136390a835",
   "source_ids": [
-    "franchise_ftc"
+    "franchise_ftc",
+    "ftc_franchise_principle_20261230"
   ],
-  "frequency_assessment": "未取得足以推估個人加盟或登記爭議機率的全國資料，不以個案數推估。",
+  "frequency_assessment": "契約與行政救濟為制度流程，未取得同口徑全臺交易總量與事件數，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及會計專業人員獨立審閱。"
+    "契約效力及個案救濟須依文件與適用法規判斷。",
+    "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律與會計"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "消費及商事法律"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -63,5 +75,12 @@
     "assessment": "公平會加盟處理原則2018年8月1日修正發布；個別法規施行及許可條件依主管機關公告確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "7b42bf02368a9a82cc74a8d4f76a31e6d99b5e92",
+  "prior_review_sha256": "d574a3fdadde7fd94d897fd24f96393914f929f56f429d8a38b96f752da35620",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "95e9836a9d92008e68c16b6acd9fbc038ed611b067782976af91d4d46186ffd0"
 }

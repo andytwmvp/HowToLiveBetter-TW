@@ -1,16 +1,16 @@
 {
   "id": "TW-12-002",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch12/TW-12-002.md",
-  "target_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
-  "source_reviewed_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
-  "before_sha256": null,
-  "after_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
-  "source_bundle_path": "localization/tw-edition/sources/enterprise-liability-20261219.json",
-  "source_bundle_sha256": "93cc085e71a43a176663d64b53fc4b94e95ceac3c6fee617c5651e407f65857c",
+  "target_sha256": "93fad101f69ea8cf8baa06b4536eab2804832445c002b4e17b7d5e2a887ec33a",
+  "source_reviewed_sha256": "93fad101f69ea8cf8baa06b4536eab2804832445c002b4e17b7d5e2a887ec33a",
+  "before_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149",
+  "after_sha256": "93fad101f69ea8cf8baa06b4536eab2804832445c002b4e17b7d5e2a887ec33a",
+  "source_bundle_path": "localization/tw-edition/sources/prepaid-business-rights-20261230.json",
+  "source_bundle_sha256": "3fc4f908dade97488b85b4add4f8c92bfa3a121e0faa0b4fffed048a171a688b",
   "source_checks": [
     {
       "source_id": "enterprise_guarantee",
@@ -56,12 +56,31 @@
       "supporting_passage": "編者摘要：保證人拋棄先訴抗辯權、主債務人受破產宣告或財產不足清償時，不得主張第745條權利。",
       "accessed_at": "2026-12-19",
       "retrieval_method": "查閱民法第746條。"
+    },
+    {
+      "source_id": "civil_guarantee_scope_20261230",
+      "title": "全國法規資料庫：民法第740條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=740&pcode=B0000001",
+      "claim": "保證債務除另有約定外包含主債務利息、違約金、損害賠償等從屬負擔。",
+      "supporting_passage": "編者摘要（非逐字引文）：保證範圍原則涵蓋主債務利息、違約金、損害賠償及其他從屬負擔，契約另有約定時依約定。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "civil_guarantee_continuous_20261230",
+      "title": "全國法規資料庫：民法第754條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=754&pcode=B0000001",
+      "claim": "未定期間的連續債務保證可通知終止，通知到達後發生的債務不負保證責任。",
+      "supporting_passage": "編者摘要（非逐字引文）：未定期間的連續債務保證可通知終止，責任界線以通知到達後新發生的債務為準。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "實讀主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣創業環境及法律責任獨立撰寫。",
-  "review_method": "核對原題、主管機關資料與現行法規。",
+  "localization_changes": "補明一般保證抗辯例外、從屬負擔及未定期間連續保證終止的時間界線。",
+  "review_method": "重讀原題、現行正文與歷史審閱，核對主管機關法規及服務說明。",
   "limits": [
-    "個案契約與責任須依具體事實判斷。"
+    "契約效力及個案救濟須依文件與適用法規判斷。",
+    "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "8de3d4061bcc6dd0eeeca04e2080d686bb813544f6ecfc09de98fa7e217d008a",
@@ -70,21 +89,24 @@
     "enterprise_guarantee_defense",
     "enterprise_spouse",
     "enterprise_bank",
-    "enterprise_guarantee_exceptions"
+    "enterprise_guarantee_exceptions",
+    "civil_guarantee_scope_20261230",
+    "civil_guarantee_continuous_20261230"
   ],
-  "frequency_assessment": "未找到可比較個人創業損失或借名爭議機率的全國統計，不以裁判件數推估。",
+  "frequency_assessment": "契約與行政救濟為制度流程，未取得同口徑全臺交易總量與事件數，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及財務專業人員獨立審閱。"
+    "契約效力及個案救濟須依文件與適用法規判斷。",
+    "本次為公開資料查核，尚待獨立法律或相關專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律與財務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "消費及商事法律"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -103,5 +125,12 @@
     "assessment": "依查閱日現行法規查核；個別條文施行日須依沿革確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "7b42bf02368a9a82cc74a8d4f76a31e6d99b5e92",
+  "prior_review_sha256": "2836da9299fc900064f27dd75fad9625df2e812f10ae5d3244564069721dfe18",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "7bca613157d6ea33f74a00bd2096e91a784e51370eabbda820001eaf4337c149"
 }
