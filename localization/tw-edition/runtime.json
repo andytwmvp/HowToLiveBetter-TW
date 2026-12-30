@@ -4,7 +4,7 @@
   "jurisdiction": "TW",
   "title": "臺灣生活指南｜實用資訊與自我檢視",
   "scope": "本指南依臺灣生活情境整理健康、安全、工作與日常生活資訊，並提供可查來源和實際做法。找不到想看的主題時，可以換個關鍵字或從章節目錄瀏覽；目錄未列出的主題，目前沒有可供閱讀的台灣版指引。",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "review_due_at": "2027-11-30",
   "sources": [
     {
@@ -24612,6 +24612,36 @@
       "supports": "臺灣地區人民有大陸地區來源所得應併同臺灣來源所得課稅，已納稅額依規定限額扣抵。",
       "retrieval_method": "直接核對主管機關條文或服務說明。",
       "evidence_type": "臺灣官方法規與行政資料"
+    },
+    {
+      "id": "bank_card_47_20261231",
+      "title": "全國法規資料庫：銀行法第47條之1",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=47-1&pcode=G0380001",
+      "published_at": null,
+      "accessed_at": "2026-12-31",
+      "supports": "信用卡循環信用利率自2015年9月1日起不得超過年利率15%。",
+      "retrieval_method": "直接核對主管機關條文或服務說明。",
+      "evidence_type": "臺灣官方法規與行政資料"
+    },
+    {
+      "id": "motor_change_20261231",
+      "title": "行政院消保處：汽車保險保障範圍提醒",
+      "url": "https://cpc.ey.gov.tw/Page/8AC028685E311A7/e5e7988a-ed8c-4603-990e-6445906229ea",
+      "published_at": null,
+      "accessed_at": "2026-12-31",
+      "supports": "強制車險不包含第三人財物損失，第三人責任險依保單條款確認。",
+      "retrieval_method": "直接核對主管機關條文或服務說明。",
+      "evidence_type": "臺灣官方法規與行政資料"
+    },
+    {
+      "id": "tax_e_bill_20261231",
+      "title": "財政部稅務入口網：地方稅電子稅單提醒",
+      "url": "https://www.etax.nat.gov.tw/etwmain/announcement/news/k7r0Lgo",
+      "published_at": null,
+      "accessed_at": "2026-12-31",
+      "supports": "地方稅部分定期開徵稅單可依申請以電子郵件收取，合法送達不因未領取寄存文件而當然失效。",
+      "retrieval_method": "直接核對主管機關條文或服務說明。",
+      "evidence_type": "臺灣官方法規與行政資料"
     }
   ],
   "items": [
@@ -34028,14 +34058,15 @@
       "limits": "課稅及申報方式依營業人身分與核定情況確認。",
       "source_ids": [
         "business_tax_phishing",
-        "business_tax_contacts"
+        "business_tax_contacts",
+        "tax_e_bill_20261231"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
       "eligibility": {},
       "question": "自稱稅務局、打電話或發消息催你往指定賬號交錢報稅的都是騙子，辦稅只走電子稅務局和 12366",
-      "body": "<!-- TW-ID: TW-12-014 -->\n\n# 收到稅務催繳或查帳通知先向官方核實\n\n## 先停止操作並保留訊息\n\n收到自稱國稅局的電話、簡訊或電子郵件，要求匯款到指定帳戶、提供驗證碼或下載附件時，先停止操作。不要使用訊息內的電話及連結，也不要依指示操作提款機或網路銀行。\n\n## 自行查找稽徵機關聯絡方式\n\n稅務調查通常以正式函文通知。可自行開啟財政部稅務入口網查詢轄區機關，或撥0800-000-321詢問；疑似詐騙可撥165。真正的稅單或函文仍須在期限內處理，有疑問先向承辦機關確認。若已匯款，立即聯絡銀行並報警。\n\n## 參考資料\n\n- [財政部高雄國稅局：查帳通知防詐](https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=db8563ec1a2543208b7f50a0bfbbcc74)\n- [財政部稅務入口網：稅捐機關聯絡資訊](https://www.etax.nat.gov.tw/etwmain/tax-info/my-tax/location-address/office-information)\n",
+      "body": "<!-- TW-ID: TW-12-014 -->\n\n# 收到稅務催繳或查帳通知先向官方核實\n\n## 先停止可疑操作並保留訊息\n\n收到自稱國稅局的電話、簡訊或電子郵件，要求匯款到指定帳戶、提供驗證碼或下載不明附件時，先停止操作。不要使用訊息內的電話及連結，也不要依指示操作提款機或網路銀行。保留訊息及匯款紀錄供查證。\n\n## 自行查找稽徵機關聯絡方式\n\n財政部提醒，稅務調查及調帳查核等重要事項會以正式函文通知。地方稅部分定期稅單可依申請以電子郵件收取，不能只憑通知形式判斷真假。自行開啟財政部稅務入口網查詢轄區機關，或撥0800-000-321詢問。疑似詐騙可撥165。真正的稅單或函文仍須在期限內處理，有疑問先向承辦機關確認。若已匯款，立即聯絡銀行並報警。\n\n## 參考資料\n\n- [財政部高雄國稅局：查帳通知防詐](https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=db8563ec1a2543208b7f50a0bfbbcc74)\n- [財政部稅務入口網：稅捐機關聯絡資訊](https://www.etax.nat.gov.tw/etwmain/tax-info/my-tax/location-address/office-information)\n- [地方稅電子稅單提醒](https://www.etax.nat.gov.tw/etwmain/announcement/news/k7r0Lgo)\n",
       "target_path": "locales/zh-TW/book/ch12/TW-12-014.md"
     },
     {
@@ -34103,11 +34134,11 @@
         "franchise_location"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
       "eligibility": {},
       "question": "租鋪面開店，簽約前先查這間房能不能開你的店：住宅改成店要同一棟樓的業主全都同意，住宅樓裡不能新開有油煙的餐館",
-      "body": "<!-- TW-ID: TW-12-027 -->\n\n# 租店面前查清土地與建物能否營業\n\n## 簽約及裝修前先查場所\n\n向房東索取地址、使用執照及現況資料，列出預計經營的業務、面積、設備與營業方式。商業登記完成不代表場所符合土地使用分區、建築、消防或衛生規定。向所在地都計及建管單位詢問營業場所預查，餐飲另確認消防、排煙、汙水及食品業者相關要求。\n\n## 確認公寓大廈規約與租約\n\n住戶應依使用執照用途及規約使用專有或約定專用部分，不得擅自變更，也不得任意排放汙染物或造成惡臭、噪音。是否需要變更使用執照或其他同意，依場所、用途及地方規定確認，不能只聽房東說前一家開過。\n\n把查詢結果留存，與房東約定無法合法營業時如何處理押金、解約與裝修費。預查及申請時間依縣市和案件而異，確認前先不要投入大筆裝修費。\n\n## 參考資料\n\n- [臺南市都發局：商業登記與土地使用](https://udweb.tainan.gov.tw/News_Content.aspx?n=17090&s=8845824)\n- [建築法第73條：建築物使用類組](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=73&pcode=D0070109)\n- [公寓大廈管理條例第15條：使用限制](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=D0070118)\n- [公寓大廈管理條例第16條：汙染與公共安全](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=D0070118)\n- [經濟部商業發展署：商業登記所在地與營業場所](https://serv.gcis.nat.gov.tw/crm/faqAction.do?id=682&method=faqDetl)\n",
+      "body": "<!-- TW-ID: TW-12-027 -->\n\n# 租店面前查清土地與建物能否營業\n\n## 簽約及裝修前先查場所\n\n向房東索取地址、使用執照及現況資料，列出預計經營的業務、面積、設備與營業方式。商業登記的所在地不一定是實際營業場所，登記核准也不代表場所符合土地使用分區、建築、消防或衛生規定。向所在地都計及建管單位詢問營業場所預查方式，餐飲另確認消防、排煙、汙水及食品業者相關要求。\n\n## 確認公寓大廈規約與租約\n\n建築物應依核定使用類組使用。變更使用原則上須申請變更使用執照，一定規模以下的免辦規定由地方主管建築機關訂定。住戶也須依使用執照用途及規約使用專有或約定專用部分，不得任意排放汙染物、惡臭或製造噪音。是否須取得特定同意，應依用途、規約及個案確認。\n\n把查詢結果留存，與房東約定無法合法營業時如何處理押金、解約與裝修費。預查及申請時間依縣市和案件而異，確認前先不要投入大筆裝修費。\n\n## 參考資料\n\n- [臺南市都發局：商業登記與土地使用](https://udweb.tainan.gov.tw/News_Content.aspx?n=17090&s=8845824)\n- [建築法第73條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=73&pcode=D0070109)\n- [公寓大廈管理條例第15條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=D0070118)\n- [公寓大廈管理條例第16條](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=16&pcode=D0070118)\n- [商業登記所在地與營業場所](https://serv.gcis.nat.gov.tw/crm/faqAction.do?id=682&method=faqDetl)\n",
       "target_path": "locales/zh-TW/book/ch12/TW-12-027.md"
     },
     {
@@ -37600,14 +37631,15 @@
         "finance_card_contract_20261220",
         "finance_bank_rate_20261220",
         "finance_apr_20261220",
-        "finance_consumer_law_20261220"
+        "finance_consumer_law_20261220",
+        "bank_card_47_20261231"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
       "eligibility": {},
       "question": "不用信用卡最低還款，不為消費開分期或消費貸；非借不可，先把利息換成年化利率再比",
-      "body": "<!-- TW-ID: TW-05-007 -->\n\n# 信用卡只繳最低金額前先看循環利息與還款方案\n\n## 先確認帳單\n\n每月先看繳款截止日、應繳總額及最低應繳金額。繳足最低金額後，剩餘款項仍可能產生循環信用利息。銀行法規定信用卡循環信用年利率不得超過15%，實際利率依契約及帳單確認。\n\n## 比較還款方式\n\n若無法全額繳清，先聯絡發卡銀行詢問還款方案。比較分期或貸款時，核對總費用年百分率、手續費、期數及總還款金額。不要只比較每月付款額。避免再用借款填補日常缺口，必要時向銀行詢問債務協商管道。\n\n## 參考資料\n\n- [金管會銀行局：信用卡定型化契約範本](https://law.banking.gov.tw/chi/FLAW/PrintFLAW02.aspx?lsid=FL006555)\n- [全國法規資料庫：銀行法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380001)\n- [金管會銀行局：消費者信用交易總費用年百分率計算標準](https://law.banking.gov.tw/Chi/FLAW/PrintFLAW02.aspx?kw=&lsid=FL036733)\n- [金管會：金融消費者保護法](https://law.fsc.gov.tw/LawContent.aspx?id=GL000206)\n",
+      "body": "<!-- TW-ID: TW-05-007 -->\n\n# 信用卡只繳最低金額前先看循環利息與還款方案\n\n## 先確認帳單\n\n看清楚繳款截止日、應繳總額及最低應繳金額。繳足最低金額仍可能就符合計息條件的未清償帳款支付循環信用利息。銀行法規定，自2015年9月1日起，信用卡循環信用年利率不得超過15%。實際利率、起息日及帳款抵充方式依契約與帳單確認。未繳足最低金額可能另有違約金或信用紀錄影響。\n\n## 比較還款方式\n\n無法全額繳清時，先透過卡片背面或銀行官方管道聯絡發卡銀行。比較分期、貸款與原帳款時，核對總費用年百分率、手續費、期數、每期及總還款金額。總費用年百分率依規定計算，未必包含逾期等違約費用，另查提前還款條件。不要只比較每月付款額。\n\n若收入已不足支付必要生活費與還款，先整理各筆債務及收支，向銀行詢問債務協商管道。金融消費爭議可先向業者申訴，對處理結果不服或逾法定期間未獲處理時，依金融消費者保護法規定申請評議。\n\n## 參考資料\n\n- [信用卡定型化契約範本](https://law.banking.gov.tw/chi/FLAW/PrintFLAW02.aspx?lsid=FL006555)\n- [銀行法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380001)\n- [消費者信用交易總費用年百分率計算標準](https://law.banking.gov.tw/Chi/FLAW/PrintFLAW02.aspx?kw=&lsid=FL036733)\n- [金融消費者保護法](https://law.fsc.gov.tw/LawContent.aspx?id=GL000206)\n\n[銀行法第47條之1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=47-1&pcode=G0380001)\n",
       "target_path": "locales/zh-TW/book/ch05/TW-05-007.md"
     },
     {
@@ -37635,14 +37667,15 @@
       "source_ids": [
         "finance_motor_law_20261220",
         "finance_motor_standard_20261220",
-        "finance_auto_contract_20261220"
+        "finance_auto_contract_20261220",
+        "motor_change_20261231"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
       "eligibility": {},
       "question": "三者險買夠：交強險限額全國統一且不高，超出的部分從你自己家裡出",
-      "body": "<!-- TW-ID: TW-05-026 -->\n\n# 投保車險先分清強制險與第三人責任險\n\n## 先確認保障範圍\n\n強制汽車責任保險依規定給付交通事故受害人的傷害醫療、失能或死亡，不包含車輛及其他財物損失。2026年7月1日施行的給付標準，死亡給付每人新臺幣300萬元。事故日期及給付條件會影響適用標準。\n\n## 比較任意險\n\n第三人責任險依契約承保依法應負的傷害及財損責任。詢價時分別核對每人、每事故及財損限額、自負額與除外事項。保額不足時仍可能自行負擔賠償，可依車輛用途及財務狀況評估保障。發生事故先確保人身安全、必要時求救並通知警方及保險公司。\n\n## 參考資料\n\n- [全國法規資料庫：強制汽車責任保險法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390060)\n- [全國法規資料庫：強制汽車責任保險給付標準](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390067)\n- [金管會：自用汽車保險定型化契約範本](https://law.fsc.gov.tw/LawContent.aspx?id=FL047990)\n",
+      "body": "<!-- TW-ID: TW-05-026 -->\n\n# 投保車險先分清強制險與第三人責任險\n\n## 先確認保障範圍\n\n強制汽車責任保險依規定給付交通事故受害人的傷害醫療、失能或死亡，不包含車輛及其他財物損失。給付標準於2026年5月29日修正發布，2026年7月1日施行，死亡給付及第一等級失能給付提高至每人新臺幣300萬元。較早發生的事故須核對當時適用標準，失能給付也須符合等級及審核條件。\n\n## 比較任意險\n\n第三人責任險依契約承保依法應負的傷害及財損責任，傷害保障通常涉及超過強制險給付標準的部分。詢價時分別核對每人、每事故及財損限額、自負額與除外事項。保額不足時仍可能自行負擔賠償，可依車輛用途及財務狀況評估保障。發生事故先確保人身安全，必要時求救，並通知警方及保險公司。\n\n## 參考資料\n\n- [強制汽車責任保險法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390060)\n- [強制汽車責任保險給付標準](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390067)\n- [自用汽車保險定型化契約範本](https://law.fsc.gov.tw/LawContent.aspx?id=FL047990)\n\n[行政院消保處：汽車保險保障範圍提醒](https://cpc.ey.gov.tw/Page/8AC028685E311A7/e5e7988a-ed8c-4603-990e-6445906229ea)\n",
       "target_path": "locales/zh-TW/book/ch05/TW-05-026.md"
     },
     {
