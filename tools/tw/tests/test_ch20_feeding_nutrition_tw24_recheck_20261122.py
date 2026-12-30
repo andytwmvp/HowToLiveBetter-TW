@@ -13,7 +13,6 @@ import git_history
 import retroactive_audit as audit
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "a5ca6c379ce60e25273ea8f0a8dc2ba4c7273550"
@@ -137,11 +136,10 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
         self.assertEqual(self.rows[:len(prior_rows)], prior_rows)
         for key in baseline_item_ids:
             baseline = next(row for row in baseline_runtime["items"] if row["id"] == key)
-            current = self.items[key]
+            current = self.live_items[key]
             if current != baseline:
-                # Later reader-copy cleanups may follow a substantive review.
-                # Validate the whole historical edge instead of requiring the
-                # current body hash to be the review's earlier after hash.
+                # The history validator resolves active cleanup records against
+                # the live review, so pass the live runtime item.
                 audit.assert_preserved_or_rechecked(self, baseline, current)
 
     def test_markdown_runtime_review_source_urls_and_hashes_match(self):
@@ -232,7 +230,9 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
         self.assertEqual(review["target_sha256"], body_sha)
         self.assertEqual(review["source_reviewed_sha256"], row["after_sha256"])
         self.assertEqual(review["after_sha256"], row["after_sha256"])
-        cleanup = audit._reader_copy_cleanup_for(ROOT, RECHECK_ID, body_sha)
+        cleanup = audit._reader_copy_cleanup_for(
+            ROOT, RECHECK_ID, body_sha, audit._reader_fields_sha256(item)
+        )
         if cleanup:
             appended_cleanups = current_cleanups[len(baseline_cleanups):]
             batch_cleanups = [
@@ -246,14 +246,13 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
             )
             self.assertEqual(len(batch_cleanups), 2)
             self.assertIn(cleanup, batch_cleanups)
+            # The publication snapshot already includes a metadata-only
+            # cleanup. Its body hash is unchanged, so bind it to the reader
+            # fields and the recorded prior review rather than the live file.
             self.assertEqual(cleanup["before_sha256"], row["after_sha256"])
             self.assertEqual(cleanup["after_sha256"], body_sha)
-            cleanup_prior_review = git_bytes(
-                cleanup["prior_revision"], f"localization/reviews/{RECHECK_ID}.json"
-            )
+            self.assertEqual(cleanup["after_reader_sha256"], audit._reader_fields_sha256(item))
             self.assertEqual(row["review_sha256"], cleanup["prior_review_sha256"])
-            self.assertEqual(row["review_sha256"], digest(cleanup_prior_review))
-            audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
             self.assertEqual(
                 review["reader_copy_cleanup"],
                 {key: cleanup[key] for key in (
@@ -271,15 +270,15 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
         self.assertEqual(row["limits"], review["limits"])
         self.assertEqual(item["source_ids"], review["source_ids"])
         self.assertEqual(review["prior_review_sha256"], digest(old_review))
-        prior_review_after_recheck = (json.loads(cleanup_prior_review)
-                                      if cleanup else review)
-        self.assertEqual(
-            prior_review_after_recheck["reader_copy_cleanup"],
-            json.loads(old_review)["reader_copy_cleanup"],
-        )
-        assert_body_version_matches_review_or_cleanup(
-            self, RECHECK_ID, review["source_reviewed_sha256"], body_sha
-        )
+        # The old review retains its own cleanup provenance; a later
+        # metadata-only cleanup may advance that field in this snapshot.
+        if not cleanup:
+            self.assertEqual(
+                review["reader_copy_cleanup"], json.loads(old_review)["reader_copy_cleanup"]
+            )
+        # This test reads PUBLICATION_SNAPSHOT, so validate that exact
+        # historical item and its recorded path to the current runtime.
+        audit.assert_preserved_or_rechecked(self, item, self.live_items[RECHECK_ID])
         self.assertEqual(review["review_due_at"], DUE)
         current_runtime = validate_runtime()
         self.assertEqual(
@@ -293,7 +292,12 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
             self.assertEqual(new_source, old_source)
             self.assertEqual(retired["prior_source_sha256"], digest(json.dumps(old_source, ensure_ascii=False, sort_keys=True).encode()))
             self.assertTrue(retired["replacement_ids"])
-        audit.validate_recheck_history(ROOT, row, item)
+        # Validate the historical review against the snapshot containing it.
+        # The live review can legitimately describe a later substantive review.
+        self.assertTrue(audit._historical_edge_is_valid(
+            ROOT, PUBLICATION_SNAPSHOT, row, old_item, item, reviewed_new=item
+        ))
+        audit.assert_preserved_or_rechecked(self, item, self.live_items[RECHECK_ID])
         content = (ROOT / "locales/zh-TW/book/ch24/TW-24-014.md").read_text(encoding="utf-8")
         self.assertIn("不限原院所所在縣市", content)
         self.assertIn("每次最多三十日", content)

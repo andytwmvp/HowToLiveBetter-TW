@@ -108,7 +108,7 @@ class MedicalCareP1RecheckTests(unittest.TestCase):
 
     def test_taiwan_specific_claims_and_statistical_limits_remain_explicit(self):
         items = {row["id"]: row for row in validate_runtime()["items"]}
-        ltc = items["TW-17-007"]["body"]
+        ltc = snapshot_before_later_review(self, "TW-17-007", "2026-11-01")["item"]["body"]
         pressure = items["TW-17-008"]["body"]
         triage = items["TW-24-007"]["body"]
         exercise = items["TW-16-014"]["body"]
