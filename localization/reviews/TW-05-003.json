@@ -1,60 +1,62 @@
 {
   "id": "TW-05-003",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch05/TW-05-003.md",
-  "target_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
-  "source_reviewed_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
-  "before_sha256": null,
-  "after_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
-  "source_bundle_path": "localization/tw-edition/sources/household-finance-20261220.json",
-  "source_bundle_sha256": "f556fe906522946ff5a32f5d73f1004e101a3d430d608296cb78b31542e926b8",
+  "target_sha256": "1da8cebc0f9b42ea5d7740536bd8802729bf87b02dd3cadad8c132b70ce41d96",
+  "source_reviewed_sha256": "1da8cebc0f9b42ea5d7740536bd8802729bf87b02dd3cadad8c132b70ce41d96",
+  "before_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1",
+  "after_sha256": "1da8cebc0f9b42ea5d7740536bd8802729bf87b02dd3cadad8c132b70ce41d96",
+  "source_bundle_path": "localization/tw-edition/sources/rental-permits-deposits-20261231.json",
+  "source_bundle_sha256": "2a35771dac0101aa333eb10f8fa77fb09bf88ee2e4cb0595ba0617a036ef5846",
   "source_checks": [
     {
-      "source_id": "hf_rent",
-      "title": "國土署：中央擴大租金補貼專案計畫",
-      "url": "https://www.nlma.gov.tw/ch/legislation/law&regunu/7243",
-      "claim": "租金補貼須核對戶籍、住宅、所得、租約及其他住宅補助條件。",
-      "supporting_passage": "編者摘要：租金補貼須核對戶籍、住宅、所得、租約及其他住宅補助條件。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關與專業資料。"
+      "source_id": "moi_rental_116_20261231",
+      "title": "內政部：116年度租金補貼受理公告",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=344125&sms=9009",
+      "claim": "116年1月1日9時至12月31日17時受理，舊戶帶入及續約有條件；新規含面積與合法房屋要求。",
+      "supporting_passage": "編者摘要（非逐字引文）：116年1月1日9時至12月31日17時受理，舊戶帶入及續約有條件；新規含面積與合法房屋要求。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
-      "source_id": "hf_rentfaq",
-      "title": "內政部不動產資訊平台：115年度租金補貼問答",
-      "url": "https://pip.moi.gov.tw/Publicize/Info/B1020?n=%E5%95%8F%E8%88%87%E7%AD%94&y=115",
-      "claim": "年度申請及社會住宅、包租代管分別依公告辦理，可由地方政府及官方平台查詢。",
-      "supporting_passage": "編者摘要：年度申請及社會住宅、包租代管分別依公告辦理，可由地方政府及官方平台查詢。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關與專業資料。"
+      "source_id": "nlma_rental_portal_20261231",
+      "title": "內政部國土管理署：中央擴大租金補貼專區",
+      "url": "https://has.nlma.gov.tw/house300e/",
+      "claim": "提供租金補貼申請與進度查詢入口，資格及文件依年度公告。",
+      "supporting_passage": "編者摘要（非逐字引文）：提供租金補貼申請與進度查詢入口，資格及文件依年度公告。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "補入116年度受理期間、合法房屋與面積限制及舊戶續約銜接。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個人資格、稅負及契約給付需依實際資料確認。"
+    "實際資格、法律責任及程序依個案與適用日期確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "9c7014507be35b6fd358c1263780f11698881f78abe201f5be9b7ddd3c12d522",
   "source_ids": [
-    "hf_rent",
-    "hf_rentfaq"
+    "moi_rental_116_20261231",
+    "nlma_rental_portal_20261231"
   ],
-  "frequency_assessment": "本篇為制度與決策說明，未使用個人發生率推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "稅務、法律及金融實務仍待相應專業審閱。"
+    "實際資格、法律責任及程序依個案與適用日期確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "依主題之稅務、法律與金融實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及住宅或商業行政實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "7e242ebe3760821cf346979268ccade9253c7a6e737c50924b5e5203e57f6e5f",
@@ -69,9 +71,37 @@
   },
   "cost_time_benefit_assessment": "依個人資格、預算與實際費用評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行規定及個案適用條件查核。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及年度公告；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [
+    {
+      "id": "hf_rent",
+      "disposition": "replaced",
+      "reason": "改用116年度公告及現行申請入口，保留舊年度來源供追溯。",
+      "replacement_ids": [
+        "moi_rental_116_20261231",
+        "nlma_rental_portal_20261231"
+      ],
+      "prior_source_sha256": "1e6a9fdf0e349a0f15b8aaaae13424035febfdf82274dbf1eaef30ef79957c8f"
+    },
+    {
+      "id": "hf_rentfaq",
+      "disposition": "replaced",
+      "reason": "改用116年度公告及現行申請入口，保留舊年度來源供追溯。",
+      "replacement_ids": [
+        "moi_rental_116_20261231",
+        "nlma_rental_portal_20261231"
+      ],
+      "prior_source_sha256": "2da176cfdf729b78d4fa0c411114085fa247d66a72d376601bec99ad86d0c282"
+    }
+  ],
+  "prior_revision": "26810f538ce4c010f64d7669371490b8b6de25f2",
+  "prior_review_sha256": "9226185b4bcfce036d42015994686c8d2ac8db51b552ce59d522bc4efbb0c8f1",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "d6f2513b5b0b79393489f2ccd4b7f55e8d000a115e423151f0718bc4a1c74ef1"
 }
