@@ -60,6 +60,7 @@ class ReaderCopyTaiwanTerms20261206Tests(unittest.TestCase):
         items = {item["id"]: item for item in runtime["items"]}
         before = base_items[ITEM_ID]
         current = items[ITEM_ID]
+        review_revision = None
 
         base_register = json.loads(git_bytes(
             BASE_REVISION, "localization/retroactive-review-register-20261019.json"
@@ -77,6 +78,13 @@ class ReaderCopyTaiwanTerms20261206Tests(unittest.TestCase):
         self.assertEqual(current_rows[len(base_rows):len(base_rows) + len(rows)], rows)
 
         record = rows[0]
+        head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
+        review_revision = audit._history_register_revision_index(ROOT, head)[
+            audit._register_record_signature("reader_copy_cleanups", record)
+        ]
+        snapshot = json.loads(git_bytes(review_revision, "localization/tw-edition/runtime.json"))
+        current = next(item for item in snapshot["items"] if item["id"] == ITEM_ID)
+        audit.assert_preserved_or_rechecked(self, current, items[ITEM_ID])
         self.assertEqual(record["edits"], [{
             "field": "question",
             "from": OLD_QUESTION,
@@ -84,19 +92,20 @@ class ReaderCopyTaiwanTerms20261206Tests(unittest.TestCase):
             "occurrences": 1,
         }])
         self.assertTrue(audit.documented_reader_item_cleanup(before, current, record))
-        audit.validate_reader_copy_cleanup_history(ROOT, record, current)
+        audit.validate_reader_copy_cleanup_history(ROOT, record, current, snapshot_revision=review_revision)
         self.assertEqual(current["question"], NEW_QUESTION)
         self.assertEqual(current["title"], before["title"])
         self.assertEqual(current["body"], before["body"])
         self.assertEqual(current["source_ids"], before["source_ids"])
         self.assertEqual(
-            (ROOT / current["target_path"]).read_text(encoding="utf-8"), current["body"]
+            git_bytes(review_revision, current["target_path"]).decode("utf-8"), current["body"]
         )
         self.assertNotIn("跨省", current["question"])
 
         prior_review_bytes = git_bytes(BASE_REVISION, f"localization/reviews/{ITEM_ID}.json")
         prior_review = json.loads(prior_review_bytes)
-        review = load_json(f"localization/reviews/{ITEM_ID}.json")
+        review = (json.loads(git_bytes(review_revision, f"localization/reviews/{ITEM_ID}.json"))
+                  if review_revision else load_json(f"localization/reviews/{ITEM_ID}.json"))
         digest = sha256(current["body"].encode("utf-8"))
         self.assertEqual(record["before_sha256"], digest)
         self.assertEqual(record["after_sha256"], digest)

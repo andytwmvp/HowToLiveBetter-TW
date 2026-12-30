@@ -1,11 +1,11 @@
 {
   "id": "TW-19-021",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；非獨立律師、醫師或勞動保險專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-25",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch19/TW-19-021.md",
-  "target_sha256": "098e62e76e05e9b10f35d08383e74af5451a3d874de2b173dd8a1fb2b7f1c8d6",
+  "target_sha256": "a79506fa1320802b65f1c90e8d38099d1b10c01279ba3587f47f5e3e94f1ca43",
   "source_checks": [
     {
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
@@ -37,10 +37,10 @@
     },
     {
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
-      "claim": "就業保險第5、6、11條適用身分與雇主申報。",
-      "supporting_passage": "編者摘要（非逐字引文）：就業保險法第5、6、11條列被保險人範圍、排除條件及雇主申報，不由普通勞保人數門檻決定全部資格。",
-      "accessed_at": "2026-10-25",
-      "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+      "claim": "就保法規定受僱投保及失業給付條件，並區分2027年施行之修正。",
+      "supporting_passage": "編者摘要（非逐字引文）：第5條規範受僱資格與排除，第11、18、20、25條規範失業及提早就業給付與認定；2026年12月2日公布之修正自2027年1月1日施行。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "核對全國法規資料庫現行及歷史條文、施行日期。"
     },
     {
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
@@ -69,23 +69,94 @@
       "supporting_passage": "編者摘要（非逐字引文）：健保署說明在APP首頁進入健保櫃檯，再選「在保資料總覽」可看到目前投保單位、投保金額、欠費及電子繳款設定。",
       "accessed_at": "2026-10-25",
       "retrieval_method": "直接讀取主管機關指定HTML正文，核對服務／給付主張及來源頁標示的限制。"
+    },
+    {
+      "source_id": "employment_insurance_age_faq_20261230",
+      "url": "https://www.mol.gov.tw/media/pvoj102c/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%96%B0%E5%88%B6q-a.pdf#page=13",
+      "claim": "第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+      "supporting_passage": "編者摘要（非逐字引文）：第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+    },
+    {
+      "source_id": "employment_insurance_grade_order_20261230",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032224/ch08/type3/gov82/num19/Eg.pdf",
+      "claim": "2026年12月3日公報發布就業保險投保薪資分級表，2027年1月1日施行；一般級距上限50,600元，與勞保分開。",
+      "supporting_passage": "編者摘要（非逐字引文）：2026年12月3日公報發布就業保險投保薪資分級表，2027年1月1日施行；一般級距上限50,600元，與勞保分開。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+    },
+    {
+      "source_id": "employment_insurance_effective_order_2026",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+      "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+      "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
     }
   ],
-  "localization_changes": "依臺灣各保險制度分開核對人數門檻、薪資申報及追補；補一般保險調整不得回溯與勞退經查證更正按提繳日或應調整之次月1日起生效的差異，並加入勞保局申訴及健保APP查詢路徑。",
+  "localization_changes": "核對2027年就保與勞保投保薪資分級脫鉤、逕調及後續申報，補充65歲以上納保與已領老年給付排除。",
   "legal_scope": "於2026-10-25直接核對臺灣現行法規及主管機關官方頁面，限於正文列明之條文和行政入口；查閱日不等於法規公布日或生效日，TW-19-021不作個案法律、醫療或給付核定。",
-  "review_method": "逐一讀取指定現行法規條文及對應中央主管機關HTML正文；記錄支持主張、查閱日與讀取方式。人工重算正文SHA-256並同步manifest與runtime。AI摘要及工程檢查不代表法律、醫療、勞動保險專業簽證或正式機關決定。",
+  "review_method": "核對現行與修正前條文、施行令及勞動部問答，區分投保資格、給付與跨年適用。",
   "limits": [
-    "普通勞保、就保、災保、健保及勞退各有身分、薪資基礎與調整規則；薪資項目和追補須主管機關依個案證據判斷。",
-    "勞保局一般保險薪資調整表不能往前追溯；勞退經查證後可溯及法定日期更正，程序不可混用，也不保證損失自動補足。",
-    "無同口徑全國低報案件與受僱者／薪資申報暴露分母；不以投訴數推個人遭遇機率。",
-    "未取得律師或勞動保險專業獨立簽證；未登入使用者帳戶或核對特定雇主個案。"
+    "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+    "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+    "尚待獨立就業保險法律與社會保險專業審閱。"
   ],
-  "source_reviewed_sha256": "fc74472931a78982269008c237507bf6470d5beda0530450c2928fc0b27f1e2d",
+  "source_reviewed_sha256": "a79506fa1320802b65f1c90e8d38099d1b10c01279ba3587f47f5e3e94f1ca43",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v2",
     "before_sha256": "fc74472931a78982269008c237507bf6470d5beda0530450c2928fc0b27f1e2d",
     "after_sha256": "098e62e76e05e9b10f35d08383e74af5451a3d874de2b173dd8a1fb2b7f1c8d6",
     "before_reader_sha256": "16a6bc1f34c67ff3e199164a532813aeb876fac2a188b28d160761d777812823",
     "after_reader_sha256": "688aa106d821f6068091bf57b1ffc50ba2a296985e0e0e5e11bc60feffb02974"
-  }
+  },
+  "before_sha256": "098e62e76e05e9b10f35d08383e74af5451a3d874de2b173dd8a1fb2b7f1c8d6",
+  "after_sha256": "a79506fa1320802b65f1c90e8d38099d1b10c01279ba3587f47f5e3e94f1ca43",
+  "source_ids": [
+    "ch19_labor_insurance",
+    "ch19_pension_continuity",
+    "nhiact",
+    "injurycoverage",
+    "ch19_employment_coverage",
+    "ch19_lsa",
+    "bli_wage_insurance_reporting_20261025",
+    "bli_personal_insurance_pension_query_20261025",
+    "nhi_counter_enrollment_record_20261025",
+    "employment_insurance_age_faq_20261230",
+    "employment_insurance_grade_order_20261230",
+    "employment_insurance_effective_order_2026"
+  ],
+  "frequency_assessment": "行政核付件數無符合資格人口分母，不能推算個人失業或獲領機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+    "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+    "尚待獨立就業保險法律與社會保險專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "needed": [
+      "就業保險法律",
+      "社會保險"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "employment_insurance_effective_order_2026",
+      "published_at": "2026-12-02",
+      "effective_at": "2027-01-01",
+      "scope": "12月16日行政院令指定施行日；就保資格與給付規定。"
+    }
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
+  "source_bundle_sha256": "2f7ac949de4ae2e80635f2dab083551c1f034046d83e44dfbbf6d616c464470b",
+  "prior_revision": "3ebc7ac947698370f431628c558d173694583ae9",
+  "prior_review_sha256": "2da8eb64331864d4edcaaee8366fcc2cebea6787e44fec2d5b79895d095b6687",
+  "prior_reviewed_at": "2026-10-25",
+  "prior_review_due_at": "2027-01-31",
+  "prior_source_reviewed_sha256": "fc74472931a78982269008c237507bf6470d5beda0530450c2928fc0b27f1e2d"
 }

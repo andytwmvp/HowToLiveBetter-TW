@@ -105905,6 +105905,856 @@
       "source_bundle_path": "localization/tw-edition/sources/employment-insurance-transition-20261230.json",
       "source_bundle_sha256": "4385a3c1e9df3df36cfb62382ad6e67c6a25c0d9497498050abea008158fa525",
       "source_reviewed_sha256": "4eb50bfdc8876aa73f6f64c55bab01e8746418d1bf90b0a4e7ed1845885efb6e"
+    },
+    {
+      "id": "TW-07-018",
+      "title": "離職後分開查健保、就保、勞保與勞退，國民年金不是任選的替代品",
+      "before_sha256": "9f46dd0ca5a2ba849afe6d1c46affd43b29700672af4dc457975abc07f82f03d",
+      "after_sha256": "34bf8e716d16fb1f972ad4f37503e3a3bede0572ea3073d317c100669fb300fa",
+      "prior_revision": "3ebc7ac947698370f431628c558d173694583ae9",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c2b52a960c19d5ba9b8a83a6a4d4a8423a06f1f1ec607ce080943861699d821f",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "efebee6f4c803d541fcce116c501151cf0875bda6fe329c1719d41925330e625",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "分開離職後各制度，補充2027年就保年齡上限取消、已領老年給付排除及在職逕加保與新到職申報的差別。",
+      "frequency_assessment": "行政核付件數無符合資格人口分母，不能推算個人失業或獲領機率。",
+      "changes": "分開離職後各制度，補充2027年就保年齡上限取消、已領老年給付排除及在職逕加保與新到職申報的差別。",
+      "source_ids": [
+        "ch07_nationalpension",
+        "ch07_retirement",
+        "bli_employment_insurance_law_current",
+        "nhi_class_priority_2025",
+        "bli_labor_continuation_15y_2025",
+        "bli_labor_continuation_rules",
+        "employment_insurance_age_faq_20261230",
+        "employment_insurance_effective_order_2026"
+      ],
+      "previous_source_ids": [
+        "ch07_nationalpension",
+        "ch07_retirement",
+        "bli_employment_insurance_law_current",
+        "nhi_class_priority_2025",
+        "bli_labor_continuation_15y_2025",
+        "bli_labor_continuation_rules"
+      ],
+      "new_source_ids": [
+        "employment_insurance_age_faq_20261230",
+        "employment_insurance_effective_order_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch07_nationalpension",
+        "ch07_retirement",
+        "bli_employment_insurance_law_current",
+        "nhi_class_priority_2025",
+        "bli_labor_continuation_15y_2025",
+        "bli_labor_continuation_rules"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.bli.gov.tw/0013590.html",
+          "claim": "國保按年齡、戶籍、其他保險及排除條件判斷。",
+          "supporting_passage": "編者摘要（非逐字引文）：原則25歲至未滿65歲、在臺設戶籍且未參加其他法定社會保險者，依國民年金法及已領老年給付等排除條件核定；不是所有離職者均可自由選擇參加。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "已核對主管機關、法規資料庫或服務提供機構的指定HTML正文；查閱日不等於發布或施行日，未讀附件不作細項依據。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0012942.htm",
+          "claim": "離職後應保留並查詢勞工退休金（勞退）個人專戶提繳資料；專戶不是可任意提領的失業生活費。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞工退休金新制個人專戶金額屬於勞工，可依法查詢；不是離職即歸零或可隨時提領的帳戶。預估試算不等於實際核發，且與勞保老年給付不同。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "已核對主管機關、法規資料庫或服務提供機構的指定HTML正文；查閱日不等於發布或施行日，未讀附件不作細項依據。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
+          "claim": "就保法規定受僱投保及失業給付條件，並區分2027年施行之修正。",
+          "supporting_passage": "編者摘要（非逐字引文）：第5條規範受僱資格與排除，第11、18、20、25條規範失業及提早就業給付與認定；2026年12月2日公布之修正自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "核對全國法規資料庫現行及歷史條文、施行日期。"
+        },
+        {
+          "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
+          "claim": "健保離職後按法定身分順位接續，不任選類別。",
+          "supporting_passage": "編者摘要（非逐字引文）：健保署頁面更新日期為2025-11-20，列投保類別與眷屬條件；離職後依實際身分及法定順位接續。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取健保署投保身分與資格頁，核對類別、眷屬和頁面日期。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0005059.htm",
+          "claim": "資遣續保有特定事由、年資和期限。",
+          "supporting_passage": "編者摘要（非逐字引文）：符合被裁減資遣等法定事由、勞保年資合計滿15年且未達老年給付條件者，可依規定在期限內申請續保；不是所有待業者適用。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取勞保局被裁減資遣續保頁，核對適用事由、年資和期限。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0005488.html",
+          "claim": "續保生效日期依專屬辦法辦理。",
+          "supporting_passage": "編者摘要（非逐字引文）：相關辦法規定續保申請、效力起算及保險給付處理；不能把資遣續保擴張為一般離職續保。 本摘要限於本篇所述對象、適用條件及查閱日期。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "核對勞保局列示續保辦法及申請時點說明；不把未讀附件擴張為個案結論。"
+        },
+        {
+          "source_id": "employment_insurance_age_faq_20261230",
+          "url": "https://www.mol.gov.tw/media/pvoj102c/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%96%B0%E5%88%B6q-a.pdf#page=13",
+          "claim": "第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+          "supporting_passage": "編者摘要（非逐字引文）：第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        },
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+          "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "12月16日行政院令指定施行日；就保資格與給付規定。"
+        }
+      ],
+      "limits": [
+        "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+        "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+        "尚待獨立就業保險法律與社會保險專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "就業保險法律",
+          "社會保險"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-07-018.json",
+      "review_sha256": "fcee007e0a930486735388bcaaea1c373f8231f2bff5754190a17511bb37d438",
+      "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
+      "source_bundle_sha256": "2f7ac949de4ae2e80635f2dab083551c1f034046d83e44dfbbf6d616c464470b",
+      "source_reviewed_sha256": "34bf8e716d16fb1f972ad4f37503e3a3bede0572ea3073d317c100669fb300fa"
+    },
+    {
+      "id": "TW-19-019",
+      "title": "換工作時分開核對勞保、就保、健保與勞退",
+      "before_sha256": "8fec3c8713951bf03fd603804b6c2d7779987fb98bf9c50aa0a2483a8d873d66",
+      "after_sha256": "ce5c44f4b3985493d93d81310732855f94ff560c9a284d220f3f25a5c4d7f44c",
+      "prior_revision": "3ebc7ac947698370f431628c558d173694583ae9",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "35ab051d441672534c91cc1ce422e6fcc1a0f797a17d819060d7829dfdd6abf5",
+      "prior_reviewed_at": "2026-10-26",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "8fec3c8713951bf03fd603804b6c2d7779987fb98bf9c50aa0a2483a8d873d66",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對換工作與持續受僱者的就保年齡修法，區分逕加保、新到職申報及給付資格。",
+      "frequency_assessment": "行政核付件數無符合資格人口分母，不能推算個人失業或獲領機率。",
+      "changes": "核對換工作與持續受僱者的就保年齡修法，區分逕加保、新到職申報及給付資格。",
+      "source_ids": [
+        "ch19_pension_continuity",
+        "ch19_labor_insurance",
+        "ch19_employment_coverage",
+        "nhi_person_enrollment_order_2024",
+        "employment_insurance_age_faq_20261230",
+        "employment_insurance_effective_order_2026"
+      ],
+      "previous_source_ids": [
+        "ch19_pension_continuity",
+        "ch19_labor_insurance",
+        "ch19_employment_coverage",
+        "nhi_person_enrollment_order_2024"
+      ],
+      "new_source_ids": [
+        "employment_insurance_age_faq_20261230",
+        "employment_insurance_effective_order_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch19_pension_continuity",
+        "ch19_labor_insurance",
+        "ch19_employment_coverage",
+        "nhi_person_enrollment_order_2024"
+      ],
+      "source_checks": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020",
+          "claim": "勞退個人專戶、到離職提繳起訖及七日內辦理異動通知是三件不同規則。",
+          "supporting_passage": "編者摘要（非逐字引文）：雇主按月提繳到勞工個人專戶；提繳自到職日起至離職當日止，雇主於相關異動日起七日內通知勞保局，且前後實際提繳年資可以依法合併。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取全國法規資料庫現行勞工退休金條例第6、16、18及24條，核對個人專戶、起訖日期、申報期限與年資合併規則。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "claim": "勞保適用勞工的加退保申報日影響效力起訖，重新加保後原有年資依法併計。",
+          "supporting_passage": "編者摘要（非逐字引文）：符合勞保條例第6條的勞工由投保單位辦理；到職當日申報時自該日生效，遲於到職日申報者原則上自通知翌日起算，退保後再次參保的保險年資依法併計。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取全國法規資料庫勞工保險條例第6、11及12條，並交叉核對勞保局現行條文頁及2026-01-21修正日期。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
+          "claim": "就保法規定受僱投保及失業給付條件，並區分2027年施行之修正。",
+          "supporting_passage": "編者摘要（非逐字引文）：第5條規範受僱資格與排除，第11、18、20、25條規範失業及提早就業給付與認定；2026年12月2日公布之修正自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "核對全國法規資料庫現行及歷史條文、施行日期。"
+        },
+        {
+          "url": "https://www.nhi.gov.tw/ch/cp-7244-12ae4-2618-1.html",
+          "claim": "轉換工作時健保依投保順位銜接，待業者應核對職業工會／農漁會會員、眷屬及戶籍地公所等適用身分。",
+          "supporting_passage": "編者摘要（非逐字引文）：健保署頁面2024年1月更新，列出受僱工作單位、具符合規定的職業工會／農會／漁會會員資格者、可依法依附的配偶或直系血親，以及上述身分均不適用時由戶籍地公所等順位；轉換工作期間須維持適法投保。",
+          "accessed_at": "2026-10-26",
+          "retrieval_method": "直接讀取健保署「人員投保申辦」現行服務頁，核對頁面更新日期、職業工會／農漁會會員條件與各身分投保先後，不採用舊新聞頁的過時申辦路徑。"
+        },
+        {
+          "source_id": "employment_insurance_age_faq_20261230",
+          "url": "https://www.mol.gov.tw/media/pvoj102c/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%96%B0%E5%88%B6q-a.pdf#page=13",
+          "claim": "第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+          "supporting_passage": "編者摘要（非逐字引文）：第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        },
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+          "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "12月16日行政院令指定施行日；就保資格與給付規定。"
+        }
+      ],
+      "limits": [
+        "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+        "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+        "尚待獨立就業保險法律與社會保險專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "就業保險法律",
+          "社會保險"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-19-019.json",
+      "review_sha256": "1aae3beaab2bdc27ee9b99f2305556d733f36df672c52105eb618200d0cb5a13",
+      "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
+      "source_bundle_sha256": "2f7ac949de4ae2e80635f2dab083551c1f034046d83e44dfbbf6d616c464470b",
+      "source_reviewed_sha256": "ce5c44f4b3985493d93d81310732855f94ff560c9a284d220f3f25a5c4d7f44c"
+    },
+    {
+      "id": "TW-19-021",
+      "title": "漏保或薪資低報分制度查核，補申報與損失請求不是同一件事",
+      "before_sha256": "098e62e76e05e9b10f35d08383e74af5451a3d874de2b173dd8a1fb2b7f1c8d6",
+      "after_sha256": "a79506fa1320802b65f1c90e8d38099d1b10c01279ba3587f47f5e3e94f1ca43",
+      "prior_revision": "3ebc7ac947698370f431628c558d173694583ae9",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2da8eb64331864d4edcaaee8366fcc2cebea6787e44fec2d5b79895d095b6687",
+      "prior_reviewed_at": "2026-10-25",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "fc74472931a78982269008c237507bf6470d5beda0530450c2928fc0b27f1e2d",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對2027年就保與勞保投保薪資分級脫鉤、逕調及後續申報，補充65歲以上納保與已領老年給付排除。",
+      "frequency_assessment": "行政核付件數無符合資格人口分母，不能推算個人失業或獲領機率。",
+      "changes": "核對2027年就保與勞保投保薪資分級脫鉤、逕調及後續申報，補充65歲以上納保與已領老年給付排除。",
+      "source_ids": [
+        "ch19_labor_insurance",
+        "ch19_pension_continuity",
+        "nhiact",
+        "injurycoverage",
+        "ch19_employment_coverage",
+        "ch19_lsa",
+        "bli_wage_insurance_reporting_20261025",
+        "bli_personal_insurance_pension_query_20261025",
+        "nhi_counter_enrollment_record_20261025",
+        "employment_insurance_age_faq_20261230",
+        "employment_insurance_grade_order_20261230",
+        "employment_insurance_effective_order_2026"
+      ],
+      "previous_source_ids": [
+        "ch19_labor_insurance",
+        "ch19_pension_continuity",
+        "nhiact",
+        "injurycoverage",
+        "ch19_employment_coverage",
+        "ch19_lsa",
+        "bli_wage_insurance_reporting_20261025",
+        "bli_personal_insurance_pension_query_20261025",
+        "nhi_counter_enrollment_record_20261025"
+      ],
+      "new_source_ids": [
+        "employment_insurance_age_faq_20261230",
+        "employment_insurance_grade_order_20261230",
+        "employment_insurance_effective_order_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch19_labor_insurance",
+        "ch19_pension_continuity",
+        "nhiact",
+        "injurycoverage",
+        "ch19_employment_coverage",
+        "ch19_lsa",
+        "bli_wage_insurance_reporting_20261025",
+        "bli_personal_insurance_pension_query_20261025",
+        "nhi_counter_enrollment_record_20261025"
+      ],
+      "source_checks": [
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001",
+          "claim": "普通勞保第6至8條的人數分類、續保及第72條雇主漏保低報責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞保條例第6、8條的5人門檻限列舉單位，第7條已加保後人數下降仍須續保；第72條另定漏保低報罰鍰及勞工損失賠償。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020",
+          "claim": "勞退第14至16、21、31條提繳工資、調整及查證更正追溯。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞退第14、15條依工資與分級表申報；經查證申報不實或漏調整可更正，並依條文溯自提繳日或應調整次月一日。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060001",
+          "claim": "健保法第20、21條受僱者投保金額及法定比較下限。",
+          "supporting_passage": "編者摘要（非逐字引文）：健保法第20、21條列受僱者按薪資所得申報和調整期限；除最高級外不得低於法定比較基礎。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031",
+          "claim": "逐項核對災保法第6、12、13、28、37、36至43、49至53及90條在本篇主張範圍內的納保、給付、請求期間與雇主責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：現行條文列明第6條強制納保類別、第12至13條申報與效力、第28條未申報期間薪資級距及無證明按第一級計算、第37條5年現金給付期間、第36條追繳與第90條特定死亡失能差額。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
+          "claim": "就保法規定受僱投保及失業給付條件，並區分2027年施行之修正。",
+          "supporting_passage": "編者摘要（非逐字引文）：第5條規範受僱資格與排除，第11、18、20、25條規範失業及提早就業給付與認定；2026年12月2日公布之修正自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "核對全國法規資料庫現行及歷史條文、施行日期。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "claim": "本篇逐項核對勞基法第14、59至61條的適用範圍；不混同不同請求權。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞基法第59條列雇主職災失能、死亡補償；第61條受領補償權自得受領日起2年；第14條限於具體終止事由及期間。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取全國法規資料庫現行法規及本篇相關條文，逐項核對條文範圍和效力。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0018662.html",
+          "claim": "一般勞、就、災保薪資調整不可往前追溯；漏保低報可按具體事證申訴，匿名者無法收到查處結果。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞保局把一般調整表效力定在送達次月1日且不可往前追；申訴須列單位聯絡資料與出勤薪資等事證，匿名案件則無法回覆查處結果。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取主管機關指定HTML正文，核對服務／給付主張及來源頁標示的限制。"
+        },
+        {
+          "url": "https://www.bli.gov.tw/0012986.html",
+          "claim": "e化服務可查個人勞保投保年資與詳細資料、給付資料及勞退提繳異動和個人專戶。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞保局流程頁列投保年資、詳細投保資料、保險給付、勞退提繳異動與個人專戶等查詢選項，需先用頁列憑證方式登入；本輪未登入個人帳戶。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取主管機關指定HTML正文，核對服務／給付主張及來源頁標示的限制。"
+        },
+        {
+          "url": "https://www.nhi.gov.tw/ch/np-4107-1.html",
+          "claim": "健保快易通APP「健保櫃檯→在保資料總覽」可查目前在保資料、單位、投保金額及欠費資訊。",
+          "supporting_passage": "編者摘要（非逐字引文）：健保署說明在APP首頁進入健保櫃檯，再選「在保資料總覽」可看到目前投保單位、投保金額、欠費及電子繳款設定。",
+          "accessed_at": "2026-10-25",
+          "retrieval_method": "直接讀取主管機關指定HTML正文，核對服務／給付主張及來源頁標示的限制。"
+        },
+        {
+          "source_id": "employment_insurance_age_faq_20261230",
+          "url": "https://www.mol.gov.tw/media/pvoj102c/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%96%B0%E5%88%B6q-a.pdf#page=13",
+          "claim": "第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+          "supporting_passage": "編者摘要（非逐字引文）：第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        },
+        {
+          "source_id": "employment_insurance_grade_order_20261230",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032224/ch08/type3/gov82/num19/Eg.pdf",
+          "claim": "2026年12月3日公報發布就業保險投保薪資分級表，2027年1月1日施行；一般級距上限50,600元，與勞保分開。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月3日公報發布就業保險投保薪資分級表，2027年1月1日施行；一般級距上限50,600元，與勞保分開。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        },
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+          "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "12月16日行政院令指定施行日；就保資格與給付規定。"
+        }
+      ],
+      "limits": [
+        "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+        "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+        "尚待獨立就業保險法律與社會保險專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "就業保險法律",
+          "社會保險"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-19-021.json",
+      "review_sha256": "ff517f820b697c5d46e9c266aae001a5a682dfb2caa5b9c18f87fa4a7f3cd252",
+      "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
+      "source_bundle_sha256": "2f7ac949de4ae2e80635f2dab083551c1f034046d83e44dfbbf6d616c464470b",
+      "source_reviewed_sha256": "a79506fa1320802b65f1c90e8d38099d1b10c01279ba3587f47f5e3e94f1ca43"
+    },
+    {
+      "id": "TW-29-003",
+      "title": "失業後先確認生活開支、健保與失業給付",
+      "before_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9",
+      "after_sha256": "dacd84f3910580405a5acd459555b1e77aa2940dad939e81f091f7c7bf67af62",
+      "prior_revision": "3ebc7ac947698370f431628c558d173694583ae9",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "259512d852ebc03405cdba32bcc53bc64128466aadfaeb4d6ad3bd981aa59329",
+      "prior_reviewed_at": "2026-12-28",
+      "prior_review_due_at": "2027-03-28",
+      "prior_source_reviewed_sha256": "cf9f835cd7edfd111dd636f50fa026f1c027f13f1fcd724048df53ffb1c779a9",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充提早就業獎助新舊比例及條件，核對65歲加保上限取消與老年給付排除。",
+      "frequency_assessment": "行政核付件數無符合資格人口分母，不能推算個人失業或獲領機率。",
+      "changes": "補充提早就業獎助新舊比例及條件，核對65歲加保上限取消與老年給付排除。",
+      "source_ids": [
+        "job_old_20261228",
+        "job_order_20261228",
+        "loss_job11",
+        "loss_job25",
+        "nhi_job_20261228",
+        "employment_insurance_age_faq_20261230",
+        "employment_insurance_effective_order_2026",
+        "employment_insurance_comparison_2026"
+      ],
+      "previous_source_ids": [
+        "job_old_20261228",
+        "job_order_20261228",
+        "loss_job11",
+        "loss_job25",
+        "nhi_job_20261228"
+      ],
+      "new_source_ids": [
+        "employment_insurance_age_faq_20261230",
+        "employment_insurance_effective_order_2026",
+        "employment_insurance_comparison_2026"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "job_old_20261228",
+        "job_order_20261228",
+        "loss_job11",
+        "loss_job25",
+        "nhi_job_20261228",
+        "employment_insurance_comparison_2026"
+      ],
+      "source_checks": [
+        {
+          "source_id": "job_old_20261228",
+          "title": "就業保險法修正前條文",
+          "url": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=N0050021",
+          "claim": "修正前第11、25條規定非自願離職、年資、求職登記與十四日認定程序。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：修正前第11、25條規定非自願離職、年資、求職登記與十四日認定程序。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "job_order_20261228",
+          "title": "臺北市勞動局：就業保險法施行日期",
+          "url": "https://bola.gov.taipei/News_Content.aspx?n=F65A35B6C49FBD8A&s=9794A6B104353923&sms=08A9B80C1E219522",
+          "claim": "2026年12月2日修正之部分條文自2027年1月1日施行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：2026年12月2日修正之部分條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "loss_job11",
+          "title": "就業保險法第11條：失業給付資格",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=N0050021",
+          "claim": "現行非自願離職、就保年資與求職條件；2027年修正施行前適用現行規定。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：現行非自願離職、就保年資與求職條件；2027年修正施行前適用現行規定。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "loss_job25",
+          "title": "就業保險法第25條：失業認定程序",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=25&pcode=N0050021",
+          "claim": "現行求職登記十四日及補件程序；修正條文自2027年1月1日施行。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：現行求職登記十四日及補件程序；修正條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "nhi_job_20261228",
+          "title": "健保署：離職後健保投保方式",
+          "url": "https://www.nhi.gov.tw/ch/sp-qanda-form-1.html?QuestionNo=8089",
+          "claim": "離職後依適法身分投保，無其他適用身分或可依附對象時至戶籍地公所。",
+          "supporting_passage": "編者依來源相關段落整理之語意摘要：離職後依適法身分投保，無其他適用身分或可依附對象時至戶籍地公所。",
+          "accessed_at": "2026-12-28",
+          "retrieval_method": "直接閱讀來源相關內容，核對具體主張及適用範圍。"
+        },
+        {
+          "source_id": "employment_insurance_age_faq_20261230",
+          "url": "https://www.mol.gov.tw/media/pvoj102c/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%96%B0%E5%88%B6q-a.pdf#page=13",
+          "claim": "第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+          "supporting_passage": "編者摘要（非逐字引文）：第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        },
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+          "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+        },
+        {
+          "source_id": "employment_insurance_comparison_2026",
+          "url": "https://www.mol.gov.tw/media/edtfjmdv/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E8%8D%89%E6%A1%88%E6%A2%9D%E6%96%87%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf?mediaDL=true",
+          "claim": "失業認定期間與提早就業獎助津貼比例之修正。",
+          "supporting_passage": "編者摘要（非逐字引文）：第18條提早就業獎助津貼由尚未請領失業給付金額的50%提高為60%，第25條求職登記後認定期間由14日改為7日。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對勞動部修正條文對照表與行政院施行令。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "employment_insurance_effective_order_2026",
+          "published_at": "2026-12-02",
+          "effective_at": "2027-01-01",
+          "scope": "12月16日行政院令指定施行日；就保資格與給付規定。"
+        }
+      ],
+      "limits": [
+        "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+        "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+        "尚待獨立就業保險法律與社會保險專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "就業保險法律",
+          "社會保險"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-29-003.json",
+      "review_sha256": "079f1c5e8ebfde33936ac722fbb237a30f083e7d13ee725bef533fb6ed91e3ef",
+      "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
+      "source_bundle_sha256": "2f7ac949de4ae2e80635f2dab083551c1f034046d83e44dfbbf6d616c464470b",
+      "source_reviewed_sha256": "dacd84f3910580405a5acd459555b1e77aa2940dad939e81f091f7c7bf67af62"
+    },
+    {
+      "id": "TW-01-021",
+      "title": "帶狀皰疹疫苗先確認年齡、免疫狀況及兩劑安排，不用疫苗處理急性皮蛇",
+      "before_sha256": "6eb987a227ec6e468451fa639ffad0f2faaa1e87483af786f2754a00f2910cbb",
+      "after_sha256": "4bd73355f51adbb3e67aa1d7262f8648309386168cd470d03cdca031e54247c7",
+      "prior_revision": "2bae5f64d18cd38334708f6541c763f2c332c6ab",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2f6a8f2e4abbf28714de3e310846825117138be79c123461109f0446169ad7ac",
+      "prior_reviewed_at": "2026-10-27",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "0dbc59ee937ebdde931c902b9df0d697d6ae5179cb32f6df6fdee8f09cd4a2bc",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充臺北與桃園不同補助方式及資格、期限，區分地方方案與中央自費建議。",
+      "frequency_assessment": "健保申報世代研究截至2020年；不能推算當年個人風險。",
+      "changes": "補充臺北與桃園不同補助方式及資格、期限，區分地方方案與中央自費建議。",
+      "source_ids": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020",
+        "taipei_zoster_subsidy_20261230",
+        "taoyuan_zoster_subsidy_20261230"
+      ],
+      "previous_source_ids": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020"
+      ],
+      "new_source_ids": [
+        "taipei_zoster_subsidy_20261230",
+        "taoyuan_zoster_subsidy_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_zoster_cdc_20261027",
+        "ch01_zoster_adult_schedule_20261027",
+        "ch01_zoster_vghtpe_20261027",
+        "ch01_zoster_claims_2011_2020"
+      ],
+      "source_checks": [
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/WzNj0ONng_AdPtlJc4XDhA",
+          "claim": "50歲以上或18歲以上免疫功能低下者經醫師評估自費接種非活性重組疫苗，兩劑間隔2至6個月；嚴重過敏、急性中重症及懷孕注意事項。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：50歲以上或18歲以上免疫功能低下者經醫師評估自費接種非活性重組疫苗，兩劑間隔2至6個月；嚴重過敏、急性中重症及懷孕注意事項。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取疾管署官方HTML正文第60至88行；記錄頁面最後更新日，不推定全國公費、當前存貨或通用價格。"
+        },
+        {
+          "url": "https://www.cdc.gov.tw/Category/Page/MoZgDU5xEilvKbL54nUTEg",
+          "claim": "疾管署成人接種時程頁列成人時程PDF名稱及最後更新日2026-03-31；附件內容本輪未能讀取，不引用附件規定。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：疾管署成人接種時程頁列成人時程PDF名稱及最後更新日2026-03-31；附件內容本輪未能讀取，不引用附件規定。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取疾管署官方HTML第64至80、133至141行；曾嘗試開啟PDF但回傳HTML驗證頁，未宣稱核對附件內文。"
+        },
+        {
+          "url": "https://ihealth.vghtpe.gov.tw/media/576",
+          "claim": "及早就醫、避免弄破水泡及自行塗成藥；疫苗兩劑間隔2至6個月。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：及早就醫、避免弄破水泡及自行塗成藥；疫苗兩劑間隔2至6個月。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27直接讀取官方HTML第49至95行及印列日期；未將護理衛教當個人診療或政策公告。"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12604628/",
+          "claim": "全國成人健保申報世代報告年齡標準化及分齡人年率與病例定義；未取得精確病例數和總人年，不反推。",
+          "supporting_passage": "來源實讀或可見原始摘要後的獨立語意摘要，非逐字引文：全國成人健保申報世代報告年齡標準化及分齡人年率與病例定義；未取得精確病例數和總人年，不反推。",
+          "accessed_at": "2026-10-27",
+          "retrieval_method": "2026-10-27讀取PMC可見搜尋索引全文摘要、方法及結果；PMC直接開啟回傳驗證頁，未取得補充表或微資料。只用可見率值與人年分母，不反推病例數或精確人年。"
+        },
+        {
+          "source_id": "taipei_zoster_subsidy_20261230",
+          "url": "https://health.gov.taipei/cp.aspx?n=0ce1542860b6bfea&s=82B0B6C579E48EE1",
+          "claim": "2026年12月2日更新的問答列設籍臺北市且50歲以上低收入或中低收入戶；補助接種地點、證明及第二劑資格須各次核對。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月2日更新的問答列設籍臺北市且50歲以上低收入或中低收入戶；補助接種地點、證明及第二劑資格須各次核對。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對地方衛生主管機關公告及問答，確認適用年度、戶籍與劑次限制。"
+        },
+        {
+          "source_id": "taoyuan_zoster_subsidy_20261230",
+          "url": "https://www.taoyuan-phc.tycg.gov.tw/News_Content.aspx?n=9962&s=1975070&sms=14054",
+          "claim": "2026年12月29日更新，方案至2027年12月31日；設籍桃園且符合公告資格者一般採自費1劑補助第2劑，符合弱勢資格者2劑全額補助。",
+          "supporting_passage": "編者摘要（非逐字引文）：2026年12月29日更新，方案至2027年12月31日；設籍桃園且符合公告資格者一般採自費1劑補助第2劑，符合弱勢資格者2劑全額補助。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接核對地方衛生主管機關公告及問答，確認適用年度、戶籍與劑次限制。"
+        }
+      ],
+      "statistics_assessed": [],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "needed": [
+          "感染醫學",
+          "預防接種"
+        ],
+        "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-01-021.json",
+      "review_sha256": "c9a2e5d037cdf806f586d68403cf542f138e5b3b1012fdb8e9d6f9a73909a743",
+      "source_bundle_path": "localization/tw-edition/sources/zoster-local-coverage-20261230.json",
+      "source_bundle_sha256": "2fddce87181096449809e780578f857f00a08f8524c8c202b0ee2b8c0a9f0961",
+      "source_reviewed_sha256": "4bd73355f51adbb3e67aa1d7262f8648309386168cd470d03cdca031e54247c7",
+      "limits": [
+        "地方補助依設籍、資格、接種紀錄及當期公告辦理，方案可能調整。",
+        "健保申報研究截至2020年，無法代表2026年個人風險。",
+        "尚待感染醫學與疫苗接種專業審閱。"
+      ]
+    },
+    {
+      "id": "TW-01-020",
+      "title": "流感疫苗依當季資格安排，長者與慢性病患者先確認",
+      "before_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
+      "after_sha256": "e9535406c655d3a1953dc20b7121d58a3561bf4a6bb1ede4bc42415a5a04a6d3",
+      "prior_revision": "1c35bdcf2db72dedea69ee049781e14743a9fd2b",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "6d21c1400f1565d1ddc59adb738661c378a0115cc3cfdb2792a6d511f606885a",
+      "prior_reviewed_at": "2026-12-16",
+      "prior_review_due_at": "2027-03-16",
+      "prior_source_reviewed_sha256": "a4ea9675c6b8363d9d86b49b9a8b173b1e153d3815cdfa077995943699819027",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依疾管署劑次表區分幼兒年齡、累計接種史與校園公費第二劑，更新12月29日流感監測。",
+      "frequency_assessment": "第51週88,263類流感門急診人次可能重複且受休診影響；季累計1,125重症及281死亡無所有感染者分母，不可作個人發病或致死機率。",
+      "changes": "依疾管署劑次表區分幼兒年齡、累計接種史與校園公費第二劑，更新12月29日流感監測。",
+      "limits": [
+        "第51週88,263類流感門急診人次可能重複且受休診影響；季累計1,125重症及281死亡無所有感染者分母，不可作個人發病或致死機率。",
+        "尚待感染醫學與疫苗接種專業人員獨立審閱。"
+      ],
+      "source_ids": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102",
+        "ch01_flu_enhanced_20261215",
+        "ch01_flu_antiv_20261201",
+        "cdc_flu_doses_20260922",
+        "cdc_flu_surveillance_20261229"
+      ],
+      "previous_source_ids": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102",
+        "ch01_flu_enhanced_20261215",
+        "ch01_flu_antiv_20261201"
+      ],
+      "new_source_ids": [
+        "cdc_flu_doses_20260922",
+        "cdc_flu_surveillance_20261229"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch01_flu_plan_20260929",
+        "ch01_cdc_flu_vaccine_2026",
+        "ch01_cdc_flu_effect_safety",
+        "hpa_emergency",
+        "ch01_cdc_flu_phase2_open_20261102",
+        "ch01_flu_enhanced_20261215",
+        "ch01_flu_antiv_20261201"
+      ],
+      "source_checks": [
+        {
+          "source_id": "ch01_flu_plan_20260929",
+          "title": "衛福部／疾管署：2026流感公費階段及監測",
+          "url": "https://mohw.gov.tw/cp-16-88084-1.html",
+          "claim": "10月1日第一階段、11月2日50至64歲無高風險慢病第二階段；第38週類流感138,654人次，當時114-115季重症1,673例及死亡334例，非全感染率。",
+          "supporting_passage": "來源內容摘要：10月1日第一階段、11月2日50至64歲無高風險慢病第二階段；第38週類流感138,654人次，當時114-115季重症1,673例及死亡334例，非全感染率。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_vaccine_2026",
+          "title": "疾管署：流感疫苗與2026劑次",
+          "url": "https://www.cdc.gov.tw/Category/Page/LnrbufSY9uTyIprhOZ15NA",
+          "claim": "滿6個月以上年度建議、9歲以上每季1劑；2026幼兒按年齡與累計接種史分流，不能套成人。",
+          "supporting_passage": "來源內容摘要：滿6個月以上年度建議、9歲以上每季1劑；2026幼兒按年齡與累計接種史分流，不能套成人。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_effect_safety",
+          "title": "疾管署：流感疫苗有效性及安全性",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/ZtgdkdK4_XGPN-OlS2s7sg",
+          "claim": "約兩週建立保護、每年評估、仍可能感染，效力隨年齡健康及病毒不同；不把國外平均效力換作臺灣個人效果。",
+          "supporting_passage": "來源內容摘要：約兩週建立保護、每年評估、仍可能感染，效力隨年齡健康及病毒不同；不把國外平均效力換作臺灣個人效果。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "hpa_emergency",
+          "title": "國民健康署：本週2波冷氣團接力，春日護心3招抗溫差",
+          "url": "https://www.mohw.gov.tw/cp-2704-85748-1.html",
+          "claim": "疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
+          "supporting_passage": "來源內容摘要：疑似心臟病或中風徵兆，立即撥打119、記下發作時間，不自行開車。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_cdc_flu_phase2_open_20261102",
+          "title": "疾管署：115年度公費流感及新冠疫苗第二階段已開放",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/HGWcz7qahX4V2DxoqL-vXA?typeid=9",
+          "claim": "115年度公費流感及新冠疫苗第二階段於2026-11-02開放，第一階段符合資格者仍可接種，第二階段增加50至64歲無高風險慢性病成人；民眾可透過地方衛生局、疾管署疫苗地圖、疾管家或1922查詢接種點並提前電話預約。",
+          "supporting_passage": "來源內容摘要：115年度公費流感及新冠疫苗第二階段於2026-11-02開放，第一階段符合資格者仍可接種，第二階段增加50至64歲無高風險慢性病成人；民眾可透過地方衛生局、疾管署疫苗地圖、疾管家或1922查詢接種點並提前電話預約。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_flu_enhanced_20261215",
+          "title": "疾管署：2027年加強型流感疫苗擴大公告",
+          "url": "https://www.cdc.gov.tw/Bulletin/Detail/7t54VluuhAlJqFJ-da9PUQ?typeId=9",
+          "claim": "2026-12-15公告，2027-01-05起擴大全國65歲以上且尚未接種本季流感疫苗者；現階段優先安養及長照機構長者。第49週類流感門急診88,122人次，本季截至公告累計重症990例、死亡246例。",
+          "supporting_passage": "來源內容摘要：2026-12-15公告，2027-01-05起擴大全國65歲以上且尚未接種本季流感疫苗者；現階段優先安養及長照機構長者。第49週類流感門急診88,122人次，本季截至公告累計重症990例、死亡246例。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "ch01_flu_antiv_20261201",
+          "title": "疾管署：公費流感抗病毒藥劑適用對象",
+          "url": "https://www.cdc.gov.tw/Category/Page/fHHHNV-HWyYD00tnKeXsLA",
+          "claim": "2026-12-01起恢復重症及高風險群等條件，醫師評估符合者可開立，無須快篩。",
+          "supporting_passage": "來源內容摘要：2026-12-01起恢復重症及高風險群等條件，醫師評估符合者可開立，無須快篩。",
+          "accessed_at": "2026-12-16",
+          "retrieval_method": "2026-12-16核對來源正文或附件；依各來源所載範圍摘要。"
+        },
+        {
+          "source_id": "cdc_flu_doses_20260922",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/D1uGZc4_eZUpZogGNQxEzA",
+          "claim": "2026年9月22日更新劑次表，依本季首劑年齡與季前累計接種史分流；已入學未滿9歲學童的校園公費接種及自費第二劑另有說明。",
+          "supporting_passage": "來源內容摘要：2026年9月22日更新劑次表，依本季首劑年齡與季前累計接種史分流；已入學未滿9歲學童的校園公費接種及自費第二劑另有說明。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取官方網頁表格、註解及公告，核對日期與適用範圍。"
+        },
+        {
+          "source_id": "cdc_flu_surveillance_20261229",
+          "url": "https://www.cdc.gov.tw/Category/ListContent/EmXemht4IT-IRAPrAnyG9A?uaid=UjFc34mTps5sRORMfErgFA",
+          "claim": "第51週類流感門急診88,263人次；2026年10月1日至12月29日公告時累計流感併發重症1,125例、死亡281例。1月5日起擴大加強型公費對象至全國65歲以上尚未接種本季流感疫苗者。",
+          "supporting_passage": "來源內容摘要：第51週類流感門急診88,263人次；2026年10月1日至12月29日公告時累計流感併發重症1,125例、死亡281例。1月5日起擴大加強型公費對象至全國65歲以上尚未接種本季流感疫苗者。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "直接讀取官方網頁表格、註解及公告，核對日期與適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "感染醫學",
+          "疫苗政策"
+        ]
+      },
+      "review_path": "localization/reviews/TW-01-020.json",
+      "review_sha256": "05b13490494f6135678d3d6f21b9603e4731dc5a235f4085afb9b2b5c51be0eb",
+      "source_bundle_path": "localization/tw-edition/sources/flu-child-dose-20261230.json",
+      "source_bundle_sha256": "07cb0977a3eef8b2e3c5ba3675a313cc9722b57bc6056055b606f16a92b5bdd4",
+      "source_reviewed_sha256": "e9535406c655d3a1953dc20b7121d58a3561bf4a6bb1ede4bc42415a5a04a6d3"
     }
   ],
   "reader_copy_cleanups": [

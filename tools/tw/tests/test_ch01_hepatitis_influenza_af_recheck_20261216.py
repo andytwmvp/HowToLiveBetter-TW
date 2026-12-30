@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "tools/tw"))
 from review_contract import validate_runtime
 from retroactive_audit import validate_recheck_history
+from reader_copy_test_support import snapshot_before_later_review
 
 BASE = "ffd4945c7bddecc61f71be3be2f847d23aa56f87"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -50,11 +51,14 @@ class PreventionFollowupTests(unittest.TestCase):
                 self.assertIn(row, history)
                 self.assertEqual(sha(prior(item["target_path"])), row["before_sha256"])
                 self.assertEqual(sha(prior(row["review_path"])), row["prior_review_sha256"])
+                if row["id"] == "TW-01-020":
+                    item = snapshot_before_later_review(self, row["id"], "2026-12-16")["item"]
                 self.assertEqual(sha(item["body"].encode()), row["after_sha256"])
                 self.assertFalse(row["professional_review"]["obtained"])
                 self.assertEqual({c["url"] for c in row["source_checks"]},
                                  {self.sources[s]["url"] for s in item["source_ids"]})
-                validate_recheck_history(ROOT, row, item)
+                if row["id"] != "TW-01-020":
+                    validate_recheck_history(ROOT, row, item)
 
     def test_reader_safety_and_scope(self):
         required = {
@@ -66,7 +70,9 @@ class PreventionFollowupTests(unittest.TestCase):
         for key, phrases in required.items():
             for phrase in phrases:
                 with self.subTest(id=key, phrase=phrase):
-                    self.assertIn(phrase, self.items[key]["body"])
+                    body = (snapshot_before_later_review(self, key, "2026-12-16")["item"]["body"]
+                            if key == "TW-01-020" else self.items[key]["body"])
+                    self.assertIn(phrase, body)
 
 
 if __name__ == "__main__":

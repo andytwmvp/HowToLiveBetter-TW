@@ -1,11 +1,11 @@
 {
   "id": "TW-07-018",
-  "reviewer": "ChatGPT（AI輔助逐項來源核對；非獨立人工及醫療、社福、保險、法律或統計專業簽證）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-10-26",
-  "review_due_at": "2027-01-31",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch07/TW-07-018.md",
-  "target_sha256": "9f46dd0ca5a2ba849afe6d1c46affd43b29700672af4dc457975abc07f82f03d",
+  "target_sha256": "34bf8e716d16fb1f972ad4f37503e3a3bede0572ea3073d317c100669fb300fa",
   "source_checks": [
     {
       "url": "https://www.bli.gov.tw/0013590.html",
@@ -23,10 +23,10 @@
     },
     {
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021",
-      "claim": "分清失業給付、職訓津貼互斥和結訓轉介。",
-      "supporting_passage": "編者摘要（非逐字引文）：現行法規最近修正日為2022-01-12；第11、16、17、19、28條規範失業給付、給付期間、職訓津貼互斥及結訓轉介。 本摘要限於本篇所述對象、適用條件及查閱日期。",
-      "accessed_at": "2026-10-26",
-      "retrieval_method": "直接讀取全國法規資料庫現行全文，核對所引條文和修正日期。"
+      "claim": "就保法規定受僱投保及失業給付條件，並區分2027年施行之修正。",
+      "supporting_passage": "編者摘要（非逐字引文）：第5條規範受僱資格與排除，第11、18、20、25條規範失業及提早就業給付與認定；2026年12月2日公布之修正自2027年1月1日施行。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "核對全國法規資料庫現行及歷史條文、施行日期。"
     },
     {
       "url": "https://www.nhi.gov.tw/ch/cp-4532-a6e73-2616-1.html",
@@ -48,22 +48,81 @@
       "supporting_passage": "編者摘要（非逐字引文）：相關辦法規定續保申請、效力起算及保險給付處理；不能把資遣續保擴張為一般離職續保。 本摘要限於本篇所述對象、適用條件及查閱日期。",
       "accessed_at": "2026-10-26",
       "retrieval_method": "核對勞保局列示續保辦法及申請時點說明；不把未讀附件擴張為個案結論。"
+    },
+    {
+      "source_id": "employment_insurance_age_faq_20261230",
+      "url": "https://www.mol.gov.tw/media/pvoj102c/%E5%B0%B1%E6%A5%AD%E4%BF%9D%E9%9A%AA%E6%B3%95%E9%83%A8%E5%88%86%E6%A2%9D%E6%96%87%E4%BF%AE%E6%AD%A3%E6%96%B0%E5%88%B6q-a.pdf#page=13",
+      "claim": "第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+      "supporting_passage": "編者摘要（非逐字引文）：第5條修正取消65歲加保上限；已領勞保老年或公保養老給付者不得參加就保。符合資格且原單位繼續工作者由勞保局比對逕加保，新到職者由單位申報。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
+    },
+    {
+      "source_id": "employment_insurance_effective_order_2026",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032233/ch01/type1/gov01/num1/Eg.pdf",
+      "claim": "2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+      "supporting_passage": "編者摘要（非逐字引文）：2026年12月16日院臺勞字第1151033278號令定12月2日公布的修正條文自2027年1月1日施行。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對勞動部修法問答或行政院公報及施行日期。"
     }
   ],
-  "localization_changes": "依健保署現行類別順位補正離職後健保銜接；分開法定眷屬、公所第六類及不得掛名工會。補正被裁減資遣續保事由、15年年資、期限與辦法；核對國保資格，分清就保、勞保、職災保險及勞退專戶。 本次再核對臺灣勞退用語，明列勞工退休金（勞退）提繳資料，並保留個人專戶非離職後可任意提領生活費的限制。",
-  "review_method": "2026-10-26逐項核對臺灣法規現行條文與沿革、主管機關服務入口及行政統計原始頁／表；支持段落為編者摘要而非逐字引文。分開記錄統計年度、範圍、單位、母數與限制；缺乏匹配分母時明示資料不足。",
+  "localization_changes": "分開離職後各制度，補充2027年就保年齡上限取消、已領老年給付排除及在職逕加保與新到職申報的差別。",
+  "review_method": "核對現行與修正前條文、施行令及勞動部問答，區分投保資格、給付與跨年適用。",
   "limits": [
-    "健保、就保、勞保、國保及勞退不是同一個帳戶。工會加保須符合實際工作及會員資格；被資遣勞保續保只限法定特定條件；國民年金也不是所有離職者都能自行選擇。收到保費單不代表給付已核准，勞退個人專戶餘額也不是立即失業補助。\n\n遇到雇主漏保、少報薪資或未提繳勞退，保留薪資、出勤、在職及離職資料，向勞保局或地方勞工主管機關詢問。健保身分及欠費問題則由健保署處理，不要用第三方代辦保證「補足年資」。",
-    "保費級距、補助與投保類別隨年度、薪資及法定身分變動，須查個人紀錄。",
-    "沒有一致全國離職人口分母可估個人健保中斷機率。",
-    "尚無勞健保、國保、勞退或法律專業人員獨立審閱。"
+    "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+    "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+    "尚待獨立就業保險法律與社會保險專業審閱。"
   ],
-  "source_reviewed_sha256": "efebee6f4c803d541fcce116c501151cf0875bda6fe329c1719d41925330e625",
+  "source_reviewed_sha256": "34bf8e716d16fb1f972ad4f37503e3a3bede0572ea3073d317c100669fb300fa",
   "reader_copy_cleanup": {
     "transform": "reader_copy_cleanup_v2",
     "before_sha256": "efebee6f4c803d541fcce116c501151cf0875bda6fe329c1719d41925330e625",
     "after_sha256": "9f46dd0ca5a2ba849afe6d1c46affd43b29700672af4dc457975abc07f82f03d",
     "before_reader_sha256": "a348f63107857a47fe851478292ae2aec29044d903efceae776f6120055b2b89",
     "after_reader_sha256": "ee1ad4ff6f177f8691538bd7e8aefb3276b5f36b02410fc549ed332bf0801693"
-  }
+  },
+  "before_sha256": "9f46dd0ca5a2ba849afe6d1c46affd43b29700672af4dc457975abc07f82f03d",
+  "after_sha256": "34bf8e716d16fb1f972ad4f37503e3a3bede0572ea3073d317c100669fb300fa",
+  "source_ids": [
+    "ch07_nationalpension",
+    "ch07_retirement",
+    "bli_employment_insurance_law_current",
+    "nhi_class_priority_2025",
+    "bli_labor_continuation_15y_2025",
+    "bli_labor_continuation_rules",
+    "employment_insurance_age_faq_20261230",
+    "employment_insurance_effective_order_2026"
+  ],
+  "frequency_assessment": "行政核付件數無符合資格人口分母，不能推算個人失業或獲領機率。",
+  "statistics_assessed": [],
+  "unresolved_questions": [
+    "跨年案件的投保及給付適用日期由勞保局與公立就服機構依個案確認。",
+    "行政核付數不能推算個人失業機率；未取得符合資格人口的同口徑分母。",
+    "尚待獨立就業保險法律與社會保險專業審閱。"
+  ],
+  "professional_review": {
+    "required": true,
+    "obtained": false,
+    "status": "pending",
+    "needed": [
+      "就業保險法律",
+      "社會保險"
+    ],
+    "reason": "AI輔助來源核對不能取代獨立專業審閱。"
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "employment_insurance_effective_order_2026",
+      "published_at": "2026-12-02",
+      "effective_at": "2027-01-01",
+      "scope": "12月16日行政院令指定施行日；就保資格與給付規定。"
+    }
+  ],
+  "source_bundle_path": "localization/tw-edition/sources/employment-insurance-coverage-20261230.json",
+  "source_bundle_sha256": "2f7ac949de4ae2e80635f2dab083551c1f034046d83e44dfbbf6d616c464470b",
+  "prior_revision": "3ebc7ac947698370f431628c558d173694583ae9",
+  "prior_review_sha256": "c2b52a960c19d5ba9b8a83a6a4d4a8423a06f1f1ec607ce080943861699d821f",
+  "prior_reviewed_at": "2026-10-26",
+  "prior_review_due_at": "2027-01-31",
+  "prior_source_reviewed_sha256": "efebee6f4c803d541fcce116c501151cf0875bda6fe329c1719d41925330e625"
 }

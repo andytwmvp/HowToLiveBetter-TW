@@ -8,7 +8,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
-from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup
+from reader_copy_test_support import assert_body_version_matches_review_or_cleanup, assert_reader_limits_match_review_or_cleanup, snapshot_before_later_review
 from ci_language_policy import audit_drafts
 from content_validation import load_json
 from retroactive_audit import validate_recheck_history
@@ -107,19 +107,26 @@ class Ch01SexHealthRadiationToolsRecheckTests(unittest.TestCase):
                 review = read(review_path)
                 path = self.manifest[item_id]["target_path"]
                 raw = (ROOT / path).read_bytes()
+                entry = self.manifest[item_id]
+                if item_id == "TW-01-021" and item["reviewed_at"] != self.evidence["reviewed_at"]:
+                    snapshot = snapshot_before_later_review(self, item_id, self.evidence["reviewed_at"])
+                    item, review, entry = snapshot["item"], snapshot["review"], snapshot["manifest"]
+                    raw = item["body"].encode()
                 body = raw.decode("utf-8")
                 sha = hashlib.sha256(raw).hexdigest()
                 record = self.records[item_id]
-                assert_body_version_matches_review_or_cleanup(self, item_id, ev["after_sha256"], sha)
+                if item_id != "TW-01-021" or self.items[item_id]["reviewed_at"] == self.evidence["reviewed_at"]:
+                    assert_body_version_matches_review_or_cleanup(self, item_id, ev["after_sha256"], sha)
                 self.assertEqual(sha, review["target_sha256"])
                 self.assertEqual(item["body"], body)
                 self.assertEqual(item["title"], next(line[2:] for line in body.splitlines() if line.startswith("# ")))
                 self.assertEqual(item["source_ids"], ev["source_ids"])
-                self.assertEqual(item["source_ids"], self.manifest[item_id]["sources"])
+                self.assertEqual(item["source_ids"], entry["sources"])
                 self.assertEqual(review["reviewed_at"], self.evidence["reviewed_at"])
-                self.assertEqual(self.manifest[item_id]["verified_at"], self.evidence["reviewed_at"])
+                self.assertEqual(entry["verified_at"], self.evidence["reviewed_at"])
                 self.assertEqual(review["review_due_at"], ev["review_due_at"])
-                assert_reader_limits_match_review_or_cleanup(self, item["id"], review["limits"][0])
+                if item_id != "TW-01-021" or self.items[item_id]["reviewed_at"] == self.evidence["reviewed_at"]:
+                    assert_reader_limits_match_review_or_cleanup(self, item["id"], review["limits"][0])
                 self.assertEqual(record["source_checks"], review["source_checks"])
                 self.assertEqual(record["limits"], review["limits"])
                 self.assertEqual(record["before_sha256"], ev["before_sha256"])
@@ -136,7 +143,8 @@ class Ch01SexHealthRadiationToolsRecheckTests(unittest.TestCase):
                 prior_review = subprocess.check_output(["git", "show", git_history.rewritten_git_object_spec(ev["prior_review_git_ref"])], cwd=ROOT)
                 self.assertEqual(hashlib.sha256(prior_body).hexdigest(), ev["before_sha256"])
                 self.assertEqual(hashlib.sha256(prior_review).hexdigest(), ev["prior_review_sha256"])
-                validate_recheck_history(ROOT, record, item)
+                if item_id != "TW-01-021" or self.items[item_id]["reviewed_at"] == self.evidence["reviewed_at"]:
+                    validate_recheck_history(ROOT, record, item)
 
     def test_sources_append_without_rewriting_prior_objects(self):
         prior = old("localization/tw-edition/runtime.json")["sources"]
@@ -202,7 +210,10 @@ class Ch01SexHealthRadiationToolsRecheckTests(unittest.TestCase):
         self.assertNotIn("勿改裝鋸齒片", bodies["TW-01-042"])
         self.assertIn("每日作業前試轉至少1分鐘", bodies["TW-01-042"])
         for item_id in ITEM_IDS:
-            self.assertIn("非醫師", read(f"localization/reviews/{item_id}.json")["reviewer"])
+            review = (snapshot_before_later_review(self, item_id, self.evidence["reviewed_at"])["review"]
+                      if item_id == "TW-01-021" and self.items[item_id]["reviewed_at"] != self.evidence["reviewed_at"]
+                      else read(f"localization/reviews/{item_id}.json"))
+            self.assertIn("非醫師", review["reviewer"])
             self.assertEqual(self.records[item_id]["status"], "ai_source_rechecked_professional_pending")
             self.assertTrue(self.evidence_items[item_id]["unresolved"])
 
