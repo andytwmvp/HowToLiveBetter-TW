@@ -14,6 +14,7 @@ import git_history
 from ci_language_policy import audit_drafts
 from retroactive_audit import validate_recheck_history
 from review_contract import validate_runtime
+from reader_copy_test_support import snapshot_before_later_review
 
 BASE = "a2a67de4ba40d345e239c7ca48656cb13a1986e5"
 BATCH = "localization/topic-fidelity-fraud-osh-recheck-20261114.json"
@@ -51,8 +52,9 @@ class TopicFidelityFraudOshRecheckTests(unittest.TestCase):
                 target = self.items[item_id]["target_path"]
                 before_body = git_bytes(BASE, target)
                 before_review = git_bytes(BASE, f"localization/reviews/{item_id}.json")
-                body = (ROOT / target).read_bytes()
-                review = self.reviews[item_id]
+                snapshot = snapshot_before_later_review(self, item_id, "2026-11-14")
+                body = snapshot["item"]["body"].encode()
+                review = snapshot["review"]
                 record = next(
                     row for row in reversed(self.register["substantive_rechecks"])
                     if row["id"] == item_id and row["reviewed_at"] == "2026-11-14"
@@ -68,14 +70,14 @@ class TopicFidelityFraudOshRecheckTests(unittest.TestCase):
                 self.assertEqual(review["target_sha256"], sha(body))
                 self.assertEqual(review["source_reviewed_sha256"], sha(body))
                 self.assertEqual(review["source_checks"], record["source_checks"])
-                self.assertEqual(review["source_ids"], self.items[item_id]["source_ids"])
-                self.assertEqual(self.manifest[item_id]["sources"], self.items[item_id]["source_ids"])
+                self.assertEqual(review["source_ids"], snapshot["item"]["source_ids"])
+                self.assertEqual(snapshot["manifest"]["sources"], snapshot["item"]["source_ids"])
                 self.assertFalse(review["professional_review"]["obtained"])
-                self.assertEqual(set(self.items[item_id]["source_ids"]) - set(self.sources), set())
+                self.assertEqual(set(snapshot["item"]["source_ids"]) - set(self.sources), set())
                 body_urls = set(re.findall(r"\]\((https://[^)]+)\)", body.decode("utf-8")))
-                registered_urls = {self.sources[key]["url"] for key in self.items[item_id]["source_ids"]}
+                registered_urls = {self.sources[key]["url"] for key in snapshot["item"]["source_ids"]}
                 self.assertEqual(body_urls, registered_urls)
-                validate_recheck_history(ROOT, record, self.items[item_id])
+                validate_recheck_history(ROOT, record, snapshot["item"], rechecked_item=snapshot["item"])
 
     def test_foreign_fraud_research_is_scoped_and_not_used_as_taiwan_rate(self):
         body = self.items["TW-17-004"]["body"]
@@ -172,7 +174,7 @@ class TopicFidelityFraudOshRecheckTests(unittest.TestCase):
     def test_retired_stat_source_object_is_unchanged(self):
         old_runtime = json.loads(git_bytes(BASE, "localization/tw-edition/runtime.json"))
         old_sources = {source["id"]: source for source in old_runtime["sources"]}
-        retired = self.reviews["TW-19-010"]["retired_sources"][0]
+        retired = next(r for r in self.register["substantive_rechecks"] if r["id"] == "TW-19-010" and r["reviewed_at"] == "2026-11-14")["retired_sources"][0]
         old = old_sources[retired["id"]]
         self.assertEqual(self.sources[retired["id"]], old)
         self.assertEqual(retired["prior_source_sha256"], sha(json.dumps(old, ensure_ascii=False, sort_keys=True).encode("utf-8")))

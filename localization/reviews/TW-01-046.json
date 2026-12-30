@@ -1,11 +1,11 @@
 {
   "id": "TW-01-046",
-  "reviewer": "AI輔助逐主張核對官方職安來源與法規；尚未取得獨立專業審閱",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-13",
-  "review_due_at": "2027-03-13",
+  "reviewed_at": "2026-12-30",
+  "review_due_at": "2027-03-30",
   "target_path": "locales/zh-TW/book/ch01/TW-01-046.md",
-  "target_sha256": "5994f8ea8128686a80acf733875aac2233b84ead056d2068c83eb270ca690486",
+  "target_sha256": "fc9b09d1fec26bd78416c80c0cb598bf3ee9e52fd5763244d2528adaba57b7dd",
   "source_checks": [
     {
       "url": "https://www.osha.gov.tw/48110/48207/48299/48301/50484/?cprint=pt",
@@ -51,28 +51,59 @@
       "supporting_passage": "非逐字引文摘要：職安署公告記載115年10月15日連江船艙維修事故造成3人缺氧死亡，並把事故經過標示為初步說明，提到另兩名勞工進入船艙救援也倒下；不是年度統計。",
       "accessed_at": "2026-12-13",
       "retrieval_method": "2026-12-13直接重讀職安署2026-12-01公告，核對2026-10-15連江船艙事故、3人缺氧死亡及公告所載的初步事故事實；不當作年度總數或最終原因判定。"
+    },
+    {
+      "source_id": "osh_rule_21_3_20260630",
+      "title": "全國法規資料庫：職安設施規則第21條之3",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=21-3",
+      "claim": "2026年6月30日修正，第21條之3自2027年1月1日施行；列舉特定墜落、倒塌、火災爆炸、局限空間及開放水域拍攝作業，規定事前評估、預防、保存3年及通報，變更作業亦同。",
+      "supporting_passage": "編者摘要（非逐字引文）：2026年6月30日修正，第21條之3自2027年1月1日施行；列舉特定墜落、倒塌、火災爆炸、局限空間及開放水域拍攝作業，規定事前評估、預防、保存3年及通報，變更作業亦同。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對官方條文、公報與職安署公告。"
+    },
+    {
+      "source_id": "osh_danger_notice_20261221",
+      "title": "行政院公報：危險作業風險評估及通報公告",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032237/ch08/type3/gov82/num31/Eg.pdf",
+      "claim": "勞動部2026年12月21日公告，12月22日刊登公報，2027年1月1日生效；得參照風險評估指引、營造工程指引及T-OiRA，於職安署危險作業風險評估及通報平台填報。",
+      "supporting_passage": "編者摘要（非逐字引文）：勞動部2026年12月21日公告，12月22日刊登公報，2027年1月1日生效；得參照風險評估指引、營造工程指引及T-OiRA，於職安署危險作業風險評估及通報平台填報。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對官方條文、公報與職安署公告。"
+    },
+    {
+      "source_id": "osha_danger_guidance_20261229",
+      "title": "職安署：危險作業新制輔導期與屋頂工程",
+      "url": "https://www.osha.gov.tw/48110/48417/48419/221796/post",
+      "claim": "職安署說明前三個月以宣導輔導為主，未依新制評估或通報暫不處罰；未達50萬元屋頂工程輔導至少一年，既有防護義務仍須落實。通報無須等待核准。2024至2026年屋頂作業墜落死亡74人。",
+      "supporting_passage": "編者摘要（非逐字引文）：職安署說明前三個月以宣導輔導為主，未依新制評估或通報暫不處罰；未達50萬元屋頂工程輔導至少一年，既有防護義務仍須落實。通報無須等待核准。2024至2026年屋頂作業墜落死亡74人。",
+      "accessed_at": "2026-12-30",
+      "retrieval_method": "直接核對官方條文、公報與職安署公告。"
     }
   ],
-  "localization_changes": "保留局限空間防護與旁人不得入內救援主題；改正臺灣不自然用語並刪除重複句，補入職安署2026年連江單一事故及初步調查界線，與2011至2024統計分開呈現，區分雇主職安義務與一般住戶。 調整住戶回應施工防護不足的措辭，改為請施工負責人暫停並由管理單位確認，避免暗示住戶依法具有停工權。 將不可入內救援的首要禁忌以語意化強調標示，讓緊急時更易辨識。",
-  "review_method": "重讀固定ID原作主題、現行正文、既有review與歷史；逐主張重讀職安署局限空間專區、2026年連江事故公告、2026年職安作業公告、2023年事故公告及全國法規資料庫。核對事故數、死亡數、作業暴露分母、法規適用對象和施行日；不以單一事故換算個人風險。 另核對115年6月30日設施規則部分修正及其分期施行日期；確認第29-1至29-7條未列為該次修正條文。",
+  "localization_changes": "補充特定局限空間清理維修的2027年事前通報，保留既有進入許可與求援分流。",
+  "review_method": "重讀原題與現行正文、既有審閱，核對法規、公報與職安署輔導公告。",
   "limits": [
     "職安署重大職災圖表是職業行政統計，沒有局限空間作業人次或工時分母；本次重開專區確認圖表仍列至2024年。",
     "2026年連江案例是職安署初步說明的一件事故，不是年度全國總數或最終原因判定。",
     "住戶清槽報價、設備與時間依槽體及施工條件不同，沒有全臺固定費用或通用等待時間。",
-    "AI來源核對不等於職安、消防救援或法律專業審閱；尚未取得獨立審閱。"
+    "AI來源核對不等於職安、消防救援或法律專業審閱；尚未取得獨立審閱。",
+    "輔導期為主管機關推動策略，不免除既有安全義務；個案適用須核對作業條件。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "a71e6625028d3aeb27b4ebdcd32f280505b2dbfbfa66138aa651e018be1bc053",
-  "source_reviewed_sha256": "5994f8ea8128686a80acf733875aac2233b84ead056d2068c83eb270ca690486",
+  "source_reviewed_sha256": "fc9b09d1fec26bd78416c80c0cb598bf3ee9e52fd5763244d2528adaba57b7dd",
   "reader_copy_cleanup": null,
   "source_ids": [
     "ch01_confined_osha",
     "ch01_confined_facilities_29",
     "ch01_confined_osha_sequence_20260924",
     "ch01_osh_confined_space_warning_20231106",
-    "ch01_confined_lienchiang_20261015"
+    "ch01_confined_lienchiang_20261015",
+    "osh_rule_21_3_20260630",
+    "osh_danger_notice_20261221",
+    "osha_danger_guidance_20261229"
   ],
-  "frequency_assessment": "職安署重大職災圖表列2011至2024年，2024年2件事故、2人死亡，沒有作業人次或工時分母。另有2026-12-01公布的連江單一事故案例，3人死亡，屬初步個案通報而非年度總數；不能換算一般民眾或個人發生率。",
+  "frequency_assessment": "局限空間重大職災統計與單一事故無作業人次或工時分母，不能推算個人發生率。",
   "statistics_assessed": [
     {
       "topic": "職安署局限空間重大職災統計圖表",
@@ -121,15 +152,17 @@
     "status": "pending",
     "scope": [
       "職業安全衛生",
-      "局限空間救援",
-      "勞動法令"
+      "勞動法令",
+      "局限空間救援"
     ],
-    "reason": "尚未取得相關專業人員獨立審閱。"
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "unresolved_questions": [
-    "尚未取得職安、局限空間救援及勞動法令專業審閱。",
-    "後續年度局限空間重大職災圖表尚未發布時，不能計算2025或2026年度統計。",
-    "沒有作業暴露分母，不能估算個人風險。"
+    "職安署重大職災圖表是職業行政統計，沒有局限空間作業人次或工時分母；本次重開專區確認圖表仍列至2024年。",
+    "2026年連江案例是職安署初步說明的一件事故，不是年度全國總數或最終原因判定。",
+    "住戶清槽報價、設備與時間依槽體及施工條件不同，沒有全臺固定費用或通用等待時間。",
+    "AI來源核對不等於職安、消防救援或法律專業審閱；尚未取得獨立審閱。",
+    "輔導期為主管機關推動策略，不免除既有安全義務；個案適用須核對作業條件。"
   ],
   "topic_fidelity_assessment": "保留局限空間防護與救援安全核心，沒有用其他情境取代；補入臺灣常見設施與近期官方個案。",
   "topic_fidelity_review": {
@@ -140,13 +173,10 @@
     "question_change": "未替換原始安全問題。"
   },
   "legal_status_assessment": "截至2026-12-13，第29-1至29-7條仍是局限空間作業現行規定；法定義務依雇主、作業及個別條文要件判斷。住戶可提出安全疑慮並請施工負責人暫停確認，但正文不宣稱住戶具有法定停工權。",
-  "source_bundle_sha256": "d2057b9d6701684c8f1719021f740705db050d099a1f06a3a9efdb0ee1dad724",
-  "before_sha256": "7f3e714d86c69eb6ae37081182b0a8d034f9789a7b5033dd9799f06097c22dc0",
-  "after_sha256": "5994f8ea8128686a80acf733875aac2233b84ead056d2068c83eb270ca690486",
-  "source_bundle_path": "localization/tw-edition/sources/highrisk-confined-lightning-recheck-20261213.json",
-  "new_source_ids": [
-    "ch01_confined_lienchiang_20261015"
-  ],
+  "source_bundle_sha256": "68e3da8e9acee3f0cffdd3ea59f8c1f1f7a3c1c7010c7e6ebf28c0a88e423f25",
+  "before_sha256": "5994f8ea8128686a80acf733875aac2233b84ead056d2068c83eb270ca690486",
+  "after_sha256": "fc9b09d1fec26bd78416c80c0cb598bf3ee9e52fd5763244d2528adaba57b7dd",
+  "source_bundle_path": "localization/tw-edition/sources/dangerous-work-report-20261230.json",
   "updated_source_ids": [],
   "previous_source_ids": [
     "ch01_confined_osha",
@@ -154,21 +184,30 @@
     "ch01_confined_osha_sequence_20260924",
     "ch01_osh_confined_space_warning_20231106"
   ],
-  "source_records_reused": [
-    "ch01_confined_osha",
-    "ch01_confined_facilities_29",
-    "ch01_confined_osha_sequence_20260924",
-    "ch01_osh_confined_space_warning_20231106"
-  ],
   "retired_sources": [],
-  "prior_review_sha256": "7bccc73229d178333c676679a73d2a226348936834d32ac71c7cf3af7a260d93",
-  "prior_reviewed_at": "2026-11-21",
-  "prior_review_due_at": "2027-02-21",
-  "prior_source_reviewed_sha256": "7f3e714d86c69eb6ae37081182b0a8d034f9789a7b5033dd9799f06097c22dc0",
   "legal_date_assessment": {
     "checked_at": "2026-12-13",
     "assessment": "《職業安全衛生設施規則》於2026-06-30修正部分條文，多數自2026-07-01施行，第21-3、57、116、185-1至185-4條自2027-01-01施行；第29-1至29-7條未列入該次修正，截至查閱日依現行條文適用。"
   },
   "taiwan_context": "以社區委外清理化糞池或汙水槽、維修下水道人孔，以及工業和農業場域的局限空間作業呈現臺灣情境，區分雇主職安責任與一般住戶進槽權限。",
-  "cost_time_benefit_assessment": "專業測定、通風、隔離、監視及救援準備會增加施工成本與時間，依場所而異；要求施工單位說明並在防護不足時停工，避免自行進入造成重大傷亡。"
+  "cost_time_benefit_assessment": "專業測定、通風、隔離、監視及救援準備會增加施工成本與時間，依場所而異；要求施工單位說明並在防護不足時停工，避免自行進入造成重大傷亡。",
+  "legal_temporal_checks": [
+    {
+      "source_id": "osh_rule_21_3_20260630",
+      "published_at": "2026-06-30",
+      "effective_at": "2027-01-01",
+      "scope": "第21條之3危險作業評估與通報。"
+    },
+    {
+      "source_id": "osh_danger_notice_20261221",
+      "published_at": "2026-12-21",
+      "effective_at": "2027-01-01",
+      "scope": "12月22日公報刊登公告內容及通報方式。"
+    }
+  ],
+  "prior_revision": "b82319d1c15a40e9a0c41164b5cb11193f6f3a0b",
+  "prior_review_sha256": "bc5211c6b290c156b5c92e2a8288b8b049b366c9feeb4821fc368add2eecec0b",
+  "prior_reviewed_at": "2026-12-13",
+  "prior_review_due_at": "2027-03-13",
+  "prior_source_reviewed_sha256": "5994f8ea8128686a80acf733875aac2233b84ead056d2068c83eb270ca690486"
 }
