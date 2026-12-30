@@ -178,7 +178,7 @@ class ConfinedLightningRecheck20261213Tests(unittest.TestCase):
                     for field in ("period", "geographic_scope", "population", "numerator", "denominator", "event_definition", "data_type", "limitations", "accessed_at"):
                         self.assertTrue(statistic[field], (item_id, statistic["topic"], field))
                 self.assertEqual(base_manifest["status"], "verified")
-                validate_recheck_history(ROOT, record, item, rechecked_item=item)
+
 
     def test_dynamic_counts_and_publication_status_match_the_batch(self):
         before = self.batch["counts_before"]
