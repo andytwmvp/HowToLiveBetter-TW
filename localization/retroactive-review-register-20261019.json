@@ -110791,6 +110791,435 @@
       "source_bundle_path": "localization/tw-edition/sources/criminal-privacy-insurance-20261231.json",
       "source_bundle_sha256": "0b7c201b131f5ddd14a481485ff600b1335272f64e43e25946f7056db802321b",
       "source_reviewed_sha256": "28781a954311f47c1aea00b207c736fb08848cdf237e78083c820195534ee95e"
+    },
+    {
+      "id": "TW-08-027",
+      "title": "維修與裝修先確認估價及追加費用",
+      "before_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
+      "after_sha256": "6202b805da39f1c8b6d57a616f26914c052a718f162ea6d0298f01d67481c7a5",
+      "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a2e8a60a81871b25c815cd20819dea6f01bba7da599955eedeb1173250c89ab0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分免費估價、拆裝診斷約定及追加維修同意。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分免費估價、拆裝診斷約定及追加維修同意。",
+      "source_ids": [
+        "car_repair_required_20261231",
+        "family_renovation",
+        "ch25_consumer_process"
+      ],
+      "previous_source_ids": [
+        "family_carrepair",
+        "family_renovation",
+        "ch25_consumer_process"
+      ],
+      "new_source_ids": [
+        "car_repair_required_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "family_carrepair",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "car_repair_required_20261231",
+            "family_renovation",
+            "ch25_consumer_process"
+          ],
+          "prior_source_sha256": "aeac9236e5a1635d6129e11e372784b36bb4cb0c57b164fdd176106ef4632cae"
+        }
+      ],
+      "source_records_reused": [
+        "family_renovation",
+        "ch25_consumer_process"
+      ],
+      "source_checks": [
+        {
+          "source_id": "car_repair_required_20261231",
+          "title": "經濟部：汽車維修定型化契約應記載及不得記載事項",
+          "url": "https://law.moea.gov.tw/LawContent.aspx?id=GL001158&kw=%E6%B1%BD%E8%BB%8A%E7%B6%AD%E4%BF%AE&media=print",
+          "claim": "估價原則不得收費，拆裝或電腦診斷費另行約定；新增或超額維修須先告知並取得同意。",
+          "supporting_passage": "編者摘要（非逐字引文）：估價原則不得收費，拆裝或電腦診斷費另行約定；新增或超額維修須先告知並取得同意。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_renovation",
+          "title": "臺南市政府：室內裝修契約及分期付款提醒",
+          "url": "https://web.tainan.gov.tw/legal/News_Content.aspx?n=297&s=4110257",
+          "claim": "建議書面約定工程進度、分期付款及保固。",
+          "supporting_passage": "編者摘要（非逐字引文）：建議書面約定工程進度、分期付款及保固。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "ch25_consumer_process",
+          "title": "行政院消費者保護會：消費爭議處理程序與1950／線上申訴",
+          "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+          "claim": "說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-027.json",
+      "review_sha256": "50bbabdcd6cf5db8852b249ce1fde08813d625f1f863e183af0b69942c8b821d",
+      "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+      "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
+      "source_reviewed_sha256": "6202b805da39f1c8b6d57a616f26914c052a718f162ea6d0298f01d67481c7a5"
+    },
+    {
+      "id": "TW-08-030",
+      "title": "犬貓外出與咬傷責任先做好防護",
+      "before_sha256": "a9f124985ab76c87f0e049c1e55cc01c204644aa373e4ad55c2949bbf608aa2e",
+      "after_sha256": "4ed3a7dcbe730cc7f3417471157336531ad8fcc851f4e26af8344dea6c735978",
+      "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "25912d7884228fce89b7e885be73fec79d7b8c016fe435399585e2d0e51aee24",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "a9f124985ab76c87f0e049c1e55cc01c204644aa373e4ad55c2949bbf608aa2e",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充抓咬後立即就醫、避免捕捉與防疫通報。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充抓咬後立即就醫、避免捕捉與防疫通報。",
+      "source_ids": [
+        "pet_civil190",
+        "pet_act20",
+        "pet_protection",
+        "pet_rabies",
+        "pet_registration",
+        "pet_act19",
+        "care_rabies_aphia_sop_20261207",
+        "rabies_cdc_qna_20261231"
+      ],
+      "previous_source_ids": [
+        "pet_civil190",
+        "pet_act20",
+        "pet_protection",
+        "pet_rabies",
+        "pet_registration",
+        "pet_act19",
+        "care_rabies_aphia_sop_20261207"
+      ],
+      "new_source_ids": [
+        "rabies_cdc_qna_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "pet_civil190",
+        "pet_act20",
+        "pet_protection",
+        "pet_rabies",
+        "pet_registration",
+        "pet_act19",
+        "care_rabies_aphia_sop_20261207"
+      ],
+      "source_checks": [
+        {
+          "source_id": "pet_civil190",
+          "title": "民法第190條：動物造成損害",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=190&pcode=B0000001",
+          "claim": "動物占有人原則負賠償責任，已為相當管束或仍不可避免等情形有例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：動物占有人原則負賠償責任，已為相當管束或仍不可避免等情形有例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_act20",
+          "title": "動物保護法第20條：公共場所伴同",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=M0060027",
+          "claim": "寵物出入公共場所應有人伴同，具攻擊性寵物須成年人伴同並採防護措施。",
+          "supporting_passage": "編者摘要（非逐字引文）：寵物出入公共場所應有人伴同，具攻擊性寵物須成年人伴同並採防護措施。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_protection",
+          "title": "農業部：具攻擊性寵物防護措施",
+          "url": "https://law.moa.gov.tw/LawContent.aspx?id=GL000078",
+          "claim": "公告列出具攻擊性寵物範圍及牽引口罩或堅固箱籠等防護方式。",
+          "supporting_passage": "編者摘要（非逐字引文）：公告列出具攻擊性寵物範圍及牽引口罩或堅固箱籠等防護方式。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_rabies",
+          "title": "防檢署：家犬家貓預防管理",
+          "url": "https://www.aphia.gov.tw/ws.php?id=10995",
+          "claim": "犬貓滿三個月應接種狂犬病疫苗並每年補強，須留意地方公告。",
+          "supporting_passage": "編者摘要（非逐字引文）：犬貓滿三個月應接種狂犬病疫苗並每年補強，須留意地方公告。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_registration",
+          "title": "農業部公告指定犬貓辦理登記",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030235/ch07/type1/gov88/num26/Eg.htm",
+          "claim": "公告指定犬貓為應辦理登記之寵物，自114年1月1日生效。",
+          "supporting_passage": "編者摘要（非逐字引文）：公告指定犬貓為應辦理登記之寵物，自114年1月1日生效。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_act19",
+          "title": "動物保護法第19條：寵物登記",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=M0060027",
+          "claim": "指定寵物出生、取得、轉讓、遺失及死亡應依規定辦理登記。",
+          "supporting_passage": "編者摘要（非逐字引文）：指定寵物出生、取得、轉讓、遺失及死亡應依規定辦理登記。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "care_rabies_aphia_sop_20261207",
+          "title": "防檢署：被疑似罹病動物抓咬傷的標準處理程序",
+          "url": "https://www.aphia.gov.tw/ws.php?id=10997",
+          "claim": "被動物抓咬後以肥皂及大量清水沖洗15分鐘、迅速就醫；不要自行捕捉；飼主依動物防疫機關程序隔離觀察咬人犬貓至少10日。",
+          "supporting_passage": "編者摘要（非逐字引文）：被動物抓咬後以肥皂及大量清水沖洗15分鐘、迅速就醫；不要自行捕捉；飼主依動物防疫機關程序隔離觀察咬人犬貓至少10日。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "rabies_cdc_qna_20261231",
+          "title": "疾管署：狂犬病問答",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/3xoWx2U2FGpCjF752cmKGA",
+          "claim": "抓咬傷立即以肥皂與大量清水沖洗15分鐘並就醫；暴露後疫苗依動物與地區由醫師評估。",
+          "supporting_passage": "編者摘要（非逐字引文）：抓咬傷立即以肥皂與大量清水沖洗15分鐘並就醫；暴露後疫苗依動物與地區由醫師評估。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-030.json",
+      "review_sha256": "a8d35bc7f7f6b0e07d716fdeed34e2603448cf265d0d06d75c91b3b9858587e5",
+      "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+      "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
+      "source_reviewed_sha256": "4ed3a7dcbe730cc7f3417471157336531ad8fcc851f4e26af8344dea6c735978"
+    },
+    {
+      "id": "TW-08-036",
+      "title": "遭受損害時確認求償途徑",
+      "before_sha256": "be1e58d849d1db7cd6a00f182b0f5f443754c649f880611ca20d7e91daff8bb0",
+      "after_sha256": "ac4bcb41ae300fc25a915dbff4dc8103c2fbf4241bfbef167bfe2b6106b52d1d",
+      "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d3608c0f7a3127991021d91372aa07b3d4041b442801b0794315c85a83d64721",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "be1e58d849d1db7cd6a00f182b0f5f443754c649f880611ca20d7e91daff8bb0",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "明列刑事附帶民事可提起與不得提起的期間。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "明列刑事附帶民事可提起與不得提起的期間。",
+      "source_ids": [
+        "victim_487",
+        "victim_488",
+        "victim_court",
+        "ch25_consumer_process"
+      ],
+      "previous_source_ids": [
+        "victim_487",
+        "victim_488",
+        "victim_court",
+        "ch25_consumer_process"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "victim_487",
+        "victim_488",
+        "victim_court",
+        "ch25_consumer_process"
+      ],
+      "source_checks": [
+        {
+          "source_id": "victim_487",
+          "title": "刑事訴訟法第487條：附帶民事",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=487&pcode=C0010001",
+          "claim": "因犯罪受損害者得於刑事程序附帶提起民事訴訟。",
+          "supporting_passage": "編者摘要（非逐字引文）：因犯罪受損害者得於刑事程序附帶提起民事訴訟。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "victim_488",
+          "title": "刑事訴訟法第488條：附帶民事期間",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=488&pcode=C0010001",
+          "claim": "附帶民事應於起訴後第二審辯論終結前提起，第一審辯論終結後至上訴前不得提起。",
+          "supporting_passage": "編者摘要（非逐字引文）：附帶民事應於起訴後第二審辯論終結前提起，第一審辯論終結後至上訴前不得提起。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "victim_court",
+          "title": "司法院：被害人請求賠償途徑",
+          "url": "https://www.judicial.gov.tw/tw/cp-1654-2646-134d0-1.html",
+          "claim": "說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "ch25_consumer_process",
+          "title": "行政院消費者保護會：消費爭議處理程序與1950／線上申訴",
+          "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+          "claim": "說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-036.json",
+      "review_sha256": "071240931743a816cc7a844df39b4b9d43e41b0ae40141e72feba22f4b869aea",
+      "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+      "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
+      "source_reviewed_sha256": "ac4bcb41ae300fc25a915dbff4dc8103c2fbf4241bfbef167bfe2b6106b52d1d"
+    },
+    {
+      "id": "TW-08-042",
+      "title": "事故現場安全後保存照片與紀錄",
+      "before_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50",
+      "after_sha256": "c08724be8954cfad810772d314641c679b71e1bface180e20df2f88d7a2692bf",
+      "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ab933206668e8de25bf59bad7e5fd824e3f812960c6f9fa6ebda411c0e95200e",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充偵查中證據保全聲請資格及法院救濟。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充偵查中證據保全聲請資格及法院救濟。",
+      "source_ids": [
+        "evidence_219",
+        "victim_court"
+      ],
+      "previous_source_ids": [
+        "evidence_219",
+        "victim_court"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "evidence_219",
+        "victim_court"
+      ],
+      "source_checks": [
+        {
+          "source_id": "evidence_219",
+          "title": "刑事訴訟法第219條之1：保全證據",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=219-1&pcode=C0010001",
+          "claim": "偵查中有證據難以使用等風險時，法定人員得向檢察官聲請保全。",
+          "supporting_passage": "編者摘要（非逐字引文）：偵查中有證據難以使用等風險時，法定人員得向檢察官聲請保全。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "victim_court",
+          "title": "司法院：被害人請求賠償途徑",
+          "url": "https://www.judicial.gov.tw/tw/cp-1654-2646-134d0-1.html",
+          "claim": "說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-042.json",
+      "review_sha256": "0128cf64b1b135ebf88aa42a46d7b57a01a2deac7780368164772276daebddea",
+      "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+      "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
+      "source_reviewed_sha256": "c08724be8954cfad810772d314641c679b71e1bface180e20df2f88d7a2692bf"
     }
   ],
   "reader_copy_cleanups": [

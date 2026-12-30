@@ -1,40 +1,41 @@
 {
   "id": "TW-08-042",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch08/TW-08-042.md",
-  "target_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50",
-  "source_reviewed_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50",
-  "before_sha256": null,
-  "after_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50",
-  "source_bundle_path": "localization/tw-edition/sources/pet-and-evidence-20261219.json",
-  "source_bundle_sha256": "dd6c18c905ecb3981479f6979db6cd825a5f46f9ab64f81d12872014a8d158af",
+  "target_sha256": "c08724be8954cfad810772d314641c679b71e1bface180e20df2f88d7a2692bf",
+  "source_reviewed_sha256": "c08724be8954cfad810772d314641c679b71e1bface180e20df2f88d7a2692bf",
+  "before_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50",
+  "after_sha256": "c08724be8954cfad810772d314641c679b71e1bface180e20df2f88d7a2692bf",
+  "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+  "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
   "source_checks": [
     {
       "source_id": "evidence_219",
       "title": "刑事訴訟法第219條之1：保全證據",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=219-1&pcode=C0010001",
       "claim": "偵查中有證據難以使用等風險時，法定人員得向檢察官聲請保全。",
-      "supporting_passage": "編者摘要：偵查中有證據難以使用等風險時，法定人員得向檢察官聲請保全。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：偵查中有證據難以使用等風險時，法定人員得向檢察官聲請保全。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "victim_court",
       "title": "司法院：被害人請求賠償途徑",
       "url": "https://www.judicial.gov.tw/tw/cp-1654-2646-134d0-1.html",
       "claim": "說明直接民事與刑事附帶民事的程序、費用及時點差異。",
-      "supporting_passage": "編者摘要：說明直接民事與刑事附帶民事的程序、費用及時點差異。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣法律及求助服務獨立撰寫。",
-  "review_method": "核對原題、現行法規及主管機關服務。",
+  "localization_changes": "補充偵查中證據保全聲請資格及法院救濟。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "刑事責任與救濟須依個案確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "0ce4c22b58bc49351eea6122c878db0f5dadf10d489d92210e97dc5a18dc7c4f",
@@ -42,19 +43,20 @@
     "evidence_219",
     "victim_court"
   ],
-  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及相關實務專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律及相關實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -69,9 +71,16 @@
   },
   "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+  "prior_review_sha256": "ab933206668e8de25bf59bad7e5fd824e3f812960c6f9fa6ebda411c0e95200e",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50"
 }
