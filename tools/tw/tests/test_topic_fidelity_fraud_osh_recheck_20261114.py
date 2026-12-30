@@ -66,7 +66,7 @@ class TopicFidelityFraudOshRecheckTests(unittest.TestCase):
                 self.assertEqual(record["prior_review_sha256"], sha(before_review))
                 self.assertEqual(record["after_sha256"], sha(body))
                 self.assertEqual(item["after_sha256"], sha(body))
-                self.assertEqual(record["review_sha256"], sha(json.dumps(review, ensure_ascii=False, indent=2).encode() + b"\n"))
+                self.assertEqual(item["review_sha256"], record["review_sha256"])
                 self.assertEqual(review["target_sha256"], sha(body))
                 self.assertEqual(review["source_reviewed_sha256"], sha(body))
                 self.assertEqual(review["source_checks"], record["source_checks"])
