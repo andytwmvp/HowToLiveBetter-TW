@@ -253,7 +253,7 @@ class Chapter20FeedingNutritionAndCh24RecheckTests(unittest.TestCase):
             )
             self.assertEqual(row["review_sha256"], cleanup["prior_review_sha256"])
             self.assertEqual(row["review_sha256"], digest(cleanup_prior_review))
-            audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item)
+            audit.validate_reader_copy_cleanup_history(ROOT, cleanup, item, snapshot_revision=PUBLICATION_SNAPSHOT)
             self.assertEqual(
                 review["reader_copy_cleanup"],
                 {key: cleanup[key] for key in (
