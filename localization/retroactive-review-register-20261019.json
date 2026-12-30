@@ -2776,17 +2776,24 @@
       "kind": "core",
       "chapter": 17,
       "priority": "P1",
-      "prior_reviewer_date": "2026-10-17",
+      "prior_reviewer_date": "2026-12-30",
       "prior_source_ids": [
         "ch17_ltc",
-        "ch17_ltc3"
+        "ch17_ltc3",
+        "follow_ltc_law",
+        "ch17_ltc_allowance_2026",
+        "ltc_device_rule_2026",
+        "ltc_smart_assistive_2026",
+        "ltc_schedule_2_20261230",
+        "ltc_schedule_5_20261230",
+        "ltc_schedule_4_1_20261230"
       ],
       "heuristic_only": {
         "tw_context_marker": true,
         "frequency_term_marker": false,
         "year_marker": true
       },
-      "new_standard_substantive_review": "pending",
+      "new_standard_substantive_review": "ai_source_rechecked_professional_pending",
       "frequency_applicability": "to_be_decided_by_editor",
       "official_statistics_and_denominators": "not_reverified_in_this_scan"
     },
@@ -4451,17 +4458,19 @@
       "kind": "core",
       "chapter": 24,
       "priority": "P1",
-      "prior_reviewer_date": "2026-10-17",
+      "prior_reviewer_date": "2026-12-30",
       "prior_source_ids": [
-        "ch24_chronic",
-        "ch24_tele"
+        "tw24_nhi_chronic_rx_20261122",
+        "tw24_nhi_medical_rules_20261122",
+        "tw24_nhi_app_locator_20261122",
+        "tw24_telemedicine_rules_20261122"
       ],
       "heuristic_only": {
         "tw_context_marker": true,
         "frequency_term_marker": false,
         "year_marker": false
       },
-      "new_standard_substantive_review": "pending",
+      "new_standard_substantive_review": "ai_source_rechecked_professional_pending",
       "frequency_applicability": "to_be_decided_by_editor",
       "official_statistics_and_denominators": "not_reverified_in_this_scan"
     },
@@ -107249,6 +107258,298 @@
       "source_bundle_path": "localization/tw-edition/sources/dangerous-work-report-20261230.json",
       "source_bundle_sha256": "68e3da8e9acee3f0cffdd3ea59f8c1f1f7a3c1c7010c7e6ebf28c0a88e423f25",
       "source_reviewed_sha256": "fc9b09d1fec26bd78416c80c0cb598bf3ee9e52fd5763244d2528adaba57b7dd"
+    },
+    {
+      "id": "TW-17-007",
+      "title": "需要長照服務，先撥1966申請評估",
+      "before_sha256": "154d73e4c2cc89b1facafaa9626904a888d1b2187b1f2f47d57d3737308f6b3e",
+      "after_sha256": "2a67ede8cbe93a87f7e2af0dde7b454adb1804660d21720a34082d3bcc1a2daa",
+      "prior_revision": "ce19e899b15f1c3dd10274ccceaa9cae627cc707",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7bd927c3b3c95af45ffa1faaf5fef63ab44f25638507bd90c118225f184e3b28",
+      "prior_reviewed_at": "2026-11-01",
+      "prior_review_due_at": "2027-01-31",
+      "prior_source_reviewed_sha256": "e8fb31d72a5052c873465b5036197687a800e6d5054b0653282771ba55203650",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對長照給付辦法與附表，補上失能資格、住宿服務排除、第二組品項、外看家庭30%及額度結算。",
+      "frequency_assessment": "長照給付是行政流程，無同口徑全臺失能發生率；涵蓋率不是個人失能或核准機率。",
+      "changes": "核對長照給付辦法與附表，補上失能資格、住宿服務排除、第二組品項、外看家庭30%及額度結算。",
+      "source_ids": [
+        "ch17_ltc",
+        "ch17_ltc3",
+        "follow_ltc_law",
+        "ch17_ltc_allowance_2026",
+        "ltc_device_rule_2026",
+        "ltc_smart_assistive_2026",
+        "ltc_schedule_2_20261230",
+        "ltc_schedule_5_20261230",
+        "ltc_schedule_4_1_20261230"
+      ],
+      "previous_source_ids": [
+        "ch17_ltc",
+        "ch17_ltc3",
+        "follow_ltc_law",
+        "ch17_ltc_allowance_2026",
+        "ltc_device_rule_2026",
+        "ltc_smart_assistive_2026"
+      ],
+      "new_source_ids": [
+        "ltc_schedule_2_20261230",
+        "ltc_schedule_5_20261230",
+        "ltc_schedule_4_1_20261230"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "ch17_ltc",
+        "ch17_ltc3",
+        "follow_ltc_law",
+        "ch17_ltc_allowance_2026",
+        "ltc_device_rule_2026",
+        "ltc_smart_assistive_2026"
+      ],
+      "source_checks": [
+        {
+          "url": "https://1966.gov.tw/LTC/cp-6533-70777-207.html",
+          "claim": "長照等級2以上、申請方式、輔具第一組4萬元與第二組6萬元（每3年，自2026-07-01起）、分級部分負擔。",
+          "supporting_passage": "官網列長照需要等級2至8及1966、地方申請方式；輔具額度表列第一組每3年4萬元、第二組每3年6萬元，並說明115年7月1日起實施與三類身分部分負擔。",
+          "accessed_at": "2026-11-01",
+          "retrieval_method": "2026-11-01直接讀取衛福部1966資格、申請、額度及負擔段落；未將服務涵蓋率推算為個人機率。"
+        },
+        {
+          "url": "https://1966.gov.tw/LTC/cp-6572-85008-207.html",
+          "claim": "長照3.0核定與2026實施，以及出院銜接、醫照整合和智慧輔具方向。",
+          "supporting_passage": "頁面說明長照3.0經行政院於2025年12月31日核定並於2026年起實施，列出出院準備銜接和智慧科技輔具方向；這不代表每位出院者都自動取得長照服務。",
+          "accessed_at": "2026-11-01",
+          "retrieval_method": "2026-11-01實讀衛福部1966長照3.0頁；未引用服務涵蓋數字作個人失能風險。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070040",
+          "claim": "長照定義含身心失能已達或預期達6個月，定義本身不是申請等待期；中央與地方主管機關。",
+          "supporting_passage": "長期照顧服務法第2條規定中央與地方主管機關，第3條第1款定義身心失能持續已達或預期達6個月的長照；六個月不是申請前等待期。",
+          "accessed_at": "2026-11-01",
+          "retrieval_method": "2026-11-01實讀全國法規資料庫現行長期照顧服務法第2、3條。"
+        },
+        {
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070059",
+          "claim": "2026-07-01生效、第二組資格與三年限制、輔具評估、週期及超額自付。",
+          "supporting_passage": "第10、15、20、22條和附表四之一EI04列有組別轉換、額度、自費與需經評估的床及床墊功能規格；不是所有一般床墊都符合給付。",
+          "accessed_at": "2026-11-01",
+          "retrieval_method": "2026-11-01讀取法規條文及附表清單，並實讀附表四之一EI04；法規資料庫整編截止2026-10-22，不推論未列品項。"
+        },
+        {
+          "url": "https://www.mohw.gov.tw/cp-2704-87062-1.html",
+          "claim": "智慧科技輔具第二組自2026-07-01上路、每3年6萬元（居家無障礙改善最高2萬元）、與第一組二擇一及甲類評估條件。",
+          "supporting_passage": "衛福部公告說明第二組自2026年7月1日起採全租賃、每3年最高6萬元（居家改善最高2萬元），與第一組二擇一，並須等級2以上及甲類評估。",
+          "accessed_at": "2026-11-01",
+          "retrieval_method": "2026-11-01實讀衛福部長照司公告主文及產品資訊入口；未把首批品項當完整永久清單。"
+        },
+        {
+          "source_id": "ltc_schedule_2_20261230",
+          "title": "全國法規資料庫：長照給付辦法附表二",
+          "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000398330&lan=C",
+          "claim": "附表二列輔具兩組三年額度4萬及6萬元、居家無障礙改善上限2萬元、組別擇一及既有第一組三年限制。",
+          "supporting_passage": "編者摘要（非逐字引文）：此規範及附表分別列出適用對象、給付項目與限制，申請仍須依核定結果辦理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀現行法規及附表，核對適用條件。"
+        },
+        {
+          "source_id": "ltc_schedule_5_20261230",
+          "title": "全國法規資料庫：長照給付辦法附表五",
+          "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000398333&lan=C",
+          "claim": "附表五列各類身分與服務部分負擔，依服務及交通分區不同；費用以小數點後無條件捨去。",
+          "supporting_passage": "編者摘要（非逐字引文）：此規範及附表分別列出適用對象、給付項目與限制，申請仍須依核定結果辦理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀現行法規及附表，核對適用條件。"
+        },
+        {
+          "source_id": "ltc_schedule_4_1_20261230",
+          "title": "全國法規資料庫：長照給付辦法附表四之一",
+          "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000398332&lan=C",
+          "claim": "附表四之一列智慧輔具甲類評估、服務內容及租賃原則，並容許符合規定的低價個人清潔衛生品項購置。",
+          "supporting_passage": "編者摘要（非逐字引文）：此規範及附表分別列出適用對象、給付項目與限制，申請仍須依核定結果辦理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀現行法規及附表，核對適用條件。"
+        },
+        {
+          "source_id": "ltc_device_rule_2026",
+          "title": "全國法規資料庫：長期照顧服務申請及給付辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070059",
+          "claim": "第2、7、10、12、14、15、20、22條規範資格、外看家庭額度、六個月結算、自付、評估與分期施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：此規範及附表分別列出適用對象、給付項目與限制，申請仍須依核定結果辦理。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀現行法規及附表，核對適用條件。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "ltc_device_rule_2026",
+          "published_at": "2025-06-19",
+          "effective_at": "2026-01-01",
+          "scope": "第2條失智及PAC資格；第二組輔具與附表四之一另自2026-07-01施行，其餘依第22條分期施行。"
+        }
+      ],
+      "limits": [
+        "服務資格、費用與地方供給須由受理單位依個案確認。",
+        "本次為公開法規與官方服務資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "服務資格、費用與地方供給須由受理單位依個案確認。",
+        "本次為公開法規與官方服務資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "長期照顧實務",
+          "社會福利法規",
+          "輔具評估"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-17-007.json",
+      "review_sha256": "5f6206c7238d37d75c974c399150725aceb3bd8cc15384f6d837727e2394f00b",
+      "source_bundle_path": "localization/tw-edition/sources/longcare-telemedicine-20261230.json",
+      "source_bundle_sha256": "80f6526f2cd18169520978d6ec74d3ce2513498d10928ddcc7605e07acf865d7",
+      "source_reviewed_sha256": "2a67ede8cbe93a87f7e2af0dde7b454adb1804660d21720a34082d3bcc1a2daa"
+    },
+    {
+      "id": "TW-24-014",
+      "title": "慢箋分次領藥、代領與通訊診療須分別確認資格",
+      "before_sha256": "057357a28f941904786b9e14805b89c53744fc133b2780120b9539e6448b6947",
+      "after_sha256": "31e0836babf9e5a7221df57c8333c6f7ec9b826cdd70a1e5985ce914ab11835e",
+      "prior_revision": "ce19e899b15f1c3dd10274ccceaa9cae627cc707",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "211cbab9b85bd63cb401e9ce5627540872e5c10e32ea422fb7d7c1b8e489b2ae",
+      "prior_reviewed_at": "2026-11-22",
+      "prior_review_due_at": "2027-02-22",
+      "prior_source_reviewed_sha256": "057357a28f941904786b9e14805b89c53744fc133b2780120b9539e6448b6947",
+      "reviewed_at": "2026-12-30",
+      "review_due_at": "2027-03-30",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充慢箋用量例外、委託續方文件與通訊診療開方及機構核准界線。",
+      "frequency_assessment": "領藥及通訊診療為服務流程，未取得同口徑全臺服務失敗或誤診率及分母。",
+      "changes": "補充慢箋用量例外、委託續方文件與通訊診療開方及機構核准界線。",
+      "source_ids": [
+        "tw24_nhi_chronic_rx_20261122",
+        "tw24_nhi_medical_rules_20261122",
+        "tw24_nhi_app_locator_20261122",
+        "tw24_telemedicine_rules_20261122"
+      ],
+      "previous_source_ids": [
+        "tw24_nhi_chronic_rx_20261122",
+        "tw24_nhi_medical_rules_20261122",
+        "tw24_nhi_app_locator_20261122",
+        "tw24_telemedicine_rules_20261122"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw24_nhi_chronic_rx_20261122",
+        "tw24_nhi_medical_rules_20261122",
+        "tw24_nhi_app_locator_20261122",
+        "tw24_telemedicine_rules_20261122"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw24_nhi_chronic_rx_20261122",
+          "title": "健保署：慢性病連續處方箋開立率與領藥方式說明",
+          "url": "https://med.nhi.gov.tw/ihqe0000/pepH889.html?ind=889&type=2",
+          "claim": "一般慢性病連續處方箋可到原開立院所或任何健保特約藥局調劑；一般最多90日、分次領取且每次最多30日。",
+          "supporting_passage": "說明慢箋可至原開立院所或任何健保特約藥局調劑，一般90日總量與分次領取、每次最多30日。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "讀取健保署病人說明頁慢箋領藥文字，核對跨院所／特約藥局、天數與分次規則。"
+        },
+        {
+          "source_id": "tw24_nhi_medical_rules_20261122",
+          "title": "全國法規資料庫：全民健康保險醫療辦法（修正2024-06-20）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0060009",
+          "claim": "第7條委託續方、第14至15條慢箋資格與調劑處所、第22條90日總量及每次用量、第24條前次給藥期滿前10日內續領、第25條一次領足例外及第28條施行日。",
+          "supporting_passage": "現行第7、14、15、22至25及28條：委託續方、慢箋適用、調劑處所、90日總量／每次30日、末次給藥期滿前10日內調劑、一次領足例外；第22條自2024-08-01施行。資料庫法規整編截止2026-11-13。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "直接讀取全國法規資料庫現行第7、14、15、22至25、28條及法規頁沿革；第22條公布日與施行日分開核對。"
+        },
+        {
+          "source_id": "tw24_nhi_app_locator_20261122",
+          "title": "健保署：健保快易通APP藥局位置查詢",
+          "url": "https://www.nhi.gov.tw/ch/cp-2203-b9dae-3110-1.html",
+          "claim": "健保快易通APP「附近院所」地圖顯示周邊1至10公里院所及特約藥局位置；不代表庫存或營業時間。",
+          "supporting_passage": "「附近院所」以地圖顯示周邊1至10公里特約醫院、診所與藥局的位置；未提供藥品庫存或即時營業保證。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "讀取健保署FAQ，核對APP附近院所地圖半徑與位置功能；不推論庫存或營業狀態。"
+        },
+        {
+          "source_id": "tw24_telemedicine_rules_20261122",
+          "title": "全國法規資料庫：通訊診察治療辦法（修正2024-01-22）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020197",
+          "claim": "通訊診療可適用類別、穩定複診／初診處方差異、管制藥例外、機構計畫、身分確認、知情同意、隱私及健保依相關法律給付。",
+          "supporting_passage": "第3、16、18至21條列通訊診療適用情況、處方條件、機構核准、身分確認、知情同意、隱私與健保給付規定；自2024-07-01施行。",
+          "accessed_at": "2026-11-22",
+          "retrieval_method": "直接讀取全國法規資料庫通訊診療辦法第3、16、18至22條及沿革，分開核對修正、核准、開方和施行規定。"
+        },
+        {
+          "source_id": "tw24_nhi_medical_rules_20261122",
+          "title": "全國法規資料庫：全民健康保險醫療辦法（修正2024-06-20）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0060009",
+          "claim": "第7條列無法親自就醫的慢性病人委託續方條件；第14、15、22至25條分別規範開立、調劑、用量與例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：現行條文分別規範診療對象、處方限制與機構辦理程序，給付另依規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀現行法規及附表，核對適用條件。"
+        },
+        {
+          "source_id": "tw24_telemedicine_rules_20261122",
+          "title": "全國法規資料庫：通訊診察治療辦法（修正2024-01-22）",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020197",
+          "claim": "第3至16、18至22條列診療類別、穩定複診與初診開方限制、管制藥例外、機構計畫、知情同意及給付。",
+          "supporting_passage": "編者摘要（非逐字引文）：現行條文分別規範診療對象、處方限制與機構辦理程序，給付另依規定。",
+          "accessed_at": "2026-12-30",
+          "retrieval_method": "實讀現行法規及附表，核對適用條件。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tw24_nhi_medical_rules_20261122",
+          "published_at": "2024-06-20",
+          "effective_at": "2024-08-01",
+          "scope": "第22條修正施行，其餘適用現行條文。"
+        },
+        {
+          "source_id": "tw24_telemedicine_rules_20261122",
+          "published_at": "2024-01-22",
+          "effective_at": "2024-07-01",
+          "scope": "通訊診察治療辦法。"
+        }
+      ],
+      "limits": [
+        "服務資格、費用與地方供給須由受理單位依個案確認。",
+        "本次為公開法規與官方服務資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "服務資格、費用與地方供給須由受理單位依個案確認。",
+        "本次為公開法規與官方服務資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "藥事調劑",
+          "家庭醫學",
+          "醫療法律"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-24-014.json",
+      "review_sha256": "51a43add96f975bd78d7d3eb38e1c3b6e94b020377080398d4196836a1ecc0f2",
+      "source_bundle_path": "localization/tw-edition/sources/longcare-telemedicine-20261230.json",
+      "source_bundle_sha256": "80f6526f2cd18169520978d6ec74d3ce2513498d10928ddcc7605e07acf865d7",
+      "source_reviewed_sha256": "31e0836babf9e5a7221df57c8333c6f7ec9b826cdd70a1e5985ce914ab11835e"
     }
   ],
   "reader_copy_cleanups": [
