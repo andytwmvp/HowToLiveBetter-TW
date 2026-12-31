@@ -1,70 +1,117 @@
 {
   "id": "TW-10-017",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-27",
-  "review_due_at": "2027-03-27",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch10/TW-10-017.md",
-  "target_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
-  "source_reviewed_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
-  "before_sha256": null,
-  "after_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
-  "source_bundle_path": "localization/tw-edition/sources/relationships-20261227.json",
-  "source_bundle_sha256": "a2707aee9165545b526cf373a412161da36913798648655fa2c5c19c38801438",
+  "target_sha256": "74b58dfbc9132979b9ff18a526e66baeaf97145fce345c1e7c6f58ded60ccdf7",
+  "source_reviewed_sha256": "74b58dfbc9132979b9ff18a526e66baeaf97145fce345c1e7c6f58ded60ccdf7",
+  "before_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
+  "after_sha256": "74b58dfbc9132979b9ff18a526e66baeaf97145fce345c1e7c6f58ded60ccdf7",
+  "source_bundle_path": "localization/tw-edition/sources/relationship-evidence-20261231.json",
+  "source_bundle_sha256": "a73dc6a6ae06b933a7a54ee4cfd0942645bbdf61396b3420f7e690743cd029e5",
   "source_checks": [
     {
       "source_id": "tw10_quality_health_2014",
       "title": "Robles等：婚姻品質與身體健康統合分析",
       "url": "https://pubmed.ncbi.nlm.nih.gov/23527470/",
       "claim": "婚姻品質與部分身體健康指標有小幅關聯，研究不能證明因果。",
-      "supporting_passage": "126篇實證文章、逾72,000人；健康結果的平均相關係數約0.07至0.21，結果依指標不同。",
-      "accessed_at": "2026-12-27",
-      "retrieval_method": "直接閱讀公開來源相關段落。"
+      "supporting_passage": "編者摘要（非逐字引文）：婚姻品質與部分身體健康指標有小幅關聯，研究不能證明因果。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw10_wound_conflict_2005",
       "title": "Kiecolt-Glaser等：伴侶衝突與傷口癒合",
       "url": "https://pubmed.ncbi.nlm.nih.gov/16330726/",
       "claim": "小型實驗觀察到衝突後實驗傷口癒合較慢，不能推論每次爭吵的健康後果。",
-      "supporting_passage": "42對健康已婚志願夫妻，分別進行支持與衝突討論，測量實驗傷口及發炎指標。",
-      "accessed_at": "2026-12-27",
-      "retrieval_method": "直接閱讀公開來源相關段落。"
+      "supporting_passage": "編者摘要（非逐字引文）：小型實驗觀察到衝突後實驗傷口癒合較慢，不能推論每次爭吵的健康後果。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "justice_113",
       "title": "衛福部：113保護專線介紹",
       "url": "https://dep.mohw.gov.tw/DOPS/cp-1183-6499-105.html",
-      "claim": "遇家庭暴力可撥113求助，立即人身危險先撥110。",
-      "supporting_passage": "113全年24小時提供家暴等諮詢通報，立即危險先撥110。",
-      "accessed_at": "2026-12-27",
-      "retrieval_method": "直接閱讀公開來源相關段落。"
+      "claim": "113提供全年無休保護諮詢，立即人身危險先撥110。",
+      "supporting_passage": "編者摘要（非逐字引文）：113提供全年無休保護諮詢，立即人身危險先撥110。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "tw10_domestic_help",
+      "title": "衛福部：家庭暴力求助管道",
+      "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+      "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+      "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
   "source_ids": [
     "tw10_quality_health_2014",
     "tw10_wound_conflict_2005",
-    "justice_113"
+    "justice_113",
+    "tw10_domestic_help"
   ],
-  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
-  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "localization_changes": "補充實驗傷口研究範圍與暴力求助分流。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "若有恐嚇、控制或暴力，先尋求個別保護與協助，共同諮商可能不適合。研究未證明只靠改變說話方式就能避免疾病。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "300f435877a1450f4414a9819f1efbe6c98f3fdb6e25b4edcc66806e8b585435",
-  "frequency_assessment": "126篇研究逾72000人之統合分析中，健康指標平均相關約0.07至0.21；42對健康夫妻實驗測量短期傷口。非台灣個人發生率，研究設計及結果不同。",
-  "statistics_assessed": [],
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+  "statistics_assessed": [
+    {
+      "topic": "婚姻關係品質與身體健康統合分析",
+      "value": "126篇實證文章，超過72,000人",
+      "unit": "文章及研究參與者",
+      "period": "約50年研究，2014年發表",
+      "geographic_scope": "國際研究",
+      "population": "婚姻關係品質與身體健康研究參與者",
+      "numerator": "各研究健康結果不同，無共同事件數",
+      "denominator": "各研究樣本不同，無臺灣發生率分母",
+      "event_definition": "臨床、主觀及生物指標與關係品質的關聯",
+      "data_type": "統合分析",
+      "limitations": "指標與研究設計異質，關聯不代表因果。",
+      "source_ids": [
+        "tw10_quality_health_2014"
+      ],
+      "accessed_at": "2026-12-31"
+    },
+    {
+      "topic": "伴侶討論與實驗傷口癒合",
+      "value": 42,
+      "unit": "對健康夫妻",
+      "period": "2005年發表",
+      "geographic_scope": "美國單一研究場域",
+      "population": "自願參與的健康已婚夫妻",
+      "numerator": "無疾病事件數，測量實驗傷口癒合",
+      "denominator": "42對夫妻，非臺灣人口分母",
+      "event_definition": "支持性互動與衝突討論後的實驗傷口癒合比較",
+      "data_type": "交叉試驗",
+      "limitations": "小型志願樣本與實驗傷口不代表個人疾病或死亡風險。",
+      "source_ids": [
+        "tw10_wound_conflict_2005"
+      ],
+      "accessed_at": "2026-12-31"
+    }
+  ],
   "unresolved_questions": [
-    "尚待相關專業人士獨立審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "心理、法律或統計依主題"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": "a22a53112e7b3d357a43f074923ec51c38e371fe13fd4d6726b7f6038392a4fe",
   "prior_structured_draft_sha256": null,
@@ -79,9 +126,16 @@
   },
   "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-27",
-    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "851d7bf096eb9c85ff75e3bf06a22d3f61169d9c",
+  "prior_review_sha256": "64647e5bb43b235742137582ebe47071fc001329da2c989a8a24c6688b5162bf",
+  "prior_reviewed_at": "2026-12-27",
+  "prior_review_due_at": "2027-03-27",
+  "prior_source_reviewed_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae"
 }

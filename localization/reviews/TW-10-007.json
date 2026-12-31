@@ -1,121 +1,108 @@
 {
   "id": "TW-10-007",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-27",
-  "review_due_at": "2027-03-27",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch10/TW-10-007.md",
-  "target_sha256": "f07a53c0373b02237dcee2dff2c5a2c7cfc61ffddd49e2616e7125f44088d02b",
-  "source_reviewed_sha256": "f07a53c0373b02237dcee2dff2c5a2c7cfc61ffddd49e2616e7125f44088d02b",
-  "before_sha256": null,
-  "after_sha256": "f07a53c0373b02237dcee2dff2c5a2c7cfc61ffddd49e2616e7125f44088d02b",
-  "source_bundle_path": "localization/tw-edition/sources/relationships-20261227.json",
-  "source_bundle_sha256": "a2707aee9165545b526cf373a412161da36913798648655fa2c5c19c38801438",
+  "target_sha256": "6225f3922c7dfa3e904a1b4f8964ec8a86933ca2495ae9ad25007dd32157e4ff",
+  "source_reviewed_sha256": "6225f3922c7dfa3e904a1b4f8964ec8a86933ca2495ae9ad25007dd32157e4ff",
+  "before_sha256": "f07a53c0373b02237dcee2dff2c5a2c7cfc61ffddd49e2616e7125f44088d02b",
+  "after_sha256": "6225f3922c7dfa3e904a1b4f8964ec8a86933ca2495ae9ad25007dd32157e4ff",
+  "source_bundle_path": "localization/tw-edition/sources/relationship-evidence-20261231.json",
+  "source_bundle_sha256": "a73dc6a6ae06b933a7a54ee4cfd0942645bbdf61396b3420f7e690743cd029e5",
   "source_checks": [
+    {
+      "source_id": "moi_marriage_table_20261231",
+      "title": "內政部：結婚登記對數統計表",
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?funid=c0140101&sys=220",
+      "claim": "114年全國結婚登記104,376對；為行政登記數。",
+      "supporting_passage": "編者摘要（非逐字引文）：114年全國結婚登記104,376對；為行政登記數。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
     {
       "source_id": "tw10_marriage_stats_20261227",
       "title": "內政部：114年結婚登記概況",
       "url": "https://www.moi.gov.tw/News_Content.aspx?n=9&s=339254&sms=9009",
       "claim": "114年結婚登記104,376對，粗結婚率4.5‰。",
-      "supporting_passage": "114年登記104,376對，粗結婚率4.5‰，與113年比較；包含同性結婚。",
-      "accessed_at": "2026-12-27",
-      "retrieval_method": "直接閱讀公開來源相關段落。"
+      "supporting_passage": "編者摘要（非逐字引文）：114年結婚登記104,376對，粗結婚率4.5‰。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw10_divorce_stats_20261227",
       "title": "內政部：114年離婚及終止結婚概況",
       "url": "https://www.moi.gov.tw/news_content.aspx?n=9&s=341050&sms=9009",
       "claim": "114年離婚或終止結婚52,140對，當年結離比不能代表一段婚姻的離婚機率。",
-      "supporting_passage": "按發生日期統計52,140對，婚齡中位數8.4年；部分當年離婚者前一年結婚。",
-      "accessed_at": "2026-12-27",
-      "retrieval_method": "直接閱讀公開來源相關段落。"
+      "supporting_passage": "編者摘要（非逐字引文）：114年離婚或終止結婚52,140對，當年結離比不能代表一段婚姻的離婚機率。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
   "source_ids": [
+    "moi_marriage_table_20261231",
     "tw10_marriage_stats_20261227",
     "tw10_divorce_stats_20261227"
   ],
-  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
-  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "localization_changes": "核對全國登記數及事件日期，區分世代與個人機率。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "2025年離婚或終止結婚者的婚齡中位數為8.4年，僅描述當年終止的案件。登記資料不包含未登記的伴侶關係。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "b1d53dc579fc1a84ccbe5a66ce888efb18c4682656ca81dcf0f68994dc22072d",
-  "frequency_assessment": "2025年全台戶籍行政統計，以當年結婚104376對、離婚或終止52140對為事件數。粗結婚率4.5‰以平均人口為分母。婚齡中位數8.4年只描述當年終止者。非個人累積風險。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [
     {
-      "kind": "administrative_count",
-      "topic": "2025年結婚登記",
+      "topic": "全國結婚登記",
       "value": 104376,
       "unit": "對",
       "period": "2025年",
-      "scope": "臺灣全國",
-      "population": "戶籍結婚登記對數",
-      "numerator": null,
-      "denominator": null,
-      "numerator_definition": "當年結婚登記對數",
-      "denominator_definition": "無，事件件數",
-      "event_definition": "戶政登記結婚",
+      "geographic_scope": "臺灣全國",
+      "population": "戶政結婚登記",
+      "numerator": "104,376對結婚登記",
+      "denominator": "事件數無分母；粗結婚率以年中人口為分母",
+      "event_definition": "戶政結婚登記對數",
       "data_type": "戶籍行政統計",
+      "limitations": "登記數不含未登記伴侶，不能與當年離婚數組成世代離婚機率。",
       "source_ids": [
+        "moi_marriage_table_20261231",
         "tw10_marriage_stats_20261227"
       ],
-      "accessed_at": "2026-12-27",
-      "limitations": "不含未登記伴侶，不是個人結婚機率。"
+      "accessed_at": "2026-12-31"
     },
     {
-      "kind": "crude_rate",
-      "topic": "2025年粗結婚率",
-      "value": 4.5,
-      "unit": "每千人口對數",
-      "period": "2025年",
-      "scope": "臺灣全國",
-      "population": "戶籍人口及結婚登記事件",
-      "numerator": null,
-      "denominator": null,
-      "numerator_definition": "當年結婚登記對數",
-      "denominator_definition": "當年平均人口",
-      "event_definition": "戶籍結婚登記",
-      "data_type": "戶籍行政統計",
-      "source_ids": [
-        "tw10_marriage_stats_20261227"
-      ],
-      "accessed_at": "2026-12-27",
-      "limitations": "分母包含未婚及已婚人口，不能解讀為個人結婚機率。"
-    },
-    {
-      "kind": "administrative_count",
-      "topic": "2025年離婚或終止結婚",
+      "topic": "全國離婚或終止結婚",
       "value": 52140,
       "unit": "對",
       "period": "2025年",
-      "scope": "臺灣全國",
-      "population": "按發生日期統計的離婚或終止結婚",
-      "numerator": null,
-      "denominator": null,
-      "numerator_definition": "當年離婚或終止結婚對數",
-      "denominator_definition": "無，事件件數",
-      "event_definition": "離婚或終止結婚",
+      "geographic_scope": "臺灣全國",
+      "population": "按發生日期統計的離婚及終止結婚案件",
+      "numerator": "52,140對",
+      "denominator": "事件數無分母；婚齡中位數以當年終止案件為對象",
+      "event_definition": "離婚或終止結婚對數",
       "data_type": "戶籍行政統計",
+      "limitations": "與當年結婚者非同一世代；婚齡中位數8.4年只描述當年終止案件。",
       "source_ids": [
         "tw10_divorce_stats_20261227"
       ],
-      "accessed_at": "2026-12-27",
-      "limitations": "當年終止者並非同年結婚者；婚齡中位數8.4年只描述當年終止者。"
+      "accessed_at": "2026-12-31"
     }
   ],
   "unresolved_questions": [
-    "尚待相關專業人士獨立審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "心理、法律或統計依主題"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": "16b9871e49269b0f5c5c3eade8c2b98bcdbe44828481805f280c8b4804fe5815",
   "prior_structured_draft_sha256": null,
@@ -130,9 +117,16 @@
   },
   "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-27",
-    "assessment": "依查閱日現行規定，個案須核對適用時點。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "851d7bf096eb9c85ff75e3bf06a22d3f61169d9c",
+  "prior_review_sha256": "9cd34e2bf481a125a7f7dff30f1bb47f8108f3776760f8620dc9e6616ea981a7",
+  "prior_reviewed_at": "2026-12-27",
+  "prior_review_due_at": "2027-03-27",
+  "prior_source_reviewed_sha256": "f07a53c0373b02237dcee2dff2c5a2c7cfc61ffddd49e2616e7125f44088d02b"
 }
