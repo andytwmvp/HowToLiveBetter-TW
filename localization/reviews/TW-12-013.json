@@ -1,58 +1,59 @@
 {
   "id": "TW-12-013",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch12/TW-12-013.md",
-  "target_sha256": "e70e376febbd93f658c254e2e3aa59d7eaf5648ef9d557ab27b3f829069f3dfe",
-  "source_reviewed_sha256": "e70e376febbd93f658c254e2e3aa59d7eaf5648ef9d557ab27b3f829069f3dfe",
-  "before_sha256": null,
-  "after_sha256": "e70e376febbd93f658c254e2e3aa59d7eaf5648ef9d557ab27b3f829069f3dfe",
-  "source_bundle_path": "localization/tw-edition/sources/business-tax-20261219.json",
-  "source_bundle_sha256": "826ec88ecafc7717cbd31d83677baef51c5dfe0e182c36589fe28a08320bf2bd",
+  "target_sha256": "d55f0bc65ce2c95da05ed0f9faf70de74a763fbdaf8cb04c0a5e1472352a6666",
+  "source_reviewed_sha256": "d55f0bc65ce2c95da05ed0f9faf70de74a763fbdaf8cb04c0a5e1472352a6666",
+  "before_sha256": "e70e376febbd93f658c254e2e3aa59d7eaf5648ef9d557ab27b3f829069f3dfe",
+  "after_sha256": "d55f0bc65ce2c95da05ed0f9faf70de74a763fbdaf8cb04c0a5e1472352a6666",
+  "source_bundle_path": "localization/tw-edition/sources/tax-closure-reporting-20261231.json",
+  "source_bundle_sha256": "99d02f14c10ea5a964bb697f2cd025a27199ff66bf4a85809938ce4e97c0c918",
   "source_checks": [
     {
       "source_id": "business_tax_invoice",
       "title": "全國法規資料庫：營業稅法第32條",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=32&pcode=G0340080",
       "claim": "營業人銷售貨物或勞務應依規定時限開立統一發票，並有免用發票等例外。",
-      "supporting_passage": "編者摘要：營業人銷售貨物或勞務應依規定時限開立統一發票，並有免用發票等例外。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱財政部資料及現行法規。"
+      "supporting_passage": "編者摘要（非逐字引文）：營業人銷售貨物或勞務應依規定時限開立統一發票，並有免用發票等例外。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "business_tax_false",
       "title": "財政部稅務入口網：開立不實統一發票",
       "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-knowledge/PYVqxLz",
       "claim": "無實際交易而開立或取得不實發票可能涉及補稅及處罰，須依事實判斷。",
-      "supporting_passage": "編者摘要：無實際交易而開立或取得不實發票可能涉及補稅及處罰，須依事實判斷。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱財政部資料及現行法規。"
+      "supporting_passage": "編者摘要（非逐字引文）：無實際交易而開立或取得不實發票可能涉及補稅及處罰，須依事實判斷。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "business_tax_penalty",
       "title": "財政部稅務入口網：虛開或非法出售統一發票",
       "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/tax-collection-act/penalty/x7LBGLo",
       "claim": "虛開或出售發票可能依情節涉及刑法或稅捐稽徵法規定。",
-      "supporting_passage": "編者摘要：虛開或出售發票可能依情節涉及刑法或稅捐稽徵法規定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱財政部資料及現行法規。"
+      "supporting_passage": "編者摘要（非逐字引文）：虛開或出售發票可能依情節涉及刑法或稅捐稽徵法規定。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
-      "source_id": "ch26_vat",
-      "title": "財政部：境內網路交易應注意事項",
-      "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/network-transaction-taxtation-area/seller/notice",
-      "claim": "114年起純網路銷售貨物每月10萬元及勞務5萬元為特定稅籍起徵點；所得申報、商業登記及統一發票義務另依身分判斷。",
-      "supporting_passage": "編者摘要：114年起純網路銷售貨物每月10萬元及勞務5萬元為特定稅籍起徵點；所得申報、商業登記及統一發票義務另依身分判斷。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱財政部資料及現行法規。"
+      "source_id": "online_tax_threshold_20261231",
+      "title": "財政部北區國稅局：網路個人賣家稅籍登記",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3b62d010b3ce4e3997ad920bbb27220d",
+      "claim": "以營利為目的網路銷售，當月達起徵點即辦稅籍；114年起貨物10萬元、勞務5萬元。",
+      "supporting_passage": "編者摘要（非逐字引文）：以營利為目的網路銷售，當月達起徵點即辦稅籍；114年起貨物10萬元、勞務5萬元。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣稅籍、申報與防詐服務獨立撰寫。",
-  "review_method": "核對原題、財政部說明及現行法規。",
+  "localization_changes": "核對網路賣家起徵點、稅籍及發票義務，改用主管機關公告。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "課稅方式與個案責任依稅籍及實際交易判斷。"
+    "實際課稅方式、申報期限例外及法律責任依個案確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "838cbbdc0cc264c71293ab1ab32f19bbb2a421c3e79a76cad3d606c75a83d360",
@@ -60,21 +61,22 @@
     "business_tax_invoice",
     "business_tax_false",
     "business_tax_penalty",
-    "ch26_vat"
+    "online_tax_threshold_20261231"
   ],
-  "frequency_assessment": "未取得可推估個人漏報或稅務詐騙機率的全國資料，不以案件數推估。",
+  "frequency_assessment": "未取得可對應本文情境的全臺案件數及適用業者分母，不推估個人或業者發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待稅務與法律專業人員獨立審閱。"
+    "實際課稅方式、申報期限例外及法律責任依個案確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "稅務與法律"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "稅務及商事法律實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -89,9 +91,29 @@
   },
   "cost_time_benefit_assessment": "申報方式及期限依稅籍與核定情況，核實可避免漏報與詐騙損失。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行規定及財政部公告，網路銷售起徵點自2025年1月1日起適用。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及公告；網路銷售起徵點自2025年1月1日起適用。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [
+    {
+      "id": "ch26_vat",
+      "disposition": "replaced",
+      "reason": "改用直接支持該主張的現行法規或主管機關資料，保留原來源供追溯。",
+      "replacement_ids": [
+        "business_tax_invoice",
+        "business_tax_false",
+        "business_tax_penalty",
+        "online_tax_threshold_20261231"
+      ],
+      "prior_source_sha256": "dd40046fcae5d806033fe8c0cdf8c5a42774fdaed3e4b5638aebc4236333c7c1"
+    }
+  ],
+  "prior_revision": "21681399772292cee6ae49714804b0895b3f3cd8",
+  "prior_review_sha256": "4521a5354456d1d1ea742f6213c0693966b1d704a23e367494cba466893432fe",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "e70e376febbd93f658c254e2e3aa59d7eaf5648ef9d557ab27b3f829069f3dfe"
 }

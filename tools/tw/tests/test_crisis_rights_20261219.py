@@ -40,3 +40,10 @@ class CrisisRightsTests(unittest.TestCase):
                     self.assertIn(sources[source_id]["url"], body)
                 for phrase in phrases:
                     self.assertIn(phrase, body)
+
+    def test_customs_recheck_preserves_declaration_route(self):
+        runtime = json.loads((ROOT / "localization/tw-edition/runtime.json").read_text())
+        item = next(i for i in runtime["items"] if i["id"] == "TW-08-029")
+        for phrase in ("申報單", "紅線檯", "海關"):
+            self.assertIn(phrase, item["body"])
+        self.assertIn("customs_declare_20261231", item["source_ids"])

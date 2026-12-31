@@ -38,3 +38,18 @@ class FamilyPropertyTests(unittest.TestCase):
                     self.assertIn(sources[source_id]["url"], body)
                 for phrase in phrases:
                     self.assertIn(phrase, body)
+
+    def test_marriage_recheck_keeps_deadlines_and_distinct_evidence(self):
+        runtime = json.loads((ROOT / "localization/tw-edition/runtime.json").read_text())
+        items = {item["id"]: item for item in runtime["items"]}
+        expected = {
+            "TW-08-023": (("一年", "宥恕", "附負擔"), {"family_gift416", "family_gift412"}),
+            "TW-08-024": (("婚約無效、解除或撤銷", "不當然"), {"family_engage979"}),
+            "TW-08-025": (("二年", "五年", "起訴時", "無償取得"), {"family_property1030", "family_property10304"}),
+            "TW-08-026": (("結婚登記完成後", "六個月", "165"), {"family_household", "family_marriage997"}),
+        }
+        for key, (phrases, sources) in expected.items():
+            with self.subTest(id=key):
+                for phrase in phrases:
+                    self.assertIn(phrase, items[key]["body"])
+                self.assertTrue(sources.issubset(items[key]["source_ids"]))

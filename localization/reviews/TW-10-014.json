@@ -1,70 +1,82 @@
 {
   "id": "TW-10-014",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch10/TW-10-014.md",
-  "target_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
-  "source_reviewed_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
-  "before_sha256": null,
-  "after_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
-  "source_bundle_path": "localization/tw-edition/sources/family-care-decisions-20261220.json",
-  "source_bundle_sha256": "f09ec365fa2b7e3cd85a3258551f1e8a633f1fec084f19fea8c64f6c16d4cf42",
+  "target_sha256": "dbd47877298053e4e79b8c2d010363f775a22e93541727d1319d1b8566f045c0",
+  "source_reviewed_sha256": "dbd47877298053e4e79b8c2d010363f775a22e93541727d1319d1b8566f045c0",
+  "before_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
+  "after_sha256": "dbd47877298053e4e79b8c2d010363f775a22e93541727d1319d1b8566f045c0",
+  "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
+  "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
   "source_checks": [
     {
       "source_id": "tw10_hiv_screen",
       "title": "疾管署：愛滋篩檢服務",
       "url": "https://www.cdc.gov.tw/Category/MPage/Y4wiJu8wKZ_zDKN5efu9KQ",
       "claim": "提供具名及匿名篩檢服務資訊與查詢管道。",
-      "supporting_passage": "編者摘要：提供具名及匿名篩檢服務資訊與查詢管道。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：提供具名及匿名篩檢服務資訊與查詢管道。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw10_hiv_law",
       "title": "全國法規資料庫：人類免疫缺乏病毒傳染防治及感染者權益保障條例",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0050004",
       "claim": "第14、15條涉及保密及檢驗同意與法定例外。",
-      "supporting_passage": "編者摘要：第14、15條涉及保密及檢驗同意與法定例外。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：第14、15條涉及保密及檢驗同意與法定例外。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw11_civil",
       "title": "全國法規資料庫：民法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
-      "claim": "第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
-      "supporting_passage": "編者摘要：第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "claim": "第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。",
+      "supporting_passage": "編者摘要（非逐字引文）：第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "hiv_consent_20261231",
+      "title": "全國法規資料庫：HIV條例第15條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=L0050004",
+      "claim": "第15條規定檢驗同意與諮詢及第11條第1項例外。",
+      "supporting_passage": "編者摘要（非逐字引文）：第15條規定檢驗同意與諮詢及第11條第1項例外。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "補充匿名篩檢、空窗期與同意例外。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個案法律責任須由相關專業人員確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "a3f6feae5ae45edaf9ba0585c35b795eb540d93ecbcd42f17f77a69de67b082e",
   "source_ids": [
     "tw10_hiv_screen",
     "tw10_hiv_law",
-    "tw11_civil"
+    "tw11_civil",
+    "hiv_consent_20261231"
   ],
-  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "相關法律與資訊安全專業"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -79,9 +91,16 @@
   },
   "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "6b316c01293bfd7a377387f41b9bdee9fd565c05",
+  "prior_review_sha256": "2c82bbd7ab9c5be1a3d1418fa6f0b81ec44babb45cc5e064a48fc834ea0d96cf",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb"
 }

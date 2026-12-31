@@ -1,58 +1,68 @@
 {
   "id": "TW-12-023",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch12/TW-12-023.md",
-  "target_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
-  "source_reviewed_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
-  "before_sha256": null,
-  "after_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
-  "source_bundle_path": "localization/tw-edition/sources/business-risk-20261219.json",
-  "source_bundle_sha256": "17d46fac97187744021697929bedf690518cc4d7e8d621cff535e1db2f9c743a",
+  "target_sha256": "7f9eddd547f4dae52bd426302add81b386b8a348a793db4f8337a5942ed63bf2",
+  "source_reviewed_sha256": "7f9eddd547f4dae52bd426302add81b386b8a348a793db4f8337a5942ed63bf2",
+  "before_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
+  "after_sha256": "7f9eddd547f4dae52bd426302add81b386b8a348a793db4f8337a5942ed63bf2",
+  "source_bundle_path": "localization/tw-edition/sources/tax-closure-reporting-20261231.json",
+  "source_bundle_sha256": "99d02f14c10ea5a964bb697f2cd025a27199ff66bf4a85809938ce4e97c0c918",
   "source_checks": [
     {
       "source_id": "risk_company24",
       "title": "公司法第24條：解散與清算",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=24&pcode=J0080001",
       "claim": "公司解散除因合併、分割或破產外，應行清算。",
-      "supporting_passage": "編者摘要：公司解散除因合併、分割或破產外，應行清算。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+      "supporting_passage": "編者摘要（非逐字引文）：公司解散除因合併、分割或破產外，應行清算。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "risk_company211",
       "title": "公司法第211條：股份有限公司虧損與破產",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=211&pcode=J0080001",
       "claim": "股份有限公司虧損達實收資本額二分之一時董事會應向最近一次股東會報告；資產顯不足償債時，除得依第282條辦理外應即聲請破產。",
-      "supporting_passage": "編者摘要：股份有限公司虧損達實收資本額二分之一時董事會應向最近一次股東會報告；資產顯不足償債時，除得依第282條辦理外應即聲請破產。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+      "supporting_passage": "編者摘要（非逐字引文）：股份有限公司虧損達實收資本額二分之一時董事會應向最近一次股東會報告；資產顯不足償債時，除得依第282條辦理外應即聲請破產。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "risk_close_faq",
       "title": "商業發展署：公司法人格消滅時點",
       "url": "https://serv.gcis.nat.gov.tw/crm/faqAction.do?id=915&method=faqDetl",
       "claim": "一般解散公司須完成清算，法人人格始消滅。",
-      "supporting_passage": "編者摘要：一般解散公司須完成清算，法人人格始消滅。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+      "supporting_passage": "編者摘要（非逐字引文）：一般解散公司須完成清算，法人人格始消滅。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "income_close75_20261231",
+      "title": "全國法規資料庫：所得稅法第75條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=75&pcode=G0340003",
+      "claim": "決算與清算申報期限、獨資合夥及小規模營利事業的例外。",
+      "supporting_passage": "編者摘要（非逐字引文）：決算與清算申報期限、獨資合夥及小規模營利事業的例外。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "risk_close_tax",
       "title": "財政部：決算及清算申報",
       "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/profit-seeking-enterprise-income-tax/liquidation-procedure/x6mOPan",
       "claim": "年度中解散等情形原則於核准日起45日內決算申報，清算所得於清算結束日起30日內申報。",
-      "supporting_passage": "編者摘要：年度中解散等情形原則於核准日起45日內決算申報，清算所得於清算結束日起30日內申報。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱政府機關資料及現行法規正文。"
+      "supporting_passage": "編者摘要（非逐字引文）：年度中解散等情形原則於核准日起45日內決算申報，清算所得於清算結束日起30日內申報。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣契約、清算、金融及場所管理制度獨立撰寫。",
-  "review_method": "核對原題、現行條文及政府機關說明。",
+  "localization_changes": "區分解散與清算、決算起算日及不同組織的申報例外。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "法律責任與申請程序須依個案確認。"
+    "實際課稅方式、申報期限例外及法律責任依個案確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "886af262d6aadae9562cbcf2f4355499fb93fc2c4abdf92a248d66402142be24",
@@ -60,21 +70,23 @@
     "risk_company24",
     "risk_company211",
     "risk_close_faq",
+    "income_close75_20261231",
     "risk_close_tax"
   ],
-  "frequency_assessment": "無可信全國資料可推估個人涉案或開業受罰機率，不以個案推估。",
+  "frequency_assessment": "未取得可對應本文情境的全臺案件數及適用業者分母，不推估個人或業者發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及相關行政實務專業審閱。"
+    "實際課稅方式、申報期限例外及法律責任依個案確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律與行政實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "稅務及商事法律實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -89,9 +101,16 @@
   },
   "cost_time_benefit_assessment": "時間與費用依契約、案件及地方規定而異，事前查詢可降低損失。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行法規；個案適用及地方規定須另確認。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及公告；網路銷售起徵點自2025年1月1日起適用。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "21681399772292cee6ae49714804b0895b3f3cd8",
+  "prior_review_sha256": "f182d2a73ec42e257c27d9bfc5e10d81490fc56bd3438acdec90ee250b5830dd",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3"
 }

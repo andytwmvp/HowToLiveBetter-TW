@@ -1,60 +1,72 @@
 {
   "id": "TW-08-012",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch08/TW-08-012.md",
-  "target_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535",
-  "source_reviewed_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535",
-  "before_sha256": null,
-  "after_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535",
-  "source_bundle_path": "localization/tw-edition/sources/crisis-and-rights-20261219.json",
-  "source_bundle_sha256": "b42770e4889e8822a004f86ba049f69a3aeb3d48e4e901f6cefcc079c3d4b482",
+  "target_sha256": "770fe04be2ff05d97e6688c2d8f20eafeb410bd879f0acefd2f777a4ff3c3f92",
+  "source_reviewed_sha256": "770fe04be2ff05d97e6688c2d8f20eafeb410bd879f0acefd2f777a4ff3c3f92",
+  "before_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535",
+  "after_sha256": "770fe04be2ff05d97e6688c2d8f20eafeb410bd879f0acefd2f777a4ff3c3f92",
+  "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+  "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
   "source_checks": [
     {
       "source_id": "crisis_labor",
       "title": "勞動部：在職勞工權益保障事項",
       "url": "https://www.mol.gov.tw/1607/28162/28296/81206/81230/81234",
       "claim": "欠薪及終止勞動契約等爭議可向勞務提供地主管機關申請調解。",
-      "supporting_passage": "編者摘要：欠薪及終止勞動契約等爭議可向勞務提供地主管機關申請調解。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：欠薪及終止勞動契約等爭議可向勞務提供地主管機關申請調解。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "labor_mediation_mol_20261231",
+      "title": "勞動部：勞資爭議調解、仲裁與訴訟扶助",
+      "url": "https://www.mol.gov.tw/1607/28162/28296/81778/81802/81951/",
+      "claim": "勞資任一方可向勞務提供地主管機關申請免費調解，訴訟扶助另有條件。",
+      "supporting_passage": "編者摘要（非逐字引文）：勞資任一方可向勞務提供地主管機關申請免費調解，訴訟扶助另有條件。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "crisis_labor_court",
       "title": "司法院：勞動事件法宣導單",
       "url": "https://www.judicial.gov.tw/tw/dl-137714-07c1f139e4b2457da45200684a4531c6.html",
       "claim": "勞動事件包含解僱、欠薪等爭議，可循勞動調解及訴訟程序。",
-      "supporting_passage": "編者摘要：勞動事件包含解僱、欠薪等爭議，可循勞動調解及訴訟程序。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：勞動事件包含解僱、欠薪等爭議，可循勞動調解及訴訟程序。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣法律、醫療及求助服務獨立撰寫。",
-  "review_method": "核對原題、現行法規及主管機關服務。",
+  "localization_changes": "說明行政調解免費、申請地點及法院程序與扶助差異。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "刑事責任與救濟須依個案確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "e1694da9d192584cdd0f1110c6a488b895a120c8c3dcdc6cf884714440ec5607",
   "source_ids": [
     "crisis_labor",
+    "labor_mediation_mol_20261231",
     "crisis_labor_court"
   ],
-  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及相關實務專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律及相關實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -69,9 +81,16 @@
   },
   "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+  "prior_review_sha256": "6da2f05e18dab5b13c02524f2ae9378ea458d8ba27d5bb347cbd1e8245937646",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535"
 }

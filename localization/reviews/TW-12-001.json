@@ -1,50 +1,52 @@
 {
   "id": "TW-12-001",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch12/TW-12-001.md",
-  "target_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
-  "source_reviewed_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
-  "before_sha256": null,
-  "after_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
-  "source_bundle_path": "localization/tw-edition/sources/enterprise-liability-20261219.json",
-  "source_bundle_sha256": "93cc085e71a43a176663d64b53fc4b94e95ceac3c6fee617c5651e407f65857c",
+  "target_sha256": "064327810929975171c82240da59cde9f5b3725321afe85115266c6df6e135b2",
+  "source_reviewed_sha256": "064327810929975171c82240da59cde9f5b3725321afe85115266c6df6e135b2",
+  "before_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
+  "after_sha256": "064327810929975171c82240da59cde9f5b3725321afe85115266c6df6e135b2",
+  "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+  "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
   "source_checks": [
     {
       "source_id": "enterprise_cash",
       "title": "經濟部中小及新創企業署：開店成本估算",
       "url": "https://startup.sme.gov.tw/home/modules/faq/detial.php?sId=8",
       "claim": "將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
-      "supporting_passage": "編者摘要：將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱主管機關資料、法規及法院裁判。"
+      "supporting_passage": "編者摘要（非逐字引文）：將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣創業環境及法律責任獨立撰寫。",
-  "review_method": "核對原題、主管機關資料與現行法規。",
+  "localization_changes": "補充收款延遲情境、借款保證及六個月建議的適用界線。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個案契約與責任須依具體事實判斷。"
+    "契約、行政與法律責任依個案及適用日期確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "47732b8f04c0841721edaef3169b0e5743e9f742ce3ad4585f4d9d8198155c8f",
   "source_ids": [
     "enterprise_cash"
   ],
-  "frequency_assessment": "未找到可比較個人創業損失或借名爭議機率的全國統計，不以裁判件數推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及財務專業人員獨立審閱。"
+    "契約、行政與法律責任依個案及適用日期確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律與財務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "商事法律及金融實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -59,9 +61,16 @@
   },
   "cost_time_benefit_assessment": "資金與契約成本依個案核算，登記與專業諮詢費用另行確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行法規查核；個別條文施行日須依沿革確認。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及主管機關說明；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+  "prior_review_sha256": "2611bb86485426356178844e6d7353d8b50372e15ab57c17d7a91c29e98e4415",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73"
 }

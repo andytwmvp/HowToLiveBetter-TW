@@ -1,70 +1,72 @@
 {
   "id": "TW-08-033",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch08/TW-08-033.md",
-  "target_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
-  "source_reviewed_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
-  "before_sha256": null,
-  "after_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
-  "source_bundle_path": "localization/tw-edition/sources/criminal-rights-20261219.json",
-  "source_bundle_sha256": "9310411213d721178464b3dff5cdb2e8e010e160eef61975739a15818daf1d95",
+  "target_sha256": "7f0ba9729b4d885fd1d3dacd68ca548906eff33709a6402524b4e4662c89e328",
+  "source_reviewed_sha256": "7f0ba9729b4d885fd1d3dacd68ca548906eff33709a6402524b4e4662c89e328",
+  "before_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
+  "after_sha256": "7f0ba9729b4d885fd1d3dacd68ca548906eff33709a6402524b4e4662c89e328",
+  "source_bundle_path": "localization/tw-edition/sources/criminal-privacy-insurance-20261231.json",
+  "source_bundle_sha256": "0b7c201b131f5ddd14a481485ff600b1335272f64e43e25946f7056db802321b",
   "source_checks": [
     {
       "source_id": "criminal_169",
       "title": "刑法第169條：誣告",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=169&pcode=C0000001",
       "claim": "意圖使他人受刑事或懲戒處分而向該管公務員誣告，有刑事規定。",
-      "supporting_passage": "編者摘要：意圖使他人受刑事或懲戒處分而向該管公務員誣告，有刑事規定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：意圖使他人受刑事或懲戒處分而向該管公務員誣告，有刑事規定。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "criminal_proc154",
       "title": "刑事訴訟法第154條：無罪推定",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=154&pcode=C0010001",
       "claim": "有罪確定前推定無罪，犯罪事實應依證據認定。",
-      "supporting_passage": "編者摘要：有罪確定前推定無罪，犯罪事實應依證據認定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：有罪確定前推定無罪，犯罪事實應依證據認定。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
-      "source_id": "criminal_proc301",
-      "title": "刑事訴訟法第301條：無罪判決",
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=301&pcode=C0010001",
-      "claim": "不能證明被告犯罪或其行為不罰者，應諭知無罪。",
-      "supporting_passage": "編者摘要：不能證明被告犯罪或其行為不罰者，應諭知無罪。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規及主管機關求助說明。"
+      "source_id": "criminal_proc95_20261231",
+      "title": "全國法規資料庫：刑事訴訟法第95條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=95&pcode=C0010001",
+      "claim": "訊問被告前應告知罪名、緘默、辯護及請求調查有利證據等權利。",
+      "supporting_passage": "編者摘要（非逐字引文）：訊問被告前應告知罪名、緘默、辯護及請求調查有利證據等權利。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣刑事法律及求助服務獨立撰寫。",
-  "review_method": "核對原題、現行法規及主管機關服務。",
+  "localization_changes": "區分被告與其他身分及權利告知，保留誣告的意圖要件。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "刑事責任與救濟須依個案確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "1fb1d291bae66f17d2788b3c7eb942abcd99fc95d346f5e8e01ddabc5171e25e",
   "source_ids": [
     "criminal_169",
     "criminal_proc154",
-    "criminal_proc301"
+    "criminal_proc95_20261231"
   ],
-  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及相關實務專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律及相關實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -79,9 +81,28 @@
   },
   "cost_time_benefit_assessment": "及早保存資料及確認期限有助維護權益，費用依服務與個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [
+    {
+      "id": "criminal_proc301",
+      "disposition": "replaced",
+      "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+      "replacement_ids": [
+        "criminal_169",
+        "criminal_proc154",
+        "criminal_proc95_20261231"
+      ],
+      "prior_source_sha256": "f4a99de6fd43eda7bfaebc437f0de9523a90d353967c978b62a7076009d94be4"
+    }
+  ],
+  "prior_revision": "8ab06668ab8af8efd1c5d386a67085b03c2ff723",
+  "prior_review_sha256": "63989c180a7fb8fa6ea1e3d0e495b14051b86192920a3f91bc02aa923a5ada72",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472"
 }

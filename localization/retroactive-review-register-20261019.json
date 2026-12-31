@@ -109203,6 +109203,3146 @@
       "source_bundle_path": "localization/tw-edition/sources/rental-permits-deposits-20261231.json",
       "source_bundle_sha256": "2a35771dac0101aa333eb10f8fa77fb09bf88ee2e4cb0595ba0617a036ef5846",
       "source_reviewed_sha256": "6f60775bebcb3dde739b97fe44d36ecf51156fd0be74d305c0866a5d92098396"
+    },
+    {
+      "id": "TW-12-012",
+      "title": "沒有銷售也要確認營業稅申報義務",
+      "before_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
+      "after_sha256": "5b426219157d0c56d3e8033fac03d00e02f64015076c1f0439fd05c0980cb8a9",
+      "prior_revision": "21681399772292cee6ae49714804b0895b3f3cd8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9d8ff4ce105ed7e96641121df77ef29a7993066fa84a77faad361a509e5e03de",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充應納稅額先繳後報及按月申報同年度限制。",
+      "frequency_assessment": "未取得可對應本文情境的全臺案件數及適用業者分母，不推估個人或業者發生率。",
+      "changes": "補充應納稅額先繳後報及按月申報同年度限制。",
+      "source_ids": [
+        "vat_article35_20261231",
+        "business_tax_deadline"
+      ],
+      "previous_source_ids": [
+        "business_tax_period",
+        "business_tax_deadline"
+      ],
+      "new_source_ids": [
+        "vat_article35_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "business_tax_period",
+          "disposition": "replaced",
+          "reason": "改用直接支持該主張的現行法規或主管機關資料，保留原來源供追溯。",
+          "replacement_ids": [
+            "vat_article35_20261231",
+            "business_tax_deadline"
+          ],
+          "prior_source_sha256": "c25ab061839925b3b18d4e76ced6120edbc1ea4207366a227fa73d60f574512f"
+        }
+      ],
+      "source_records_reused": [
+        "business_tax_deadline"
+      ],
+      "source_checks": [
+        {
+          "source_id": "vat_article35_20261231",
+          "title": "全國法規資料庫：營業稅法第35條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=35&pcode=G0340080",
+          "claim": "原則每二月申報，不論有無銷售額；零稅率得申請按月，同年度不得變更。",
+          "supporting_passage": "編者摘要（非逐字引文）：原則每二月申報，不論有無銷售額；零稅率得申請按月，同年度不得變更。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "business_tax_deadline",
+          "title": "財政部稅務入口網：營業稅申報期限",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/business-tax/collection-prcedure/oVL9pwM",
+          "claim": "自行申報繳納的營業人不論有無銷售額，原則每二月申報一次，另有按月例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：自行申報繳納的營業人不論有無銷售額，原則每二月申報一次，另有按月例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際課稅方式、申報期限例外及法律責任依個案確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際課稅方式、申報期限例外及法律責任依個案確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "稅務及商事法律實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-012.json",
+      "review_sha256": "7a1c6f94727e39f6d524c1ca28a1d38f5e9c722c7df9e6fe863ff60b740c25cd",
+      "source_bundle_path": "localization/tw-edition/sources/tax-closure-reporting-20261231.json",
+      "source_bundle_sha256": "99d02f14c10ea5a964bb697f2cd025a27199ff66bf4a85809938ce4e97c0c918",
+      "source_reviewed_sha256": "5b426219157d0c56d3e8033fac03d00e02f64015076c1f0439fd05c0980cb8a9"
+    },
+    {
+      "id": "TW-12-013",
+      "title": "網路賣家開發票先核對稅籍與真實交易",
+      "before_sha256": "e70e376febbd93f658c254e2e3aa59d7eaf5648ef9d557ab27b3f829069f3dfe",
+      "after_sha256": "d55f0bc65ce2c95da05ed0f9faf70de74a763fbdaf8cb04c0a5e1472352a6666",
+      "prior_revision": "21681399772292cee6ae49714804b0895b3f3cd8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "4521a5354456d1d1ea742f6213c0693966b1d704a23e367494cba466893432fe",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "e70e376febbd93f658c254e2e3aa59d7eaf5648ef9d557ab27b3f829069f3dfe",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對網路賣家起徵點、稅籍及發票義務，改用主管機關公告。",
+      "frequency_assessment": "未取得可對應本文情境的全臺案件數及適用業者分母，不推估個人或業者發生率。",
+      "changes": "核對網路賣家起徵點、稅籍及發票義務，改用主管機關公告。",
+      "source_ids": [
+        "business_tax_invoice",
+        "business_tax_false",
+        "business_tax_penalty",
+        "online_tax_threshold_20261231"
+      ],
+      "previous_source_ids": [
+        "business_tax_invoice",
+        "business_tax_false",
+        "business_tax_penalty",
+        "ch26_vat"
+      ],
+      "new_source_ids": [
+        "online_tax_threshold_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ch26_vat",
+          "disposition": "replaced",
+          "reason": "改用直接支持該主張的現行法規或主管機關資料，保留原來源供追溯。",
+          "replacement_ids": [
+            "business_tax_invoice",
+            "business_tax_false",
+            "business_tax_penalty",
+            "online_tax_threshold_20261231"
+          ],
+          "prior_source_sha256": "dd40046fcae5d806033fe8c0cdf8c5a42774fdaed3e4b5638aebc4236333c7c1"
+        }
+      ],
+      "source_records_reused": [
+        "business_tax_invoice",
+        "business_tax_false",
+        "business_tax_penalty"
+      ],
+      "source_checks": [
+        {
+          "source_id": "business_tax_invoice",
+          "title": "全國法規資料庫：營業稅法第32條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=32&pcode=G0340080",
+          "claim": "營業人銷售貨物或勞務應依規定時限開立統一發票，並有免用發票等例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：營業人銷售貨物或勞務應依規定時限開立統一發票，並有免用發票等例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "business_tax_false",
+          "title": "財政部稅務入口網：開立不實統一發票",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-knowledge/PYVqxLz",
+          "claim": "無實際交易而開立或取得不實發票可能涉及補稅及處罰，須依事實判斷。",
+          "supporting_passage": "編者摘要（非逐字引文）：無實際交易而開立或取得不實發票可能涉及補稅及處罰，須依事實判斷。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "business_tax_penalty",
+          "title": "財政部稅務入口網：虛開或非法出售統一發票",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/tax-collection-act/penalty/x7LBGLo",
+          "claim": "虛開或出售發票可能依情節涉及刑法或稅捐稽徵法規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：虛開或出售發票可能依情節涉及刑法或稅捐稽徵法規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "online_tax_threshold_20261231",
+          "title": "財政部北區國稅局：網路個人賣家稅籍登記",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=3b62d010b3ce4e3997ad920bbb27220d",
+          "claim": "以營利為目的網路銷售，當月達起徵點即辦稅籍；114年起貨物10萬元、勞務5萬元。",
+          "supporting_passage": "編者摘要（非逐字引文）：以營利為目的網路銷售，當月達起徵點即辦稅籍；114年起貨物10萬元、勞務5萬元。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際課稅方式、申報期限例外及法律責任依個案確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際課稅方式、申報期限例外及法律責任依個案確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "稅務及商事法律實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-013.json",
+      "review_sha256": "791ee9b92962604c6aa71f1d8fd17a49c526662a656e83fd68e4338611332ab6",
+      "source_bundle_path": "localization/tw-edition/sources/tax-closure-reporting-20261231.json",
+      "source_bundle_sha256": "99d02f14c10ea5a964bb697f2cd025a27199ff66bf4a85809938ce4e97c0c918",
+      "source_reviewed_sha256": "d55f0bc65ce2c95da05ed0f9faf70de74a763fbdaf8cb04c0a5e1472352a6666"
+    },
+    {
+      "id": "TW-12-023",
+      "title": "停止營業後確認解散、清算與稅務申報",
+      "before_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
+      "after_sha256": "7f9eddd547f4dae52bd426302add81b386b8a348a793db4f8337a5942ed63bf2",
+      "prior_revision": "21681399772292cee6ae49714804b0895b3f3cd8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f182d2a73ec42e257c27d9bfc5e10d81490fc56bd3438acdec90ee250b5830dd",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "dfab3f1c755cdcbfebdfb517be57413c926ac5af1bc4682d84cd660cd84a31e3",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分解散與清算、決算起算日及不同組織的申報例外。",
+      "frequency_assessment": "未取得可對應本文情境的全臺案件數及適用業者分母，不推估個人或業者發生率。",
+      "changes": "區分解散與清算、決算起算日及不同組織的申報例外。",
+      "source_ids": [
+        "risk_company24",
+        "risk_company211",
+        "risk_close_faq",
+        "income_close75_20261231",
+        "risk_close_tax"
+      ],
+      "previous_source_ids": [
+        "risk_company24",
+        "risk_company211",
+        "risk_close_faq",
+        "risk_close_tax"
+      ],
+      "new_source_ids": [
+        "income_close75_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "risk_company24",
+        "risk_company211",
+        "risk_close_faq",
+        "risk_close_tax"
+      ],
+      "source_checks": [
+        {
+          "source_id": "risk_company24",
+          "title": "公司法第24條：解散與清算",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=24&pcode=J0080001",
+          "claim": "公司解散除因合併、分割或破產外，應行清算。",
+          "supporting_passage": "編者摘要（非逐字引文）：公司解散除因合併、分割或破產外，應行清算。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "risk_company211",
+          "title": "公司法第211條：股份有限公司虧損與破產",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=211&pcode=J0080001",
+          "claim": "股份有限公司虧損達實收資本額二分之一時董事會應向最近一次股東會報告；資產顯不足償債時，除得依第282條辦理外應即聲請破產。",
+          "supporting_passage": "編者摘要（非逐字引文）：股份有限公司虧損達實收資本額二分之一時董事會應向最近一次股東會報告；資產顯不足償債時，除得依第282條辦理外應即聲請破產。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "risk_close_faq",
+          "title": "商業發展署：公司法人格消滅時點",
+          "url": "https://serv.gcis.nat.gov.tw/crm/faqAction.do?id=915&method=faqDetl",
+          "claim": "一般解散公司須完成清算，法人人格始消滅。",
+          "supporting_passage": "編者摘要（非逐字引文）：一般解散公司須完成清算，法人人格始消滅。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "income_close75_20261231",
+          "title": "全國法規資料庫：所得稅法第75條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=75&pcode=G0340003",
+          "claim": "決算與清算申報期限、獨資合夥及小規模營利事業的例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：決算與清算申報期限、獨資合夥及小規模營利事業的例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "risk_close_tax",
+          "title": "財政部：決算及清算申報",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/profit-seeking-enterprise-income-tax/liquidation-procedure/x6mOPan",
+          "claim": "年度中解散等情形原則於核准日起45日內決算申報，清算所得於清算結束日起30日內申報。",
+          "supporting_passage": "編者摘要（非逐字引文）：年度中解散等情形原則於核准日起45日內決算申報，清算所得於清算結束日起30日內申報。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際課稅方式、申報期限例外及法律責任依個案確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際課稅方式、申報期限例外及法律責任依個案確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "稅務及商事法律實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-023.json",
+      "review_sha256": "951ce441e93285fd12d52cde81c4f153f3137eeb8e01f93e0253dbcf46c3fc83",
+      "source_bundle_path": "localization/tw-edition/sources/tax-closure-reporting-20261231.json",
+      "source_bundle_sha256": "99d02f14c10ea5a964bb697f2cd025a27199ff66bf4a85809938ce4e97c0c918",
+      "source_reviewed_sha256": "7f9eddd547f4dae52bd426302add81b386b8a348a793db4f8337a5942ed63bf2"
+    },
+    {
+      "id": "TW-12-025",
+      "title": "公司年度申報與稅務分開確認",
+      "before_sha256": "ad696b0707a5ac54b3e89895f4115d8be1c9b14bbad117638eaaba3431b31322",
+      "after_sha256": "a706c271139ec707f8c9907fbd9717f2aebf31d9df1ad4748b4b9726693289a6",
+      "prior_revision": "21681399772292cee6ae49714804b0895b3f3cd8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "62cd98195929c545cfcc4bac0b78398f6a32ddee83ff2455072c4428bbaefac4",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "ad696b0707a5ac54b3e89895f4115d8be1c9b14bbad117638eaaba3431b31322",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分資訊申報、公司登記與稅務，補上指定平臺。",
+      "frequency_assessment": "未取得可對應本文情境的全臺案件數及適用業者分母，不推估個人或業者發生率。",
+      "changes": "區分資訊申報、公司登記與稅務，補上指定平臺。",
+      "source_ids": [
+        "employment_company_report",
+        "company_report_platform_20261231",
+        "companyact"
+      ],
+      "previous_source_ids": [
+        "employment_company_report",
+        "employment_company_platform",
+        "companyact"
+      ],
+      "new_source_ids": [
+        "company_report_platform_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "employment_company_platform",
+          "disposition": "replaced",
+          "reason": "改用直接支持該主張的現行法規或主管機關資料，保留原來源供追溯。",
+          "replacement_ids": [
+            "employment_company_report",
+            "company_report_platform_20261231",
+            "companyact"
+          ],
+          "prior_source_sha256": "a69cd553544ef2e5bf165a3b8e4dec9e3a75a7022739a1ef1e4787767af391e2"
+        }
+      ],
+      "source_records_reused": [
+        "employment_company_report",
+        "companyact"
+      ],
+      "source_checks": [
+        {
+          "source_id": "employment_company_report",
+          "title": "公司法第22條之一資料申報及管理辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080057",
+          "claim": "第6條規定設立後及變動後15日內申報，年度3月1日至31日申報，當年1至3月已變動申報者免年度申報；第7條列例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：第6條規定設立後及變動後15日內申報，年度3月1日至31日申報，當年1至3月已變動申報者免年度申報；第7條列例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "company_report_platform_20261231",
+          "title": "集保結算所：公司負責人及主要股東資訊申報平臺",
+          "url": "https://ctp.tdcc.com.tw/",
+          "claim": "公司法第22條之1指定資訊申報平臺入口。",
+          "supporting_passage": "編者摘要（非逐字引文）：公司法第22條之1指定資訊申報平臺入口。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "companyact",
+          "title": "公司法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001",
+          "claim": "公司型態、負責人、資本及公司資訊申報；登記不等於取得其他業務許可。",
+          "supporting_passage": "編者摘要（非逐字引文）：公司型態、負責人、資本及公司資訊申報；登記不等於取得其他業務許可。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "實際課稅方式、申報期限例外及法律責任依個案確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "實際課稅方式、申報期限例外及法律責任依個案確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "稅務及商事法律實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-025.json",
+      "review_sha256": "e13b687e6205508f38f187263430534f40970e330b48563fde3b7a7d01765535",
+      "source_bundle_path": "localization/tw-edition/sources/tax-closure-reporting-20261231.json",
+      "source_bundle_sha256": "99d02f14c10ea5a964bb697f2cd025a27199ff66bf4a85809938ce4e97c0c918",
+      "source_reviewed_sha256": "a706c271139ec707f8c9907fbd9717f2aebf31d9df1ad4748b4b9726693289a6"
+    },
+    {
+      "id": "TW-12-001",
+      "title": "創業前算清生活預備金與營運週轉金",
+      "before_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
+      "after_sha256": "064327810929975171c82240da59cde9f5b3725321afe85115266c6df6e135b2",
+      "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2611bb86485426356178844e6d7353d8b50372e15ab57c17d7a91c29e98e4415",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "636d12da623abf10eb4b865bb05192f5a3a2e9c0fd49100a21e3bd674e392e73",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充收款延遲情境、借款保證及六個月建議的適用界線。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
+      "changes": "補充收款延遲情境、借款保證及六個月建議的適用界線。",
+      "source_ids": [
+        "enterprise_cash"
+      ],
+      "previous_source_ids": [
+        "enterprise_cash"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "enterprise_cash"
+      ],
+      "source_checks": [
+        {
+          "source_id": "enterprise_cash",
+          "title": "經濟部中小及新創企業署：開店成本估算",
+          "url": "https://startup.sme.gov.tw/home/modules/faq/detial.php?sId=8",
+          "claim": "將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
+          "supporting_passage": "編者摘要（非逐字引文）：將開辦費、首月固定支出及週轉金分開估算；六個月是建議緩衝，須依個別現金流調整。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "商事法律及金融實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-001.json",
+      "review_sha256": "c0d33c5176901803242cd5f518ff2d68858c0534e35b3134a59db046a62c61d0",
+      "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+      "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
+      "source_reviewed_sha256": "064327810929975171c82240da59cde9f5b3725321afe85115266c6df6e135b2"
+    },
+    {
+      "id": "TW-12-006",
+      "title": "設立公司或商號前先核對地址與資本文件",
+      "before_sha256": "8585fdce3099517c64a21dac642f036dcd206f6d011f60ec22ce3493e93491f4",
+      "after_sha256": "07b13a992cb286a32995ed933b9dc91df887d287032aaef8f0955f5a93945923",
+      "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "25fabcffffc4e9d3b87e286f4d6c7abfdaac1af93b0b27b16be7fa829b4d3c88",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "8585fdce3099517c64a21dac642f036dcd206f6d011f60ec22ce3493e93491f4",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分登記核准與場所合法使用，補上公司資本簽證文件30日規定。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
+      "changes": "區分登記核准與場所合法使用，補上公司資本簽證文件30日規定。",
+      "source_ids": [
+        "taoyuan_business_location_20261231",
+        "franchise_registration",
+        "franchise_capital",
+        "enterprise_commercial"
+      ],
+      "previous_source_ids": [
+        "franchise_location",
+        "franchise_registration",
+        "franchise_capital",
+        "enterprise_commercial"
+      ],
+      "new_source_ids": [
+        "taoyuan_business_location_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "franchise_location",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行官方資料，保留原來源物件。",
+          "replacement_ids": [
+            "taoyuan_business_location_20261231",
+            "franchise_registration",
+            "franchise_capital",
+            "enterprise_commercial"
+          ],
+          "prior_source_sha256": "926194ab0fb804711149b9fdc736945b183ba1c0728a76b2b7d568146d554551"
+        }
+      ],
+      "source_records_reused": [
+        "franchise_registration",
+        "franchise_capital",
+        "enterprise_commercial"
+      ],
+      "source_checks": [
+        {
+          "source_id": "taoyuan_business_location_20261231",
+          "title": "桃園市政府：如何確認欲登記之地址可否營業",
+          "url": "https://edb.tycg.gov.tw/News_Content.aspx?n=3812&s=1467564&sms=9985",
+          "claim": "商業登記地址與實際營業場所不同，場所須符合土地、建管及消防等規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：商業登記地址與實際營業場所不同，場所須符合土地、建管及消防等規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_registration",
+          "title": "新北市政府經濟發展局：公司登記事前準備",
+          "url": "https://www.economic.ntpc.gov.tw/CompanyRegistrationFlowMaintain/Preparations",
+          "claim": "公司申請前應確認地址及場所使用規定，特許項目依規定先取得目的事業主管機關許可。",
+          "supporting_passage": "編者摘要（非逐字引文）：公司申請前應確認地址及場所使用規定，特許項目依規定先取得目的事業主管機關許可。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_capital",
+          "title": "全國法規資料庫：公司法第7條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=7&pcode=J0080001",
+          "claim": "公司設立登記資本額應經會計師查核簽證，文件於申請時或設立登記後三十日內檢送。",
+          "supporting_passage": "編者摘要（非逐字引文）：公司設立登記資本額應經會計師查核簽證，文件於申請時或設立登記後三十日內檢送。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_commercial",
+          "title": "全國法規資料庫：商業登記法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080004",
+          "claim": "第3條所稱商業為獨資或合夥營利事業，第9條規定開業前登記事項。",
+          "supporting_passage": "編者摘要（非逐字引文）：第3條所稱商業為獨資或合夥營利事業，第9條規定開業前登記事項。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "商事法律及金融實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-006.json",
+      "review_sha256": "126ade82740bf8d59ab95b3cd1177d749a8d431225bcb0e1844f483b7abbb578",
+      "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+      "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
+      "source_reviewed_sha256": "07b13a992cb286a32995ed933b9dc91df887d287032aaef8f0955f5a93945923"
+    },
+    {
+      "id": "TW-12-028",
+      "title": "合夥開店先寫清出資、決策與退夥",
+      "before_sha256": "5780719a4947cda79594f800be5ef64b29b120f2615ab12df525d9fc84fc8ee8",
+      "after_sha256": "c28c46d73b2fb36ee2aa44da0c6fe7836b2f6b4691392e1c9e1820d9acf0ddcc",
+      "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "f991e8131ea5efca62406a070e9e6765152c33b69eaca93808743da8e9cefb5e",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "5780719a4947cda79594f800be5ef64b29b120f2615ab12df525d9fc84fc8ee8",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補上退夥通知的時期限制與固定期間重大事由例外。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
+      "changes": "補上退夥通知的時期限制與固定期間重大事由例外。",
+      "source_ids": [
+        "franchise_partnership",
+        "enterprise_partnership",
+        "franchise_exit",
+        "franchise_settlement"
+      ],
+      "previous_source_ids": [
+        "franchise_partnership",
+        "enterprise_partnership",
+        "franchise_exit",
+        "franchise_settlement"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "franchise_partnership",
+        "enterprise_partnership",
+        "franchise_exit",
+        "franchise_settlement"
+      ],
+      "source_checks": [
+        {
+          "source_id": "franchise_partnership",
+          "title": "全國法規資料庫：民法第667條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=667&pcode=B0000001",
+          "claim": "合夥為二人以上互約出資經營共同事業的契約，非金錢出資應估定價額。",
+          "supporting_passage": "編者摘要（非逐字引文）：合夥為二人以上互約出資經營共同事業的契約，非金錢出資應估定價額。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "enterprise_partnership",
+          "title": "全國法規資料庫：民法第681條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=681&pcode=B0000001",
+          "claim": "合夥財產不足清償合夥債務時，各合夥人就不足額連帶負責。",
+          "supporting_passage": "編者摘要（非逐字引文）：合夥財產不足清償合夥債務時，各合夥人就不足額連帶負責。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_exit",
+          "title": "全國法規資料庫：民法第686條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=686&pcode=B0000001",
+          "claim": "未定期限等合夥退夥原則須兩個月前通知，並有時期及重大事由規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：未定期限等合夥退夥原則須兩個月前通知，並有時期及重大事由規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "franchise_settlement",
+          "title": "全國法規資料庫：民法第689條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=689&pcode=B0000001",
+          "claim": "退夥結算以退夥時合夥財產狀況為準，未了結事務於了結後計算。",
+          "supporting_passage": "編者摘要（非逐字引文）：退夥結算以退夥時合夥財產狀況為準，未了結事務於了結後計算。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "商事法律及金融實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-12-028.json",
+      "review_sha256": "14cecb7306dcd6ddb10c45b3f31a7675473a485414d1e7f6754bc8f0e990c2ca",
+      "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+      "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
+      "source_reviewed_sha256": "c28c46d73b2fb36ee2aa44da0c6fe7836b2f6b4691392e1c9e1820d9acf0ddcc"
+    },
+    {
+      "id": "TW-05-028",
+      "title": "提前還房貸先比較利息、違約金與現金需求",
+      "before_sha256": "4e4d472e921108dfef3feb88cf80b3b9951b361fd4f7577230a0ecbca525927e",
+      "after_sha256": "e9857e8e833c55a8e503e15977e2c022c2e55ce00b3616296497d220e3d4f3d7",
+      "prior_revision": "62a53e2d39fc1538b7b198e49bc075ced0503947",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "faaf58df8ed238baefac7a86d0f6dab21b795c33bc8da5a9ab84b65c548a725f",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "4e4d472e921108dfef3feb88cf80b3b9951b361fd4f7577230a0ecbca525927e",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補上部分清償基礎排除正常攤還及後續追收的契約確認。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口或業者分母，不推估個人發生率。",
+      "changes": "補上部分清償基礎排除正常攤還及後續追收的契約確認。",
+      "source_ids": [
+        "cs_mortgage",
+        "fsc_mortgage_contract_20261231"
+      ],
+      "previous_source_ids": [
+        "cs_mortgage"
+      ],
+      "new_source_ids": [
+        "fsc_mortgage_contract_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "cs_mortgage"
+      ],
+      "source_checks": [
+        {
+          "source_id": "cs_mortgage",
+          "title": "金管會：購屋貸款提前清償違約金處理原則",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL003663",
+          "claim": "2020年2月3日函示以貸款餘額或提前償還金額為計收基礎，考量時間採逐年遞減，較有利約定從其約定。",
+          "supporting_passage": "編者摘要（非逐字引文）：2020年2月3日函示以貸款餘額或提前償還金額為計收基礎，考量時間採逐年遞減，較有利約定從其約定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "fsc_mortgage_contract_20261231",
+          "title": "金管會：個人購屋貸款定型化契約應記載事項",
+          "url": "https://law.banking.gov.tw/Chi/GetLawFile.ashx?FileID=0000242659",
+          "claim": "契約區分限制及無限制清償期間，限制期間不得超過三年，須載明提前清償的類型。",
+          "supporting_passage": "編者摘要（非逐字引文）：契約區分限制及無限制清償期間，限制期間不得超過三年，須載明提前清償的類型。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "契約、行政與法律責任依個案及適用日期確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "商事法律及金融實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-028.json",
+      "review_sha256": "1012965378338f7d7df2f1b3a2dff16c0358d87061bd0c1c53a674dd5df3c87e",
+      "source_bundle_path": "localization/tw-edition/sources/partnership-capital-mortgage-20261231.json",
+      "source_bundle_sha256": "2831b17d54c37f8718e3c7208f891342bbc8be2ba7d23313441086fed47764d3",
+      "source_reviewed_sha256": "e9857e8e833c55a8e503e15977e2c022c2e55ce00b3616296497d220e3d4f3d7"
+    },
+    {
+      "id": "TW-08-039",
+      "title": "報案與收到不起訴處分時確認救濟期限",
+      "before_sha256": "baeae673e0f2e66707379814dd87a0b802eb36de6173f665711e51070841faa7",
+      "after_sha256": "8936b76761b95b49d3de09b177ae787894b34b371678bb2620da3c64b47a0cc0",
+      "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0985c11ff858c3a44e0d3d85bac14986a0d774053e59892fc8aae5a4f160f9f0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "baeae673e0f2e66707379814dd87a0b802eb36de6173f665711e51070841faa7",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充曾同意特定處分的再議限制及送達後期限。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充曾同意特定處分的再議限制及送達後期限。",
+      "source_ids": [
+        "remedy_police_form",
+        "remedy_police_query",
+        "remedy_crim256",
+        "remedy_prosecutor",
+        "tw05_npa_165_reporting_faq"
+      ],
+      "previous_source_ids": [
+        "remedy_police_form",
+        "remedy_police_query",
+        "remedy_crim256",
+        "remedy_prosecutor",
+        "tw05_npa_165_reporting_faq"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "remedy_police_form",
+        "remedy_police_query",
+        "remedy_crim256",
+        "remedy_prosecutor",
+        "tw05_npa_165_reporting_faq"
+      ],
+      "source_checks": [
+        {
+          "source_id": "remedy_police_form",
+          "title": "刑事警察局：受（處）理案件證明單",
+          "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1887&module=news&serno=b7e05e5d-e03d-4a80-b387-8e670e7dc76f",
+          "claim": "警察受理案件使用統一證明單。",
+          "supporting_passage": "編者摘要（非逐字引文）：警察受理案件使用統一證明單。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "remedy_police_query",
+          "title": "警政署：受理案件查詢",
+          "url": "https://eze8.npa.gov.tw/NpaE8ServerRWD/RP_Query.jsp",
+          "claim": "一般刑案可依證明單查詢，部分案件為保護隱私不開放。",
+          "supporting_passage": "編者摘要（非逐字引文）：一般刑案可依證明單查詢，部分案件為保護隱私不開放。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "remedy_crim256",
+          "title": "刑事訴訟法第256條：聲請再議",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=256&pcode=C0010001",
+          "claim": "告訴人收受不起訴或緩起訴處分書後原則上十日內聲請再議。",
+          "supporting_passage": "編者摘要（非逐字引文）：告訴人收受不起訴或緩起訴處分書後原則上十日內聲請再議。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "remedy_prosecutor",
+          "title": "新竹地檢署：不起訴處分再議",
+          "url": "https://www.scc.moj.gov.tw/295217/295230/1282044/1282045/1282078/1282132/post",
+          "claim": "說明再議條件、期限及書狀遞送方式。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明再議條件、期限及書狀遞送方式。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw05_npa_165_reporting_faq",
+          "title": "警政署：165反詐騙諮詢專線費用及報案方式常見問答",
+          "url": "https://www.npa.gov.tw/ch/app/faq/view?module=faq&id=2144&serno=A1078837",
+          "claim": "警政署說明可撥165諮詢，受騙後也可向鄰近警察機關報案，並提供網路報案或相關處理入口及費用說明；查閱官方常見問答並以當前頁面為準。",
+          "supporting_passage": "編者摘要（非逐字引文）：警政署說明可撥165諮詢，受騙後也可向鄰近警察機關報案，並提供網路報案或相關處理入口及費用說明；查閱官方常見問答並以當前頁面為準。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-039.json",
+      "review_sha256": "ca086ad695bad38a8200993b6d0f812052ae16c5f9f4644e9518ab78369f6bb5",
+      "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+      "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
+      "source_reviewed_sha256": "8936b76761b95b49d3de09b177ae787894b34b371678bb2620da3c64b47a0cc0"
+    },
+    {
+      "id": "TW-08-035",
+      "title": "羈押後案件終結時確認刑事補償資格",
+      "before_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
+      "after_sha256": "e1dd575db8155d212043a8ee4612fab7bf1f6063c7b8f9a98f0d3ed4f3b9306f",
+      "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "600924fbc711194b5eaae50630b4b59ab5c486f7b759bf89f680f5cdebbb748b",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "0d61e8c5c3895145b61df7e6d9e845e9fc96d6a4d98d5a724b85515657145648",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充刑事補償起算例外與知悉後請求的五年上限。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充刑事補償起算例外與知悉後請求的五年上限。",
+      "source_ids": [
+        "criminal_comp",
+        "criminal_comp_court",
+        "criminal_comp_deadline_20261231"
+      ],
+      "previous_source_ids": [
+        "criminal_comp",
+        "criminal_comp_court"
+      ],
+      "new_source_ids": [
+        "criminal_comp_deadline_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "criminal_comp",
+        "criminal_comp_court"
+      ],
+      "source_checks": [
+        {
+          "source_id": "criminal_comp",
+          "title": "刑事補償法：請求條件、金額及期間",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=C0010009",
+          "claim": "第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
+          "supporting_passage": "編者摘要（非逐字引文）：第1至4條規定請求條件與限制，第6條規定補償計算，第9及13條規定管轄與期間。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_comp_court",
+          "title": "司法院：刑事補償",
+          "url": "https://www.judicial.gov.tw/tw/cp-233-57047-30284-1.html",
+          "claim": "提供刑事補償業務與請求相關資訊。",
+          "supporting_passage": "編者摘要（非逐字引文）：提供刑事補償業務與請求相關資訊。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_comp_deadline_20261231",
+          "title": "全國法規資料庫：刑事補償法第13條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=13&pcode=C0010009",
+          "claim": "原則二年內請求，特定情形從停止拘束或知悉日起算，後者有五年上限。",
+          "supporting_passage": "編者摘要（非逐字引文）：原則二年內請求，特定情形從停止拘束或知悉日起算，後者有五年上限。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-035.json",
+      "review_sha256": "18ccc036033f14b15bdb054524e94e4c66d416d8504af59fd17bf849dc8722ed",
+      "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+      "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
+      "source_reviewed_sha256": "e1dd575db8155d212043a8ee4612fab7bf1f6063c7b8f9a98f0d3ed4f3b9306f"
+    },
+    {
+      "id": "TW-08-012",
+      "title": "欠薪或解僱爭議先確認勞動救濟",
+      "before_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535",
+      "after_sha256": "770fe04be2ff05d97e6688c2d8f20eafeb410bd879f0acefd2f777a4ff3c3f92",
+      "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "6da2f05e18dab5b13c02524f2ae9378ea458d8ba27d5bb347cbd1e8245937646",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "06d440e0da8fa77d0d8e181851abb8d77b49eeef5c4366121c7d34f4c82c8535",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "說明行政調解免費、申請地點及法院程序與扶助差異。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "說明行政調解免費、申請地點及法院程序與扶助差異。",
+      "source_ids": [
+        "crisis_labor",
+        "labor_mediation_mol_20261231",
+        "crisis_labor_court"
+      ],
+      "previous_source_ids": [
+        "crisis_labor",
+        "crisis_labor_court"
+      ],
+      "new_source_ids": [
+        "labor_mediation_mol_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "crisis_labor",
+        "crisis_labor_court"
+      ],
+      "source_checks": [
+        {
+          "source_id": "crisis_labor",
+          "title": "勞動部：在職勞工權益保障事項",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/81206/81230/81234",
+          "claim": "欠薪及終止勞動契約等爭議可向勞務提供地主管機關申請調解。",
+          "supporting_passage": "編者摘要（非逐字引文）：欠薪及終止勞動契約等爭議可向勞務提供地主管機關申請調解。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "labor_mediation_mol_20261231",
+          "title": "勞動部：勞資爭議調解、仲裁與訴訟扶助",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/81778/81802/81951/",
+          "claim": "勞資任一方可向勞務提供地主管機關申請免費調解，訴訟扶助另有條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞資任一方可向勞務提供地主管機關申請免費調解，訴訟扶助另有條件。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "crisis_labor_court",
+          "title": "司法院：勞動事件法宣導單",
+          "url": "https://www.judicial.gov.tw/tw/dl-137714-07c1f139e4b2457da45200684a4531c6.html",
+          "claim": "勞動事件包含解僱、欠薪等爭議，可循勞動調解及訴訟程序。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞動事件包含解僱、欠薪等爭議，可循勞動調解及訴訟程序。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-012.json",
+      "review_sha256": "e1a645e1f9e120b244ddd4a97618565b54766d69381b80eb1beee22e191a47b1",
+      "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+      "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
+      "source_reviewed_sha256": "770fe04be2ff05d97e6688c2d8f20eafeb410bd879f0acefd2f777a4ff3c3f92"
+    },
+    {
+      "id": "TW-08-044",
+      "title": "家人因賭博欠債時先查清債務性質",
+      "before_sha256": "5438c78cb410bc3e571218be6d2d71f0739c7fc7cf8c55ae33e20daa0ca9d3cf",
+      "after_sha256": "2a1c65110d9562c2aa09a604fb77cefd01a6da66826436c0c0ac8c952f771d44",
+      "prior_revision": "12b9a2133a0a31cbefc3c816f6348d3b31a18790",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ed6666833d2a608ba6d12bdaaeba079e4b108a35f865feaeb4264689c9dc83f3",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "5438c78cb410bc3e571218be6d2d71f0739c7fc7cf8c55ae33e20daa0ca9d3cf",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分代償、不法給付與個案判決，避免保證返還。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分代償、不法給付與個案判決，避免保證返還。",
+      "source_ids": [
+        "enterprise_spouse",
+        "rights_family10031",
+        "civil_unlawful_payment_20261231",
+        "rights_gambling_case"
+      ],
+      "previous_source_ids": [
+        "enterprise_spouse",
+        "rights_family10031",
+        "rights_gambling_case"
+      ],
+      "new_source_ids": [
+        "civil_unlawful_payment_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "enterprise_spouse",
+        "rights_family10031",
+        "rights_gambling_case"
+      ],
+      "source_checks": [
+        {
+          "source_id": "enterprise_spouse",
+          "title": "全國法規資料庫：民法第1023條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1023&pcode=B0000001",
+          "claim": "夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+          "supporting_passage": "編者摘要（非逐字引文）：夫妻各自對其債務負清償責任，一方以自己財產清償他方債務時得請求償還。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "rights_family10031",
+          "title": "民法第1003-1條：家庭生活費用",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1003-1&pcode=B0000001",
+          "claim": "家庭生活費用所生債務，夫妻負連帶責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：家庭生活費用所生債務，夫妻負連帶責任。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_unlawful_payment_20261231",
+          "title": "全國法規資料庫：民法第180條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=180&pcode=B0000001",
+          "claim": "不法原因給付原則不得請求返還，僅受領人一方不法者例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：不法原因給付原則不得請求返還，僅受領人一方不法者例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "rights_gambling_case",
+          "title": "最高法院113年度台上字第1808號民事判決",
+          "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPSV%2C113%2C%E5%8F%B0%E4%B8%8A%2C1808%2C20260428%2C1",
+          "claim": "代償賭債的給付關係及不法程度須依具體事證判斷，最高法院廢棄發回。",
+          "supporting_passage": "編者摘要（非逐字引文）：代償賭債的給付關係及不法程度須依具體事證判斷，最高法院廢棄發回。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-044.json",
+      "review_sha256": "cf3cd277cd3a0910d2fbe1ae718abd535d02575f46ecc145fbc0ee9bcd7b0e40",
+      "source_bundle_path": "localization/tw-edition/sources/legal-remedies-20261231.json",
+      "source_bundle_sha256": "1815c29dd76cc8e2ade7407e0714eeb23fa45553711f0c449027b3ebf685c178",
+      "source_reviewed_sha256": "2a1c65110d9562c2aa09a604fb77cefd01a6da66826436c0c0ac8c952f771d44"
+    },
+    {
+      "id": "TW-08-033",
+      "title": "遭不實檢舉時整理證據並確認程序",
+      "before_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
+      "after_sha256": "7f0ba9729b4d885fd1d3dacd68ca548906eff33709a6402524b4e4662c89e328",
+      "prior_revision": "8ab06668ab8af8efd1c5d386a67085b03c2ff723",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "63989c180a7fb8fa6ea1e3d0e495b14051b86192920a3f91bc02aa923a5ada72",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "0409162f9d1e65dd7a0d2229bba9aab5269f504ef4eef5ea87bd14e9747fe472",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分被告與其他身分及權利告知，保留誣告的意圖要件。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分被告與其他身分及權利告知，保留誣告的意圖要件。",
+      "source_ids": [
+        "criminal_169",
+        "criminal_proc154",
+        "criminal_proc95_20261231"
+      ],
+      "previous_source_ids": [
+        "criminal_169",
+        "criminal_proc154",
+        "criminal_proc301"
+      ],
+      "new_source_ids": [
+        "criminal_proc95_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "criminal_proc301",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "criminal_169",
+            "criminal_proc154",
+            "criminal_proc95_20261231"
+          ],
+          "prior_source_sha256": "f4a99de6fd43eda7bfaebc437f0de9523a90d353967c978b62a7076009d94be4"
+        }
+      ],
+      "source_records_reused": [
+        "criminal_169",
+        "criminal_proc154"
+      ],
+      "source_checks": [
+        {
+          "source_id": "criminal_169",
+          "title": "刑法第169條：誣告",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=169&pcode=C0000001",
+          "claim": "意圖使他人受刑事或懲戒處分而向該管公務員誣告，有刑事規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：意圖使他人受刑事或懲戒處分而向該管公務員誣告，有刑事規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_proc154",
+          "title": "刑事訴訟法第154條：無罪推定",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=154&pcode=C0010001",
+          "claim": "有罪確定前推定無罪，犯罪事實應依證據認定。",
+          "supporting_passage": "編者摘要（非逐字引文）：有罪確定前推定無罪，犯罪事實應依證據認定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_proc95_20261231",
+          "title": "全國法規資料庫：刑事訴訟法第95條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=95&pcode=C0010001",
+          "claim": "訊問被告前應告知罪名、緘默、辯護及請求調查有利證據等權利。",
+          "supporting_passage": "編者摘要（非逐字引文）：訊問被告前應告知罪名、緘默、辯護及請求調查有利證據等權利。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-033.json",
+      "review_sha256": "dfca62227b32e3edb0a61089c4b86280975eca91aad0f988aee5dfbf34b8fe06",
+      "source_bundle_path": "localization/tw-edition/sources/criminal-privacy-insurance-20261231.json",
+      "source_bundle_sha256": "0b7c201b131f5ddd14a481485ff600b1335272f64e43e25946f7056db802321b",
+      "source_reviewed_sha256": "7f0ba9729b4d885fd1d3dacd68ca548906eff33709a6402524b4e4662c89e328"
+    },
+    {
+      "id": "TW-08-034",
+      "title": "刑事判決與自白爭議的救濟方式",
+      "before_sha256": "abe4201b488616715546977da584efe805b623db884265b141f69ce310e3af6b",
+      "after_sha256": "c3bc51dbcc1ee4a4308a0f261de29ec6a4a9ae35a36e1758f2013a016b9d1aa3",
+      "prior_revision": "8ab06668ab8af8efd1c5d386a67085b03c2ff723",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "4a1dbe88eaad4b7f4f0fbe73d5b475d9a4941674467bdc627c5cb0781e6b3c8c",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "abe4201b488616715546977da584efe805b623db884265b141f69ce310e3af6b",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充自白任意性調查、送達前上訴及確定後再審界線。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充自白任意性調查、送達前上訴及確定後再審界線。",
+      "source_ids": [
+        "criminal_proc156",
+        "criminal_proc301",
+        "criminal_proc349",
+        "criminal_proc420"
+      ],
+      "previous_source_ids": [
+        "criminal_proc154",
+        "criminal_proc156",
+        "criminal_proc301",
+        "criminal_proc349",
+        "criminal_proc420"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "criminal_proc154",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "criminal_proc156",
+            "criminal_proc301",
+            "criminal_proc349",
+            "criminal_proc420"
+          ],
+          "prior_source_sha256": "01a0755c9cf4dbc341e6de4d762688dad1d7e131e4d7686d9534e59f372598cb"
+        }
+      ],
+      "source_records_reused": [
+        "criminal_proc156",
+        "criminal_proc301",
+        "criminal_proc349",
+        "criminal_proc420"
+      ],
+      "source_checks": [
+        {
+          "source_id": "criminal_proc156",
+          "title": "刑事訴訟法第156條：自白",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=156&pcode=C0010001",
+          "claim": "自白須出於自由意志且與事實相符；不得作為有罪判決的唯一證據。",
+          "supporting_passage": "編者摘要（非逐字引文）：自白須出於自由意志且與事實相符；不得作為有罪判決的唯一證據。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_proc301",
+          "title": "刑事訴訟法第301條：無罪判決",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=301&pcode=C0010001",
+          "claim": "不能證明被告犯罪或其行為不罰者，應諭知無罪。",
+          "supporting_passage": "編者摘要（非逐字引文）：不能證明被告犯罪或其行為不罰者，應諭知無罪。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_proc349",
+          "title": "刑事訴訟法第349條：上訴期間",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=349&pcode=C0010001",
+          "claim": "上訴期間二十日，自送達判決後起算，宣示後送達前上訴亦有效。",
+          "supporting_passage": "編者摘要（非逐字引文）：上訴期間二十日，自送達判決後起算，宣示後送達前上訴亦有效。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "criminal_proc420",
+          "title": "刑事訴訟法第420條：有利再審",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=420&pcode=C0010001",
+          "claim": "有罪判決確定後符合列舉事由，例如足以影響判決的新事實或新證據，得為受判決人利益聲請再審。",
+          "supporting_passage": "編者摘要（非逐字引文）：有罪判決確定後符合列舉事由，例如足以影響判決的新事實或新證據，得為受判決人利益聲請再審。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-034.json",
+      "review_sha256": "7c7b7e4ac056da9b15611fe3977d29b535d505a2a2621ab45a1b55d4f05aca0a",
+      "source_bundle_path": "localization/tw-edition/sources/criminal-privacy-insurance-20261231.json",
+      "source_bundle_sha256": "0b7c201b131f5ddd14a481485ff600b1335272f64e43e25946f7056db802321b",
+      "source_reviewed_sha256": "c3bc51dbcc1ee4a4308a0f261de29ec6a4a9ae35a36e1758f2013a016b9d1aa3"
+    },
+    {
+      "id": "TW-08-038",
+      "title": "保險受益權與故意傷害的法律界線",
+      "before_sha256": "16acc86d86d8313cf7f78d71a323a14d5a427c42b93da68810d4d46e349e69df",
+      "after_sha256": "90ef77e3df3d96bf93171c13b1b68d449fd09d96df7c1d308fe1f5377691342f",
+      "prior_revision": "8ab06668ab8af8efd1c5d386a67085b03c2ff723",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "165651c55e3b5298c9acc0db50441d986bfee6796076ad64accaecc7429fe058",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "16acc86d86d8313cf7f78d71a323a14d5a427c42b93da68810d4d46e349e69df",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充受益權喪失後歸屬、要保人故意致死及書面同意撤銷。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充受益權喪失後歸屬、要保人故意致死及書面同意撤銷。",
+      "source_ids": [
+        "rights_insurance121",
+        "rights_insurance105",
+        "ch25_insurance",
+        "rights_homicide271",
+        "family_fraud339"
+      ],
+      "previous_source_ids": [
+        "rights_insurance121",
+        "rights_insurance105",
+        "ch25_insurance",
+        "rights_homicide271",
+        "family_fraud339"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "rights_insurance121",
+        "rights_insurance105",
+        "ch25_insurance",
+        "rights_homicide271",
+        "family_fraud339"
+      ],
+      "source_checks": [
+        {
+          "source_id": "rights_insurance121",
+          "title": "保險法第121條：受益權喪失",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=121&pcode=G0390002",
+          "claim": "受益人故意致被保險人於死或未遂時喪失受益權，要保人故意致死另有規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：受益人故意致被保險人於死或未遂時喪失受益權，要保人故意致死另有規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "rights_insurance105",
+          "title": "保險法第105條：他人死亡保險",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=105&pcode=G0390002",
+          "claim": "第三人訂立死亡保險契約須經被保險人書面同意並約定保險金額。",
+          "supporting_passage": "編者摘要（非逐字引文）：第三人訂立死亡保險契約須經被保險人書面同意並約定保險金額。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "ch25_insurance",
+          "title": "保險法第112條：指定受益人之死亡保險金",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=112&pcode=G0390002",
+          "claim": "約定死亡時給付所指定受益人的保險金，不作為被保險人遺產；不在此推論所有保險與全部稅務情形一律免稅。",
+          "supporting_passage": "編者摘要（非逐字引文）：約定死亡時給付所指定受益人的保險金，不作為被保險人遺產；不在此推論所有保險與全部稅務情形一律免稅。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "rights_homicide271",
+          "title": "刑法第271條：故意殺人",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=271&pcode=C0000001",
+          "claim": "故意殺人及其未遂有刑事責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：故意殺人及其未遂有刑事責任。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_fraud339",
+          "title": "刑法第339條：詐欺",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001",
+          "claim": "以詐術使人交付財物或取得財產上不法利益，須符合犯罪構成要件。",
+          "supporting_passage": "編者摘要（非逐字引文）：以詐術使人交付財物或取得財產上不法利益，須符合犯罪構成要件。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-038.json",
+      "review_sha256": "cb002cfaabf3a9d3059227a9060f88733488b9c25f79b522100128ec1ff12d46",
+      "source_bundle_path": "localization/tw-edition/sources/criminal-privacy-insurance-20261231.json",
+      "source_bundle_sha256": "0b7c201b131f5ddd14a481485ff600b1335272f64e43e25946f7056db802321b",
+      "source_reviewed_sha256": "90ef77e3df3d96bf93171c13b1b68d449fd09d96df7c1d308fe1f5377691342f"
+    },
+    {
+      "id": "TW-08-041",
+      "title": "談話錄音前先確認目的與隱私界線",
+      "before_sha256": "3bc30a09cc3a582ed6f7ca0915d7cd6826c86efe143ee51e5ea5259f52101411",
+      "after_sha256": "28781a954311f47c1aea00b207c736fb08848cdf237e78083c820195534ee95e",
+      "prior_revision": "8ab06668ab8af8efd1c5d386a67085b03c2ff723",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "eabc5dead6c82bffa26a60c35bd77147bb4c2aa69e8e8ed2ace0734f60fd079a",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "3bc30a09cc3a582ed6f7ca0915d7cd6826c86efe143ee51e5ea5259f52101411",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分通訊一方不罰與民事證據能力，說明個案比例原則。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分通訊一方不罰與民事證據能力，說明個案比例原則。",
+      "source_ids": [
+        "record_29",
+        "record_315",
+        "record_case"
+      ],
+      "previous_source_ids": [
+        "record_29",
+        "record_315",
+        "record_case"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "record_29",
+        "record_315",
+        "record_case"
+      ],
+      "source_checks": [
+        {
+          "source_id": "record_29",
+          "title": "通訊保障及監察法第29條：通訊一方",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=29&pcode=K0060044",
+          "claim": "通訊一方或經一方事先同意且非出於不法目的，符合該條不罰規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：通訊一方或經一方事先同意且非出於不法目的，符合該條不罰規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "record_315",
+          "title": "刑法第315條之1：隱私",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=315-1&pcode=C0000001",
+          "claim": "無故窺視、竊聽或竊錄他人非公開活動、言論或談話等有刑事規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：無故窺視、竊聽或竊錄他人非公開活動、言論或談話等有刑事規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "record_case",
+          "title": "臺中地院111年度訴字第21號",
+          "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TCDV%2C111%2C%E8%A8%B4%2C21%2C20220516%2C1",
+          "claim": "個案審酌參與談話者錄音及目的，仍須依具體情形判斷。",
+          "supporting_passage": "編者摘要（非逐字引文）：個案審酌參與談話者錄音及目的，仍須依具體情形判斷。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-041.json",
+      "review_sha256": "d0fe0c10cc6990f9df6d954f468d03d8ef29970fd4f31840642fc8b706498f1c",
+      "source_bundle_path": "localization/tw-edition/sources/criminal-privacy-insurance-20261231.json",
+      "source_bundle_sha256": "0b7c201b131f5ddd14a481485ff600b1335272f64e43e25946f7056db802321b",
+      "source_reviewed_sha256": "28781a954311f47c1aea00b207c736fb08848cdf237e78083c820195534ee95e"
+    },
+    {
+      "id": "TW-08-027",
+      "title": "維修與裝修先確認估價及追加費用",
+      "before_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
+      "after_sha256": "6202b805da39f1c8b6d57a616f26914c052a718f162ea6d0298f01d67481c7a5",
+      "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a2e8a60a81871b25c815cd20819dea6f01bba7da599955eedeb1173250c89ab0",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分免費估價、拆裝診斷約定及追加維修同意。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分免費估價、拆裝診斷約定及追加維修同意。",
+      "source_ids": [
+        "car_repair_required_20261231",
+        "family_renovation",
+        "ch25_consumer_process"
+      ],
+      "previous_source_ids": [
+        "family_carrepair",
+        "family_renovation",
+        "ch25_consumer_process"
+      ],
+      "new_source_ids": [
+        "car_repair_required_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "family_carrepair",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "car_repair_required_20261231",
+            "family_renovation",
+            "ch25_consumer_process"
+          ],
+          "prior_source_sha256": "aeac9236e5a1635d6129e11e372784b36bb4cb0c57b164fdd176106ef4632cae"
+        }
+      ],
+      "source_records_reused": [
+        "family_renovation",
+        "ch25_consumer_process"
+      ],
+      "source_checks": [
+        {
+          "source_id": "car_repair_required_20261231",
+          "title": "經濟部：汽車維修定型化契約應記載及不得記載事項",
+          "url": "https://law.moea.gov.tw/LawContent.aspx?id=GL001158&kw=%E6%B1%BD%E8%BB%8A%E7%B6%AD%E4%BF%AE&media=print",
+          "claim": "估價原則不得收費，拆裝或電腦診斷費另行約定；新增或超額維修須先告知並取得同意。",
+          "supporting_passage": "編者摘要（非逐字引文）：估價原則不得收費，拆裝或電腦診斷費另行約定；新增或超額維修須先告知並取得同意。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_renovation",
+          "title": "臺南市政府：室內裝修契約及分期付款提醒",
+          "url": "https://web.tainan.gov.tw/legal/News_Content.aspx?n=297&s=4110257",
+          "claim": "建議書面約定工程進度、分期付款及保固。",
+          "supporting_passage": "編者摘要（非逐字引文）：建議書面約定工程進度、分期付款及保固。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "ch25_consumer_process",
+          "title": "行政院消費者保護會：消費爭議處理程序與1950／線上申訴",
+          "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+          "claim": "說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-027.json",
+      "review_sha256": "50bbabdcd6cf5db8852b249ce1fde08813d625f1f863e183af0b69942c8b821d",
+      "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+      "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
+      "source_reviewed_sha256": "6202b805da39f1c8b6d57a616f26914c052a718f162ea6d0298f01d67481c7a5"
+    },
+    {
+      "id": "TW-08-030",
+      "title": "犬貓外出與咬傷責任先做好防護",
+      "before_sha256": "a9f124985ab76c87f0e049c1e55cc01c204644aa373e4ad55c2949bbf608aa2e",
+      "after_sha256": "4ed3a7dcbe730cc7f3417471157336531ad8fcc851f4e26af8344dea6c735978",
+      "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "25912d7884228fce89b7e885be73fec79d7b8c016fe435399585e2d0e51aee24",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "a9f124985ab76c87f0e049c1e55cc01c204644aa373e4ad55c2949bbf608aa2e",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充抓咬後立即就醫、避免捕捉與防疫通報。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充抓咬後立即就醫、避免捕捉與防疫通報。",
+      "source_ids": [
+        "pet_civil190",
+        "pet_act20",
+        "pet_protection",
+        "pet_rabies",
+        "pet_registration",
+        "pet_act19",
+        "care_rabies_aphia_sop_20261207",
+        "rabies_cdc_qna_20261231"
+      ],
+      "previous_source_ids": [
+        "pet_civil190",
+        "pet_act20",
+        "pet_protection",
+        "pet_rabies",
+        "pet_registration",
+        "pet_act19",
+        "care_rabies_aphia_sop_20261207"
+      ],
+      "new_source_ids": [
+        "rabies_cdc_qna_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "pet_civil190",
+        "pet_act20",
+        "pet_protection",
+        "pet_rabies",
+        "pet_registration",
+        "pet_act19",
+        "care_rabies_aphia_sop_20261207"
+      ],
+      "source_checks": [
+        {
+          "source_id": "pet_civil190",
+          "title": "民法第190條：動物造成損害",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=190&pcode=B0000001",
+          "claim": "動物占有人原則負賠償責任，已為相當管束或仍不可避免等情形有例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：動物占有人原則負賠償責任，已為相當管束或仍不可避免等情形有例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_act20",
+          "title": "動物保護法第20條：公共場所伴同",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=20&pcode=M0060027",
+          "claim": "寵物出入公共場所應有人伴同，具攻擊性寵物須成年人伴同並採防護措施。",
+          "supporting_passage": "編者摘要（非逐字引文）：寵物出入公共場所應有人伴同，具攻擊性寵物須成年人伴同並採防護措施。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_protection",
+          "title": "農業部：具攻擊性寵物防護措施",
+          "url": "https://law.moa.gov.tw/LawContent.aspx?id=GL000078",
+          "claim": "公告列出具攻擊性寵物範圍及牽引口罩或堅固箱籠等防護方式。",
+          "supporting_passage": "編者摘要（非逐字引文）：公告列出具攻擊性寵物範圍及牽引口罩或堅固箱籠等防護方式。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_rabies",
+          "title": "防檢署：家犬家貓預防管理",
+          "url": "https://www.aphia.gov.tw/ws.php?id=10995",
+          "claim": "犬貓滿三個月應接種狂犬病疫苗並每年補強，須留意地方公告。",
+          "supporting_passage": "編者摘要（非逐字引文）：犬貓滿三個月應接種狂犬病疫苗並每年補強，須留意地方公告。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_registration",
+          "title": "農業部公告指定犬貓辦理登記",
+          "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030235/ch07/type1/gov88/num26/Eg.htm",
+          "claim": "公告指定犬貓為應辦理登記之寵物，自114年1月1日生效。",
+          "supporting_passage": "編者摘要（非逐字引文）：公告指定犬貓為應辦理登記之寵物，自114年1月1日生效。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "pet_act19",
+          "title": "動物保護法第19條：寵物登記",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=19&pcode=M0060027",
+          "claim": "指定寵物出生、取得、轉讓、遺失及死亡應依規定辦理登記。",
+          "supporting_passage": "編者摘要（非逐字引文）：指定寵物出生、取得、轉讓、遺失及死亡應依規定辦理登記。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "care_rabies_aphia_sop_20261207",
+          "title": "防檢署：被疑似罹病動物抓咬傷的標準處理程序",
+          "url": "https://www.aphia.gov.tw/ws.php?id=10997",
+          "claim": "被動物抓咬後以肥皂及大量清水沖洗15分鐘、迅速就醫；不要自行捕捉；飼主依動物防疫機關程序隔離觀察咬人犬貓至少10日。",
+          "supporting_passage": "編者摘要（非逐字引文）：被動物抓咬後以肥皂及大量清水沖洗15分鐘、迅速就醫；不要自行捕捉；飼主依動物防疫機關程序隔離觀察咬人犬貓至少10日。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "rabies_cdc_qna_20261231",
+          "title": "疾管署：狂犬病問答",
+          "url": "https://www.cdc.gov.tw/Category/QAPage/3xoWx2U2FGpCjF752cmKGA",
+          "claim": "抓咬傷立即以肥皂與大量清水沖洗15分鐘並就醫；暴露後疫苗依動物與地區由醫師評估。",
+          "supporting_passage": "編者摘要（非逐字引文）：抓咬傷立即以肥皂與大量清水沖洗15分鐘並就醫；暴露後疫苗依動物與地區由醫師評估。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-030.json",
+      "review_sha256": "a8d35bc7f7f6b0e07d716fdeed34e2603448cf265d0d06d75c91b3b9858587e5",
+      "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+      "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
+      "source_reviewed_sha256": "4ed3a7dcbe730cc7f3417471157336531ad8fcc851f4e26af8344dea6c735978"
+    },
+    {
+      "id": "TW-08-036",
+      "title": "遭受損害時確認求償途徑",
+      "before_sha256": "be1e58d849d1db7cd6a00f182b0f5f443754c649f880611ca20d7e91daff8bb0",
+      "after_sha256": "ac4bcb41ae300fc25a915dbff4dc8103c2fbf4241bfbef167bfe2b6106b52d1d",
+      "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d3608c0f7a3127991021d91372aa07b3d4041b442801b0794315c85a83d64721",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "be1e58d849d1db7cd6a00f182b0f5f443754c649f880611ca20d7e91daff8bb0",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "明列刑事附帶民事可提起與不得提起的期間。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "明列刑事附帶民事可提起與不得提起的期間。",
+      "source_ids": [
+        "victim_487",
+        "victim_488",
+        "victim_court",
+        "ch25_consumer_process"
+      ],
+      "previous_source_ids": [
+        "victim_487",
+        "victim_488",
+        "victim_court",
+        "ch25_consumer_process"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "victim_487",
+        "victim_488",
+        "victim_court",
+        "ch25_consumer_process"
+      ],
+      "source_checks": [
+        {
+          "source_id": "victim_487",
+          "title": "刑事訴訟法第487條：附帶民事",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=487&pcode=C0010001",
+          "claim": "因犯罪受損害者得於刑事程序附帶提起民事訴訟。",
+          "supporting_passage": "編者摘要（非逐字引文）：因犯罪受損害者得於刑事程序附帶提起民事訴訟。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "victim_488",
+          "title": "刑事訴訟法第488條：附帶民事期間",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=488&pcode=C0010001",
+          "claim": "附帶民事應於起訴後第二審辯論終結前提起，第一審辯論終結後至上訴前不得提起。",
+          "supporting_passage": "編者摘要（非逐字引文）：附帶民事應於起訴後第二審辯論終結前提起，第一審辯論終結後至上訴前不得提起。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "victim_court",
+          "title": "司法院：被害人請求賠償途徑",
+          "url": "https://www.judicial.gov.tw/tw/cp-1654-2646-134d0-1.html",
+          "claim": "說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "ch25_consumer_process",
+          "title": "行政院消費者保護會：消費爭議處理程序與1950／線上申訴",
+          "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+          "claim": "說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-036.json",
+      "review_sha256": "071240931743a816cc7a844df39b4b9d43e41b0ae40141e72feba22f4b869aea",
+      "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+      "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
+      "source_reviewed_sha256": "ac4bcb41ae300fc25a915dbff4dc8103c2fbf4241bfbef167bfe2b6106b52d1d"
+    },
+    {
+      "id": "TW-08-042",
+      "title": "事故現場安全後保存照片與紀錄",
+      "before_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50",
+      "after_sha256": "c08724be8954cfad810772d314641c679b71e1bface180e20df2f88d7a2692bf",
+      "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ab933206668e8de25bf59bad7e5fd824e3f812960c6f9fa6ebda411c0e95200e",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "93d10a14304cb7fb06e1c88064622e3d3926aa81017426a5966a094877471a50",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充偵查中證據保全聲請資格及法院救濟。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充偵查中證據保全聲請資格及法院救濟。",
+      "source_ids": [
+        "evidence_219",
+        "victim_court"
+      ],
+      "previous_source_ids": [
+        "evidence_219",
+        "victim_court"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "evidence_219",
+        "victim_court"
+      ],
+      "source_checks": [
+        {
+          "source_id": "evidence_219",
+          "title": "刑事訴訟法第219條之1：保全證據",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=219-1&pcode=C0010001",
+          "claim": "偵查中有證據難以使用等風險時，法定人員得向檢察官聲請保全。",
+          "supporting_passage": "編者摘要（非逐字引文）：偵查中有證據難以使用等風險時，法定人員得向檢察官聲請保全。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "victim_court",
+          "title": "司法院：被害人請求賠償途徑",
+          "url": "https://www.judicial.gov.tw/tw/cp-1654-2646-134d0-1.html",
+          "claim": "說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明直接民事與刑事附帶民事的程序、費用及時點差異。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-042.json",
+      "review_sha256": "0128cf64b1b135ebf88aa42a46d7b57a01a2deac7780368164772276daebddea",
+      "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+      "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
+      "source_reviewed_sha256": "c08724be8954cfad810772d314641c679b71e1bface180e20df2f88d7a2692bf"
+    },
+    {
+      "id": "TW-08-023",
+      "title": "戀愛與婚姻中的大額贈與先確認法律關係",
+      "before_sha256": "a8a7a95af246a8a1086b074d115133a51a004b49e00def1423b945ff8457d633",
+      "after_sha256": "f2835506a4402254c4469b8f3f47223e602bf672687070dd0c0bb8b3edc0608e",
+      "prior_revision": "6a65921c57d925186635d05e47d8fde9b72412db",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c4348b563b6a4912e9b65f88dc76c809400869d992204b91b88d7c47434a4570",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "a8a7a95af246a8a1086b074d115133a51a004b49e00def1423b945ff8457d633",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充贈與撤銷一年期間、宥恕及附負擔情形。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充贈與撤銷一年期間、宥恕及附負擔情形。",
+      "source_ids": [
+        "family_gift406",
+        "family_gift408",
+        "family_gift412",
+        "family_gift416",
+        "family_gifttax"
+      ],
+      "previous_source_ids": [
+        "family_gift406",
+        "family_gift408",
+        "family_gift412",
+        "family_gift416"
+      ],
+      "new_source_ids": [
+        "family_gifttax"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "family_gift406",
+        "family_gift408",
+        "family_gift412",
+        "family_gift416"
+      ],
+      "source_checks": [
+        {
+          "source_id": "family_gift406",
+          "title": "民法第406條：贈與",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=406&pcode=B0000001",
+          "claim": "贈與為無償給與財產並經他方允受的契約。",
+          "supporting_passage": "編者摘要（非逐字引文）：贈與為無償給與財產並經他方允受的契約。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_gift408",
+          "title": "民法第408條：移轉前撤銷",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=408&pcode=B0000001",
+          "claim": "權利移轉前得撤銷贈與，公證或履行道德義務的贈與有例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：權利移轉前得撤銷贈與，公證或履行道德義務的贈與有例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_gift412",
+          "title": "民法第412條：附負擔贈與",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=412&pcode=B0000001",
+          "claim": "附負擔贈與已給付而受贈人不履行負擔時，得請求履行或撤銷。",
+          "supporting_passage": "編者摘要（非逐字引文）：附負擔贈與已給付而受贈人不履行負擔時，得請求履行或撤銷。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_gift416",
+          "title": "民法第416條：撤銷贈與",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=416&pcode=B0000001",
+          "claim": "特定故意侵害或不履行扶養義務等情形得依法撤銷，並有期間限制。",
+          "supporting_passage": "編者摘要（非逐字引文）：特定故意侵害或不履行扶養義務等情形得依法撤銷，並有期間限制。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_gifttax",
+          "title": "財政部：贈與案件申辦流程",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/house-land-transfer-taxtation-calculation-area/gift/file-process",
+          "claim": "不動產贈與移轉涉及稅務證明及登記文件。",
+          "supporting_passage": "編者摘要（非逐字引文）：不動產贈與移轉涉及稅務證明及登記文件。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-023.json",
+      "review_sha256": "fc71fa1071cb394cf19f3ecdc87b05157fac0e17495a65f17e003d890836c78a",
+      "source_bundle_path": "localization/tw-edition/sources/family-marriage-recheck-20261231.json",
+      "source_bundle_sha256": "28cf4710ec69599161f0f2c4c49f629eba7cbeca948793d258c01cbd43c4017b",
+      "source_reviewed_sha256": "f2835506a4402254c4469b8f3f47223e602bf672687070dd0c0bb8b3edc0608e"
+    },
+    {
+      "id": "TW-08-024",
+      "title": "訂婚金飾與聘金返還先看給付目的",
+      "before_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
+      "after_sha256": "156dcb26e6766323d4b644a9a50e9b353cbd4b58bd5f114ccfd43eee0b8fbefc",
+      "prior_revision": "6a65921c57d925186635d05e47d8fde9b72412db",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "87dcb730beb279fee0128b6e2254f7dc36459224a0d169b3008eab1baa2a293d",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分婚約贈與與一般禮物，補充爭議處理。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分婚約贈與與一般禮物，補充爭議處理。",
+      "source_ids": [
+        "family_engage979",
+        "family_engage_case",
+        "family_gift406"
+      ],
+      "previous_source_ids": [
+        "family_engage979",
+        "family_engage_case",
+        "family_gift406"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "family_engage979",
+        "family_engage_case",
+        "family_gift406"
+      ],
+      "source_checks": [
+        {
+          "source_id": "family_engage979",
+          "title": "民法第979條之1：婚約贈與",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=979-1&pcode=B0000001",
+          "claim": "因訂定婚約而贈與，婚約無效、解除或撤銷時得請求返還。",
+          "supporting_passage": "編者摘要（非逐字引文）：因訂定婚約而贈與，婚約無效、解除或撤銷時得請求返還。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_engage_case",
+          "title": "臺中地院113年度家訴字第22號",
+          "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TCDU%2C113%2C%E5%AE%B6%E8%A8%B4%2C22%2C20251212%2C2",
+          "claim": "法院依婚約贈與目的及不當得利規定審酌返還。",
+          "supporting_passage": "編者摘要（非逐字引文）：法院依婚約贈與目的及不當得利規定審酌返還。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_gift406",
+          "title": "民法第406條：贈與",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=406&pcode=B0000001",
+          "claim": "贈與為無償給與財產並經他方允受的契約。",
+          "supporting_passage": "編者摘要（非逐字引文）：贈與為無償給與財產並經他方允受的契約。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-024.json",
+      "review_sha256": "14d155dc37dfd5fdd5687bd8f86d98b07f70f056e3eceaaf81c65806332f37d8",
+      "source_bundle_path": "localization/tw-edition/sources/family-marriage-recheck-20261231.json",
+      "source_bundle_sha256": "28cf4710ec69599161f0f2c4c49f629eba7cbeca948793d258c01cbd43c4017b",
+      "source_reviewed_sha256": "156dcb26e6766323d4b644a9a50e9b353cbd4b58bd5f114ccfd43eee0b8fbefc"
+    },
+    {
+      "id": "TW-08-025",
+      "title": "婚前房屋與父母出資先釐清登記及約定",
+      "before_sha256": "09bc33e7849ed2301b1763af7ac0e9b6f54b364c6d9c4f590638b0420570708e",
+      "after_sha256": "d2a3b4b6eaa164b76e63cf875564992c5b7da221bc6dc5e22419577c5605bcbc",
+      "prior_revision": "6a65921c57d925186635d05e47d8fde9b72412db",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c3765d18e75f04f9771fdc959fcd595a380a61f6bc6dee9226ca43f88a455149",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "09bc33e7849ed2301b1763af7ac0e9b6f54b364c6d9c4f590638b0420570708e",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充分配例外、估價時點與二年及五年期間。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充分配例外、估價時點與二年及五年期間。",
+      "source_ids": [
+        "family_property1017",
+        "family_property1030",
+        "family_property10302",
+        "family_land758",
+        "family_parent_case",
+        "family_gifttax",
+        "family_property1005",
+        "family_property10304"
+      ],
+      "previous_source_ids": [
+        "family_property1017",
+        "family_property1030",
+        "family_property10302",
+        "family_land758",
+        "family_parent_case",
+        "family_gifttax",
+        "family_property1005"
+      ],
+      "new_source_ids": [
+        "family_property10304"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "family_property1017",
+        "family_property1030",
+        "family_property10302",
+        "family_land758",
+        "family_parent_case",
+        "family_gifttax",
+        "family_property1005"
+      ],
+      "source_checks": [
+        {
+          "source_id": "family_property1017",
+          "title": "民法第1017條：婚前與婚後財產",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1017&pcode=B0000001",
+          "claim": "婚前與婚後財產原則各自所有，不能證明取得時間時推定為婚後財產。",
+          "supporting_passage": "編者摘要（非逐字引文）：婚前與婚後財產原則各自所有，不能證明取得時間時推定為婚後財產。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_property1030",
+          "title": "民法第1030條之1：剩餘財產差額",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1030-1&pcode=B0000001",
+          "claim": "法定財產制消滅時計算婚後剩餘財產差額，有無償取得等例外及請求期間。",
+          "supporting_passage": "編者摘要（非逐字引文）：法定財產制消滅時計算婚後剩餘財產差額，有無償取得等例外及請求期間。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_property10302",
+          "title": "民法第1030條之2：清償債務",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1030-2&pcode=B0000001",
+          "claim": "以婚前或婚後財產清償不同時期債務時，有依法調整計算的規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：以婚前或婚後財產清償不同時期債務時，有依法調整計算的規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_land758",
+          "title": "民法第758條：不動產登記",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=758&pcode=B0000001",
+          "claim": "依法律行為變動不動產物權須書面並登記。",
+          "supporting_passage": "編者摘要（非逐字引文）：依法律行為變動不動產物權須書面並登記。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_parent_case",
+          "title": "臺北地院113年度重訴字第478號",
+          "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TPDV%2C113%2C%E9%87%8D%E8%A8%B4%2C478%2C20250716%2C1",
+          "claim": "父母出資登記子女名下可能有不同原因，須依個案證據判斷借名關係。",
+          "supporting_passage": "編者摘要（非逐字引文）：父母出資登記子女名下可能有不同原因，須依個案證據判斷借名關係。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_gifttax",
+          "title": "財政部：贈與案件申辦流程",
+          "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/house-land-transfer-taxtation-calculation-area/gift/file-process",
+          "claim": "不動產贈與移轉涉及稅務證明及登記文件。",
+          "supporting_passage": "編者摘要（非逐字引文）：不動產贈與移轉涉及稅務證明及登記文件。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_property1005",
+          "title": "民法第1005條：法定財產制",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1005&pcode=B0000001",
+          "claim": "夫妻未以契約訂立財產制時，除法律另有規定外，適用法定財產制。",
+          "supporting_passage": "編者摘要（非逐字引文）：夫妻未以契約訂立財產制時，除法律另有規定外，適用法定財產制。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_property10304",
+          "title": "民法第1030條之4：婚後財產價值計算",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1030-4&pcode=B0000001",
+          "claim": "現存婚後財產原則以法定財產制消滅時估價，判決離婚以起訴時為準，追加計算財產以處分時為準。",
+          "supporting_passage": "編者摘要（非逐字引文）：現存婚後財產原則以法定財產制消滅時估價，判決離婚以起訴時為準，追加計算財產以處分時為準。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-025.json",
+      "review_sha256": "c61bffe572e9a0345c595a76c3b0534c6c12e654466d70a7220538adea6a3309",
+      "source_bundle_path": "localization/tw-edition/sources/family-marriage-recheck-20261231.json",
+      "source_bundle_sha256": "28cf4710ec69599161f0f2c4c49f629eba7cbeca948793d258c01cbd43c4017b",
+      "source_reviewed_sha256": "d2a3b4b6eaa164b76e63cf875564992c5b7da221bc6dc5e22419577c5605bcbc"
+    },
+    {
+      "id": "TW-08-026",
+      "title": "結婚前確認婚姻狀況並留意金錢往來",
+      "before_sha256": "dcc2501678a2027a54ca8fab1cb8e1f33d73dbfaad529d2b0dc6f7c446d8d1b7",
+      "after_sha256": "4e4c7eb9452f3ae19f3f826119d91dbaa0cb75eb88daa8815e31358db02e2f0c",
+      "prior_revision": "6a65921c57d925186635d05e47d8fde9b72412db",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2818885d14cf7b22ff52aa3ce4032b5376ae83b90cd3bbb85eb5493f3952ca8c",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "dcc2501678a2027a54ca8fab1cb8e1f33d73dbfaad529d2b0dc6f7c446d8d1b7",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "修正婚前與婚後證明用途，補充戶籍資格及防詐求助。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "修正婚前與婚後證明用途，補充戶籍資格及防詐求助。",
+      "source_ids": [
+        "family_household",
+        "family_marriageproof",
+        "family_marriage985",
+        "family_marriage997",
+        "family_fraud339",
+        "ch24_npa_165_20261025"
+      ],
+      "previous_source_ids": [
+        "family_household",
+        "family_marriageproof",
+        "family_marriage985",
+        "family_marriage997",
+        "family_fraud339"
+      ],
+      "new_source_ids": [
+        "ch24_npa_165_20261025"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "family_household",
+        "family_marriageproof",
+        "family_marriage985",
+        "family_marriage997",
+        "family_fraud339"
+      ],
+      "source_checks": [
+        {
+          "source_id": "family_household",
+          "title": "戶政司：戶籍資料申請資格",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/5/390.html",
+          "claim": "本人、利害關係人或受委託人依資格及文件申請戶籍資料。",
+          "supporting_passage": "編者摘要（非逐字引文）：本人、利害關係人或受委託人依資格及文件申請戶籍資料。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_marriageproof",
+          "title": "戶政司：結婚證明書申請",
+          "url": "https://www.ris.gov.tw/documents/html/8/7/1/150_Q11.html",
+          "claim": "結婚當事人得申請結婚證明書或載有結婚記事的戶籍謄本。",
+          "supporting_passage": "編者摘要（非逐字引文）：結婚當事人得申請結婚證明書或載有結婚記事的戶籍謄本。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_marriage985",
+          "title": "民法第985條：重婚限制",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=985&pcode=B0000001",
+          "claim": "有配偶者不得重婚，一人不得同時與二人以上結婚。",
+          "supporting_passage": "編者摘要（非逐字引文）：有配偶者不得重婚，一人不得同時與二人以上結婚。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_marriage997",
+          "title": "民法第997條：受詐欺或脅迫結婚",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=997&pcode=B0000001",
+          "claim": "因詐欺或脅迫結婚者得於發見或脅迫終止後六個月內向法院請求撤銷。",
+          "supporting_passage": "編者摘要（非逐字引文）：因詐欺或脅迫結婚者得於發見或脅迫終止後六個月內向法院請求撤銷。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "family_fraud339",
+          "title": "刑法第339條：詐欺",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001",
+          "claim": "以詐術使人交付財物或取得財產上不法利益，須符合犯罪構成要件。",
+          "supporting_passage": "編者摘要（非逐字引文）：以詐術使人交付財物或取得財產上不法利益，須符合犯罪構成要件。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "ch24_npa_165_20261025",
+          "title": "警政署：165反詐騙諮詢及網路報案方式",
+          "url": "https://www.npa.gov.tw/ch/app/faq/view?id=2144&module=faq&serno=A1078837",
+          "claim": "警政署FAQ列明遭遇詐騙可撥165諮詢、檢舉或報案，並提供165官方網站預製筆錄及後續由警方接續處理的入口。頁面更新日期為2022-11-01，本輪不引用其中電話費率。",
+          "supporting_passage": "編者摘要（非逐字引文）：警政署FAQ列明遭遇詐騙可撥165諮詢、檢舉或報案，並提供165官方網站預製筆錄及後續由警方接續處理的入口。頁面更新日期為2022-11-01，本輪不引用其中電話費率。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-026.json",
+      "review_sha256": "28eed3834e02c3c6cd09efe5a38c43dd49cce10267fc80570d322e502d53f381",
+      "source_bundle_path": "localization/tw-edition/sources/family-marriage-recheck-20261231.json",
+      "source_bundle_sha256": "28cf4710ec69599161f0f2c4c49f629eba7cbeca948793d258c01cbd43c4017b",
+      "source_reviewed_sha256": "4e4c7eb9452f3ae19f3f826119d91dbaa0cb75eb88daa8815e31358db02e2f0c"
+    },
+    {
+      "id": "TW-08-029",
+      "title": "出入境不要替陌生人攜帶不明物品",
+      "before_sha256": "3be81bfcf034e7aeb6d415b9842fdd5f6b8bca7da7af2c658bb052888c8579a0",
+      "after_sha256": "b8c43a5b8f0e416b9874edfbb37b5bf59ed8692a0e7ce9a172bfa1b8aa81889e",
+      "prior_revision": "f24cf653fd32145972e1b8f398c13dbf09b28e5c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e157c443b4eed3be28367ca472d7434a57836f9f459600a0ed5e963b8d2ad905",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "3be81bfcf034e7aeb6d415b9842fdd5f6b8bca7da7af2c658bb052888c8579a0",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充紅線申報及發現不明物品時的處理。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充紅線申報及發現不明物品時的處理。",
+      "source_ids": [
+        "crisis_customs",
+        "customs_declare_20261231"
+      ],
+      "previous_source_ids": [
+        "crisis_customs"
+      ],
+      "new_source_ids": [
+        "customs_declare_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "crisis_customs"
+      ],
+      "source_checks": [
+        {
+          "source_id": "crisis_customs",
+          "title": "臺北關：旅客通關須知",
+          "url": "https://web.customs.gov.tw/taipei/singlehtml/3392?cntId=cus2_3392_3392_1341",
+          "claim": "提醒旅客勿替他人攜帶物品，持有違規物品可能須負責。",
+          "supporting_passage": "編者摘要（非逐字引文）：提醒旅客勿替他人攜帶物品，持有違規物品可能須負責。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "customs_declare_20261231",
+          "title": "臺北關：入境旅客申報事項",
+          "url": "https://web.customs.gov.tw/taipei/singlehtml/3130?cntId=cus2_157042_3130",
+          "claim": "管制、限制輸入或其他應申報物品應填寫申報單並走紅線檯。",
+          "supporting_passage": "編者摘要（非逐字引文）：管制、限制輸入或其他應申報物品應填寫申報單並走紅線檯。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-029.json",
+      "review_sha256": "180d285595d28590f85c529679ad9d70e0eef5fb28ab6d065e7d7da1a348f5e8",
+      "source_bundle_path": "localization/tw-edition/sources/customs-integrity-recheck-20261231.json",
+      "source_bundle_sha256": "f01fcdd6cc027c5ac04945222e18a3eb770525668c55de0ef60627990cf71395",
+      "source_reviewed_sha256": "b8c43a5b8f0e416b9874edfbb37b5bf59ed8692a0e7ce9a172bfa1b8aa81889e"
+    },
+    {
+      "id": "TW-08-040",
+      "title": "洽公時避免以禮物影響職務",
+      "before_sha256": "d4c519130c0c3f2bc5902dfe9aaeee36ac901dd6fac1e710a75d491831c5e361",
+      "after_sha256": "84497e2a0d10135323d70df96619182b808e8f06f35582141a63dea32306e1ae",
+      "prior_revision": "f24cf653fd32145972e1b8f398c13dbf09b28e5c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "68ad19a8e4294790b7ad58c797e6d79dc04c8b3603593d5fe5524aa90dfa7c02",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "d4c519130c0c3f2bc5902dfe9aaeee36ac901dd6fac1e710a75d491831c5e361",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分違背與不違背職務的行賄規定及受贈倫理。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分違背與不違背職務的行賄規定及受贈倫理。",
+      "source_ids": [
+        "corruption_11",
+        "integrity_moj_20261231"
+      ],
+      "previous_source_ids": [
+        "corruption_11",
+        "integrity_rules"
+      ],
+      "new_source_ids": [
+        "integrity_moj_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "integrity_rules",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "corruption_11",
+            "integrity_moj_20261231"
+          ],
+          "prior_source_sha256": "1907cbf6b4ad5b61c299df8eabe6e42e99fdacdcd803fe3fa0f88bb11a70c9d6"
+        }
+      ],
+      "source_records_reused": [
+        "corruption_11"
+      ],
+      "source_checks": [
+        {
+          "source_id": "corruption_11",
+          "title": "第11條：對公務員行賄的刑事規定",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=11&pcode=C0000007",
+          "claim": "對法定人員就職務行為行求、期約或交付賄賂或不正利益有刑事規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：對法定人員就職務行為行求、期約或交付賄賂或不正利益有刑事規定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "integrity_moj_20261231",
+          "title": "法務部：公務員廉政倫理規範",
+          "url": "https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL046407",
+          "claim": "第4、5點規範與職務有利害關係者餽贈的例外、拒絕退還與政風處理程序。",
+          "supporting_passage": "編者摘要（非逐字引文）：第4、5點規範與職務有利害關係者餽贈的例外、拒絕退還與政風處理程序。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-08-040.json",
+      "review_sha256": "d19721b5254499954e9b1cae1f364875c64ea6fd0c2738623c73590ae6ec02a2",
+      "source_bundle_path": "localization/tw-edition/sources/customs-integrity-recheck-20261231.json",
+      "source_bundle_sha256": "f01fcdd6cc027c5ac04945222e18a3eb770525668c55de0ef60627990cf71395",
+      "source_reviewed_sha256": "84497e2a0d10135323d70df96619182b808e8f06f35582141a63dea32306e1ae"
+    },
+    {
+      "id": "TW-06-013",
+      "title": "排毒清腸與鹼性水產品的宣稱須審慎看待",
+      "before_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
+      "after_sha256": "6a6fc7d9e2249972d4f3d6c57a5877869548845ec54721145abbd23cf096684f",
+      "prior_revision": "6b316c01293bfd7a377387f41b9bdee9fd565c05",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "063122226436417dcba58b447694331b265bb3708d76fd777d7e59cb98c73245",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "3591988066b8e9e6336c4c7aa0a26dcfac2181ad4d8bdbcc49f8c8ee355c996f",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分醫療清腸與產品宣稱，補充脫水及求助警訊。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分醫療清腸與產品宣稱，補充脫水及求助警訊。",
+      "source_ids": [
+        "eh_detox",
+        "fda_alkaline_20230811"
+      ],
+      "previous_source_ids": [
+        "eh_detox",
+        "eh_fda"
+      ],
+      "new_source_ids": [
+        "fda_alkaline_20230811"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "eh_fda",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "eh_detox",
+            "fda_alkaline_20230811"
+          ],
+          "prior_source_sha256": "fc552fdc6fbd638b7370e3ab4a76dde495c3dcfda736367b098f6a01860cae01"
+        }
+      ],
+      "source_records_reused": [
+        "eh_detox"
+      ],
+      "source_checks": [
+        {
+          "source_id": "eh_detox",
+          "title": "美國NCCIH：排毒與清腸",
+          "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know",
+          "claim": "排毒產品缺乏可靠療效證據，部分產品含未標示成分，清腸可能造成脫水。",
+          "supporting_passage": "編者摘要（非逐字引文）：排毒產品缺乏可靠療效證據，部分產品含未標示成分，清腸可能造成脫水。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "fda_alkaline_20230811",
+          "title": "食藥署：鹼性離子水能改變體質？",
+          "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638270841005153761",
+          "claim": "2023年週報說明缺乏足夠科學證據支持鹼性水調整酸鹼體質或排毒抗癌。",
+          "supporting_passage": "編者摘要（非逐字引文）：2023年週報說明缺乏足夠科學證據支持鹼性水調整酸鹼體質或排毒抗癌。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-013.json",
+      "review_sha256": "c918ba8c66225ddcd3f0e9f7c662f91c85175c4282bedaa7d31eb877b70c7d2b",
+      "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
+      "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
+      "source_reviewed_sha256": "6a6fc7d9e2249972d4f3d6c57a5877869548845ec54721145abbd23cf096684f"
+    },
+    {
+      "id": "TW-06-029",
+      "title": "搬重物先減少負荷，和職安人員調整作業",
+      "before_sha256": "26892bc5d8ed39f5bfa07b6ee8aadf239fd6ecf05a5de9ba24bb0132b1feda64",
+      "after_sha256": "c1167ecf62502b8cd9b44c3641ff5f4b793aea8eb98c9eea3478843c4a0f1d45",
+      "prior_revision": "6b316c01293bfd7a377387f41b9bdee9fd565c05",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "375278ba752f1176058ede96443f3b2c9d98ab17cb6a3bff34624f978e7dd189",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "26892bc5d8ed39f5bfa07b6ee8aadf239fd6ecf05a5de9ba24bb0132b1feda64",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "釐清訓練研究限制與工程控制，保留急診警訊。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "釐清訓練研究限制與工程控制，保留急診警訊。",
+      "source_ids": [
+        "med_ergo",
+        "med_lifting_review",
+        "med_back_redflag"
+      ],
+      "previous_source_ids": [
+        "med_ergo",
+        "med_lifting_review",
+        "med_back_redflag"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "med_ergo",
+        "med_lifting_review",
+        "med_back_redflag"
+      ],
+      "source_checks": [
+        {
+          "source_id": "med_ergo",
+          "title": "職安署：人因性危害預防計畫指引",
+          "url": "https://www.osha.gov.tw/media/o51ee2km/%E4%BA%BA%E5%9B%A0%E6%80%A7%E5%8D%B1%E5%AE%B3%E9%A0%90%E9%98%B2%E8%A8%88%E7%95%AB%E6%8C%87%E5%BC%95.pdf#page=29",
+          "claim": "人因危害評估考量姿勢、施力、持續時間與頻率，工具依作業選擇。",
+          "supporting_passage": "編者摘要（非逐字引文）：人因危害評估考量姿勢、施力、持續時間與頻率，工具依作業選擇。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "med_lifting_review",
+          "title": "Cochrane：搬運建議與輔具對工作者背痛的影響",
+          "url": "https://www.cochrane.org/evidence/CD005958_advice-material-handling-techniques-and-using-assistive-devices-prevent-and-treat-back-pain-workers",
+          "claim": "九項隨機試驗共20,101名工作者；訓練含或不含輔具未顯示可預防背痛，不能推論所有工程控制無效。",
+          "supporting_passage": "編者摘要（非逐字引文）：九項隨機試驗共20,101名工作者；訓練含或不含輔具未顯示可預防背痛，不能推論所有工程控制無效。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "med_back_redflag",
+          "title": "臺北榮總：下背痛",
+          "url": "https://wd.vghtpe.gov.tw/fm/files/%E4%B8%8B%E8%83%8C%E7%97%9B%281%29.pdf#page=1",
+          "claim": "下背痛合併下肢迅速無力、大小便困難或失禁為警訊。",
+          "supporting_passage": "編者摘要（非逐字引文）：下背痛合併下肢迅速無力、大小便困難或失禁為警訊。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-029.json",
+      "review_sha256": "cb1aa71cc9951269ea0684db6080911d997f624efefe2bcb63cc81292e5dc883",
+      "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
+      "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
+      "source_reviewed_sha256": "c1167ecf62502b8cd9b44c3641ff5f4b793aea8eb98c9eea3478843c4a0f1d45"
+    },
+    {
+      "id": "TW-06-031",
+      "title": "用 AI 查醫療與法律資訊前，先核對原始資料",
+      "before_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
+      "after_sha256": "6e452a1eb9443e5f73f04a8221a4dc6e8bb64b0f684c3a7c5a91a25bcb7bb06c",
+      "prior_revision": "6b316c01293bfd7a377387f41b9bdee9fd565c05",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "954fc659138669f754634701708e3f3c6eaebfe40907296a60159c28156b70ea",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "cde7bde42042d5cfc3df10841a091bf861b7a2d3fca542e3e1709fd6c36cf9de",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對急症求援、法規查證及個資界線。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "核對急症求援、法規查證及個資界線。",
+      "source_ids": [
+        "med_ai_who",
+        "med_ai_tw",
+        "med_legal_aid"
+      ],
+      "previous_source_ids": [
+        "med_ai_who",
+        "med_ai_tw",
+        "med_legal_aid"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "med_ai_who",
+        "med_ai_tw",
+        "med_legal_aid"
+      ],
+      "source_checks": [
+        {
+          "source_id": "med_ai_who",
+          "title": "世界衛生組織：生成式多模態模型與醫療",
+          "url": "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models",
+          "claim": "生成式模型可能產生錯誤、偏誤或不完整資訊，也有病人隱私風險。",
+          "supporting_passage": "編者摘要（非逐字引文）：生成式模型可能產生錯誤、偏誤或不完整資訊，也有病人隱私風險。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "med_ai_tw",
+          "title": "金門縣警察局：AI 時代安全與智慧使用指南",
+          "url": "https://kmasd.kinmen.gov.tw/News_Content.aspx?n=C0AA7DA1A318888E&s=D16DFE6F2CF941DC&sms=A2C62D68901B977C",
+          "claim": "關鍵事實及法條須人工核對，避免輸入身分證件與機密個資。",
+          "supporting_passage": "編者摘要（非逐字引文）：關鍵事實及法條須人工核對，避免輸入身分證件與機密個資。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "med_legal_aid",
+          "title": "司法院：到哪裡申請法律扶助",
+          "url": "https://www.judicial.gov.tw/tw/cp-1303-91165-cd895-1.html",
+          "claim": "法律扶助基金會提供法律扶助資訊及聯絡管道。",
+          "supporting_passage": "編者摘要（非逐字引文）：法律扶助基金會提供法律扶助資訊及聯絡管道。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-031.json",
+      "review_sha256": "1a397ba1bb386ead35cd857408d554661896e05d2b4c128b7ec205bcd4f1f801",
+      "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
+      "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
+      "source_reviewed_sha256": "6e452a1eb9443e5f73f04a8221a4dc6e8bb64b0f684c3a7c5a91a25bcb7bb06c"
+    },
+    {
+      "id": "TW-10-014",
+      "title": "婚前健康檢查依個人需求安排並尊重隱私",
+      "before_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
+      "after_sha256": "dbd47877298053e4e79b8c2d010363f775a22e93541727d1319d1b8566f045c0",
+      "prior_revision": "6b316c01293bfd7a377387f41b9bdee9fd565c05",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "2c82bbd7ab9c5be1a3d1418fa6f0b81ec44babb45cc5e064a48fc834ea0d96cf",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "0cc1623e83b92206727c0df44ae997b5fe6b4c1075e53d74e93904b9675e43bb",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充匿名篩檢、空窗期與同意例外。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充匿名篩檢、空窗期與同意例外。",
+      "source_ids": [
+        "tw10_hiv_screen",
+        "tw10_hiv_law",
+        "tw11_civil",
+        "hiv_consent_20261231"
+      ],
+      "previous_source_ids": [
+        "tw10_hiv_screen",
+        "tw10_hiv_law",
+        "tw11_civil"
+      ],
+      "new_source_ids": [
+        "hiv_consent_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw10_hiv_screen",
+        "tw10_hiv_law",
+        "tw11_civil"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_hiv_screen",
+          "title": "疾管署：愛滋篩檢服務",
+          "url": "https://www.cdc.gov.tw/Category/MPage/Y4wiJu8wKZ_zDKN5efu9KQ",
+          "claim": "提供具名及匿名篩檢服務資訊與查詢管道。",
+          "supporting_passage": "編者摘要（非逐字引文）：提供具名及匿名篩檢服務資訊與查詢管道。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_hiv_law",
+          "title": "全國法規資料庫：人類免疫缺乏病毒傳染防治及感染者權益保障條例",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0050004",
+          "claim": "第14、15條涉及保密及檢驗同意與法定例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：第14、15條涉及保密及檢驗同意與法定例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw11_civil",
+          "title": "全國法規資料庫：民法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+          "claim": "第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：第12、13、77條規範成年、未成年人行為能力與法定代理人允許及例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "hiv_consent_20261231",
+          "title": "全國法規資料庫：HIV條例第15條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=L0050004",
+          "claim": "第15條規定檢驗同意與諮詢及第11條第1項例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：第15條規定檢驗同意與諮詢及第11條第1項例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-014.json",
+      "review_sha256": "0e58a3d32627cc1eab07e877927797da3064ced3721783bef37c343f1687bef1",
+      "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
+      "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
+      "source_reviewed_sha256": "dbd47877298053e4e79b8c2d010363f775a22e93541727d1319d1b8566f045c0"
+    },
+    {
+      "id": "TW-29-009",
+      "title": "哀傷沒有固定期限，需要時可以求助",
+      "before_sha256": "2f5479a28bba99f17b35b3828bf0384f5e304a6d33fa30b2725e95ee4edd8161",
+      "after_sha256": "768407e53a93f434d3f994f42b38468a9e7de7847dd3fc428b6c32d72243cdb8",
+      "prior_revision": "6b316c01293bfd7a377387f41b9bdee9fd565c05",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "07a558427a931fa6c06a44c2279733ce22bca2f3c7712530605e0238db642c8e",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "2f5479a28bba99f17b35b3828bf0384f5e304a6d33fa30b2725e95ee4edd8161",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "更新哀傷支持與1925服務入口。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "更新哀傷支持與1925服務入口。",
+      "source_ids": [
+        "mohw_grief_20261231",
+        "hs_grief2",
+        "mohw_psych_resources_20261231"
+      ],
+      "previous_source_ids": [
+        "hs_grief",
+        "hs_grief2",
+        "ch01_crisis_mohw_1925_2026"
+      ],
+      "new_source_ids": [
+        "mohw_grief_20261231",
+        "mohw_psych_resources_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "hs_grief",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "mohw_grief_20261231",
+            "hs_grief2",
+            "mohw_psych_resources_20261231"
+          ],
+          "prior_source_sha256": "2eec5733ebd2f132643c5201ef2c3f7e60273d470db5aecfe9911b83e89e05e8"
+        },
+        {
+          "id": "ch01_crisis_mohw_1925_2026",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "mohw_grief_20261231",
+            "hs_grief2",
+            "mohw_psych_resources_20261231"
+          ],
+          "prior_source_sha256": "63d6b9ecb1f5127f7302acf692c16f0a6e4ed938081c92d1b95a3e4e328a439a"
+        }
+      ],
+      "source_records_reused": [
+        "hs_grief2"
+      ],
+      "source_checks": [
+        {
+          "source_id": "mohw_grief_20261231",
+          "title": "衛福部：自殺親友關懷手冊",
+          "url": "https://www.mohw.gov.tw/dl-61922-828dd436-becd-4dc3-9b13-e30d56e496a3.html#page=21",
+          "claim": "手冊指出哀悼時間因人而異，擔心憂鬱可與醫師聯繫。",
+          "supporting_passage": "編者摘要（非逐字引文）：手冊指出哀悼時間因人而異，擔心憂鬱可與醫師聯繫。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "hs_grief2",
+          "title": "衛福部：災難心理重建問答",
+          "url": "https://dep.mohw.gov.tw/Domhaoh/cp-334-618-107.html",
+          "claim": "持續且明顯影響日常生活的創傷與哀傷反應可尋求心理健康專業協助。",
+          "supporting_passage": "編者摘要（非逐字引文）：持續且明顯影響日常生活的創傷與哀傷反應可尋求心理健康專業協助。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "mohw_psych_resources_20261231",
+          "title": "衛福部：心理健康資源彙整表",
+          "url": "https://dep.mohw.gov.tw/domhaoh/fp-328-88642-107.html",
+          "claim": "1925提供全年無休免付費心理支持，社區心理衛生中心可協助轉介。",
+          "supporting_passage": "編者摘要（非逐字引文）：1925提供全年無休免付費心理支持，社區心理衛生中心可協助轉介。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-29-009.json",
+      "review_sha256": "abbdde9b9aee66c0b7f83ccfc2763e868439cb074ee623a16a61aca8616c0be9",
+      "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
+      "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
+      "source_reviewed_sha256": "768407e53a93f434d3f994f42b38468a9e7de7847dd3fc428b6c32d72243cdb8"
     }
   ],
   "reader_copy_cleanups": [

@@ -1,60 +1,62 @@
 {
   "id": "TW-12-012",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch12/TW-12-012.md",
-  "target_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
-  "source_reviewed_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
-  "before_sha256": null,
-  "after_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
-  "source_bundle_path": "localization/tw-edition/sources/business-tax-20261219.json",
-  "source_bundle_sha256": "826ec88ecafc7717cbd31d83677baef51c5dfe0e182c36589fe28a08320bf2bd",
+  "target_sha256": "5b426219157d0c56d3e8033fac03d00e02f64015076c1f0439fd05c0980cb8a9",
+  "source_reviewed_sha256": "5b426219157d0c56d3e8033fac03d00e02f64015076c1f0439fd05c0980cb8a9",
+  "before_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923",
+  "after_sha256": "5b426219157d0c56d3e8033fac03d00e02f64015076c1f0439fd05c0980cb8a9",
+  "source_bundle_path": "localization/tw-edition/sources/tax-closure-reporting-20261231.json",
+  "source_bundle_sha256": "99d02f14c10ea5a964bb697f2cd025a27199ff66bf4a85809938ce4e97c0c918",
   "source_checks": [
     {
-      "source_id": "business_tax_period",
+      "source_id": "vat_article35_20261231",
       "title": "全國法規資料庫：營業稅法第35條",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=35&pcode=G0340080",
-      "claim": "申報繳納營業人原則每二月一期，次期開始十五日內申報；適用零稅率者得申請按月。",
-      "supporting_passage": "編者摘要：申報繳納營業人原則每二月一期，次期開始十五日內申報；適用零稅率者得申請按月。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱財政部資料及現行法規。"
+      "claim": "原則每二月申報，不論有無銷售額；零稅率得申請按月，同年度不得變更。",
+      "supporting_passage": "編者摘要（非逐字引文）：原則每二月申報，不論有無銷售額；零稅率得申請按月，同年度不得變更。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "business_tax_deadline",
       "title": "財政部稅務入口網：營業稅申報期限",
       "url": "https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/business-tax/collection-prcedure/oVL9pwM",
       "claim": "自行申報繳納的營業人不論有無銷售額，原則每二月申報一次，另有按月例外。",
-      "supporting_passage": "編者摘要：自行申報繳納的營業人不論有無銷售額，原則每二月申報一次，另有按月例外。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱財政部資料及現行法規。"
+      "supporting_passage": "編者摘要（非逐字引文）：自行申報繳納的營業人不論有無銷售額，原則每二月申報一次，另有按月例外。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣稅籍、申報與防詐服務獨立撰寫。",
-  "review_method": "核對原題、財政部說明及現行法規。",
+  "localization_changes": "補充應納稅額先繳後報及按月申報同年度限制。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "課稅方式與個案責任依稅籍及實際交易判斷。"
+    "實際課稅方式、申報期限例外及法律責任依個案確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "f8a989ede6c63e57dcb6089c84fb5d1a7fdd67ac549e0be3979d0cea48a62c1b",
   "source_ids": [
-    "business_tax_period",
+    "vat_article35_20261231",
     "business_tax_deadline"
   ],
-  "frequency_assessment": "未取得可推估個人漏報或稅務詐騙機率的全國資料，不以案件數推估。",
+  "frequency_assessment": "未取得可對應本文情境的全臺案件數及適用業者分母，不推估個人或業者發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待稅務與法律專業人員獨立審閱。"
+    "實際課稅方式、申報期限例外及法律責任依個案確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "稅務與法律"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "稅務及商事法律實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -69,9 +71,27 @@
   },
   "cost_time_benefit_assessment": "申報方式及期限依稅籍與核定情況，核實可避免漏報與詐騙損失。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行規定及財政部公告，網路銷售起徵點自2025年1月1日起適用。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及公告；網路銷售起徵點自2025年1月1日起適用。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [
+    {
+      "id": "business_tax_period",
+      "disposition": "replaced",
+      "reason": "改用直接支持該主張的現行法規或主管機關資料，保留原來源供追溯。",
+      "replacement_ids": [
+        "vat_article35_20261231",
+        "business_tax_deadline"
+      ],
+      "prior_source_sha256": "c25ab061839925b3b18d4e76ced6120edbc1ea4207366a227fa73d60f574512f"
+    }
+  ],
+  "prior_revision": "21681399772292cee6ae49714804b0895b3f3cd8",
+  "prior_review_sha256": "9d8ff4ce105ed7e96641121df77ef29a7993066fa84a77faad361a509e5e03de",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "883f96faf56175f41a5138737577424443b82d2976b91bcf604f7cdac4887923"
 }

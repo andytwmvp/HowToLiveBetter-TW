@@ -38,3 +38,10 @@ class PetEvidenceTests(unittest.TestCase):
                     self.assertIn(sources[source_id]["url"], body)
                 for phrase in phrases:
                     self.assertIn(phrase, body)
+
+    def test_integrity_recheck_distinguishes_bribery_and_gifts(self):
+        runtime = json.loads((ROOT / "localization/tw-edition/runtime.json").read_text())
+        item = next(i for i in runtime["items"] if i["id"] == "TW-08-040")
+        for phrase in ("違背職務", "不正利益", "政風", "免責"):
+            self.assertIn(phrase, item["body"])
+        self.assertIn("integrity_moj_20261231", item["source_ids"])

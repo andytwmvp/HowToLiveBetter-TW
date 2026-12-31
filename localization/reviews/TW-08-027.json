@@ -1,70 +1,72 @@
 {
   "id": "TW-08-027",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch08/TW-08-027.md",
-  "target_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
-  "source_reviewed_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
-  "before_sha256": null,
-  "after_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
-  "source_bundle_path": "localization/tw-edition/sources/family-property-20261219.json",
-  "source_bundle_sha256": "32331a8d5bfabab93a27f7f1c60eb2865d33839337980cee18b552fec2dfed2d",
+  "target_sha256": "6202b805da39f1c8b6d57a616f26914c052a718f162ea6d0298f01d67481c7a5",
+  "source_reviewed_sha256": "6202b805da39f1c8b6d57a616f26914c052a718f162ea6d0298f01d67481c7a5",
+  "before_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939",
+  "after_sha256": "6202b805da39f1c8b6d57a616f26914c052a718f162ea6d0298f01d67481c7a5",
+  "source_bundle_path": "localization/tw-edition/sources/pet-consumer-evidence-20261231.json",
+  "source_bundle_sha256": "e55215b57728a41ce174f2bee47adef7642646ec2526b4922a432c24f0ddbad8",
   "source_checks": [
     {
-      "source_id": "family_carrepair",
-      "title": "行政院：汽車維修定型化契約範本",
-      "url": "https://www.ey.gov.tw/File/B57AE8FB325E395E?A=C#page=1",
-      "claim": "範本要求維修前告知項目費用並經同意；拆裝或診斷估價費用另行約定。",
-      "supporting_passage": "編者摘要：範本要求維修前告知項目費用並經同意；拆裝或診斷估價費用另行約定。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+      "source_id": "car_repair_required_20261231",
+      "title": "經濟部：汽車維修定型化契約應記載及不得記載事項",
+      "url": "https://law.moea.gov.tw/LawContent.aspx?id=GL001158&kw=%E6%B1%BD%E8%BB%8A%E7%B6%AD%E4%BF%AE&media=print",
+      "claim": "估價原則不得收費，拆裝或電腦診斷費另行約定；新增或超額維修須先告知並取得同意。",
+      "supporting_passage": "編者摘要（非逐字引文）：估價原則不得收費，拆裝或電腦診斷費另行約定；新增或超額維修須先告知並取得同意。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "family_renovation",
       "title": "臺南市政府：室內裝修契約及分期付款提醒",
       "url": "https://web.tainan.gov.tw/legal/News_Content.aspx?n=297&s=4110257",
       "claim": "建議書面約定工程進度、分期付款及保固。",
-      "supporting_passage": "編者摘要：建議書面約定工程進度、分期付款及保固。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：建議書面約定工程進度、分期付款及保固。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "ch25_consumer_process",
       "title": "行政院消費者保護會：消費爭議處理程序與1950／線上申訴",
       "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
       "claim": "說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
-      "supporting_passage": "編者摘要：說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：說明1950諮詢、線上申訴與調解、第二次申訴及地方消費爭議調解；消費訴訟不以先完成申訴調解為必要。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣婚姻、財產及消費制度獨立撰寫。",
-  "review_method": "核對原題、法規、判決及服務說明。",
+  "localization_changes": "區分免費估價、拆裝診斷約定及追加維修同意。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "法律及稅務適用須依個案確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "e92e90e67c7b7678c44235278f60992e8e2577de6d52e9b91b12eb279ceee93c",
   "source_ids": [
-    "family_carrepair",
+    "car_repair_required_20261231",
     "family_renovation",
     "ch25_consumer_process"
   ],
-  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及相關專業實務審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律及相關專業實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -79,9 +81,28 @@
   },
   "cost_time_benefit_assessment": "及早查明約定可降低爭議，費用及期限依個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文及判決。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [
+    {
+      "id": "family_carrepair",
+      "disposition": "replaced",
+      "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+      "replacement_ids": [
+        "car_repair_required_20261231",
+        "family_renovation",
+        "ch25_consumer_process"
+      ],
+      "prior_source_sha256": "aeac9236e5a1635d6129e11e372784b36bb4cb0c57b164fdd176106ef4632cae"
+    }
+  ],
+  "prior_revision": "ed30a50376b87d39153f319976c7b508607086f0",
+  "prior_review_sha256": "a2e8a60a81871b25c815cd20819dea6f01bba7da599955eedeb1173250c89ab0",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "ac55b9b503d46e21ab11b941dd4c41d0c7a7e4c59c7de0bcde07e249d9306939"
 }

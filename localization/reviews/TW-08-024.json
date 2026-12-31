@@ -1,49 +1,50 @@
 {
   "id": "TW-08-024",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-19",
-  "review_due_at": "2027-03-19",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch08/TW-08-024.md",
-  "target_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
-  "source_reviewed_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
-  "before_sha256": null,
-  "after_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
-  "source_bundle_path": "localization/tw-edition/sources/family-property-20261219.json",
-  "source_bundle_sha256": "32331a8d5bfabab93a27f7f1c60eb2865d33839337980cee18b552fec2dfed2d",
+  "target_sha256": "156dcb26e6766323d4b644a9a50e9b353cbd4b58bd5f114ccfd43eee0b8fbefc",
+  "source_reviewed_sha256": "156dcb26e6766323d4b644a9a50e9b353cbd4b58bd5f114ccfd43eee0b8fbefc",
+  "before_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb",
+  "after_sha256": "156dcb26e6766323d4b644a9a50e9b353cbd4b58bd5f114ccfd43eee0b8fbefc",
+  "source_bundle_path": "localization/tw-edition/sources/family-marriage-recheck-20261231.json",
+  "source_bundle_sha256": "28cf4710ec69599161f0f2c4c49f629eba7cbeca948793d258c01cbd43c4017b",
   "source_checks": [
     {
       "source_id": "family_engage979",
       "title": "民法第979條之1：婚約贈與",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=979-1&pcode=B0000001",
       "claim": "因訂定婚約而贈與，婚約無效、解除或撤銷時得請求返還。",
-      "supporting_passage": "編者摘要：因訂定婚約而贈與，婚約無效、解除或撤銷時得請求返還。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：因訂定婚約而贈與，婚約無效、解除或撤銷時得請求返還。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "family_engage_case",
       "title": "臺中地院113年度家訴字第22號",
       "url": "https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TCDU%2C113%2C%E5%AE%B6%E8%A8%B4%2C22%2C20251212%2C2",
       "claim": "法院依婚約贈與目的及不當得利規定審酌返還。",
-      "supporting_passage": "編者摘要：法院依婚約贈與目的及不當得利規定審酌返還。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：法院依婚約贈與目的及不當得利規定審酌返還。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "family_gift406",
       "title": "民法第406條：贈與",
       "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=406&pcode=B0000001",
       "claim": "贈與為無償給與財產並經他方允受的契約。",
-      "supporting_passage": "編者摘要：贈與為無償給與財產並經他方允受的契約。",
-      "accessed_at": "2026-12-19",
-      "retrieval_method": "查閱法規、法院判決與主管機關說明。"
+      "supporting_passage": "編者摘要（非逐字引文）：贈與為無償給與財產並經他方允受的契約。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣婚姻、財產及消費制度獨立撰寫。",
-  "review_method": "核對原題、法規、判決及服務說明。",
+  "localization_changes": "區分婚約贈與與一般禮物，補充爭議處理。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "法律及稅務適用須依個案確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "4c0f4675a6657cd62975e6172dea778f33a68c4bf61869bb32c06d2b989deb79",
@@ -52,19 +53,20 @@
     "family_engage_case",
     "family_gift406"
   ],
-  "frequency_assessment": "未取得適用的台灣個人風險發生率，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待法律及相關專業實務審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "法律及相關專業實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -79,9 +81,16 @@
   },
   "cost_time_benefit_assessment": "及早查明約定可降低爭議，費用及期限依個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-19",
-    "assessment": "依查閱日現行條文及判決。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "6a65921c57d925186635d05e47d8fde9b72412db",
+  "prior_review_sha256": "87dcb730beb279fee0128b6e2254f7dc36459224a0d169b3008eab1baa2a293d",
+  "prior_reviewed_at": "2026-12-19",
+  "prior_review_due_at": "2027-03-19",
+  "prior_source_reviewed_sha256": "5718c0da72be3a4ce141c5b666b40dc8b329c380a34a18149ae3f0a997e04beb"
 }

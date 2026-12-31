@@ -39,3 +39,13 @@ class MedicalDecisionsTests(unittest.TestCase):
                     self.assertIn(sources[source_id]["url"], body)
                 for phrase in phrases:
                     self.assertIn(phrase, body)
+
+    def test_workload_and_ai_recheck_keeps_actionable_limits(self):
+        runtime = json.loads((ROOT / "localization/tw-edition/runtime.json").read_text())
+        items = {i["id"]: i for i in runtime["items"]}
+        for key, phrases in {
+            "TW-06-029": ("推車", "大小便", "立即急診", "工程改善"),
+            "TW-06-031": ("119", "法規", "個資", "核對"),
+        }.items():
+            for phrase in phrases:
+                self.assertIn(phrase, items[key]["body"])
