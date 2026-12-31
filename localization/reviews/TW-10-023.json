@@ -1,80 +1,92 @@
 {
   "id": "TW-10-023",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch10/TW-10-023.md",
-  "target_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
-  "source_reviewed_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
-  "before_sha256": null,
-  "after_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
-  "source_bundle_path": "localization/tw-edition/sources/family-care-decisions-20261220.json",
-  "source_bundle_sha256": "f09ec365fa2b7e3cd85a3258551f1e8a633f1fec084f19fea8c64f6c16d4cf42",
+  "target_sha256": "69686d7e631c9dddae7543dd2e103272ab8e81c3f183f3310ffc6511fa73c229",
+  "source_reviewed_sha256": "69686d7e631c9dddae7543dd2e103272ab8e81c3f183f3310ffc6511fa73c229",
+  "before_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
+  "after_sha256": "69686d7e631c9dddae7543dd2e103272ab8e81c3f183f3310ffc6511fa73c229",
+  "source_bundle_path": "localization/tw-edition/sources/marriage-children-rights-20261231.json",
+  "source_bundle_sha256": "b2b5029f186f602c9c0c16d532a0ee890f9dfd3b2b2869376f30eeb3a5d6ab07",
   "source_checks": [
     {
-      "source_id": "tw11_civil",
-      "title": "全國法規資料庫：民法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
-      "claim": "第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
-      "supporting_passage": "編者摘要：第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "source_id": "civil_1055_20261231",
+      "title": "民法第1055條：未成年子女權利義務",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1055&pcode=B0000001",
+      "claim": "離婚後子女權利義務由協議或法院酌定，法院得定會面交往方式及依法改定。",
+      "supporting_passage": "編者摘要（非逐字引文）：離婚後子女權利義務由協議或法院酌定，法院得定會面交往方式及依法改定。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
-      "source_id": "tw10_laf_family",
-      "title": "法律扶助基金會：離婚協議書重點",
-      "url": "https://www.laf.org.tw/edu-detail/468",
-      "claim": "說明離婚方式及子女扶養、會面交往與財產約定。",
-      "supporting_passage": "編者摘要：說明離婚方式及子女扶養、會面交往與財產約定。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "source_id": "civil_1055_1_20261231",
+      "title": "民法第1055條之1：子女最佳利益",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1055-1&pcode=B0000001",
+      "claim": "法院審酌子女年齡、健康、意願與發展需求、父母狀況及照顧關係等。",
+      "supporting_passage": "編者摘要（非逐字引文）：法院審酌子女年齡、健康、意願與發展需求、父母狀況及照顧關係等。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "civil_1116_2_20261231",
+      "title": "民法第1116條之2：扶養義務",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1116-2&pcode=B0000001",
+      "claim": "父母對未成年子女扶養義務不因婚姻撤銷或離婚而受影響。",
+      "supporting_passage": "編者摘要（非逐字引文）：父母對未成年子女扶養義務不因婚姻撤銷或離婚而受影響。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw10_family_procedure",
       "title": "司法院：家事程序須知",
       "url": "https://www.judicial.gov.tw/tw/cp-165-123027-1420b-1.html",
       "claim": "說明家事調解與裁判程序及調解成立效力。",
-      "supporting_passage": "編者摘要：說明家事調解與裁判程序及調解成立效力。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：說明家事調解與裁判程序及調解成立效力。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw10_domestic_help",
       "title": "衛福部：家庭暴力求助管道",
       "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
       "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
-      "supporting_passage": "編者摘要：立即危險撥110，113提供保護諮詢、通報與轉介。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "補充子女最佳利益及扶養義務的法律依據。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個案法律責任須由相關專業人員確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "54d876291dd8987881f8dcd89233b0bb56a8e9260984767216703ffdfcee081f",
   "source_ids": [
-    "tw11_civil",
-    "tw10_laf_family",
+    "civil_1055_20261231",
+    "civil_1055_1_20261231",
+    "civil_1116_2_20261231",
     "tw10_family_procedure",
     "tw10_domestic_help"
   ],
-  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "相關法律與資訊安全專業"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -89,9 +101,43 @@
   },
   "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [
+    {
+      "id": "tw11_civil",
+      "disposition": "replaced",
+      "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+      "replacement_ids": [
+        "civil_1055_20261231",
+        "civil_1055_1_20261231",
+        "civil_1116_2_20261231",
+        "tw10_family_procedure",
+        "tw10_domestic_help"
+      ],
+      "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+    },
+    {
+      "id": "tw10_laf_family",
+      "disposition": "replaced",
+      "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+      "replacement_ids": [
+        "civil_1055_20261231",
+        "civil_1055_1_20261231",
+        "civil_1116_2_20261231",
+        "tw10_family_procedure",
+        "tw10_domestic_help"
+      ],
+      "prior_source_sha256": "2c5e187eb8163fe8ff5e2a97f628eea294be3539a6ff1894c795f7519f5cec28"
+    }
+  ],
+  "prior_revision": "fc7cb056a68edc21929652ae5966fb3cf84bec5e",
+  "prior_review_sha256": "1d3ba5620d7db073df35943d0e2fd89f1f91238af078ed0d364385652fb481ce",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc"
 }

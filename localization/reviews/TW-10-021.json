@@ -1,70 +1,102 @@
 {
   "id": "TW-10-021",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch10/TW-10-021.md",
-  "target_sha256": "52b04865be11fc5e5e867da92e169eca1daedcbc8371181544ed9767ed372e1d",
-  "source_reviewed_sha256": "52b04865be11fc5e5e867da92e169eca1daedcbc8371181544ed9767ed372e1d",
-  "before_sha256": null,
-  "after_sha256": "52b04865be11fc5e5e867da92e169eca1daedcbc8371181544ed9767ed372e1d",
-  "source_bundle_path": "localization/tw-edition/sources/family-legal-safety-20261220.json",
-  "source_bundle_sha256": "8006ba99023f7d3b34642fee7e437d539aa977c8db0cf4724b6f91e95041acb6",
+  "target_sha256": "b668c8af197eed7aaa94b20316e86358fdbfaa543603038fac62e766fc42fd09",
+  "source_reviewed_sha256": "b668c8af197eed7aaa94b20316e86358fdbfaa543603038fac62e766fc42fd09",
+  "before_sha256": "52b04865be11fc5e5e867da92e169eca1daedcbc8371181544ed9767ed372e1d",
+  "after_sha256": "b668c8af197eed7aaa94b20316e86358fdbfaa543603038fac62e766fc42fd09",
+  "source_bundle_path": "localization/tw-edition/sources/marriage-children-rights-20261231.json",
+  "source_bundle_sha256": "b2b5029f186f602c9c0c16d532a0ee890f9dfd3b2b2869376f30eeb3a5d6ab07",
   "source_checks": [
-    {
-      "source_id": "tw11_civil",
-      "title": "全國法規資料庫：民法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
-      "claim": "第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
-      "supporting_passage": "編者摘要：第982條規定結婚方式，第1003條之1、1017、1018、1023條規範家庭費用與財產債務，第1020條之1及之2規範撤銷與期間，第1030條之1規範剩餘財產分配，第1138、1144條規範繼承。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
-    },
     {
       "source_id": "tw10_marriage_registration",
       "title": "內政部戶政司：結婚登記",
       "url": "https://www.ris.gov.tw/documents/html/2/3/1/383.html",
       "claim": "列出結婚書約、證人、身分證、戶口名簿及照片等申辦文件，跨境另有驗證要求。",
-      "supporting_passage": "編者摘要：列出結婚書約、證人、身分證、戶口名簿及照片等申辦文件，跨境另有驗證要求。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：列出結婚書約、證人、身分證、戶口名簿及照片等申辦文件，跨境另有驗證要求。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "civil_1138_20261231",
+      "title": "民法第1138條：繼承順序",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1138&pcode=B0000001",
+      "claim": "除配偶外，依序為直系血親卑親屬、父母、兄弟姊妹、祖父母。",
+      "supporting_passage": "編者摘要（非逐字引文）：除配偶外，依序為直系血親卑親屬、父母、兄弟姊妹、祖父母。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "civil_1144_20261231",
+      "title": "民法第1144條：配偶應繼分",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1144&pcode=B0000001",
+      "claim": "配偶有相互繼承權，應繼分依共同繼承人順序而定。",
+      "supporting_passage": "編者摘要（非逐字引文）：配偶有相互繼承權，應繼分依共同繼承人順序而定。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "civil_1223_20261231",
+      "title": "民法第1223條：特留分",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1223&pcode=B0000001",
+      "claim": "115年8月17日修正公布之條文自公布六個月後施行。",
+      "supporting_passage": "編者摘要（非逐字引文）：115年8月17日修正公布之條文自公布六個月後施行。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "inheritance_act_12_20261231",
+      "title": "民法繼承編施行法第12條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=B0000006",
+      "claim": "115年修正之民法第1223條自公布六個月後施行。",
+      "supporting_passage": "編者摘要（非逐字引文）：115年修正之民法第1223條自公布六個月後施行。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw10_family_law",
       "title": "全國法規資料庫：司法院釋字第七四八號解釋施行法",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008",
       "claim": "第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
-      "supporting_passage": "編者摘要：第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "補充不同時期婚姻及特留分修法施行時間。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個案法律責任須由相關專業人員確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "bc542ecae255e05e1b57a9cd407defdaca03cf7470cf0edf358e628da42cfe4b",
   "source_ids": [
-    "tw11_civil",
     "tw10_marriage_registration",
+    "civil_1138_20261231",
+    "civil_1144_20261231",
+    "civil_1223_20261231",
+    "inheritance_act_12_20261231",
     "tw10_family_law"
   ],
-  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "相關法律與資訊安全專業"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -79,9 +111,44 @@
   },
   "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+    "checked_at": "2026-12-31",
+    "assessment": "第1223條修正已公布，尚待施行；依繼承開始日期確認適用版本。",
+    "promulgated_at": "2026-08-17",
+    "effective_at": "2027-02-17"
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "civil_1223_20261231",
+      "published_at": "2026-08-17",
+      "effective_at": "2027-02-17",
+      "scope": "民法第1223條修正，刪除兄弟姊妹特留分；依繼承開始時間判斷。"
+    },
+    {
+      "source_id": "inheritance_act_12_20261231",
+      "published_at": "2026-08-17",
+      "effective_at": "2027-02-17",
+      "scope": "繼承編施行法第12條規定第1223條修正施行日期。"
+    }
+  ],
+  "retired_sources": [
+    {
+      "id": "tw11_civil",
+      "disposition": "replaced",
+      "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+      "replacement_ids": [
+        "tw10_marriage_registration",
+        "civil_1138_20261231",
+        "civil_1144_20261231",
+        "civil_1223_20261231",
+        "inheritance_act_12_20261231",
+        "tw10_family_law"
+      ],
+      "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+    }
+  ],
+  "prior_revision": "fc7cb056a68edc21929652ae5966fb3cf84bec5e",
+  "prior_review_sha256": "ce58b1fda8a74284ef092ba0739e26001ae4be7ebb32335c41cb1b9bd90c9cbb",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "52b04865be11fc5e5e867da92e169eca1daedcbc8371181544ed9767ed372e1d"
 }
