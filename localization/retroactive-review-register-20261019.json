@@ -112343,6 +112343,628 @@
       "source_bundle_path": "localization/tw-edition/sources/health-evidence-recheck-20261231.json",
       "source_bundle_sha256": "aeb5b494f7309adec595217b426141440dd3c9fa63c1f04e73af81556c7ef280",
       "source_reviewed_sha256": "768407e53a93f434d3f994f42b38468a9e7de7847dd3fc428b6c32d72243cdb8"
+    },
+    {
+      "id": "TW-10-022",
+      "title": "配偶擅自大額贈與時先保留紀錄並確認權利",
+      "before_sha256": "aa6cbe4170a65c6ae08aea3f3b883bf278ebe6066d9599c0ca59ffa5c645cb16",
+      "after_sha256": "c1f5d70c87ecd40e679aef223862a398f619b35fc2c8f570834e0248c1c41701",
+      "prior_revision": "fc7cb056a68edc21929652ae5966fb3cf84bec5e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "89a57c00e1fc3469a93e955f2c49aebcdbc19dd05d5d8d1aacb1831d966a96d9",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "aa6cbe4170a65c6ae08aea3f3b883bf278ebe6066d9599c0ca59ffa5c645cb16",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充無償與有償處分要件及撤銷期間。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充無償與有償處分要件及撤銷期間。",
+      "source_ids": [
+        "civil_1017_20261231",
+        "civil_1020_1_20261231",
+        "civil_1020_2_20261231",
+        "tw10_domestic_help",
+        "civil_1010_20261231",
+        "civil_1030_3_20261231"
+      ],
+      "previous_source_ids": [
+        "tw11_civil",
+        "tw10_family_law",
+        "tw10_domestic_help"
+      ],
+      "new_source_ids": [
+        "civil_1017_20261231",
+        "civil_1020_1_20261231",
+        "civil_1020_2_20261231",
+        "civil_1010_20261231",
+        "civil_1030_3_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw11_civil",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_1017_20261231",
+            "civil_1020_1_20261231",
+            "civil_1020_2_20261231",
+            "tw10_domestic_help"
+          ],
+          "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+        },
+        {
+          "id": "tw10_family_law",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_1017_20261231",
+            "civil_1020_1_20261231",
+            "civil_1020_2_20261231",
+            "tw10_domestic_help"
+          ],
+          "prior_source_sha256": "193cb5c06b6991250c546a115e2f31f923cf1403aaa7e7f834a52058585aaab4"
+        }
+      ],
+      "source_records_reused": [
+        "tw10_domestic_help"
+      ],
+      "source_checks": [
+        {
+          "source_id": "civil_1017_20261231",
+          "title": "民法第1017條：婚前與婚後財產",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1017&pcode=B0000001",
+          "claim": "夫妻財產由各自所有，不能證明為一方所有時推定共有。",
+          "supporting_passage": "編者摘要（非逐字引文）：夫妻財產由各自所有，不能證明為一方所有時推定共有。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1020_1_20261231",
+          "title": "民法第1020條之1：婚後財產處分",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1020-1&pcode=B0000001",
+          "claim": "無償行為害及剩餘財產分配請求權得聲請撤銷，履行道德義務之相當贈與除外；有償行為須雙方均知其情事。",
+          "supporting_passage": "編者摘要（非逐字引文）：無償行為害及剩餘財產分配請求權得聲請撤銷，履行道德義務之相當贈與除外；有償行為須雙方均知其情事。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1020_2_20261231",
+          "title": "民法第1020條之2：撤銷權期間",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1020-2&pcode=B0000001",
+          "claim": "知有撤銷原因起六個月不行使或自行為時起一年而消滅。",
+          "supporting_passage": "編者摘要（非逐字引文）：知有撤銷原因起六個月不行使或自行為時起一年而消滅。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_domestic_help",
+          "title": "衛福部：家庭暴力求助管道",
+          "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+          "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1010_20261231",
+          "title": "民法第1010條：改用分別財產制",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1010&pcode=B0000001",
+          "claim": "不當減少婚後財產而有侵害剩餘財產分配請求權之虞時，法院得依請求宣告改用分別財產制。",
+          "supporting_passage": "編者摘要（非逐字引文）：不當減少婚後財產而有侵害剩餘財產分配請求權之虞時，法院得依請求宣告改用分別財產制。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1030_3_20261231",
+          "title": "民法第1030條之3：追加計算",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1030-3&pcode=B0000001",
+          "claim": "為減少他方分配而於法定財產制消滅前五年內處分婚後財產者原則追加計算，履行道德義務之相當贈與例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：為減少他方分配而於法定財產制消滅前五年內處分婚後財產者原則追加計算，履行道德義務之相當贈與例外。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-022.json",
+      "review_sha256": "cbf2e99e626bf5486d30633a65dfe19342d76f3b4f7ee02429aaf91cf4c72ae2",
+      "source_bundle_path": "localization/tw-edition/sources/marriage-children-rights-20261231.json",
+      "source_bundle_sha256": "b2b5029f186f602c9c0c16d532a0ee890f9dfd3b2b2869376f30eeb3a5d6ab07",
+      "source_reviewed_sha256": "c1f5d70c87ecd40e679aef223862a398f619b35fc2c8f570834e0248c1c41701"
+    },
+    {
+      "id": "TW-10-015",
+      "title": "面臨離婚時先確認安全與台灣程序",
+      "before_sha256": "134284a01c4ac800759ed380aafc022f33895332b5ba0e24564c313679984abc",
+      "after_sha256": "4d2fd77d3a672313bd4f4900108fdf08b3b5a5fbfc181731ed03df7578f994db",
+      "prior_revision": "fc7cb056a68edc21929652ae5966fb3cf84bec5e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "cf94665baa8f722ea97a1d43cdd9c7985d1beb783b194e9b34659315c4437b1b",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "134284a01c4ac800759ed380aafc022f33895332b5ba0e24564c313679984abc",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分法院調解和戶政登記，補充憲法判決適用。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "區分法院調解和戶政登記，補充憲法判決適用。",
+      "source_ids": [
+        "civil_1050_20261231",
+        "civil_1052_20261231",
+        "civil_1052_1_20261231",
+        "const_divorce_112_4_20261231",
+        "tw10_divorce_registration",
+        "tw10_domestic_help",
+        "tw10_family_procedure"
+      ],
+      "previous_source_ids": [
+        "tw11_civil",
+        "tw10_family_law",
+        "tw10_divorce_registration",
+        "tw10_divorce_const",
+        "tw10_domestic_help",
+        "tw10_family_procedure"
+      ],
+      "new_source_ids": [
+        "civil_1050_20261231",
+        "civil_1052_20261231",
+        "civil_1052_1_20261231",
+        "const_divorce_112_4_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw11_civil",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_1050_20261231",
+            "civil_1052_20261231",
+            "civil_1052_1_20261231",
+            "const_divorce_112_4_20261231",
+            "tw10_divorce_registration",
+            "tw10_domestic_help",
+            "tw10_family_procedure"
+          ],
+          "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+        },
+        {
+          "id": "tw10_family_law",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_1050_20261231",
+            "civil_1052_20261231",
+            "civil_1052_1_20261231",
+            "const_divorce_112_4_20261231",
+            "tw10_divorce_registration",
+            "tw10_domestic_help",
+            "tw10_family_procedure"
+          ],
+          "prior_source_sha256": "193cb5c06b6991250c546a115e2f31f923cf1403aaa7e7f834a52058585aaab4"
+        },
+        {
+          "id": "tw10_divorce_const",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_1050_20261231",
+            "civil_1052_20261231",
+            "civil_1052_1_20261231",
+            "const_divorce_112_4_20261231",
+            "tw10_divorce_registration",
+            "tw10_domestic_help",
+            "tw10_family_procedure"
+          ],
+          "prior_source_sha256": "3fc96f822ea5cd24375b3761f9f553e69460401ab47e1a373b0ab2f594decf7e"
+        }
+      ],
+      "source_records_reused": [
+        "tw10_divorce_registration",
+        "tw10_domestic_help",
+        "tw10_family_procedure"
+      ],
+      "source_checks": [
+        {
+          "source_id": "civil_1050_20261231",
+          "title": "民法第1050條：兩願離婚",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1050&pcode=B0000001",
+          "claim": "兩願離婚須書面、二人以上證人簽名及戶政登記。",
+          "supporting_passage": "編者摘要（非逐字引文）：兩願離婚須書面、二人以上證人簽名及戶政登記。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1052_20261231",
+          "title": "民法第1052條：裁判離婚",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1052&pcode=B0000001",
+          "claim": "列舉離婚原因及難以維持婚姻之重大事由，第二項但書須依憲法判決適用。",
+          "supporting_passage": "編者摘要（非逐字引文）：列舉離婚原因及難以維持婚姻之重大事由，第二項但書須依憲法判決適用。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1052_1_20261231",
+          "title": "民法第1052條之1：法院調解或和解離婚",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1052-1&pcode=B0000001",
+          "claim": "法院調解或和解成立時婚姻消滅，法院應通知戶政機關。",
+          "supporting_passage": "編者摘要（非逐字引文）：法院調解或和解成立時婚姻消滅，法院應通知戶政機關。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "const_divorce_112_4_20261231",
+          "title": "憲法法庭112年憲判字第4號",
+          "url": "https://cons.judicial.gov.tw/docdata.aspx?fid=38&id=310013",
+          "claim": "唯一有責配偶之離婚限制於可能導致個案顯然過苛範圍違憲；逾修法期限未完成時法院依判決意旨裁判。",
+          "supporting_passage": "編者摘要（非逐字引文）：唯一有責配偶之離婚限制於可能導致個案顯然過苛範圍違憲；逾修法期限未完成時法院依判決意旨裁判。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_divorce_registration",
+          "title": "內政部戶政司：離婚登記",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/1/384.html",
+          "claim": "兩願離婚須有協議書及兩名以上證人簽名，法院判決或調解等另有證明文件。",
+          "supporting_passage": "編者摘要（非逐字引文）：兩願離婚須有協議書及兩名以上證人簽名，法院判決或調解等另有證明文件。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_domestic_help",
+          "title": "衛福部：家庭暴力求助管道",
+          "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+          "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_family_procedure",
+          "title": "司法院：家事程序須知",
+          "url": "https://www.judicial.gov.tw/tw/cp-165-123027-1420b-1.html",
+          "claim": "說明家事調解與裁判程序及調解成立效力。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明家事調解與裁判程序及調解成立效力。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-015.json",
+      "review_sha256": "579bea00608692b420488227ef70a462c4ab7609d95eb1e555bd3e5d942af1fa",
+      "source_bundle_path": "localization/tw-edition/sources/marriage-children-rights-20261231.json",
+      "source_bundle_sha256": "b2b5029f186f602c9c0c16d532a0ee890f9dfd3b2b2869376f30eeb3a5d6ab07",
+      "source_reviewed_sha256": "4d2fd77d3a672313bd4f4900108fdf08b3b5a5fbfc181731ed03df7578f994db"
+    },
+    {
+      "id": "TW-10-023",
+      "title": "離婚時以子女利益安排照顧與扶養",
+      "before_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
+      "after_sha256": "69686d7e631c9dddae7543dd2e103272ab8e81c3f183f3310ffc6511fa73c229",
+      "prior_revision": "fc7cb056a68edc21929652ae5966fb3cf84bec5e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1d3ba5620d7db073df35943d0e2fd89f1f91238af078ed0d364385652fb481ce",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "bb0bc1a63fb74de0fb7b4df943f8b7802fd1456e5d2dbcbc12a7b6ba0a040ccc",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充子女最佳利益及扶養義務的法律依據。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充子女最佳利益及扶養義務的法律依據。",
+      "source_ids": [
+        "civil_1055_20261231",
+        "civil_1055_1_20261231",
+        "civil_1116_2_20261231",
+        "tw10_family_procedure",
+        "tw10_domestic_help"
+      ],
+      "previous_source_ids": [
+        "tw11_civil",
+        "tw10_laf_family",
+        "tw10_family_procedure",
+        "tw10_domestic_help"
+      ],
+      "new_source_ids": [
+        "civil_1055_20261231",
+        "civil_1055_1_20261231",
+        "civil_1116_2_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw11_civil",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_1055_20261231",
+            "civil_1055_1_20261231",
+            "civil_1116_2_20261231",
+            "tw10_family_procedure",
+            "tw10_domestic_help"
+          ],
+          "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+        },
+        {
+          "id": "tw10_laf_family",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_1055_20261231",
+            "civil_1055_1_20261231",
+            "civil_1116_2_20261231",
+            "tw10_family_procedure",
+            "tw10_domestic_help"
+          ],
+          "prior_source_sha256": "2c5e187eb8163fe8ff5e2a97f628eea294be3539a6ff1894c795f7519f5cec28"
+        }
+      ],
+      "source_records_reused": [
+        "tw10_family_procedure",
+        "tw10_domestic_help"
+      ],
+      "source_checks": [
+        {
+          "source_id": "civil_1055_20261231",
+          "title": "民法第1055條：未成年子女權利義務",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1055&pcode=B0000001",
+          "claim": "離婚後子女權利義務由協議或法院酌定，法院得定會面交往方式及依法改定。",
+          "supporting_passage": "編者摘要（非逐字引文）：離婚後子女權利義務由協議或法院酌定，法院得定會面交往方式及依法改定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1055_1_20261231",
+          "title": "民法第1055條之1：子女最佳利益",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1055-1&pcode=B0000001",
+          "claim": "法院審酌子女年齡、健康、意願與發展需求、父母狀況及照顧關係等。",
+          "supporting_passage": "編者摘要（非逐字引文）：法院審酌子女年齡、健康、意願與發展需求、父母狀況及照顧關係等。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1116_2_20261231",
+          "title": "民法第1116條之2：扶養義務",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1116-2&pcode=B0000001",
+          "claim": "父母對未成年子女扶養義務不因婚姻撤銷或離婚而受影響。",
+          "supporting_passage": "編者摘要（非逐字引文）：父母對未成年子女扶養義務不因婚姻撤銷或離婚而受影響。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_family_procedure",
+          "title": "司法院：家事程序須知",
+          "url": "https://www.judicial.gov.tw/tw/cp-165-123027-1420b-1.html",
+          "claim": "說明家事調解與裁判程序及調解成立效力。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明家事調解與裁判程序及調解成立效力。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_domestic_help",
+          "title": "衛福部：家庭暴力求助管道",
+          "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+          "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-023.json",
+      "review_sha256": "e831135eec0337b2fd86c12dbbb01c7b94f19e06c1d391d3bc065aec63f32da2",
+      "source_bundle_path": "localization/tw-edition/sources/marriage-children-rights-20261231.json",
+      "source_bundle_sha256": "b2b5029f186f602c9c0c16d532a0ee890f9dfd3b2b2869376f30eeb3a5d6ab07",
+      "source_reviewed_sha256": "69686d7e631c9dddae7543dd2e103272ab8e81c3f183f3310ffc6511fa73c229"
+    },
+    {
+      "id": "TW-10-021",
+      "title": "辦婚宴後確認結婚登記與繼承身分",
+      "before_sha256": "52b04865be11fc5e5e867da92e169eca1daedcbc8371181544ed9767ed372e1d",
+      "after_sha256": "b668c8af197eed7aaa94b20316e86358fdbfaa543603038fac62e766fc42fd09",
+      "prior_revision": "fc7cb056a68edc21929652ae5966fb3cf84bec5e",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ce58b1fda8a74284ef092ba0739e26001ae4be7ebb32335c41cb1b9bd90c9cbb",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "52b04865be11fc5e5e867da92e169eca1daedcbc8371181544ed9767ed372e1d",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充不同時期婚姻及特留分修法施行時間。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充不同時期婚姻及特留分修法施行時間。",
+      "source_ids": [
+        "tw10_marriage_registration",
+        "civil_1138_20261231",
+        "civil_1144_20261231",
+        "civil_1223_20261231",
+        "inheritance_act_12_20261231",
+        "tw10_family_law"
+      ],
+      "previous_source_ids": [
+        "tw11_civil",
+        "tw10_marriage_registration",
+        "tw10_family_law"
+      ],
+      "new_source_ids": [
+        "civil_1138_20261231",
+        "civil_1144_20261231",
+        "civil_1223_20261231",
+        "inheritance_act_12_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw11_civil",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "tw10_marriage_registration",
+            "civil_1138_20261231",
+            "civil_1144_20261231",
+            "civil_1223_20261231",
+            "inheritance_act_12_20261231",
+            "tw10_family_law"
+          ],
+          "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+        }
+      ],
+      "source_records_reused": [
+        "tw10_marriage_registration",
+        "tw10_family_law"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_marriage_registration",
+          "title": "內政部戶政司：結婚登記",
+          "url": "https://www.ris.gov.tw/documents/html/2/3/1/383.html",
+          "claim": "列出結婚書約、證人、身分證、戶口名簿及照片等申辦文件，跨境另有驗證要求。",
+          "supporting_passage": "編者摘要（非逐字引文）：列出結婚書約、證人、身分證、戶口名簿及照片等申辦文件，跨境另有驗證要求。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1138_20261231",
+          "title": "民法第1138條：繼承順序",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1138&pcode=B0000001",
+          "claim": "除配偶外，依序為直系血親卑親屬、父母、兄弟姊妹、祖父母。",
+          "supporting_passage": "編者摘要（非逐字引文）：除配偶外，依序為直系血親卑親屬、父母、兄弟姊妹、祖父母。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1144_20261231",
+          "title": "民法第1144條：配偶應繼分",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1144&pcode=B0000001",
+          "claim": "配偶有相互繼承權，應繼分依共同繼承人順序而定。",
+          "supporting_passage": "編者摘要（非逐字引文）：配偶有相互繼承權，應繼分依共同繼承人順序而定。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "civil_1223_20261231",
+          "title": "民法第1223條：特留分",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=1223&pcode=B0000001",
+          "claim": "115年8月17日修正公布之條文自公布六個月後施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：115年8月17日修正公布之條文自公布六個月後施行。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "inheritance_act_12_20261231",
+          "title": "民法繼承編施行法第12條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=12&pcode=B0000006",
+          "claim": "115年修正之民法第1223條自公布六個月後施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：115年修正之民法第1223條自公布六個月後施行。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_family_law",
+          "title": "全國法規資料庫：司法院釋字第七四八號解釋施行法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008",
+          "claim": "第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+          "supporting_passage": "編者摘要（非逐字引文）：第4條規範登記，第15條準用夫妻財產制，第23條規範相互繼承，第24條規範準用範圍。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "civil_1223_20261231",
+          "published_at": "2026-08-17",
+          "effective_at": "2027-02-17",
+          "scope": "民法第1223條修正，刪除兄弟姊妹特留分；依繼承開始時間判斷。"
+        },
+        {
+          "source_id": "inheritance_act_12_20261231",
+          "published_at": "2026-08-17",
+          "effective_at": "2027-02-17",
+          "scope": "繼承編施行法第12條規定第1223條修正施行日期。"
+        }
+      ],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-021.json",
+      "review_sha256": "ab6df1943e97da94b3f874e2038443ea7b77c172d29205eb11b9b068beca9bd4",
+      "source_bundle_path": "localization/tw-edition/sources/marriage-children-rights-20261231.json",
+      "source_bundle_sha256": "b2b5029f186f602c9c0c16d532a0ee890f9dfd3b2b2869376f30eeb3a5d6ab07",
+      "source_reviewed_sha256": "b668c8af197eed7aaa94b20316e86358fdbfaa543603038fac62e766fc42fd09"
     }
   ],
   "reader_copy_cleanups": [
