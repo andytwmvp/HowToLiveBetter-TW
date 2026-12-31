@@ -2,50 +2,51 @@
   "id": "TW-03-002",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-01",
+  "review_due_at": "2027-04-01",
   "target_path": "locales/zh-TW/book/ch03/TW-03-002.md",
-  "target_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
-  "source_reviewed_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
-  "before_sha256": null,
-  "after_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
-  "source_bundle_path": "localization/tw-edition/sources/sleep-routines-20261220.json",
-  "source_bundle_sha256": "973d65e3d52d29564cb57718a6387d7deb8f7a8b29f1fd290d16e05369d6a3b8",
+  "target_sha256": "1d5f996fe88d77606c518656660efa0ca889729e4a83a26a34eb20f2d8cbcbd9",
+  "source_reviewed_sha256": "1d5f996fe88d77606c518656660efa0ca889729e4a83a26a34eb20f2d8cbcbd9",
+  "before_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
+  "after_sha256": "1d5f996fe88d77606c518656660efa0ca889729e4a83a26a34eb20f2d8cbcbd9",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+  "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
   "source_checks": [
     {
-      "source_id": "tw02_nhi_sleep_advice_20261109",
-      "title": "健保署：成人睡眠與生活型態衛教",
-      "url": "https://www.nhi.gov.tw/ch/lp-4009-1.html?cat=4",
-      "claim": "健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
-      "supporting_passage": "編者摘要：健保署衛教提供成人睡眠時數一般參考；睡眠需求會因年齡及個人狀況不同。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "source_id": "ntuh_sleep_center_hygiene_20270101",
+      "title": "臺大醫院睡眠中心：良好睡眠的睡眠習慣",
+      "url": "https://health.hpa.gov.tw/common/Download.ashx?f=b3cc6a06-bd4c-4350-8a86-873b928d28ba.pdf&o=sleep.pdf",
+      "claim": "睡眠日誌、規律作息、安靜遮光與夜班白天睡眠可依工作時間調整；睡前避免咖啡因。",
+      "supporting_passage": "編者摘要（非逐字引文）：睡眠日誌、規律作息、安靜遮光與夜班白天睡眠可依工作時間調整；睡前避免咖啡因。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
     },
     {
-      "source_id": "routine_ntuh",
-      "title": "臺大醫院：失眠怎麼辦",
-      "url": "https://epaper.ntuh.gov.tw/health/202301/project_2.html",
-      "claim": "規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
-      "supporting_passage": "編者摘要：規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "source_id": "motc_fatigue_20270101",
+      "title": "交通部：疲勞駕駛容易發生車禍意外，該如何避免",
+      "url": "https://168.motc.gov.tw/theme/motorcycle/post/2003031156838",
+      "claim": "出發前睡眠充足，疲勞時停車休息，留意駕駛警示。",
+      "supporting_passage": "編者摘要（非逐字引文）：出發前睡眠充足，疲勞時停車休息，留意駕駛警示。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
     }
   ],
-  "localization_changes": "依台灣輪班、通勤及就醫情境獨立撰寫。",
-  "review_method": "核對睡眠衛教、疲勞駕駛及咖啡因適用範圍。",
+  "localization_changes": "補充輪班遮光、照顧分工與疲勞通勤分流。",
+  "review_method": "重讀原題與現行正文，核對公開來源及適用界線。",
   "limits": [
-    "個人睡眠需求不同，醫療評估需由專業人員進行。"
+    "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "a272a7c695aaa5dedb6612f774f1269e04c1a195d427da55fd2d19960e70f323",
   "source_ids": [
-    "tw02_nhi_sleep_advice_20261109",
-    "routine_ntuh"
+    "ntuh_sleep_center_hygiene_20270101",
+    "motc_fatigue_20270101"
   ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療專業審閱。"
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +70,37 @@
   },
   "cost_time_benefit_assessment": "睡眠紀錄及作息調整通常不需額外購買工具，門診費用依院所及給付條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇為睡眠衛教，未引用法律規定。",
+    "checked_at": "2027-01-01",
+    "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+  "prior_review_sha256": "b5f251ab59a77d1bb089a74db030c0c688e6179e83e67f00244c54623bec1591",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
+  "retired_sources": [
+    {
+      "id": "tw02_nhi_sleep_advice_20261109",
+      "disposition": "replaced",
+      "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+      "replacement_ids": [
+        "ntuh_sleep_center_hygiene_20270101",
+        "motc_fatigue_20270101"
+      ],
+      "prior_source_sha256": "fc2569bb93f614635c1392cfd599df9ebcba3544f0ffeafd8083bd2a3a4bc733"
+    },
+    {
+      "id": "routine_ntuh",
+      "disposition": "replaced",
+      "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+      "replacement_ids": [
+        "ntuh_sleep_center_hygiene_20270101",
+        "motc_fatigue_20270101"
+      ],
+      "prior_source_sha256": "4317a9fb1a543844235f08a0d6f918cd2cc021c1c43ba078200460592937dc88"
+    }
+  ],
+  "legal_temporal_checks": []
 }

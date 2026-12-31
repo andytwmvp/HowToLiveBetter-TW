@@ -2,50 +2,51 @@
   "id": "TW-06-014",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-01",
+  "review_due_at": "2027-04-01",
   "target_path": "locales/zh-TW/book/ch06/TW-06-014.md",
-  "target_sha256": "d5b40d0e8177bef95e446cd0193e306a3a802a5f33739d3a9cae93d8198c472b",
-  "source_reviewed_sha256": "d5b40d0e8177bef95e446cd0193e306a3a802a5f33739d3a9cae93d8198c472b",
-  "before_sha256": null,
-  "after_sha256": "d5b40d0e8177bef95e446cd0193e306a3a802a5f33739d3a9cae93d8198c472b",
-  "source_bundle_path": "localization/tw-edition/sources/eye-hydration-20261220.json",
-  "source_bundle_sha256": "747dfd8a04278b3140d59d0e63beb70e0e3ac0d164a09edb54fea9813b467421",
+  "target_sha256": "aa67950ed2785fab7e0158f911d650ba4e17469ecd7640d3529e3b2cb2f67489",
+  "source_reviewed_sha256": "aa67950ed2785fab7e0158f911d650ba4e17469ecd7640d3529e3b2cb2f67489",
+  "before_sha256": "d5b40d0e8177bef95e446cd0193e306a3a802a5f33739d3a9cae93d8198c472b",
+  "after_sha256": "aa67950ed2785fab7e0158f911d650ba4e17469ecd7640d3529e3b2cb2f67489",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+  "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
   "source_checks": [
     {
-      "source_id": "eh_water",
-      "title": "新竹臺大分院：長者水分攝取",
-      "url": "https://www.hch.gov.tw/?aid=626&iid=488&page_name=detail&pid=58",
-      "claim": "水分包括食物與飲料，心衰竭及腎臟病等患者可能需要限水，應與醫師討論。",
-      "supporting_passage": "編者摘要：水分包括食物與飲料，心衰竭及腎臟病等患者可能需要限水，應與醫師討論。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "source_id": "ntuh_water_20270101",
+      "title": "臺大醫院：水分控制飲食",
+      "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no191/%E6%B0%B4%E5%88%86%E6%8E%A7%E5%88%B6%E9%A3%B2%E9%A3%9F.pdf",
+      "claim": "水分含飲料及食物，需求依疾病與環境調整；限水量依醫囑，部分心衰竭及晚期腎病患者需控制。",
+      "supporting_passage": "編者摘要（非逐字引文）：水分含飲料及食物，需求依疾病與環境調整；限水量依醫囑，部分心衰竭及晚期腎病患者需控制。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
     },
     {
-      "source_id": "eh_sodium",
-      "title": "科技大觀園：喝水過量與低血鈉",
-      "url": "https://scitechvista.nat.gov.tw/Article/c000008/detail?ID=638b931c-a770-44fc-a501-21b627f7624f",
-      "claim": "過量飲水可能稀釋血鈉，嚴重時可出現意識不清或抽搐。",
-      "supporting_passage": "編者摘要：過量飲水可能稀釋血鈉，嚴重時可出現意識不清或抽搐。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "source_id": "vghtpe_exercise_water_20270101",
+      "title": "臺北榮總營養部：運動水分與電解質補給",
+      "url": "https://wd.vghtpe.gov.tw/nutr/files/%E9%81%8B%E5%8B%95%E7%87%9F%E9%A4%8A%E7%B3%BB%E5%88%97_%E6%B0%B4%E5%88%86%E9%9B%BB%E8%A7%A3%E8%B3%AA.pdf",
+      "claim": "運動大量補充白開水可能降低血鈉；流汗量因活動、環境與個人而異。",
+      "supporting_passage": "編者摘要（非逐字引文）：運動大量補充白開水可能降低血鈉；流汗量因活動、環境與個人而異。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
-  "review_method": "核對來源與適用範圍。",
+  "localization_changes": "區分一般飲水與心腎疾病限水，補上運動補水及緊急求援。",
+  "review_method": "重讀原題與現行正文，核對公開來源及適用界線。",
   "limits": [
-    "個人醫療需求須由醫療人員評估。"
+    "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "49024d89d07dc2ea218a2429a055f39edd2800bf6cb626c3aeda7f18ecfe1ccd",
   "source_ids": [
-    "eh_water",
-    "eh_sodium"
+    "ntuh_water_20270101",
+    "vghtpe_exercise_water_20270101"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療專業審閱。"
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +70,37 @@
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
+    "checked_at": "2027-01-01",
     "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+  "prior_review_sha256": "501c8fd0b3c0d56d8323d536454d562707a5f3e7ffef7e03b246556c404ab77b",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "d5b40d0e8177bef95e446cd0193e306a3a802a5f33739d3a9cae93d8198c472b",
+  "retired_sources": [
+    {
+      "id": "eh_water",
+      "disposition": "replaced",
+      "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+      "replacement_ids": [
+        "ntuh_water_20270101",
+        "vghtpe_exercise_water_20270101"
+      ],
+      "prior_source_sha256": "a116288164bffdf51b1e3fb526620437439dd10c1476258dd9c597e9301b2053"
+    },
+    {
+      "id": "eh_sodium",
+      "disposition": "replaced",
+      "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+      "replacement_ids": [
+        "ntuh_water_20270101",
+        "vghtpe_exercise_water_20270101"
+      ],
+      "prior_source_sha256": "a9a40122c3111152139224a03635bad542f71e423e819360eae7d7955a705640"
+    }
+  ],
+  "legal_temporal_checks": []
 }
