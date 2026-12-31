@@ -7,12 +7,12 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[3]
 CASES = {
-    7: ("104,376", "52,140", "8.4年", "不能當成自己的離婚機率"),
-    8: ("不能據此認定", "個人的死亡機率", "社會支持"),
+    7: ("104,376", "52,140", "8.4年", "不能當成一段婚姻的離婚機率"),
+    8: ("無法證明結婚會延壽", "無法換算台灣個人的延壽年數", "支持網絡"),
     9: ("4.41", "1.72", "包含未從事者"),
     10: ("法定財產制", "無償取得", "連帶責任"),
     16: ("自由同意", "110", "113"),
-    17: ("42對", "不能推算", "共同諮商可能不適合"),
+    17: ("42對", "無法推算", "共同諮商可能不適合"),
 }
 
 
@@ -55,7 +55,12 @@ class RelationshipEvidenceTests(unittest.TestCase):
                     self.assertIn(phrase, item["body"])
                 if number in (7, 8, 9):
                     for stat in review["statistics_assessed"]:
-                        self.assertTrue(stat["denominator_definition"])
+                        if number in (7, 8):
+                            self.assertTrue(stat["denominator"])
+                            self.assertTrue(stat["event_definition"])
+                            self.assertTrue(stat["population"])
+                        else:
+                            self.assertTrue(stat["denominator_definition"])
                         self.assertTrue(stat["limitations"])
                         self.assertTrue(set(stat["source_ids"]).issubset(item["source_ids"]))
                     self.assertTrue(review["statistics_assessed"])
