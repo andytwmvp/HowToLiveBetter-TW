@@ -1,50 +1,92 @@
 {
   "id": "TW-05-020",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch05/TW-05-020.md",
-  "target_sha256": "d334a4cd42f6b635ce887cfb0e46f3ba32b9e8730cfe6713c69cc84937df9e24",
-  "source_reviewed_sha256": "d334a4cd42f6b635ce887cfb0e46f3ba32b9e8730cfe6713c69cc84937df9e24",
-  "before_sha256": null,
-  "after_sha256": "d334a4cd42f6b635ce887cfb0e46f3ba32b9e8730cfe6713c69cc84937df9e24",
-  "source_bundle_path": "localization/tw-edition/sources/household-finance-20261220.json",
-  "source_bundle_sha256": "f556fe906522946ff5a32f5d73f1004e101a3d430d608296cb78b31542e926b8",
+  "target_sha256": "8adb858c1482912da97dc86760efc186322f4829732b60865f819911c3e6ae1b",
+  "source_reviewed_sha256": "8adb858c1482912da97dc86760efc186322f4829732b60865f819911c3e6ae1b",
+  "before_sha256": "d334a4cd42f6b635ce887cfb0e46f3ba32b9e8730cfe6713c69cc84937df9e24",
+  "after_sha256": "8adb858c1482912da97dc86760efc186322f4829732b60865f819911c3e6ae1b",
+  "source_bundle_path": "localization/tw-edition/sources/retirement-household-20261231.json",
+  "source_bundle_sha256": "9205fb086c38533a02cae88b91ac9ae2edd004dde3e3382dd4274392861833fe",
   "source_checks": [
     {
       "source_id": "hf_retire",
       "title": "勞保局：個人自願提繳退休金",
       "url": "https://www.bli.gov.tw/0108501.htm",
       "claim": "適用者得在每月工資6%範圍自提，提繳年度不計入薪資所得課稅。",
-      "supporting_passage": "編者摘要：適用者得在每月工資6%範圍自提，提繳年度不計入薪資所得課稅。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關與專業資料。"
+      "supporting_passage": "編者摘要（非逐字引文）：適用者得在每月工資6%範圍自提，提繳年度不計入薪資所得課稅。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "bli_retire_self_20261231",
+      "title": "勞保局：自願提繳與遭拒申報問答",
+      "url": "https://www.bli.gov.tw/0017597.html",
+      "claim": "雇主拒絕時勞工可逕向勞保局申報；自提仍由雇主收取繳納，未滿60歲另有失能提前請領條件。",
+      "supporting_passage": "編者摘要（非逐字引文）：雇主拒絕時勞工可逕向勞保局申報；自提仍由雇主收取繳納，未滿60歲另有失能提前請領條件。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "bli_retire_self_form_20261231",
+      "title": "勞保局：自行申報自願提繳退休金申請書填表說明",
+      "url": "https://www.bli.gov.tw/0110151.html",
+      "claim": "遭拒者可填專用表，附身分證明及必要的受僱或委任證明，以掛號或親送辦理。",
+      "supporting_passage": "編者摘要（非逐字引文）：遭拒者可填專用表，附身分證明及必要的受僱或委任證明，以掛號或親送辦理。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "mol_retire_rule_21_20261231",
+      "title": "勞動部：勞工退休金條例施行細則修正與施行日期",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/90611/?cprint=pt",
+      "claim": "第21條於2026年3月25日修正發布，2026年8月1日施行，雇主拒絕時得逕向勞保局申報。",
+      "supporting_passage": "編者摘要（非逐字引文）：第21條於2026年3月25日修正發布，2026年8月1日施行，雇主拒絕時得逕向勞保局申報。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "bli_retire_old_20261231",
+      "title": "勞保局：純舊制勞工自願提繳問答",
+      "url": "https://www.bli.gov.tw/0110114.html",
+      "claim": "選擇繼續適用舊制者可自願提繳；施行細則第21條之2於2026年7月17日施行。",
+      "supporting_passage": "編者摘要（非逐字引文）：選擇繼續適用舊制者可自願提繳；施行細則第21條之2於2026年7月17日施行。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "補充雇主拒絕自提的申報程序、施行日期與舊制資格。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個人資格、稅負及契約給付需依實際資料確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "4644f8f6e945b046999276899bfd6e2cc6d1081a394efdbf128681b1a5d1c6b9",
   "source_ids": [
-    "hf_retire"
+    "hf_retire",
+    "bli_retire_self_20261231",
+    "bli_retire_self_form_20261231",
+    "mol_retire_rule_21_20261231",
+    "bli_retire_old_20261231"
   ],
-  "frequency_assessment": "本篇為制度與決策說明，未使用個人發生率推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "稅務、法律及金融實務仍待相應專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "依主題之稅務、法律與金融實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "d786be64addd32df3e0f878eca7ac8012daf1c66a0517a68061beba3056fa86a",
@@ -59,9 +101,29 @@
   },
   "cost_time_benefit_assessment": "依個人資格、預算與實際費用評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行規定及個案適用條件查核。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+    "checked_at": "2026-12-31",
+    "assessment": "依各條文及施行法區分適用日期。",
+    "promulgated_at": "2026-03-25",
+    "effective_at": "2026-08-01"
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "mol_retire_rule_21_20261231",
+      "published_at": "2026-03-25",
+      "effective_at": "2026-08-01",
+      "scope": "施行細則第21條遭拒逕行申報。"
+    },
+    {
+      "source_id": "bli_retire_old_20261231",
+      "published_at": "2026-07-15",
+      "effective_at": "2026-07-17",
+      "scope": "第21條之2純舊制自願提繳。"
+    }
+  ],
+  "retired_sources": [],
+  "prior_revision": "0c5d9a91924de16083822c6768567f74995ea642",
+  "prior_review_sha256": "39d35e6724b503b315d38cacbc44266421751b662ca2348cc5a463373c211a05",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "d334a4cd42f6b635ce887cfb0e46f3ba32b9e8730cfe6713c69cc84937df9e24"
 }
