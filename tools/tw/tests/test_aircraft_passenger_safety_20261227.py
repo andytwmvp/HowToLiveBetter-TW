@@ -33,7 +33,7 @@ class AircraftPassengerSafetyTests(unittest.TestCase):
         self.assertNotIn("TW-NAV-014", {e["id"] for e in json.loads((ROOT / "localization/manifest.json").read_text())["entries"]})
 
     def test_actions_and_statistical_limits(self):
-        for phrase in ("就座時把安全帶扣緊", "先戴好自己的面罩", "不要拿行李", "依組員指引", "不能據此估算"):
+        for phrase in ("就座時把安全帶扣緊", "先戴好自己的面罩", "不要拿行李", "依組員指引", "無法據此估算"):
             self.assertIn(phrase, self.body)
         stat = self.review["statistics_assessed"][0]
         self.assertEqual(stat["numerator"]["turbulence_investigations"], 4)
