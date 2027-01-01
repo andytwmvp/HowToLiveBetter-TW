@@ -2,50 +2,60 @@
   "id": "TW-09-023",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch09/TW-09-023.md",
-  "target_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
-  "source_reviewed_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
-  "before_sha256": null,
-  "after_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
-  "source_bundle_path": "localization/tw-edition/sources/consumer-rights-20261220.json",
-  "source_bundle_sha256": "f4287e47ebef3b816bf063d764bff271a3207d7189fbb0a4c6a33b548806eed8",
+  "target_sha256": "1ddaef6caa18f24919f6b55980d59c4515034e5b5a24aeeb10b020ccd4225fdd",
+  "source_reviewed_sha256": "1ddaef6caa18f24919f6b55980d59c4515034e5b5a24aeeb10b020ccd4225fdd",
+  "before_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
+  "after_sha256": "1ddaef6caa18f24919f6b55980d59c4515034e5b5a24aeeb10b020ccd4225fdd",
+  "source_bundle_path": "localization/tw-edition/sources/wildlife-rights-20270102.json",
+  "source_bundle_sha256": "8ebd47f9feb0d36de058fa20598d3e8beabaca8168b37e56cffdef670c9477c0",
   "source_checks": [
-    {
-      "source_id": "tw09_order_law",
-      "title": "全國法規資料庫：社會秩序維護法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067",
-      "claim": "第80、81、91條之一規範性交易、媒合與地方自治條例例外。",
-      "supporting_passage": "編者摘要：第80、81、91條之一規範性交易、媒合與地方自治條例例外。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
-    },
     {
       "source_id": "tw09_113",
       "title": "衛福部：113保護專線",
       "url": "https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html",
       "claim": "113全年無休受理性侵害、性騷擾及保護求助，立即危險先撥110。",
-      "supporting_passage": "編者摘要：113全年無休受理性侵害、性騷擾及保護求助，立即危險先撥110。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：113全年無休受理性侵害、性騷擾及保護求助，立即危險先撥110。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+    },
+    {
+      "source_id": "social_order_sex_20270102",
+      "title": "社會秩序維護法第80、81、91條之一",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067",
+      "claim": "第80條規範性交易與拉客，第81條規範媒合，第91條之一規定地方自治條例與區域管理。",
+      "supporting_passage": "編者摘要（非逐字引文）：第80條規範性交易與拉客，第81條規範媒合，第91條之一規定地方自治條例與區域管理。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+    },
+    {
+      "source_id": "trafficking_law_20270102",
+      "title": "人口販運防制法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080177",
+      "claim": "第2條定義人口販運及不法手段，未滿18歲者不以不法手段為必要；相關保護及刑事責任依個案判斷。",
+      "supporting_passage": "編者摘要（非逐字引文）：第2條定義人口販運及不法手段，未滿18歲者不以不法手段為必要；相關保護及刑事責任依個案判斷。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "補充第80、81條適用差異、地方例外與人口販運保護界線。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "個案法律情境須由相關專業人員確認。"
+    "地方規範及犯罪認定依公告與具體事證。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "ebab721ec3c32b5898f112d3724a2e39c735e79f0d68edc6eea8e4401fe76ae8",
   "source_ids": [
-    "tw09_order_law",
-    "tw09_113"
+    "tw09_113",
+    "social_order_sex_20270102",
+    "trafficking_law_20270102"
   ],
-  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "frequency_assessment": "查獲或通報數受執法及求助情形影響，不能推估性交易或剝削盛行率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +79,10 @@
   },
   "cost_time_benefit_assessment": "費用與時間依受理單位及個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "第80、81條於2011-11-04修正公布，自公布日起算第三日生效，第91條之一後續於2016年修正。",
+    "checked_at": "2027-01-02",
+    "assessment": "依公告及法規沿革區分公布與施行日期；適用依行為時法。",
     "promulgated_at": "2011-11-04",
     "effective_at": "2011-11-06"
-  }
+  },
+  "taiwan_context": "區分性交易、媒合、地方自治規範及受脅迫求助。"
 }

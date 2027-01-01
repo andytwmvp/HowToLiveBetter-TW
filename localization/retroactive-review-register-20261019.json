@@ -115503,6 +115503,442 @@
       "source_bundle_path": "localization/tw-edition/sources/car-drone-rights-20270102.json",
       "source_bundle_sha256": "c322cfa07153994446daa4c2c48021de94354725034282275deeb0f5be3ce67a",
       "source_reviewed_sha256": "51210d4228c06e58dae3e5c5c0a6b028a8b2079af1af868b1a604b2814f52466"
+    },
+    {
+      "id": "TW-09-014",
+      "title": "野生動植物先辨識保育規定，受傷動物通報協助",
+      "before_sha256": "8032d321b5c14c81b340f3175d042efb64921e9d251f124f8046f0fafc607015",
+      "after_sha256": "0904b05f99b020b9e53d8f4ed1b449c16b993cc5d5a3ac365338e7a5b4b1962d",
+      "prior_revision": "66b8101d1f435c15456d7eb53bda061f1089d878",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "e78f4db2514d5fe8b93ef88ec972065c505b36c839432824c45234f3646c7624",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "8032d321b5c14c81b340f3175d042efb64921e9d251f124f8046f0fafc607015",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對台灣受傷野生動物通報及動植物採集規範。",
+      "frequency_assessment": "救援通報不等於全台野生動物受傷率，未取得暴露分母。",
+      "changes": "補上救援專線、保育類緊急處置條件及國有林採取界線。",
+      "source_ids": [
+        "tw09_wild_law",
+        "tw09_wild_list",
+        "tw09_wild_rescue",
+        "tw09_heritage_law",
+        "forest_wild_rescue_20270102",
+        "forest_products_20270102"
+      ],
+      "previous_source_ids": [
+        "tw09_wild_law",
+        "tw09_wild_list",
+        "tw09_wild_rescue",
+        "tw09_heritage_law",
+        "tw09_forest_law"
+      ],
+      "new_source_ids": [
+        "forest_wild_rescue_20270102",
+        "forest_products_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw09_forest_law",
+          "replacement_ids": [
+            "forest_products_20270102"
+          ],
+          "reason": "原登錄支持範圍與本篇主張不符，改用直接支持本篇的來源；原物件保留。",
+          "prior_source_sha256": "a0f6c103d328dc09705047cece3494ee304a71f6d14bb4ae0f6c55b437cf03e8"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw09_wild_law",
+          "title": "全國法規資料庫：野生動物保育法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0120001",
+          "claim": "第16、18、35、40條分別規範保育類野生動物利用、買賣及相關刑責，另有法定例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：第16、18、35、40條分別規範保育類野生動物利用、買賣及相關刑責，另有法定例外。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw09_wild_list",
+          "title": "林業及自然保育署：陸域保育類野生動物名錄",
+          "url": "https://www.forest.gov.tw/0008324",
+          "claim": "陸域保育類依主管機關公告名錄認定，名錄可能調整。",
+          "supporting_passage": "編者摘要（非逐字引文）：陸域保育類依主管機關公告名錄認定，名錄可能調整。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw09_wild_rescue",
+          "title": "林業及自然保育署：發現受傷野生動物",
+          "url": "https://www.forest.gov.tw/0010124",
+          "claim": "發現受傷野生動物可撥1999請地方政府協助，避免自行接觸。",
+          "supporting_passage": "編者摘要（非逐字引文）：發現受傷野生動物可撥1999請地方政府協助，避免自行接觸。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw09_heritage_law",
+          "title": "全國法規資料庫：文化資產保存法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=h0170001",
+          "claim": "第85條限制採摘、砍伐或挖掘自然紀念物，第86條規範自然保留區。",
+          "supporting_passage": "編者摘要（非逐字引文）：第85條限制採摘、砍伐或挖掘自然紀念物，第86條規範自然保留區。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "forest_wild_rescue_20270102",
+          "title": "林業保育署臺東分署：受傷野生動物救援方式",
+          "url": "https://www.forest.gov.tw/DataResource/news/0077734",
+          "claim": "發現受傷野生動物可撥1999或0800-000-930通報；避免自行抓取，提供位置與動物狀況。",
+          "supporting_passage": "編者摘要（非逐字引文）：發現受傷野生動物可撥1999或0800-000-930通報；避免自行抓取，提供位置與動物狀況。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "forest_products_20270102",
+          "title": "森林法第15條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=15&pcode=M0040001",
+          "claim": "國有林林產物採取依計畫及規則辦理，另有原住民族生活慣俗與災後漂流木規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：國有林林產物採取依計畫及規則辦理，另有原住民族生活慣俗與災後漂流木規定。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tw09_wild_law",
+          "published_at": "2025-02-18",
+          "effective_at": "2025-02-20",
+          "scope": "第19、21條修正；第16、18條另依現行條文。"
+        },
+        {
+          "source_id": "forest_products_20270102",
+          "published_at": "2004-01-20",
+          "effective_at": "2004-01-22",
+          "scope": "森林法第15條；後續主管機關權責依公告。"
+        }
+      ],
+      "limits": [
+        "物種、土地與緊急處置條件須由主管機關依個案確認。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-09-014.json",
+      "review_sha256": "6e45d74f5ab640bd8ffaaa45c0e339093f273eb3c287020707063e6d01f3f2f6",
+      "source_bundle_path": "localization/tw-edition/sources/wildlife-rights-20270102.json",
+      "source_bundle_sha256": "8ebd47f9feb0d36de058fa20598d3e8beabaca8168b37e56cffdef670c9477c0",
+      "source_reviewed_sha256": "0904b05f99b020b9e53d8f4ed1b449c16b993cc5d5a3ac365338e7a5b4b1962d"
+    },
+    {
+      "id": "TW-09-023",
+      "title": "性交易涉及地方規範，遇到脅迫先求助",
+      "before_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
+      "after_sha256": "1ddaef6caa18f24919f6b55980d59c4515034e5b5a24aeeb10b020ccd4225fdd",
+      "prior_revision": "66b8101d1f435c15456d7eb53bda061f1089d878",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c0ab41b220c8fad6426eb5144d6c97a96cdedb06295e338536f6b6e98ef2012d",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "076c3d2b0d48fd2cc5e70addaa4d0306b5f57ae62494d02a04346f844f063d40",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分性交易、媒合、地方自治規範及受脅迫求助。",
+      "frequency_assessment": "查獲或通報數受執法及求助情形影響，不能推估性交易或剝削盛行率。",
+      "changes": "補充第80、81條適用差異、地方例外與人口販運保護界線。",
+      "source_ids": [
+        "tw09_113",
+        "social_order_sex_20270102",
+        "trafficking_law_20270102"
+      ],
+      "previous_source_ids": [
+        "tw09_order_law",
+        "tw09_113"
+      ],
+      "new_source_ids": [
+        "social_order_sex_20270102",
+        "trafficking_law_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw09_order_law",
+          "replacement_ids": [
+            "social_order_sex_20270102"
+          ],
+          "reason": "原登錄支持範圍與本篇主張不符，改用直接支持本篇的來源；原物件保留。",
+          "prior_source_sha256": "a6f9c6ba397482c3b8cc61a4688e43babaed3a3bfc7b628459c276abc7f92ee0"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw09_113",
+          "title": "衛福部：113保護專線",
+          "url": "https://dep.mohw.gov.tw/DOPs/fp-1183-6499-105.html",
+          "claim": "113全年無休受理性侵害、性騷擾及保護求助，立即危險先撥110。",
+          "supporting_passage": "編者摘要（非逐字引文）：113全年無休受理性侵害、性騷擾及保護求助，立即危險先撥110。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "social_order_sex_20270102",
+          "title": "社會秩序維護法第80、81、91條之一",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080067",
+          "claim": "第80條規範性交易與拉客，第81條規範媒合，第91條之一規定地方自治條例與區域管理。",
+          "supporting_passage": "編者摘要（非逐字引文）：第80條規範性交易與拉客，第81條規範媒合，第91條之一規定地方自治條例與區域管理。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "trafficking_law_20270102",
+          "title": "人口販運防制法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080177",
+          "claim": "第2條定義人口販運及不法手段，未滿18歲者不以不法手段為必要；相關保護及刑事責任依個案判斷。",
+          "supporting_passage": "編者摘要（非逐字引文）：第2條定義人口販運及不法手段，未滿18歲者不以不法手段為必要；相關保護及刑事責任依個案判斷。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "social_order_sex_20270102",
+          "published_at": "2011-11-04",
+          "effective_at": "2011-11-06",
+          "scope": "第80、81條；第91條之一於2016-05-25修正公布。"
+        },
+        {
+          "source_id": "trafficking_law_20270102",
+          "published_at": "2023-06-14",
+          "effective_at": "2024-01-01",
+          "scope": "修正全文依行政院命令施行。"
+        }
+      ],
+      "limits": [
+        "地方規範及犯罪認定依公告與具體事證。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-09-023.json",
+      "review_sha256": "e331103eb63a687893278dc98e6055a882a418dc6f743e92f4c9b7166582d96f",
+      "source_bundle_path": "localization/tw-edition/sources/wildlife-rights-20270102.json",
+      "source_bundle_sha256": "8ebd47f9feb0d36de058fa20598d3e8beabaca8168b37e56cffdef670c9477c0",
+      "source_reviewed_sha256": "1ddaef6caa18f24919f6b55980d59c4515034e5b5a24aeeb10b020ccd4225fdd"
+    },
+    {
+      "id": "TW-09-024",
+      "title": "分享影音與電子書前，先確認授權方式",
+      "before_sha256": "fd66831b5ce186d31b22375f46b64f385842ab650bf2883f9d63ae473b84ff32",
+      "after_sha256": "f5f78fd4ee1bdee0cf43e05a6f805e9ef05d7ed08a14484cb67b6e03b2742c8c",
+      "prior_revision": "66b8101d1f435c15456d7eb53bda061f1089d878",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "72058e2f8deee8633a100e5b852885537f29af4211641db067d5ce4a99b98618",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "fd66831b5ce186d31b22375f46b64f385842ab650bf2883f9d63ae473b84ff32",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對台灣著作權法與智慧財產局對分享連結的說明。",
+      "frequency_assessment": "個別分享行為的侵權比例無可信共同分母，不推估。",
+      "changes": "補充公眾範圍、註明出處及未施行刑責修正的適用界線。",
+      "source_ids": [
+        "tw09_copyright",
+        "tw09_link_faq",
+        "tw09_piracy_link"
+      ],
+      "previous_source_ids": [
+        "tw09_copyright",
+        "tw09_link_faq",
+        "tw09_piracy_link"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw09_copyright",
+          "title": "全國法規資料庫：著作權法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017",
+          "claim": "第22、26條之一、28、65條規範重製、公開傳輸、改作及合理使用判斷。",
+          "supporting_passage": "編者摘要（非逐字引文）：第22、26條之一、28、65條規範重製、公開傳輸、改作及合理使用判斷。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw09_link_faq",
+          "title": "智慧財產局：分享影片的著作權問題",
+          "url": "https://www.tipo.gov.tw/tw/copyright/773-4956.html",
+          "claim": "單純提供合法影片超連結與自行上傳影片涉及的利用行為不同。",
+          "supporting_passage": "編者摘要（非逐字引文）：單純提供合法影片超連結與自行上傳影片涉及的利用行為不同。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw09_piracy_link",
+          "title": "智慧財產局：分享盜版連結的風險",
+          "url": "https://www.tipo.gov.tw/tw/tipo1/424-80940.html",
+          "claim": "明知連結為盜版內容而分享給公眾，可能涉及共同侵權責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：明知連結為盜版內容而分享給公眾，可能涉及共同侵權責任。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tw09_copyright",
+          "published_at": "2014-01-22",
+          "effective_at": "2014-01-24",
+          "scope": "第65、87條；2022-05-04公布之第91、91-1、100等條文施行日另定。"
+        }
+      ],
+      "limits": [
+        "是否合理使用或構成侵權須依具體行為及有效條文認定。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-09-024.json",
+      "review_sha256": "c0e6d6e6b089f559d7191128921a811bea9a900161897b219c78bb3d69bf6b83",
+      "source_bundle_path": "localization/tw-edition/sources/wildlife-rights-20270102.json",
+      "source_bundle_sha256": "8ebd47f9feb0d36de058fa20598d3e8beabaca8168b37e56cffdef670c9477c0",
+      "source_reviewed_sha256": "f5f78fd4ee1bdee0cf43e05a6f805e9ef05d7ed08a14484cb67b6e03b2742c8c"
+    },
+    {
+      "id": "TW-09-021",
+      "title": "申請保險理賠如實提供事故與損失",
+      "before_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
+      "after_sha256": "c2c629192e97a16332280895576c0ab0d7d59b5ebcfcedd360826e59f06822dc",
+      "prior_revision": "66b8101d1f435c15456d7eb53bda061f1089d878",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "ba8d2a2ab7d594cd2928eabbe44bb4e00448ac8befefe85b3fa29bd91f4d9a9a",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "以台灣保險理賠流程核對事故紀錄及詐欺、文書責任。",
+      "frequency_assessment": "檢察機關案例不能代表全台理賠詐欺率，未取得保單或理賠件數分母。",
+      "changes": "補充更正紀錄、拒絕不實證明及參與責任的個案界線。",
+      "source_ids": [
+        "criminal_fraud_20270102",
+        "insurance_prosecutor_20270102"
+      ],
+      "previous_source_ids": [
+        "criminal",
+        "tw09_insurancefraud"
+      ],
+      "new_source_ids": [
+        "criminal_fraud_20270102",
+        "insurance_prosecutor_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "criminal",
+          "replacement_ids": [
+            "criminal_fraud_20270102"
+          ],
+          "reason": "原登錄支持範圍與本篇主張不符，改用直接支持本篇的來源；原物件保留。",
+          "prior_source_sha256": "1e13fc75f9e2d907fb564ac42f68f1f6e801363f4524929181ac67aa5c63a992"
+        },
+        {
+          "id": "tw09_insurancefraud",
+          "replacement_ids": [
+            "insurance_prosecutor_20270102"
+          ],
+          "reason": "原登錄支持範圍與本篇主張不符，改用直接支持本篇的來源；原物件保留。",
+          "prior_source_sha256": "e8847205860c576eda711882ad8ce33d7ccf9e14036c8acc19cb497cf996ef52"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "criminal_fraud_20270102",
+          "title": "中華民國刑法第339條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001",
+          "claim": "第339條規定以詐術取得財物或財產上利益及未遂處罰。",
+          "supporting_passage": "編者摘要（非逐字引文）：第339條規定以詐術取得財物或財產上利益及未遂處罰。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        },
+        {
+          "source_id": "insurance_prosecutor_20270102",
+          "title": "臺灣高等檢察署：淺談保險詐欺",
+          "url": "https://www.tph.moj.gov.tw/4421/4475/632364/1384190/post",
+          "claim": "說明虛構事故或偽造理賠資料可能涉及詐欺及偽造文書，須依具體行為認定。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明虛構事故或偽造理賠資料可能涉及詐欺及偽造文書，須依具體行為認定。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "criminal_fraud_20270102",
+          "published_at": null,
+          "effective_at": null,
+          "scope": "刑法第339條現行條文；個案另核對偽造文書相關規定。"
+        }
+      ],
+      "limits": [
+        "刑責須依意圖、具體行為與證據判斷。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關醫療、法律或公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-09-021.json",
+      "review_sha256": "7f2c1a5e1f43cdb8479e02d7057a49887f788f5b2bc6f1de9365871174ad97fc",
+      "source_bundle_path": "localization/tw-edition/sources/wildlife-rights-20270102.json",
+      "source_bundle_sha256": "8ebd47f9feb0d36de058fa20598d3e8beabaca8168b37e56cffdef670c9477c0",
+      "source_reviewed_sha256": "c2c629192e97a16332280895576c0ab0d7d59b5ebcfcedd360826e59f06822dc"
     }
   ],
   "reader_copy_cleanups": [
