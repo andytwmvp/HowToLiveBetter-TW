@@ -2,40 +2,50 @@
   "id": "TW-05-001",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch05/TW-05-001.md",
-  "target_sha256": "523dff428a8ce81b9aa73a5c89bc1e93fb9fb3ece93012c0987243fbd7f9e2c7",
-  "source_reviewed_sha256": "523dff428a8ce81b9aa73a5c89bc1e93fb9fb3ece93012c0987243fbd7f9e2c7",
-  "before_sha256": null,
-  "after_sha256": "523dff428a8ce81b9aa73a5c89bc1e93fb9fb3ece93012c0987243fbd7f9e2c7",
-  "source_bundle_path": "localization/tw-edition/sources/consumer-time-20261220.json",
-  "source_bundle_sha256": "ff25e468fa6f2aaaefe398b21c68a5d4d5057e406c1cd68739c6ffe1a058f75f",
+  "target_sha256": "b6cfb715975bae376291c113d8ee7107ba282a1389e46fc05c1ba6903aa08a63",
+  "source_reviewed_sha256": "b6cfb715975bae376291c113d8ee7107ba282a1389e46fc05c1ba6903aa08a63",
+  "before_sha256": "523dff428a8ce81b9aa73a5c89bc1e93fb9fb3ece93012c0987243fbd7f9e2c7",
+  "after_sha256": "b6cfb715975bae376291c113d8ee7107ba282a1389e46fc05c1ba6903aa08a63",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
+  "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
   "source_checks": [
     {
       "source_id": "ct_subscription_cpc",
       "title": "行政院消保處：如何取消訂閱APP",
       "url": "https://cpc.ey.gov.tw/Page/8644AFB8F5DCB8A3/a6cad45f-8418-4c7b-b999-9f833c96ef11",
       "claim": "取消須依平台流程並確認成功，刪除APP仍可能扣款。",
-      "supporting_passage": "編者摘要：取消須依平台流程並確認成功，刪除APP仍可能扣款。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+      "supporting_passage": "編者摘要（非逐字引文）：取消須依平台流程並確認成功，刪除APP仍可能扣款。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+    },
+    {
+      "source_id": "tw05_cpc_dispute_process",
+      "title": "行政院消費者保護會：消費爭議處理程序及線上申訴入口",
+      "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+      "claim": "官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+      "supporting_passage": "編者摘要（非逐字引文）：官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "依實際扣款管道取消，保留確認並處理不明扣款。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "研究及個案不能直接推論所有人的效果或法律結果。"
+    "海外業者的申訴處理及退款依交易事實與適用法律判斷。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "0a8b94479614f5310fac432a2653adebe6d7dd8909d05f2afe489448ce3aa7fd",
   "source_ids": [
-    "ct_subscription_cpc"
+    "ct_subscription_cpc",
+    "tw05_cpc_dispute_process"
   ],
-  "frequency_assessment": "無可信台灣個人發生率可供推估。",
+  "frequency_assessment": "消保會列舉常見爭議，未提供全台訂閱者分母，無法推算個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "醫療、法律及生活實務適用性仍待相應專業審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -59,9 +69,10 @@
   },
   "cost_time_benefit_assessment": "依個別費用、時間與需求評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行來源及個案適用條件查核。",
+    "checked_at": "2027-01-02",
+    "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "台灣信用卡、電信帳單及應用程式商店可能分別扣款。"
 }

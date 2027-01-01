@@ -116389,6 +116389,373 @@
       "source_bundle_path": "localization/tw-edition/sources/nutrition-safety-20270102.json",
       "source_bundle_sha256": "f440bab23c80c9928cad5387e50995ee28f927659a103a1a813dbd6652d54599",
       "source_reviewed_sha256": "5eb72fcd8d5007ec8f48bbf710e4ca7de93a67f0f439ccd866663a727788562f"
+    },
+    {
+      "id": "TW-05-001",
+      "title": "定期檢查訂閱，取消不用的服務",
+      "before_sha256": "523dff428a8ce81b9aa73a5c89bc1e93fb9fb3ece93012c0987243fbd7f9e2c7",
+      "after_sha256": "b6cfb715975bae376291c113d8ee7107ba282a1389e46fc05c1ba6903aa08a63",
+      "prior_revision": "49a6809d75f33a10a98a0f736f2abd3a93164855",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "8b6e42be2625d59fa1db09ca9a9e386572b55c6583a969f06a7d6662c0151855",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "523dff428a8ce81b9aa73a5c89bc1e93fb9fb3ece93012c0987243fbd7f9e2c7",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣信用卡、電信帳單及應用程式商店可能分別扣款。",
+      "frequency_assessment": "消保會列舉常見爭議，未提供全台訂閱者分母，無法推算個人發生率。",
+      "changes": "依實際扣款管道取消，保留確認並處理不明扣款。",
+      "source_ids": [
+        "ct_subscription_cpc",
+        "tw05_cpc_dispute_process"
+      ],
+      "previous_source_ids": [
+        "ct_subscription_cpc"
+      ],
+      "new_source_ids": [
+        "tw05_cpc_dispute_process"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "ct_subscription_cpc",
+          "title": "行政院消保處：如何取消訂閱APP",
+          "url": "https://cpc.ey.gov.tw/Page/8644AFB8F5DCB8A3/a6cad45f-8418-4c7b-b999-9f833c96ef11",
+          "claim": "取消須依平台流程並確認成功，刪除APP仍可能扣款。",
+          "supporting_passage": "編者摘要（非逐字引文）：取消須依平台流程並確認成功，刪除APP仍可能扣款。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw05_cpc_dispute_process",
+          "title": "行政院消費者保護會：消費爭議處理程序及線上申訴入口",
+          "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+          "claim": "官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+          "supporting_passage": "編者摘要（非逐字引文）：官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "海外業者的申訴處理及退款依交易事實與適用法律判斷。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "依主題之醫療、法律與生活實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-001.json",
+      "review_sha256": "5a2bcdaa5faa44015c573aa492ba9913f0273bb19e9996d9bde5fd6b38f610df",
+      "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
+      "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
+      "source_reviewed_sha256": "b6cfb715975bae376291c113d8ee7107ba282a1389e46fc05c1ba6903aa08a63"
+    },
+    {
+      "id": "TW-05-021",
+      "title": "健身會籍先試用，再比較長期預付",
+      "before_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
+      "after_sha256": "fa58ac6da3b5f1b284c60db33c5ebd7a1e5760a6ba7f0fb7d7ccf27418fb3b52",
+      "prior_revision": "49a6809d75f33a10a98a0f736f2abd3a93164855",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "91c79c82b913f61e60fbcd08e94aa20c133986bcae658785feaff1711eafb0e9",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣場館會籍與教練課可能分開簽約及收費。",
+      "frequency_assessment": "契約期限與費用上限為規範，不是消費爭議發生率；無全體會員分母。",
+      "changes": "補終止條件、退費與履約保障限制，區分通訊訪問交易。",
+      "source_ids": [
+        "ct_fitness_law",
+        "gym_coach_20270102",
+        "ct_consumer_law"
+      ],
+      "previous_source_ids": [
+        "ct_fitness_law",
+        "ct_fitness_guide"
+      ],
+      "new_source_ids": [
+        "gym_coach_20270102",
+        "ct_consumer_law"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ct_fitness_guide",
+          "replacement_ids": [
+            "gym_coach_20270102"
+          ],
+          "reason": "改用直接規範本篇契約或廣告角色的來源；原物件保留。",
+          "prior_source_sha256": "51deee087575075258912667d97a6ec954f62f305c1e9fb38cc065fa01f86999"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "ct_fitness_law",
+          "title": "運動部：健身中心定型化契約規範",
+          "url": "https://law.sports.gov.tw/LawContent.aspx?id=FL042360",
+          "claim": "健身中心契約規定三日以上審閱期，並規範費用、期限及終止退費。",
+          "supporting_passage": "編者摘要（非逐字引文）：健身中心契約規定三日以上審閱期，並規範費用、期限及終止退費。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "gym_coach_20270102",
+          "title": "運動部：健身教練服務定型化契約應記載及不得記載事項",
+          "url": "https://law.sports.gov.tw/LawContent.aspx?id=FL097556",
+          "claim": "教練服務須有三日以上審閱期，載明堂數、期限及指定教練；第11點規範終止退費，第18點規範履約保障。",
+          "supporting_passage": "編者摘要（非逐字引文）：教練服務須有三日以上審閱期，載明堂數、期限及指定教練；第11點規範終止退費，第18點規範履約保障。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "ct_consumer_law",
+          "title": "全國法規資料庫：消費者保護法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=j0170001",
+          "claim": "第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "ct_fitness_law",
+          "published_at": "2021-11-01",
+          "effective_at": "2022-01-01",
+          "scope": "健身中心規範修正。"
+        },
+        {
+          "source_id": "gym_coach_20270102",
+          "published_at": "2021-11-01",
+          "effective_at": "2022-01-01",
+          "scope": "教練服務規範發布。"
+        }
+      ],
+      "limits": [
+        "實際退費須核對簽約日期、契約種類及終止原因。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "依主題之醫療、法律與生活實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-021.json",
+      "review_sha256": "e0e78a4dabde84b99ec854ea0d1745cd8a7bd10e5f00d6c5962abeafe907b5d3",
+      "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
+      "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
+      "source_reviewed_sha256": "fa58ac6da3b5f1b284c60db33c5ebd7a1e5760a6ba7f0fb7d7ccf27418fb3b52"
+    },
+    {
+      "id": "TW-05-029",
+      "title": "網購先核對賣家與交易規則",
+      "before_sha256": "8e5d8bfdd68e65f92acd286c92a635e42ec11abea292db406b5fe8f53e839d8b",
+      "after_sha256": "a1d0f2931849bfd31b128797e6de4d43a878ef57ec1caf5eeadf42ae9e2ed622",
+      "prior_revision": "49a6809d75f33a10a98a0f736f2abd3a93164855",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9426c766b384edac1392b3a4eb34e23541cbf3b7580065a8c684cdb7a6caa687",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "8e5d8bfdd68e65f92acd286c92a635e42ec11abea292db406b5fe8f53e839d8b",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣網購常透過社群、平台或個人賣場接觸賣家。",
+      "frequency_assessment": "防詐提醒無全體網購交易分母，不能推算個人受騙率。",
+      "changes": "補七日解除權、書面通知、合理例外與企業經營者界線。",
+      "source_ids": [
+        "cs_shop",
+        "ct_consumer_law",
+        "distance_exceptions_20270102"
+      ],
+      "previous_source_ids": [
+        "cs_shop"
+      ],
+      "new_source_ids": [
+        "ct_consumer_law",
+        "distance_exceptions_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "cs_shop",
+          "title": "數位產業署：假冒購物網站防詐提醒",
+          "url": "https://moda.gov.tw/ADI/antifraud/af-third-case/20474",
+          "claim": "從官方公布管道確認網址、業者及活動，對不明網站不提供付款及個資。",
+          "supporting_passage": "編者摘要（非逐字引文）：從官方公布管道確認網址、業者及活動，對不明網站不提供付款及個資。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "ct_consumer_law",
+          "title": "全國法規資料庫：消費者保護法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=j0170001",
+          "claim": "第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "distance_exceptions_20270102",
+          "title": "通訊交易解除權合理例外情事適用準則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170012",
+          "claim": "第2條列舉並要求告知合理例外，數位內容或即時完成的線上服務另須事先同意；第3條規定已公告的行業契約解除事項。",
+          "supporting_passage": "編者摘要（非逐字引文）：第2條列舉並要求告知合理例外，數位內容或即時完成的線上服務另須事先同意；第3條規定已公告的行業契約解除事項。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "ct_consumer_law",
+          "published_at": "2015-06-17",
+          "effective_at": "2016-01-01",
+          "scope": "第18至19條之二由行政院定自2016年1月1日施行。"
+        },
+        {
+          "source_id": "distance_exceptions_20270102",
+          "published_at": "2015-12-31",
+          "effective_at": "2016-01-01",
+          "scope": "第4條明定施行日。"
+        }
+      ],
+      "limits": [
+        "個人賣家是否為企業經營者及例外告知須依事實判斷。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "依主題之金融與法律實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-029.json",
+      "review_sha256": "5e36675ed6a998c7913f3d57110e145c1728cbb6a60843a10d7b76ef70637ea1",
+      "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
+      "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
+      "source_reviewed_sha256": "a1d0f2931849bfd31b128797e6de4d43a878ef57ec1caf5eeadf42ae9e2ed622"
+    },
+    {
+      "id": "TW-05-030",
+      "title": "直播購物先確認賣家與平台責任",
+      "before_sha256": "1c377d576f25594a5d56236ece9a1614494c4af459f09cd6a6611fbec9a93680",
+      "after_sha256": "eb2e094ebea596f4ecdbddd887c8fbf8bb9eb5fbada6bf0ba10c83432748c3cd",
+      "prior_revision": "49a6809d75f33a10a98a0f736f2abd3a93164855",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "4f91bc9033c36f6bbdfa9ad3e5b20a6da98c47da5efef748a86b86c56869067d",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "1c377d576f25594a5d56236ece9a1614494c4af459f09cd6a6611fbec9a93680",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "直播購物可能涉及供貨商、直播主與平台不同角色。",
+      "frequency_assessment": "申訴資料不涵蓋所有直播交易，缺乏交易分母，無法推算爭議率。",
+      "changes": "補廣告主認定、申訴順序及期限，避免概括平台必須賠償。",
+      "source_ids": [
+        "tw05_cpc_dispute_process",
+        "ftc_online_ads_20270102"
+      ],
+      "previous_source_ids": [
+        "tw05_cpc_dispute_process",
+        "tw02_tfda_food_act_labeling"
+      ],
+      "new_source_ids": [
+        "ftc_online_ads_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_tfda_food_act_labeling",
+          "replacement_ids": [
+            "ftc_online_ads_20270102"
+          ],
+          "reason": "改用直接規範本篇契約或廣告角色的來源；原物件保留。",
+          "prior_source_sha256": "4d492eb13d81296d1c54d2ef6ac194f2663e9377943318a2c6cb6c11669ee995"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw05_cpc_dispute_process",
+          "title": "行政院消費者保護會：消費爭議處理程序及線上申訴入口",
+          "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
+          "claim": "官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+          "supporting_passage": "編者摘要（非逐字引文）：官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "ftc_online_ads_20270102",
+          "title": "公平會：網路廣告案件處理原則",
+          "url": "https://law.ftc.gov.tw/law/LawContent.aspx?id=GL000222&media=print",
+          "claim": "第3、4點說明經常交易的直播主及共同刊播銷售的網站經營者可能為廣告主；須依實際角色認定。",
+          "supporting_passage": "編者摘要（非逐字引文）：第3、4點說明經常交易的直播主及共同刊播銷售的網站經營者可能為廣告主；須依實際角色認定。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "ftc_online_ads_20270102",
+          "published_at": "2023-02-21",
+          "effective_at": null,
+          "scope": "處理原則修正日期；行政指引未另列施行日。"
+        }
+      ],
+      "limits": [
+        "廣告主及賠償責任依交易角色與個案事實判斷。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "依主題之醫療及法律實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-030.json",
+      "review_sha256": "1adf69d6b1ac05e266e839297b86f0a20850f69776f19b7ca927be15e8e2648b",
+      "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
+      "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
+      "source_reviewed_sha256": "eb2e094ebea596f4ecdbddd887c8fbf8bb9eb5fbada6bf0ba10c83432748c3cd"
     }
   ],
   "reader_copy_cleanups": [

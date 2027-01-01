@@ -2,40 +2,60 @@
   "id": "TW-05-029",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch05/TW-05-029.md",
-  "target_sha256": "8e5d8bfdd68e65f92acd286c92a635e42ec11abea292db406b5fe8f53e839d8b",
-  "source_reviewed_sha256": "8e5d8bfdd68e65f92acd286c92a635e42ec11abea292db406b5fe8f53e839d8b",
-  "before_sha256": null,
-  "after_sha256": "8e5d8bfdd68e65f92acd286c92a635e42ec11abea292db406b5fe8f53e839d8b",
-  "source_bundle_path": "localization/tw-edition/sources/consumer-savings-20261220.json",
-  "source_bundle_sha256": "9b338b1e0d03181967923da4a6b9a2d1519cbe71833f0fced7f76b6da7bf017c",
+  "target_sha256": "a1d0f2931849bfd31b128797e6de4d43a878ef57ec1caf5eeadf42ae9e2ed622",
+  "source_reviewed_sha256": "a1d0f2931849bfd31b128797e6de4d43a878ef57ec1caf5eeadf42ae9e2ed622",
+  "before_sha256": "8e5d8bfdd68e65f92acd286c92a635e42ec11abea292db406b5fe8f53e839d8b",
+  "after_sha256": "a1d0f2931849bfd31b128797e6de4d43a878ef57ec1caf5eeadf42ae9e2ed622",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
+  "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
   "source_checks": [
     {
       "source_id": "cs_shop",
       "title": "數位產業署：假冒購物網站防詐提醒",
       "url": "https://moda.gov.tw/ADI/antifraud/af-third-case/20474",
       "claim": "從官方公布管道確認網址、業者及活動，對不明網站不提供付款及個資。",
-      "supporting_passage": "編者摘要：從官方公布管道確認網址、業者及活動，對不明網站不提供付款及個資。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關或研究證據整理。"
+      "supporting_passage": "編者摘要（非逐字引文）：從官方公布管道確認網址、業者及活動，對不明網站不提供付款及個資。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+    },
+    {
+      "source_id": "ct_consumer_law",
+      "title": "全國法規資料庫：消費者保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=j0170001",
+      "claim": "第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+      "supporting_passage": "編者摘要（非逐字引文）：第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+    },
+    {
+      "source_id": "distance_exceptions_20270102",
+      "title": "通訊交易解除權合理例外情事適用準則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170012",
+      "claim": "第2條列舉並要求告知合理例外，數位內容或即時完成的線上服務另須事先同意；第3條規定已公告的行業契約解除事項。",
+      "supporting_passage": "編者摘要（非逐字引文）：第2條列舉並要求告知合理例外，數位內容或即時完成的線上服務另須事先同意；第3條規定已公告的行業契約解除事項。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "補七日解除權、書面通知、合理例外與企業經營者界線。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "個別契約及研究範圍不同，不能推算個人風險。"
+    "個人賣家是否為企業經營者及例外告知須依事實判斷。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "57d7f6897aaf2482bc4d8ec14b8cbc8482749c91927bf0de0cf5f8ac4c4fa00b",
   "source_ids": [
-    "cs_shop"
+    "cs_shop",
+    "ct_consumer_law",
+    "distance_exceptions_20270102"
   ],
-  "frequency_assessment": "未取得可推算台灣個人發生率的資料。",
+  "frequency_assessment": "防詐提醒無全體網購交易分母，不能推算個人受騙率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "金融及法律實務適用性仍待相應專業審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -59,9 +79,10 @@
   },
   "cost_time_benefit_assessment": "依個別費用、時間與需求評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行來源及個案適用條件查核。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+    "checked_at": "2027-01-02",
+    "assessment": "區分公告、修正與實際施行日期；未列施行日者不推定。",
+    "promulgated_at": "2015-06-17",
+    "effective_at": "2016-01-01"
+  },
+  "taiwan_context": "台灣網購常透過社群、平台或個人賣場接觸賣家。"
 }

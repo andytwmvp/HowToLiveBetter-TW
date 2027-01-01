@@ -2,50 +2,60 @@
   "id": "TW-05-021",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch05/TW-05-021.md",
-  "target_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
-  "source_reviewed_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
-  "before_sha256": null,
-  "after_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
-  "source_bundle_path": "localization/tw-edition/sources/consumer-time-20261220.json",
-  "source_bundle_sha256": "ff25e468fa6f2aaaefe398b21c68a5d4d5057e406c1cd68739c6ffe1a058f75f",
+  "target_sha256": "fa58ac6da3b5f1b284c60db33c5ebd7a1e5760a6ba7f0fb7d7ccf27418fb3b52",
+  "source_reviewed_sha256": "fa58ac6da3b5f1b284c60db33c5ebd7a1e5760a6ba7f0fb7d7ccf27418fb3b52",
+  "before_sha256": "77e32d6989f39b9ed31bd106b707114eb88a1e5166ed5e19821ade35c48e1db2",
+  "after_sha256": "fa58ac6da3b5f1b284c60db33c5ebd7a1e5760a6ba7f0fb7d7ccf27418fb3b52",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
+  "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
   "source_checks": [
     {
       "source_id": "ct_fitness_law",
       "title": "運動部：健身中心定型化契約規範",
       "url": "https://law.sports.gov.tw/LawContent.aspx?id=FL042360",
       "claim": "健身中心契約規定三日以上審閱期，並規範費用、期限及終止退費。",
-      "supporting_passage": "編者摘要：健身中心契約規定三日以上審閱期，並規範費用、期限及終止退費。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+      "supporting_passage": "編者摘要（非逐字引文）：健身中心契約規定三日以上審閱期，並規範費用、期限及終止退費。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
     },
     {
-      "source_id": "ct_fitness_guide",
-      "title": "教育部：健身會籍與教練課程契約提醒",
-      "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=9F235CDE85B2EDA3&sms=169B8E91BB75571F",
-      "claim": "會籍與教練課程應先閱讀契約，注意期限與退費。",
-      "supporting_passage": "編者摘要：會籍與教練課程應先閱讀契約，注意期限與退費。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱原始研究、主管機關或正式文件。"
+      "source_id": "gym_coach_20270102",
+      "title": "運動部：健身教練服務定型化契約應記載及不得記載事項",
+      "url": "https://law.sports.gov.tw/LawContent.aspx?id=FL097556",
+      "claim": "教練服務須有三日以上審閱期，載明堂數、期限及指定教練；第11點規範終止退費，第18點規範履約保障。",
+      "supporting_passage": "編者摘要（非逐字引文）：教練服務須有三日以上審閱期，載明堂數、期限及指定教練；第11點規範終止退費，第18點規範履約保障。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+    },
+    {
+      "source_id": "ct_consumer_law",
+      "title": "全國法規資料庫：消費者保護法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=j0170001",
+      "claim": "第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+      "supporting_passage": "編者摘要（非逐字引文）：第19條規定通訊或訪問交易七日解除權及通訊交易合理例外。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "補終止條件、退費與履約保障限制，區分通訊訪問交易。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "研究及個案不能直接推論所有人的效果或法律結果。"
+    "實際退費須核對簽約日期、契約種類及終止原因。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "7d1091d9504359717a5a8205a71eb4b19da6046e7ae38e6cf231e2677e0c5461",
   "source_ids": [
     "ct_fitness_law",
-    "ct_fitness_guide"
+    "gym_coach_20270102",
+    "ct_consumer_law"
   ],
-  "frequency_assessment": "無可信台灣個人發生率可供推估。",
+  "frequency_assessment": "契約期限與費用上限為規範，不是消費爭議發生率；無全體會員分母。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "醫療、法律及生活實務適用性仍待相應專業審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +79,10 @@
   },
   "cost_time_benefit_assessment": "依個別費用、時間與需求評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "健身中心規範於2021年11月1日修正發布，2022年1月1日生效。教練服務另有規範。",
+    "checked_at": "2027-01-02",
+    "assessment": "區分公告、修正與實際施行日期；未列施行日者不推定。",
     "promulgated_at": "2021-11-01",
     "effective_at": "2022-01-01"
-  }
+  },
+  "taiwan_context": "台灣場館會籍與教練課可能分開簽約及收費。"
 }
