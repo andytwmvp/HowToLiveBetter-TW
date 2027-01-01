@@ -113940,6 +113940,598 @@
       "source_bundle_path": "localization/tw-edition/sources/retirement-household-20261231.json",
       "source_bundle_sha256": "9205fb086c38533a02cae88b91ac9ae2edd004dde3e3382dd4274392861833fe",
       "source_reviewed_sha256": "52cde8e5e2fb0f3adf9afd63bb24f9a728f2758f329dc8c4dda098f498d572da"
+    },
+    {
+      "id": "TW-03-002",
+      "title": "固定起床時間，輪班與照顧責任另作安排",
+      "before_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
+      "after_sha256": "1d5f996fe88d77606c518656660efa0ca889729e4a83a26a34eb20f2d8cbcbd9",
+      "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b5f251ab59a77d1bb089a74db030c0c688e6179e83e67f00244c54623bec1591",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "df9bb438d8a80293307e2eed1f7cfd221badd1c946169d82097988c0d3ec1a86",
+      "reviewed_at": "2027-01-01",
+      "review_due_at": "2027-04-01",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依台灣通勤、輪班、就醫及食品管理情境核對。",
+      "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
+      "changes": "補充輪班遮光、照顧分工與疲勞通勤分流。",
+      "source_ids": [
+        "ntuh_sleep_center_hygiene_20270101",
+        "motc_fatigue_20270101"
+      ],
+      "previous_source_ids": [
+        "tw02_nhi_sleep_advice_20261109",
+        "routine_ntuh"
+      ],
+      "new_source_ids": [
+        "ntuh_sleep_center_hygiene_20270101",
+        "motc_fatigue_20270101"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw02_nhi_sleep_advice_20261109",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "ntuh_sleep_center_hygiene_20270101",
+            "motc_fatigue_20270101"
+          ],
+          "prior_source_sha256": "fc2569bb93f614635c1392cfd599df9ebcba3544f0ffeafd8083bd2a3a4bc733"
+        },
+        {
+          "id": "routine_ntuh",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "ntuh_sleep_center_hygiene_20270101",
+            "motc_fatigue_20270101"
+          ],
+          "prior_source_sha256": "4317a9fb1a543844235f08a0d6f918cd2cc021c1c43ba078200460592937dc88"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "ntuh_sleep_center_hygiene_20270101",
+          "title": "臺大醫院睡眠中心：良好睡眠的睡眠習慣",
+          "url": "https://health.hpa.gov.tw/common/Download.ashx?f=b3cc6a06-bd4c-4350-8a86-873b928d28ba.pdf&o=sleep.pdf",
+          "claim": "睡眠日誌、規律作息、安靜遮光與夜班白天睡眠可依工作時間調整；睡前避免咖啡因。",
+          "supporting_passage": "編者摘要（非逐字引文）：睡眠日誌、規律作息、安靜遮光與夜班白天睡眠可依工作時間調整；睡前避免咖啡因。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "motc_fatigue_20270101",
+          "title": "交通部：疲勞駕駛容易發生車禍意外，該如何避免",
+          "url": "https://168.motc.gov.tw/theme/motorcycle/post/2003031156838",
+          "claim": "出發前睡眠充足，疲勞時停車休息，留意駕駛警示。",
+          "supporting_passage": "編者摘要（非逐字引文）：出發前睡眠充足，疲勞時停車休息，留意駕駛警示。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "睡眠醫學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-03-002.json",
+      "review_sha256": "6ddcf83a1a7f8f503f38e70f5384c18cb2eb7dd3a2afd5fe888212e15af9e0a8",
+      "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+      "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
+      "source_reviewed_sha256": "1d5f996fe88d77606c518656660efa0ca889729e4a83a26a34eb20f2d8cbcbd9"
+    },
+    {
+      "id": "TW-03-003",
+      "title": "睡眠時數與白天精神都要看",
+      "before_sha256": "f17fe6e623e885696020cf82fe777077cd776338b63e23e1397b7f825ee37c38",
+      "after_sha256": "ead9845eb090fbde2e4a8952b9a59845f0cbac3ed5e606cc961492d824182dbf",
+      "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "3c5e0f08959478c3dbbe9ab23d5408aaaded25bc6b66978a77cda473cada90c9",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "f17fe6e623e885696020cf82fe777077cd776338b63e23e1397b7f825ee37c38",
+      "reviewed_at": "2027-01-01",
+      "review_due_at": "2027-04-01",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依台灣通勤、輪班、就醫及食品管理情境核對。",
+      "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
+      "changes": "區分睡眠機會不足與失眠，補充咖啡與小睡無法保證駕駛安全及呼吸中止就醫。",
+      "source_ids": [
+        "hpa_sleep_20270101",
+        "ntuh_insomnia_20270101",
+        "motc_fatigue_20270101",
+        "niosh_fatigue_20270101",
+        "ntuh_apnea_20270101"
+      ],
+      "previous_source_ids": [
+        "routine_ntuh",
+        "tw02_nhi_sleep_advice_20261109",
+        "routine_road",
+        "sleep_apnea"
+      ],
+      "new_source_ids": [
+        "hpa_sleep_20270101",
+        "ntuh_insomnia_20270101",
+        "motc_fatigue_20270101",
+        "niosh_fatigue_20270101",
+        "ntuh_apnea_20270101"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "routine_ntuh",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "hpa_sleep_20270101",
+            "ntuh_insomnia_20270101",
+            "motc_fatigue_20270101",
+            "niosh_fatigue_20270101"
+          ],
+          "prior_source_sha256": "4317a9fb1a543844235f08a0d6f918cd2cc021c1c43ba078200460592937dc88"
+        },
+        {
+          "id": "tw02_nhi_sleep_advice_20261109",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "hpa_sleep_20270101",
+            "ntuh_insomnia_20270101",
+            "motc_fatigue_20270101",
+            "niosh_fatigue_20270101"
+          ],
+          "prior_source_sha256": "fc2569bb93f614635c1392cfd599df9ebcba3544f0ffeafd8083bd2a3a4bc733"
+        },
+        {
+          "id": "routine_road",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "hpa_sleep_20270101",
+            "ntuh_insomnia_20270101",
+            "motc_fatigue_20270101",
+            "niosh_fatigue_20270101"
+          ],
+          "prior_source_sha256": "9b9e1b666f653d328daf5937c6188cdddc78e7b17a3bfed4af07c9140ff3dec0"
+        },
+        {
+          "id": "sleep_apnea",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "hpa_sleep_20270101",
+            "ntuh_insomnia_20270101",
+            "motc_fatigue_20270101",
+            "niosh_fatigue_20270101"
+          ],
+          "prior_source_sha256": "8a0babb88da768ac9549f9525ba48217b252a3d3a52fedd628557c88af8b1b21"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "hpa_sleep_20270101",
+          "title": "國民健康署：健康8式",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4809&pid=17830",
+          "claim": "成人每日7至9小時為一般衛教建議，個人需求仍有差異。",
+          "supporting_passage": "編者摘要（非逐字引文）：成人每日7至9小時為一般衛教建議，個人需求仍有差異。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "ntuh_insomnia_20270101",
+          "title": "臺大醫院健康管理中心：失眠怎麼辦",
+          "url": "https://hmc.ntuh.gov.tw/health-quality-of-life-promotion/0n012367945607771580",
+          "claim": "區分睡眠機會不足與有機會仍失眠；記錄睡眠、白天功能及就醫評估。",
+          "supporting_passage": "編者摘要（非逐字引文）：區分睡眠機會不足與有機會仍失眠；記錄睡眠、白天功能及就醫評估。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "motc_fatigue_20270101",
+          "title": "交通部：疲勞駕駛容易發生車禍意外，該如何避免",
+          "url": "https://168.motc.gov.tw/theme/motorcycle/post/2003031156838",
+          "claim": "出發前睡眠充足，疲勞時停車休息，留意駕駛警示。",
+          "supporting_passage": "編者摘要（非逐字引文）：出發前睡眠充足，疲勞時停車休息，留意駕駛警示。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "niosh_fatigue_20270101",
+          "title": "美國職業安全衛生研究所：疲勞與駕駛",
+          "url": "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod11/05.html",
+          "claim": "嚴重睡眠不足時咖啡因及短暫小睡仍可能不足以安全駕駛。",
+          "supporting_passage": "編者摘要（非逐字引文）：嚴重睡眠不足時咖啡因及短暫小睡仍可能不足以安全駕駛。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "ntuh_apnea_20270101",
+          "title": "臺大醫院健康管理中心：打鼾及阻塞型睡眠呼吸中止症",
+          "url": "https://hmc.ntuh.gov.tw/disease-symptoms/0m209407642724907379",
+          "claim": "打鼾與呼吸中止不同，睡眠檢查可協助判斷。",
+          "supporting_passage": "編者摘要（非逐字引文）：打鼾與呼吸中止不同，睡眠檢查可協助判斷。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教資料，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "睡眠醫學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-03-003.json",
+      "review_sha256": "7479429c6ca8a50cc37ac9693c39a5477acb59e0b5724536bc5eaf1daac19de5",
+      "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+      "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
+      "source_reviewed_sha256": "ead9845eb090fbde2e4a8952b9a59845f0cbac3ed5e606cc961492d824182dbf"
+    },
+    {
+      "id": "TW-03-004",
+      "title": "依就寢時間與反應調整咖啡因",
+      "before_sha256": "e2b09b347d386d228329cad5d95fe4b48ca9ed51a9833241518579a474c9effc",
+      "after_sha256": "cb8b4c81e26d335e63f5975f6f57eabf5e4aa7249ede9e53573c19191f84cd9d",
+      "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b234b6fcf72d2550d78dde182f8c14ec8548bd1e2ba90e6a32cd2e8d14dc48ed",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "e2b09b347d386d228329cad5d95fe4b48ca9ed51a9833241518579a474c9effc",
+      "reviewed_at": "2027-01-01",
+      "review_due_at": "2027-04-01",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依台灣通勤、輪班、就醫及食品管理情境核對。",
+      "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
+      "changes": "補充標示、漸進減量與孕期總量，保留依睡眠時間調整的原題。",
+      "source_ids": [
+        "fda_coffee_20270101",
+        "hpa_preg_caffeine_20270101",
+        "ntuh_sleep_center_hygiene_20270101"
+      ],
+      "previous_source_ids": [
+        "routine_caffeine",
+        "routine_pregnancy",
+        "routine_ntuh"
+      ],
+      "new_source_ids": [
+        "fda_coffee_20270101",
+        "hpa_preg_caffeine_20270101",
+        "ntuh_sleep_center_hygiene_20270101"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "routine_caffeine",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "fda_coffee_20270101",
+            "hpa_preg_caffeine_20270101",
+            "ntuh_sleep_center_hygiene_20270101"
+          ],
+          "prior_source_sha256": "09b271e77a756d8bc7684d1282350ce54497692f0f635c0ccf7f34d7acad673f"
+        },
+        {
+          "id": "routine_pregnancy",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "fda_coffee_20270101",
+            "hpa_preg_caffeine_20270101",
+            "ntuh_sleep_center_hygiene_20270101"
+          ],
+          "prior_source_sha256": "4986a0e042f2c5a46fac954769300241d2b51c557c90cf472b340c39f15b7617"
+        },
+        {
+          "id": "routine_ntuh",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "fda_coffee_20270101",
+            "hpa_preg_caffeine_20270101",
+            "ntuh_sleep_center_hygiene_20270101"
+          ],
+          "prior_source_sha256": "4317a9fb1a543844235f08a0d6f918cd2cc021c1c43ba078200460592937dc88"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "fda_coffee_20270101",
+          "title": "食藥署：咖啡聰明選，安心喝",
+          "url": "https://www.fda.gov.tw/tc/siteListContent.aspx?id=51249&sid=13694",
+          "claim": "過量咖啡因可能引起心悸及失眠；攝取量需考量個人耐受性與作息。",
+          "supporting_passage": "編者摘要（非逐字引文）：過量咖啡因可能引起心悸及失眠；攝取量需考量個人耐受性與作息。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "hpa_preg_caffeine_20270101",
+          "title": "國健署：孕婦飲食一般飲食原則",
+          "url": "https://mammy.hpa.gov.tw/Articles/16/1917",
+          "claim": "孕期每日咖啡因建議不超過200毫克，個別情況詢問醫師。",
+          "supporting_passage": "編者摘要（非逐字引文）：孕期每日咖啡因建議不超過200毫克，個別情況詢問醫師。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "ntuh_sleep_center_hygiene_20270101",
+          "title": "臺大醫院睡眠中心：良好睡眠的睡眠習慣",
+          "url": "https://health.hpa.gov.tw/common/Download.ashx?f=b3cc6a06-bd4c-4350-8a86-873b928d28ba.pdf&o=sleep.pdf",
+          "claim": "睡眠日誌、規律作息、安靜遮光與夜班白天睡眠可依工作時間調整；睡前避免咖啡因。",
+          "supporting_passage": "編者摘要（非逐字引文）：睡眠日誌、規律作息、安靜遮光與夜班白天睡眠可依工作時間調整；睡前避免咖啡因。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "睡眠醫學"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-03-004.json",
+      "review_sha256": "680a42ecf578caf8570589eca1ca1169174391b1f9e462a427507b34872f8f9b",
+      "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+      "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
+      "source_reviewed_sha256": "cb8b4c81e26d335e63f5975f6f57eabf5e4aa7249ede9e53573c19191f84cd9d"
+    },
+    {
+      "id": "TW-06-010",
+      "title": "滋補品與保健食品先核對成分及用藥",
+      "before_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
+      "after_sha256": "41f48a2158d38cae5bae17f1aca4e95ab7b4e681d6f13284b82f18f528c0556e",
+      "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "b938b24da0d7eef0d4de85571bff0014cfedfcf6f40568c16199d91c5259da60",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
+      "reviewed_at": "2027-01-01",
+      "review_due_at": "2027-04-01",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依台灣通勤、輪班、就醫及食品管理情境核對。",
+      "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
+      "changes": "核對許可與宣稱界線，明確區分紅麴產品和降血脂藥交互作用。",
+      "source_ids": [
+        "health_food_law_20270101",
+        "health_food_history_20270101",
+        "fda_red_yeast_20270101",
+        "ntuh_red_yeast_20270101"
+      ],
+      "previous_source_ids": [
+        "risk_supp_interaction"
+      ],
+      "new_source_ids": [
+        "health_food_law_20270101",
+        "health_food_history_20270101",
+        "fda_red_yeast_20270101",
+        "ntuh_red_yeast_20270101"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "risk_supp_interaction",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "health_food_law_20270101",
+            "health_food_history_20270101",
+            "fda_red_yeast_20270101"
+          ],
+          "prior_source_sha256": "4c6d2179eccb34386f75f425cee1df2d9c06ade8d569a633d87177c619033dec"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "health_food_law_20270101",
+          "title": "全國法規資料庫：健康食品管理法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040012",
+          "claim": "第2、6、7、13、14條規範健康食品許可、標示與宣稱範圍；不得宣稱醫療效能。",
+          "supporting_passage": "編者摘要（非逐字引文）：第2、6、7、13、14條規範健康食品許可、標示與宣稱範圍；不得宣稱醫療效能。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "health_food_history_20270101",
+          "title": "全國法規資料庫：健康食品管理法沿革",
+          "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040012",
+          "claim": "1999年2月3日公布全文，公布後六個月施行；2006年5月17日修正第2、3、14條。",
+          "supporting_passage": "編者摘要（非逐字引文）：1999年2月3日公布全文，公布後六個月施行；2006年5月17日修正第2、3、14條。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "fda_red_yeast_20270101",
+          "title": "食藥署：降血脂藥與紅麴併用",
+          "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=24158",
+          "claim": "含紅麴菌素產品與 statin 或 fibrate 類藥物併用可能增加肌肉痠痛及無力風險，應先與醫師討論。",
+          "supporting_passage": "編者摘要（非逐字引文）：含紅麴菌素產品與 statin 或 fibrate 類藥物併用可能增加肌肉痠痛及無力風險，應先與醫師討論。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "ntuh_red_yeast_20270101",
+          "title": "臺大醫院藥劑部：降血脂藥與紅麴保健食品",
+          "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no197/%E7%94%A8%E8%97%A5FAQ_No197.pdf",
+          "claim": "紅麴與 statin 併服可能增加副作用，出現肌肉疼痛或無力時應立即停用並就醫。",
+          "supporting_passage": "編者摘要（非逐字引文）：紅麴與 statin 併服可能增加副作用，出現肌肉疼痛或無力時應立即停用並就醫。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教資料，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "health_food_history_20270101",
+          "published_at": "1999-02-03",
+          "effective_at": "1999-08-03",
+          "scope": "原法公布後六個月施行；第2及14條另於2006年修正，適用現行條文。"
+        }
+      ],
+      "limits": [
+        "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-010.json",
+      "review_sha256": "a11debcadd8e808b0dbfda6a0c3d84c548da1f39d8c4b8031abb502d6ef95893",
+      "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+      "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
+      "source_reviewed_sha256": "41f48a2158d38cae5bae17f1aca4e95ab7b4e681d6f13284b82f18f528c0556e"
+    },
+    {
+      "id": "TW-06-014",
+      "title": "飲水量依生活與健康狀況調整",
+      "before_sha256": "d5b40d0e8177bef95e446cd0193e306a3a802a5f33739d3a9cae93d8198c472b",
+      "after_sha256": "aa67950ed2785fab7e0158f911d650ba4e17469ecd7640d3529e3b2cb2f67489",
+      "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "501c8fd0b3c0d56d8323d536454d562707a5f3e7ffef7e03b246556c404ab77b",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "d5b40d0e8177bef95e446cd0193e306a3a802a5f33739d3a9cae93d8198c472b",
+      "reviewed_at": "2027-01-01",
+      "review_due_at": "2027-04-01",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依台灣通勤、輪班、就醫及食品管理情境核對。",
+      "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
+      "changes": "區分一般飲水與心腎疾病限水，補上運動補水及緊急求援。",
+      "source_ids": [
+        "ntuh_water_20270101",
+        "vghtpe_exercise_water_20270101"
+      ],
+      "previous_source_ids": [
+        "eh_water",
+        "eh_sodium"
+      ],
+      "new_source_ids": [
+        "ntuh_water_20270101",
+        "vghtpe_exercise_water_20270101"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "eh_water",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "ntuh_water_20270101",
+            "vghtpe_exercise_water_20270101"
+          ],
+          "prior_source_sha256": "a116288164bffdf51b1e3fb526620437439dd10c1476258dd9c597e9301b2053"
+        },
+        {
+          "id": "eh_sodium",
+          "disposition": "replaced",
+          "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+          "replacement_ids": [
+            "ntuh_water_20270101",
+            "vghtpe_exercise_water_20270101"
+          ],
+          "prior_source_sha256": "a9a40122c3111152139224a03635bad542f71e423e819360eae7d7955a705640"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "ntuh_water_20270101",
+          "title": "臺大醫院：水分控制飲食",
+          "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no191/%E6%B0%B4%E5%88%86%E6%8E%A7%E5%88%B6%E9%A3%B2%E9%A3%9F.pdf",
+          "claim": "水分含飲料及食物，需求依疾病與環境調整；限水量依醫囑，部分心衰竭及晚期腎病患者需控制。",
+          "supporting_passage": "編者摘要（非逐字引文）：水分含飲料及食物，需求依疾病與環境調整；限水量依醫囑，部分心衰竭及晚期腎病患者需控制。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        },
+        {
+          "source_id": "vghtpe_exercise_water_20270101",
+          "title": "臺北榮總營養部：運動水分與電解質補給",
+          "url": "https://wd.vghtpe.gov.tw/nutr/files/%E9%81%8B%E5%8B%95%E7%87%9F%E9%A4%8A%E7%B3%BB%E5%88%97_%E6%B0%B4%E5%88%86%E9%9B%BB%E8%A7%A3%E8%B3%AA.pdf",
+          "claim": "運動大量補充白開水可能降低血鈉；流汗量因活動、環境與個人而異。",
+          "supporting_passage": "編者摘要（非逐字引文）：運動大量補充白開水可能降低血鈉；流汗量因活動、環境與個人而異。",
+          "accessed_at": "2027-01-01",
+          "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-014.json",
+      "review_sha256": "7dd0c1cf4f75e3121c4177670c96dc5afbb3f1d5d3bcd7ed8eb337da8d3c368b",
+      "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+      "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
+      "source_reviewed_sha256": "aa67950ed2785fab7e0158f911d650ba4e17469ecd7640d3529e3b2cb2f67489"
     }
   ],
   "reader_copy_cleanups": [

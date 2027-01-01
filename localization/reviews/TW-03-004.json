@@ -2,60 +2,61 @@
   "id": "TW-03-004",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-01",
+  "review_due_at": "2027-04-01",
   "target_path": "locales/zh-TW/book/ch03/TW-03-004.md",
-  "target_sha256": "e2b09b347d386d228329cad5d95fe4b48ca9ed51a9833241518579a474c9effc",
-  "source_reviewed_sha256": "e2b09b347d386d228329cad5d95fe4b48ca9ed51a9833241518579a474c9effc",
-  "before_sha256": null,
-  "after_sha256": "e2b09b347d386d228329cad5d95fe4b48ca9ed51a9833241518579a474c9effc",
-  "source_bundle_path": "localization/tw-edition/sources/sleep-routines-20261220.json",
-  "source_bundle_sha256": "973d65e3d52d29564cb57718a6387d7deb8f7a8b29f1fd290d16e05369d6a3b8",
+  "target_sha256": "cb8b4c81e26d335e63f5975f6f57eabf5e4aa7249ede9e53573c19191f84cd9d",
+  "source_reviewed_sha256": "cb8b4c81e26d335e63f5975f6f57eabf5e4aa7249ede9e53573c19191f84cd9d",
+  "before_sha256": "e2b09b347d386d228329cad5d95fe4b48ca9ed51a9833241518579a474c9effc",
+  "after_sha256": "cb8b4c81e26d335e63f5975f6f57eabf5e4aa7249ede9e53573c19191f84cd9d",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+  "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
   "source_checks": [
     {
-      "source_id": "routine_caffeine",
-      "title": "高雄市衛生局：留意飲品咖啡因含量",
-      "url": "https://www.fda.gov.tw/TC/csmnewsContent.aspx?id=t623961&mid=267",
-      "claim": "咖啡、茶及能量飲含咖啡因，攝取過量可能心悸或影響睡眠，敏感度因人而異。",
-      "supporting_passage": "編者摘要：咖啡、茶及能量飲含咖啡因，攝取過量可能心悸或影響睡眠，敏感度因人而異。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "source_id": "fda_coffee_20270101",
+      "title": "食藥署：咖啡聰明選，安心喝",
+      "url": "https://www.fda.gov.tw/tc/siteListContent.aspx?id=51249&sid=13694",
+      "claim": "過量咖啡因可能引起心悸及失眠；攝取量需考量個人耐受性與作息。",
+      "supporting_passage": "編者摘要（非逐字引文）：過量咖啡因可能引起心悸及失眠；攝取量需考量個人耐受性與作息。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
     },
     {
-      "source_id": "routine_pregnancy",
+      "source_id": "hpa_preg_caffeine_20270101",
       "title": "國健署：孕婦飲食一般飲食原則",
       "url": "https://mammy.hpa.gov.tw/Articles/16/1917",
-      "claim": "孕婦每日咖啡因建議不超過200毫克，個別情況應詢問醫師。",
-      "supporting_passage": "編者摘要：孕婦每日咖啡因建議不超過200毫克，個別情況應詢問醫師。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "claim": "孕期每日咖啡因建議不超過200毫克，個別情況詢問醫師。",
+      "supporting_passage": "編者摘要（非逐字引文）：孕期每日咖啡因建議不超過200毫克，個別情況詢問醫師。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
     },
     {
-      "source_id": "routine_ntuh",
-      "title": "臺大醫院：失眠怎麼辦",
-      "url": "https://epaper.ntuh.gov.tw/health/202301/project_2.html",
-      "claim": "規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
-      "supporting_passage": "編者摘要：規律作息、減少睡前螢幕與咖啡因可作為睡眠衛生措施，持續失眠應就醫評估。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "source_id": "ntuh_sleep_center_hygiene_20270101",
+      "title": "臺大醫院睡眠中心：良好睡眠的睡眠習慣",
+      "url": "https://health.hpa.gov.tw/common/Download.ashx?f=b3cc6a06-bd4c-4350-8a86-873b928d28ba.pdf&o=sleep.pdf",
+      "claim": "睡眠日誌、規律作息、安靜遮光與夜班白天睡眠可依工作時間調整；睡前避免咖啡因。",
+      "supporting_passage": "編者摘要（非逐字引文）：睡眠日誌、規律作息、安靜遮光與夜班白天睡眠可依工作時間調整；睡前避免咖啡因。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
     }
   ],
-  "localization_changes": "依台灣輪班、通勤及就醫情境獨立撰寫。",
-  "review_method": "核對睡眠衛教、疲勞駕駛及咖啡因適用範圍。",
+  "localization_changes": "補充標示、漸進減量與孕期總量，保留依睡眠時間調整的原題。",
+  "review_method": "重讀原題與現行正文，核對公開來源及適用界線。",
   "limits": [
-    "個人睡眠需求不同，醫療評估需由專業人員進行。"
+    "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "83b0c96f4f06453a974342aa9d8c8dcdd9ca74d178668cf9c3cc314e3947ef34",
   "source_ids": [
-    "routine_caffeine",
-    "routine_pregnancy",
-    "routine_ntuh"
+    "fda_coffee_20270101",
+    "hpa_preg_caffeine_20270101",
+    "ntuh_sleep_center_hygiene_20270101"
   ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療專業審閱。"
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -79,9 +80,50 @@
   },
   "cost_time_benefit_assessment": "睡眠紀錄及作息調整通常不需額外購買工具，門診費用依院所及給付條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇為睡眠衛教，未引用法律規定。",
+    "checked_at": "2027-01-01",
+    "assessment": "本篇未引用特定法規條文。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+  "prior_review_sha256": "b234b6fcf72d2550d78dde182f8c14ec8548bd1e2ba90e6a32cd2e8d14dc48ed",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "e2b09b347d386d228329cad5d95fe4b48ca9ed51a9833241518579a474c9effc",
+  "retired_sources": [
+    {
+      "id": "routine_caffeine",
+      "disposition": "replaced",
+      "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+      "replacement_ids": [
+        "fda_coffee_20270101",
+        "hpa_preg_caffeine_20270101",
+        "ntuh_sleep_center_hygiene_20270101"
+      ],
+      "prior_source_sha256": "09b271e77a756d8bc7684d1282350ce54497692f0f635c0ccf7f34d7acad673f"
+    },
+    {
+      "id": "routine_pregnancy",
+      "disposition": "replaced",
+      "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+      "replacement_ids": [
+        "fda_coffee_20270101",
+        "hpa_preg_caffeine_20270101",
+        "ntuh_sleep_center_hygiene_20270101"
+      ],
+      "prior_source_sha256": "4986a0e042f2c5a46fac954769300241d2b51c557c90cf472b340c39f15b7617"
+    },
+    {
+      "id": "routine_ntuh",
+      "disposition": "replaced",
+      "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+      "replacement_ids": [
+        "fda_coffee_20270101",
+        "hpa_preg_caffeine_20270101",
+        "ntuh_sleep_center_hygiene_20270101"
+      ],
+      "prior_source_sha256": "4317a9fb1a543844235f08a0d6f918cd2cc021c1c43ba078200460592937dc88"
+    }
+  ],
+  "legal_temporal_checks": []
 }

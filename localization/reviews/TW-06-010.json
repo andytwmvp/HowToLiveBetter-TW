@@ -2,40 +2,71 @@
   "id": "TW-06-010",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-01",
+  "review_due_at": "2027-04-01",
   "target_path": "locales/zh-TW/book/ch06/TW-06-010.md",
-  "target_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
-  "source_reviewed_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
-  "before_sha256": null,
-  "after_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
-  "source_bundle_path": "localization/tw-edition/sources/weight-nutrition-20261220.json",
-  "source_bundle_sha256": "8055439a8538e2cc198ec9033e116d094853a0a527f4255a6cb8a43572416fff",
+  "target_sha256": "41f48a2158d38cae5bae17f1aca4e95ab7b4e681d6f13284b82f18f528c0556e",
+  "source_reviewed_sha256": "41f48a2158d38cae5bae17f1aca4e95ab7b4e681d6f13284b82f18f528c0556e",
+  "before_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
+  "after_sha256": "41f48a2158d38cae5bae17f1aca4e95ab7b4e681d6f13284b82f18f528c0556e",
+  "source_bundle_path": "localization/tw-edition/sources/sleep-supplements-water-20270101.json",
+  "source_bundle_sha256": "06ebbc440acf13494ce39e98cb52804a684fdea8bf0ae2ca21935047c0060a22",
   "source_checks": [
     {
-      "source_id": "risk_supp_interaction",
-      "title": "食藥署：食品藥品交互作用與濃縮紅麴",
-      "url": "https://www.fda.gov.tw/TC/siteListContent.aspx?id=51084",
-      "claim": "2018-05-17發布、2026-06-17維護；食品不替代藥品、交互作用須個別核對，濃縮產品不等於一般紅麴食品；未採網站未讀底層文獻。",
-      "supporting_passage": "編者摘要：2018-05-17發布、2026-06-17維護；食品不替代藥品、交互作用須個別核對，濃縮產品不等於一般紅麴食品；未採網站未讀底層文獻。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱研究或主管機關資料，核對適用對象。"
+      "source_id": "health_food_law_20270101",
+      "title": "全國法規資料庫：健康食品管理法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040012",
+      "claim": "第2、6、7、13、14條規範健康食品許可、標示與宣稱範圍；不得宣稱醫療效能。",
+      "supporting_passage": "編者摘要（非逐字引文）：第2、6、7、13、14條規範健康食品許可、標示與宣稱範圍；不得宣稱醫療效能。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+    },
+    {
+      "source_id": "health_food_history_20270101",
+      "title": "全國法規資料庫：健康食品管理法沿革",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0040012",
+      "claim": "1999年2月3日公布全文，公布後六個月施行；2006年5月17日修正第2、3、14條。",
+      "supporting_passage": "編者摘要（非逐字引文）：1999年2月3日公布全文，公布後六個月施行；2006年5月17日修正第2、3、14條。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+    },
+    {
+      "source_id": "fda_red_yeast_20270101",
+      "title": "食藥署：降血脂藥與紅麴併用",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&id=24158",
+      "claim": "含紅麴菌素產品與 statin 或 fibrate 類藥物併用可能增加肌肉痠痛及無力風險，應先與醫師討論。",
+      "supporting_passage": "編者摘要（非逐字引文）：含紅麴菌素產品與 statin 或 fibrate 類藥物併用可能增加肌肉痠痛及無力風險，應先與醫師討論。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教或法規頁面及可取得之內容，核對適用範圍。"
+    },
+    {
+      "source_id": "ntuh_red_yeast_20270101",
+      "title": "臺大醫院藥劑部：降血脂藥與紅麴保健食品",
+      "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no197/%E7%94%A8%E8%97%A5FAQ_No197.pdf",
+      "claim": "紅麴與 statin 併服可能增加副作用，出現肌肉疼痛或無力時應立即停用並就醫。",
+      "supporting_passage": "編者摘要（非逐字引文）：紅麴與 statin 併服可能增加副作用，出現肌肉疼痛或無力時應立即停用並就醫。",
+      "accessed_at": "2027-01-01",
+      "retrieval_method": "查閱公開衛教資料，核對適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活與就醫情境獨立撰寫。",
-  "review_method": "核對來源與適用範圍。",
+  "localization_changes": "核對許可與宣稱界線，明確區分紅麴產品和降血脂藥交互作用。",
+  "review_method": "重讀原題與現行正文，核對公開來源及適用界線。",
   "limits": [
-    "個人醫療需求須由醫療人員評估。"
+    "個人睡眠、用藥或水分需求須依健康狀況由醫療人員評估。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "e4ce445c70340582fa889cf6fd5bdb1f5866834a31dbf251abbd51cc48e84482",
   "source_ids": [
-    "risk_supp_interaction"
+    "health_food_law_20270101",
+    "health_food_history_20270101",
+    "fda_red_yeast_20270101",
+    "ntuh_red_yeast_20270101"
   ],
-  "frequency_assessment": "未取得可代表台灣個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境一致的全臺事件數及適用人口分母；衛教建議不是發生率，不推估個人風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待醫療或相關專業審閱。"
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -59,9 +90,35 @@
   },
   "cost_time_benefit_assessment": "費用與時間依產品、院所及個人條件確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "本篇未引用特定法規條文。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+    "checked_at": "2027-01-01",
+    "assessment": "健康食品管理法第2、6、7、13、14條及沿革。",
+    "promulgated_at": "1999-02-03",
+    "effective_at": "1999-08-03"
+  },
+  "prior_revision": "7c5da1cef2b495aed8fb78257ee77e1878c3ffac",
+  "prior_review_sha256": "b938b24da0d7eef0d4de85571bff0014cfedfcf6f40568c16199d91c5259da60",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "61625fdb0358b658c61690dce8319779d77c6326d8b3d94f6bcee431f264f10b",
+  "retired_sources": [
+    {
+      "id": "risk_supp_interaction",
+      "disposition": "replaced",
+      "reason": "改用可核對具體主張的現行來源，保留原來源供歷史追溯。",
+      "replacement_ids": [
+        "health_food_law_20270101",
+        "health_food_history_20270101",
+        "fda_red_yeast_20270101"
+      ],
+      "prior_source_sha256": "4c6d2179eccb34386f75f425cee1df2d9c06ade8d569a633d87177c619033dec"
+    }
+  ],
+  "legal_temporal_checks": [
+    {
+      "source_id": "health_food_history_20270101",
+      "published_at": "1999-02-03",
+      "effective_at": "1999-08-03",
+      "scope": "原法公布後六個月施行；第2及14條另於2006年修正，適用現行條文。"
+    }
+  ]
 }
