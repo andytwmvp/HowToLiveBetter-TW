@@ -112965,6 +112965,572 @@
       "source_bundle_path": "localization/tw-edition/sources/marriage-children-rights-20261231.json",
       "source_bundle_sha256": "b2b5029f186f602c9c0c16d532a0ee890f9dfd3b2b2869376f30eeb3a5d6ab07",
       "source_reviewed_sha256": "b668c8af197eed7aaa94b20316e86358fdbfaa543603038fac62e766fc42fd09"
+    },
+    {
+      "id": "TW-10-007",
+      "title": "讀懂結婚與離婚統計的分母",
+      "before_sha256": "f07a53c0373b02237dcee2dff2c5a2c7cfc61ffddd49e2616e7125f44088d02b",
+      "after_sha256": "6225f3922c7dfa3e904a1b4f8964ec8a86933ca2495ae9ad25007dd32157e4ff",
+      "prior_revision": "851d7bf096eb9c85ff75e3bf06a22d3f61169d9c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "9cd34e2bf481a125a7f7dff30f1bb47f8108f3776760f8620dc9e6616ea981a7",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "f07a53c0373b02237dcee2dff2c5a2c7cfc61ffddd49e2616e7125f44088d02b",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "核對全國登記數及事件日期，區分世代與個人機率。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "核對全國登記數及事件日期，區分世代與個人機率。",
+      "source_ids": [
+        "moi_marriage_table_20261231",
+        "tw10_marriage_stats_20261227",
+        "tw10_divorce_stats_20261227"
+      ],
+      "previous_source_ids": [
+        "tw10_marriage_stats_20261227",
+        "tw10_divorce_stats_20261227"
+      ],
+      "new_source_ids": [
+        "moi_marriage_table_20261231"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw10_marriage_stats_20261227",
+        "tw10_divorce_stats_20261227"
+      ],
+      "source_checks": [
+        {
+          "source_id": "moi_marriage_table_20261231",
+          "title": "內政部：結婚登記對數統計表",
+          "url": "https://statis.moi.gov.tw/micst/webMain.aspx?funid=c0140101&sys=220",
+          "claim": "114年全國結婚登記104,376對；為行政登記數。",
+          "supporting_passage": "編者摘要（非逐字引文）：114年全國結婚登記104,376對；為行政登記數。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_marriage_stats_20261227",
+          "title": "內政部：114年結婚登記概況",
+          "url": "https://www.moi.gov.tw/News_Content.aspx?n=9&s=339254&sms=9009",
+          "claim": "114年結婚登記104,376對，粗結婚率4.5‰。",
+          "supporting_passage": "編者摘要（非逐字引文）：114年結婚登記104,376對，粗結婚率4.5‰。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_divorce_stats_20261227",
+          "title": "內政部：114年離婚及終止結婚概況",
+          "url": "https://www.moi.gov.tw/news_content.aspx?n=9&s=341050&sms=9009",
+          "claim": "114年離婚或終止結婚52,140對，當年結離比不能代表一段婚姻的離婚機率。",
+          "supporting_passage": "編者摘要（非逐字引文）：114年離婚或終止結婚52,140對，當年結離比不能代表一段婚姻的離婚機率。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "全國結婚登記",
+          "value": 104376,
+          "unit": "對",
+          "period": "2025年",
+          "geographic_scope": "臺灣全國",
+          "population": "戶政結婚登記",
+          "numerator": "104,376對結婚登記",
+          "denominator": "事件數無分母；粗結婚率以年中人口為分母",
+          "event_definition": "戶政結婚登記對數",
+          "data_type": "戶籍行政統計",
+          "limitations": "登記數不含未登記伴侶，不能與當年離婚數組成世代離婚機率。",
+          "source_ids": [
+            "moi_marriage_table_20261231",
+            "tw10_marriage_stats_20261227"
+          ],
+          "accessed_at": "2026-12-31"
+        },
+        {
+          "topic": "全國離婚或終止結婚",
+          "value": 52140,
+          "unit": "對",
+          "period": "2025年",
+          "geographic_scope": "臺灣全國",
+          "population": "按發生日期統計的離婚及終止結婚案件",
+          "numerator": "52,140對",
+          "denominator": "事件數無分母；婚齡中位數以當年終止案件為對象",
+          "event_definition": "離婚或終止結婚對數",
+          "data_type": "戶籍行政統計",
+          "limitations": "與當年結婚者非同一世代；婚齡中位數8.4年只描述當年終止案件。",
+          "source_ids": [
+            "tw10_divorce_stats_20261227"
+          ],
+          "accessed_at": "2026-12-31"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-007.json",
+      "review_sha256": "cb6bb4cbde5beb3b393654bc3d1a3adf11551993c27f7050732b70005fdbba6a",
+      "source_bundle_path": "localization/tw-edition/sources/relationship-evidence-20261231.json",
+      "source_bundle_sha256": "a73dc6a6ae06b933a7a54ee4cfd0942645bbdf61396b3420f7e690743cd029e5",
+      "source_reviewed_sha256": "6225f3922c7dfa3e904a1b4f8964ec8a86933ca2495ae9ad25007dd32157e4ff"
+    },
+    {
+      "id": "TW-10-008",
+      "title": "婚姻與健康研究要看關聯和限制",
+      "before_sha256": "e91756d09951ff062ff1dca19116c14ec0d8a7befbe234f664ad6afec2dcb891",
+      "after_sha256": "fe38d9c84da1841ef7348ed1062fa10ee19f9c3f2f3aa7843089bbbe83009983",
+      "prior_revision": "851d7bf096eb9c85ff75e3bf06a22d3f61169d9c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "7130767f3207397c2cd634340a4a83480a5165af93db202fcaf78bf7253fd038",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "e91756d09951ff062ff1dca19116c14ec0d8a7befbe234f664ad6afec2dcb891",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "保留婚姻健康研究，釐清觀察研究及求助界線。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "保留婚姻健康研究，釐清觀察研究及求助界線。",
+      "source_ids": [
+        "tw10_marriage_mortality_2011",
+        "tw10_domestic_help"
+      ],
+      "previous_source_ids": [
+        "tw10_marriage_mortality_2011"
+      ],
+      "new_source_ids": [
+        "tw10_domestic_help"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw10_marriage_mortality_2011"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_marriage_mortality_2011",
+          "title": "Roelfs等：未婚者死亡風險統合分析",
+          "url": "https://academic.oup.com/aje/article-abstract/174/4/379/137060",
+          "claim": "研究發現從未結婚與死亡風險有統計關聯，無法據此推論結婚能延壽。",
+          "supporting_passage": "編者摘要（非逐字引文）：研究發現從未結婚與死亡風險有統計關聯，無法據此推論結婚能延壽。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_domestic_help",
+          "title": "衛福部：家庭暴力求助管道",
+          "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+          "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "未婚者全死因死亡風險統合分析",
+          "value": "95篇出版品、641個風險估計",
+          "unit": "出版品與風險估計數",
+          "period": "2011年發表",
+          "geographic_scope": "國際研究，非臺灣代表性樣本",
+          "population": "從未結婚者與當時已婚者",
+          "numerator": "各研究死亡事件，摘要未提供可合併的事件數",
+          "denominator": "各研究追蹤人口與時間不同，無臺灣個人風險分母",
+          "event_definition": "全死因死亡之相對風險估計",
+          "data_type": "觀察研究統合分析",
+          "limitations": "研究間年齡、健康及追蹤方式不同，可能有選擇與混雜偏差，不能推論因果或延壽年數。",
+          "source_ids": [
+            "tw10_marriage_mortality_2011"
+          ],
+          "accessed_at": "2026-12-31"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-008.json",
+      "review_sha256": "1719f1263d10db1a2492927943f1c09af23e195bd6807a7daf30e5386e6835dc",
+      "source_bundle_path": "localization/tw-edition/sources/relationship-evidence-20261231.json",
+      "source_bundle_sha256": "a73dc6a6ae06b933a7a54ee4cfd0942645bbdf61396b3420f7e690743cd029e5",
+      "source_reviewed_sha256": "fe38d9c84da1841ef7348ed1062fa10ee19f9c3f2f3aa7843089bbbe83009983"
+    },
+    {
+      "id": "TW-10-017",
+      "title": "伴侶衝突先顧安全再談溝通",
+      "before_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
+      "after_sha256": "74b58dfbc9132979b9ff18a526e66baeaf97145fce345c1e7c6f58ded60ccdf7",
+      "prior_revision": "851d7bf096eb9c85ff75e3bf06a22d3f61169d9c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "64647e5bb43b235742137582ebe47071fc001329da2c989a8a24c6688b5162bf",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "448470ecbf6ee79ad2d8c2149e5844382b7f8735af52e509fa889da061b45cae",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充實驗傷口研究範圍與暴力求助分流。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充實驗傷口研究範圍與暴力求助分流。",
+      "source_ids": [
+        "tw10_quality_health_2014",
+        "tw10_wound_conflict_2005",
+        "justice_113",
+        "tw10_domestic_help"
+      ],
+      "previous_source_ids": [
+        "tw10_quality_health_2014",
+        "tw10_wound_conflict_2005",
+        "justice_113"
+      ],
+      "new_source_ids": [
+        "tw10_domestic_help"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw10_quality_health_2014",
+        "tw10_wound_conflict_2005",
+        "justice_113"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_quality_health_2014",
+          "title": "Robles等：婚姻品質與身體健康統合分析",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23527470/",
+          "claim": "婚姻品質與部分身體健康指標有小幅關聯，研究不能證明因果。",
+          "supporting_passage": "編者摘要（非逐字引文）：婚姻品質與部分身體健康指標有小幅關聯，研究不能證明因果。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_wound_conflict_2005",
+          "title": "Kiecolt-Glaser等：伴侶衝突與傷口癒合",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16330726/",
+          "claim": "小型實驗觀察到衝突後實驗傷口癒合較慢，不能推論每次爭吵的健康後果。",
+          "supporting_passage": "編者摘要（非逐字引文）：小型實驗觀察到衝突後實驗傷口癒合較慢，不能推論每次爭吵的健康後果。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "justice_113",
+          "title": "衛福部：113保護專線介紹",
+          "url": "https://dep.mohw.gov.tw/DOPS/cp-1183-6499-105.html",
+          "claim": "113提供全年無休保護諮詢，立即人身危險先撥110。",
+          "supporting_passage": "編者摘要（非逐字引文）：113提供全年無休保護諮詢，立即人身危險先撥110。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_domestic_help",
+          "title": "衛福部：家庭暴力求助管道",
+          "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+          "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "婚姻關係品質與身體健康統合分析",
+          "value": "126篇實證文章，超過72,000人",
+          "unit": "文章及研究參與者",
+          "period": "約50年研究，2014年發表",
+          "geographic_scope": "國際研究",
+          "population": "婚姻關係品質與身體健康研究參與者",
+          "numerator": "各研究健康結果不同，無共同事件數",
+          "denominator": "各研究樣本不同，無臺灣發生率分母",
+          "event_definition": "臨床、主觀及生物指標與關係品質的關聯",
+          "data_type": "統合分析",
+          "limitations": "指標與研究設計異質，關聯不代表因果。",
+          "source_ids": [
+            "tw10_quality_health_2014"
+          ],
+          "accessed_at": "2026-12-31"
+        },
+        {
+          "topic": "伴侶討論與實驗傷口癒合",
+          "value": 42,
+          "unit": "對健康夫妻",
+          "period": "2005年發表",
+          "geographic_scope": "美國單一研究場域",
+          "population": "自願參與的健康已婚夫妻",
+          "numerator": "無疾病事件數，測量實驗傷口癒合",
+          "denominator": "42對夫妻，非臺灣人口分母",
+          "event_definition": "支持性互動與衝突討論後的實驗傷口癒合比較",
+          "data_type": "交叉試驗",
+          "limitations": "小型志願樣本與實驗傷口不代表個人疾病或死亡風險。",
+          "source_ids": [
+            "tw10_wound_conflict_2005"
+          ],
+          "accessed_at": "2026-12-31"
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-017.json",
+      "review_sha256": "ea2057748571ab4e80d982010dfbaded29b524d418eaeffc425eb4df598a81ac",
+      "source_bundle_path": "localization/tw-edition/sources/relationship-evidence-20261231.json",
+      "source_bundle_sha256": "a73dc6a6ae06b933a7a54ee4cfd0942645bbdf61396b3420f7e690743cd029e5",
+      "source_reviewed_sha256": "74b58dfbc9132979b9ff18a526e66baeaf97145fce345c1e7c6f58ded60ccdf7"
+    },
+    {
+      "id": "TW-10-019",
+      "title": "進入婚姻前確認雙方意願與法律責任",
+      "before_sha256": "0683dfa592f8b7c0c079afd216e3175f6737af8d128fc04190363248ba67056e",
+      "after_sha256": "907c135ee0c22ed14be96ec0414945e9b2769437c18282bbdecd66335a72df26",
+      "prior_revision": "851d7bf096eb9c85ff75e3bf06a22d3f61169d9c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "543a689d871610b71316b6035c7495168e01b858905a23970b208988dbe633f0",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "0683dfa592f8b7c0c079afd216e3175f6737af8d128fc04190363248ba67056e",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充撤銷期間及同性婚姻準用規定。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充撤銷期間及同性婚姻準用規定。",
+      "source_ids": [
+        "civil_997_20261231",
+        "same_sex_10_20261231",
+        "tw10_family_procedure",
+        "tw10_domestic_help"
+      ],
+      "previous_source_ids": [
+        "tw11_civil",
+        "tw10_family_law",
+        "tw10_family_procedure"
+      ],
+      "new_source_ids": [
+        "civil_997_20261231",
+        "same_sex_10_20261231",
+        "tw10_domestic_help"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw11_civil",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_997_20261231",
+            "same_sex_10_20261231",
+            "tw10_family_procedure",
+            "tw10_domestic_help"
+          ],
+          "prior_source_sha256": "008a0607ac2304de22a8e13159c4243fb1433e496527e70a4d41084ef87f8a6e"
+        },
+        {
+          "id": "tw10_family_law",
+          "disposition": "replaced",
+          "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+          "replacement_ids": [
+            "civil_997_20261231",
+            "same_sex_10_20261231",
+            "tw10_family_procedure",
+            "tw10_domestic_help"
+          ],
+          "prior_source_sha256": "193cb5c06b6991250c546a115e2f31f923cf1403aaa7e7f834a52058585aaab4"
+        }
+      ],
+      "source_records_reused": [
+        "tw10_family_procedure"
+      ],
+      "source_checks": [
+        {
+          "source_id": "civil_997_20261231",
+          "title": "民法第997條：詐欺或脅迫結婚",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=997&pcode=B0000001",
+          "claim": "因詐欺或脅迫結婚者得於發現詐欺或脅迫終止後六個月內向法院請求撤銷。",
+          "supporting_passage": "編者摘要（非逐字引文）：因詐欺或脅迫結婚者得於發現詐欺或脅迫終止後六個月內向法院請求撤銷。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "same_sex_10_20261231",
+          "title": "司法院釋字第七四八號解釋施行法第10條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=10&pcode=B0000008",
+          "claim": "第二條關係撤銷要件及效力準用民法第996至998條。",
+          "supporting_passage": "編者摘要（非逐字引文）：第二條關係撤銷要件及效力準用民法第996至998條。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_family_procedure",
+          "title": "司法院：家事程序須知",
+          "url": "https://www.judicial.gov.tw/tw/cp-165-123027-1420b-1.html",
+          "claim": "說明家事調解與裁判程序及調解成立效力。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明家事調解與裁判程序及調解成立效力。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_domestic_help",
+          "title": "衛福部：家庭暴力求助管道",
+          "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+          "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "civil_997_20261231",
+          "published_at": null,
+          "effective_at": null,
+          "scope": "現行民法第997條；六個月自發現詐欺或脅迫終止起算。"
+        }
+      ],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-019.json",
+      "review_sha256": "71959adc86355ad367da93b886681a97f37f5ac65f0868d80b6cad2da1475fbc",
+      "source_bundle_path": "localization/tw-edition/sources/relationship-evidence-20261231.json",
+      "source_bundle_sha256": "a73dc6a6ae06b933a7a54ee4cfd0942645bbdf61396b3420f7e690743cd029e5",
+      "source_reviewed_sha256": "907c135ee0c22ed14be96ec0414945e9b2769437c18282bbdecd66335a72df26"
+    },
+    {
+      "id": "TW-10-020",
+      "title": "伴侶反覆衝突時先評估安全與諮商需求",
+      "before_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
+      "after_sha256": "5ed73a0ee427f3f9a27ee485b5cbd2b38f7cf8cc5ba3377f12f65d8f30c099aa",
+      "prior_revision": "851d7bf096eb9c85ff75e3bf06a22d3f61169d9c",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "0c23e84e007be0d46ba992d2f809554ba40cd18c25ea16b31c84f52d131c10f3",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
+      "reviewed_at": "2026-12-31",
+      "review_due_at": "2027-03-31",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "補充諮商目的及個別安全求助。",
+      "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
+      "changes": "補充諮商目的及個別安全求助。",
+      "source_ids": [
+        "tw10_counsel",
+        "tw10_domestic_help"
+      ],
+      "previous_source_ids": [
+        "tw10_counsel",
+        "tw10_domestic_help"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [
+        "tw10_counsel",
+        "tw10_domestic_help"
+      ],
+      "source_checks": [
+        {
+          "source_id": "tw10_counsel",
+          "title": "衛福部：婚姻諮商與家庭暴力",
+          "url": "https://dep.mohw.gov.tw/DOPS/cp-1160-7993-105.html",
+          "claim": "婚姻諮商可協助溝通，家庭暴力須先處理安全與保護。",
+          "supporting_passage": "編者摘要（非逐字引文）：婚姻諮商可協助溝通，家庭暴力須先處理安全與保護。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        },
+        {
+          "source_id": "tw10_domestic_help",
+          "title": "衛福部：家庭暴力求助管道",
+          "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
+          "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+          "accessed_at": "2026-12-31",
+          "retrieval_method": "直接核對主管機關條文或服務說明。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "unresolved_questions": [
+        "救濟資格、管轄與期限依送達及個案事實確認。",
+        "本次為公開資料查核，尚待獨立專業審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "status": "pending",
+        "scope": [
+          "法律及勞動權益實務"
+        ],
+        "reason": "尚待具資格人員獨立審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-020.json",
+      "review_sha256": "434c42c6655603215aa25f5d2c69879e96f6042d953ae56e8123d53e15ba5e9a",
+      "source_bundle_path": "localization/tw-edition/sources/relationship-evidence-20261231.json",
+      "source_bundle_sha256": "a73dc6a6ae06b933a7a54ee4cfd0942645bbdf61396b3420f7e690743cd029e5",
+      "source_reviewed_sha256": "5ed73a0ee427f3f9a27ee485b5cbd2b38f7cf8cc5ba3377f12f65d8f30c099aa"
     }
   ],
   "reader_copy_cleanups": [

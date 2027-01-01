@@ -1,40 +1,41 @@
 {
   "id": "TW-10-020",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch10/TW-10-020.md",
-  "target_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
-  "source_reviewed_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
-  "before_sha256": null,
-  "after_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
-  "source_bundle_path": "localization/tw-edition/sources/family-care-decisions-20261220.json",
-  "source_bundle_sha256": "f09ec365fa2b7e3cd85a3258551f1e8a633f1fec084f19fea8c64f6c16d4cf42",
+  "target_sha256": "5ed73a0ee427f3f9a27ee485b5cbd2b38f7cf8cc5ba3377f12f65d8f30c099aa",
+  "source_reviewed_sha256": "5ed73a0ee427f3f9a27ee485b5cbd2b38f7cf8cc5ba3377f12f65d8f30c099aa",
+  "before_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40",
+  "after_sha256": "5ed73a0ee427f3f9a27ee485b5cbd2b38f7cf8cc5ba3377f12f65d8f30c099aa",
+  "source_bundle_path": "localization/tw-edition/sources/relationship-evidence-20261231.json",
+  "source_bundle_sha256": "a73dc6a6ae06b933a7a54ee4cfd0942645bbdf61396b3420f7e690743cd029e5",
   "source_checks": [
     {
       "source_id": "tw10_counsel",
       "title": "衛福部：婚姻諮商與家庭暴力",
       "url": "https://dep.mohw.gov.tw/DOPS/cp-1160-7993-105.html",
       "claim": "婚姻諮商可協助溝通，家庭暴力須先處理安全與保護。",
-      "supporting_passage": "編者摘要：婚姻諮商可協助溝通，家庭暴力須先處理安全與保護。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：婚姻諮商可協助溝通，家庭暴力須先處理安全與保護。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw10_domestic_help",
       "title": "衛福部：家庭暴力求助管道",
       "url": "https://topics.mohw.gov.tw/SS/cp-4530-50098-204.html",
       "claim": "立即危險撥110，113提供保護諮詢、通報與轉介。",
-      "supporting_passage": "編者摘要：立即危險撥110，113提供保護諮詢、通報與轉介。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱來源，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：立即危險撥110，113提供保護諮詢、通報與轉介。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "補充諮商目的及個別安全求助。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個案法律責任須由相關專業人員確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "080e634ebd1b75388fd8cda8d2cc04830b096ba41d0ee17771e35e35858d275e",
@@ -42,19 +43,20 @@
     "tw10_counsel",
     "tw10_domestic_help"
   ],
-  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "相關法律與資訊安全專業"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": null,
@@ -69,9 +71,16 @@
   },
   "cost_time_benefit_assessment": "依服務及個案確認，未列固定費用。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依查閱日現行條文說明，個案須核對行為時法。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [],
+  "prior_revision": "851d7bf096eb9c85ff75e3bf06a22d3f61169d9c",
+  "prior_review_sha256": "0c23e84e007be0d46ba992d2f809554ba40cd18c25ea16b31c84f52d131c10f3",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "af61a8b386d1221f41cc89e51f01a631d98c5efc5cc62824c89f62b74c1b9e40"
 }
