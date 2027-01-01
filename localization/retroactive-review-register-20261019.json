@@ -115939,6 +115939,456 @@
       "source_bundle_path": "localization/tw-edition/sources/wildlife-rights-20270102.json",
       "source_bundle_sha256": "8ebd47f9feb0d36de058fa20598d3e8beabaca8168b37e56cffdef670c9477c0",
       "source_reviewed_sha256": "c2c629192e97a16332280895576c0ab0d7d59b5ebcfcedd360826e59f06822dc"
+    },
+    {
+      "id": "TW-06-026",
+      "title": "限時進食是否適合減重須看健康與作息",
+      "before_sha256": "7074b8ad176d5126f1641092eee52c8b572cacd2256fe50ce9e28bcec7e3130a",
+      "after_sha256": "6a77575e4191a7dc98e37846ed92d0c61211fbc3356930b5258eda3abd18f0bb",
+      "prior_revision": "2c5dbc2ee901e690d162572d67e411f3b502ca55",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d0fd37863c75289b5f83a179d598303f28ab017b32a808da46ab630364c76f9d",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "7074b8ad176d5126f1641092eee52c8b572cacd2256fe50ce9e28bcec7e3130a",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣外食、輪班及用藥時段可能影響可持續的進食方式。",
+      "frequency_assessment": "未取得可代表台灣限時進食者的低血糖發生率；試驗為體重變化，不能推算個人風險。",
+      "changes": "區分限時進食與嚴格限熱量斷食，補低血糖複測與緊急求援。",
+      "source_ids": [
+        "wn_time",
+        "wn_diabetes",
+        "wn_food",
+        "wn_hypo",
+        "hypoglycemia_hospital_20270102",
+        "pregnancy_nutrition_20270102",
+        "fasting_risk_20270102"
+      ],
+      "previous_source_ids": [
+        "wn_time",
+        "wn_diabetes",
+        "wn_food",
+        "wn_hypo"
+      ],
+      "new_source_ids": [
+        "hypoglycemia_hospital_20270102",
+        "pregnancy_nutrition_20270102",
+        "fasting_risk_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "wn_time",
+          "title": "NEJM：熱量限制與限時進食試驗",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35443107/",
+          "claim": "中國139名肥胖成人隨機分組，限時進食加熱量限制與單純熱量限制在12個月體重減輕差異未達統計顯著。",
+          "supporting_passage": "編者摘要（非逐字引文）：中國139名肥胖成人隨機分組，限時進食加熱量限制與單純熱量限制在12個月體重減輕差異未達統計顯著。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "wn_diabetes",
+          "title": "國民健康署：糖尿病與斷食風險",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=12339",
+          "claim": "國健署說明每週兩天大幅限熱量的斷食法可能使糖尿病患者低血糖，建議與醫療團隊討論。",
+          "supporting_passage": "編者摘要（非逐字引文）：國健署說明每週兩天大幅限熱量的斷食法可能使糖尿病患者低血糖，建議與醫療團隊討論。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "wn_food",
+          "title": "國民健康署：外食均衡飲食",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4687&pid=11680",
+          "claim": "外食可依我的餐盤原則搭配不同類食物。",
+          "supporting_passage": "編者摘要（非逐字引文）：外食可依我的餐盤原則搭配不同類食物。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "wn_hypo",
+          "title": "國民健康署：低血糖處理與運動",
+          "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=14279",
+          "claim": "低血糖可出現冒冷汗等症狀，能進食者可補充含醣食物，症狀未改善應送醫。",
+          "supporting_passage": "編者摘要（非逐字引文）：低血糖可出現冒冷汗等症狀，能進食者可補充含醣食物，症狀未改善應送醫。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "hypoglycemia_hospital_20270102",
+          "title": "高雄榮總：低血糖症狀與處理",
+          "url": "https://org.vghks.gov.tw/HE/pdf/7020014_1.pdf",
+          "claim": "意識清楚時補充約15克糖，15分鐘後複測；意識不清應立即送醫。",
+          "supporting_passage": "編者摘要（非逐字引文）：意識清楚時補充約15克糖，15分鐘後複測；意識不清應立即送醫。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "pregnancy_nutrition_20270102",
+          "title": "國健署：妊娠糖尿病與營養計畫",
+          "url": "https://mammy.hpa.gov.tw/Articles/14/1945",
+          "claim": "妊娠糖尿病飲食須依孕前BMI、孕期體重及血糖與營養師共同規劃。",
+          "supporting_passage": "編者摘要（非逐字引文）：妊娠糖尿病飲食須依孕前BMI、孕期體重及血糖與營養師共同規劃。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "fasting_risk_20270102",
+          "title": "Johns Hopkins Medicine：間歇性斷食適用限制",
+          "url": "https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work/",
+          "claim": "懷孕、哺乳、使用胰島素的第一型糖尿病及飲食障礙病史者不宜自行嘗試間歇性斷食。",
+          "supporting_passage": "編者摘要（非逐字引文）：懷孕、哺乳、使用胰島素的第一型糖尿病及飲食障礙病史者不宜自行嘗試間歇性斷食。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [
+        {
+          "topic": "限時進食與體重",
+          "value": "12個月平均變化負8.0與負6.3公斤，組間估計差負1.8公斤，95%信賴區間負4.0至0.4公斤",
+          "unit": "公斤",
+          "period": "2018至2021年收案，追蹤12個月",
+          "geographic_scope": "中國廣州",
+          "population": "139名肥胖成人隨機分組，118名完成12個月追蹤",
+          "numerator": "不適用，連續體重變化",
+          "denominator": "139名隨機分組者，非發生率分母",
+          "event_definition": "限時進食加熱量限制與單純熱量限制的體重變化",
+          "data_type": "隨機對照試驗",
+          "limitations": "研究未證實組間差異，信賴區間仍容許效益或無效，不能推算台灣個人效果。",
+          "source_ids": [
+            "wn_time"
+          ]
+        }
+      ],
+      "legal_temporal_checks": [],
+      "limits": [
+        "個別用藥、懷孕及飲食障礙風險須由醫療團隊評估。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "臨床醫療"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-06-026.json",
+      "review_sha256": "282a0c6dbb4ca722920a690751b8cae67986bf729ce59e43423aa870d45ef547",
+      "source_bundle_path": "localization/tw-edition/sources/nutrition-safety-20270102.json",
+      "source_bundle_sha256": "f440bab23c80c9928cad5387e50995ee28f927659a103a1a813dbd6652d54599",
+      "source_reviewed_sha256": "6a77575e4191a7dc98e37846ed92d0c61211fbc3356930b5258eda3abd18f0bb"
+    },
+    {
+      "id": "TW-03-012",
+      "title": "降低工作噪音並保留安全警訊",
+      "before_sha256": "e45b6861ee170fc314b3a5458895097649b1592a4b66ec562ce5b39ee4b796b9",
+      "after_sha256": "1b9d9521d755a93e7e0bfd1b9d217e8cbdfc3c38cef4eb0cbc436dcf43b18b83",
+      "prior_revision": "2c5dbc2ee901e690d162572d67e411f3b502ca55",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "681904815b7e75f780e6f7dc69725764b27cee387b611c1c517f0fb307fafb4e",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "e45b6861ee170fc314b3a5458895097649b1592a4b66ec562ce5b39ee4b796b9",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "開放式辦公室與機械作業的噪音來源及控制方式不同。",
+      "frequency_assessment": "分貝及暴露劑量為管理條件，不是聽損發生率；未取得對應台灣暴露分母。",
+      "changes": "補法定暴露條件、人數與防護措施，區分手機讀值與正式評估。",
+      "source_ids": [
+        "focus_noise",
+        "noise_rules_20270102"
+      ],
+      "previous_source_ids": [
+        "focus_noise",
+        "oshact"
+      ],
+      "new_source_ids": [
+        "noise_rules_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "oshact",
+          "replacement_ids": [
+            "noise_rules_20270102"
+          ],
+          "reason": "原來源範圍較廣，改用直接規範噪音暴露之條文；原物件保留。",
+          "prior_source_sha256": "2328d00a6c6505d9e79fcd65618f23e9b5c4ff5789a63f8a0b9c9e84693a7b93"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "focus_noise",
+          "title": "職安署：勞工聽力保護措施",
+          "url": "https://www.osha.gov.tw/48110/48417/48419/199587/post",
+          "claim": "噪音控制包括設備、流程及適當防音防護具，須兼顧溝通與安全。",
+          "supporting_passage": "編者摘要（非逐字引文）：噪音控制包括設備、流程及適當防音防護具，須兼顧溝通與安全。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "noise_rules_20270102",
+          "title": "職業安全衛生設施規則第300、300條之一",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+          "claim": "第300條規範噪音暴露與防音防護具；第300條之一規定超過85分貝或暴露劑量超過50%時的聽力保護措施。",
+          "supporting_passage": "編者摘要（非逐字引文）：第300條規範噪音暴露與防音防護具；第300條之一規定超過85分貝或暴露劑量超過50%時的聽力保護措施。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "noise_rules_20270102",
+          "published_at": "2014-07-01",
+          "effective_at": "2014-07-03",
+          "scope": "第300條之一增訂施行；2026-06-30修正未涉及第300條之一。"
+        }
+      ],
+      "limits": [
+        "實際暴露與防護效果須由職安專業人員評估。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "勞動與行政法律"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-03-012.json",
+      "review_sha256": "c02b8fb24052422d1a8266a9b0454418b8f095efb920f09a2e036549fa84589c",
+      "source_bundle_path": "localization/tw-edition/sources/nutrition-safety-20270102.json",
+      "source_bundle_sha256": "f440bab23c80c9928cad5387e50995ee28f927659a103a1a813dbd6652d54599",
+      "source_reviewed_sha256": "1b9d9521d755a93e7e0bfd1b9d217e8cbdfc3c38cef4eb0cbc436dcf43b18b83"
+    },
+    {
+      "id": "TW-10-004",
+      "title": "評估關係時留意安全與相處感受",
+      "before_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
+      "after_sha256": "8e373acad53f3b35c5884baac740b5f0cfb996d3c7f3016c5f05961311aa6744",
+      "prior_revision": "2c5dbc2ee901e690d162572d67e411f3b502ca55",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "1aab65ad247dc7a31ef4a71958b04f544f8553b4ee4fe0935508f8034e526887",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣未同居親密伴侶亦可能適用保護令，應以安全求助為優先。",
+      "frequency_assessment": "伴侶品質研究不能推算台灣家暴發生率；通報數受求助與通報機制影響。",
+      "changes": "補一次傷害也可求助、未同居伴侶適用年齡及保護令聲請界線。",
+      "source_ids": [
+        "tw10_quality_predictors_2020",
+        "justice_113",
+        "domestic_violence_law_20270102"
+      ],
+      "previous_source_ids": [
+        "tw10_quality_predictors_2020",
+        "justice_113"
+      ],
+      "new_source_ids": [
+        "domestic_violence_law_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw10_quality_predictors_2020",
+          "title": "Joel等：伴侶關係品質追蹤研究",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32719123/",
+          "claim": "自評的伴侶投入、感謝與衝突等和當下關係品質相關，變化較難預測。",
+          "supporting_passage": "編者摘要（非逐字引文）：自評的伴侶投入、感謝與衝突等和當下關係品質相關，變化較難預測。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "justice_113",
+          "title": "衛福部：113保護專線介紹",
+          "url": "https://dep.mohw.gov.tw/DOPS/cp-1183-6499-105.html",
+          "claim": "113提供全年無休保護諮詢，立即人身危險先撥110。",
+          "supporting_passage": "編者摘要（非逐字引文）：113提供全年無休保護諮詢，立即人身危險先撥110。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "domestic_violence_law_20270102",
+          "title": "家庭暴力防治法第10、11、63條之一",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071",
+          "claim": "第63條之一對年滿16歲且遭未同居親密伴侶身體或精神不法侵害者準用部分保護規定；第10、11條規範保護令聲請與管轄。",
+          "supporting_passage": "編者摘要（非逐字引文）：第63條之一對年滿16歲且遭未同居親密伴侶身體或精神不法侵害者準用部分保護規定；第10、11條規範保護令聲請與管轄。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "domestic_violence_law_20270102",
+          "published_at": "2023-12-06",
+          "effective_at": "2023-12-08",
+          "scope": "第63條之一於2015-02-04公布、2016-02-04施行；2023-12-06修正依中央法規標準法第13條於12-08生效。"
+        }
+      ],
+      "limits": [
+        "保護令適用與核發須由法院依個案判斷。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "心理、法律或統計依主題"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-10-004.json",
+      "review_sha256": "d4bd6e989b6a199b7ba324aa4c3658d4a4c451b8da0feeb37c26e3b515382b2f",
+      "source_bundle_path": "localization/tw-edition/sources/nutrition-safety-20270102.json",
+      "source_bundle_sha256": "f440bab23c80c9928cad5387e50995ee28f927659a103a1a813dbd6652d54599",
+      "source_reviewed_sha256": "8e373acad53f3b35c5884baac740b5f0cfb996d3c7f3016c5f05961311aa6744"
+    },
+    {
+      "id": "TW-32-006",
+      "title": "留遊學前與在學期間查詢安全資訊",
+      "before_sha256": "dd5bb8958554493fe5cad0fcbc2fbc0da98ffbbebce29aba3f5445b9c278d156",
+      "after_sha256": "5eb72fcd8d5007ec8f48bbf710e4ca7de93a67f0f439ccd866663a727788562f",
+      "prior_revision": "2c5dbc2ee901e690d162572d67e411f3b502ca55",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "81bd66dda3c781ccb7c1742de3701659e7cbbf2fc1796946f7389c57c0e9e575",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "dd5bb8958554493fe5cad0fcbc2fbc0da98ffbbebce29aba3f5445b9c278d156",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣留遊學生需同時確認當地急難服務、領事協助及役男出境規定。",
+      "frequency_assessment": "旅外通報數無留學生暴露人時分母，不能推算個人遇險率。",
+      "changes": "補領事緊急聯絡、警示與退費界線、役男申請文件及時間。",
+      "source_ids": [
+        "ss_safety",
+        "ss_imm",
+        "ss_boca",
+        "consular_hotline_20270102",
+        "travel_alert_20270102",
+        "conscription_exit_20270102"
+      ],
+      "previous_source_ids": [
+        "ss_safety",
+        "ss_imm",
+        "ss_boca"
+      ],
+      "new_source_ids": [
+        "consular_hotline_20270102",
+        "travel_alert_20270102",
+        "conscription_exit_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "ss_safety",
+          "title": "教育部：海外留遊學安全專區",
+          "url": "https://depart.moe.edu.tw/ED2500/Content_List.aspx?n=3EED9F890C6DD952",
+          "claim": "教育部提供海外留遊學安全資訊及相關資源。",
+          "supporting_passage": "編者摘要（非逐字引文）：教育部提供海外留遊學安全資訊及相關資源。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "ss_imm",
+          "title": "移民署：役男赴國外就學出境申請須知",
+          "url": "https://www.immigration.gov.tw/5385/7244/7250/7254/16054/16487/?ccms_cs=1",
+          "claim": "役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+          "supporting_passage": "編者摘要（非逐字引文）：役男出國就學及再出境須依身分、在學證明與核准程序辦理。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "ss_boca",
+          "title": "外交部領事事務局：旅外急難救助服務",
+          "url": "https://www.boca.gov.tw/fp-85-244-cdfdb-1.html",
+          "claim": "駐外館處提供旅外急難救助服務，實際協助範圍依規定。",
+          "supporting_passage": "編者摘要（非逐字引文）：駐外館處提供旅外急難救助服務，實際協助範圍依規定。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "consular_hotline_20270102",
+          "title": "領事事務局：旅外國人急難救助服務專線",
+          "url": "https://www.boca.gov.tw/fp-87-2121-7a5da-1.html",
+          "claim": "無法聯繫駐外館處的緊急情況可洽外交部緊急聯絡中心0800-085-095；國外撥+886-800-085-095可能須付國際電話費。",
+          "supporting_passage": "編者摘要（非逐字引文）：無法聯繫駐外館處的緊急情況可洽外交部緊急聯絡中心0800-085-095；國外撥+886-800-085-095可能須付國際電話費。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "travel_alert_20270102",
+          "title": "領事事務局：旅外安全資訊與旅遊警示",
+          "url": "https://www.boca.gov.tw/sp-trwa-list-1.html",
+          "claim": "旅遊警示供風險參考，區域及等級可能變動，與退費或保險理賠無必然關係。",
+          "supporting_passage": "編者摘要（非逐字引文）：旅遊警示供風險參考，區域及等級可能變動，與退費或保險理賠無必然關係。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "conscription_exit_20270102",
+          "title": "役男出境處理辦法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0040006",
+          "claim": "第2、4、5條規範役男出境、就學及再出境條件；第18條規定自發布日施行。",
+          "supporting_passage": "編者摘要（非逐字引文）：第2、4、5條規範役男出境、就學及再出境條件；第18條規定自發布日施行。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "conscription_exit_20270102",
+          "published_at": "2019-04-26",
+          "effective_at": "2019-04-28",
+          "scope": "第5條修正發布，第18條規定自發布日施行，依中央法規標準法第13條於第三日生效。"
+        }
+      ],
+      "limits": [
+        "申辦時間不含文件驗證；境外電話及出境核准依實際狀況確認。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "醫療或制度專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-32-006.json",
+      "review_sha256": "bf98dd16a03231c14d0c8bd1960653817cfbba6b720c12ea769861428d77a334",
+      "source_bundle_path": "localization/tw-edition/sources/nutrition-safety-20270102.json",
+      "source_bundle_sha256": "f440bab23c80c9928cad5387e50995ee28f927659a103a1a813dbd6652d54599",
+      "source_reviewed_sha256": "5eb72fcd8d5007ec8f48bbf710e4ca7de93a67f0f439ccd866663a727788562f"
     }
   ],
   "reader_copy_cleanups": [
