@@ -2,60 +2,90 @@
   "id": "TW-09-011",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch09/TW-09-011.md",
-  "target_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
-  "source_reviewed_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
-  "before_sha256": null,
-  "after_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
-  "source_bundle_path": "localization/tw-edition/sources/disaster-public-safety-20261220.json",
-  "source_bundle_sha256": "9c60b7bb5efbf1efae997d859fc469f6cc7ee907068a6385764135dfa9c9dc37",
+  "target_sha256": "ff3ac8c2ec447a4e02c2fecbbec2ff4a54a7f79c98cd1d2beaa2a691a2277e33",
+  "source_reviewed_sha256": "ff3ac8c2ec447a4e02c2fecbbec2ff4a54a7f79c98cd1d2beaa2a691a2277e33",
+  "before_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
+  "after_sha256": "ff3ac8c2ec447a4e02c2fecbbec2ff4a54a7f79c98cd1d2beaa2a691a2277e33",
+  "source_bundle_path": "localization/tw-edition/sources/car-drone-rights-20270102.json",
+  "source_bundle_sha256": "c322cfa07153994446daa4c2c48021de94354725034282275deeb0f5be3ce67a",
   "source_checks": [
     {
       "source_id": "tw09_drone_registration",
       "title": "民航局：遙控無人機註冊業務",
       "url": "https://www.caa.gov.tw/Article.aspx?a=3820&lang=1",
       "claim": "自然人所有最大起飛重量250公克以上等無人機須註冊並標明號碼，登記費每架50元。",
-      "supporting_passage": "編者摘要：自然人所有最大起飛重量250公克以上等無人機須註冊並標明號碼，登記費每架50元。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：自然人所有最大起飛重量250公克以上等無人機須註冊並標明號碼，登記費每架50元。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
     },
     {
       "source_id": "tw09_drone_operations",
       "title": "民航局：遙控無人機操作規範",
       "url": "https://www.caa.gov.tw/article.aspx?a=2430&lang=1",
       "claim": "民用航空法第99條之14規範高度、目視、夜間及人群上空等操作限制與申請例外。",
-      "supporting_passage": "編者摘要：民用航空法第99條之14規範高度、目視、夜間及人群上空等操作限制與申請例外。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：民用航空法第99條之14規範高度、目視、夜間及人群上空等操作限制與申請例外。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
     },
     {
       "source_id": "tw09_drone_map",
       "title": "民航局：遙控無人機管理資訊系統",
       "url": "https://drone.caa.gov.tw/Default/RedirectEGov",
       "claim": "可查詢活動區域及地方政府公告之禁止或限制區域。",
-      "supporting_passage": "編者摘要：可查詢活動區域及地方政府公告之禁止或限制區域。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱主管機關資料，核對具體主張與適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：可查詢活動區域及地方政府公告之禁止或限制區域。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+    },
+    {
+      "source_id": "caa_drone_law_20270102",
+      "title": "民用航空法第99條之9至之16",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090001",
+      "claim": "第99條之10至之14規定註冊、空域、操作證與操作限制；第99條之15規定損害責任。",
+      "supporting_passage": "編者摘要（非逐字引文）：第99條之10至之14規定註冊、空域、操作證與操作限制；第99條之15規定損害責任。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+    },
+    {
+      "source_id": "caa_drone_rules_20270102",
+      "title": "遙控無人機管理規則",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090083",
+      "claim": "第6、7、8、10、19、20條規定註冊、有效期限及操作證分類。",
+      "supporting_passage": "編者摘要（非逐字引文）：第6、7、8、10、19、20條規定註冊、有效期限及操作證分類。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+    },
+    {
+      "source_id": "caa_drone_public_faq_20270102",
+      "title": "民航局：一般民眾常見問題",
+      "url": "https://www.caa.gov.tw/Article.aspx?a=3005&lang=1",
+      "claim": "說明一般民眾註冊及操作證申請，並說明一般民眾不得排除夜間限制。",
+      "supporting_passage": "編者摘要（非逐字引文）：說明一般民眾註冊及操作證申請，並說明一般民眾不得排除夜間限制。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
     }
   ],
-  "localization_changes": "依台灣法律與生活情境獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "補充註冊年齡效期、操作證重量與導航條件、地方公告及限制例外。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "個案法律及安全情境須由相關專業人員確認。"
+    "空域公告及許可依活動地點與時間確認；操作資格依機型及所有人而異。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "110a8a9a3e689824fd59f0488d58f1227543539a8cc25aa97d7617fc24cc51c5",
   "source_ids": [
     "tw09_drone_registration",
     "tw09_drone_operations",
-    "tw09_drone_map"
+    "tw09_drone_map",
+    "caa_drone_law_20270102",
+    "caa_drone_rules_20270102",
+    "caa_drone_public_faq_20270102"
   ],
-  "frequency_assessment": "未找到可代表台灣居民個人發生率的資料，不自行推估。",
+  "frequency_assessment": "未取得台灣個人飛航暴露人次及違規事件的可比資料，不推估個人風險。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -79,9 +109,10 @@
   },
   "cost_time_benefit_assessment": "費用與時間依申請及受理單位確認；安全處置應優先。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "遙控無人機專章於2018-04-25公布，經行政院定自2020-03-31施行；依查閱日現行條文及公告確認。",
+    "checked_at": "2027-01-02",
+    "assessment": "依公告及法規沿革區分公布與施行日期；適用依行為時法。",
     "promulgated_at": "2018-04-25",
     "effective_at": "2020-03-31"
-  }
+  },
+  "taiwan_context": "區分自然人與法人註冊、操作證、地方空域及操作限制。"
 }

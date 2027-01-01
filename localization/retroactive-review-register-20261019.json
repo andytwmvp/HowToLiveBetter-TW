@@ -115028,6 +115028,481 @@
       "source_bundle_path": "localization/tw-edition/sources/air-safety-rights-recheck-20270102.json",
       "source_bundle_sha256": "05c4dcb86c01dbc1ed7f7a306750c2384d1efa8c0f3f58240e061da213f37de3",
       "source_reviewed_sha256": "6be666d8ebc984f35733105c72075d39f5c07ebc4b3e9b4530cefdd148749e01"
+    },
+    {
+      "id": "TW-09-011",
+      "title": "操作遙控無人機前先查註冊與飛航區域",
+      "before_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
+      "after_sha256": "ff3ac8c2ec447a4e02c2fecbbec2ff4a54a7f79c98cd1d2beaa2a691a2277e33",
+      "prior_revision": "4f420ac1c692d9387244031d6cf1dc1ffdc9fea5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "384129a4ff3841e83e3dd5fb89fa20afe9fdb4dbae3be2b62dfccc33d3401240",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "420b0998328bbb92cff6f445c452e5fda8491b9f9c40a70108cbcca352cd8261",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分自然人與法人註冊、操作證、地方空域及操作限制。",
+      "frequency_assessment": "未取得台灣個人飛航暴露人次及違規事件的可比資料，不推估個人風險。",
+      "changes": "補充註冊年齡效期、操作證重量與導航條件、地方公告及限制例外。",
+      "source_ids": [
+        "tw09_drone_registration",
+        "tw09_drone_operations",
+        "tw09_drone_map",
+        "caa_drone_law_20270102",
+        "caa_drone_rules_20270102",
+        "caa_drone_public_faq_20270102"
+      ],
+      "previous_source_ids": [
+        "tw09_drone_registration",
+        "tw09_drone_operations",
+        "tw09_drone_map"
+      ],
+      "new_source_ids": [
+        "caa_drone_law_20270102",
+        "caa_drone_rules_20270102",
+        "caa_drone_public_faq_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw09_drone_registration",
+          "title": "民航局：遙控無人機註冊業務",
+          "url": "https://www.caa.gov.tw/Article.aspx?a=3820&lang=1",
+          "claim": "自然人所有最大起飛重量250公克以上等無人機須註冊並標明號碼，登記費每架50元。",
+          "supporting_passage": "編者摘要（非逐字引文）：自然人所有最大起飛重量250公克以上等無人機須註冊並標明號碼，登記費每架50元。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "tw09_drone_operations",
+          "title": "民航局：遙控無人機操作規範",
+          "url": "https://www.caa.gov.tw/article.aspx?a=2430&lang=1",
+          "claim": "民用航空法第99條之14規範高度、目視、夜間及人群上空等操作限制與申請例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：民用航空法第99條之14規範高度、目視、夜間及人群上空等操作限制與申請例外。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "tw09_drone_map",
+          "title": "民航局：遙控無人機管理資訊系統",
+          "url": "https://drone.caa.gov.tw/Default/RedirectEGov",
+          "claim": "可查詢活動區域及地方政府公告之禁止或限制區域。",
+          "supporting_passage": "編者摘要（非逐字引文）：可查詢活動區域及地方政府公告之禁止或限制區域。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "caa_drone_law_20270102",
+          "title": "民用航空法第99條之9至之16",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090001",
+          "claim": "第99條之10至之14規定註冊、空域、操作證與操作限制；第99條之15規定損害責任。",
+          "supporting_passage": "編者摘要（非逐字引文）：第99條之10至之14規定註冊、空域、操作證與操作限制；第99條之15規定損害責任。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "caa_drone_rules_20270102",
+          "title": "遙控無人機管理規則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090083",
+          "claim": "第6、7、8、10、19、20條規定註冊、有效期限及操作證分類。",
+          "supporting_passage": "編者摘要（非逐字引文）：第6、7、8、10、19、20條規定註冊、有效期限及操作證分類。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "caa_drone_public_faq_20270102",
+          "title": "民航局：一般民眾常見問題",
+          "url": "https://www.caa.gov.tw/Article.aspx?a=3005&lang=1",
+          "claim": "說明一般民眾註冊及操作證申請，並說明一般民眾不得排除夜間限制。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明一般民眾註冊及操作證申請，並說明一般民眾不得排除夜間限制。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "caa_drone_law_20270102",
+          "published_at": "2018-04-25",
+          "effective_at": "2020-03-31",
+          "scope": "民用航空法遙控無人機專章。"
+        },
+        {
+          "source_id": "caa_drone_rules_20270102",
+          "published_at": "2024-11-14",
+          "effective_at": "2024-12-01",
+          "scope": "管理規則部分條文另定施行日；第17條自2025-12-01施行，第12條第2項施行日另定。"
+        }
+      ],
+      "limits": [
+        "空域公告及許可依活動地點與時間確認；操作資格依機型及所有人而異。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-09-011.json",
+      "review_sha256": "3fcb57dafb3429f35af258747994469dae252e47e9e8573a9ed422709c6c9eac",
+      "source_bundle_path": "localization/tw-edition/sources/car-drone-rights-20270102.json",
+      "source_bundle_sha256": "c322cfa07153994446daa4c2c48021de94354725034282275deeb0f5be3ce67a",
+      "source_reviewed_sha256": "ff3ac8c2ec447a4e02c2fecbbec2ff4a54a7f79c98cd1d2beaa2a691a2277e33"
+    },
+    {
+      "id": "TW-05-047",
+      "title": "新車交付時驗車並核對瑕疵處理條款",
+      "before_sha256": "752fc4e971bd6c41f2646974bf926027321ed321b6ab8b3c6368160d19652412",
+      "after_sha256": "479dd09262a20671b61f5ae192e99192a4bdef221b1292ead469fffa1b548016",
+      "prior_revision": "4f420ac1c692d9387244031d6cf1dc1ffdc9fea5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "8c215da5dc297fbbfb5e1bcc754e0abede24a35952ecb09654a273010aef9567",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "752fc4e971bd6c41f2646974bf926027321ed321b6ab8b3c6368160d19652412",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "依台灣新車買賣公告分別核對重大瑕疵、屢修不復及消費申訴。",
+      "frequency_assessment": "未取得可代表全台新車重大瑕疵發生率的共同分母，不推估個人機率。",
+      "changes": "補充不同瑕疵維修條件、四次維修及累積無法使用日數的例外。",
+      "source_ids": [
+        "tw05_car_rules_20261227",
+        "tw05_car_template_20261227",
+        "cpc_complaint_20270102"
+      ],
+      "previous_source_ids": [
+        "tw05_car_rules_20261227",
+        "tw05_car_template_20261227"
+      ],
+      "new_source_ids": [
+        "cpc_complaint_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw05_car_rules_20261227",
+          "title": "汽車買賣定型化契約應記載及不得記載事項",
+          "url": "https://www.ey.gov.tw/File/18259B1AAF9EB537",
+          "claim": "汽車買賣規範列現金及分期價金，並不得限制消費者自由投保。",
+          "supporting_passage": "編者摘要（非逐字引文）：汽車買賣規範列現金及分期價金，並不得限制消費者自由投保。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "tw05_car_template_20261227",
+          "title": "汽車買賣定型化契約範本",
+          "url": "https://www.ey.gov.tw/File/DB43F72773B2390",
+          "claim": "範本列交車、價金、保證書與維修條款，應逐項填妥。",
+          "supporting_passage": "編者摘要（非逐字引文）：範本列交車、價金、保證書與維修條款，應逐項填妥。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "cpc_complaint_20270102",
+          "title": "行政院消保會：線上申訴說明",
+          "url": "https://appeal.cpc.ey.gov.tw/www/step_explanation.aspx?ccms_cs=1",
+          "claim": "消保法第43條第一次申訴及業者十五日內處理，未妥適處理可向地方消保官申訴並申請調解。",
+          "supporting_passage": "編者摘要（非逐字引文）：消保法第43條第一次申訴及業者十五日內處理，未妥適處理可向地方消保官申訴並申請調解。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tw05_car_rules_20261227",
+          "published_at": "2021-01-28",
+          "effective_at": "2021-07-01",
+          "scope": "汽車買賣定型化契約第七、八點。"
+        }
+      ],
+      "limits": [
+        "各項重大瑕疵與屢修不復條件不同，須核對契約與維修紀錄。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融／法律／交通依主題"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-047.json",
+      "review_sha256": "d23875608928f1ac94ca2442f9c3bfa1fc722c8f636b51cf6aaba868cc6cbd9e",
+      "source_bundle_path": "localization/tw-edition/sources/car-drone-rights-20270102.json",
+      "source_bundle_sha256": "c322cfa07153994446daa4c2c48021de94354725034282275deeb0f5be3ce67a",
+      "source_reviewed_sha256": "479dd09262a20671b61f5ae192e99192a4bdef221b1292ead469fffa1b548016"
+    },
+    {
+      "id": "TW-05-048",
+      "title": "買中古車先查車況與書面承諾",
+      "before_sha256": "f8c0ad5987167b18e666854496c5ad5ba58a765c150419a50a93661a422d55aa",
+      "after_sha256": "f25e2cc0fd4a27dd048a16a467692abac3f2c36cbc2c99bd8a5924bf388279f1",
+      "prior_revision": "4f420ac1c692d9387244031d6cf1dc1ffdc9fea5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c36784a8a2f7dc69f22d4206c5ad437d5d9ef420bf4788451dcbc9bc6f40f995",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "f8c0ad5987167b18e666854496c5ad5ba58a765c150419a50a93661a422d55aa",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分車商與私人交易，核對台灣中古車公告、監理里程與民法。",
+      "frequency_assessment": "監理里程只涵蓋檢驗時登記數值，沒有可代表全台事故車比例的分母。",
+      "changes": "補充兩日審閱期、里程擔保、瑕疵通知與權利期間及申訴。",
+      "source_ids": [
+        "tw05_used_car_template_20261227",
+        "tw05_used_car_guide_20261227",
+        "tw05_civil_359_20261227",
+        "tw05_consumer_art51_20261227",
+        "moea_used_car_rules_20270102",
+        "civil_defects_20270102",
+        "thb_mileage_20270102",
+        "cpc_complaint_20270102"
+      ],
+      "previous_source_ids": [
+        "tw05_used_car_template_20261227",
+        "tw05_used_car_guide_20261227",
+        "tw05_civil_359_20261227",
+        "tw05_consumer_art51_20261227"
+      ],
+      "new_source_ids": [
+        "moea_used_car_rules_20270102",
+        "civil_defects_20270102",
+        "thb_mileage_20270102",
+        "cpc_complaint_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw05_used_car_template_20261227",
+          "title": "中古汽車買賣定型化契約範本",
+          "url": "https://www.ey.gov.tw/File/4B4DB6B4BAB0FB23",
+          "claim": "範本列重大事故、泡水等告知事項及違反時的減價或解除契約方式。",
+          "supporting_passage": "編者摘要（非逐字引文）：範本列重大事故、泡水等告知事項及違反時的減價或解除契約方式。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "tw05_used_car_guide_20261227",
+          "title": "消保會：購買中古汽車要注意什麼",
+          "url": "https://cpc.ey.gov.tw/Page/E9F89E01AAE23194/29bf2e91-0fdc-4ff9-a68d-45d21c762124",
+          "claim": "購買中古車可核對車身號碼、維修紀錄、里程及事故承諾。",
+          "supporting_passage": "編者摘要（非逐字引文）：購買中古車可核對車身號碼、維修紀錄、里程及事故承諾。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "tw05_civil_359_20261227",
+          "title": "民法第359條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=359&pcode=B0000001",
+          "claim": "物有應負擔保責任的瑕疵時，買受人得依規定解除契約或減少價金，解除顯失公平時僅得減價。",
+          "supporting_passage": "編者摘要（非逐字引文）：物有應負擔保責任的瑕疵時，買受人得依規定解除契約或減少價金，解除顯失公平時僅得減價。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "tw05_consumer_art51_20261227",
+          "title": "消費者保護法第51條",
+          "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=51&pcode=J0170001",
+          "claim": "消保法第51條懲罰性賠償須依故意或過失等條件及訴訟認定。",
+          "supporting_passage": "編者摘要（非逐字引文）：消保法第51條懲罰性賠償須依故意或過失等條件及訴訟認定。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "moea_used_car_rules_20270102",
+          "title": "中古汽車買賣定型化契約應記載及不得記載事項",
+          "url": "https://cpc.ey.gov.tw/Upload/RelFile/3181/727809/54736769-5371-4906-8716-6f958acc06d1.pdf",
+          "claim": "公告列審閱期、里程與車況揭露、分期付款及不得記載事項。",
+          "supporting_passage": "編者摘要（非逐字引文）：公告列審閱期、里程與車況揭露、分期付款及不得記載事項。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "civil_defects_20270102",
+          "title": "民法買賣瑕疵擔保相關條文",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+          "claim": "第354、356、359、365條規定瑕疵擔保、檢查通知、減價解約及權利期間。",
+          "supporting_passage": "編者摘要（非逐字引文）：第354、356、359、365條規定瑕疵擔保、檢查通知、減價解約及權利期間。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "thb_mileage_20270102",
+          "title": "公路局：查詢車輛里程數",
+          "url": "https://www.thb.gov.tw/News_Content_table.aspx?n=87&s=62360&sms=13235",
+          "claim": "監理服務提供最近兩次檢驗日期及里程供比對，不能證明完整車況。",
+          "supporting_passage": "編者摘要（非逐字引文）：監理服務提供最近兩次檢驗日期及里程供比對，不能證明完整車況。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "cpc_complaint_20270102",
+          "title": "行政院消保會：線上申訴說明",
+          "url": "https://appeal.cpc.ey.gov.tw/www/step_explanation.aspx?ccms_cs=1",
+          "claim": "消保法第43條第一次申訴及業者十五日內處理，未妥適處理可向地方消保官申訴並申請調解。",
+          "supporting_passage": "編者摘要（非逐字引文）：消保法第43條第一次申訴及業者十五日內處理，未妥適處理可向地方消保官申訴並申請調解。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "moea_used_car_rules_20270102",
+          "published_at": "2011-08-18",
+          "effective_at": "2012-03-01",
+          "scope": "中古汽車公告現行版；2023年修正草案不得視為生效。"
+        }
+      ],
+      "limits": [
+        "私人交易與消費交易適用不同；瑕疵與賠償須依個案認定。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融／法律／交通依主題"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-048.json",
+      "review_sha256": "04bd57731fd2881c0dc9aa1d216da35e728f2a8606ac384ecfcc0deb2810a3cc",
+      "source_bundle_path": "localization/tw-edition/sources/car-drone-rights-20270102.json",
+      "source_bundle_sha256": "c322cfa07153994446daa4c2c48021de94354725034282275deeb0f5be3ce67a",
+      "source_reviewed_sha256": "f25e2cc0fd4a27dd048a16a467692abac3f2c36cbc2c99bd8a5924bf388279f1"
+    },
+    {
+      "id": "TW-05-049",
+      "title": "買車貸款與保險先分項比價",
+      "before_sha256": "3ccee9bc9e78c3e29f964a22ddb3807488d95d7d4fc892a3c62819e8b6f7d20c",
+      "after_sha256": "51210d4228c06e58dae3e5c5c0a6b028a8b2079af1af868b1a604b2814f52466",
+      "prior_revision": "4f420ac1c692d9387244031d6cf1dc1ffdc9fea5",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "d90cf81574a23c2f4fb5efb118fe36dd8bc3526d493f3ed46525382d35dfef3f",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "3ccee9bc9e78c3e29f964a22ddb3807488d95d7d4fc892a3c62819e8b6f7d20c",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "區分車商分期買賣、第三人貸款及自由投保。",
+      "frequency_assessment": "各車商與融資方案費用不同，未取得可代表全台的收費頻率資料。",
+      "changes": "補充分期與第三人貸款的契約差異及中古車提前清償規定。",
+      "source_ids": [
+        "tw05_car_rules_20261227",
+        "tw05_car_template_20261227",
+        "moea_used_car_rules_20270102",
+        "cpc_complaint_20270102"
+      ],
+      "previous_source_ids": [
+        "tw05_car_rules_20261227",
+        "tw05_car_template_20261227"
+      ],
+      "new_source_ids": [
+        "moea_used_car_rules_20270102",
+        "cpc_complaint_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw05_car_rules_20261227",
+          "title": "汽車買賣定型化契約應記載及不得記載事項",
+          "url": "https://www.ey.gov.tw/File/18259B1AAF9EB537",
+          "claim": "汽車買賣規範列現金及分期價金，並不得限制消費者自由投保。",
+          "supporting_passage": "編者摘要（非逐字引文）：汽車買賣規範列現金及分期價金，並不得限制消費者自由投保。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "tw05_car_template_20261227",
+          "title": "汽車買賣定型化契約範本",
+          "url": "https://www.ey.gov.tw/File/DB43F72773B2390",
+          "claim": "範本列交車、價金、保證書與維修條款，應逐項填妥。",
+          "supporting_passage": "編者摘要（非逐字引文）：範本列交車、價金、保證書與維修條款，應逐項填妥。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "moea_used_car_rules_20270102",
+          "title": "中古汽車買賣定型化契約應記載及不得記載事項",
+          "url": "https://cpc.ey.gov.tw/Upload/RelFile/3181/727809/54736769-5371-4906-8716-6f958acc06d1.pdf",
+          "claim": "公告列審閱期、里程與車況揭露、分期付款及不得記載事項。",
+          "supporting_passage": "編者摘要（非逐字引文）：公告列審閱期、里程與車況揭露、分期付款及不得記載事項。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        },
+        {
+          "source_id": "cpc_complaint_20270102",
+          "title": "行政院消保會：線上申訴說明",
+          "url": "https://appeal.cpc.ey.gov.tw/www/step_explanation.aspx?ccms_cs=1",
+          "claim": "消保法第43條第一次申訴及業者十五日內處理，未妥適處理可向地方消保官申訴並申請調解。",
+          "supporting_passage": "編者摘要（非逐字引文）：消保法第43條第一次申訴及業者十五日內處理，未妥適處理可向地方消保官申訴並申請調解。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開公告、法規或服務說明，核對適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tw05_car_rules_20261227",
+          "published_at": "2021-01-28",
+          "effective_at": "2021-07-01",
+          "scope": "汽車買賣不得限制自由投保。"
+        },
+        {
+          "source_id": "moea_used_car_rules_20270102",
+          "published_at": "2011-08-18",
+          "effective_at": "2012-03-01",
+          "scope": "中古車分期買賣提前清償及不得加收費用。"
+        }
+      ],
+      "limits": [
+        "各契約的貸款費用與提前清償條件須分別核對。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融／法律／交通依主題"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-049.json",
+      "review_sha256": "ccc3c43cb44b75cbba7c0143fc00c1adf4e1dd772f8112ec96261232fd8750dd",
+      "source_bundle_path": "localization/tw-edition/sources/car-drone-rights-20270102.json",
+      "source_bundle_sha256": "c322cfa07153994446daa4c2c48021de94354725034282275deeb0f5be3ce67a",
+      "source_reviewed_sha256": "51210d4228c06e58dae3e5c5c0a6b028a8b2079af1af868b1a604b2814f52466"
     }
   ],
   "reader_copy_cleanups": [
