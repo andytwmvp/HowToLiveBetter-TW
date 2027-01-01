@@ -1,60 +1,62 @@
 {
   "id": "TW-05-025",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch05/TW-05-025.md",
-  "target_sha256": "946c5a874d682742d328297503ce59ec4441c2c1bb36c9380a3733f32f69745c",
-  "source_reviewed_sha256": "946c5a874d682742d328297503ce59ec4441c2c1bb36c9380a3733f32f69745c",
-  "before_sha256": null,
-  "after_sha256": "946c5a874d682742d328297503ce59ec4441c2c1bb36c9380a3733f32f69745c",
-  "source_bundle_path": "localization/tw-edition/sources/household-finance-20261220.json",
-  "source_bundle_sha256": "f556fe906522946ff5a32f5d73f1004e101a3d430d608296cb78b31542e926b8",
+  "target_sha256": "6bc78e4cbe623b1fee6755282cdb5602aeefcc63b627dba5948de03d435ddc99",
+  "source_reviewed_sha256": "6bc78e4cbe623b1fee6755282cdb5602aeefcc63b627dba5948de03d435ddc99",
+  "before_sha256": "946c5a874d682742d328297503ce59ec4441c2c1bb36c9380a3733f32f69745c",
+  "after_sha256": "6bc78e4cbe623b1fee6755282cdb5602aeefcc63b627dba5948de03d435ddc99",
+  "source_bundle_path": "localization/tw-edition/sources/retirement-household-20261231.json",
+  "source_bundle_sha256": "9205fb086c38533a02cae88b91ac9ae2edd004dde3e3382dd4274392861833fe",
   "source_checks": [
     {
-      "source_id": "hf_insurance",
-      "title": "金管會：保險法",
-      "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL006746",
-      "claim": "保險契約的要保人、被保險人與受益人有不同角色，給付須依契約與法律。",
-      "supporting_passage": "編者摘要：保險契約的要保人、被保險人與受益人有不同角色，給付須依契約與法律。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關與專業資料。"
+      "source_id": "insurance_act_20261231",
+      "title": "全國法規資料庫：保險法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002",
+      "claim": "第64條書面詢問據實說明，第125條健康保險及第131條傷害保險的給付範圍依法律及契約判斷。",
+      "supporting_passage": "編者摘要（非逐字引文）：第64條書面詢問據實說明，第125條健康保險及第131條傷害保險的給付範圍依法律及契約判斷。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "hf_insurance_guide",
       "title": "保險事業發展中心：保障型保險",
       "url": "https://www.tii.org.tw/tii/insurance/insurance7/index.html",
       "claim": "保障型保險以個人及家庭風險管理為目的，包含壽險、傷害與醫療保障等。",
-      "supporting_passage": "編者摘要：保障型保險以個人及家庭風險管理為目的，包含壽險、傷害與醫療保障等。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關與專業資料。"
+      "supporting_passage": "編者摘要（非逐字引文）：保障型保險以個人及家庭風險管理為目的，包含壽險、傷害與醫療保障等。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "區分健保與商業保險及書面告知義務。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個人資格、稅負及契約給付需依實際資料確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "c2d9f7c8cfcdf54212935b464f6a9673b165617defedd5bcd13872094191a827",
   "source_ids": [
-    "hf_insurance",
+    "insurance_act_20261231",
     "hf_insurance_guide"
   ],
-  "frequency_assessment": "本篇為制度與決策說明，未使用個人發生率推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "稅務、法律及金融實務仍待相應專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "依主題之稅務、法律與金融實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "a5e895e8ebf6188116c2931dfa518e463dd1f30991ad569109997f053d865db9",
@@ -69,9 +71,27 @@
   },
   "cost_time_benefit_assessment": "依個人資格、預算與實際費用評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行規定及個案適用條件查核。",
+    "checked_at": "2026-12-31",
+    "assessment": "依查閱日現行法規及判決；個案適用依事實確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "legal_temporal_checks": [],
+  "retired_sources": [
+    {
+      "id": "hf_insurance",
+      "disposition": "replaced",
+      "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+      "replacement_ids": [
+        "insurance_act_20261231",
+        "hf_insurance_guide"
+      ],
+      "prior_source_sha256": "f1d5d7fa573ae72748d364491454a6e807aedb160782aaccb5232ead900145fd"
+    }
+  ],
+  "prior_revision": "0c5d9a91924de16083822c6768567f74995ea642",
+  "prior_review_sha256": "4ec3fc07abbbfb75de361fbaa5531f72dc969b2822f8fb7222d36739795d8334",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "946c5a874d682742d328297503ce59ec4441c2c1bb36c9380a3733f32f69745c"
 }

@@ -1,60 +1,72 @@
 {
   "id": "TW-05-009",
-  "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
+  "reviewer": "ChatGPT（AI輔助來源查核，尚待獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2026-12-31",
+  "review_due_at": "2027-03-31",
   "target_path": "locales/zh-TW/book/ch05/TW-05-009.md",
-  "target_sha256": "9279796e3ed4d3f1c6eb791b595a3faa5338a6bbd2ae5d8737498376549e4d15",
-  "source_reviewed_sha256": "9279796e3ed4d3f1c6eb791b595a3faa5338a6bbd2ae5d8737498376549e4d15",
-  "before_sha256": null,
-  "after_sha256": "9279796e3ed4d3f1c6eb791b595a3faa5338a6bbd2ae5d8737498376549e4d15",
-  "source_bundle_path": "localization/tw-edition/sources/household-finance-20261220.json",
-  "source_bundle_sha256": "f556fe906522946ff5a32f5d73f1004e101a3d430d608296cb78b31542e926b8",
+  "target_sha256": "52cde8e5e2fb0f3adf9afd63bb24f9a728f2758f329dc8c4dda098f498d572da",
+  "source_reviewed_sha256": "52cde8e5e2fb0f3adf9afd63bb24f9a728f2758f329dc8c4dda098f498d572da",
+  "before_sha256": "9279796e3ed4d3f1c6eb791b595a3faa5338a6bbd2ae5d8737498376549e4d15",
+  "after_sha256": "52cde8e5e2fb0f3adf9afd63bb24f9a728f2758f329dc8c4dda098f498d572da",
+  "source_bundle_path": "localization/tw-edition/sources/retirement-household-20261231.json",
+  "source_bundle_sha256": "9205fb086c38533a02cae88b91ac9ae2edd004dde3e3382dd4274392861833fe",
   "source_checks": [
     {
-      "source_id": "ch26_civil_code_capacity_20261030",
-      "title": "全國法規資料庫：民法行為能力",
+      "source_id": "civil_capacity_20261231",
+      "title": "全國法規資料庫：民法行為能力規定",
       "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
-      "claim": "第77至83條規範限制行為能力人同意、承認、例外及詐術等情形。",
-      "supporting_passage": "編者摘要：第77至83條規範限制行為能力人同意、承認、例外及詐術等情形。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關與專業資料。"
+      "claim": "第12、13、75至79及83條區分未成年人行為能力、代理允許與承認及詐術例外。",
+      "supporting_passage": "編者摘要（非逐字引文）：第12、13、75至79及83條區分未成年人行為能力、代理允許與承認及詐術例外。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
+    },
+    {
+      "source_id": "civil_capacity_effect_20261231",
+      "title": "全國法規資料庫：民法總則施行法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000002",
+      "claim": "民法第12、13條修正自2023年1月1日施行，另有過渡規定。",
+      "supporting_passage": "編者摘要（非逐字引文）：民法第12、13條修正自2023年1月1日施行，另有過渡規定。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     },
     {
       "source_id": "tw05_cpc_dispute_process",
-      "title": "行政院：消費爭議申訴及調解",
+      "title": "行政院消費者保護會：消費爭議處理程序及線上申訴入口",
       "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
-      "claim": "先向業者申訴，未獲妥處可向地方消保官申訴及申請調解。",
-      "supporting_passage": "編者摘要：先向業者申訴，未獲妥處可向地方消保官申訴及申請調解。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關與專業資料。"
+      "claim": "官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+      "supporting_passage": "編者摘要（非逐字引文）：官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+      "accessed_at": "2026-12-31",
+      "retrieval_method": "直接核對主管機關條文或服務說明。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "區分年齡、契約承認及成年年齡施行日。",
+  "review_method": "重讀原題、現行正文及歷史審閱，核對主管機關資料與支持主張。",
   "limits": [
-    "個人資格、稅負及契約給付需依實際資料確認。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "772f6d4cd732705214d2963084a0c646f8d0e34769f8e5fdae40c31273184d3d",
   "source_ids": [
-    "ch26_civil_code_capacity_20261030",
+    "civil_capacity_20261231",
+    "civil_capacity_effect_20261231",
     "tw05_cpc_dispute_process"
   ],
-  "frequency_assessment": "本篇為制度與決策說明，未使用個人發生率推估。",
+  "frequency_assessment": "未取得與本文情境同口徑的全臺事件數及適用人口分母，不推估個人發生率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "稅務、法律及金融實務仍待相應專業審閱。"
+    "救濟資格、管轄與期限依送達及個案事實確認。",
+    "本次為公開資料查核，尚待獨立專業審閱。"
   ],
   "professional_review": {
     "required": true,
     "obtained": false,
-    "scope": [
-      "依主題之稅務、法律與金融實務"
-    ],
     "status": "pending",
-    "reason": "尚未取得具名專業審閱。"
+    "scope": [
+      "法律及勞動權益實務"
+    ],
+    "reason": "尚待具資格人員獨立審閱。"
   },
   "prior_chapter_draft_sha256": null,
   "prior_structured_draft_sha256": "e41d43018722c42f8f64e2976107de32359320a46f144eb35d2f6c2bef3746ec",
@@ -69,9 +81,35 @@
   },
   "cost_time_benefit_assessment": "依個人資格、預算與實際費用評估。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行規定及個案適用條件查核。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+    "checked_at": "2026-12-31",
+    "assessment": "依各條文及施行法區分適用日期。",
+    "promulgated_at": "2021-01-13",
+    "effective_at": "2023-01-01"
+  },
+  "legal_temporal_checks": [
+    {
+      "source_id": "civil_capacity_effect_20261231",
+      "published_at": "2021-01-13",
+      "effective_at": "2023-01-01",
+      "scope": "成年年齡及行為能力修正之施行日。"
+    }
+  ],
+  "retired_sources": [
+    {
+      "id": "ch26_civil_code_capacity_20261030",
+      "disposition": "replaced",
+      "reason": "改用直接支持主張的現行法規或主管機關資料，保留原來源物件。",
+      "replacement_ids": [
+        "civil_capacity_20261231",
+        "civil_capacity_effect_20261231",
+        "tw05_cpc_dispute_process"
+      ],
+      "prior_source_sha256": "ceadca092b992ca7ab557ae2653b170d15131984130c0cb79306404f2ef6e4ed"
+    }
+  ],
+  "prior_revision": "0c5d9a91924de16083822c6768567f74995ea642",
+  "prior_review_sha256": "bf4268837c78ad01c2df141011f5fc125aa9893869fd213445b08b71a8b18594",
+  "prior_reviewed_at": "2026-12-20",
+  "prior_review_due_at": "2027-03-20",
+  "prior_source_reviewed_sha256": "9279796e3ed4d3f1c6eb791b595a3faa5338a6bbd2ae5d8737498376549e4d15"
 }
