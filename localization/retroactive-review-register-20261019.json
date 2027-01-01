@@ -116756,6 +116756,401 @@
       "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
       "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
       "source_reviewed_sha256": "eb2e094ebea596f4ecdbddd887c8fbf8bb9eb5fbada6bf0ba10c83432748c3cd"
+    },
+    {
+      "id": "TW-11-006",
+      "title": "離職交接保留紀錄，薪資爭議循勞資程序",
+      "before_sha256": "b563701c0fff160a9b9d92a17ecde5bfc0dff5814c4c6f76a47ad23f9d8c5b8e",
+      "after_sha256": "bc49c4464c0c93161b5e0aae8d4a7fe748f6d1e5c2c6c0d15210aabe638aefd4",
+      "prior_revision": "7812e55d385619a826fb657a45d4e0a13f7343e8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a212ce62c292711cf0d9b8442559ab36d0037efecea861e860123b1aa16158ae",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "b563701c0fff160a9b9d92a17ecde5bfc0dff5814c4c6f76a47ad23f9d8c5b8e",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "離職時可能同時涉及公司設備、帳號權限及薪資結算。",
+      "frequency_assessment": "勞動部說明工資給付規則，未提供離職交接爭議的全體勞工分母。",
+      "changes": "補充撤銷權限、電磁紀錄損害要件與民事求償，釐清欠薪調解。",
+      "source_ids": [
+        "tw11_criminal",
+        "tw11_wage",
+        "tw11_mediation"
+      ],
+      "previous_source_ids": [
+        "tw11_criminal",
+        "tw11_wage",
+        "tw11_mediation"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw11_criminal",
+          "title": "全國法規資料庫：中華民國刑法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+          "claim": "第235、319條之3規範猥褻資訊傳布及未經同意無故提供性影像，第342、358至360條規範背信與電磁紀錄等行為。",
+          "supporting_passage": "編者摘要（非逐字引文）：第235、319條之3規範猥褻資訊傳布及未經同意無故提供性影像，第342、358至360條規範背信與電磁紀錄等行為。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw11_wage",
+          "title": "勞動部：離職手續與工資給付",
+          "url": "https://www.mol.gov.tw/1607/28690/2282/2326/2288/7090/",
+          "claim": "離職應辦理交接，雇主不得以未辦妥離職手續逕扣工資。",
+          "supporting_passage": "編者摘要（非逐字引文）：離職應辦理交接，雇主不得以未辦妥離職手續逕扣工資。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw11_mediation",
+          "title": "勞動部：勞資爭議調解",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/28410/28412/",
+          "claim": "勞資任一方可向勞務提供地的地方政府申請調解。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞資任一方可向勞務提供地的地方政府申請調解。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tw11_criminal",
+          "published_at": null,
+          "effective_at": null,
+          "scope": "第359條現行規定，未核得該條歷次修正施行日。"
+        }
+      ],
+      "limits": [
+        "交接義務、損害及刑責須依個案事實認定。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-11-006.json",
+      "review_sha256": "d0140418da8bfe6e8661b012b918a843b84f7c3ea5413806f6da405b660dc8bb",
+      "source_bundle_path": "localization/tw-edition/sources/employment-rights-20270102.json",
+      "source_bundle_sha256": "c44d6bfba36ecf3f2faf745f4489b2d1a5e8228258e76752731ae3a8eae75744",
+      "source_reviewed_sha256": "bc49c4464c0c93161b5e0aae8d4a7fe748f6d1e5c2c6c0d15210aabe638aefd4"
+    },
+    {
+      "id": "TW-11-007",
+      "title": "離職前確認資料歸屬，勿帶走公司機密",
+      "before_sha256": "a40f76a80dfeb03640cbadccafcf3f8e2e1323d46231d87084c07343dac44364",
+      "after_sha256": "932607843ebae3722e174e148b2b470342fa6a75b24cc7effd736bf54c3f7021",
+      "prior_revision": "7812e55d385619a826fb657a45d4e0a13f7343e8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "bfae5d4905fa027331b60d0b27702b6bead8f1e3128c0845cb003f59a9a4f4ea",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "a40f76a80dfeb03640cbadccafcf3f8e2e1323d46231d87084c07343dac44364",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "離職時個人裝置與公司資料可能混用。",
+      "frequency_assessment": "法定要件不代表事件發生率，無可用全台離職者分母。",
+      "changes": "補充營業秘密三要件及刑事意圖，區分一般技能與具體著作。",
+      "source_ids": [
+        "tw11_trade_secret",
+        "tipo_employee_copyright_20270102"
+      ],
+      "previous_source_ids": [
+        "tw11_trade_secret",
+        "tw09_copyright"
+      ],
+      "new_source_ids": [
+        "tipo_employee_copyright_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw09_copyright",
+          "replacement_ids": [
+            "tipo_employee_copyright_20270102"
+          ],
+          "reason": "改用直接規範職務著作歸屬的來源；原物件保留。",
+          "prior_source_sha256": "a5a98d28c45cbc7a6404ade1ddaf672322847e01edc9de6960fa1e0cc0309f50"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw11_trade_secret",
+          "title": "全國法規資料庫：營業秘密法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080028",
+          "claim": "第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+          "supporting_passage": "編者摘要（非逐字引文）：第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tipo_employee_copyright_20270102",
+          "title": "智慧財產局：著作權法第11條",
+          "url": "https://www.tipo.gov.tw/tw/copyright/694-17730.html",
+          "claim": "第11條區分職務著作的著作人及著作財產權歸屬，兩者均有契約另定的空間。",
+          "supporting_passage": "編者摘要（非逐字引文）：第11條區分職務著作的著作人及著作財產權歸屬，兩者均有契約另定的空間。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tw11_trade_secret",
+          "published_at": "2013-01-30",
+          "effective_at": "2013-02-01",
+          "scope": "第13條之一增訂公布及生效。"
+        },
+        {
+          "source_id": "tipo_employee_copyright_20270102",
+          "published_at": "1998-01-21",
+          "effective_at": "1998-01-23",
+          "scope": "第11條修正，適用時須注意著作完成時點。"
+        }
+      ],
+      "limits": [
+        "秘密性、保密措施與權利歸屬依個案判斷。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-11-007.json",
+      "review_sha256": "ab032a1e0a211995083a50b22aea81751d64389d0933d9d336bdf25c24b4bdac",
+      "source_bundle_path": "localization/tw-edition/sources/employment-rights-20270102.json",
+      "source_bundle_sha256": "c44d6bfba36ecf3f2faf745f4489b2d1a5e8228258e76752731ae3a8eae75744",
+      "source_reviewed_sha256": "932607843ebae3722e174e148b2b470342fa6a75b24cc7effd736bf54c3f7021"
+    },
+    {
+      "id": "TW-11-012",
+      "title": "離職競業限制須符合法定要件，補償爭議可調解",
+      "before_sha256": "725b49edd4155089056646d510f082f35de3235251b65ea5683afb51ea59623c",
+      "after_sha256": "a2ba5e48ffc1834945fbdccd0979105e5275ee1e08fe1b1e798a827e949168f7",
+      "prior_revision": "7812e55d385619a826fb657a45d4e0a13f7343e8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "22cd9cd7717273d48a387e58abd05053879316d6ee19bf46055000a9f9d42e16",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "725b49edd4155089056646d510f082f35de3235251b65ea5683afb51ea59623c",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "轉職時可能收到原雇主競業通知或未收到約定補償。",
+      "frequency_assessment": "50%為法定補償評估基準，非爭議發生率；無全體離職者分母。",
+      "changes": "補充限制範圍、補償評估與給付方式，保留調解途徑。",
+      "source_ids": [
+        "tw11_labor",
+        "tw11_labor_rules",
+        "tw11_mediation",
+        "tw11_trade_secret",
+        "mol_noncompete_20270102"
+      ],
+      "previous_source_ids": [
+        "tw11_labor",
+        "tw11_labor_rules",
+        "tw11_mediation",
+        "tw11_trade_secret"
+      ],
+      "new_source_ids": [
+        "mol_noncompete_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw11_labor",
+          "title": "全國法規資料庫：勞動基準法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "claim": "第9條之一規定離職後競業禁止四項要件、違反無效及最長二年。",
+          "supporting_passage": "編者摘要（非逐字引文）：第9條之一規定離職後競業禁止四項要件、違反無效及最長二年。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw11_labor_rules",
+          "title": "全國法規資料庫：勞動基準法施行細則",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030002",
+          "claim": "第7條之一至之三規定書面、合理範圍及補償評估，包含每月補償不低於平均工資50%。",
+          "supporting_passage": "編者摘要（非逐字引文）：第7條之一至之三規定書面、合理範圍及補償評估，包含每月補償不低於平均工資50%。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw11_mediation",
+          "title": "勞動部：勞資爭議調解",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/28410/28412/",
+          "claim": "勞資任一方可向勞務提供地的地方政府申請調解。",
+          "supporting_passage": "編者摘要（非逐字引文）：勞資任一方可向勞務提供地的地方政府申請調解。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tw11_trade_secret",
+          "title": "全國法規資料庫：營業秘密法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080028",
+          "claim": "第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+          "supporting_passage": "編者摘要（非逐字引文）：第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "mol_noncompete_20270102",
+          "title": "勞動部：離職後競業禁止條款之約定",
+          "url": "https://www.mol.gov.tw/1607/28162/28296/28340/28342/28358/lpsimplelist",
+          "claim": "說明競業禁止四項要件、補償評估及離職後一次預付或按月給付。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明競業禁止四項要件、補償評估及離職後一次預付或按月給付。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tw11_labor",
+          "published_at": "2015-12-16",
+          "effective_at": "2015-12-18",
+          "scope": "第9條之一增訂公布及生效。"
+        },
+        {
+          "source_id": "tw11_labor_rules",
+          "published_at": "2016-10-07",
+          "effective_at": "2016-10-09",
+          "scope": "第7條之一至之三增訂發布。"
+        }
+      ],
+      "limits": [
+        "條款效力及補償合理性須依契約與實際職務判斷。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與公共安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-11-012.json",
+      "review_sha256": "d96c21cb4eb48b55297b5ac1d2001d31404eb0c30be84bab82f76a63d868c893",
+      "source_bundle_path": "localization/tw-edition/sources/employment-rights-20270102.json",
+      "source_bundle_sha256": "c44d6bfba36ecf3f2faf745f4489b2d1a5e8228258e76752731ae3a8eae75744",
+      "source_reviewed_sha256": "a2ba5e48ffc1834945fbdccd0979105e5275ee1e08fe1b1e798a827e949168f7"
+    },
+    {
+      "id": "TW-11-013",
+      "title": "職務程式與個人開源專案先釐清權利",
+      "before_sha256": "74e1aef1d3ee270416cb18aa60f3ac0b08fa70e4028539ca92a845ee4cf8dd23",
+      "after_sha256": "cff2db10850cc5cb4d9b967457fa085ffb80faafbea824e87bdcfe5eecd97aca",
+      "prior_revision": "7812e55d385619a826fb657a45d4e0a13f7343e8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c4d87ec6338a47f52dfa695bf23c59a3a535b75f796b48404b66b7553209fe1f",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "74e1aef1d3ee270416cb18aa60f3ac0b08fa70e4028539ca92a845ee4cf8dd23",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "個人開源專案可能與受雇工作及公司設備重疊。",
+      "frequency_assessment": "無可代表台灣受雇開發者權利爭議發生率的資料。",
+      "changes": "區分著作人及財產權，補充公開前書面授權與紀錄。",
+      "source_ids": [
+        "tw11_trade_secret",
+        "tipo_employee_copyright_20270102"
+      ],
+      "previous_source_ids": [
+        "tw09_copyright",
+        "tw11_trade_secret"
+      ],
+      "new_source_ids": [
+        "tipo_employee_copyright_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "tw09_copyright",
+          "replacement_ids": [
+            "tipo_employee_copyright_20270102"
+          ],
+          "reason": "改用直接規範職務著作歸屬的來源；原物件保留。",
+          "prior_source_sha256": "a5a98d28c45cbc7a6404ade1ddaf672322847e01edc9de6960fa1e0cc0309f50"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "tw11_trade_secret",
+          "title": "全國法規資料庫：營業秘密法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080028",
+          "claim": "第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+          "supporting_passage": "編者摘要（非逐字引文）：第2條規定秘密性、經濟價值及合理保密措施，第13條之1規範特定不法取得、使用及洩漏。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "tipo_employee_copyright_20270102",
+          "title": "智慧財產局：著作權法第11條",
+          "url": "https://www.tipo.gov.tw/tw/copyright/694-17730.html",
+          "claim": "第11條區分職務著作的著作人及著作財產權歸屬，兩者均有契約另定的空間。",
+          "supporting_passage": "編者摘要（非逐字引文）：第11條區分職務著作的著作人及著作財產權歸屬，兩者均有契約另定的空間。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [
+        {
+          "source_id": "tipo_employee_copyright_20270102",
+          "published_at": "1998-01-21",
+          "effective_at": "1998-01-23",
+          "scope": "第11條修正，適用時須注意著作完成時點。"
+        }
+      ],
+      "limits": [
+        "職務範圍與契約約定須依個案判斷。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "相關法律與資訊安全專業"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-11-013.json",
+      "review_sha256": "5c294bcc0ee8ea86cdcee7984d60068c047f222de48e87360a18d35283b49ceb",
+      "source_bundle_path": "localization/tw-edition/sources/employment-rights-20270102.json",
+      "source_bundle_sha256": "c44d6bfba36ecf3f2faf745f4489b2d1a5e8228258e76752731ae3a8eae75744",
+      "source_reviewed_sha256": "cff2db10850cc5cb4d9b967457fa085ffb80faafbea824e87bdcfe5eecd97aca"
     }
   ],
   "reader_copy_cleanups": [
