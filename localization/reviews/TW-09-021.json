@@ -2,50 +2,50 @@
   "id": "TW-09-021",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch09/TW-09-021.md",
-  "target_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
-  "source_reviewed_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
-  "before_sha256": null,
-  "after_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
-  "source_bundle_path": "localization/tw-edition/sources/legal-consumer-safety-20261220.json",
-  "source_bundle_sha256": "67cb046030675973b268a2c359cd4fbc5f7c9866fe592ca8180b5896e88985d5",
+  "target_sha256": "c2c629192e97a16332280895576c0ab0d7d59b5ebcfcedd360826e59f06822dc",
+  "source_reviewed_sha256": "c2c629192e97a16332280895576c0ab0d7d59b5ebcfcedd360826e59f06822dc",
+  "before_sha256": "821b302fad9d34fc583aad723d063f09f793de053f86d01f93965c6785b52c98",
+  "after_sha256": "c2c629192e97a16332280895576c0ab0d7d59b5ebcfcedd360826e59f06822dc",
+  "source_bundle_path": "localization/tw-edition/sources/wildlife-rights-20270102.json",
+  "source_bundle_sha256": "8ebd47f9feb0d36de058fa20598d3e8beabaca8168b37e56cffdef670c9477c0",
   "source_checks": [
     {
-      "source_id": "criminal",
-      "title": "全國法規資料庫：中華民國刑法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
-      "claim": "第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
-      "supporting_passage": "編者摘要：第315條之1規範無故窺視竊錄，第319條之1及之3規範性影像，第337、339及339條之2規範侵占遺失物、詐欺與不正取款。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "source_id": "criminal_fraud_20270102",
+      "title": "中華民國刑法第339條",
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=339&pcode=C0000001",
+      "claim": "第339條規定以詐術取得財物或財產上利益及未遂處罰。",
+      "supporting_passage": "編者摘要（非逐字引文）：第339條規定以詐術取得財物或財產上利益及未遂處罰。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
     },
     {
-      "source_id": "tw09_insurancefraud",
+      "source_id": "insurance_prosecutor_20270102",
       "title": "臺灣高等檢察署：淺談保險詐欺",
       "url": "https://www.tph.moj.gov.tw/4421/4475/632364/1384190/post",
-      "claim": "虛構事故或偽造理賠資料可能涉及刑法詐欺及偽造文書。",
-      "supporting_passage": "編者摘要：虛構事故或偽造理賠資料可能涉及刑法詐欺及偽造文書。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "直接查閱法規或主管機關資料，核對具體主張與適用範圍。"
+      "claim": "說明虛構事故或偽造理賠資料可能涉及詐欺及偽造文書，須依具體行為認定。",
+      "supporting_passage": "編者摘要（非逐字引文）：說明虛構事故或偽造理賠資料可能涉及詐欺及偽造文書，須依具體行為認定。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開法規或說明，核對具體適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境與原始研究獨立撰寫。",
-  "review_method": "核對原題、來源支持範圍與安全限制。",
+  "localization_changes": "補充更正紀錄、拒絕不實證明及參與責任的個案界線。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "個別法律及醫療情境須由相關專業人員確認。"
+    "刑責須依意圖、具體行為與證據判斷。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "d76923704664b417ec2563d934db9829bcd58afdb71ab2e2552b472c638f5247",
   "source_ids": [
-    "criminal",
-    "tw09_insurancefraud"
+    "criminal_fraud_20270102",
+    "insurance_prosecutor_20270102"
   ],
-  "frequency_assessment": "未找到可代表台灣居民或各類場所個人發生率的資料，不自行推估。",
+  "frequency_assessment": "檢察機關案例不能代表全台理賠詐欺率，未取得保單或理賠件數分母。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +69,10 @@
   },
   "cost_time_benefit_assessment": "費用、時間與服務依個人需求及提供單位確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依查閱日刑法第339條及偽造文書相關現行規定，須依具體行為判斷。",
+    "checked_at": "2027-01-02",
+    "assessment": "依公告及法規沿革區分公布與施行日期；適用依行為時法。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "以台灣保險理賠流程核對事故紀錄及詐欺、文書責任。"
 }
