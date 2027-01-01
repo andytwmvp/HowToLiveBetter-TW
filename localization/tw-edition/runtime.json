@@ -25464,6 +25464,20 @@
       "url": "https://www.mol.gov.tw/1607/28162/28296/28340/28342/28358/lpsimplelist",
       "accessed_at": "2027-01-02",
       "supports": "說明競業禁止四項要件、補償評估及離職後一次預付或按月給付。"
+    },
+    {
+      "id": "uscis_student_employment_20270102",
+      "title": "USCIS：F-1 學生就業政策手冊",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-6",
+      "accessed_at": "2027-01-02",
+      "supports": "校內工作學期中通常每週至多20小時；部分校外工作須先取得就業授權，實習另有條件。"
+    },
+    {
+      "id": "au_student_conditions_20270102",
+      "title": "澳洲內政部：簽證條件清單",
+      "url": "https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/Conditions-list.aspx",
+      "accessed_at": "2027-01-02",
+      "supports": "條件8105規定工作時間及例外，14日區間由週一開始。"
     }
   ],
   "items": [
@@ -34152,67 +34166,68 @@
     {
       "id": "TW-32-003",
       "title": "留學打工前核對簽證與工時",
-      "limits": "簽證及工作資格依個人許可與當地現行規定確認。",
+      "limits": "各國規定及個人許可會變動，工作開始前須重新查核。",
       "source_ids": [
-        "study_us_work",
         "study_ca_work",
         "study_uk_work",
-        "study_au_work"
+        "uscis_student_employment_20270102",
+        "au_student_conditions_20270102"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
       "eligibility": {},
       "question": "美加英澳的學生簽證都能打工嗎？",
-      "body": "<!-- TW-ID: TW-32-003 -->\n\n# 留學打工前核對簽證與工時\n\n## 先確認工作許可\n\n出發前查簽證條件與學校規定，確認能否工作、工作種類與學期起迄。記錄所有工作的時數，排班有變動時重新加總。\n\n## 各國限制不同\n\n美國 F-1 校內工作在上課期間通常每週至多20小時，校外工作另須符合授權條件。加拿大符合資格的校外工作學期中每週至多24小時。英國依課程與學校資格，可能每週20小時、10小時或不得工作。澳洲一般學生簽證上課期間每14日至多48小時，研究型碩博士及特定必修實習有例外。實際適用以各國主管機關及個人許可為準。\n\n## 參考資料\n\n- [USCIS：學生與就業](https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment)\n- [加拿大移民局：國際學生校外工作](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html)\n- [英國移民規則：學生工作條件](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student)\n- [澳洲內政部：簽證條件8105](https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105&product=500)\n",
+      "body": "<!-- TW-ID: TW-32-003 -->\n\n# 留學打工前核對簽證與工時\n\n## 先確認工作許可\n\n出發前查個人簽證條件、課程與學期日期，向學校國際學生辦公室確認工作種類。記錄每份工作的時數，排班變動時重新加總。校外實習、接案或無薪工作也可能受限制，開始前先確認授權。\n\n## 各國限制不同\n\n美國 F-1 校內工作上課期間通常每週至多20小時，部分校外工作須先取得就業授權，課程實習另有規定。加拿大符合資格者學期中校外工作合計每週至多24小時，休學或轉學期間未就學不得依此工作。\n\n英國依課程及贊助機構，可能每週20小時、10小時或不得工作。澳洲學生簽證條件8105在上課期間通常每14日至多48小時，區間從週一開始；已開始研究型碩博士課程或符合規定的必修實習有例外。以個人許可及主管機關規定為準。\n\n## 參考資料\n\n- [USCIS：F-1 學生就業政策手冊](https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-6)\n- [加拿大移民局：國際學生校外工作](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html)\n- [英國移民規則：學生工作條件](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student)\n- [澳洲內政部：簽證條件清單](https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/Conditions-list.aspx)\n",
       "target_path": "locales/zh-TW/book/ch32/TW-32-003.md"
     },
     {
       "id": "TW-32-004",
       "title": "休學或轉學期間先確認留學工作資格",
-      "limits": "簽證及工作資格依個人許可與當地現行規定確認。",
+      "limits": "150日與例外適用須依加拿大移民局及個別身分確認。",
       "source_ids": [
         "study_ca_leave",
         "study_uk_leave",
-        "study_us_work",
-        "study_au_work"
+        "uscis_student_employment_20270102",
+        "au_student_conditions_20270102",
+        "study_ca_work"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
       "eligibility": {},
       "question": "休學後還可以繼續打工嗎？",
-      "body": "<!-- TW-ID: TW-32-004 -->\n\n# 休學或轉學期間先確認留學工作資格\n\n## 變更學籍前先暫停確認\n\n休學、退學或轉學可能改變居留與工作資格。先聯絡學校國際學生辦公室，確認生效日、簽證狀態及是否須離境。資格未確認前先停止工作。\n\n## 注意例外\n\n加拿大經授權休學通常不得校內外工作，特定學校停課情況另有規定。英國學校是否繼續贊助及移民許可是否取消須個別確認。美國校外實習須核對授權，澳洲也須查個人簽證條件。\n\n## 參考資料\n\n- [加拿大移民局：學習許可條件](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/while-you-study/study-permit-conditions.html)\n- [英國移民局：學生贊助責任](https://www.gov.uk/government/publications/student-sponsor-guidance/sponsorship-duties-accessible)\n- [USCIS：學生與就業](https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/students-and-employment)\n- [澳洲內政部：簽證條件8105](https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105&product=500)\n",
+      "body": "<!-- TW-ID: TW-32-004 -->\n\n# 休學或轉學期間先確認留學工作資格\n\n## 變更學籍前確認身分\n\n休學、退學或轉學可能改變居留與工作資格。先聯絡學校國際學生辦公室，確認學籍變更日、許可狀態及是否須離境。資格不明時先停止工作，保存學校與移民機關的書面回覆。\n\n## 注意各國例外\n\n加拿大經授權休學期間通常不得校內外工作，轉學期間未就學也不得校外工作。經認定的學校罷工停課另有規定。一般經授權休學最長150日，仍須確認是否應變更身分或離境。\n\n英國贊助機構對延期與停止贊助有通報責任，移民許可可能被取消。美國校外實習須確認授權，澳洲則查簽證核准函與 VEVO 條件。不要假定原工作許可在學籍改變後繼續有效。\n\n## 參考資料\n\n- [加拿大移民局：學習許可條件](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/while-you-study/study-permit-conditions.html)\n- [加拿大移民局：國際學生校外工作](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html)\n- [英國移民局：學生贊助責任](https://www.gov.uk/government/publications/student-sponsor-guidance/sponsorship-duties-accessible)\n- [USCIS：F-1 學生就業政策手冊](https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-6)\n- [澳洲內政部：查詢簽證條件](https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/Conditions-list.aspx)\n",
       "target_path": "locales/zh-TW/book/ch32/TW-32-004.md"
     },
     {
       "id": "TW-32-007",
       "title": "赴澳洲留學前確認海外學生健康保險",
-      "limits": "簽證及工作資格依個人許可與當地現行規定確認。",
+      "limits": "豁免及保障範圍須依個人身分及保單確認。",
       "source_ids": [
         "study_au_cover"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
       "eligibility": {},
       "question": "澳洲學生簽證需要買多久的保險？",
-      "body": "<!-- TW-ID: TW-32-007 -->\n\n# 赴澳洲留學前確認海外學生健康保險\n\n## 確認生效日期\n\n一般學生簽證持有人及眷屬須維持合格海外學生健康保險（OSHC），部分身分有豁免。保險應從抵達澳洲當天生效，維持至離境或轉換身分。\n\n## 出發前檢查\n\n向保險公司確認起迄日、眷屬與保障內容，攜帶投保證明。若提早抵達或延後離境，先確認延長方式。入境時無法證明投保可能遭拒絕入境。\n\n## 參考資料\n\n- [澳洲內政部：學生簽證健康保險](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500)\n",
+      "body": "<!-- TW-ID: TW-32-007 -->\n\n# 赴澳洲留學前確認海外學生健康保險\n\n## 確認生效日期\n\n一般學生簽證持有人及眷屬須維持合格海外學生健康保險（OSHC），部分身分有豁免。提早抵達澳洲時，保險須從抵達當天生效。保險期間應涵蓋在澳洲停留的相關期間，離境日期變動時先核對。\n\n## 出發前檢查\n\n向學校或保險公司確認起迄日、眷屬與保障內容，攜帶投保證明。若主張豁免，先核對內政部列出的適用身分。申請時未提供所需保險資料可能遭拒絕簽證；出發前確認簽證已核准，並備妥入境所需文件。\n\n## 參考資料\n\n- [澳洲內政部：學生簽證健康保險](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500)\n",
       "target_path": "locales/zh-TW/book/ch32/TW-32-007.md"
     },
     {
       "id": "TW-32-008",
       "title": "申請英國學生簽證時估算醫療附加費",
-      "limits": "簽證及工作資格依個人許可與當地現行規定確認。",
+      "limits": "費率與豁免可能變動，依送件當時官方計費結果確認。",
       "source_ids": [
         "study_uk_ihs"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-19",
-      "review_due_at": "2027-03-19",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
       "eligibility": {},
       "question": "英國學生簽證的醫療附加費怎麼算？",
-      "body": "<!-- TW-ID: TW-32-008 -->\n\n# 申請英國學生簽證時估算醫療附加費\n\n## 依簽證期間估算\n\n英國政府列示學生及其眷屬的移民醫療附加費通常為每年776英鎊。簽證期間可能長於課程，未滿一年的部分另依規則計算。簽證申請費另計。\n\n## 送件前核對\n\n使用英國政府計費說明確認應付金額及是否適用豁免，申請時依系統指示繳費。保留付款與申請紀錄，日期或課程變動時重新確認。\n\n## 參考資料\n\n- [英國政府：醫療附加費金額](https://www.gov.uk/healthcare-immigration-application/how-much-pay)\n",
+      "body": "<!-- TW-ID: TW-32-008 -->\n\n# 申請英國學生簽證時估算醫療附加費\n\n## 依簽證期間估算\n\n英國政府列示學生及其眷屬的移民醫療附加費通常為每年776英鎊。簽證期間可能長於課程，簽證申請費另計。從英國境外申請六個月以下通常免繳，境內申請則通常收半年費用。超過六個月未滿一年通常按一年計。\n\n## 送件前核對\n\n使用英國政府計費說明確認簽證期間、每位眷屬金額及是否適用豁免。可攜眷資格另依學生簽證規則確認。保留付款與申請紀錄，課程或簽證日期變動時重新估算。\n\n## 參考資料\n\n- [英國政府：醫療附加費金額](https://www.gov.uk/healthcare-immigration-application/how-much-pay)\n",
       "target_path": "locales/zh-TW/book/ch32/TW-32-008.md"
     },
     {

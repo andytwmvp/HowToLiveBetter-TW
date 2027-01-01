@@ -117151,6 +117151,367 @@
       "source_bundle_path": "localization/tw-edition/sources/employment-rights-20270102.json",
       "source_bundle_sha256": "c44d6bfba36ecf3f2faf745f4489b2d1a5e8228258e76752731ae3a8eae75744",
       "source_reviewed_sha256": "cff2db10850cc5cb4d9b967457fa085ffb80faafbea824e87bdcfe5eecd97aca"
+    },
+    {
+      "id": "TW-32-003",
+      "title": "留學打工前核對簽證與工時",
+      "before_sha256": "2fc5b11a3be4157fb8fe9a6f9b838e3d2969a656e17e40eabd3dd6f2410e1d06",
+      "after_sha256": "09b5a221313f11a2d1c101a6740fe651b61996ef25ab8bca01eac1490fd34aef",
+      "prior_revision": "ec1137af512bfcddd285b62d45d7a43044b1a0f8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "a60b3ac12f554d2ef5ed621fa2b7e1357c960572257052fd7a17bd20c334bdc3",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "2fc5b11a3be4157fb8fe9a6f9b838e3d2969a656e17e40eabd3dd6f2410e1d06",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣學生可能以校內工作、實習或接案支應留學費用。",
+      "frequency_assessment": "簽證工時規則不代表違規發生率，無可比的台灣留學生分母。",
+      "changes": "補充不同國家的工作資格、合計時數及澳洲14日計算方式。",
+      "source_ids": [
+        "study_ca_work",
+        "study_uk_work",
+        "uscis_student_employment_20270102",
+        "au_student_conditions_20270102"
+      ],
+      "previous_source_ids": [
+        "study_us_work",
+        "study_ca_work",
+        "study_uk_work",
+        "study_au_work"
+      ],
+      "new_source_ids": [
+        "uscis_student_employment_20270102",
+        "au_student_conditions_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "study_us_work",
+          "replacement_ids": [
+            "uscis_student_employment_20270102"
+          ],
+          "reason": "改用可直接核對本篇工作條件的主管機關來源；原物件保留。",
+          "prior_source_sha256": "e499ef204fd9cd20ef833972eac00dc6b0dc48c5fe319d379b8c8d48b182989a"
+        },
+        {
+          "id": "study_au_work",
+          "replacement_ids": [
+            "au_student_conditions_20270102"
+          ],
+          "reason": "改用可直接核對本篇工作條件的主管機關來源；原物件保留。",
+          "prior_source_sha256": "44800eda95b36fdd07e74ec961446be77c1a74cc40f1a92d0073edd1137dda82"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "study_ca_work",
+          "title": "加拿大移民局：國際學生校外工作",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+          "claim": "符合條件者學期中校外工作每週至多24小時；休學或轉學期間未就學不得校外工作。",
+          "supporting_passage": "編者摘要（非逐字引文）：符合條件者學期中校外工作每週至多24小時；休學或轉學期間未就學不得校外工作。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "study_uk_work",
+          "title": "英國移民規則：學生工作條件",
+          "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+          "claim": "ST26依課程與贊助機構區分20、10小時或不得工作。",
+          "supporting_passage": "編者摘要（非逐字引文）：ST26依課程與贊助機構區分20、10小時或不得工作。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "uscis_student_employment_20270102",
+          "title": "USCIS：F-1 學生就業政策手冊",
+          "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-6",
+          "claim": "校內工作學期中通常每週至多20小時；部分校外工作須先取得就業授權，實習另有條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：校內工作學期中通常每週至多20小時；部分校外工作須先取得就業授權，實習另有條件。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "au_student_conditions_20270102",
+          "title": "澳洲內政部：簽證條件清單",
+          "url": "https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/Conditions-list.aspx",
+          "claim": "條件8105規定工作時間及例外，14日區間由週一開始。",
+          "supporting_passage": "編者摘要（非逐字引文）：條件8105規定工作時間及例外，14日區間由週一開始。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "各國規定及個人許可會變動，工作開始前須重新查核。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "移民與勞動法規"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-32-003.json",
+      "review_sha256": "88d743d8060d155610b423cfd01ef83f1b012f8fb4cb4e83e2582a46d2f6d298",
+      "source_bundle_path": "localization/tw-edition/sources/study-abroad-work-health-20270102.json",
+      "source_bundle_sha256": "a62927ae7550eb0b6756f5b9865fe5bad0fbcafe33b2fcbeca7765ec6b806bdd",
+      "source_reviewed_sha256": "09b5a221313f11a2d1c101a6740fe651b61996ef25ab8bca01eac1490fd34aef"
+    },
+    {
+      "id": "TW-32-004",
+      "title": "休學或轉學期間先確認留學工作資格",
+      "before_sha256": "10a680894b92a9188cc3b3f7df80ce07dcea985a3071ac59dbddf2b68a9e0773",
+      "after_sha256": "54b6e24dede6452c6c48994b508e440fa9910f0bf0256cbb9c32f71b1f2f5136",
+      "prior_revision": "ec1137af512bfcddd285b62d45d7a43044b1a0f8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "5ed04814d4499de357823fdb87a1a803299ea06dbee057a8dd914e58f583b1be",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "10a680894b92a9188cc3b3f7df80ce07dcea985a3071ac59dbddf2b68a9e0773",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣學生可能在休學或轉學期間維持原工作。",
+      "frequency_assessment": "無可代表台灣留學生學籍變更後違規率的資料。",
+      "changes": "補加拿大休學期限及例外，說明英國贊助通報與工作資格確認。",
+      "source_ids": [
+        "study_ca_leave",
+        "study_uk_leave",
+        "uscis_student_employment_20270102",
+        "au_student_conditions_20270102",
+        "study_ca_work"
+      ],
+      "previous_source_ids": [
+        "study_ca_leave",
+        "study_uk_leave",
+        "study_us_work",
+        "study_au_work"
+      ],
+      "new_source_ids": [
+        "uscis_student_employment_20270102",
+        "au_student_conditions_20270102",
+        "study_ca_work"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "study_us_work",
+          "replacement_ids": [
+            "uscis_student_employment_20270102"
+          ],
+          "reason": "改用可直接核對本篇工作條件的主管機關來源；原物件保留。",
+          "prior_source_sha256": "e499ef204fd9cd20ef833972eac00dc6b0dc48c5fe319d379b8c8d48b182989a"
+        },
+        {
+          "id": "study_au_work",
+          "replacement_ids": [
+            "au_student_conditions_20270102"
+          ],
+          "reason": "改用可直接核對本篇工作條件的主管機關來源；原物件保留。",
+          "prior_source_sha256": "44800eda95b36fdd07e74ec961446be77c1a74cc40f1a92d0073edd1137dda82"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "study_ca_leave",
+          "title": "加拿大移民局：學習許可條件",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/while-you-study/study-permit-conditions.html",
+          "claim": "經授權休學期間通常不得校內外工作，罷工等情況有例外。",
+          "supporting_passage": "編者摘要（非逐字引文）：經授權休學期間通常不得校內外工作，罷工等情況有例外。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "study_uk_leave",
+          "title": "英國移民局：學生贊助責任",
+          "url": "https://www.gov.uk/government/publications/student-sponsor-guidance/sponsorship-duties-accessible",
+          "claim": "延期與停止贊助依情況判斷，許可可能被取消。",
+          "supporting_passage": "編者摘要（非逐字引文）：延期與停止贊助依情況判斷，許可可能被取消。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "uscis_student_employment_20270102",
+          "title": "USCIS：F-1 學生就業政策手冊",
+          "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-6",
+          "claim": "校內工作學期中通常每週至多20小時；部分校外工作須先取得就業授權，實習另有條件。",
+          "supporting_passage": "編者摘要（非逐字引文）：校內工作學期中通常每週至多20小時；部分校外工作須先取得就業授權，實習另有條件。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "au_student_conditions_20270102",
+          "title": "澳洲內政部：簽證條件清單",
+          "url": "https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/Conditions-list.aspx",
+          "claim": "條件8105規定工作時間及例外，14日區間由週一開始。",
+          "supporting_passage": "編者摘要（非逐字引文）：條件8105規定工作時間及例外，14日區間由週一開始。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        },
+        {
+          "source_id": "study_ca_work",
+          "title": "加拿大移民局：國際學生校外工作",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+          "claim": "符合條件者學期中校外工作每週至多24小時；休學或轉學期間未就學不得校外工作。",
+          "supporting_passage": "編者摘要（非逐字引文）：符合條件者學期中校外工作每週至多24小時；休學或轉學期間未就學不得校外工作。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "150日與例外適用須依加拿大移民局及個別身分確認。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "移民與勞動法規"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-32-004.json",
+      "review_sha256": "c03ee3cd1d782105f39b6a08d416733e74f1a13829d81c5782186c3b8ede24b6",
+      "source_bundle_path": "localization/tw-edition/sources/study-abroad-work-health-20270102.json",
+      "source_bundle_sha256": "a62927ae7550eb0b6756f5b9865fe5bad0fbcafe33b2fcbeca7765ec6b806bdd",
+      "source_reviewed_sha256": "54b6e24dede6452c6c48994b508e440fa9910f0bf0256cbb9c32f71b1f2f5136"
+    },
+    {
+      "id": "TW-32-007",
+      "title": "赴澳洲留學前確認海外學生健康保險",
+      "before_sha256": "4b3dfaa476883d907f179f509fc0e266d901e5af671132570431aa8e6a289d67",
+      "after_sha256": "1eb7207150eac2c55a71725f326fa5557a893562b6736ecf96b53da271e62c2a",
+      "prior_revision": "ec1137af512bfcddd285b62d45d7a43044b1a0f8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "aacc520eac8e89bc7cd2416a54d7d2dd6adfb63d6d1ebf25694738650cc10bc8",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "4b3dfaa476883d907f179f509fc0e266d901e5af671132570431aa8e6a289d67",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣學生可能提前抵達澳洲並需要安排保險。",
+      "frequency_assessment": "投保條件無法推算未投保者遭拒簽比例。",
+      "changes": "釐清簽證申請時保險證明與抵達日，避免概括入境處置。",
+      "source_ids": [
+        "study_au_cover"
+      ],
+      "previous_source_ids": [
+        "study_au_cover"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "study_au_cover",
+          "title": "澳洲內政部：學生簽證健康保險",
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
+          "claim": "一般須維持全程 OSHC，抵達前生效，部分情況有豁免，無法證明可能被拒入境。",
+          "supporting_passage": "編者摘要（非逐字引文）：一般須維持全程 OSHC，抵達前生效，部分情況有豁免，無法證明可能被拒入境。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "豁免及保障範圍須依個人身分及保單確認。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "移民與勞動法規"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-32-007.json",
+      "review_sha256": "14f7f7540df6e8685c8e73697e3c7c32fb763907be1e5480a68b4be531d9f19c",
+      "source_bundle_path": "localization/tw-edition/sources/study-abroad-work-health-20270102.json",
+      "source_bundle_sha256": "a62927ae7550eb0b6756f5b9865fe5bad0fbcafe33b2fcbeca7765ec6b806bdd",
+      "source_reviewed_sha256": "1eb7207150eac2c55a71725f326fa5557a893562b6736ecf96b53da271e62c2a"
+    },
+    {
+      "id": "TW-32-008",
+      "title": "申請英國學生簽證時估算醫療附加費",
+      "before_sha256": "e5343d6d564999bcd1ec51bbf4254bc732ef8f9477d3a7bffc50720729a6ba64",
+      "after_sha256": "4aaf08df32afee152c774e43bb4a2d8ed39f55433619c8cc143dab6729ba46b7",
+      "prior_revision": "ec1137af512bfcddd285b62d45d7a43044b1a0f8",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "903e47e8ac2ff62746407f77338d9275d464184ed0f5c95132a7c2286d4922a6",
+      "prior_reviewed_at": "2026-12-19",
+      "prior_review_due_at": "2027-03-19",
+      "prior_source_reviewed_sha256": "e5343d6d564999bcd1ec51bbf4254bc732ef8f9477d3a7bffc50720729a6ba64",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣學生須預估英鎊簽證支出及可能的眷屬費用。",
+      "frequency_assessment": "776英鎊是公布的年度費率，並非申請人平均支出。",
+      "changes": "補境內外短期申請計費差異及攜眷資格限制。",
+      "source_ids": [
+        "study_uk_ihs"
+      ],
+      "previous_source_ids": [
+        "study_uk_ihs"
+      ],
+      "new_source_ids": [],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "study_uk_ihs",
+          "title": "英國政府：醫療附加費金額",
+          "url": "https://www.gov.uk/healthcare-immigration-application/how-much-pay",
+          "claim": "學生及其眷屬每年776英鎊，依簽證期間計算，部分期間有不同計價。",
+          "supporting_passage": "編者摘要（非逐字引文）：學生及其眷屬每年776英鎊，依簽證期間計算，部分期間有不同計價。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "費率與豁免可能變動，依送件當時官方計費結果確認。"
+      ],
+      "unresolved_questions": [
+        "尚待相關領域具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "移民與勞動法規"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-32-008.json",
+      "review_sha256": "73f280873927cc1a82858941b348a343a9ad9935690fbf3685fe185bcabd7b1e",
+      "source_bundle_path": "localization/tw-edition/sources/study-abroad-work-health-20270102.json",
+      "source_bundle_sha256": "a62927ae7550eb0b6756f5b9865fe5bad0fbcafe33b2fcbeca7765ec6b806bdd",
+      "source_reviewed_sha256": "4aaf08df32afee152c774e43bb4a2d8ed39f55433619c8cc143dab6729ba46b7"
     }
   ],
   "reader_copy_cleanups": [
