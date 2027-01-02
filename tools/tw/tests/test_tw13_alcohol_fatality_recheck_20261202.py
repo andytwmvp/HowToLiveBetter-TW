@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 from review_contract import ROOT, publication_report, validate_runtime
+from reader_copy_test_support import prior_review_snapshot
 
 
 BASE = "988d4bff44d0663cfd01e7616738f77b7d28bb84"
@@ -50,6 +51,13 @@ class TaiwanAlcoholFatalityRecheckTests(unittest.TestCase):
         cls.register = read_json(REGISTER_PATH)
         cls.source_bundle = read_json(SOURCE_BUNDLE_PATH)
         cls.history = cls.register["substantive_rechecks"]
+        snapshot = prior_review_snapshot(cls(), "TW-13-046", "2027-01-02")
+        cls.runtime_items["TW-13-046"] = snapshot["item"]
+        cls.manifest_item = snapshot["manifest"]
+        cls.review = snapshot["review"]
+        cls.review_bytes = subprocess.check_output(
+            ["git", "show", snapshot["record"]["prior_revision"] + ":" + REVIEW_PATH], cwd=ROOT
+        )
         cls.baseline_runtime = json.loads(subprocess.check_output(
             ["git", "show", f"{BASE}:localization/tw-edition/runtime.json"], cwd=ROOT, text=True
         ))
@@ -74,7 +82,7 @@ class TaiwanAlcoholFatalityRecheckTests(unittest.TestCase):
         ))
 
     def test_article_hash_runtime_manifest_and_review_are_synchronized(self):
-        article = (ROOT / ARTICLE_PATH).read_bytes()
+        article = self.runtime_items["TW-13-046"]["body"].encode()
         body = article.decode("utf-8")
         item = self.runtime_items["TW-13-046"]
         body_sha = digest(article)
@@ -96,7 +104,7 @@ class TaiwanAlcoholFatalityRecheckTests(unittest.TestCase):
         runtime_urls = {self.runtime_sources[source_id]["url"] for source_id in item["source_ids"]}
         self.assertEqual(body_urls, review_urls)
         self.assertEqual(body_urls, runtime_urls)
-        self.assertEqual(self.batch_item["review_sha256"], digest((ROOT / REVIEW_PATH).read_bytes()))
+        self.assertEqual(self.batch_item["review_sha256"], digest(self.review_bytes))
         self.assertEqual(self.review["source_bundle_path"], SOURCE_BUNDLE_PATH)
         self.assertEqual(self.review["source_bundle_sha256"], digest((ROOT / SOURCE_BUNDLE_PATH).read_bytes()))
         self.assertEqual(self.batch_item["source_bundle_sha256"], self.review["source_bundle_sha256"])

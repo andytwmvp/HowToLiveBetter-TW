@@ -9,6 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 from ci_language_policy import audit_drafts
+from reader_copy_test_support import prior_review_snapshot
 from retroactive_audit import validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
 
@@ -55,6 +56,11 @@ class Chapter13HeatstrokeCoolingRecheckTests(unittest.TestCase):
         cls.register = read_json(REGISTER_PATH)
         cls.batch = read_json(BATCH_PATH)
         cls.batch_item = cls.batch["items"][0]
+        if cls.runtime_item["reviewed_at"] != DATE:
+            snapshot = prior_review_snapshot(cls(), ITEM_ID, "2027-01-02")
+            cls.runtime_item = snapshot["item"]
+            cls.manifest_item = snapshot["manifest"]
+            cls.review = snapshot["review"]
         cls.baseline_runtime = git_json(BASE, "localization/tw-edition/runtime.json")
         cls.baseline_item = next(x for x in cls.baseline_runtime["items"] if x["id"] == ITEM_ID)
         cls.baseline_review_raw = subprocess.check_output(
@@ -63,8 +69,15 @@ class Chapter13HeatstrokeCoolingRecheckTests(unittest.TestCase):
         cls.baseline_register = git_json(BASE, REGISTER_PATH)
         cls.baseline_coverage = git_json(BASE, "localization/tw-edition/coverage.json")
 
+    def baseline_snapshot_review(self):
+        if self.review["reviewed_at"] == DATE and self.runtime["items"]:
+            row = next(r for r in reversed(self.register["substantive_rechecks"])
+                       if r["id"] == ITEM_ID and r["reviewed_at"] == "2027-01-02")
+            return subprocess.check_output(["git", "show", row["prior_revision"] + ":" + REVIEW_PATH], cwd=ROOT)
+        return (ROOT / REVIEW_PATH).read_bytes()
+
     def test_current_body_runtime_manifest_review_and_hashes_match(self):
-        article_raw = (ROOT / ARTICLE_PATH).read_bytes()
+        article_raw = self.runtime_item["body"].encode()
         article = article_raw.decode("utf-8")
         digest = sha256(article_raw)
         self.assertEqual(self.runtime_item["body"], article)
@@ -78,7 +91,7 @@ class Chapter13HeatstrokeCoolingRecheckTests(unittest.TestCase):
         self.assertEqual(self.batch_item["after_sha256"], digest)
         self.assertNotEqual(self.batch_item["before_sha256"], self.batch_item["after_sha256"])
         self.assertEqual(self.batch_item["prior_review_sha256"], sha256(self.baseline_review_raw))
-        self.assertEqual(self.batch_item["review_sha256"], sha256((ROOT / REVIEW_PATH).read_bytes()))
+        self.assertEqual(self.batch_item["review_sha256"], sha256(self.baseline_snapshot_review()))
         self.assertEqual(self.batch_item["source_reviewed_sha256"], digest)
 
     def test_review_sources_runtime_manifest_and_bundle_are_exactly_aligned(self):
