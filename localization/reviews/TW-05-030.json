@@ -2,50 +2,50 @@
   "id": "TW-05-030",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch05/TW-05-030.md",
-  "target_sha256": "1c377d576f25594a5d56236ece9a1614494c4af459f09cd6a6611fbec9a93680",
-  "source_reviewed_sha256": "1c377d576f25594a5d56236ece9a1614494c4af459f09cd6a6611fbec9a93680",
-  "before_sha256": null,
-  "after_sha256": "1c377d576f25594a5d56236ece9a1614494c4af459f09cd6a6611fbec9a93680",
-  "source_bundle_path": "localization/tw-edition/sources/food-consumer-20261220.json",
-  "source_bundle_sha256": "d5c6927d83bb6143fee6e6ee337c35637123a9fdd76aa162c39603ae639f481f",
+  "target_sha256": "eb2e094ebea596f4ecdbddd887c8fbf8bb9eb5fbada6bf0ba10c83432748c3cd",
+  "source_reviewed_sha256": "eb2e094ebea596f4ecdbddd887c8fbf8bb9eb5fbada6bf0ba10c83432748c3cd",
+  "before_sha256": "1c377d576f25594a5d56236ece9a1614494c4af459f09cd6a6611fbec9a93680",
+  "after_sha256": "eb2e094ebea596f4ecdbddd887c8fbf8bb9eb5fbada6bf0ba10c83432748c3cd",
+  "source_bundle_path": "localization/tw-edition/sources/consumer-safety-20270102.json",
+  "source_bundle_sha256": "e9aaf354856c49b0fc21a60761ca155317c32fb6015cdaa7febaa09e439b6b49",
   "source_checks": [
     {
       "source_id": "tw05_cpc_dispute_process",
-      "title": "行政院：消費爭議申訴及調解",
+      "title": "行政院消費者保護會：消費爭議處理程序及線上申訴入口",
       "url": "https://cpc.ey.gov.tw/Page/71E988F034956960",
-      "claim": "先向企業經營者申訴，未獲妥處可向地方消保官申訴，再申請調解。",
-      "supporting_passage": "編者摘要：先向企業經營者申訴，未獲妥處可向地方消保官申訴，再申請調解。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關正式資料。"
+      "claim": "官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+      "supporting_passage": "編者摘要（非逐字引文）：官方消保會提供消費爭議申訴、調解處理流程與線上申訴入口，供消費者向業者申訴後依程序尋求所在地消費者服務管道。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
     },
     {
-      "source_id": "tw02_tfda_food_act_labeling",
-      "title": "食品安全衛生管理法",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
-      "claim": "第22及25條分別規範包裝與散裝食品標示，第56條的賠償須依違反規定及損害等條件判斷。",
-      "supporting_passage": "編者摘要：第22及25條分別規範包裝與散裝食品標示，第56條的賠償須依違反規定及損害等條件判斷。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱主管機關正式資料。"
+      "source_id": "ftc_online_ads_20270102",
+      "title": "公平會：網路廣告案件處理原則",
+      "url": "https://law.ftc.gov.tw/law/LawContent.aspx?id=GL000222&media=print",
+      "claim": "第3、4點說明經常交易的直播主及共同刊播銷售的網站經營者可能為廣告主；須依實際角色認定。",
+      "supporting_passage": "編者摘要（非逐字引文）：第3、4點說明經常交易的直播主及共同刊播銷售的網站經營者可能為廣告主；須依實際角色認定。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱主管機關公開說明及現行法規，核對具體適用範圍。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "補廣告主認定、申訴順序及期限，避免概括平台必須賠償。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "個案適用條件及責任須依事實確認。"
+    "廣告主及賠償責任依交易角色與個案事實判斷。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "a79bc592d7584250c48bb4b166a32f53e95966a54cec3c28a0141c1788ffa962",
   "source_ids": [
     "tw05_cpc_dispute_process",
-    "tw02_tfda_food_act_labeling"
+    "ftc_online_ads_20270102"
   ],
-  "frequency_assessment": "未取得可推算台灣個人發生率的資料。",
+  "frequency_assessment": "申訴資料不涵蓋所有直播交易，缺乏交易分母，無法推算爭議率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "醫療及法律實務適用性仍待相應專業審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +69,10 @@
   },
   "cost_time_benefit_assessment": "先使用官方服務，費用及時間依個案確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所列現行來源及個案適用條件查核。",
-    "promulgated_at": null,
+    "checked_at": "2027-01-02",
+    "assessment": "區分公告、修正與實際施行日期；未列施行日者不推定。",
+    "promulgated_at": "2023-02-21",
     "effective_at": null
-  }
+  },
+  "taiwan_context": "直播購物可能涉及供貨商、直播主與平台不同角色。"
 }
