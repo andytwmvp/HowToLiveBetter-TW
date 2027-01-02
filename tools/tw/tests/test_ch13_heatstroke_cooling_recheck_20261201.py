@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
 from ci_language_policy import audit_drafts
 from reader_copy_test_support import prior_review_snapshot
-from retroactive_audit import validate_recheck_history
+from retroactive_audit import assert_preserved_or_rechecked, validate_recheck_history
 from review_contract import ROOT, publication_report, validate_runtime
 
 BASE = "723debd33ffa0f01b4e66a70df00c774aa7cc9e2"
@@ -164,7 +164,7 @@ class Chapter13HeatstrokeCoolingRecheckTests(unittest.TestCase):
         old_review = json.loads(self.baseline_review_raw)
         self.assertNotEqual(old_review["source_ids"], self.baseline_item["source_ids"])
         self.assertEqual(self.review["source_ids"], self.runtime_item["source_ids"])
-        validate_recheck_history(ROOT, matching[0], self.runtime_item)
+        assert_preserved_or_rechecked(self, self.runtime_item, next(i for i in read_json("localization/tw-edition/runtime.json")["items"] if i["id"] == ITEM_ID))
 
     def test_coverage_increments_sources_and_history_without_promoting_publication(self):
         coverage = read_json("localization/tw-edition/coverage.json")
