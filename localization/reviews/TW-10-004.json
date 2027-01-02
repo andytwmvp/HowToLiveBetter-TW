@@ -2,50 +2,60 @@
   "id": "TW-10-004",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-27",
-  "review_due_at": "2027-03-27",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch10/TW-10-004.md",
-  "target_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
-  "source_reviewed_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
-  "before_sha256": null,
-  "after_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
-  "source_bundle_path": "localization/tw-edition/sources/dating-20261227.json",
-  "source_bundle_sha256": "123b6c5d35752945a90e6fc6d402b6c0b642b0a703148c964a7c1b6149ff95a5",
+  "target_sha256": "8e373acad53f3b35c5884baac740b5f0cfb996d3c7f3016c5f05961311aa6744",
+  "source_reviewed_sha256": "8e373acad53f3b35c5884baac740b5f0cfb996d3c7f3016c5f05961311aa6744",
+  "before_sha256": "744a2d75d2e50ef5ae591d02c8af60336a62d829937bdb0c37cd6124e804e358",
+  "after_sha256": "8e373acad53f3b35c5884baac740b5f0cfb996d3c7f3016c5f05961311aa6744",
+  "source_bundle_path": "localization/tw-edition/sources/nutrition-safety-20270102.json",
+  "source_bundle_sha256": "f440bab23c80c9928cad5387e50995ee28f927659a103a1a813dbd6652d54599",
   "source_checks": [
     {
       "source_id": "tw10_quality_predictors_2020",
       "title": "Joel等：伴侶關係品質追蹤研究",
       "url": "https://pubmed.ncbi.nlm.nih.gov/32719123/",
       "claim": "自評的伴侶投入、感謝與衝突等和當下關係品質相關，變化較難預測。",
-      "supporting_passage": "43組伴侶縱貫資料；關係特定預測因子包含感受到的伴侶承諾、感謝及衝突；品質變化難由基線自評預測。",
-      "accessed_at": "2026-12-27",
-      "retrieval_method": "直接閱讀公開來源相關段落。"
+      "supporting_passage": "編者摘要（非逐字引文）：自評的伴侶投入、感謝與衝突等和當下關係品質相關，變化較難預測。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
     },
     {
       "source_id": "justice_113",
       "title": "衛福部：113保護專線介紹",
       "url": "https://dep.mohw.gov.tw/DOPS/cp-1183-6499-105.html",
-      "claim": "立即危險先撥110，家暴等可撥113求助。",
-      "supporting_passage": "113全年提供保護諮詢，立即人身危險先撥110。",
-      "accessed_at": "2026-12-27",
-      "retrieval_method": "直接閱讀公開來源相關段落。"
+      "claim": "113提供全年無休保護諮詢，立即人身危險先撥110。",
+      "supporting_passage": "編者摘要（非逐字引文）：113提供全年無休保護諮詢，立即人身危險先撥110。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
+    },
+    {
+      "source_id": "domestic_violence_law_20270102",
+      "title": "家庭暴力防治法第10、11、63條之一",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050071",
+      "claim": "第63條之一對年滿16歲且遭未同居親密伴侶身體或精神不法侵害者準用部分保護規定；第10、11條規範保護令聲請與管轄。",
+      "supporting_passage": "編者摘要（非逐字引文）：第63條之一對年滿16歲且遭未同居親密伴侶身體或精神不法侵害者準用部分保護規定；第10、11條規範保護令聲請與管轄。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
     }
   ],
   "source_ids": [
     "tw10_quality_predictors_2020",
-    "justice_113"
+    "justice_113",
+    "domestic_violence_law_20270102"
   ],
-  "localization_changes": "依台灣生活情境、制度及公開來源獨立撰寫。",
-  "review_method": "核對原題與來源支持的具體主張，區分觀察關聯、法律及實務界線。",
+  "localization_changes": "補一次傷害也可求助、未同居伴侶適用年齡及保護令聲請界線。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "研究發現感受到的伴侶承諾、感謝與衝突和關係品質有關。單次感受或問卷不能保證關係未來如何，也無須忍受暴力。"
+    "保護令適用與核發須由法院依個案判斷。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "f39b453c3c03a5d1c2d736262bee34ba5d6c3073d84ddd98584d972f7899010b",
-  "frequency_assessment": "43組縱貫資料的自陳結果主要用於關聯分析，不能預測個人關係變化。",
+  "frequency_assessment": "伴侶品質研究不能推算台灣家暴發生率；通報數受求助與通報機制影響。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業人士獨立審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +79,10 @@
   },
   "cost_time_benefit_assessment": "依個人需求及安全情境調整。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-27",
-    "assessment": "依查閱日現行規定，個案須核對適用時點。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+    "checked_at": "2027-01-02",
+    "assessment": "依公告及法規沿革區分公布與施行日期。",
+    "promulgated_at": "2023-12-06",
+    "effective_at": "2023-12-08"
+  },
+  "taiwan_context": "台灣未同居親密伴侶亦可能適用保護令，應以安全求助為優先。"
 }

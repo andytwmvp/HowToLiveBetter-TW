@@ -2,50 +2,50 @@
   "id": "TW-03-012",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch03/TW-03-012.md",
-  "target_sha256": "e45b6861ee170fc314b3a5458895097649b1592a4b66ec562ce5b39ee4b796b9",
-  "source_reviewed_sha256": "e45b6861ee170fc314b3a5458895097649b1592a4b66ec562ce5b39ee4b796b9",
-  "before_sha256": null,
-  "after_sha256": "e45b6861ee170fc314b3a5458895097649b1592a4b66ec562ce5b39ee4b796b9",
-  "source_bundle_path": "localization/tw-edition/sources/focus-decisions-20261220.json",
-  "source_bundle_sha256": "1935feb1ff49da30a27c1d9eb0ec51ebb3b2b5db6ae902e19c6cb374114d8995",
+  "target_sha256": "1b9d9521d755a93e7e0bfd1b9d217e8cbdfc3c38cef4eb0cbc436dcf43b18b83",
+  "source_reviewed_sha256": "1b9d9521d755a93e7e0bfd1b9d217e8cbdfc3c38cef4eb0cbc436dcf43b18b83",
+  "before_sha256": "e45b6861ee170fc314b3a5458895097649b1592a4b66ec562ce5b39ee4b796b9",
+  "after_sha256": "1b9d9521d755a93e7e0bfd1b9d217e8cbdfc3c38cef4eb0cbc436dcf43b18b83",
+  "source_bundle_path": "localization/tw-edition/sources/nutrition-safety-20270102.json",
+  "source_bundle_sha256": "f440bab23c80c9928cad5387e50995ee28f927659a103a1a813dbd6652d54599",
   "source_checks": [
     {
       "source_id": "focus_noise",
       "title": "職安署：勞工聽力保護措施",
       "url": "https://www.osha.gov.tw/48110/48417/48419/199587/post",
       "claim": "噪音控制包括設備、流程及適當防音防護具，須兼顧溝通與安全。",
-      "supporting_passage": "編者摘要：噪音控制包括設備、流程及適當防音防護具，須兼顧溝通與安全。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "supporting_passage": "編者摘要（非逐字引文）：噪音控制包括設備、流程及適當防音防護具，須兼顧溝通與安全。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
     },
     {
-      "source_id": "oshact",
-      "title": "職業安全衛生法：退避、健康檢查、職場霸凌與職災通報",
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001",
-      "claim": "第6、18、20、21、22-1至22-3、37、39條；安全措施、停止作業、健康管理、霸凌及通報保護。",
-      "supporting_passage": "編者摘要：第6、18、20、21、22-1至22-3、37、39條；安全措施、停止作業、健康管理、霸凌及通報保護。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱醫療衛教及主管機關資料，核對適用範圍。"
+      "source_id": "noise_rules_20270102",
+      "title": "職業安全衛生設施規則第300、300條之一",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+      "claim": "第300條規範噪音暴露與防音防護具；第300條之一規定超過85分貝或暴露劑量超過50%時的聽力保護措施。",
+      "supporting_passage": "編者摘要（非逐字引文）：第300條規範噪音暴露與防音防護具；第300條之一規定超過85分貝或暴露劑量超過50%時的聽力保護措施。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "查閱原始研究或主管機關公開說明及現行法規，核對具體適用範圍。"
     }
   ],
-  "localization_changes": "依台灣職場協作、職業安全與行政服務情境獨立撰寫。",
-  "review_method": "核對工作安全、注意力研究及行政程序。",
+  "localization_changes": "補法定暴露條件、人數與防護措施，區分手機讀值與正式評估。",
+  "review_method": "逐項核對正文主張、來源適用範圍與風險；未取得獨立專業審閱。",
   "limits": [
-    "工作責任與法律程序依個案及適用規定而異，必要時向主管機關或專業人員確認。"
+    "實際暴露與防護效果須由職安專業人員評估。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "743ad4543fd0a9e74631c21240255e03f0d198bb70539a00554cc975d8a393c7",
   "source_ids": [
     "focus_noise",
-    "oshact"
+    "noise_rules_20270102"
   ],
-  "frequency_assessment": "未取得可代表全台個人發生率的資料，不自行推估。",
+  "frequency_assessment": "分貝及暴露劑量為管理條件，不是聽損發生率；未取得對應台灣暴露分母。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "尚待相關專業審閱。"
+    "尚待相關領域具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -69,9 +69,10 @@
   },
   "cost_time_benefit_assessment": "一般通知設定與工作紀錄可使用既有工具，法律諮詢及申請費用依服務項目確認。",
   "legal_date_assessment": {
-    "checked_at": "2026-12-20",
-    "assessment": "依所附資料核對適用界線，個案勞動規定須另行確認。",
-    "promulgated_at": null,
-    "effective_at": null
-  }
+    "checked_at": "2027-01-02",
+    "assessment": "依公告及法規沿革區分公布與施行日期。",
+    "promulgated_at": "2014-07-01",
+    "effective_at": "2014-07-03"
+  },
+  "taiwan_context": "開放式辦公室與機械作業的噪音來源及控制方式不同。"
 }
