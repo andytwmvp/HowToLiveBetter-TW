@@ -2,13 +2,13 @@
   "id": "TW-02-035",
   "reviewer": "ChatGPT（AI協助查核台灣官方資料與原始研究；未取得獨立相關專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-11-18",
-  "review_due_at": "2027-02-18",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch02/TW-02-035.md",
-  "target_sha256": "6f62b59f29588f3a44e2be6f79f21b01751afcb036bd24bdbded2deae2ecfc98",
-  "source_reviewed_sha256": "6f62b59f29588f3a44e2be6f79f21b01751afcb036bd24bdbded2deae2ecfc98",
-  "source_bundle_path": "localization/tw-edition/sources/ch02-sleep-food-20261118.json",
-  "source_bundle_sha256": "de409c20b196be0f34f9c2f5391644891ec7a4ec19d396b7e3b7b713be0a467d",
+  "target_sha256": "643d2f38aa230bdd46b3020c50f8238412023ac654412b48dde9321d242e745c",
+  "source_reviewed_sha256": "643d2f38aa230bdd46b3020c50f8238412023ac654412b48dde9321d242e745c",
+  "source_bundle_path": "localization/tw-edition/sources/ch02-bathing-nutrition-20270102.json",
+  "source_bundle_sha256": "ec35d3fa1da95fb8317fc1dadb5f3a69d9250008c494f9a154125902d1648952",
   "source_checks": [
     {
       "source_id": "tw02_hpa_food_standards_20261118",
@@ -16,8 +16,8 @@
       "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=543&pid=8382&sid=718",
       "claim": "國健署食物份量換算：240毫升乳品及一顆蛋各列為相應食物類別的一份；不是每日強制份量或上限。",
       "supporting_passage": "健康飲食標準頁的食物份量換算表列240毫升乳品為一份乳品、一顆蛋為一份豆魚蛋肉類。",
-      "accessed_at": "2026-11-18",
-      "retrieval_method": "查閱國健署健康飲食標準及份量換算頁，核對240毫升乳品和一顆蛋的食物份量分類，並確認頁面當時標示的修訂狀態及更新日期。"
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "重新核對原始研究或官方資料及既有主張；保留原適用範圍。"
     },
     {
       "source_id": "tw02_egg_health_umbrella_2025",
@@ -25,8 +25,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/39934049/",
       "claim": "2025年雞蛋攝取傘狀回顧納入14項統合分析，其中10項觀察研究、4項介入研究；整體品質極低，未見高低攝取組全因死亡與整體心血管結果有明確關聯。",
       "supporting_passage": "PubMed摘要與全文結果：納入14項統合分析（10項觀察、4項介入）；研究異質性高、品質 critically low；沒有證據支持高低雞蛋攝取組全因死亡或整體心血管結果有關聯，不足以建議避免雞蛋。",
-      "accessed_at": "2026-11-18",
-      "retrieval_method": "查閱PubMed摘要與論文公開全文，核對納入的統合分析類型與篇數、研究品質、異質性及高低攝取比較的結論。"
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "重新核對原始研究或官方資料及既有主張；保留原適用範圍。"
     },
     {
       "source_id": "tw02_tfda_egg_safety_2026",
@@ -34,12 +34,12 @@
       "url": "https://www.fda.gov.tw/Tc/csmnewsContent.aspx?id=t634369&mid=267",
       "claim": "雞蛋保存、避免生／未熟蛋、洗手與避免生熟食交叉汙染的衛教。",
       "supporting_passage": "食藥署國內衛生局新聞頁刊載澎湖縣衛生局2026-06-24文章，提醒注意保存、充分加熱、處理前後洗手並分開生熟食器具。",
-      "accessed_at": "2026-11-18",
-      "retrieval_method": "查閱食藥署國內衛生局新聞頁及刊載文章，核對發布機關、發布日期與雞蛋保存、加熱、手部清潔及交叉汙染建議。"
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "重新核對原始研究或官方資料及既有主張；保留原適用範圍。"
     }
   ],
-  "localization_changes": "保留原作「一天一顆上限是否成立」的問題；納入2025傘狀回顧和研究品質限制，將國健署一顆蛋定位為份量換算而非每日上限，並補充台灣雞蛋保存、充分加熱與交叉汙染預防。",
-  "review_method": "重讀原作固定ID、目前章節結構化草稿與原作文字雜湊，檢查最新manifest、目標正文與既有同主題閱讀內容；逐項查核官方指引或原始研究，核對來源對應主張、研究族群、期間、暴露／結局定義、分子分母、資料型態及限制。用台灣情境撰寫實際行動；沒有同口徑台灣統計時明示資料不足，不把觀察研究換算成個人機率。AI查核不是獨立營養、醫療或流行病學專家審閱。",
+  "localization_changes": "補充心衰竭分項的微弱關聯與極低證據品質，避免把整體結果解讀為各疾病都無關。",
+  "review_method": "重讀原題與現行正文，核對原始研究、官方資料及台灣適用限制；獨立專業審閱待取得。",
   "limits": [
     "台灣沒有按雞蛋攝取量分層並可估算心血管事件或死亡個人風險的全國資料；2025傘狀回顧整體品質極低，缺乏關聯不等於不限量安全。"
   ],
@@ -50,7 +50,7 @@
     "tw02_egg_health_umbrella_2025",
     "tw02_tfda_egg_safety_2026"
   ],
-  "frequency_assessment": "未找到可代表台灣居民並依雞蛋攝取量分組、同時提供死亡或心血管事件母數的全國統計。2025年傘狀回顧納入14項統合分析，但整體品質極低且異質性高；研究結論不是個人每日安全上限，也不支持換算台灣個人機率。",
+  "frequency_assessment": "傘狀回顧的不同結局與研究可能重疊，沒有台灣按攝取量分層的個人風險。",
   "statistics_assessed": [
     {
       "topic": "雞蛋攝取高低組與全因死亡、心血管結果",
@@ -74,6 +74,30 @@
         "tw02_egg_health_umbrella_2025"
       ],
       "accessed_at": "2026-11-18"
+    },
+    {
+      "topic": "雞蛋攝取與心衰竭分項",
+      "value": {
+        "RR": 1.15,
+        "CI95": [
+          1.02,
+          1.3
+        ]
+      },
+      "unit": "較高與較低攝取組相對風險",
+      "period": "2025年傘狀回顧，原研究期間不一",
+      "geographic_scope": "多國研究，心衰竭關聯主要見美國世代",
+      "population": "納入心衰竭統合分析的研究對象",
+      "numerator": "各原研究心衰竭事件；無單一可代表所有研究的分子",
+      "denominator": "各原研究參與者，攝取分組定義不同",
+      "denominator_definition": "不同世代的高低攝取組，不是台灣人口",
+      "event_definition": "心衰竭結果",
+      "data_type": "觀察研究統合分析之傘狀回顧",
+      "source_ids": [
+        "tw02_egg_health_umbrella_2025"
+      ],
+      "accessed_at": "2027-01-02",
+      "limitations": "證據品質極低，不能推論因果或個人風險。"
     }
   ],
   "unresolved_questions": [

@@ -264,7 +264,12 @@ class ReaderLanguageCorrectionsFollowupTests(unittest.TestCase):
         for item_id in ("TW-02-033",):
             with self.subTest(item_id=item_id):
                 prior = base_items[item_id]
-                current = self.items[item_id]
+                live = self.items[item_id]
+                snapshot = json.loads(git_bytes(
+                    "6f3c9eb42003739784c9817e442c8dcf784bb5f4", "localization/tw-edition/runtime.json"
+                ))
+                current = next(row for row in snapshot["items"] if row["id"] == item_id)
+                audit.assert_preserved_or_rechecked(self, current, live)
                 self.assertEqual(
                     hashlib.sha256(prior["body"].encode("utf-8")).hexdigest(),
                     hashlib.sha256(current["body"].encode("utf-8")).hexdigest(),

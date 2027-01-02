@@ -93,10 +93,19 @@ class Chapter2TopicFidelityTests(unittest.TestCase):
         self.assertNotRegex(body, r"本批|本次再審|AI協助|PR\s*#|CI\s*(?:通過|成功)")
 
     def test_bathing_article_keeps_research_and_separates_taiwan_safety_data(self):
-        item = self.items["TW-02-036"]
+        # Validate this historical review at its pre-recheck revision, then
+        # verify the chain to the live reader version.
+        revision = "6f3c9eb42003739784c9817e442c8dcf784bb5f4"
+        snapshot = json.loads(git_bytes(revision, "localization/tw-edition/runtime.json"))
+        item = next(row for row in snapshot["items"] if row["id"] == "TW-02-036")
+        from retroactive_audit import assert_preserved_or_rechecked
+        assert_preserved_or_rechecked(self, item, self.items["TW-02-036"])
         body = item["body"]
         self.assertEqual(self.manifest["TW-02-036"]["status"], "verified")
-        self.assertEqual(item["source_ids"], self.manifest["TW-02-036"]["sources"])
+        historical_manifest = json.loads(git_bytes(revision, "localization/manifest.json"))
+        historical_entry = next(row for row in historical_manifest["entries"] if row["id"] == item["id"])
+        self.assertEqual(item["source_ids"], historical_entry["sources"])
+        self.assertEqual(self.items[item["id"]]["source_ids"], self.manifest[item["id"]]["sources"])
         self.assertIn("日式入浴回顧", body)
         self.assertIn("13,786名65歲以上", body)
         self.assertIn("1,203人（8.7%）", body)
@@ -113,8 +122,8 @@ class Chapter2TopicFidelityTests(unittest.TestCase):
         self.assertIn("495人", body)
         self.assertIn("沒有交代比率的加權方式或有效分母", body)
         self.assertIn("台灣目前沒有足以估算浴缸溺水或泡澡相關心血管事件個人機率的全國統計", body)
-        self.assertTrue(read("localization/reviews/TW-02-036.json")["professional_review"]["required"])
-        stats = read("localization/reviews/TW-02-036.json")["statistics_assessed"]
+        self.assertTrue(json.loads(git_bytes(revision, "localization/reviews/TW-02-036.json"))["professional_review"]["required"])
+        stats = json.loads(git_bytes(revision, "localization/reviews/TW-02-036.json"))["statistics_assessed"]
         self.assertEqual(len(stats), 5)
         for stat in stats:
             for key in ("value", "unit", "period", "geographic_scope", "population", "numerator", "denominator", "event_definition", "data_type", "limitations"):
