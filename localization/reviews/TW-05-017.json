@@ -2,37 +2,46 @@
   "id": "TW-05-017",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch05/TW-05-017.md",
-  "target_sha256": "fa844202f14c521a66dbe903ec03a2807b9e442157a294cc297472fbce06e5ab",
-  "source_reviewed_sha256": "fa844202f14c521a66dbe903ec03a2807b9e442157a294cc297472fbce06e5ab",
-  "before_sha256": null,
-  "after_sha256": "fa844202f14c521a66dbe903ec03a2807b9e442157a294cc297472fbce06e5ab",
-  "source_bundle_path": "localization/tw-edition/sources/investment-risk-20261220.json",
-  "source_bundle_sha256": "46560a469aac02655db8300ed6d19b5eb22419a52cad73bf956c86c815dc4e6c",
+  "target_sha256": "c6d5fc3c70edb25aafc03461fb6227d594e798252fea2cd0785a84145a5b2e0b",
+  "source_reviewed_sha256": "c6d5fc3c70edb25aafc03461fb6227d594e798252fea2cd0785a84145a5b2e0b",
+  "before_sha256": "fa844202f14c521a66dbe903ec03a2807b9e442157a294cc297472fbce06e5ab",
+  "after_sha256": "c6d5fc3c70edb25aafc03461fb6227d594e798252fea2cd0785a84145a5b2e0b",
+  "source_bundle_path": "localization/tw-edition/sources/fund-insurance-20270102.json",
+  "source_bundle_sha256": "b496ae85df9ef0bcd761f778bad66fffd10853a9922629e15d43580cbd8f5d0f",
   "source_checks": [
     {
       "source_id": "ir_etf",
       "title": "證交所：ETF投資風險",
       "url": "https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2",
-      "claim": "ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
-      "supporting_passage": "編者摘要：ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱交易所與公會資料。"
+      "claim": "被動式ETF可能因市場與流動性等因素損失。",
+      "supporting_passage": "編者摘要（非逐字引文）：ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "直接核對公開頁面或PDF相關段落。"
     },
     {
       "source_id": "ir_track",
       "title": "證交所：ETF追蹤差距與追蹤誤差",
       "url": "https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf",
-      "claim": "ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
-      "supporting_passage": "編者摘要：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱交易所與公會資料。"
+      "claim": "被動式ETF追蹤差距與誤差會受費用、工具及策略影響。",
+      "supporting_passage": "編者摘要（非逐字引文）：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+    },
+    {
+      "source_id": "twse_active_etf_20270102",
+      "title": "證交所：主動式交易所交易基金",
+      "url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
+      "claim": "主動式ETF由經理人建構組合，仍有集中與折溢價風險。",
+      "supporting_passage": "編者摘要（非逐字引文）：主動式ETF由經理人依策略建構組合，具有集中、流動性及折溢價等風險。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "直接核對公開頁面或PDF相關段落。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "區分主動與被動式ETF，補充權重、追蹤指標適用範圍及折溢價。",
+  "review_method": "核對原題、現行正文及來源支持範圍；獨立專業審閱待取得。",
   "limits": [
     "投資損益與適合度依個人及商品條件而異。"
   ],
@@ -40,12 +49,13 @@
   "upstream_text_sha256": "fcaaeebcbf094c59c69ea3b171718e9d14469fa1e5e8f8ee6c38bcb2d7218a66",
   "source_ids": [
     "ir_etf",
-    "ir_track"
+    "ir_track",
+    "twse_active_etf_20270102"
   ],
-  "frequency_assessment": "本篇為風險與決策說明，未使用個人發生率推估。",
+  "frequency_assessment": "商品種類與風險不代表個人虧損發生率；未取得同定義的台灣投資人損失分母。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "金融實務適用性仍待相應專業審閱。"
+    "金融或保險實務仍待具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -73,5 +83,6 @@
     "assessment": "交易與費用依商品契約及現行規定確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "台灣上市ETF包含主動式與被動式，投資人須依公開說明書比較。"
 }

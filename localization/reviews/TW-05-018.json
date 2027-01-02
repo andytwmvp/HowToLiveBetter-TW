@@ -2,50 +2,50 @@
   "id": "TW-05-018",
   "reviewer": "ChatGPT（AI輔助來源查核，未取得獨立專業審閱）",
   "jurisdiction": "TW",
-  "reviewed_at": "2026-12-20",
-  "review_due_at": "2027-03-20",
+  "reviewed_at": "2027-01-02",
+  "review_due_at": "2027-04-02",
   "target_path": "locales/zh-TW/book/ch05/TW-05-018.md",
-  "target_sha256": "56bade1ef3e60ec7b21aaaed54739766d2ee64203f80f13af08a2985be89528b",
-  "source_reviewed_sha256": "56bade1ef3e60ec7b21aaaed54739766d2ee64203f80f13af08a2985be89528b",
-  "before_sha256": null,
-  "after_sha256": "56bade1ef3e60ec7b21aaaed54739766d2ee64203f80f13af08a2985be89528b",
-  "source_bundle_path": "localization/tw-edition/sources/investment-risk-20261220.json",
-  "source_bundle_sha256": "46560a469aac02655db8300ed6d19b5eb22419a52cad73bf956c86c815dc4e6c",
+  "target_sha256": "510d4fade29b1467c7d1cf611b7430096ac71505ba973e5f575683c7ecb61b93",
+  "source_reviewed_sha256": "510d4fade29b1467c7d1cf611b7430096ac71505ba973e5f575683c7ecb61b93",
+  "before_sha256": "56bade1ef3e60ec7b21aaaed54739766d2ee64203f80f13af08a2985be89528b",
+  "after_sha256": "510d4fade29b1467c7d1cf611b7430096ac71505ba973e5f575683c7ecb61b93",
+  "source_bundle_path": "localization/tw-edition/sources/fund-insurance-20270102.json",
+  "source_bundle_sha256": "b496ae85df9ef0bcd761f778bad66fffd10853a9922629e15d43580cbd8f5d0f",
   "source_checks": [
     {
-      "source_id": "ir_cost",
+      "source_id": "sitca_fund_fees_20270102",
       "title": "投信投顧公會：基金費用問答",
-      "url": "https://www.sitca.org.tw/ROC/Retire/m/faq.html",
-      "claim": "經理費及保管費通常由基金資產扣除，通路費用另依契約。",
-      "supporting_passage": "編者摘要：經理費及保管費通常由基金資產扣除，通路費用另依契約。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱交易所與公會資料。"
+      "url": "https://www.sitca.org.tw/ROC/Retire/faq.html",
+      "claim": "公會Q7說明各項費用及基金資產扣除方式。",
+      "supporting_passage": "編者摘要（非逐字引文）：Q7列出申購、信託保管、經理、保管、轉換及遞延銷售手續費。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "直接核對公開頁面或PDF相關段落。"
     },
     {
       "source_id": "ir_track",
       "title": "證交所：ETF追蹤差距與追蹤誤差",
       "url": "https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf",
-      "claim": "ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
-      "supporting_passage": "編者摘要：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
-      "accessed_at": "2026-12-20",
-      "retrieval_method": "查閱交易所與公會資料。"
+      "claim": "ETF費用與追蹤差距亦受其他因素影響。",
+      "supporting_passage": "編者摘要（非逐字引文）：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+      "accessed_at": "2027-01-02",
+      "retrieval_method": "直接核對公開頁面或PDF相關段落。"
     }
   ],
-  "localization_changes": "依台灣生活情境獨立撰寫。",
-  "review_method": "核對原題、來源與適用限制。",
+  "localization_changes": "補通路費用、遞延費用與淨值內扣，避免重複計算；改用可讀取的公會問答。",
+  "review_method": "核對原題、現行正文及來源支持範圍；獨立專業審閱待取得。",
   "limits": [
     "投資損益與適合度依個人及商品條件而異。"
   ],
   "upstream_commit": "3f59f98be11305902681a8f20ed073c4c4588eee",
   "upstream_text_sha256": "34b05afa13a0745fada8fb1ded79d7353a32c4417c55a713fc78f176fe5368a3",
   "source_ids": [
-    "ir_cost",
+    "sitca_fund_fees_20270102",
     "ir_track"
   ],
-  "frequency_assessment": "本篇為風險與決策說明，未使用個人發生率推估。",
+  "frequency_assessment": "費用按商品及通路計算，沒有可通用的個人實付費率。",
   "statistics_assessed": [],
   "unresolved_questions": [
-    "金融實務適用性仍待相應專業審閱。"
+    "金融或保險實務仍待具名專業人員獨立審閱。"
   ],
   "professional_review": {
     "required": true,
@@ -73,5 +73,6 @@
     "assessment": "交易與費用依商品契約及現行規定確認。",
     "promulgated_at": null,
     "effective_at": null
-  }
+  },
+  "taiwan_context": "台灣銀行、投信及券商通路的費用條件可能不同，應核對契約。"
 }
