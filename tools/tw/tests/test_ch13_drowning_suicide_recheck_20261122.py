@@ -245,6 +245,16 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
                 current_review_raw = (ROOT / f"localization/reviews/{item_id}.json").read_bytes()
 
                 if item_id == "TW-02-036":
+                    # The historical copy cleanup precedes the current substantive review.
+                    revision = "6f3c9eb42003739784c9817e442c8dcf784bb5f4"
+                    historical = read_at(revision, "localization/tw-edition/runtime.json")
+                    historical_item = next(row for row in historical["items"] if row["id"] == item_id)
+                    audit.assert_preserved_or_rechecked(self, historical_item, current_item)
+                    current_item = historical_item
+                    current_body = historical_item["body"].encode()
+                    current_review_raw = read_at(revision, f"localization/reviews/{item_id}.json", json_value=False)
+
+                if item_id == "TW-02-036":
                     self.assertNotEqual(current_body, baseline_body)
                     cleanup = audit._reader_copy_cleanup_for(
                         ROOT,
@@ -261,7 +271,7 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
                     # The exact cleanup edge must start from the pre-existing
                     # substantive runtime/review and end at the current row.
                     previous = audit.validate_reader_copy_cleanup_history(
-                        ROOT, cleanup, current_item
+                        ROOT, cleanup, current_item, snapshot_revision=revision
                     )
                     self.assertEqual(previous, baseline_item)
                     self.assertEqual(previous["body"].encode("utf-8"), baseline_body)
@@ -290,7 +300,7 @@ class DrowningSuicideRecheckTests(unittest.TestCase):
 
         bath_path = self.manifest["TW-02-036"]["target_path"]
         bath = (ROOT / bath_path).read_text(encoding="utf-8")
-        bath_review = read("localization/reviews/TW-02-036.json")
+        bath_review = read_at("6f3c9eb42003739784c9817e442c8dcf784bb5f4", "localization/reviews/TW-02-036.json")
         self.assertIn("日本JAGES", bath)
         self.assertIn("日本世代研究", bath)
         self.assertIn("538,373人年", bath)

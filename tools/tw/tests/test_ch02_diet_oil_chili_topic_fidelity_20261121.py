@@ -13,9 +13,11 @@ import git_history
 
 from ci_language_policy import audit_drafts
 from review_contract import publication_report, validate_runtime
+from retroactive_audit import assert_preserved_or_rechecked
 from source_bundle_test_support import source_bundle_ids_added_since
 
 BASE = "843cc2091458cf6066818c1f0c31bd8237a41dff"
+BEFORE_LATEST_RECHECK = "6f3c9eb42003739784c9817e442c8dcf784bb5f4"
 DATE = "2026-11-21"
 DUE = "2027-02-21"
 REGISTER = "localization/retroactive-review-register-20261019.json"
@@ -69,6 +71,15 @@ class DietOilChiliTopicFidelityTests(unittest.TestCase):
         cls.batch = read(BATCH)
         cls.coverage = read("localization/tw-edition/coverage.json")
         cls.register = read(REGISTER)
+        # First-publication assertions use the version before the later substantive review.
+        snapshot = json.loads(git_bytes(BEFORE_LATEST_RECHECK, "localization/tw-edition/runtime.json"))
+        snapshot_manifest = json.loads(git_bytes(BEFORE_LATEST_RECHECK, "localization/manifest.json"))
+        cls.live_chili = cls.items["TW-02-033"]
+        cls.items["TW-02-033"] = next(x for x in snapshot["items"] if x["id"] == "TW-02-033")
+        cls.manifest["TW-02-033"] = next(x for x in snapshot_manifest["entries"] if x["id"] == "TW-02-033")
+        cls.reviews["TW-02-033"] = json.loads(git_bytes(BEFORE_LATEST_RECHECK, "localization/reviews/TW-02-033.json"))
+        cls.articles["TW-02-033"] = git_bytes(BEFORE_LATEST_RECHECK, "locales/zh-TW/book/ch02/TW-02-033.md")
+        cls.bodies["TW-02-033"] = cls.articles["TW-02-033"].decode()
 
     def test_first_publication_preserves_prior_topics_and_recheck_history(self):
         self.assertEqual(git_history.rewritten_revision(self.batch["baseline_main_sha"]), BASE)
@@ -111,7 +122,10 @@ class DietOilChiliTopicFidelityTests(unittest.TestCase):
             if (row["id"], row["reviewed_at"]) in expected_new_row_set
         ]
         self.assertCountEqual(appended_batch_rows, expected_new_rows)
-        self.assertFalse(any(row["id"] in ARTICLES for row in current_rows[len(previous_rows) :]))
+        # Later reviews may append to this first-publication history.
+        assert_preserved_or_rechecked(self, self.items["TW-02-033"], self.live_chili)
+        self.assertTrue(any(row["id"] == "TW-02-033" and row["reviewed_at"] > DATE
+                            for row in current_rows[len(previous_rows):]))
 
     def test_manifest_runtime_review_body_and_navigation_are_hash_bound(self):
         runtime_order = [row["id"] for row in self.runtime["items"]]

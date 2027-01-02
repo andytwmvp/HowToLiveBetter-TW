@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import git_history
+from retroactive_audit import assert_preserved_or_rechecked
 from ci_language_policy import audit_drafts
 from recheck_history_assertions import (
     assert_append_only_rechecks,
@@ -77,6 +78,14 @@ class ChapterTwoSleepFoodPublicationTests(unittest.TestCase):
             cls.items[key] = next(i for i in snapshot["items"] if i["id"] == key)
             cls.manifest[key] = next(i for i in snapshot_manifest["entries"] if i["id"] == key)
             cls.reviews[key] = read_json_from_git(revision, f"localization/reviews/{key}.json")
+        cls.live_dairy_eggs = {key: cls.items[key] for key in ("TW-02-034", "TW-02-035")}
+        cls.before_recheck = "6f3c9eb42003739784c9817e442c8dcf784bb5f4"
+        snapshot = read_json_from_git(cls.before_recheck, "localization/tw-edition/runtime.json")
+        snapshot_manifest = read_json_from_git(cls.before_recheck, "localization/manifest.json")
+        for key in cls.live_dairy_eggs:
+            cls.items[key] = next(i for i in snapshot["items"] if i["id"] == key)
+            cls.manifest[key] = next(i for i in snapshot_manifest["entries"] if i["id"] == key)
+            cls.reviews[key] = read_json_from_git(cls.before_recheck, f"localization/reviews/{key}.json")
 
 
     def test_first_publication_baseline_and_structured_draft_history(self):
@@ -117,8 +126,11 @@ class ChapterTwoSleepFoodPublicationTests(unittest.TestCase):
                 entry = self.manifest[item_id]
                 review = self.reviews[item_id]
                 batch = self.batch_items[item_id]
+                if item_id in self.live_dairy_eggs:
+                    assert_preserved_or_rechecked(self, item, self.live_dairy_eggs[item_id])
                 raw = (git_bytes("d51ed38fd4f3fae3551455473f46532efdcad6db", item["target_path"])
-                       if item_id in {"TW-02-037", "TW-02-038"} else (ROOT / item["target_path"]).read_bytes())
+                       if item_id in {"TW-02-037", "TW-02-038"} else
+                       git_bytes(self.before_recheck, item["target_path"]))
                 body = raw.decode("utf-8")
                 sha = digest(raw)
 
