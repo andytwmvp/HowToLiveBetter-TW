@@ -25478,6 +25478,34 @@
       "url": "https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/Conditions-list.aspx",
       "accessed_at": "2027-01-02",
       "supports": "條件8105規定工作時間及例外，14日區間由週一開始。"
+    },
+    {
+      "id": "twse_active_etf_20270102",
+      "title": "證交所：主動式交易所交易基金",
+      "url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
+      "accessed_at": "2027-01-02",
+      "supports": "主動式ETF由經理人依策略建構組合，具有集中、流動性及折溢價等風險。"
+    },
+    {
+      "id": "sitca_fund_fees_20270102",
+      "title": "投信投顧公會：基金費用問答",
+      "url": "https://www.sitca.org.tw/ROC/Retire/faq.html",
+      "accessed_at": "2027-01-02",
+      "supports": "Q7列出申購、信託保管、經理、保管、轉換及遞延銷售手續費。"
+    },
+    {
+      "id": "twse_stock_etf_risks_20270102",
+      "title": "證交所：解構股票ETF的投資風險",
+      "url": "https://www.twse.com.tw/downloads/zh/ETF/topic02.pdf",
+      "accessed_at": "2027-01-02",
+      "supports": "股票ETF可能集中個股或產業，交易價與淨值可能不同。"
+    },
+    {
+      "id": "tii_ageing_insurance_20270102",
+      "title": "保險事業發展中心：保險商品資訊與注意事項",
+      "url": "https://edu.tii.org.tw/bookstores/media/product/download/202207051217VU6itxgDgYMz.pdf",
+      "accessed_at": "2027-01-02",
+      "supports": "說明保險商品等待期間、除外責任及保費負擔須依條款核對。"
     }
   ],
   "items": [
@@ -39288,14 +39316,15 @@
       "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
       "source_ids": [
         "ir_etf",
-        "ir_track"
+        "ir_track",
+        "twse_active_etf_20270102"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
       "eligibility": {},
       "question": "如何判斷基金是否分散？",
-      "body": "<!-- TW-ID: TW-05-017 -->\n\n# 比較基金時先看追蹤標的與集中程度\n\n## 查公開說明書\n\n確認基金追蹤指數、主要成分、產業與地區集中程度。名稱有指數或高股息，仍可能集中少數產業。也要查看複製方式、費用及交易流動性。\n\n## 比較同一目標的產品\n\n同類產品可比較追蹤差距、匯率曝險及買賣價差。ETF仍有市場下跌風險，分散程度取決於實際持有內容。\n\n## 參考資料\n\n- [證交所：ETF投資風險](https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n",
+      "body": "<!-- TW-ID: TW-05-017 -->\n\n# 比較基金時先看追蹤標的與集中程度\n\n## 先確認管理方式\n\n被動式基金依指數策略投資；主動式基金由經理人依策略選擇標的。台灣也有主動式ETF，不一定追蹤指數。先讀公開說明書，確認投資範圍、主要成分、產業與地區權重。名稱有指數或高股息，仍可能集中少數產業。\n\n## 比較相近目標的產品\n\n被動式ETF可比較相同期間的追蹤差距與追蹤誤差，並留意費用、匯率及買賣價差。主動式產品則要看策略與實際持有內容。ETF仍可能下跌，交易價格也可能偏離淨值，形成折溢價。\n\n## 參考資料\n\n- [證交所：ETF投資風險](https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n- [證交所：主動式交易所交易基金](https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html)\n",
       "target_path": "locales/zh-TW/book/ch05/TW-05-017.md"
     },
     {
@@ -39303,15 +39332,15 @@
       "title": "比較基金時把各項費用算進去",
       "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
       "source_ids": [
-        "ir_cost",
+        "sitca_fund_fees_20270102",
         "ir_track"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
       "eligibility": {},
       "question": "基金費用應該看哪些項目？",
-      "body": "<!-- TW-ID: TW-05-018 -->\n\n# 比較基金時把各項費用算進去\n\n## 分開列出費用\n\n查看公開說明書的經理費、保管費及申購、贖回或通路費用。經理費與保管費通常由基金資產扣除，報酬資料可能已反映這些費用。\n\n## 用相同期間比較\n\n比較相同策略、期間及幣別的產品，核對換匯、最低收費及轉換成本。費用低不保證績效好，追蹤差距也受其他因素影響。\n\n## 參考資料\n\n- [投信投顧公會：基金費用問答](https://www.sitca.org.tw/ROC/Retire/m/faq.html)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n",
+      "body": "<!-- TW-ID: TW-05-018 -->\n\n# 比較基金時把各項費用算進去\n\n## 分開列出費用\n\n查公開說明書的經理費、保管費及申購、贖回費用，再查銷售通路的信託保管費、轉換或最低收費。經理費與保管費由基金資產扣除，公布的淨值通常已反映這些費用。部分境外基金有遞延銷售手續費，贖回前應看持有期間與收費條件。\n\n## 用相同期間比較\n\n先確認策略、幣別及級別相近，再依預計持有時間比較總成本。若用外幣交易，另看換匯成本。被動式ETF的追蹤差距也受交易成本與複製方式影響；費用低不保證績效好。\n\n## 參考資料\n\n- [投信投顧公會：基金費用問答](https://www.sitca.org.tw/ROC/Retire/faq.html)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n",
       "target_path": "locales/zh-TW/book/ch05/TW-05-018.md"
     },
     {
@@ -39320,14 +39349,15 @@
       "limits": "投資有損失風險，適合程度依個人財務及商品條件確認。",
       "source_ids": [
         "ir_etf",
-        "ir_track"
+        "ir_track",
+        "twse_stock_etf_risks_20270102"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-20",
-      "review_due_at": "2027-03-20",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
       "eligibility": {},
       "question": "持有多檔基金就能分散嗎？",
-      "body": "<!-- TW-ID: TW-05-019 -->\n\n# 分散投資先檢查共同風險\n\n## 看實際曝險\n\n列出股票、基金、房產與工作收入，檢查是否同時依賴某產業、地區或貨幣。比對基金成分與權重，避免多檔產品持有大量相同標的。\n\n## 保留不同用途的資金\n\n依使用時間與承受損失能力調整配置，近期必要支出另行規劃。分散無法消除市場風險，匯率、流動性及費用也會影響結果。\n\n## 參考資料\n\n- [證交所：ETF投資風險](https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n",
+      "body": "<!-- TW-ID: TW-05-019 -->\n\n# 分散投資先檢查共同風險\n\n## 看實際曝險\n\n列出股票、基金、房產與工作收入，檢查是否同時依賴某產業、地區或貨幣。比對基金成分與權重，留意不同基金持有相同公司，或都集中在同一產業。持有檔數多，仍可能面臨共同下跌。\n\n## 保留不同用途的資金\n\n依使用時間與承受損失能力調整配置，近期必要支出另行規劃。股票ETF可能有市場、流動性及折溢價風險；被動式產品還要看追蹤差距。分散無法消除市場風險，買賣價差、匯率與費用也會影響結果。\n\n## 參考資料\n\n- [證交所：ETF投資風險](https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2)\n- [證交所：ETF追蹤差距與追蹤誤差](https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf)\n- [證交所：解構股票ETF的投資風險](https://www.twse.com.tw/downloads/zh/ETF/topic02.pdf)\n",
       "target_path": "locales/zh-TW/book/ch05/TW-05-019.md"
     },
     {
@@ -39453,14 +39483,15 @@
       "title": "保險先評估承擔不起的損失",
       "limits": "能承擔多少因人而異。保險須符合契約理賠條件，保費也要能長期負擔；不要為了省保費忽略重大風險。",
       "source_ids": [
-        "hf_insurance_guide"
+        "hf_insurance_guide",
+        "tii_ageing_insurance_20270102"
       ],
       "review_status": "source_checked",
-      "reviewed_at": "2026-12-27",
-      "review_due_at": "2027-03-27",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
       "eligibility": {},
       "question": "我是否先看既有保障及無法自行承擔的損失？",
-      "body": "<!-- TW-ID: TW-05-039 -->\n\n# 保險先評估承擔不起的損失\n\n列出重大醫療、失能、責任或家庭收入中斷等可能影響生活的風險，先看公共保障與既有保單，再找缺口。\n\n## 比較保障缺口與可自付金額\n\n核對保額、除外事項、等待期、免賠額、續保及保費。小額損失可評估用預備金承擔；定期依家庭與工作變化調整。\n\n## 適用限制與常見錯誤\n\n能承擔多少因人而異。保險須符合契約理賠條件，保費也要能長期負擔；不要為了省保費忽略重大風險。\n\n## 參考資料\n\n- [保險事業發展中心：保障型保險專區](https://www.tii.org.tw/tii/insurance/insurance7/index.html)：保障型保險協助分散個人及家庭風險，商品內容應依實際保障需求比較。\n",
+      "body": "<!-- TW-ID: TW-05-039 -->\n\n# 保險先評估承擔不起的損失\n\n列出重大醫療、失能、責任或家庭收入中斷等可能影響生活的風險，先看公共保障與既有保單，再找缺口。家庭有人仰賴你的收入時，也要估算照顧與生活支出。\n\n## 比較保障缺口與可自付金額\n\n核對保額、除外責任、等待期間、免賠額、續保及保費。醫療險的給付可能有住院等條件與限額；投保時依要保書問題據實告知。小額損失可評估用預備金承擔，並確認急用時拿得到錢。\n\n## 避免只比較保費\n\n能承擔多少因人而異。保單須符合契約理賠條件，保費也要能長期負擔。變更或終止舊保單前，先確認新保障是否已生效及可能的保障空窗。\n\n## 參考資料\n\n- [保險事業發展中心：保障型保險](https://www.tii.org.tw/tii/insurance/insurance7/index.html)\n- [保險事業發展中心：保險商品資訊與注意事項](https://edu.tii.org.tw/bookstores/media/product/download/202207051217VU6itxgDgYMz.pdf)\n",
       "target_path": "locales/zh-TW/book/ch05/TW-05-039.md"
     },
     {

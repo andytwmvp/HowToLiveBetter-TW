@@ -117512,6 +117512,330 @@
       "source_bundle_path": "localization/tw-edition/sources/study-abroad-work-health-20270102.json",
       "source_bundle_sha256": "a62927ae7550eb0b6756f5b9865fe5bad0fbcafe33b2fcbeca7765ec6b806bdd",
       "source_reviewed_sha256": "4aaf08df32afee152c774e43bb4a2d8ed39f55433619c8cc143dab6729ba46b7"
+    },
+    {
+      "id": "TW-05-017",
+      "title": "比較基金時先看追蹤標的與集中程度",
+      "before_sha256": "fa844202f14c521a66dbe903ec03a2807b9e442157a294cc297472fbce06e5ab",
+      "after_sha256": "c6d5fc3c70edb25aafc03461fb6227d594e798252fea2cd0785a84145a5b2e0b",
+      "prior_revision": "6f3c9eb42003739784c9817e442c8dcf784bb5f4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "45216927cd3a7caab0e7048147e12cdbba8cd2cc4940f9819814e7f74083e61f",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "fa844202f14c521a66dbe903ec03a2807b9e442157a294cc297472fbce06e5ab",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣上市ETF包含主動式與被動式，投資人須依公開說明書比較。",
+      "frequency_assessment": "商品種類與風險不代表個人虧損發生率；未取得同定義的台灣投資人損失分母。",
+      "changes": "區分主動與被動式ETF，補充權重、追蹤指標適用範圍及折溢價。",
+      "source_ids": [
+        "ir_etf",
+        "ir_track",
+        "twse_active_etf_20270102"
+      ],
+      "previous_source_ids": [
+        "ir_etf",
+        "ir_track"
+      ],
+      "new_source_ids": [
+        "twse_active_etf_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "ir_etf",
+          "title": "證交所：ETF投資風險",
+          "url": "https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2",
+          "claim": "被動式ETF可能因市場與流動性等因素損失。",
+          "supporting_passage": "編者摘要（非逐字引文）：ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        },
+        {
+          "source_id": "ir_track",
+          "title": "證交所：ETF追蹤差距與追蹤誤差",
+          "url": "https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf",
+          "claim": "被動式ETF追蹤差距與誤差會受費用、工具及策略影響。",
+          "supporting_passage": "編者摘要（非逐字引文）：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        },
+        {
+          "source_id": "twse_active_etf_20270102",
+          "title": "證交所：主動式交易所交易基金",
+          "url": "https://www.twse.com.tw/zh/products/securities/etf/products/active-list.html",
+          "claim": "主動式ETF由經理人建構組合，仍有集中與折溢價風險。",
+          "supporting_passage": "編者摘要（非逐字引文）：主動式ETF由經理人依策略建構組合，具有集中、流動性及折溢價等風險。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "投資損益與適合度依個人及商品條件而異。"
+      ],
+      "unresolved_questions": [
+        "金融或保險實務仍待具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-017.json",
+      "review_sha256": "64729690873471fbd0504b82542136c52b6768d79e4471bbe3c89a65ea8c8ca8",
+      "source_bundle_path": "localization/tw-edition/sources/fund-insurance-20270102.json",
+      "source_bundle_sha256": "b496ae85df9ef0bcd761f778bad66fffd10853a9922629e15d43580cbd8f5d0f",
+      "source_reviewed_sha256": "c6d5fc3c70edb25aafc03461fb6227d594e798252fea2cd0785a84145a5b2e0b"
+    },
+    {
+      "id": "TW-05-018",
+      "title": "比較基金時把各項費用算進去",
+      "before_sha256": "56bade1ef3e60ec7b21aaaed54739766d2ee64203f80f13af08a2985be89528b",
+      "after_sha256": "510d4fade29b1467c7d1cf611b7430096ac71505ba973e5f575683c7ecb61b93",
+      "prior_revision": "6f3c9eb42003739784c9817e442c8dcf784bb5f4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "c27e505a471f4fb18e50a7d103077df9ebf08b14ddae3d81772f24ea631bd271",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "56bade1ef3e60ec7b21aaaed54739766d2ee64203f80f13af08a2985be89528b",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣銀行、投信及券商通路的費用條件可能不同，應核對契約。",
+      "frequency_assessment": "費用按商品及通路計算，沒有可通用的個人實付費率。",
+      "changes": "補通路費用、遞延費用與淨值內扣，避免重複計算；改用可讀取的公會問答。",
+      "source_ids": [
+        "sitca_fund_fees_20270102",
+        "ir_track"
+      ],
+      "previous_source_ids": [
+        "ir_cost",
+        "ir_track"
+      ],
+      "new_source_ids": [
+        "sitca_fund_fees_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [
+        {
+          "id": "ir_cost",
+          "replacement_ids": [
+            "sitca_fund_fees_20270102"
+          ],
+          "reason": "改用可直接核對費用問答的公會頁面；保留原來源物件及歷史。",
+          "prior_source_sha256": "5fbbc413a4649a3388e0838bca5f898dfad4434556fcf9bdc5a1b09785a810f3"
+        }
+      ],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "sitca_fund_fees_20270102",
+          "title": "投信投顧公會：基金費用問答",
+          "url": "https://www.sitca.org.tw/ROC/Retire/faq.html",
+          "claim": "公會Q7說明各項費用及基金資產扣除方式。",
+          "supporting_passage": "編者摘要（非逐字引文）：Q7列出申購、信託保管、經理、保管、轉換及遞延銷售手續費。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        },
+        {
+          "source_id": "ir_track",
+          "title": "證交所：ETF追蹤差距與追蹤誤差",
+          "url": "https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf",
+          "claim": "ETF費用與追蹤差距亦受其他因素影響。",
+          "supporting_passage": "編者摘要（非逐字引文）：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "投資損益與適合度依個人及商品條件而異。"
+      ],
+      "unresolved_questions": [
+        "金融或保險實務仍待具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-018.json",
+      "review_sha256": "e92b4232cb9f963f0b461df754956afcf0e91b30a469ab2d5874925a79a6a82e",
+      "source_bundle_path": "localization/tw-edition/sources/fund-insurance-20270102.json",
+      "source_bundle_sha256": "b496ae85df9ef0bcd761f778bad66fffd10853a9922629e15d43580cbd8f5d0f",
+      "source_reviewed_sha256": "510d4fade29b1467c7d1cf611b7430096ac71505ba973e5f575683c7ecb61b93"
+    },
+    {
+      "id": "TW-05-019",
+      "title": "分散投資先檢查共同風險",
+      "before_sha256": "cc3b3885c300cd5f4178c8c5ca129b82f55970966603c5f66c58423536efc3fd",
+      "after_sha256": "f289afe066553b366c34435c69f8b99e09b74169c3a74471721f341dc15ef05f",
+      "prior_revision": "6f3c9eb42003739784c9817e442c8dcf784bb5f4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "87626862901cbe4654706ed3acf99b89995c719edbd3ee1de06a985c8bbe902d",
+      "prior_reviewed_at": "2026-12-20",
+      "prior_review_due_at": "2027-03-20",
+      "prior_source_reviewed_sha256": "cc3b3885c300cd5f4178c8c5ca129b82f55970966603c5f66c58423536efc3fd",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣家庭的工作收入、房產及台股可能同時受同一產業景氣影響。",
+      "frequency_assessment": "集中度是曝險特性，不能由基金檔數推算個人虧損機率。",
+      "changes": "補持股重疊、流動性與折溢價，區分被動式產品的追蹤風險。",
+      "source_ids": [
+        "ir_etf",
+        "ir_track",
+        "twse_stock_etf_risks_20270102"
+      ],
+      "previous_source_ids": [
+        "ir_etf",
+        "ir_track"
+      ],
+      "new_source_ids": [
+        "twse_stock_etf_risks_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "ir_etf",
+          "title": "證交所：ETF投資風險",
+          "url": "https://investoredu.twse.com.tw/pages/TWSE_InvestmentEntry2_6.aspx?ID=2",
+          "claim": "ETF有市場、匯率、追蹤及交易風險。",
+          "supporting_passage": "編者摘要（非逐字引文）：ETF有市場、匯率、追蹤及交易風險，成分與複製方式會影響風險。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        },
+        {
+          "source_id": "ir_track",
+          "title": "證交所：ETF追蹤差距與追蹤誤差",
+          "url": "https://www.twse.com.tw/downloads/zh/ETF/topic12.pdf",
+          "claim": "費用與追蹤工具會影響ETF與指數的差距。",
+          "supporting_passage": "編者摘要（非逐字引文）：ETF費用及追蹤方法影響與指數的差距，槓桿反向產品追求單日倍數。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        },
+        {
+          "source_id": "twse_stock_etf_risks_20270102",
+          "title": "證交所：解構股票ETF的投資風險",
+          "url": "https://www.twse.com.tw/downloads/zh/ETF/topic02.pdf",
+          "claim": "股票ETF可能集中個股或產業，交易價與淨值可能不同。",
+          "supporting_passage": "編者摘要（非逐字引文）：股票ETF可能集中個股或產業，交易價與淨值可能不同。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "投資損益與適合度依個人及商品條件而異。"
+      ],
+      "unresolved_questions": [
+        "金融或保險實務仍待具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融實務"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-019.json",
+      "review_sha256": "40d5ab07813ceec77fbcda11a2b89811a21418fb3c5a5638d0c4bb315fc8c2dd",
+      "source_bundle_path": "localization/tw-edition/sources/fund-insurance-20270102.json",
+      "source_bundle_sha256": "b496ae85df9ef0bcd761f778bad66fffd10853a9922629e15d43580cbd8f5d0f",
+      "source_reviewed_sha256": "f289afe066553b366c34435c69f8b99e09b74169c3a74471721f341dc15ef05f"
+    },
+    {
+      "id": "TW-05-039",
+      "title": "保險先評估承擔不起的損失",
+      "before_sha256": "f72bf65021273b304257585f4d408f74eb196b452ce39efc849e3e056e27de5e",
+      "after_sha256": "abb78491128b29ab88d23103420debad94e02efaaa20be5a64df7b8108e0efd9",
+      "prior_revision": "6f3c9eb42003739784c9817e442c8dcf784bb5f4",
+      "prior_review_kind": "review_file",
+      "prior_review_sha256": "82e3b0c0b00a1313896a7deaee7debf01dd7dc1ac838715e8303340099029fe7",
+      "prior_reviewed_at": "2026-12-27",
+      "prior_review_due_at": "2027-03-27",
+      "prior_source_reviewed_sha256": "f72bf65021273b304257585f4d408f74eb196b452ce39efc849e3e056e27de5e",
+      "reviewed_at": "2027-01-02",
+      "review_due_at": "2027-04-02",
+      "status": "ai_source_rechecked_professional_pending",
+      "taiwan_context": "台灣家庭可先核對健保等公共保障與既有商業保單，再評估缺口。",
+      "frequency_assessment": "保單條件與家庭財務不同，無通用保額或個人事故發生率。",
+      "changes": "補家庭照護支出、給付條件、健康告知及換保單空窗提醒。",
+      "source_ids": [
+        "hf_insurance_guide",
+        "tii_ageing_insurance_20270102"
+      ],
+      "previous_source_ids": [
+        "hf_insurance_guide"
+      ],
+      "new_source_ids": [
+        "tii_ageing_insurance_20270102"
+      ],
+      "updated_source_ids": [],
+      "retired_sources": [],
+      "source_records_reused": [],
+      "source_checks": [
+        {
+          "source_id": "hf_insurance_guide",
+          "title": "保險事業發展中心：保障型保險",
+          "url": "https://www.tii.org.tw/tii/insurance/insurance7/index.html",
+          "claim": "保障型保險協助個人與家庭分散風險，涵蓋壽險、傷害與醫療險。",
+          "supporting_passage": "編者摘要（非逐字引文）：保障型保險以個人及家庭風險管理為目的，包含壽險、傷害與醫療保障等。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        },
+        {
+          "source_id": "tii_ageing_insurance_20270102",
+          "title": "保險事業發展中心：保險商品資訊與注意事項",
+          "url": "https://edu.tii.org.tw/bookstores/media/product/download/202207051217VU6itxgDgYMz.pdf",
+          "claim": "說明保險商品等待期間、除外責任及保費負擔須依條款核對。",
+          "supporting_passage": "編者摘要（非逐字引文）：說明保險商品等待期間、除外責任及保費負擔須依條款核對。",
+          "accessed_at": "2027-01-02",
+          "retrieval_method": "直接核對公開頁面或PDF相關段落。"
+        }
+      ],
+      "statistics_assessed": [],
+      "legal_temporal_checks": [],
+      "limits": [
+        "能承擔多少因人而異。保險須符合契約理賠條件，保費也要能長期負擔；不要為了省保費忽略重大風險。"
+      ],
+      "unresolved_questions": [
+        "金融或保險實務仍待具名專業人員獨立審閱。"
+      ],
+      "professional_review": {
+        "required": true,
+        "obtained": false,
+        "scope": [
+          "金融／法律／交通依主題"
+        ],
+        "status": "pending",
+        "reason": "尚未取得具名專業審閱。"
+      },
+      "review_path": "localization/reviews/TW-05-039.json",
+      "review_sha256": "6659fac0ff67cccc85101b0f50f4040ebe9a1ee0cbf9c5b2b77baf9d2b151ab7",
+      "source_bundle_path": "localization/tw-edition/sources/fund-insurance-20270102.json",
+      "source_bundle_sha256": "b496ae85df9ef0bcd761f778bad66fffd10853a9922629e15d43580cbd8f5d0f",
+      "source_reviewed_sha256": "abb78491128b29ab88d23103420debad94e02efaaa20be5a64df7b8108e0efd9"
     }
   ],
   "reader_copy_cleanups": [
